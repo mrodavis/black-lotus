@@ -106,9 +106,9 @@ export const foundations: CatalogItem[] = [
     title: "Entrepreneurship Lab",
     es: "Laboratorio de Emprendimiento",
     description:
-      "Turn a trade into a business: test an idea, find customers, price for profit, handle taxes, register and license it, and protect it from scams.",
+      "Turn a trade into a business: test an idea, find customers, price for profit, handle taxes, register and protect it, choose the right apps, and manage projects.",
     esDescription:
-      "Convierte un oficio en un negocio: prueba una idea, consigue clientes, pon precios con ganancia, maneja los impuestos, regístralo, obtén licencias y protégelo de estafas.",
+      "Convierte un oficio en un negocio: prueba una idea, consigue clientes, pon precios con ganancia, maneja los impuestos, registra y protege tu negocio, elige las aplicaciones adecuadas y administra proyectos.",
     href: "/learning-paths/programs/entrepreneurship-lab",
     status: "open",
   },

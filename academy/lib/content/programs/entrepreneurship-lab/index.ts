@@ -3,6 +3,8 @@ import { m1 } from "./module1";
 import { m2 } from "./module2";
 import { m3 } from "./module3";
 import { m4 } from "./module4";
+import { m5 } from "./module5";
+import { m6 } from "./module6";
 
 /**
  * Entrepreneurship Lab: starting and running a small trades business.
@@ -13,9 +15,9 @@ import { m4 } from "./module4";
  * Brooks, a fictional Black Lotus graduate starting a cleanout and small
  * repair business in Freeport, NY.
  *
- * This first version covers business planning, marketing, money and
- * taxes, registration and licensing, and cybersecurity. App development
- * and project management, also named on the main site, are not written yet.
+ * Covers everything the main site names for the program: business
+ * planning, marketing, money and taxes, registration and licensing,
+ * cybersecurity, app development and project management.
  */
 export const entrepreneurshipLab: Program = {
   slug: "entrepreneurship-lab",
@@ -28,11 +30,11 @@ export const entrepreneurshipLab: Program = {
   icon: "💡",
   accent: "from-stone-800 to-stone-950",
   description:
-    "Start and run your own trades business: test an idea, find customers, price for profit, handle taxes, register and license it, and protect it from scams.",
+    "Start and run your own trades business: test an idea, find customers, price for profit, handle taxes, register and protect it, choose the right apps, and manage projects.",
   esDescription:
-    "Empieza y maneja tu propio negocio de oficios: prueba una idea, consigue clientes, pon precios con ganancia, maneja los impuestos, regístralo, obtén licencias y protégelo de estafas.",
+    "Empieza y maneja tu propio negocio de oficios: prueba una idea, consigue clientes, pon precios con ganancia, maneja los impuestos, registra y protege tu negocio, elige las aplicaciones adecuadas y administra proyectos.",
   overview:
-    "A trade skill can become a business. This lab follows a Black Lotus graduate from an idea to a registered, insured company with paying customers: testing the idea with real buyers, writing a one-page plan, getting found online, quoting jobs, pricing so the work actually pays, keeping the books, paying taxes, choosing a structure, getting licensed and insured, hiring a first helper, and keeping scammers away from the money. It's written for New York, with the rules and costs that apply on Long Island and in the city.",
+    "A trade skill can become a business. This lab follows a Black Lotus graduate from an idea to a registered, insured company with paying customers: testing the idea with real buyers, writing a one-page plan, getting found online, quoting jobs, pricing so the work actually pays, keeping the books, paying taxes, choosing a structure, getting licensed and insured, hiring a first helper, keeping scammers away from the money, choosing and building the right apps, and running bigger jobs as projects. It's written for New York, with the rules and costs that apply on Long Island and in the city.",
   outcomes: [
     "Describe a business idea as a problem, a customer and a solution, and test it with real buyers",
     "Research competitors and write a reason customers should choose you",
@@ -46,6 +48,10 @@ export const entrepreneurshipLab: Program = {
     "Choose between a sole proprietorship and an LLC and set either one up in New York",
     "Find the licenses and insurance you need, and hire a first employee legally",
     "Protect business accounts and payments from scams",
+    "Decide whether to buy software, test with no-code tools or build a custom app",
+    "Plan an app with user stories and a minimum viable product, and hire a developer safely",
+    "Break a job into tasks, find the critical path and build a crew schedule",
+    "Handle change orders, punch lists and project closeout",
   ],
   careerRoles: ["Self-employed tradesperson", "Small business owner", "Independent contractor or subcontractor", "Cleanout, hauling or handyman business owner"],
   credentialNote:
@@ -60,6 +66,11 @@ export const entrepreneurshipLab: Program = {
       name: "Home improvement contractor license",
       body: "Your county or city, such as the Nassau County Department of Consumer Affairs or NYC Department of Consumer and Worker Protection",
       note: "Required in many places before doing home improvement work. Requirements differ by county.",
+    },
+    {
+      name: "Certified Associate in Project Management (CAPM)",
+      body: "Project Management Institute (PMI)",
+      note: "Entry-level project management credential. Requires a high school diploma or equivalent and 23 hours of project management education; no work experience needed.",
     },
     {
       name: "NYS sales tax Certificate of Authority",
@@ -151,6 +162,49 @@ export const entrepreneurshipLab: Program = {
       ],
       scenario:
         "A property manager will only hire vendors with a business name, an EIN and a certificate of insurance. Jaylen's cousin says form an LLC today; a friend says LLCs in New York cost thousands.",
+    },
+    {
+      moduleNumber: 5,
+      moduleSlug: "apps-and-technology",
+      title: "Apps and technology",
+      esTitle: "Aplicaciones y tecnología",
+      emoji: "📱",
+      description: "Buying, testing or building software, planning an app with users and an MVP, how apps are built, hiring a developer, and protecting customer data.",
+      esDescription: "Comprar, probar o crear software, planificar una aplicación con usuarios y un producto mínimo viable, cómo se construyen las aplicaciones, contratar a un desarrollador y proteger los datos de los clientes.",
+      lessons: m5,
+      level: "Beginner",
+      estimatedMinutes: 66,
+      whatYoullLearn: [
+        "Off-the-shelf, no-code or custom: which fits each need",
+        "Writing user stories and cutting to a minimum viable product",
+        "Front end, back end, database and hosting in plain words",
+        "Web apps versus app-store apps, and the store fees",
+        "Hiring a developer so you own the code and accounts",
+        "What New York's SHIELD Act expects when you store customer data",
+      ],
+      scenario:
+        "Jaylen writes quotes on paper, schedules jobs in his texts and loses track of who has paid. A friend says he needs \"Uber for cleanouts\" and offers to build it for $15,000.",
+    },
+    {
+      moduleNumber: 6,
+      moduleSlug: "project-management",
+      title: "Project management",
+      esTitle: "Gestión de proyectos",
+      emoji: "📋",
+      description: "Scope, schedule and budget, the critical path, crew and materials scheduling, change orders, punch lists and closeout.",
+      esDescription: "Alcance, cronograma y presupuesto, la ruta crítica, la programación de equipos y materiales, órdenes de cambio, listas de pendientes y cierre.",
+      lessons: m6,
+      level: "Beginner",
+      estimatedMinutes: 64,
+      whatYoullLearn: [
+        "How scope, schedule and budget pull on each other",
+        "Breaking a job into tasks and finding the critical path",
+        "Weekly crew schedules, lead times and buffer",
+        "To do, Doing, Done task boards",
+        "Change orders, end-of-day updates, punch lists and closeout",
+      ],
+      scenario:
+        "Jaylen's biggest job yet combines an estate cleanout, patching, painting and a special-order door, and the agent needs it finished before the house lists in two weeks.",
     },
   ],
 };
