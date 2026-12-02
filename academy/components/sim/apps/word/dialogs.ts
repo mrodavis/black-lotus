@@ -29,7 +29,7 @@ import {
  */
 
 /** Merge fields offered when the document has no data source yet (the names Insert Merge Field lists). */
-const MERGE_FIELDS = ["First_Name", "Last_Name", "Address", "City", "State", "ZIP", "Appointment_Date", "Appointment_Time", "Provider"];
+const MERGE_FIELDS = ["First_Name", "Last_Name", "Address", "City", "State", "ZIP", "Visit_Date", "Visit_Time", "Crew_Lead"];
 
 /** Online Pictures (Bing) results the sim offers. */
 export const ONLINE_PICTURES = ["Nurse giving a flu shot (illustration)", "Hand washing steps (icon set)", "Doctor talking with a patient (photo)", "Healthy plate (illustration)", "Calendar with reminder (icon)", "Clinic waiting room (photo)"];
@@ -400,7 +400,7 @@ export const wordDialogs: Record<string, DialogDef> = {
     width: 440,
     fields: [
       { type: "note", text: "This PC › Documents › Harborline Builders" },
-      { type: "list", key: "file", label: "File name:", options: ["Patient Reminder List.xlsx", "Provider Directory.xlsx", "Flu Clinic Signups.xlsx"], height: 110 },
+      { type: "list", key: "file", label: "File name:", options: ["Customer Reminder List.xlsx", "Crew Directory.xlsx", "Estimate Day Signups.xlsx"], height: 110 },
     ],
   },
   stylesPane: {

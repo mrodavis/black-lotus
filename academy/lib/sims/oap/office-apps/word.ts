@@ -862,11 +862,11 @@ export const wordSims: Record<string, SimDefinition[]> = {
       initial: {
         merge: {
           recipients: [
-            { First_Name: "Angela", Last_Name: "Brooks", Address: "14 Maple Court", City: "Harborline", State: "CA", ZIP: "90211", Appointment_Date: "November 2, 2026", Appointment_Time: "9:30 AM", Provider: "Dr. Ravi Patel" },
-            { First_Name: "Luis", Last_Name: "Ortega", Address: "302 Cedar Street", City: "Harborline", State: "CA", ZIP: "90210", Appointment_Date: "November 2, 2026", Appointment_Time: "11:00 AM", Provider: "Dr. Sarah Chen" },
-            { First_Name: "Mei", Last_Name: "Tanaka", Address: "57 Harbor View Road", City: "Harborline", State: "CA", ZIP: "90212", Appointment_Date: "November 3, 2026", Appointment_Time: "2:15 PM", Provider: "Dr. Femi Okafor" },
-            { First_Name: "Robert", Last_Name: "Haynes", Address: "9 Orchard Lane", City: "Harborline", State: "CA", ZIP: "90211", Appointment_Date: "November 4, 2026", Appointment_Time: "10:45 AM", Provider: "Dr. Sarah Chen" },
-            { First_Name: "Nadia", Last_Name: "Nwosu", Address: "1200 Lakeview Drive, Apt 3", City: "Harborline", State: "CA", ZIP: "90210", Appointment_Date: "November 5, 2026", Appointment_Time: "3:30 PM", Provider: "Dr. Ravi Patel" },
+            { First_Name: "Angela", Last_Name: "Brooks", Address: "14 Maple Court", City: "Harborline", State: "CA", ZIP: "90211", Visit_Date: "November 2, 2026", Visit_Time: "9:30 AM", Provider: "Dr. Ravi Patel" },
+            { First_Name: "Luis", Last_Name: "Ortega", Address: "302 Cedar Street", City: "Harborline", State: "CA", ZIP: "90210", Visit_Date: "November 2, 2026", Visit_Time: "11:00 AM", Provider: "Dr. Sarah Chen" },
+            { First_Name: "Mei", Last_Name: "Tanaka", Address: "57 Harbor View Road", City: "Harborline", State: "CA", ZIP: "90212", Visit_Date: "November 3, 2026", Visit_Time: "2:15 PM", Provider: "Dr. Femi Okafor" },
+            { First_Name: "Robert", Last_Name: "Haynes", Address: "9 Orchard Lane", City: "Harborline", State: "CA", ZIP: "90211", Visit_Date: "November 4, 2026", Visit_Time: "10:45 AM", Provider: "Dr. Sarah Chen" },
+            { First_Name: "Nadia", Last_Name: "Nwosu", Address: "1200 Lakeview Drive, Apt 3", City: "Harborline", State: "CA", ZIP: "90210", Visit_Date: "November 5, 2026", Visit_Time: "3:30 PM", Provider: "Dr. Ravi Patel" },
           ],
         },
         paragraphs: [
@@ -899,9 +899,9 @@ export const wordSims: Record<string, SimDefinition[]> = {
           steps: [{ action: { kind: "command", id: "mail.start", value: "Letters" } }],
         },
         {
-          instruction: "Use the existing list “Flu Clinic Signups.xlsx” as the recipient list.",
-          hint: "Mailings tab › Select Recipients › Use an Existing List… › Flu Clinic Signups.xlsx › Open.",
-          steps: [{ action: { kind: "dialog", id: "selectRecipients", values: { file: "Flu Clinic Signups.xlsx" } } }],
+          instruction: "Use the existing list “Estimate Day Signups.xlsx” as the recipient list.",
+          hint: "Mailings tab › Select Recipients › Use an Existing List… › Estimate Day Signups.xlsx › Open.",
+          steps: [{ action: { kind: "dialog", id: "selectRecipients", values: { file: "Estimate Day Signups.xlsx" } } }],
         },
         {
           instruction: "Replace “[First name]” in the greeting with the First_Name merge field.",
@@ -926,19 +926,19 @@ export const wordSims: Record<string, SimDefinition[]> = {
           ],
         },
         {
-          instruction: "Replace “[appointment date]” with the Appointment_Date merge field and “[appointment time]” with the Appointment_Time merge field.",
-          hint: "Click “[appointment date]”, then Mailings tab › Insert Merge Field › Appointment_Date. Then click “[appointment time]” and insert Appointment_Time.",
+          instruction: "Replace “[appointment date]” with the Visit_Date merge field and “[appointment time]” with the Visit_Time merge field.",
+          hint: "Click “[appointment date]”, then Mailings tab › Insert Merge Field › Visit_Date. Then click “[appointment time]” and insert Visit_Time.",
           anyOrder: true,
           steps: [
             {
-              action: { kind: "command", id: "mail.insertField", value: "Appointment_Date" },
+              action: { kind: "command", id: "mail.insertField", value: "Visit_Date" },
               requires: { selection: "p5.r2" },
-              selectHint: "Click “[appointment date]” before you insert the Appointment_Date field.",
+              selectHint: "Click “[appointment date]” before you insert the Visit_Date field.",
             },
             {
-              action: { kind: "command", id: "mail.insertField", value: "Appointment_Time" },
+              action: { kind: "command", id: "mail.insertField", value: "Visit_Time" },
               requires: { selection: "p5.r3" },
-              selectHint: "Click “[appointment time]” before you insert the Appointment_Time field.",
+              selectHint: "Click “[appointment time]” before you insert the Visit_Time field.",
             },
           ],
         },
@@ -1580,9 +1580,9 @@ export const wordSims: Record<string, SimDefinition[]> = {
           steps: [{ action: { kind: "command", id: "mail.start", value: "Letters" } }],
         },
         {
-          instruction: "Use the existing list “Patient Reminder List.xlsx” as the recipient list.",
-          hint: "Mailings tab › Select Recipients › Use an Existing List… › Patient Reminder List.xlsx › Open.",
-          steps: [{ action: { kind: "dialog", id: "selectRecipients", values: { file: "Patient Reminder List.xlsx" } } }],
+          instruction: "Use the existing list “Customer Reminder List.xlsx” as the recipient list.",
+          hint: "Mailings tab › Select Recipients › Use an Existing List… › Customer Reminder List.xlsx › Open.",
+          steps: [{ action: { kind: "dialog", id: "selectRecipients", values: { file: "Customer Reminder List.xlsx" } } }],
         },
         {
           instruction: "Replace “[First name]” in the greeting with the First_Name merge field.",

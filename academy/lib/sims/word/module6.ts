@@ -19,15 +19,15 @@ export const wordModule6Sims: Record<string, SimDefinition[]> = {
     {
       id: "word-m6-page-layout-1",
       app: "word",
-      title: "Set up the front desk coverage schedule",
+      title: "Set up the office phone coverage schedule",
       scenario:
-        "The November front desk coverage schedule has seven day columns that don't fit on a portrait page. One copy hangs at the front desk; another goes into a three-ring binder, where the hole punch will cut into anything printed too close to the left edge.",
-      fileName: "Front Desk Coverage - November.docx",
+        "The November office phone coverage schedule has seven day columns that don't fit on a portrait page. One copy hangs in the office; another goes into a three-ring binder, where the hole punch will cut into anything printed too close to the left edge.",
+      fileName: "Office Coverage - November.docx",
       minutes: 5,
       initial: {
         paragraphs: [
-          { id: "p1", style: "Title", text: "Front Desk Coverage, November 2026" },
-          { id: "p2", text: "Post at the front desk and file a copy in the staff binder. Swaps need the office manager's approval 48 hours ahead." },
+          { id: "p1", style: "Title", text: "Office Phone Coverage, November 2026" },
+          { id: "p2", text: "Post in the office and file a copy in the staff binder. Swaps need the office manager's approval 48 hours ahead." },
           {
             id: "tbl1",
             kind: "table",
@@ -42,7 +42,7 @@ export const wordModule6Sims: Record<string, SimDefinition[]> = {
             },
           },
           { id: "p4", style: "Heading 1", text: "Coverage Rules" },
-          { id: "p5", text: "Two people must be at the front desk from 8:00 to 10:00 AM, when most patients check in." },
+          { id: "p5", text: "Two people must answer phones from 7:30 to 9:30 AM, when most customers call to schedule." },
           { id: "p6", text: "Lunch breaks are 30 minutes and are staggered so the phones are always answered." },
           { id: "p3", italic: true, text: "Questions about coverage? Contact Tasha Morales, Office Manager, extension 201." },
         ],
@@ -69,7 +69,7 @@ export const wordModule6Sims: Record<string, SimDefinition[]> = {
           ],
         },
         {
-          instruction: "Apply Narrow margins to the front desk copy.",
+          instruction: "Apply Narrow margins to the office copy.",
           hint: "Layout tab › Page Setup group › Margins › Narrow.",
           steps: [
             {
@@ -104,30 +104,30 @@ export const wordModule6Sims: Record<string, SimDefinition[]> = {
     {
       id: "word-m6-indents-tabs-1",
       app: "word",
-      title: "Align the privacy training packet properly",
+      title: "Align the customer privacy training packet properly",
       scenario:
-        "The privacy training packet was lined up with the space bar, and every alignment collapsed when someone changed the font. Rebuild the alignment with indents and tab stops so it survives any font change.",
-      fileName: "Privacy Training Packet.docx",
+        "The customer privacy training packet was lined up with the space bar, and every alignment collapsed when someone changed the font. Rebuild the alignment with indents and tab stops so it survives any font change.",
+      fileName: "Customer Privacy Training Packet.docx",
       minutes: 6,
       initial: {
         paragraphs: [
-          { id: "p1", style: "Title", text: "Staff Training: Patient Privacy at the Front Desk" },
+          { id: "p1", style: "Title", text: "Staff Training: Protecting Customer Information" },
           { id: "p2", style: "Heading 1", text: "Introduction" },
           {
             id: "p3",
-            text: "Every member of the front desk team handles protected health information: names, birth dates, insurance numbers, and the reason for each visit. This packet explains how to protect it during check-in.",
+            text: "Every member of the office team handles private customer information: names, home addresses, alarm codes, and payment details. This packet explains how to protect it on the phone and in the office.",
           },
           { id: "p4", text: "Read each section, then complete the short quiz with your supervisor. Keep this packet at your workstation for reference." },
           { id: "p5", style: "Heading 1", text: "The Key Rule" },
-          { id: "p6", italic: true, text: "Use or share only the minimum amount of patient information needed to do the job, and never more." },
+          { id: "p6", italic: true, text: "Use or share only the minimum amount of customer information needed to do the job, and never more." },
           { id: "p7", style: "Heading 1", text: "On-Call Phone List" },
-          { id: "p8", text: "Front desk supervisor\t(718) 555-0142" },
+          { id: "p8", text: "Office manager\t(718) 555-0142" },
           { id: "p9", text: "Billing office\t(718) 555-0150" },
-          { id: "p10", text: "After-hours provider\t(718) 555-0199" },
+          { id: "p10", text: "After-hours project manager\t(718) 555-0199" },
           { id: "p11", style: "Heading 1", text: "References" },
-          { id: "p12", text: "Morales, T. (2025). Protecting patient information at check-in. Journal of Community Health Practice, 12(2), 44-51." },
-          { id: "p13", text: "Harborline Builders. (2026). Front desk privacy procedures (Rev. 3). Internal policy manual." },
-          { id: "p14", text: "National Health Education Institute. (2025). Privacy at the front desk: A practical guide for medical office staff." },
+          { id: "p12", text: "Morales, T. (2025). Protecting customer information in a small office. Harborline Training Series, 2, 4-11." },
+          { id: "p13", text: "Harborline Builders. (2026). Office privacy procedures (Rev. 3). Internal policy manual." },
+          { id: "p14", text: "Harborline Builders. (2025). New hire handbook, section 6: Customer information. Internal handbook." },
         ],
       },
       tasks: [
@@ -203,25 +203,25 @@ export const wordModule6Sims: Record<string, SimDefinition[]> = {
     {
       id: "word-m6-spacing-1",
       app: "word",
-      title: "Fix the spacing in the waiting room policy",
+      title: "Fix the spacing in the showroom policy",
       scenario:
-        "The waiting room policy was spaced out by pressing Enter twice, so there is no single setting to adjust and blank lines end up at the tops of pages. Replace the empty paragraphs with real line and paragraph spacing.",
-      fileName: "Waiting Room Policy.docx",
+        "The showroom policy was spaced out by pressing Enter twice, so there is no single setting to adjust and blank lines end up at the tops of pages. Replace the empty paragraphs with real line and paragraph spacing.",
+      fileName: "Showroom Policy.docx",
       minutes: 5,
       initial: {
         paragraphs: [
-          { id: "p1", style: "Title", text: "Waiting Room Policy" },
+          { id: "p1", style: "Title", text: "Showroom Policy" },
           { id: "p2", style: "Heading 1", text: "Check-In" },
-          { id: "p3", text: "Please check in at the front desk as soon as you arrive. If you are more than 15 minutes late, we may need to reschedule your visit." },
+          { id: "p3", text: "Please check in at the front counter as soon as you arrive. If you are more than 15 minutes late, we may need to reschedule your design meeting." },
           { id: "p4", text: "" },
-          { id: "p5", text: "Tell the front desk if your address, phone number, or insurance has changed since your last visit." },
+          { id: "p5", text: "Tell the front counter if your address, phone number, or project plans have changed since your last visit." },
           { id: "p6", text: "" },
-          { id: "p7", style: "Heading 1", text: "Waiting Room" },
+          { id: "p7", style: "Heading 1", text: "Showroom" },
           { id: "p8", text: "Please keep phone calls brief, and use headphones for videos and music." },
           { id: "p9", text: "" },
-          { id: "p10", text: "Food and drinks are not allowed in the waiting room, except water and baby bottles." },
+          { id: "p10", text: "Food and drinks are not allowed near the samples, except water and baby bottles." },
           { id: "p11", style: "Heading 1", text: "Visitors" },
-          { id: "p12", text: "Each patient may bring one adult visitor into the exam room. Children who are not patients must stay with an adult in the waiting room." },
+          { id: "p12", text: "Each customer may bring one guest into the design room. Children must stay with an adult in the showroom." },
         ],
       },
       tasks: [
@@ -260,7 +260,7 @@ export const wordModule6Sims: Record<string, SimDefinition[]> = {
           ],
         },
         {
-          instruction: "Add 12 pt of spacing before the heading “Waiting Room”.",
+          instruction: "Add 12 pt of spacing before the heading “Showroom”.",
           hint: "Click the heading. Layout tab › Paragraph group › Spacing Before › 12.",
           steps: [
             {
@@ -270,7 +270,7 @@ export const wordModule6Sims: Record<string, SimDefinition[]> = {
                 { kind: "command", id: "home.lineSpacing", value: "Add Space Before Paragraph" },
               ],
               requires: { selection: "p7" },
-              selectHint: "Click the heading “Waiting Room” first.",
+              selectHint: "Click the heading “Showroom” first.",
             },
           ],
         },
@@ -303,12 +303,12 @@ export const wordModule6Sims: Record<string, SimDefinition[]> = {
           { id: "p1", style: "Title", text: "2026 Annual Report" },
           { id: "p2", style: "Subtitle", text: "Harborline Builders · Prepared for the board of directors" },
           { id: "p3", style: "Heading 1", text: "A Year in Review" },
-          { id: "p4", text: "We cared for 6,240 patients this year, opened Saturday hours, and added a behavioral health provider. Patient satisfaction rose to 94 percent." },
+          { id: "p4", text: "We completed 248 jobs this year, opened Saturday hours, and added a second framing crew. Customer satisfaction rose to 94 percent." },
           { id: "p5", text: "" },
           { id: "p6", text: "" },
           { id: "p7", text: "" },
           { id: "p8", style: "Heading 1", text: "Monthly Revenue" },
-          { id: "p9", text: "Revenue grew in every quarter, led by preventive visits and the new Saturday clinic." },
+          { id: "p9", text: "Revenue grew in every quarter, led by basement finishing and the new Saturday estimate days." },
           { id: "p10", style: "Heading 1", text: "Budget Detail" },
           {
             id: "tbl1",
@@ -318,12 +318,12 @@ export const wordModule6Sims: Record<string, SimDefinition[]> = {
               rows: [
                 ["Category", "Q1", "Q2", "Q3", "Q4", "Total", "Budget", "Variance"],
                 ["Staff", "$412,000", "$418,500", "$421,000", "$430,200", "$1,681,700", "$1,700,000", "-$18,300"],
-                ["Supplies", "$38,900", "$41,250", "$45,700", "$47,800", "$173,650", "$165,000", "+$8,650"],
+                ["Materials", "$38,900", "$41,250", "$45,700", "$47,800", "$173,650", "$165,000", "+$8,650"],
               ],
             },
           },
           { id: "p11", style: "Heading 1", text: "Staff Recognition" },
-          { id: "p12", text: "Thank you to every member of our team. Special thanks to Grace Kim, who trained six new front desk staff this year." },
+          { id: "p12", text: "Thank you to every member of our team. Special thanks to Grace Kim, who trained six new office staff this year." },
         ],
       },
       tasks: [
@@ -404,7 +404,7 @@ export const wordModule6Sims: Record<string, SimDefinition[]> = {
       app: "word",
       title: "Lay out the newsletter reminders in columns",
       scenario:
-        "Patients say the winter newsletter feels like hard work to read. The lines run the full width of the page, so the eye keeps losing its place. Put the short community reminders into two columns and adjust them until the section reads easily.",
+        "Customers say the winter newsletter feels like hard work to read. The lines run the full width of the page, so the eye keeps losing its place. Put the short community reminders into two columns and adjust them until the section reads easily.",
       fileName: "Community Newsletter - Winter.docx",
       minutes: 5,
       initial: {
@@ -414,28 +414,28 @@ export const wordModule6Sims: Record<string, SimDefinition[]> = {
           { id: "p3", style: "Heading 1", text: "A Note from Luis Ortiz" },
           {
             id: "p4",
-            text: "Winter brings colds, flu, and busy schedules. The best thing you can do for your family this season is to get a flu shot, wash your hands often, and stay home when you are sick. Our team is here six days a week if you need us.",
+            text: "Winter brings ice, wind, and frozen pipes. The best things you can do for your home this season are to clean your gutters, check your smoke and carbon monoxide alarms, and know where your water shutoff is. Our team is here six days a week if you need us.",
           },
           { id: "p5", style: "Heading 1", text: "Community Reminders" },
-          { id: "p6", text: "Flu Shot Saturdays: walk in from 9:00 AM to 1:00 PM every Saturday in November." },
+          { id: "p6", text: "Estimate Saturdays: walk in from 9:00 AM to 1:00 PM every Saturday in November." },
           { id: "p7", text: "Parking: use the Pine Street entrance until the Harbor Street repairs are finished." },
-          { id: "p8", text: "Portal tip: request refills and see your test results any time in the patient portal." },
+          { id: "p8", text: "Portal tip: see job photos and approve change orders any time in the customer portal." },
           { id: "p9", text: "Holiday hours: we close at noon on December 24 and December 31." },
           { id: "p10", text: "New phone line: call (718) 555-0150 for billing questions." },
           { id: "p11", style: "Heading 1", text: "Recipe Corner" },
-          { id: "p12", text: "Try our dietitian's lentil soup: one cup of lentils, two carrots, an onion, a can of tomatoes, and six cups of low-sodium broth. Simmer for 40 minutes." },
+          { id: "p12", text: "Try our foreman's chili: a pound of ground beef, two cans of beans, an onion, a can of tomatoes, and a spoonful of chili powder. Simmer for 40 minutes." },
         ],
       },
       tasks: [
         {
-          instruction: "Format the five reminders, from “Flu Shot Saturdays” through “New phone line”, into two columns.",
+          instruction: "Format the five reminders, from “Estimate Saturdays” through “New phone line”, into two columns.",
           hint: "Select the five reminders (click the first, then Shift+click the last). Layout tab › Page Setup group › Columns › Two. Word adds section breaks around the selection for you.",
           steps: [
             {
               action: { kind: "command", id: "layout.columns", value: "Two" },
               alt: [{ kind: "dialog", id: "columns", values: { num: 2 } }, { kind: "dialog", id: "columns", values: { preset: "Two" } }],
               requires: { selection: REMINDERS.join(",") },
-              selectHint: "Select all five reminders first: click “Flu Shot Saturdays…”, then Shift+click “New phone line…”.",
+              selectHint: "Select all five reminders first: click “Estimate Saturdays…”, then Shift+click “New phone line…”.",
             },
           ],
         },

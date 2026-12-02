@@ -152,9 +152,9 @@ export const pptModule6Sims: Record<string, SimDefinition[]> = {
       },
       tasks: [
         {
-          instruction: "On slide 1, insert the audio file waiting-room-music.mp3 from your computer.",
-          hint: "Go to slide 1. Insert tab › Media group › Audio › Audio on My PC…, choose waiting-room-music.mp3, then click Insert.",
-          steps: [{ action: { kind: "dialog", id: "insertAudio", values: { file: "waiting-room-music.mp3" } }, requires: { slide: "s1" }, selectHint: "Go to slide 1 first." }],
+          instruction: "On slide 1, insert the audio file showroom-music.mp3 from your computer.",
+          hint: "Go to slide 1. Insert tab › Media group › Audio › Audio on My PC…, choose showroom-music.mp3, then click Insert.",
+          steps: [{ action: { kind: "dialog", id: "insertAudio", values: { file: "showroom-music.mp3" } }, requires: { slide: "s1" }, selectHint: "Go to slide 1 first." }],
         },
         {
           instruction: "Set the audio to start automatically.",

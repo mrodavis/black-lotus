@@ -790,21 +790,21 @@ function insertControl(doc: WordDoc, ui: SimUi, type: ContentControlType): Parti
 
 /** Recipient lists for Select Recipients › Use an Existing List, used when the sim document doesn't provide its own. */
 export const SAMPLE_SOURCES: Record<string, Record<string, string>[]> = {
-  "Patient Reminder List.xlsx": [
-    { First_Name: "Grace", Last_Name: "Okoye", Address: "22 Elm Street", City: "Harborline", State: "CA", ZIP: "90210", Appointment_Date: "November 9, 2026", Appointment_Time: "9:00 AM", Provider: "Dr. Sarah Chen" },
-    { First_Name: "Peter", Last_Name: "Lindqvist", Address: "8 Bayview Court", City: "Harborline", State: "CA", ZIP: "90211", Appointment_Date: "November 10, 2026", Appointment_Time: "1:30 PM", Provider: "Dr. Ravi Patel" },
-    { First_Name: "Imani", Last_Name: "Carter", Address: "415 Willow Lane", City: "Harborline", State: "CA", ZIP: "90212", Appointment_Date: "November 12, 2026", Appointment_Time: "10:15 AM", Provider: "Dr. Femi Okafor" },
-    { First_Name: "Tomas", Last_Name: "Reyes", Address: "61 Harbor View Road", City: "Harborline", State: "CA", ZIP: "90210", Appointment_Date: "November 13, 2026", Appointment_Time: "3:45 PM", Provider: "Dr. Sarah Chen" },
+  "Customer Reminder List.xlsx": [
+    { First_Name: "Grace", Last_Name: "Okoye", Address: "22 Elm Street", City: "Freeport", State: "NY", ZIP: "11520", Visit_Date: "November 9, 2026", Visit_Time: "9:00 AM", Crew_Lead: "Marcus Bell" },
+    { First_Name: "Peter", Last_Name: "Lindqvist", Address: "8 Bayview Court", City: "Merrick", State: "NY", ZIP: "11566", Visit_Date: "November 10, 2026", Visit_Time: "1:30 PM", Crew_Lead: "Andre Ruiz" },
+    { First_Name: "Imani", Last_Name: "Carter", Address: "415 Willow Lane", City: "Baldwin", State: "NY", ZIP: "11510", Visit_Date: "November 12, 2026", Visit_Time: "10:15 AM", Crew_Lead: "Luis Ortiz" },
+    { First_Name: "Tomas", Last_Name: "Reyes", Address: "61 Harbor View Road", City: "Freeport", State: "NY", ZIP: "11520", Visit_Date: "November 13, 2026", Visit_Time: "3:45 PM", Crew_Lead: "Marcus Bell" },
   ],
-  "Flu Clinic Signups.xlsx": [
-    { First_Name: "Helen", Last_Name: "Park", Address: "19 Cedar Street", City: "Harborline", State: "CA", ZIP: "90211", Appointment_Date: "November 2, 2026", Appointment_Time: "9:15 AM", Provider: "Dr. Ravi Patel" },
-    { First_Name: "Marco", Last_Name: "Silva", Address: "730 Lakeview Drive", City: "Harborline", State: "CA", ZIP: "90210", Appointment_Date: "November 2, 2026", Appointment_Time: "10:30 AM", Provider: "Dr. Sarah Chen" },
-    { First_Name: "Ruth", Last_Name: "Adeyemi", Address: "5 Orchard Lane", City: "Harborline", State: "CA", ZIP: "90212", Appointment_Date: "November 3, 2026", Appointment_Time: "2:00 PM", Provider: "Dr. Femi Okafor" },
+  "Estimate Day Signups.xlsx": [
+    { First_Name: "Helen", Last_Name: "Park", Address: "19 Cedar Street", City: "Merrick", State: "NY", ZIP: "11566", Visit_Date: "November 7, 2026", Visit_Time: "9:15 AM", Crew_Lead: "Andre Ruiz" },
+    { First_Name: "Marco", Last_Name: "Silva", Address: "730 Lakeview Drive", City: "Freeport", State: "NY", ZIP: "11520", Visit_Date: "November 7, 2026", Visit_Time: "10:30 AM", Crew_Lead: "Marcus Bell" },
+    { First_Name: "Ruth", Last_Name: "Adeyemi", Address: "5 Orchard Lane", City: "Baldwin", State: "NY", ZIP: "11510", Visit_Date: "November 7, 2026", Visit_Time: "11:00 AM", Crew_Lead: "Luis Ortiz" },
   ],
-  "Provider Directory.xlsx": [
-    { First_Name: "Sarah", Last_Name: "Chen", Title: "MD", Department: "Family Medicine", Extension: "210" },
-    { First_Name: "Ravi", Last_Name: "Patel", Title: "MD", Department: "Internal Medicine", Extension: "212" },
-    { First_Name: "Femi", Last_Name: "Okafor", Title: "DO", Department: "Family Medicine", Extension: "214" },
+  "Crew Directory.xlsx": [
+    { First_Name: "Marcus", Last_Name: "Bell", Title: "Lead Carpenter", Department: "Framing", Extension: "210" },
+    { First_Name: "Andre", Last_Name: "Ruiz", Title: "Foreman", Department: "Framing", Extension: "212" },
+    { First_Name: "Luis", Last_Name: "Ortiz", Title: "Project Manager", Department: "Basements", Extension: "214" },
   ],
 };
 
@@ -861,7 +861,7 @@ export function activeRecipients(doc: WordDoc): Record<string, string>[] {
 /** How a recipient is labeled in the Mail Merge Recipients list. */
 export function recipientLabel(r: Record<string, string>): string {
   const name = [r.Last_Name, r.First_Name].filter(Boolean).join(", ");
-  const extra = ["Provider", "Appointment_Date", "Department", "City"].filter((k) => r[k]).slice(0, 2).map((k) => r[k]);
+  const extra = ["Crew_Lead", "Visit_Date", "Department", "City"].filter((k) => r[k]).slice(0, 2).map((k) => r[k]);
   return [name || Object.values(r)[0] || "(blank)", ...extra].join(" · ");
 }
 

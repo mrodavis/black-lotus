@@ -28,11 +28,11 @@ export const wordModule8Sims: Record<string, SimDefinition[]> = {
         paragraphs: [
           { id: "p1", style: "Title", text: "Parking and Directions" },
           { id: "p2", bold: true, text: "Where to Park" },
-          { id: "p3", runs: [{ text: "Free parking is available in the lot behind the building. Enter from " }, { id: "r1", text: "Pine Steet" }, { text: ", next to the pharmacy." }] },
-          { id: "p4", text: "Accessible spaces are next to the side entrance. Ask the front desk for a parking validation if you use the garage on Harbor Street." },
-          { id: "p5", bold: true, text: "By Bus or Subway" },
-          { id: "p6", text: "The B41 bus stops at Harbor Street and Pine Street. The nearest subway station is Harbor Street on the F and G lines, a five-minute walk." },
-          { id: "p7", italic: true, text: "Questions? Call the front desk at (718) 555-0142." },
+          { id: "p3", runs: [{ text: "Free parking is available in the lot behind the building. Enter from " }, { id: "r1", text: "Pine Steet" }, { text: ", next to the hardware store." }] },
+          { id: "p4", text: "Accessible spaces are next to the side entrance. Ask at the front counter for a parking pass if you use the garage on Harbor Street." },
+          { id: "p5", bold: true, text: "By Bus or Train" },
+          { id: "p6", text: "NICE buses stop at Harbor Street and Pine Street. The Freeport station on the Long Island Rail Road is a ten-minute walk." },
+          { id: "p7", italic: true, text: "Questions? Call the office at (718) 555-0142." },
         ],
       },
       tasks: [
@@ -55,7 +55,7 @@ export const wordModule8Sims: Record<string, SimDefinition[]> = {
           ],
         },
         {
-          instruction: "Create a new blank document for the Saturday flu clinic notice.",
+          instruction: "Create a new blank document for the Saturday estimate day notice.",
           hint: "File tab › New › Blank document (or Ctrl+N).",
           steps: [
             {
@@ -68,22 +68,22 @@ export const wordModule8Sims: Record<string, SimDefinition[]> = {
           ],
         },
         {
-          instruction: "On the first line, type “Saturday Flu Clinic” and apply the Heading 1 style to it.",
+          instruction: "On the first line, type “Saturday Estimate Day” and apply the Heading 1 style to it.",
           hint: "Double-click the first line (or click it and start typing), type the text, and press Enter. Then Home tab › Styles › Heading 1.",
           steps: [
-            { action: { kind: "type", target: "p1", value: "Saturday Flu Clinic" } },
-            { action: { kind: "command", id: "home.style", value: "Heading 1" }, requires: { selection: "p1" }, selectHint: "Click the line “Saturday Flu Clinic” first." },
+            { action: { kind: "type", target: "p1", value: "Saturday Estimate Day" } },
+            { action: { kind: "command", id: "home.style", value: "Heading 1" }, requires: { selection: "p1" }, selectHint: "Click the line “Saturday Estimate Day” first." },
           ],
         },
         {
-          instruction: "On the second line, type “Walk-in flu shots every Saturday in November, 9:00 AM to 1:00 PM.”",
+          instruction: "On the second line, type “Walk-in estimates every Saturday in November, 9:00 AM to 1:00 PM.”",
           hint: "Click the second line, type the sentence, and press Enter.",
-          steps: [{ action: { kind: "type", target: "p2", value: "Walk-in flu shots every Saturday in November, 9:00 AM to 1:00 PM." } }],
+          steps: [{ action: { kind: "type", target: "p2", value: "Walk-in estimates every Saturday in November, 9:00 AM to 1:00 PM." } }],
         },
         {
-          instruction: "Save the new notice to OneDrive with the name “Saturday Flu Clinic”.",
-          hint: "File tab › Save As › OneDrive - Personal › File name: Saturday Flu Clinic › Save. (In Word for the web: File › Save As › Rename.)",
-          steps: [{ action: { kind: "dialog", id: "file.saveAs", values: { location: "OneDrive - Personal", name: "Saturday Flu Clinic" } } }],
+          instruction: "Save the new notice to OneDrive with the name “Saturday Estimate Day”.",
+          hint: "File tab › Save As › OneDrive - Personal › File name: Saturday Estimate Day › Save. (In Word for the web: File › Save As › Rename.)",
+          steps: [{ action: { kind: "dialog", id: "file.saveAs", values: { location: "OneDrive - Personal", name: "Saturday Estimate Day" } } }],
         },
       ],
     },
@@ -95,32 +95,32 @@ export const wordModule8Sims: Record<string, SimDefinition[]> = {
       app: "word",
       title: "Revise the intake form together",
       scenario:
-        "You and the nurse manager, Tasha Morales, keep emailing versions of the intake form back and forth, and nobody is sure which copy is current. Move the form to OneDrive and work in one shared file instead.",
-      fileName: "Patient Intake Form v4.docx",
+        "You and the office manager, Tasha Morales, keep emailing versions of the intake form back and forth, and nobody is sure which copy is current. Move the form to OneDrive and work in one shared file instead.",
+      fileName: "Customer Intake Form v4.docx",
       minutes: 5,
       initial: {
-        saved: { name: "Patient Intake Form v4.docx", location: "This PC" },
+        saved: { name: "Customer Intake Form v4.docx", location: "This PC" },
         paragraphs: [
-          { id: "p1", style: "Title", text: "Patient Intake Form" },
+          { id: "p1", style: "Title", text: "Customer Intake Form" },
           { id: "p2", style: "Heading 1", text: "Contact Information" },
           { id: "p3", text: "Preferred phone number: ____________   OK to leave a message?  Yes / No" },
-          { id: "p4", text: "Emergency contacts (two): ______________________   ______________________" },
-          { id: "p5", style: "Heading 1", text: "Medical History" },
+          { id: "p4", text: "Second contact (spouse, tenant, or property manager): ______________________" },
+          { id: "p5", style: "Heading 1", text: "Project Details" },
           {
             id: "p6",
-            text: "List any allergies to medications, foods, or latex: ______________________",
-            comment: { author: "Tasha Morales", text: "Can we add a checkbox for “No known allergies”? Patients leave this blank and we can't tell why." },
+            text: "List any pets, alarm codes, or areas of the home our crew should avoid: ______________________",
+            comment: { author: "Tasha Morales", text: "Can we add a checkbox for “Nothing to note”? Customers leave this blank and we can't tell why." },
           },
-          { id: "p7", text: "Have you been hospitalized in the past 12 months?  Yes / No" },
+          { id: "p7", text: "Has any work been done on this part of the house in the past 12 months?  Yes / No" },
           { id: "p8", style: "Heading 1", text: "Signature" },
-          { id: "p9", text: "Signature of patient or legal guardian: ______________________   Date: ________" },
+          { id: "p9", text: "Signature of homeowner or authorized agent: ______________________   Date: ________" },
         ],
       },
       tasks: [
         {
-          instruction: "Co-authoring needs the file in the cloud. Save the form to OneDrive with the name “Patient Intake Form”.",
-          hint: "File tab › Save As › OneDrive - Personal › File name: Patient Intake Form › Save.",
-          steps: [{ action: { kind: "dialog", id: "file.saveAs", values: { location: "OneDrive - Personal", name: "Patient Intake Form" } } }],
+          instruction: "Co-authoring needs the file in the cloud. Save the form to OneDrive with the name “Customer Intake Form”.",
+          hint: "File tab › Save As › OneDrive - Personal › File name: Customer Intake Form › Save.",
+          steps: [{ action: { kind: "dialog", id: "file.saveAs", values: { location: "OneDrive - Personal", name: "Customer Intake Form" } } }],
         },
         {
           instruction: "Turn on AutoSave so both of you always see the latest version.",
@@ -138,24 +138,24 @@ export const wordModule8Sims: Record<string, SimDefinition[]> = {
           steps: [{ action: { kind: "dialog", id: "file.share", values: { email: "kpatel@harborlinebuilders.example", permission: "Can view" } } }],
         },
         {
-          instruction: "Reply to Tasha's comment about allergies with “Good idea. I added the checkbox below the allergy line.”",
+          instruction: "Reply to Tasha's comment about the checkbox with “Good idea. I added the checkbox below the pets line.”",
           hint: "Click Tasha's comment card in the margin, type the reply in its Reply box, and press Enter.",
           steps: [
             {
-              action: { kind: "command", id: "comment.reply", value: "Good idea. I added the checkbox below the allergy line." },
+              action: { kind: "command", id: "comment.reply", value: "Good idea. I added the checkbox below the pets line." },
               requires: { selection: "p6" },
-              selectHint: "Click Tasha's comment about allergies first.",
+              selectHint: "Click Tasha's comment about the checkbox first.",
             },
           ],
         },
         {
-          instruction: "Add a comment to the hospitalization question that says “@Tasha Morales should this cover emergency room visits too?”",
-          hint: "Click the hospitalization question. Review tab › Comments group › New Comment (Ctrl+Alt+M) › type the comment › Post. Typing @ and a name notifies that person.",
+          instruction: "Add a comment to the past-work question that says “@Tasha Morales should this cover work the homeowner did too?”",
+          hint: "Click the past-work question. Review tab › Comments group › New Comment (Ctrl+Alt+M) › type the comment › Post. Typing @ and a name notifies that person.",
           steps: [
             {
-              action: { kind: "dialog", id: "newComment", values: { text: "@Tasha Morales should this cover emergency room visits too?" } },
+              action: { kind: "dialog", id: "newComment", values: { text: "@Tasha Morales should this cover work the homeowner did too?" } },
               requires: { selection: "p7" },
-              selectHint: "Click the question that begins “Have you been hospitalized” first.",
+              selectHint: "Click the question that begins “Has any work been done” first.",
             },
           ],
         },
@@ -172,25 +172,25 @@ export const wordModule8Sims: Record<string, SimDefinition[]> = {
     {
       id: "word-m8-research-1",
       app: "word",
-      title: "Cite the sources behind the blood pressure handout",
+      title: "Cite the sources behind the frozen pipes handout",
       scenario:
-        "You are finishing a patient education handout on high blood pressure at Harborline Builders. You already found and checked two sources in a web browser; now record them with Word's References tools so every claim can be traced. Source Manager also remembers sources from your earlier documents, including one that does not belong in patient material.",
-      fileName: "Understanding High Blood Pressure.docx",
+        "You are finishing a customer handout on preventing frozen pipes at Harborline Builders. You already found and checked two sources in a web browser; now record them with Word's References tools so every claim can be traced. Source Manager also remembers sources from your earlier documents, including one that does not belong in customer material.",
+      fileName: "Preventing Frozen Pipes.docx",
       minutes: 6,
       initial: ({
         flags: { citationStyle: "MLA" },
         masterSources: [
-          { type: "Journal Article", author: "Alvarez, M.", title: "Home Blood Pressure Monitoring in Adults: A Review", year: "2024", publisher: "Journal of Community Health Practice" },
-          { type: "Web site", author: "Miracle Cures Daily", title: "Cure Your Blood Pressure in 7 Days With This One Trick", year: "2019", publisher: "Miracle Cures Daily (blog)" },
+          { type: "Journal Article", author: "Alvarez, M.", title: "Freeze Damage in Residential Plumbing: A Review", year: "2024", publisher: "Journal of Residential Building Practice" },
+          { type: "Web site", author: "Miracle Fix Daily", title: "Never Insulate a Pipe Again With This One Trick", year: "2019", publisher: "Miracle Fix Daily (blog)" },
         ],
         paragraphs: [
-          { id: "p1", style: "Title", text: "Understanding High Blood Pressure" },
-          { id: "p2", runs: [{ text: "High blood pressure, also called hypertension, often has no symptoms. That is why " }, { id: "r1", text: "regular" }, { text: " checks matter." }] },
-          { id: "p3", style: "Heading 1", text: "What the Numbers Mean" },
-          { id: "p4", text: "A blood pressure reading has two numbers. The top number is the pressure when your heart beats; the bottom number is the pressure between beats." },
-          { id: "p5", runs: [{ id: "r1", text: "For most adults, a reading of 130/80 or higher is considered high blood pressure." }] },
-          { id: "p6", style: "Heading 1", text: "Checking at Home" },
-          { id: "p7", runs: [{ id: "r1", text: "Readings taken at home at the same time each day give a more reliable picture than a single office reading." }] },
+          { id: "p1", style: "Title", text: "Preventing Frozen Pipes" },
+          { id: "p2", runs: [{ text: "A frozen pipe can split and flood a room in hours, often with no warning. That is why " }, { id: "r1", text: "regular" }, { text: " checks matter." }] },
+          { id: "p3", style: "Heading 1", text: "Where Pipes Freeze" },
+          { id: "p4", text: "Water expands as it freezes. Pipes in crawl spaces, attics, garages, and outside walls freeze first because they get the least heat." },
+          { id: "p5", runs: [{ id: "r1", text: "For most homes, pipes in unheated spaces are at risk once the outdoor temperature drops to 20°F or below." }] },
+          { id: "p6", style: "Heading 1", text: "Protecting Your Pipes" },
+          { id: "p7", runs: [{ id: "r1", text: "Letting a faucet drip on very cold nights keeps water moving, which makes the pipe it feeds less likely to freeze." }] },
           { id: "p8", text: "" },
         ],
       } satisfies XDoc) as WordDoc,
@@ -201,41 +201,41 @@ export const wordModule8Sims: Record<string, SimDefinition[]> = {
           steps: [{ action: { kind: "command", id: "references.citationStyle", value: "APA" } }],
         },
         {
-          instruction: "After the sentence that begins “For most adults”, cite a new Web site source: Author “Northshore Realty Council”, Title “Know Your Blood Pressure Numbers”, Year “2025”.",
-          hint: "Click the sentence that begins “For most adults”. References tab › Insert Citation › Add New Source. Type of Source: Web site, then fill in Author, Title and Year and click OK.",
+          instruction: "After the sentence that begins “For most homes”, cite a new Web site source: Author “Northshore Home Safety Council”, Title “Winter Checklist for Homeowners”, Year “2025”.",
+          hint: "Click the sentence that begins “For most homes”. References tab › Insert Citation › Add New Source. Type of Source: Web site, then fill in Author, Title and Year and click OK.",
           steps: [
             {
               action: {
                 kind: "dialog",
                 id: "createSource",
-                values: { type: "Web site", author: "Northshore Realty Council", title: "Know Your Blood Pressure Numbers", year: "2025" },
+                values: { type: "Web site", author: "Northshore Home Safety Council", title: "Winter Checklist for Homeowners", year: "2025" },
               },
               requires: { selection: ["p5.r1", "p5"] },
-              selectHint: "Click the sentence that begins “For most adults” first, so the citation goes after it.",
+              selectHint: "Click the sentence that begins “For most homes” first, so the citation goes after it.",
             },
           ],
         },
         {
-          instruction: "Source Manager remembers sources from your earlier documents. Copy the journal article on home monitoring into this document's Current List. Leave the blog post that promises a cure in 7 days where it is.",
-          hint: "References tab › Manage Sources. In the Master List, select Alvarez, M.; Home Blood Pressure Monitoring in Adults: A Review (2024), then click Copy →.",
+          instruction: "Source Manager remembers sources from your earlier documents. Copy the journal article on freeze damage into this document's Current List. Leave the blog post that promises one trick where it is.",
+          hint: "References tab › Manage Sources. In the Master List, select Alvarez, M.; Freeze Damage in Residential Plumbing: A Review (2024), then click Copy →.",
           steps: [
             {
               action: {
                 kind: "dialog",
                 id: "manageSources",
-                values: { source: ["Alvarez, M.; Home Blood Pressure Monitoring in Adults: A Review (2024)", "Home Blood Pressure Monitoring in Adults: A Review"] },
+                values: { source: ["Alvarez, M.; Freeze Damage in Residential Plumbing: A Review (2024)", "Freeze Damage in Residential Plumbing: A Review"] },
               },
             },
           ],
         },
         {
-          instruction: "Cite the journal article after the sentence that begins “Readings taken at home”.",
-          hint: "Click the sentence that begins “Readings taken at home”. References tab › Insert Citation, then choose Alvarez, M.: Home Blood Pressure Monitoring in Adults: A Review (2024) at the top of the list.",
+          instruction: "Cite the journal article after the sentence that begins “Letting a faucet drip”.",
+          hint: "Click the sentence that begins “Letting a faucet drip”. References tab › Insert Citation, then choose Alvarez, M.: Freeze Damage in Residential Plumbing: A Review (2024) at the top of the list.",
           steps: [
             {
-              action: { kind: "command", id: "references.citeSource", value: "Home Blood Pressure Monitoring in Adults: A Review" },
+              action: { kind: "command", id: "references.citeSource", value: "Freeze Damage in Residential Plumbing: A Review" },
               requires: { selection: ["p7.r1", "p7"] },
-              selectHint: "Click the sentence that begins “Readings taken at home” first.",
+              selectHint: "Click the sentence that begins “Letting a faucet drip” first.",
             },
           ],
         },
@@ -269,20 +269,20 @@ export const wordModule8Sims: Record<string, SimDefinition[]> = {
     {
       id: "word-m8-dictation-1",
       app: "word",
-      title: "Dictate the end-of-day front desk summary",
+      title: "Dictate the end-of-day office summary",
       scenario:
-        "It is after closing and the waiting room is empty, so you can speak without anyone overhearing. Use Dictate to draft the end-of-day summary for the office manager. In this practice, type what you would say into the Dictation box; Word turns spoken punctuation into symbols, just as it does with your voice.",
-      fileName: "Front Desk Summary - Oct 20.docx",
+        "It is after closing and the office is empty, so you can speak without anyone overhearing. Use Dictate to draft the end-of-day summary for the office manager. In this practice, type what you would say into the Dictation box; Word turns spoken punctuation into symbols, just as it does with your voice.",
+      fileName: "Office Summary - Oct 20.docx",
       minutes: 5,
       initial: {
         paragraphs: [
-          { id: "p1", style: "Title", text: "Front Desk Summary" },
+          { id: "p1", style: "Title", text: "Office Summary" },
           { id: "p2", text: "Tuesday, October 20, 2026 · For Tasha Morales, Office Manager" },
           { id: "p3", style: "Heading 1", text: "Today" },
           { id: "p4", text: "" },
           { id: "p5", text: "" },
           { id: "p6", style: "Heading 1", text: "Notes" },
-          { id: "p7", runs: [{ text: "The printer in room 2 needs a new toner cartridge, and the " }, { id: "r1", text: "flew" }, { text: " shot sign-up sheet for Saturday is full." }] },
+          { id: "p7", runs: [{ text: "The office printer needs a new toner cartridge, and the " }, { id: "r1", text: "sealing" }, { text: " fan in the showroom is making a rattling noise." }] },
         ],
       },
       tasks: [
@@ -298,9 +298,9 @@ export const wordModule8Sims: Record<string, SimDefinition[]> = {
           ],
         },
         {
-          instruction: "Dictate the sentence “We checked in 42 patients today, and two walk-ins were seen.” Speak the punctuation.",
-          hint: "In the Dictation box, say (type): we checked in 42 patients today comma and two walk-ins were seen period. Then press Enter.",
-          steps: [{ action: { kind: "type", target: "p4", value: "We checked in 42 patients today, and two walk-ins were seen." } }],
+          instruction: "Dictate the sentence “We answered 42 calls today, and two walk-ins booked estimates.” Speak the punctuation.",
+          hint: "In the Dictation box, say (type): we answered 42 calls today comma and two walk-ins booked estimates period. Then press Enter.",
+          steps: [{ action: { kind: "type", target: "p4", value: "We answered 42 calls today, and two walk-ins booked estimates." } }],
         },
         {
           instruction: "In the next empty line, dictate the question “Can we order more intake forms?”",
@@ -313,9 +313,9 @@ export const wordModule8Sims: Record<string, SimDefinition[]> = {
           steps: [{ action: { kind: "command", id: "home.dictate" }, alt: [{ kind: "command", id: "pane.close" }] }],
         },
         {
-          instruction: "Dictate heard “flew” instead of “flu” in the Notes section. Correct the word by typing.",
-          hint: "Double-click “flew” to select it, type flu to replace it, and press Enter.",
-          steps: [{ action: { kind: "type", target: "p7.r1", value: "flu" } }],
+          instruction: "Dictate heard “sealing” instead of “ceiling” in the Notes section. Correct the word by typing.",
+          hint: "Double-click “sealing” to select it, type ceiling to replace it, and press Enter.",
+          steps: [{ action: { kind: "type", target: "p7.r1", value: "ceiling" } }],
         },
         {
           instruction: "A coworker will dictate the Spanish version of tomorrow's parking notice on this computer. Set the dictation language to Spanish (Mexico).",
@@ -335,24 +335,24 @@ export const wordModule8Sims: Record<string, SimDefinition[]> = {
     {
       id: "word-m8-accessibility-1",
       app: "word",
-      title: "Make the new patient handbook screen-reader ready",
+      title: "Make the customer welcome guide screen-reader ready",
       scenario:
-        "A patient with low vision asked for the new patient handbook in a form their screen reader can use. Right now it announces “image” with no description, skips a heading level, reads the hours table with no headers, and has a link called “click here”. Fix it, then prove it with the checker.",
-      fileName: "New Patient Handbook.docx",
+        "A customer with low vision asked for the welcome guide in a form their screen reader can use. Right now it announces “image” with no description, skips a heading level, reads the hours table with no headers, and has a link called “click here”. Fix it, then prove it with the checker.",
+      fileName: "Customer Welcome Guide.docx",
       minutes: 7,
       initial: {
         paragraphs: [
-          { id: "p1", style: "Title", text: "New Patient Handbook" },
+          { id: "p1", style: "Title", text: "Customer Welcome Guide" },
           { id: "p2", style: "Heading 1", text: "Welcome" },
-          { id: "p3", text: "Welcome to Harborline Builders. Check in at the front desk when you arrive; the check-in window is on your left as you enter." },
-          { id: "img1", kind: "image", object: { label: "clinic-front-desk.jpg", glyph: "🏥", wrap: "inline", width: 45 } },
+          { id: "p3", text: "Welcome to Harborline Builders. Check in at the front counter when you arrive; the sample wall is on your left as you enter." },
+          { id: "img1", kind: "image", object: { label: "office-front-counter.jpg", glyph: "🏢", wrap: "inline", width: 45 } },
           { id: "p4", style: "Heading 1", text: "When We Are Busiest" },
           {
             id: "ch1",
             kind: "chart",
             chart: {
               type: "Clustered Column",
-              title: "Appointments per Month",
+              title: "Estimate Requests per Month",
               series: [
                 { label: "Jan", value: 320 },
                 { label: "Feb", value: 345 },
@@ -384,27 +384,27 @@ export const wordModule8Sims: Record<string, SimDefinition[]> = {
       },
       tasks: [
         {
-          instruction: "Check the handbook for accessibility issues.",
+          instruction: "Check the guide for accessibility issues.",
           hint: "Review tab › Accessibility group › Check Accessibility (or File tab › Info › Check for Issues › Check Accessibility).",
           steps: [{ action: { kind: "command", id: "review.accessibility" }, alt: [{ kind: "command", id: "file.inspect", value: "Check Accessibility" }] }],
         },
         {
-          instruction: "Add the alt text “Front desk at Harborline Builders, with the check-in window on the left” to the front desk photo.",
+          instruction: "Add the alt text “Front counter at Harborline Builders, with the sample wall on the left” to the front counter photo.",
           hint: "Right-click the photo › Edit Alt Text… (or Picture Format tab › Alt Text) › type the description › OK.",
           steps: [
             {
-              action: { kind: "dialog", id: "altText", values: { text: "Front desk at Harborline Builders, with the check-in window on the left" } },
+              action: { kind: "dialog", id: "altText", values: { text: "Front counter at Harborline Builders, with the sample wall on the left" } },
               requires: { selection: "img1" },
-              selectHint: "Click the front desk photo first.",
+              selectHint: "Click the front counter photo first.",
             },
           ],
         },
         {
-          instruction: "Add alt text to the chart that states what it shows: “Column chart showing appointments rising from 320 in January to 480 in June.”",
+          instruction: "Add alt text to the chart that states what it shows: “Column chart showing estimate requests rising from 320 in January to 480 in June.”",
           hint: "Right-click the chart › Edit Alt Text… › type the description › OK.",
           steps: [
             {
-              action: { kind: "dialog", id: "altText", values: { text: "Column chart showing appointments rising from 320 in January to 480 in June." } },
+              action: { kind: "dialog", id: "altText", values: { text: "Column chart showing estimate requests rising from 320 in January to 480 in June." } },
               requires: { selection: "ch1" },
               selectHint: "Click the chart first.",
             },
@@ -451,7 +451,7 @@ export const wordModule8Sims: Record<string, SimDefinition[]> = {
           ],
         },
         {
-          instruction: "Check the handbook for accessibility issues again to confirm that none are left.",
+          instruction: "Check the guide for accessibility issues again to confirm that none are left.",
           hint: "Review tab › Accessibility group › Check Accessibility.",
           steps: [{ action: { kind: "command", id: "review.accessibility" }, alt: [{ kind: "command", id: "file.inspect", value: "Check Accessibility" }] }],
         },

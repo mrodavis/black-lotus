@@ -6,25 +6,25 @@ export const wordModule4Sims: Record<string, SimDefinition[]> = {
     {
       id: "word-m4-headers-footers-1",
       app: "word",
-      title: "Label every page of the referral packet",
+      title: "Label every page of the permit packet",
       scenario:
-        "A referral packet from Harborline Builders arrived at a specialist's office unstapled and mixed in with other practices' pages. Add a header, the date, and page numbers so a loose page always shows where it came from, and keep the cover page clean.",
-      fileName: "Referral Packet - Ramirez.docx",
+        "A permit packet from Harborline Builders arrived at the town building department unstapled and mixed in with other contractors' pages. Add a header, the date, and page numbers so a loose page always shows where it came from, and keep the cover page clean.",
+      fileName: "Permit Packet - Ramirez.docx",
       minutes: 5,
       initial: {
         paragraphs: [
-          { id: "p1", style: "Title", text: "Specialist Referral Packet" },
-          { id: "p2", style: "Subtitle", text: "Prepared for Brooklyn Heart and Vascular Center" },
-          { id: "p3", text: "Patient: Rosa Ramirez · DOB 07/22/1958 · Referring provider: Lena Ortiz, MD" },
+          { id: "p1", style: "Title", text: "Building Permit Packet" },
+          { id: "p2", style: "Subtitle", text: "Prepared for the Town of Hempstead Building Department" },
+          { id: "p3", text: "Owner: Rosa Ramirez · 77 Oak Street, Levittown · Contractor: Harborline Builders" },
           { id: "p4", kind: "pageBreak" },
-          { id: "p5", style: "Heading 1", text: "Referral Summary" },
-          { id: "p6", text: "Ms. Ramirez is referred for evaluation of shortness of breath on exertion and an irregular heart rhythm noted at her visit on October 14." },
+          { id: "p5", style: "Heading 1", text: "Scope of Work" },
+          { id: "p6", text: "Build a 12-by-16-foot pressure-treated deck off the rear kitchen door, with stairs to grade and a guardrail on all open sides." },
           { id: "p7", kind: "pageBreak" },
-          { id: "p8", style: "Heading 1", text: "Recent Lab Results" },
-          { id: "p9", text: "Complete blood count and basic metabolic panel from October 14 are attached. Thyroid function tests are pending." },
+          { id: "p8", style: "Heading 1", text: "Drawings" },
+          { id: "p9", text: "The site plan and the framing plan are attached. The survey showing the property lines is on file with the town." },
           { id: "p10", kind: "pageBreak" },
-          { id: "p11", style: "Heading 1", text: "Current Medications" },
-          { id: "p12", text: "Lisinopril 10 mg once daily; metformin 500 mg twice daily; atorvastatin 20 mg at bedtime." },
+          { id: "p11", style: "Heading 1", text: "Materials" },
+          { id: "p12", text: "Pressure-treated 2x10 joists at 16 inches on center; composite decking; galvanized joist hangers and fasteners." },
         ],
       },
       tasks: [
@@ -34,7 +34,7 @@ export const wordModule4Sims: Record<string, SimDefinition[]> = {
           steps: [{ action: { kind: "command", id: "insert.header", value: "Blank" } }],
         },
         {
-          instruction: "In the header, type “Harborline Builders - Referral Packet for Rosa Ramirez”.",
+          instruction: "In the header, type “Harborline Builders - Permit Packet for Rosa Ramirez”.",
           hint: "Click [Type here] in the header (double-click the header area if you closed it), type the text, and press Enter.",
           steps: [
             {
@@ -42,7 +42,7 @@ export const wordModule4Sims: Record<string, SimDefinition[]> = {
                 kind: "type",
                 target: "header",
                 // The hyphen in the instruction; a dash, bar, middle dot or plain spaces between the two parts are fine too.
-                value: [" - ", " – ", " — ", " | ", " · ", "  "].map((sep) => `Harborline Builders${sep}Referral Packet for Rosa Ramirez`),
+                value: [" - ", " – ", " — ", " | ", " · ", "  "].map((sep) => `Harborline Builders${sep}Permit Packet for Rosa Ramirez`),
               },
             },
           ],
@@ -87,33 +87,33 @@ export const wordModule4Sims: Record<string, SimDefinition[]> = {
     {
       id: "word-m4-track-changes-1",
       app: "word",
-      title: "Clean up the reviewed visitor policy",
+      title: "Clean up the reviewed job site visitor policy",
       scenario:
-        "The visitor policy at Harborline Builders went through three reviewers, and the insurer needs it today. Hiding the markup only hides it from you, so make your one edit with tracking on, decide each change, and make sure no revisions or comments are left in the file.",
-      fileName: "Visitor Policy - Draft 3.docx",
+        "The job site visitor policy at Harborline Builders went through three reviewers, and the insurance carrier needs it today. Hiding the markup only hides it from you, so make your one edit with tracking on, decide each change, and make sure no revisions or comments are left in the file.",
+      fileName: "Job Site Visitor Policy - Draft 3.docx",
       minutes: 6,
       initial: {
         markup: "simple",
         paragraphs: [
-          { id: "p1", style: "Title", text: "Visitor Policy" },
-          { id: "p2", style: "Subtitle", text: "Harborline Builders · Draft 3 for insurer review" },
-          { id: "p3", style: "Heading 1", text: "Visiting Hours" },
+          { id: "p1", style: "Title", text: "Job Site Visitor Policy" },
+          { id: "p2", style: "Subtitle", text: "Harborline Builders · Draft 3 for insurance carrier review" },
+          { id: "p3", style: "Heading 1", text: "Site Hours" },
           {
             id: "p4",
-            runs: [{ text: "Visitors are welcome from " }, { text: "9:00 AM", del: true }, { text: "8:00 AM", ins: true }, { text: " to 6:00 PM, Monday through Friday." }],
+            runs: [{ text: "Visitors may tour the site from " }, { text: "9:00 AM", del: true }, { text: "8:00 AM", ins: true }, { text: " to 3:00 PM, Monday through Friday." }],
           },
           { id: "p5", style: "Heading 1", text: "Who May Visit" },
-          { id: "p6", runs: [{ text: "The number of visitors allowed in the exam room with a patient is " }, { id: "r1", text: "two" }, { text: "." }] },
+          { id: "p6", runs: [{ text: "The number of visitors allowed in the work area with each escort is " }, { id: "r1", text: "two" }, { text: "." }] },
           {
             id: "p7",
-            runs: [{ text: "Children under 12 must stay with an adult at all times." }, { text: " Children may not visit during flu season.", ins: true }],
-            comment: { author: "Lena Ortiz", text: "This contradicts our family-visit policy. Please reject this insertion." },
+            runs: [{ text: "Children under 12 are not allowed inside the fence at any time." }, { text: " Children may not visit during demolition.", ins: true }],
+            comment: { author: "Luis Ortiz", text: "The first sentence already covers this. Please reject this insertion." },
           },
-          { id: "p8", style: "Heading 1", text: "Masks" },
+          { id: "p8", style: "Heading 1", text: "Hard Hats" },
           {
             id: "p9",
-            runs: [{ text: "Masks are " }, { text: "recommended", del: true }, { text: "required", ins: true }, { text: " in the waiting room when local flu levels are high." }],
-            comment: { author: "Marcus Bell", text: "“Required” matches the infection control plan. OK to accept." },
+            runs: [{ text: "Hard hats are " }, { text: "recommended", del: true }, { text: "required", ins: true }, { text: " for every visitor inside the fence." }],
+            comment: { author: "Marcus Bell", text: "“Required” matches the site safety plan. OK to accept." },
           },
           { id: "p10", style: "Heading 1", text: "Questions" },
           { id: "p11", runs: [{ text: "Questions about this policy should go to the office manager" }, { text: ", Tasha Morales", ins: true }, { text: "." }] },
@@ -136,7 +136,7 @@ export const wordModule4Sims: Record<string, SimDefinition[]> = {
           steps: [{ action: { kind: "type", target: "p6.r1", value: "one" } }],
         },
         {
-          instruction: "Reject the inserted sentence “Children may not visit during flu season.”",
+          instruction: "Reject the inserted sentence “Children may not visit during demolition.”",
           hint: "Click in the paragraph that begins “Children under 12”. Review tab › Changes group › Reject arrow › Reject Change.",
           steps: [
             {
@@ -147,13 +147,13 @@ export const wordModule4Sims: Record<string, SimDefinition[]> = {
           ],
         },
         {
-          instruction: "Accept the change from “recommended” to “required” in the Masks section.",
-          hint: "Click in the Masks paragraph. Review tab › Changes group › Accept arrow › Accept This Change.",
+          instruction: "Accept the change from “recommended” to “required” in the Hard Hats section.",
+          hint: "Click in the Hard Hats paragraph. Review tab › Changes group › Accept arrow › Accept This Change.",
           steps: [
             {
               action: { kind: "command", id: "review.accept", value: ["Accept This Change", "Accept and Move to Next"] },
               requires: { selection: "p9" },
-              selectHint: "Click in the paragraph that begins “Masks are” first.",
+              selectHint: "Click in the paragraph that begins “Hard hats are” first.",
             },
           ],
         },
@@ -182,66 +182,66 @@ export const wordModule4Sims: Record<string, SimDefinition[]> = {
       app: "word",
       title: "Review the intake form revision",
       scenario:
-        "Your colleagues left comments on version 3 of the patient intake form. Answer the open question, close out what is done, clear the comment that needs no action, and leave one specific comment of your own that the author can act on without coming to find you.",
-      fileName: "Patient Intake Form v3.docx",
+        "Your colleagues left comments on version 3 of the customer intake form. Answer the open question, close out what is done, clear the comment that needs no action, and leave one specific comment of your own that the author can act on without coming to find you.",
+      fileName: "Customer Intake Form v3.docx",
       minutes: 5,
       initial: {
         paragraphs: [
-          { id: "p1", style: "Title", text: "Patient Intake Form, Version 3" },
-          { id: "p2", style: "Subtitle", text: "Draft for review by the front desk team" },
+          { id: "p1", style: "Title", text: "Customer Intake Form, Version 3" },
+          { id: "p2", style: "Subtitle", text: "Draft for review by the office team" },
           { id: "p3", style: "Heading 1", text: "Contact Information" },
           { id: "p4", text: "Preferred phone number: ____________   OK to leave a message?  Yes / No" },
           {
             id: "p5",
-            text: "Emergency contact name and phone: ______________________",
-            comment: { author: "Tasha Morales", text: "Should we ask for a second emergency contact? Some patients list someone who works nights." },
+            text: "Second contact name and phone: ______________________",
+            comment: { author: "Tasha Morales", text: "Should we ask for a second contact? Some customers list someone who works nights." },
           },
-          { id: "p6", style: "Heading 1", text: "Medical History" },
+          { id: "p6", style: "Heading 1", text: "About the Property" },
           {
             id: "p7",
-            text: "List any allergies to medications, foods, or latex: ______________________",
-            comment: { author: "Marcus Bell", text: "Added latex at the infection control nurse's request. Done." },
+            text: "List any pets, alarm systems, or areas the crew should avoid: ______________________",
+            comment: { author: "Marcus Bell", text: "Added alarm systems at the foreman's request. Done." },
           },
           {
             id: "p8",
-            text: "Have you been hospitalized in the past 12 months?  Yes / No",
+            text: "Was the house built before 1978?  Yes / No",
             comment: { author: "Tasha Morales", text: "This line is fine as is." },
           },
           { id: "p9", style: "Heading 1", text: "Signature" },
-          { id: "p10", runs: [{ text: "Signature of " }, { id: "r1", text: "parent" }, { text: ": ______________________   Date: ________" }] },
+          { id: "p10", runs: [{ text: "Signature of " }, { id: "r1", text: "owner" }, { text: ": ______________________   Date: ________" }] },
         ],
       },
       tasks: [
         {
-          instruction: "Add a comment to the word “parent” in the signature line that says “Should this say parent or legal guardian? Patients over 18 sign for themselves.”",
-          hint: "Click the word “parent”. Review tab › Comments group › New Comment (or Ctrl+Alt+M) › type the comment › Post.",
+          instruction: "Add a comment to the word “owner” in the signature line that says “Should this say owner or authorized agent? Tenants cannot sign for the owner.”",
+          hint: "Click the word “owner”. Review tab › Comments group › New Comment (or Ctrl+Alt+M) › type the comment › Post.",
           steps: [
             {
-              action: { kind: "dialog", id: "newComment", values: { text: "Should this say parent or legal guardian? Patients over 18 sign for themselves." } },
+              action: { kind: "dialog", id: "newComment", values: { text: "Should this say owner or authorized agent? Tenants cannot sign for the owner." } },
               requires: { selection: ["p10.r1", "p10"] },
-              selectHint: "Click the word “parent” in the signature line first.",
+              selectHint: "Click the word “owner” in the signature line first.",
             },
           ],
         },
         {
-          instruction: "Reply to Tasha Morales's comment about a second emergency contact with “Yes. Added a second contact line in version 4.”",
+          instruction: "Reply to Tasha Morales's comment about a second contact with “Yes. Added a second contact line in version 4.”",
           hint: "Click Tasha Morales's comment card in the margin, type the reply in its Reply box, and press Enter.",
           steps: [
             {
               action: { kind: "command", id: "comment.reply", value: "Yes. Added a second contact line in version 4." },
               requires: { selection: "p5" },
-              selectHint: "Click the comment about a second emergency contact first.",
+              selectHint: "Click the comment about a second contact first.",
             },
           ],
         },
         {
-          instruction: "Marcus Bell's comment about latex has been taken care of. Resolve it so the thread stays on record but is marked done.",
+          instruction: "Marcus Bell's comment about alarm systems has been taken care of. Resolve it so the thread stays on record but is marked done.",
           hint: "Click Marcus Bell's comment. Review tab › Comments group › Resolve (or the comment's ⋯ menu › Resolve thread).",
           steps: [
             {
               action: { kind: "command", id: "review.resolveComment" },
               requires: { selection: "p7" },
-              selectHint: "Click Marcus Bell's comment about latex first.",
+              selectHint: "Click Marcus Bell's comment about alarm systems first.",
             },
           ],
         },

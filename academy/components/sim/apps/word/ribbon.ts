@@ -171,7 +171,7 @@ const TABLE_STYLE_COLORS: Record<string, string> = {
   "Grid Table 6 Colorful - Accent 1": "#8EAADB",
 };
 
-export const PICTURE_FILES = ["clinic-front-desk.jpg", "harborline-logo.png", "handwashing-poster.png", "team-photo.jpg", "flu-shot-clinic.jpg", "map-directions.png"];
+export const PICTURE_FILES = ["office-front-counter.jpg", "harborline-logo.png", "ladder-safety-poster.png", "team-photo.jpg", "estimate-day.jpg", "map-directions.png"];
 
 /**
  * The Ribbon for this document (no shared state between players): its custom
@@ -724,7 +724,7 @@ export const wordRibbon: RibbonTab[] = [
           { type: "button", id: "mail.highlightFields", label: "Highlight Merge Fields", icon: "highlight", size: "large" },
           { type: "button", id: "mail.addressBlock", label: "Address Block", icon: "envelope", size: "large" },
           { type: "button", id: "mail.greetingLine", label: "Greeting Line", icon: "comment", size: "large" },
-          { type: "dropdown", id: "mail.insertField", label: "Insert Merge Field", icon: "field", size: "large", options: ["First_Name", "Last_Name", "Address", "City", "State", "ZIP", "Appointment_Date", "Appointment_Time", "Provider"].map((v) => ({ value: v })) },
+          { type: "dropdown", id: "mail.insertField", label: "Insert Merge Field", icon: "field", size: "large", options: ["First_Name", "Last_Name", "Address", "City", "State", "ZIP", "Visit_Date", "Visit_Time", "Crew_Lead"].map((v) => ({ value: v })) },
         ],
       },
       {

@@ -423,7 +423,7 @@ export function splitMasterKey(key: string): [string, string, string | undefined
 }
 export const isMasterKey = (key: string) => key === "master" || key.startsWith("master.") || key.startsWith("layout:");
 export const VIDEO_FILES = ["handwashing-steps.mp4", "welcome-message.mp4", "check-in-kiosk.mp4", "flu-shot-what-to-expect.mp4"];
-export const AUDIO_FILES = ["waiting-room-music.mp3", "intro-music.mp3", "narration-slide1.m4a", "chime.wav"];
+export const AUDIO_FILES = ["showroom-music.mp3", "intro-music.mp3", "narration-slide1.m4a", "chime.wav"];
 
 /** Clip lengths in seconds, for Trim and the playback bar. */
 export const MEDIA_SECONDS: Record<string, number> = {
@@ -431,7 +431,7 @@ export const MEDIA_SECONDS: Record<string, number> = {
   "welcome-message.mp4": 75,
   "check-in-kiosk.mp4": 30,
   "flu-shot-what-to-expect.mp4": 60,
-  "waiting-room-music.mp3": 150,
+  "showroom-music.mp3": 150,
   "intro-music.mp3": 95,
   "narration-slide1.m4a": 40,
   "chime.wav": 2,

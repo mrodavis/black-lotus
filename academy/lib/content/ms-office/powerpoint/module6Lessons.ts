@@ -730,7 +730,7 @@ alt: "Final slideshow with transitions applied",
     },
     {
       name: "Sample music clip (MP3, 60 seconds)",
-      url: "/practice/powerpoint/module-6/audio/waiting-room-music.mp3",
+      url: "/practice/powerpoint/module-6/audio/showroom-music.mp3",
     },
   ],
 
