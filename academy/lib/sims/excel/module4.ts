@@ -230,10 +230,10 @@ export const excelModule4Sims: Record<string, SimDefinition[]> = {
     {
       id: "excel-m4-cell-references-2",
       app: "excel",
-      title: "Build the payer fee grid with mixed references",
+      title: "Build the job price grid with mixed references",
       scenario:
-        "The billing office wants expected payments for each visit type and payer. One formula, filled across and down, can build the whole grid if it locks the right row and column.",
-      fileName: "Payer Fee Grid.xlsx",
+        "The billing office wants the expected price for each job type and customer rate. One formula, filled across and down, can build the whole grid if it locks the right row and column.",
+      fileName: "Job Price Grid.xlsx",
       minutes: 4,
       initial: {
         active: "Fee Grid",

@@ -23,7 +23,7 @@ export const FRONTDESK = person("Harborline Front Desk", `frontdesk@${D}`);
 export const BILLING = person("Harborline Billing", `billing@${D}`);
 
 export const IMAGING = person("Riverside Electric Scheduling", "scheduling@riversideelectric.example.com");
-export const METRO = person("Metro Property Management Claims", "claims@metropm.example.com");
+export const METRO = person("Metro Property Management Payables", "payables@metropm.example.com");
 export const BRIGHT = person("BrightPath Building Supply", "orders@brightpathsupply.example.com");
 export const NEWS = person("Contractor Office Weekly", "news@contractorofficeweekly.example.com");
 export const LAB = person("Northside Inspection Services", "results@northsideinspect.example.com");
@@ -43,7 +43,7 @@ export function harborline(messages: OlMessage[], extra: Partial<OutlookDoc> = {
     manager: DENISE,
     contacts: [
       { id: "c1", name: "Riverside Electric Scheduling", email: IMAGING.email, company: "Riverside Electric", phone: "(555) 014-2200" },
-      { id: "c2", name: "Metro Property Management Claims", email: METRO.email, company: "Metro Property Management", phone: "(555) 018-7700" },
+      { id: "c2", name: "Metro Property Management Payables", email: METRO.email, company: "Metro Property Management", phone: "(555) 018-7700" },
       { id: "c3", name: "BrightPath Building Supply", email: BRIGHT.email, company: "BrightPath Building Supply", phone: "(555) 012-3344" },
     ],
     messages,

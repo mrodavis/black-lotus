@@ -26,7 +26,7 @@ export const module9Lessons: Lesson[] = [
           {
             type: "scenario",
             role: "You support staff technology at Harborline Builders.",
-            text: "A colleague asks why email arrives unencrypted by default, why phishing works so well, and why the practice needs so many security add-ons for something that 'just works.' The honest answer is historical: the network was built by a small group of researchers who trusted each other, and security was not among its original requirements.",
+            text: "A colleague asks why email arrives unencrypted by default, why phishing works so well, and why the company needs so many security add-ons for something that 'just works.' The honest answer is historical: the network was built by a small group of researchers who trusted each other, and security was not among its original requirements.",
             task: "Learn the sequence well enough to explain why today's internet behaves the way it does.",
           },
           {
@@ -129,7 +129,7 @@ export const module9Lessons: Lesson[] = [
               {
                 term: "DNS",
                 definition:
-                  "The Domain Name System, which translates a name like beocdigital.org into the numeric address computers actually use.",
+                  "The Domain Name System, which translates a name like osha.gov into the numeric address computers actually use.",
               },
               {
                 term: "The World Wide Web",
@@ -141,7 +141,7 @@ export const module9Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "The internet and the web are not the same thing, and the distinction is genuinely useful. The internet is the network — the cables, routers, and protocols. The web is one application running on it, alongside email, video calls, file transfer, and the traffic your practice's JobTrack generates. When a colleague says 'the internet is down,' the useful diagnostic question is which of those has actually stopped.",
+            text: "The internet and the web are not the same thing, and the distinction is genuinely useful. The internet is the network — the cables, routers, and protocols. The web is one application running on it, alongside email, video calls, file transfer, and the traffic the company's JobTrack generates. When a colleague says 'the internet is down,' the useful diagnostic question is which of those has actually stopped.",
           },
           {
             type: "knowledge-check",
@@ -177,7 +177,7 @@ export const module9Lessons: Lesson[] = [
         items: [
           "Build a timeline of eight events from this lesson. Start with the 'Build the timeline' game in the lesson until every event is in the right place, then write the eight events in order with one sentence each on what became possible that had not been before.",
           "Explain the difference between the internet and the web to someone non-technical, in three sentences, without using either word's definition circularly.",
-          "Identify two security problems your practice faces that trace back to the network's original assumption of trusted participants. Explain the connection.",
+          "Identify two security problems the company faces that trace back to the network's original assumption of trusted participants. Explain the connection.",
           "Research one internet technology introduced in the last five years (for example, passkeys, HTTP/3, or AI chat assistants) and write a paragraph on what problem it was created to solve.",
         ],
       },

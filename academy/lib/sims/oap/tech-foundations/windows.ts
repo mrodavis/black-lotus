@@ -1455,13 +1455,13 @@ export const windowsSims: Record<string, SimDefinition[]> = {
     },
   ],
 
-  "module-8::hipaa-data-security": [
+  "module-8::customer-data-security": [
     {
-      id: "win-tf-m8-hipaa-data-security-1",
+      id: "win-tf-m8-customer-data-security-1",
       app: "windows",
       title: "Protect confidential client records",
       scenario:
-        "Maple Street Community Center keeps confidential client intake records. The privacy habits that protect customers in a construction office under HIPAA apply here too: keep records only in the restricted folder, remove stray copies, hide previews on the lock screen, and lock the screen whenever you step away.",
+        "Maple Street Community Center keeps confidential client intake records. The privacy habits that protect customers in a construction office apply here too: keep records only in the restricted folder, remove stray copies, hide previews on the lock screen, and lock the screen whenever you step away.",
       fileName: "Windows",
       minutes: 6,
       initial: winDoc({

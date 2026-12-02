@@ -47,8 +47,8 @@ export const module3Lessons: Lesson[] = [
           {
             type: "list",
             items: [
-              "Ethernet (wired) connections are faster and more reliable than Wi-Fi — a physical cable connects your computer directly to the office network switch. Wired connections do not suffer from interference, signal degradation through walls, or competition from other wireless devices. For workstations that stay in one place — such as a front desk computer — ethernet is preferred. JobTrack system and other clinical software typically run better on wired connections.",
-              "Wi-Fi (wireless) is convenient but more variable — signal strength depends on distance from the router, physical obstacles (walls, metal furniture), and interference from other wireless devices. If your computer shows full Wi-Fi bars but internet pages load slowly, try an ethernet connection as a diagnostic test. In a multi-story medical building, a Wi-Fi extender or access point on each floor ensures consistent coverage.",
+              "Ethernet (wired) connections are faster and more reliable than Wi-Fi — a physical cable connects your computer directly to the office network switch. Wired connections do not suffer from interference, signal degradation through walls, or competition from other wireless devices. For workstations that stay in one place — such as a front desk computer — ethernet is preferred. JobTrack and other job-management software typically run better on wired connections.",
+              "Wi-Fi (wireless) is convenient but more variable — signal strength depends on distance from the router, physical obstacles (walls, metal furniture), and interference from other wireless devices. If your computer shows full Wi-Fi bars but internet pages load slowly, try an ethernet connection as a diagnostic test. In a multi-story office building, a Wi-Fi extender or access point on each floor ensures consistent coverage.",
               "Guest Wi-Fi vs. office Wi-Fi — many offices run two separate wireless networks: a private network for staff devices and office computers, and a public/guest network for the showroom. Never connect office computers containing customer data to the guest network, and never share the staff network password with customers or visitors. The two networks are intentionally isolated for security.",
             ],
           },
@@ -92,7 +92,7 @@ export const module3Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "The office internet connection is a business resource intended for work-related tasks. Using it for personal streaming, heavy downloads, or online gaming during office hours slows the connection for everyone — including field staff accessing JobTrack system and billing staff processing insurance claims. Most office networks are monitored by IT, and internet usage logs can be reviewed. Keep personal internet use to your break time and use your personal device's cellular data rather than the office Wi-Fi for personal browsing during the workday.",
+            text: "The office internet connection is a business resource intended for work-related tasks. Using it for personal streaming, heavy downloads, or online gaming during office hours slows the connection for everyone — including field staff accessing JobTrack system and billing staff sending invoices. Most office networks are monitored by IT, and internet usage logs can be reviewed. Keep personal internet use to your break time and use your personal device's cellular data rather than the office Wi-Fi for personal browsing during the workday.",
           },
         ],
       },
@@ -137,7 +137,7 @@ export const module3Lessons: Lesson[] = [
         ordered: true,
         items: [
           "Check the computer's IP address: search for cmd, open Command Prompt, type ipconfig, and press Enter. Record the IPv4 Address and note whether it starts with 192.168 (a common private, local-network address) or something else.",
-          "Test the connection in a web browser by going to three different websites, including a government health site such as cdc.gov or cms.gov. Note which ones load and which do not.",
+          "Test the connection in a web browser by going to three different websites, including a government site such as osha.gov or epa.gov. Note which ones load and which do not.",
           "In a Word document, write a 5-step Internet Connectivity Troubleshooting Checklist for Harborline Builders, one sentence per step, written clearly enough for a non-technical new hire to follow.",
           "Save the checklist as 'LMA_InternetTroubleshooting_YYYY-MM.docx' (use the current year and month) and export it as a PDF.",
         ],
@@ -164,7 +164,7 @@ export const module3Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "Your supervisor at Harborline Builders asks you to find the current coding guidelines from CMS (Centers for Medicare & Medicaid Services), bookmark the page for the whole team, open the company's insurance portal in a separate tab, and clear the browser history from last week that is slowing down the browser. All of this happens in your first 10 minutes online. Knowing your browser inside and out makes these tasks take seconds instead of minutes.",
+            text: "Your supervisor at Harborline Builders asks you to find the EPA's current lead-safe renovation rules, bookmark the page for the whole team, open the lumber supplier's ordering portal in a separate tab, and clear the browser history from last week that is slowing down the browser. All of this happens in your first 10 minutes online. Knowing your browser inside and out makes these tasks take seconds instead of minutes.",
           },
         ],
       },
@@ -178,9 +178,9 @@ export const module3Lessons: Lesson[] = [
           {
             type: "list",
             items: [
-              "The address bar (URL bar) at the top of the browser serves two purposes — type a website address (URL) to navigate directly to a specific page, or type a search query and press Enter to search with your default search engine (Bing in Microsoft Edge unless it has been changed). If you type a full website address like 'cms.gov' and press Enter, the browser goes directly to that site. If you type 'medicare coding guidelines,' the browser opens a search results page.",
-              "Tabs allow you to have multiple websites open simultaneously without opening multiple browser windows — Ctrl+T opens a new tab, Ctrl+W closes the current tab, and Ctrl+Tab cycles through open tabs. In a construction office workflow, you might have JobTrack web portal in one tab, the insurance billing site in another, a reference page in a third, and Outlook web in a fourth. Managing tabs effectively means you switch between tasks in one click rather than reopening pages constantly.",
-              "Favorites (called bookmarks in Chrome) save a page's address so you can return to it instantly — Ctrl+D saves the current page, and you choose which folder it goes in. Organize them into folders for sites you visit regularly, such as 'Insurance Portals,' 'Trade References,' and 'Government & Regulatory.' In Edge, open Favorites (Ctrl+Shift+O), select Add folder to make a folder, and use More options (…) › Export favorites to save them as a file you can share with new staff. Other browsers have a similar export option in their bookmark manager.",
+              "The address bar (URL bar) at the top of the browser serves two purposes — type a website address (URL) to navigate directly to a specific page, or type a search query and press Enter to search with your default search engine (Bing in Microsoft Edge unless it has been changed). If you type a full website address like 'osha.gov' and press Enter, the browser goes directly to that site. If you type 'osha ladder rules,' the browser opens a search results page.",
+              "Tabs allow you to have multiple websites open simultaneously without opening multiple browser windows — Ctrl+T opens a new tab, Ctrl+W closes the current tab, and Ctrl+Tab cycles through open tabs. In a construction office workflow, you might have JobTrack web portal in one tab, the supplier's ordering site in another, a reference page in a third, and Outlook web in a fourth. Managing tabs effectively means you switch between tasks in one click rather than reopening pages constantly.",
+              "Favorites (called bookmarks in Chrome) save a page's address so you can return to it instantly — Ctrl+D saves the current page, and you choose which folder it goes in. Organize them into folders for sites you visit regularly, such as 'Supplier Portals,' 'Trade References,' and 'Government & Regulatory.' In Edge, open Favorites (Ctrl+Shift+O), select Add folder to make a folder, and use More options (…) › Export favorites to save them as a file you can share with new staff. Other browsers have a similar export option in their bookmark manager.",
               "Browser history records every page you have visited — press Ctrl+H to view it. History is useful for returning to a site you forgot to save as a favorite. To clear it in Edge, go to Settings and more (…) › Settings › Privacy, search, and services › Clear browsing data › Choose what to clear, pick a time range and the data types, and select Clear now. At a shared workstation, follow your office's policy for clearing browsing data at the end of a shift.",
             ],
           },
@@ -196,10 +196,10 @@ export const module3Lessons: Lesson[] = [
           {
             type: "list",
             items: [
-              "Use specific terms, not vague questions — 'CDC flu vaccine recommendations adults' returns more precise results than 'when should I get the flu vaccine.' In professional research, include the source you want (CDC, CMS, WHO), the specific topic, and the year when recency matters.",
-              "Use quotation marks for exact phrases — searching 'HIPAA Notice of Privacy Practices' (with quotes) returns only pages containing that exact phrase, not pages that contain those words scattered separately. This is highly useful when searching for official titles of documents, regulations, or procedures.",
-              "Check recency — many search engines let you limit results by date (look for a date or time filter on the results page). Medical and regulatory information changes frequently; a page that was last updated years ago may be outdated guidance. Always check the publication or update date on any page you are citing as a reference.",
-              "Prefer official sources for medical and regulatory information — websites ending in .gov belong to U.S. government agencies (such as CDC at cdc.gov and CMS at cms.gov) and are the most authoritative sources for regulations and public health guidance. Professional associations often use .org, but anyone can register a .org or .com address, so check who runs the site before you trust it, especially for clinical guidelines, billing codes, or compliance requirements.",
+              "Use specific terms, not vague questions — 'OSHA ladder safety requirements construction' returns more precise results than 'are ladders safe.' In professional research, include the source you want (OSHA, EPA, New York State), the specific topic, and the year when recency matters.",
+              "Use quotation marks for exact phrases — searching 'Renovation, Repair and Painting Rule' (with quotes) returns only pages containing that exact phrase, not pages that contain those words scattered separately. This is highly useful when searching for official titles of documents, regulations, or procedures.",
+              "Check recency — many search engines let you limit results by date (look for a date or time filter on the results page). Safety rules and regulatory information change frequently; a page that was last updated years ago may be outdated guidance. Always check the publication or update date on any page you are citing as a reference.",
+              "Prefer official sources for safety and regulatory information. Websites ending in .gov belong to U.S. government bodies, federal, state and local (such as OSHA at osha.gov and New York State at ny.gov), and are the most authoritative sources for regulations and safety guidance. Professional associations often use .org, but anyone can register a .org or .com address, so check who runs the site before you trust it, especially for safety rules, licensing, or compliance requirements.",
             ],
           },
         ],
@@ -215,7 +215,7 @@ export const module3Lessons: Lesson[] = [
             type: "list",
             items: [
               "Keep your browser updated — browsers release frequent updates that fix security vulnerabilities. Chrome and Edge update automatically when you close and reopen the browser. If you see an 'Update available' icon in the browser toolbar, click it and update during a break.",
-              "Enable pop-up blocking — most insurance portals and JobTrack systems open new windows for certain functions, but random pop-ups from websites are almost always nuisance ads or worse. Make sure pop-up blocking is enabled (it is on by default in all major browsers) and add exceptions only for sites you trust that need pop-ups to function.",
+              "Enable pop-up blocking — many supplier portals and job-management systems open new windows for certain functions, but random pop-ups from websites are almost always nuisance ads or worse. Make sure pop-up blocking is enabled (it is on by default in all major browsers) and add exceptions only for sites you trust that need pop-ups to function.",
               "Manage browser extensions carefully — extensions are small programs that add features to your browser. Only install extensions approved by IT. Malicious browser extensions can steal login credentials, redirect your searches to phishing sites, and monitor your activity. If IT asks you to remove a specific extension, do it promptly.",
             ],
           },
@@ -227,7 +227,7 @@ export const module3Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "Never save passwords for contracting company portals, JobTrack systems, or insurance websites in your browser's built-in password manager on a shared workstation. Anyone who uses that computer after you can access saved passwords. Use a password manager approved by your IT department instead, or log in manually each time for sensitive systems. If a browser offers to save a password on a shared workstation, decline (choose Never) for any system that accesses customer data. In Edge, you can turn the prompt off: Settings and more (…) › Passwords › Settings › Offer to save passwords › Off.",
+            text: "Never save passwords for contracting company portals, JobTrack, or supplier websites in your browser's built-in password manager on a shared workstation. Anyone who uses that computer after you can access saved passwords. Use a password manager approved by your IT department instead, or log in manually each time for sensitive systems. If a browser offers to save a password on a shared workstation, decline (choose Never) for any system that accesses customer data. In Edge, you can turn the prompt off: Settings and more (…) › Passwords › Settings › Offer to save passwords › Off.",
           },
         ],
       },
@@ -245,12 +245,12 @@ export const module3Lessons: Lesson[] = [
         blocks: [
           {
             type: "knowledge-check",
-            question: "You need the current CMS payment rate for a specific procedure code. Which search approach gives you the most reliable result?",
+            question: "You need OSHA's current fall protection requirements for residential roofing. Which search approach gives you the most reliable result?",
             options: [
-              "Search 'procedure code payment' and click the first result",
-              "Search '\"CMS estimator fee schedule\" site:cms.gov' and check that the page is for the current year",
+              "Search 'roof safety' and click the first result",
+              "Search '\"fall protection\" residential construction site:osha.gov' and check the page's date",
               "Ask a colleague and rely on their memory",
-              "Search in Wikipedia for the procedure code",
+              "Look it up on Wikipedia",
             ],
             correctIndex: 1,
           },
@@ -271,9 +271,9 @@ export const module3Lessons: Lesson[] = [
         type: "list",
         ordered: true,
         items: [
-          "Create four favorites folders: Government & Regulatory, Insurance Portals, Trade References, and Practice Tools. (On your own computer you can put all four inside one folder named Harborline Builders References.)",
-          "Save authoritative websites into the folders, for example cdc.gov in Government & Regulatory and medlineplus.gov in Trade References. On your own computer, save at least two sites in each folder.",
-          "Search for 'HIPAA Privacy Rule summary site:hhs.gov', open the official HHS summary page, and save it in Government & Regulatory. Write one sentence on why this is a more reliable source than a general search result.",
+          "Create four favorites folders: Government & Regulatory, Supplier Portals, Trade References, and Office Tools. (On your own computer you can put all four inside one folder named Harborline Builders References.)",
+          "Save authoritative websites into the folders, for example osha.gov in Government & Regulatory and energy.gov in Trade References. On your own computer, save at least two sites in each folder.",
+          "Search for 'lead renovation rule site:epa.gov', open the EPA's official rules page, and save it in Government & Regulatory. Write one sentence on why this is a more reliable source than a general search result.",
           "Export your favorites to an HTML file you could share with a colleague: in Edge, Favorites › More options (…) › Export favorites. Give the file a professional name, such as LMA_Favorites.",
         ],
       },
@@ -313,7 +313,7 @@ export const module3Lessons: Lesson[] = [
           {
             type: "list",
             items: [
-              "Check the URL before entering any information — the domain name is the part just before the first single slash in the URL. 'https://cms.gov/billing-guide' has the domain 'cms.gov' — a real government site. 'https://cms-gov.billing-help.net/update' has the domain 'billing-help.net' — a completely different site with no connection to CMS. Attackers use domains that look similar to real ones: microsofft.com, cms-gov.net, paypaI.com (that is a capital 'I' not an 'l'). Always verify the exact domain before entering credentials.",
+              "Check the URL before entering any information — the domain name is the part just before the first single slash in the URL. 'https://osha.gov/ladders' has the domain 'osha.gov', a real government site. 'https://osha-gov.safety-help.net/update' has the domain 'safety-help.net', a completely different site with no connection to OSHA. Attackers use domains that look similar to real ones: microsofft.com, osha-gov.net, paypaI.com (that is a capital 'I' not an 'l'). Always verify the exact domain before entering credentials.",
               "HTTPS (the padlock icon in the address bar) means the connection is encrypted — not that the site is safe. Many phishing sites now use HTTPS to appear legitimate. A padlock means no one can intercept the data between you and the site — but it says nothing about whether the site itself is honest. Do not trust a site simply because it has a padlock.",
               "Watch for urgent or threatening language — websites that say 'Your account has been compromised! Click here immediately to restore access' or 'Your computer is infected — call this number now' are almost always scams. Legitimate services do not demand immediate action through alarming popup messages. Close such pages without clicking anything and report them to IT.",
               "Pop-up windows claiming you have a virus are always fake — no website can scan your computer for viruses through a browser. These pop-ups are designed to frighten you into calling a fake 'support' number or downloading malware disguised as security software. Close the browser tab (use Task Manager if the tab will not close) and report the site to IT.",
@@ -332,8 +332,8 @@ export const module3Lessons: Lesson[] = [
             type: "list",
             items: [
               "Never enter a password on a page you reached by clicking a link in an email — instead, open a new browser tab and type the website address directly. This ensures you are on the real site, not a fake one designed to look like it. This single habit prevents the vast majority of credential phishing attacks.",
-              "Use a unique password for every work system — if you use the same password for your JobTrack login and your email, and one of those systems is breached, attackers immediately have access to both. Many healthcare data breaches are traced to credential reuse. Use a password manager (covered in Module 8) to manage unique passwords without memorizing all of them.",
-              "Log out of sensitive systems when you finish — especially on a shared workstation. Leaving JobTrack, insurance portal, or email logged in while you go to lunch means anyone who sits at that workstation can access customer data. Most job systems have short auto-logout timers, but you should always log out manually when you leave a workstation unattended.",
+              "Use a unique password for every work system — if you use the same password for your JobTrack login and your email, and one of those systems is breached, attackers immediately have access to both. Many data breaches are traced to reused passwords. Use a password manager (covered in Module 8) to manage unique passwords without memorizing all of them.",
+              "Log out of sensitive systems when you finish — especially on a shared workstation. Leaving JobTrack, a supplier portal, or email logged in while you go to lunch means anyone who sits at that workstation can access customer data. Most job systems have short auto-logout timers, but you should always log out manually when you leave a workstation unattended.",
             ],
           },
         ],
@@ -361,7 +361,7 @@ export const module3Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "In a construction office, your online behavior affects not just your own security but the security of every customer's records in the system. A single malware infection from an unsafe download can encrypt every file on the network drive, demanding a ransom to restore access. These ransomware attacks have shut down hospitals and contracting companies for days, causing delayed care and significant financial loss. Safe browsing is not a personal preference — it is a professional obligation when you have access to protected health information.",
+            text: "In a construction office, your online behavior affects not just your own security but the security of every customer's records in the system. A single malware infection from an unsafe download can encrypt every file on the network drive, demanding a ransom to restore access. Ransomware attacks like this have shut down businesses of every size for days, stopping work and costing them heavily. Safe browsing is not a personal preference. It is a professional obligation when you have access to customers' private information.",
           },
         ],
       },
@@ -379,10 +379,10 @@ export const module3Lessons: Lesson[] = [
         blocks: [
           {
             type: "knowledge-check",
-            question: "You receive an email from 'billing@insurance-claims-cms.net' asking you to log in to update your account. The login page looks exactly like CMS's real site. What should you do?",
+            question: "You receive an email from 'alerts@epa-leadsafe-renewal.net' asking you to log in to renew the company's lead-safe certification. The login page looks exactly like the EPA's real site. What should you do?",
             options: [
-              "Log in — the page looks real and the email came from a billing address",
-              "Do not log in — open a new browser tab and navigate to cms.gov directly to check your account",
+              "Log in. The page looks real and the email mentions the company's certification",
+              "Do not log in — open a new browser tab and navigate to epa.gov directly to check",
               "Forward the email to the whole office team so they are aware",
               "Call the number provided in the email to verify it is legitimate",
             ],
@@ -394,13 +394,13 @@ export const module3Lessons: Lesson[] = [
     challenge: [
       {
         type: "paragraph",
-        text: "Practice URL analysis and build a Safe Browsing Quick Reference for your workstation. Contoso Property Group is a made-up insurer whose real website is contoso.com.",
+        text: "Practice URL analysis and build a Safe Browsing Quick Reference for your workstation. Contoso Property Group is a made-up property management company whose real website is contoso.com.",
       },
       {
         type: "list",
         ordered: true,
         items: [
-          "Analyze these five web addresses and decide which are legitimate and which are suspicious. Write one sentence explaining your reasoning for each: (1) https://www.cms.gov/ (2) https://cms-medicare-update.net/login (3) https://estimators.contoso.com/login (4) https://contoso-estimator-portal.com/update-credentials (5) https://oig.hhs.gov/. Check your answers with the sorting activity below.",
+          "Analyze these five web addresses and decide which are legitimate and which are suspicious. Write one sentence explaining your reasoning for each: (1) https://www.epa.gov/ (2) https://epa-leadsafe-renewal.net/login (3) https://vendors.contoso.com/login (4) https://contoso-vendor-portal.com/update-credentials (5) https://www.osha.gov/. Check your answers with the sorting activity below.",
           "Inspect the two suspicious links in the Challenge Lab below (on any computer, because you should never open suspicious links on a real computer to test them): view the site information, report the fake page to Microsoft, heed the Microsoft Defender SmartScreen warning, and reach the real sites by typing their addresses.",
           "In a Word document, write a 5-point Safe Browsing Checklist for Harborline Builders front desk staff. Each point should be one actionable sentence.",
           "Save the checklist as 'LMA_SafeBrowsing_YYYY-MM.docx' (use the current year and month) and export it as a PDF.",
@@ -416,13 +416,13 @@ export const module3Lessons: Lesson[] = [
           { id: "bad", label: "Suspicious look-alike" },
         ],
         items: [
-          { id: "u1", text: "https://www.cms.gov/", bucket: "ok" },
-          { id: "u2", text: "https://cms-medicare-update.net/login", bucket: "bad" },
-          { id: "u3", text: "https://estimators.contoso.com/login", bucket: "ok" },
-          { id: "u4", text: "https://contoso-estimator-portal.com/update-credentials", bucket: "bad" },
-          { id: "u5", text: "https://oig.hhs.gov/", bucket: "ok" },
+          { id: "u1", text: "https://www.epa.gov/", bucket: "ok" },
+          { id: "u2", text: "https://epa-leadsafe-renewal.net/login", bucket: "bad" },
+          { id: "u3", text: "https://vendors.contoso.com/login", bucket: "ok" },
+          { id: "u4", text: "https://contoso-vendor-portal.com/update-credentials", bucket: "bad" },
+          { id: "u5", text: "https://www.osha.gov/", bucket: "ok" },
         ],
-        explanation: "cms.gov and oig.hhs.gov are U.S. government domains, and estimators.contoso.com is a page on the insurer's own contoso.com domain. The other two only borrow familiar words: their real domains are cms-medicare-update.net and contoso-estimator-portal.com, which have nothing to do with CMS or Contoso.",
+        explanation: "epa.gov and osha.gov are U.S. government domains, and vendors.contoso.com is a page on the company's own contoso.com domain. The other two only borrow familiar words: their real domains are epa-leadsafe-renewal.net and contoso-vendor-portal.com, which have nothing to do with the EPA or Contoso.",
       },
       {
         type: "callout",

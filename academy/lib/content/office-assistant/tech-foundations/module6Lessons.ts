@@ -93,7 +93,7 @@ export const module6Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "Scanned customer documents — especially signed contracts, intake forms, and consent forms — are Protected Health Information and must be handled with HIPAA-level care from the moment they leave the scanner. Do not scan customer documents to your personal email, a personal USB drive, or an unapproved cloud storage location. Confirm before scanning that the scan destination (email address or network folder) is the correct, approved location for that document type. Once scanned, the original paper document should be handled per your office's document management policy — typically stored securely or shredded if the digital version is the official record.",
+            text: "Scanned customer documents, especially signed contracts, intake forms, and payment authorizations, hold private customer information and must be handled with care from the moment they leave the scanner. Do not scan customer documents to your personal email, a personal USB drive, or an unapproved cloud storage location. Confirm before scanning that the scan destination (email address or network folder) is the correct, approved location for that document type. Once scanned, the original paper document should be handled per your office's document management policy — typically stored securely or shredded if the digital version is the official record.",
           },
         ],
       },
@@ -457,7 +457,7 @@ export const module6Lessons: Lesson[] = [
     slug: "video-conferencing",
     title: "Video Conferencing Setup and Professional Use",
     description:
-      "Set up, test, and present yourself professionally in Microsoft Teams and Zoom meetings — the video conferencing tools now standard in every healthcare office environment.",
+      "Set up, test, and present yourself professionally in Microsoft Teams and Zoom meetings — the video conferencing tools now standard in almost every office.",
     duration: "15 min",
     videoUrl: "https://www.youtube.com/embed/u_KAbrb0aGk",
     sections: [
@@ -467,7 +467,7 @@ export const module6Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "Harborline Builders holds a weekly all-staff meeting on Microsoft Teams, a monthly billing review with the insurance liaison on Zoom, and periodic telehealth visits where the front desk coordinates the setup and showroom experience for customers. All three require you to be competent with video conferencing software — not just knowing how to join, but knowing how to present professionally, troubleshoot audio and video problems, and maintain the office's professionalism on screen.",
+            text: "Harborline Builders holds a weekly all-staff meeting on Microsoft Teams, a monthly billing review with the company's accountant on Zoom, and video walkthroughs where an estimator reviews a project with a customer and the front desk coordinates the setup. All three require you to be competent with video conferencing software — not just knowing how to join, but knowing how to present professionally, troubleshoot audio and video problems, and maintain the office's professionalism on screen.",
           },
         ],
       },
@@ -499,7 +499,7 @@ export const module6Lessons: Lesson[] = [
           {
             type: "list",
             items: [
-              "Background and setting — ensure your background is professional: a plain wall, a neutral office background, or a professional virtual background (available in Teams and Zoom). Remove visible clutter, personal items, and anything in the frame that does not belong in a professional setting. Customer intake paperwork, job files, or any PHI must never be visible in your video background.",
+              "Background and setting — ensure your background is professional: a plain wall, a neutral office background, or a professional virtual background (available in Teams and Zoom). Remove visible clutter, personal items, and anything in the frame that does not belong in a professional setting. Customer intake paperwork, job files, or any other private customer information must never be visible in your video background.",
               "Lighting — you should be facing a light source, not sitting with a window behind you (backlit backgrounds make you appear as a dark silhouette). A desk lamp positioned in front of you and slightly above eye level produces flattering, professional lighting. Ring lights provide excellent even lighting for regular video meeting participants.",
               "Mute when not speaking — background office noise (phones ringing, doors closing, customer conversations) is amplified through microphones in ways that disrupt the meeting for everyone else. When not actively speaking, keep yourself muted. In Teams, press Ctrl+Shift+M to turn your mic on or off, or turn on Settings › Privacy › Keyboard shortcut to unmute and then hold Ctrl+Spacebar to talk while you are muted.",
               "Camera position and composure — look at the camera, not at your own video on screen — eye contact in video calls is created by looking at the camera, not at the participant's face. Sit upright, not reclined. Show your face clearly — do not sit so far from the camera that participants cannot read your expression.",
@@ -519,7 +519,7 @@ export const module6Lessons: Lesson[] = [
             items: [
               "Scheduling a Teams meeting — in the new Outlook, go to Calendar, select New event, and turn on the Teams meeting toggle next to the title; in classic Outlook, create a Meeting and select Teams Meeting. You can also use New event in the Teams calendar. Add attendees, set the date and time, add an agenda, and send. Recipients receive a calendar invitation with a Join button that opens the Teams meeting at the scheduled time.",
               "Meeting controls during the call — as a host or presenter, you can: mute all participants (to stop background noise during a presentation), manage the participant list (People in Teams, Participants in Zoom), share your screen (Share › choose a window or your screen), and record the meeting (in Teams, More › Record › Confirm; in Zoom, Record), telling participants first as required by policy and law.",
-              "Screen sharing — press the Share button in Teams or Zoom to share your entire screen or a specific window. Best practice: share a specific window (not your entire screen) to avoid accidentally showing other open content. Before sharing, close any tabs or windows that should not be visible, and check that no customer records or PHI are open.",
+              "Screen sharing — press the Share button in Teams or Zoom to share your entire screen or a specific window. Best practice: share a specific window (not your entire screen) to avoid accidentally showing other open content. Before sharing, close any tabs or windows that should not be visible, and check that no customer records or other private information are open.",
             ],
           },
         ],
@@ -530,7 +530,7 @@ export const module6Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "Video calls that involve customer care discussions — such as telehealth appointments or case consultations — must meet HIPAA requirements. During the COVID-19 public health emergency, HHS temporarily allowed everyday video apps such as FaceTime for telehealth, but that flexibility ended in 2023 (with a transition period through August 9, 2023). Customer video visits now belong on a platform the practice has approved, from a vendor that signs a HIPAA business associate agreement (BAA) with the practice. Harborline Builders uses an approved telehealth platform for customer-facing video sessions. For internal staff meetings, standard Teams or Zoom is acceptable. Always confirm which platform is appropriate for the type of meeting before scheduling.",
+            text: "Video calls with customers, such as a walkthrough of a finished kitchen or a review of an estimate, belong on the platform the company has approved, and whoever runs the call should know exactly what will be on screen before sharing it. Never show one customer another customer's address, photos of their home, or payment details. For internal staff meetings, standard Teams or Zoom is acceptable. Always confirm which platform is appropriate for the type of meeting before scheduling.",
           },
         ],
       },
@@ -548,7 +548,7 @@ export const module6Lessons: Lesson[] = [
         blocks: [
           {
             type: "knowledge-check",
-            question: "During a video meeting with a referring estimator's office, your phone rings loudly in the background. What should you have done to prevent this?",
+            question: "During a video meeting with a subcontractor's office, your phone rings loudly in the background. What should you have done to prevent this?",
             options: [
               "Used a different video platform",
               "Set your phone to silent or Do Not Disturb before joining the meeting, and used a headset to prevent microphone pickup of background noise",
@@ -575,7 +575,7 @@ export const module6Lessons: Lesson[] = [
         ordered: true,
         items: [
           "In Teams, select Settings and more (…) › Settings › Devices. Choose your speaker and microphone (a headset if you have one) and select Make a test call. Note the result.",
-          "Schedule a practice meeting with only yourself (in the Teams calendar, select New event, add a title, keep Teams meeting turned on, and select Save). Open it, select Join, and on the pre-join screen check your video preview: camera at eye level, facing a light source, nothing confidential or PHI in the frame. Blur your background.",
+          "Schedule a practice meeting with only yourself (in the Teams calendar, select New event, add a title, keep Teams meeting turned on, and select Save). Open it, select Join, and on the pre-join screen check your video preview: camera at eye level, facing a light source, nothing confidential in the frame. Blur your background.",
           "Join the meeting and practice screen sharing by sharing a single Word document window, not your entire screen. Then stop sharing and leave.",
           "Write a 5-item Video Meeting Conduct Guide for Harborline Builders staff covering the five most important professional behaviors before and during video calls. Save it as 'LMA_VideoMeetingGuide_YYYY-MM.docx' (use the current year and month).",
         ],

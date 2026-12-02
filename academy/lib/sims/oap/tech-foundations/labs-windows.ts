@@ -211,7 +211,7 @@ export const labsWindowsSims: Record<string, SimDefinition[]> = {
       app: "windows",
       title: "Challenge Lab: Check the programs on a workstation",
       scenario:
-        "Your supervisor at Harborline Builders asked for a quick health check of the front desk computer. Look through the installed apps and startup apps, check Windows Update, and see how much memory Word uses. Record each finding in Program Check.txt. Do not uninstall or disable anything.",
+        "Your supervisor at Harborline Builders asked for a quick checkup of the front desk computer. Look through the installed apps and startup apps, check Windows Update, and see how much memory Word uses. Record each finding in Program Check.txt. Do not uninstall or disable anything.",
       fileName: "Windows",
       minutes: 8,
       initial: winDoc({
@@ -395,9 +395,9 @@ export const labsWindowsSims: Record<string, SimDefinition[]> = {
           steps: newFile(`${DRIVE}/Customer Files/2026/February`, "New Microsoft Word Document.docx", "Chen_David_WorkOrder_2026-02.docx"),
         },
         {
-          instruction: "In March, create a blank Word document named \"Okafor_Grace_LabResult_2026-03\".",
+          instruction: "In March, create a blank Word document named \"Okafor_Grace_Estimate_2026-03\".",
           hint: "Open March, then New › Microsoft Word Document. Type the name and press Enter.",
-          steps: newFile(`${DRIVE}/Customer Files/2026/March`, "New Microsoft Word Document.docx", "Okafor_Grace_LabResult_2026-03.docx"),
+          steps: newFile(`${DRIVE}/Customer Files/2026/March`, "New Microsoft Word Document.docx", "Okafor_Grace_Estimate_2026-03.docx"),
         },
       ],
     },
@@ -507,8 +507,8 @@ export const labsWindowsSims: Record<string, SimDefinition[]> = {
                 D("2025"),
                 D("2026", [
                   D("January", [F("rivera intake.docx", "1/14/2026 9:20 AM", "36 KB"), F("Chen_David_WorkOrder_2026-01.docx", "1/22/2026 2:05 PM", "31 KB")]),
-                  D("February", [F("scan0042.pdf", "2/9/2026 10:48 AM", "640 KB"), F("Okafor_Grace_LabResult_2026-02.pdf", "2/17/2026 1:12 PM", "212 KB")]),
-                  D("March", [F("Rivera_Ana_LabResult_2026-03.pdf", "3/18/2026 11:40 AM", "198 KB"), F("Patel_Ria_Intake_2026-03.docx", "3/24/2026 9:02 AM", "35 KB")]),
+                  D("February", [F("scan0042.pdf", "2/9/2026 10:48 AM", "640 KB"), F("Okafor_Grace_Estimate_2026-02.pdf", "2/17/2026 1:12 PM", "212 KB")]),
+                  D("March", [F("Rivera_Ana_Permit_2026-03.pdf", "3/18/2026 11:40 AM", "198 KB"), F("Patel_Ria_Intake_2026-03.docx", "3/24/2026 9:02 AM", "35 KB")]),
                 ]),
               ]),
               D("Policies"),
@@ -526,14 +526,14 @@ export const labsWindowsSims: Record<string, SimDefinition[]> = {
           steps: [ren(`${DRIVE}/Customer Files/2026/January/rivera intake.docx`, "Rivera_Ana_Intake_2026-01.docx")],
         },
         {
-          instruction: "In February, \"scan0042\" is Ana Rivera's signed contract. Rename it to \"Rivera_Ana_InsuranceCard_2026-02\".",
+          instruction: "In February, \"scan0042\" is Ana Rivera's signed contract. Rename it to \"Rivera_Ana_Contract_2026-02\".",
           hint: "Open February (navigation pane or address bar), select scan0042, press F2, type the new name and press Enter.",
-          steps: [ren(`${DRIVE}/Customer Files/2026/February/scan0042.pdf`, "Rivera_Ana_InsuranceCard_2026-02.pdf")],
+          steps: [ren(`${DRIVE}/Customer Files/2026/February/scan0042.pdf`, "Rivera_Ana_Contract_2026-02.pdf")],
         },
         {
-          instruction: "In March, create a text document named \"Rivera_Ana_VisitNotes_2026-03\".",
+          instruction: "In March, create a text document named \"Rivera_Ana_SiteNotes_2026-03\".",
           hint: "Open March, then New › Text Document (or right-click › New › Text Document). Type the name and press Enter.",
-          steps: newFile(`${DRIVE}/Customer Files/2026/March`, "New Text Document.txt", "Rivera_Ana_VisitNotes_2026-03.txt"),
+          steps: newFile(`${DRIVE}/Customer Files/2026/March`, "New Text Document.txt", "Rivera_Ana_SiteNotes_2026-03.txt"),
         },
         {
           instruction: "In Billing, create a text document named \"Rivera_Ana_PaymentPlan_2026-03\".",
@@ -572,15 +572,15 @@ export const labsWindowsSims: Record<string, SimDefinition[]> = {
       minutes: 6,
       initial: winDoc({
         user: USER,
-        net: { type: "ethernet", ip: "192.168.1.57", gateway: "192.168.1.1", dns: "192.168.1.1", hosts: { "cdc.gov": "198.246.102.39", "cms.gov": "104.103.70.65" }, nxdomain: ["billing.harborlinebuilders.example"] },
+        net: { type: "ethernet", ip: "192.168.1.57", gateway: "192.168.1.1", dns: "192.168.1.1", hosts: { "osha.gov": "152.180.12.71", "epa.gov": "134.67.21.34" }, nxdomain: ["billing.harborlinebuilders.example"] },
         web: {
-          "cdc.gov": page("Centers for Disease Control and Prevention | CDC", "CDC", "#005eaa", [
-            { t: "h1", text: "Centers for Disease Control and Prevention" },
-            { t: "p", text: "Health information and guidance from the U.S. public health agency." },
+          "osha.gov": page("Occupational Safety and Health Administration | OSHA", "OSHA", "#003e7e", [
+            { t: "h1", text: "Occupational Safety and Health Administration" },
+            { t: "p", text: "Workplace safety rules and guidance from the U.S. Department of Labor." },
           ]),
-          "cms.gov": page("Centers for Medicare & Medicaid Services | CMS", "CMS.gov", "#0b4778", [
-            { t: "h1", text: "Centers for Medicare & Medicaid Services" },
-            { t: "p", text: "Medicare, Medicaid, and the Health Insurance Marketplace information for estimators and customers." },
+          "epa.gov": page("US EPA | United States Environmental Protection Agency", "US EPA", "#0071bc", [
+            { t: "h1", text: "United States Environmental Protection Agency" },
+            { t: "p", text: "Environmental rules and guidance, including lead-safe renovation for contractors." },
           ]),
         },
         fs: pc({ documents: [F("Network Check.txt", "10/20/2026 9:10 AM", "1 KB", { text: "Network check\nIPv4 address: \nStarts with 192.168 (yes or no): \nSites that loaded: \nSite that did not load: \n" })] }),
@@ -604,14 +604,14 @@ export const labsWindowsSims: Record<string, SimDefinition[]> = {
           steps: [note("Documents/Network Check.txt", "192.168.1.57", "(yes or no): yes")],
         },
         {
-          instruction: "Open Microsoft Edge and go to \"cdc.gov\".",
-          hint: "Open Edge from the taskbar, click the address bar, type cdc.gov and press Enter.",
-          steps: [cmd("edge.nav", "cdc.gov")],
+          instruction: "Open Microsoft Edge and go to \"osha.gov\".",
+          hint: "Open Edge from the taskbar, click the address bar, type osha.gov and press Enter.",
+          steps: [cmd("edge.nav", "osha.gov")],
         },
         {
-          instruction: "Open a new tab and go to \"cms.gov\".",
-          hint: "Select + next to the tabs, type cms.gov in the address bar and press Enter.",
-          steps: [cmd("edge.newTab"), cmd("edge.nav", "cms.gov")],
+          instruction: "Open a new tab and go to \"epa.gov\".",
+          hint: "Select + next to the tabs, type epa.gov in the address bar and press Enter.",
+          steps: [cmd("edge.newTab"), cmd("edge.nav", "epa.gov")],
         },
         {
           instruction: "Open a new tab and go to the office's billing portal, \"billing.harborlinebuilders.example\".",
@@ -620,8 +620,8 @@ export const labsWindowsSims: Record<string, SimDefinition[]> = {
         },
         {
           instruction: "In Network Check.txt, list the sites that loaded after \"Sites that loaded:\" and the address that did not load after \"Site that did not load:\", then save.",
-          hint: "Switch to Notepad, type cdc.gov and cms.gov on the first line and the billing portal's address on the second, then press Ctrl+S.",
-          steps: [note("Documents/Network Check.txt", "cdc.gov", "cms.gov", "load: billing.harborline")],
+          hint: "Switch to Notepad, type osha.gov and epa.gov on the first line and the billing portal's address on the second, then press Ctrl+S.",
+          steps: [note("Documents/Network Check.txt", "osha.gov", "epa.gov", "load: billing.harborline")],
         },
       ],
     },
@@ -634,34 +634,34 @@ export const labsWindowsSims: Record<string, SimDefinition[]> = {
       app: "windows",
       title: "Challenge Lab: Build and export a favorites library",
       scenario:
-        "Your supervisor at Harborline Builders wants a shared set of trusted links for new staff. Organize favorites into folders by category, find the official HIPAA Privacy Rule summary with a site: search, and export the favorites to a file you could share with a colleague.",
+        "Your supervisor at Harborline Builders wants a shared set of trusted links for new staff. Organize favorites into folders by category, find the EPA's official lead-safe renovation rules with a site: search, and export the favorites to a file you could share with a colleague.",
       fileName: "Windows",
       minutes: 7,
       initial: winDoc({
         user: USER,
         web: {
-          "cdc.gov": page("Centers for Disease Control and Prevention | CDC", "CDC", "#005eaa", [
-            { t: "h1", text: "Centers for Disease Control and Prevention" },
-            { t: "p", text: "Health information and guidance from the U.S. public health agency." },
+          "osha.gov": page("Occupational Safety and Health Administration | OSHA", "OSHA", "#003e7e", [
+            { t: "h1", text: "Occupational Safety and Health Administration" },
+            { t: "p", text: "Workplace safety rules and guidance from the U.S. Department of Labor." },
           ]),
-          "medlineplus.gov": page("MedlinePlus - Health Information from the National Library of Medicine", "MedlinePlus", "#20558a", [
-            { t: "h1", text: "MedlinePlus" },
-            { t: "p", text: "Trusted health information for you, from the National Library of Medicine." },
+          "energy.gov": page("Department of Energy", "Energy.gov", "#0a3161", [
+            { t: "h1", text: "U.S. Department of Energy" },
+            { t: "p", text: "Guides on insulation, air sealing, heat pumps and other home energy upgrades." },
           ]),
-          "hhs.gov/hipaa/for-professionals/privacy/laws-regulations": page("Summary of the HIPAA Privacy Rule | HHS.gov", "HHS.gov", "#1f3d6b", [
-            { t: "h1", text: "Summary of the HIPAA Privacy Rule" },
-            { t: "p", text: "An overview of the standards for how covered entities may use and disclose individuals' protected health information." },
+          "epa.gov/lead/lead-renovation-repair-and-painting-program-rules": page("Lead Renovation, Repair and Painting Program Rules | US EPA", "US EPA", "#0071bc", [
+            { t: "h1", text: "Lead Renovation, Repair and Painting Program Rules" },
+            { t: "p", text: "The rules for contractors who disturb paint in homes, child care facilities and schools built before 1978." },
           ]),
-          "hipaa-quick-guide.net": page("HIPAA Rules Explained Fast", "HIPAA Quick Guide", "#7a2e8e", [{ t: "h1", text: "HIPAA in 5 minutes" }, { t: "p", text: "Sponsored content. Buy our compliance kit." }]),
+          "lead-cert-fast.net": page("Lead Rules Explained Fast", "Lead Cert Fast", "#7a2e8e", [{ t: "h1", text: "Lead-safe rules in 5 minutes" }, { t: "p", text: "Sponsored content. Buy our compliance kit." }]),
         },
         search: {
-          "hipaa privacy rule summary site:hhs.gov": [
-            { title: "Summary of the HIPAA Privacy Rule | HHS.gov", url: "hhs.gov/hipaa/for-professionals/privacy/laws-regulations", snippet: "This is a summary of key elements of the Privacy Rule including who is covered, what information is protected, and how protected health information can be used and disclosed." },
-            { title: "The HIPAA Privacy Rule | HHS.gov", url: "hhs.gov/hipaa/for-professionals/privacy", snippet: "The HIPAA Privacy Rule establishes national standards to protect individuals' job files and other individually identifiable health information." },
+          "lead renovation rule site:epa.gov": [
+            { title: "Lead Renovation, Repair and Painting Program Rules | US EPA", url: "epa.gov/lead/lead-renovation-repair-and-painting-program-rules", snippet: "The rules for renovation, repair and painting work that disturbs paint in homes and child-occupied facilities built before 1978, including firm certification and lead-safe work practices." },
+            { title: "Lead Renovation, Repair and Painting Program | US EPA", url: "epa.gov/lead/renovation-repair-and-painting-program", snippet: "Information for contractors, property managers and homeowners about lead-safe work practices." },
           ],
-          "hipaa privacy rule summary": [
-            { title: "HIPAA Rules Explained Fast - Get Compliant Today", url: "hipaa-quick-guide.net", snippet: "Skip the government website. Our 5-minute guide covers everything.", ad: true },
-            { title: "Summary of the HIPAA Privacy Rule | HHS.gov", url: "hhs.gov/hipaa/for-professionals/privacy/laws-regulations", snippet: "This is a summary of key elements of the Privacy Rule." },
+          "lead renovation rule": [
+            { title: "Lead Rules Explained Fast - Get Certified Today", url: "lead-cert-fast.net", snippet: "Skip the government website. Our 5-minute guide covers everything.", ad: true },
+            { title: "Lead Renovation, Repair and Painting Program Rules | US EPA", url: "epa.gov/lead/lead-renovation-repair-and-painting-program-rules", snippet: "The rules for renovation, repair and painting work that disturbs paint." },
           ],
         },
         fs: pc({ documents: [D("Front Desk")] }),
@@ -670,32 +670,32 @@ export const labsWindowsSims: Record<string, SimDefinition[]> = {
       }),
       tasks: [
         {
-          instruction: "Create four favorites folders: \"Government & Regulatory\", \"Insurance Portals\", \"Trade References\", and \"Practice Tools\".",
+          instruction: "Create four favorites folders: \"Government & Regulatory\", \"Supplier Portals\", \"Trade References\", and \"Office Tools\".",
           hint: "Select Favorites (the star with lines) on the toolbar › Add folder. Type the name and press Enter. Repeat for each folder.",
           anyOrder: true,
-          steps: [cmd("edge.favFolder", "Government & Regulatory"), cmd("edge.favFolder", "Insurance Portals"), cmd("edge.favFolder", "Trade References"), cmd("edge.favFolder", "Practice Tools")],
+          steps: [cmd("edge.favFolder", "Government & Regulatory"), cmd("edge.favFolder", "Supplier Portals"), cmd("edge.favFolder", "Trade References"), cmd("edge.favFolder", "Office Tools")],
         },
         {
-          instruction: "Go to \"cdc.gov\" and add it to the Government & Regulatory folder.",
-          hint: "Type cdc.gov in the address bar and press Enter. Select the star in the address bar (or Ctrl+D), choose Government & Regulatory as the folder, then Done.",
-          steps: [cmd("edge.nav", "cdc.gov"), onSel(cmd("edge.favorite", "Government & Regulatory"), "page:cdc.gov", "Add the favorite while cdc.gov is showing.")],
+          instruction: "Go to \"osha.gov\" and add it to the Government & Regulatory folder.",
+          hint: "Type osha.gov in the address bar and press Enter. Select the star in the address bar (or Ctrl+D), choose Government & Regulatory as the folder, then Done.",
+          steps: [cmd("edge.nav", "osha.gov"), onSel(cmd("edge.favorite", "Government & Regulatory"), "page:osha.gov", "Add the favorite while osha.gov is showing.")],
         },
         {
-          instruction: "Go to \"medlineplus.gov\" and add it to the Trade References folder.",
-          hint: "Type medlineplus.gov in the address bar and press Enter. Select the star (or Ctrl+D), choose Trade References, then Done.",
-          steps: [cmd("edge.nav", "medlineplus.gov"), onSel(cmd("edge.favorite", "Trade References"), "page:medlineplus.gov", "Add the favorite while medlineplus.gov is showing.")],
+          instruction: "Go to \"energy.gov\" and add it to the Trade References folder.",
+          hint: "Type energy.gov in the address bar and press Enter. Select the star (or Ctrl+D), choose Trade References, then Done.",
+          steps: [cmd("edge.nav", "energy.gov"), onSel(cmd("edge.favorite", "Trade References"), "page:energy.gov", "Add the favorite while energy.gov is showing.")],
         },
         {
-          instruction: "From the address bar, search for \"HIPAA Privacy Rule summary site:hhs.gov\".",
-          hint: "Click the address bar, type HIPAA Privacy Rule summary site:hhs.gov and press Enter. The site: operator limits the results to hhs.gov.",
-          steps: [cmd("edge.search", "HIPAA Privacy Rule summary site:hhs.gov")],
+          instruction: "From the address bar, search for \"lead renovation rule site:epa.gov\".",
+          hint: "Click the address bar, type lead renovation rule site:epa.gov and press Enter. The site: operator limits the results to epa.gov.",
+          steps: [cmd("edge.search", "lead renovation rule site:epa.gov")],
         },
         {
-          instruction: "Open the official \"Summary of the HIPAA Privacy Rule\" page and add it to Government & Regulatory.",
-          hint: "Select the Summary of the HIPAA Privacy Rule | HHS.gov result. Then select the star (or Ctrl+D), choose Government & Regulatory, then Done.",
+          instruction: "Open the official \"Lead Renovation, Repair and Painting Program Rules\" page and add it to Government & Regulatory.",
+          hint: "Select the Lead Renovation, Repair and Painting Program Rules | US EPA result. Then select the star (or Ctrl+D), choose Government & Regulatory, then Done.",
           steps: [
-            cmd("edge.nav", "hhs.gov/hipaa/for-professionals/privacy/laws-regulations"),
-            onSel(cmd("edge.favorite", "Government & Regulatory"), "page:hhs.gov/hipaa/for-professionals/privacy/laws-regulations", "Add the favorite while the HHS summary page is showing."),
+            cmd("edge.nav", "epa.gov/lead/lead-renovation-repair-and-painting-program-rules"),
+            onSel(cmd("edge.favorite", "Government & Regulatory"), "page:epa.gov/lead/lead-renovation-repair-and-painting-program-rules", "Add the favorite while the EPA rules page is showing."),
           ],
         },
         {
@@ -721,28 +721,28 @@ export const labsWindowsSims: Record<string, SimDefinition[]> = {
         user: USER,
         web: {
           "mail.harborlinebuilders.example/inbox": page("Inbox - Harborline Builders Mail", "Harborline Builders Mail", "#2b4c7e", [
-            { t: "h2", text: "Action required: revalidate your Medicare estimator enrollment" },
-            { t: "small", text: "From: CMS Estimator Services <alerts@cms-medicare-update.net>   To: Front Desk" },
-            { t: "p", text: "Your enrollment will be deactivated in 24 hours unless you sign in and confirm your details." },
-            { t: "link", text: "Revalidate your enrollment", href: "cms-medicare-update.net/login" },
+            { t: "h2", text: "Action required: your lead-safe firm certification expires today" },
+            { t: "small", text: "From: EPA Certification Services <alerts@epa-leadsafe-renewal.net>   To: Front Desk" },
+            { t: "p", text: "Your firm certification will be cancelled in 24 hours unless you sign in and confirm your details." },
+            { t: "link", text: "Renew your certification", href: "epa-leadsafe-renewal.net/login" },
             { t: "hr" },
-            { t: "h2", text: "Contoso Property Group: update your estimator portal password" },
-            { t: "small", text: "From: Contoso Property Group <no-reply@contoso-estimator-portal.com>   To: Front Desk" },
-            { t: "p", text: "We upgraded our security. Update your credentials to keep submitting claims." },
-            { t: "link", text: "Update credentials", href: "contoso-estimator-portal.com/update-credentials" },
+            { t: "h2", text: "Contoso Property Group: update your vendor portal password" },
+            { t: "small", text: "From: Contoso Property Group <no-reply@contoso-vendor-portal.com>   To: Front Desk" },
+            { t: "p", text: "We upgraded our security. Update your credentials to keep submitting invoices." },
+            { t: "link", text: "Update credentials", href: "contoso-vendor-portal.com/update-credentials" },
           ]),
-          "cms-medicare-update.net/login": page("CMS | Estimator Sign In", "CMS Estimator Services", "#0b4778", [
-            { t: "alert", tone: "warn", text: "Your enrollment will be deactivated in 24 hours. Sign in to keep billing privileges." },
-            { t: "form", id: "fake-cms", title: "Sign in", fields: [{ name: "npi", label: "NPI" }, { name: "pw", label: "Password", type: "password" }], submit: "Sign in", toast: "Signed in." },
+          "epa-leadsafe-renewal.net/login": page("EPA | Certification Sign In", "EPA Certification Services", "#0071bc", [
+            { t: "alert", tone: "warn", text: "Your firm certification will be cancelled in 24 hours. Sign in to keep working on pre-1978 homes." },
+            { t: "form", id: "fake-epa", title: "Sign in", fields: [{ name: "cert", label: "Firm certification number" }, { name: "pw", label: "Password", type: "password" }], submit: "Sign in", toast: "Signed in." },
           ], { secure: false }),
-          "cms.gov": page("Centers for Medicare & Medicaid Services | CMS", "CMS.gov", "#0b4778", [
-            { t: "h1", text: "Centers for Medicare & Medicaid Services" },
-            { t: "p", text: "Official information for estimators and customers. CMS does not ask you to sign in through a link in an email." },
+          "epa.gov": page("US EPA | United States Environmental Protection Agency", "US EPA", "#0071bc", [
+            { t: "h1", text: "United States Environmental Protection Agency" },
+            { t: "p", text: "The official EPA website. To check on a certification, start here by typing epa.gov yourself, never from a link in an email." },
           ]),
-          "contoso-estimator-portal.com/update-credentials": page("Contoso Property Group | Update credentials", "Contoso Property Group", "#0b6a5a", [{ t: "h1", text: "Update your credentials" }], { unsafe: true }),
-          "estimators.contoso.com": page("Contoso Property Group | Estimator portal", "Contoso Property Group", "#0b6a5a", [
-            { t: "h1", text: "Estimator portal" },
-            { t: "p", text: "Sign in with your estimator account. Contoso Property Group never emails you a link to change your password." },
+          "contoso-vendor-portal.com/update-credentials": page("Contoso Property Group | Update credentials", "Contoso Property Group", "#0b6a5a", [{ t: "h1", text: "Update your credentials" }], { unsafe: true }),
+          "vendors.contoso.com": page("Contoso Property Group | Vendor portal", "Contoso Property Group", "#0b6a5a", [
+            { t: "h1", text: "Vendor portal" },
+            { t: "p", text: "Sign in with your vendor account. Contoso Property Group never emails you a link to change your password." },
           ]),
         },
         fs: pc({ documents: [D("Front Desk")] }),
@@ -751,29 +751,29 @@ export const labsWindowsSims: Record<string, SimDefinition[]> = {
       }),
       tasks: [
         {
-          instruction: "Open the \"Revalidate your enrollment\" link and view the site information for the page that opens.",
+          instruction: "Open the \"Renew your certification\" link and view the site information for the page that opens.",
           hint: "Hover over the link first to see the real address at the bottom left. Select the link, then select Not secure at the left of the address bar.",
-          steps: [cmd("edge.nav", "cms-medicare-update.net/login"), cmd("edge.siteInfo")],
+          steps: [cmd("edge.nav", "epa-leadsafe-renewal.net/login"), cmd("edge.siteInfo")],
         },
         {
           instruction: "Report this page to Microsoft as an unsafe site. Do not sign in.",
           hint: "Settings and more (…) › Help and feedback › Report unsafe site.",
-          steps: [onSel(cmd("edge.reportUnsafe"), "page:cms-medicare-update.net/login", "Report it while the fake sign-in page is showing.")],
+          steps: [onSel(cmd("edge.reportUnsafe"), "page:epa-leadsafe-renewal.net/login", "Report it while the fake sign-in page is showing.")],
         },
         {
-          instruction: "Reach the real CMS website by typing \"cms.gov\" in the address bar.",
-          hint: "Click the address bar, type cms.gov and press Enter.",
-          steps: [cmd("edge.nav", "cms.gov")],
+          instruction: "Reach the real EPA website by typing \"epa.gov\" in the address bar.",
+          hint: "Click the address bar, type epa.gov and press Enter.",
+          steps: [cmd("edge.nav", "epa.gov")],
         },
         {
           instruction: "Go back to the inbox, open the \"Update credentials\" link, and leave the site when Microsoft Defender SmartScreen warns you.",
           hint: "Select Back until the inbox shows (or type mail.harborlinebuilders.example/inbox). Select Update credentials, then select Go back on the red warning page.",
-          steps: [cmd("edge.nav", "contoso-estimator-portal.com/update-credentials"), cmd("edge.smartBack")],
+          steps: [cmd("edge.nav", "contoso-vendor-portal.com/update-credentials"), cmd("edge.smartBack")],
         },
         {
-          instruction: "Reach the real Contoso Property Group portal by typing \"estimators.contoso.com\".",
-          hint: "Click the address bar, type estimators.contoso.com and press Enter.",
-          steps: [cmd("edge.nav", "estimators.contoso.com")],
+          instruction: "Reach the real Contoso Property Group portal by typing \"vendors.contoso.com\".",
+          hint: "Click the address bar, type vendors.contoso.com and press Enter.",
+          steps: [cmd("edge.nav", "vendors.contoso.com")],
         },
       ],
     },

@@ -10,7 +10,7 @@ import { ACCEPT, OPEN, autoRepliesStep, mentions, msg, person, recipients, signa
 
 const ME = person("Casey Jordan", "casey.jordan@harborline.example.com");
 const KIM = person("Rachel Kim", "rachel.kim@harborline.example.com");
-const PATEL = person("Anil Patel", "anil.patel@harborline.example.com");
+const PATEL = person("Raj Patel", "raj.patel@harborline.example.com");
 const CHEN = person("Lisa Chen", "lisa.chen@harborline.example.com");
 const OKAFOR = person("Emeka Okafor", "emeka.okafor@harborline.example.com");
 const MONICA = person("Monica Reyes", "monica.reyes@harborline.example.com");

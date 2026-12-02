@@ -64,7 +64,7 @@ export const module2Lessons: Lesson[] = [
           {
             type: "list",
             items: [
-              "Local drives (C: drive) store files on your own computer — files saved here are only accessible from your workstation. This is appropriate for personal notes, draft documents you have not finished, or temporary files. It is NOT appropriate for customer records, billing files, or any file that needs to be accessed by a colleague or survive if your computer fails. At Harborline Builders, saving customer records locally is also a potential HIPAA violation.",
+              "Local drives (C: drive) store files on your own computer — files saved here are only accessible from your workstation. This is appropriate for personal notes, draft documents you have not finished, or temporary files. It is NOT appropriate for customer records, billing files, or any file that needs to be accessed by a colleague or survive if your computer fails. At Harborline Builders, saving customer records locally also breaks the company's data security policy.",
               "Network drives (mapped drives like Z: or P:) store files on a central server — any authorized staff member can access them from their own workstation. Files here are typically backed up automatically by IT. This is the correct location for all practice-related documents: customer files, billing records, staff communications, and templates. Always confirm with your supervisor which network drive is the correct location for a new type of file.",
               "Cloud storage (OneDrive, SharePoint) works like a network drive but is accessible from anywhere with an internet connection — it is increasingly common in construction offices that use Microsoft 365. OneDrive files sync automatically between your computer and the cloud, so you can work on a document from home or on a different workstation if needed. In an office with proper IT setup, the network drive and OneDrive may be the same location — SharePoint drives can be mapped like network drives.",
             ],
@@ -86,7 +86,7 @@ export const module2Lessons: Lesson[] = [
               { id: "pcloud", text: "Your personal Google Drive, Dropbox, or iCloud", bucket: "no" },
               { id: "pmail", text: "Your personal email account", bucket: "no" },
             ],
-            explanation: "Customer records belong only in locations the practice controls, backs up, and protects. Local drives, personal devices, and personal accounts are not covered by the company's safeguards.",
+            explanation: "Customer records belong only in locations the company controls, backs up, and protects. Local drives, personal devices, and personal accounts are not covered by the company's safeguards.",
           },
         ],
       },
@@ -96,7 +96,7 @@ export const module2Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "Never save customer records, insurance information, or any Protected Health Information to your local C: drive, personal USB drive, personal cloud account (personal Google Drive, Dropbox, iCloud), or personal email. These locations are not backed up by IT, not monitored for security, and not covered by the office's HIPAA safeguards. If the practice is ever audited for a HIPAA breach, files in unauthorized locations are a serious compliance violation. When in doubt about where to save a file, ask your supervisor before saving — not after.",
+            text: "Never save customer records, payment details, or any other private customer information to your local C: drive, personal USB drive, personal cloud account (personal Google Drive, Dropbox, iCloud), or personal email. These locations are not backed up by IT, not monitored for security, and not covered by the office's security safeguards. If customer information ever leaks, files found in unauthorized locations make the problem far worse for the company and for the customers involved. When in doubt about where to save a file, ask your supervisor before saving, not after.",
           },
         ],
       },
@@ -350,7 +350,7 @@ export const module2Lessons: Lesson[] = [
             items: [
               "Include identifying information first — the most important identifiers should appear at the start of the file name so they are visible even when file names are truncated. For customer documents, last name first: 'Rodriguez_Maria_' makes all documents for this customer sort together alphabetically and appear in the name when the full name is cut off in a column view.",
               "Include a date in YYYY-MM-DD or YYYY-MM format at the end — dates in this format sort chronologically when files are sorted alphabetically, because year comes before month and month before day. A file named 'Rodriguez_Maria_Intake_2025-05' will automatically appear above 'Rodriguez_Maria_Intake_2025-06' in alphabetical sort, giving you natural chronological order without extra effort.",
-              "Include the document type — what kind of document is it? Intake, ConsultNotes, LabResult, Invoice, Contract, Policy. Adding the document type in the middle of the name makes file lists scannable at a glance. 'Smith_James_LabResult_2025-03' is immediately recognizable without opening it.",
+              "Include the document type — what kind of document is it? Intake, Estimate, Permit, Invoice, Contract, Policy. Adding the document type in the middle of the name makes file lists scannable at a glance. 'Smith_James_Permit_2025-03' is immediately recognizable without opening it.",
               "Avoid vague names — 'Final,' 'Updated,' 'New,' 'Revised,' and 'v2' are temporary labels that become meaningless over time. If a document goes through multiple revisions, use dates to distinguish versions: 'PolicyHandbook_2025-01' is clearer than 'PolicyHandbook_Final_v2.' When a final approved version replaces a draft, delete or archive the draft rather than keeping both with confusing names.",
               "Keep names reasonable in length — file names longer than 60 characters become difficult to read in file lists. Abbreviate when necessary (e.g., LMA for Harborline Builders) as long as the abbreviation is documented and consistently used by all staff.",
             ],
@@ -376,7 +376,7 @@ export const module2Lessons: Lesson[] = [
             type: "drag-drop",
             mode: "sort",
             title: "Follows the convention or not?",
-            prompt: "The office convention is LastName_FirstName_DocumentType_YYYY-MM with no clinical details in the name. Sort each file name.",
+            prompt: "The office convention is LastName_FirstName_DocumentType_YYYY-MM with no private details in the name. Sort each file name.",
             buckets: [
               { id: "good", label: "Follows the convention" },
               { id: "bad", label: "Needs to be renamed" },
@@ -384,13 +384,13 @@ export const module2Lessons: Lesson[] = [
             items: [
               { id: "g1", text: "Rivera_Ana_Intake_2026-01.pdf", bucket: "good" },
               { id: "g2", text: "Chen_David_WorkOrder_2026-02.docx", bucket: "good" },
-              { id: "g3", text: "Okafor_Grace_LabResult_2026-03.pdf", bucket: "good" },
+              { id: "g3", text: "Okafor_Grace_Invoice_2026-03.pdf", bucket: "good" },
               { id: "b1", text: "scan0042.pdf", bucket: "bad" },
               { id: "b2", text: "intake final v2.docx", bucket: "bad" },
-              { id: "b3", text: "Ana Rivera diabetes followup.docx", bucket: "bad" },
+              { id: "b3", text: "Ana Rivera alarm code 4417.docx", bucket: "bad" },
               { id: "b4", text: "Rivera_Ana_Intake_Jan.pdf", bucket: "bad" },
             ],
-            explanation: "Good names start with the customer's last and first name, say what the document is, and end with a sortable YYYY-MM date. A diagnosis in a file name exposes clinical information to anyone who can see the folder, and words like Jan or final do not sort or age well.",
+            explanation: "Good names start with the customer's last and first name, say what the document is, and end with a sortable YYYY-MM date. An alarm code in a file name exposes private information to anyone who can see the folder, and words like Jan or final do not sort or age well.",
           },
         ],
       },
@@ -400,7 +400,7 @@ export const module2Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "File names on a shared network drive are visible to all staff with access to that folder. Never include sensitive clinical details in a file name — for example, 'Rodriguez_Maria_HIVPositive_2025.docx' is a HIPAA violation in the file name alone. File names should identify the document (customer, date, type) without revealing clinical content. Keep clinical details inside the document, where access is controlled, not in the file name where it is visible to anyone who can see the folder listing.",
+            text: "File names on a shared network drive are visible to all staff with access to that folder. Never include private details in a file name. For example, 'Rodriguez_Maria_GateCode2291_2025.docx' gives away a way into a customer's property in the file name alone. File names should identify the document (customer, date, type) without revealing private content. Keep private details inside the document, where access is controlled, not in the file name where it is visible to anyone who can see the folder listing.",
           },
         ],
       },
@@ -422,7 +422,7 @@ export const module2Lessons: Lesson[] = [
             options: [
               "intake final.docx",
               "Rodriguez_Maria_IntakeForm_2025-05.pdf",
-              "New Customer - Maria - HIVTest - 2025.pdf",
+              "New Customer - Maria - GateCode - 2025.pdf",
               "ScanDocument042.pdf",
             ],
             correctIndex: 1,
@@ -445,7 +445,7 @@ export const module2Lessons: Lesson[] = [
         ordered: true,
         items: [
           "In Details view, rename any files that do not follow the convention LastName_FirstName_DocumentType_YYYY-MM. In the Challenge Lab, fix Ana Rivera's \"rivera intake\" (January) and \"scan0042\" (her signed contract, February).",
-          "Create two new text documents (New › Text Document) with correctly formatted names in two different folders, for example Rivera_Ana_VisitNotes_2026-03 in March and Rivera_Ana_PaymentPlan_2026-03 in Billing.",
+          "Create two new text documents (New › Text Document) with correctly formatted names in two different folders, for example Rivera_Ana_SiteNotes_2026-03 in March and Rivera_Ana_PaymentPlan_2026-03 in Billing.",
           "Open the Harborline Builders Practice Drive folder and use the File Explorer search box to search for one customer's last name. Notice that files from several folders appear in one list.",
           "Sort the results by Date modified, then by Name. Write a one-sentence note on which sort is more useful for finding a customer's most recent document.",
         ],
@@ -504,7 +504,7 @@ export const module2Lessons: Lesson[] = [
             type: "list",
             items: [
               "Archive on a schedule — at the end of each month or quarter, move all closed or completed files from the active working folders into an Archive folder organized by year and month. This keeps working folders showing only current, active documents and reduces search time dramatically.",
-              "Do not archive and delete at the same time — when moving files to an archive, leave them in the archive for at least 90 days before considering deletion, in case they are needed for a follow-up task, audit, or records request. Customer records have legal retention periods: the HIPAA Privacy Rule itself does not set how long job files must be kept, but state laws generally do, and your practice's records policy follows them. Never delete customer records without explicit authorization from your supervisor and confirmation of the retention requirements.",
+              "Do not archive and delete at the same time — when moving files to an archive, leave them in the archive for at least 90 days before considering deletion, in case they are needed for a follow-up task, audit, or records request. Customer records have legal retention periods: tax rules, warranty terms and New York's six-year time limit for contract lawsuits all affect how long job files must be kept, and the company's records policy follows them. Never delete customer records without explicit authorization from your supervisor and confirmation of the retention requirements.",
               "Identify and remove duplicates regularly — search for files with the same or very similar names in the same folder. If you find duplicates, confirm which is the latest version before deleting the others. A monthly 10-minute housekeeping session prevents the accumulation of hundreds of duplicate files that slow down search and create confusion.",
               "Empty deleted items regularly — the Recycle Bin (on the desktop) and Deleted Items folder (in Outlook) accumulate deleted content until manually emptied. Empty the Recycle Bin monthly after confirming you do not need any of its contents. In classic Outlook for Windows, you can have Deleted Items emptied automatically when Outlook closes: File > Options > Advanced > 'Empty Deleted Items folders when exiting Outlook.'",
             ],
@@ -534,7 +534,7 @@ export const module2Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "Proper file management at a construction office is not just an organizational preference — it is a compliance requirement. HIPAA requires that customer records be stored securely and be accessible only to authorized staff for as long as the practice keeps them, and state law sets how long they must be kept. Poor file management that results in lost customer records, unauthorized access, or accidental deletion is a potential compliance violation with serious legal consequences. Treat every customer file you manage with the same care you would expect your own job files to receive.",
+            text: "Proper file management at a construction office is not just an organizational preference — it is a compliance requirement. New York's SHIELD Act requires businesses to protect customers' private information with reasonable safeguards, and tax rules, warranties and contract law set how long job files must be kept. Poor file management that results in lost customer records, unauthorized access, or accidental deletion is a potential compliance violation with serious legal consequences. Treat every customer file you manage with the same care you would expect your own job files to receive.",
           },
         ],
       },
@@ -573,7 +573,7 @@ export const module2Lessons: Lesson[] = [
         type: "list",
         ordered: true,
         items: [
-          "In a new Word document, write a File Management Guide for Harborline Builders. Include five sections: Where to Save Files, File Naming Convention, Archiving Policy (when and how to archive), Duplicate File Handling, and What to Never Do (local storage, personal cloud, PHI in file names).",
+          "In a new Word document, write a File Management Guide for Harborline Builders. Include five sections: Where to Save Files, File Naming Convention, Archiving Policy (when and how to archive), Duplicate File Handling, and What to Never Do (local storage, personal cloud, private details in file names).",
           "Format the guide using Heading styles (Heading 1 for each section title) and bulleted lists for each section's content. The guide should be printable on one page (use narrow margins if needed).",
           "Save the document as 'LMA_FileManagementGuide_YYYY-MM.docx' (use the current year and month) in your practice folder, then export it as a PDF (File › Export › Create PDF/XPS, or File › Save As and choose PDF).",
           "Ask a classmate or family member to read your guide and tell you whether they could follow it on their first day. Make any revisions based on their feedback and save the updated version with the same name.",

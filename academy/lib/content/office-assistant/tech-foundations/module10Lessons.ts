@@ -27,7 +27,7 @@ export const module10Lessons: Lesson[] = [
           {
             type: "scenario",
             role: "You are asked to evaluate software at Harborline Builders.",
-            text: "A vendor demonstrates a scheduling app. It looks excellent. Before the practice commits, someone needs to ask where the data is stored, who supports it, what happens when the vendor is acquired, and whether it will still work after the next operating system update. Nobody at the company currently asks those questions.",
+            text: "A vendor demonstrates a scheduling app. It looks excellent. Before the company commits, someone needs to ask where the data is stored, who supports it, what happens when the vendor is acquired, and whether it will still work after the next operating system update. Nobody at the company currently asks those questions.",
             task: "Understand how software is built and maintained well enough to evaluate it responsibly.",
           },
           {
@@ -83,7 +83,7 @@ export const module10Lessons: Lesson[] = [
               { id: "a4", text: "A scheduling site staff open in Microsoft Edge on any computer", bucket: "web" },
               { id: "a5", text: "The ink-level utility that came on the printer's installation disc", bucket: "oem" },
               { id: "a6", text: "The support assistant the laptop's maker preinstalled", bucket: "oem" },
-              { id: "a7", text: "JobTrack the whole practice uses, run on the vendor's cloud with a signed business associate agreement", bucket: "ent" },
+              { id: "a7", text: "JobTrack, which the whole company uses, run on the vendor's cloud under a signed data protection contract", bucket: "ent" },
               { id: "a8", text: "The billing system every location shares, managed by the organization's IT team", bucket: "ent" },
             ],
             explanation:
@@ -130,7 +130,7 @@ export const module10Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "Any software that touches customer information needs a specific set of answers before adoption: where the data is stored, whether the vendor will sign a business associate agreement, how access is controlled, what happens to the data if the practice stops using the product, and how long the vendor commits to security updates. A demonstration answers none of these. Ask them in writing.",
+            text: "Any software that touches customer information needs a specific set of answers before adoption: where the data is stored, whether the vendor will sign a contract that requires it to protect customer data, how access is controlled, what happens to the data if the company stops using the product, and how long the vendor commits to security updates. A demonstration answers none of these. Ask them in writing.",
           },
           {
             type: "knowledge-check",
@@ -166,7 +166,7 @@ export const module10Lessons: Lesson[] = [
         items: [
           "List five applications you use regularly and classify each as native, web, OEM, or enterprise.",
           "Choose one and research: who maintains it, how often it is updated, and where it stores your data. Note anything you could not find out — that gap is itself a finding.",
-          "Write five questions you would put to a vendor before your practice adopted software handling customer information.",
+          "Write five questions you would put to a vendor before the company adopted software handling customer information.",
           "Find one piece of OEM software on a computer you use (Settings › Apps › Installed apps; look for an app whose publisher is the company that made the computer or printer). Check the manufacturer's support page to see whether it is still supported, and write two sentences on the risk if it is not. On a school computer, do this in the Challenge Lab below.",
         ],
       },
@@ -196,12 +196,12 @@ export const module10Lessons: Lesson[] = [
           {
             type: "scenario",
             role: "You manage office technology at Harborline Builders.",
-            text: "The practice installs a smart thermostat, two network cameras, a connected refrigerator monitoring vaccine temperatures, and a smart doorbell. Each solves a real problem. Each is also a small computer on the company's network, running software that may never be updated, sitting on the same network as the systems holding customer records.",
+            text: "The company installs a smart thermostat, two network cameras, a connected temperature monitor in the paint room, and a smart doorbell. Each solves a real problem. Each is also a small computer on the company's network, running software that may never be updated, sitting on the same network as the systems holding customer records.",
             task: "Understand what these devices are, so their benefits can be gained without opening the network.",
           },
           {
             type: "paragraph",
-            text: "The Internet of Things describes everyday objects with a processor, a network connection, and usually sensors — devices that collect and transmit data without anyone operating them. The paint room is the clearest example of why this matters in healthcare: it monitors temperature continuously and alerts staff before a temperature excursion spoils inventory, which is a genuinely better outcome than someone checking a dial twice a day.",
+            text: "The Internet of Things describes everyday objects with a processor, a network connection, and usually sensors — devices that collect and transmit data without anyone operating them. The paint room monitor is the clearest example of why this matters: paint, caulk, and adhesives can be ruined by freezing or heat, so it tracks temperature continuously and alerts staff before stock spoils, which is a genuinely better outcome than someone checking a dial twice a day.",
           },
           {
             type: "table",
@@ -221,7 +221,7 @@ export const module10Lessons: Lesson[] = [
               [
                 "Network cameras",
                 "Physical security and after-hours monitoring",
-                "A compromised camera is a live view inside the practice",
+                "A compromised camera is a live view inside the office",
               ],
               [
                 "Badge and door access",
@@ -229,9 +229,9 @@ export const module10Lessons: Lesson[] = [
                 "A failure can lock staff out or let anyone in",
               ],
               [
-                "Connected medical devices",
-                "Readings flowing straight into the record",
-                "Regulated; may transmit customer data",
+                "Tool and equipment trackers",
+                "Locations and run hours flowing straight into JobTrack",
+                "Can reveal where crews and equipment are",
               ],
             ],
           },
@@ -406,7 +406,7 @@ export const module10Lessons: Lesson[] = [
               },
               {
                 move: "Separate the network into segments by trust level.",
-                why: "Four segments: clinical workstations, staff wireless, guest wireless, and IoT. Each holds devices trusted with different things. A customer's phone and a workstation with JobTrack open have no business being able to reach each other, and segmentation is what makes that structural rather than a matter of hoping.",
+                why: "Four segments: office workstations, staff wireless, guest wireless, and IoT. Each holds devices trusted with different things. A customer's phone and a workstation with JobTrack open have no business being able to reach each other, and segmentation is what makes that structural rather than a matter of hoping.",
               },
               {
                 move: "Wire the workstations and printers; reserve wireless for devices that must move.",
@@ -436,7 +436,7 @@ export const module10Lessons: Lesson[] = [
             title: "Which segment?",
             prompt: "Drag each device at the second location to the network segment it belongs on.",
             buckets: [
-              { id: "clin", label: "Clinical (wired)" },
+              { id: "clin", label: "Office (wired)" },
               { id: "staff", label: "Staff wireless" },
               { id: "guest", label: "Guest wireless" },
               { id: "iot", label: "IoT" },
@@ -454,17 +454,17 @@ export const module10Lessons: Lesson[] = [
               { id: "d10", text: "Smart thermostat", bucket: "iot" },
             ],
             explanation:
-              "Wired clinical workstations and printers hold or print customer data. Staff devices that move use the staff wireless. Anything the practice doesn't own goes on guest wireless with internet only. Devices nobody patches like a computer go on IoT, away from everything else.",
+              "Wired office workstations and printers hold or print customer data. Staff devices that move use the staff wireless. Anything the company doesn't own goes on guest wireless with internet only. Devices nobody patches like a computer go on IoT, away from everything else.",
           },
           {
             type: "callout",
             variant: "warning",
-            text: "A flat network — everything on one segment — means any compromised device can reach every other. A customer's malware-infected phone on the same network as a workstation with JobTrack open is a direct path to protected health information. Segmentation is the single most valuable network security measure available to a small practice, and on most business routers it costs nothing but configuration time.",
+            text: "A flat network — everything on one segment — means any compromised device can reach every other. A customer's malware-infected phone on the same network as a workstation with JobTrack open is a direct path to customers' private information. Segmentation is the single most valuable network security measure available to a small business, and on most business routers it costs nothing but configuration time.",
           },
           {
             type: "knowledge-check",
             question:
-              "Why should customer wireless in the showroom be on a separate network segment from clinical workstations?",
+              "Why should customer wireless in the showroom be on a separate network segment from office workstations?",
             options: [
               "To give job systems more bandwidth during busy periods",
               "So that a compromised customer device cannot reach systems holding customer records",
@@ -473,7 +473,7 @@ export const module10Lessons: Lesson[] = [
             ],
             correctIndex: 1,
             explanation:
-              "Segmentation is a containment measure. Devices the practice does not control — and cannot patch or inspect — must not be able to reach systems holding protected health information. Bandwidth is a real secondary benefit, but containment is the reason.",
+              "Segmentation is a containment measure. Devices the company does not control, and cannot patch or inspect, must not be able to reach systems holding customers' private information. Bandwidth is a real secondary benefit, but containment is the reason.",
             optionRationales: [
               "Bandwidth management is a genuine benefit but a secondary one. The primary reason is security.",
               "Correct. Untrusted devices are contained so they cannot reach job systems.",

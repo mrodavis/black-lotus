@@ -346,7 +346,7 @@ export const outlookModule5Lessons: Lesson[] = [
           {
             type: "list",
             items: [
-              "Add a task: select a list, select Add a task, type it, and press Enter. Start with a verb: \"Call Metro about claim 48190\", not \"Metro\".",
+              "Add a task: select a list, select Add a task, type it, and press Enter. Start with a verb: \"Call Metro about invoice 48190\", not \"Metro\".",
               "Due date: select the task, then Add due date › Today, Tomorrow, Next week, or pick a date. Remind me sets a reminder time, and Repeat makes it recur.",
               "Important: select the star on the task. It also appears in the Important list.",
               "My Day: select the task and choose Add to My Day. You can also open My Day from the icon next to Notifications at the top of Outlook; it has Calendar and To Do tabs.",

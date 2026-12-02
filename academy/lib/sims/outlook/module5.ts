@@ -10,7 +10,7 @@ const NEW_MAIL: Pick<SimStep, "action" | "alt"> = { action: { kind: "command", i
 
 const VENDOR_CONTACTS: OlContact[] = [
   { id: "c1", name: "Riverside Electric Scheduling", email: IMAGING.email, company: "Riverside Electric", phone: "(555) 014-2200" },
-  { id: "c2", name: "Metro Property Management Claims", email: METRO.email, company: "Metro Property Management", phone: "(555) 018-7700" },
+  { id: "c2", name: "Metro Property Management Payables", email: METRO.email, company: "Metro Property Management", phone: "(555) 018-7700" },
   { id: "c3", name: "BrightPath Building Supply", email: BRIGHT.email, company: "BrightPath Building Supply", phone: "(555) 012-3344" },
   { id: "c4", name: "Valley Courier", email: "dispatch@valleycourier.example.com", company: "Valley Courier", phone: "(555) 016-0100", notes: "Contract ended in 2025." },
 ];
@@ -25,7 +25,7 @@ const STAFF_CONTACTS: OlContact[] = [
 
 const TASKS: OlTask[] = [
   { id: "t1", subject: "Restock customer brochures", status: "Not Started", priority: "Normal", percent: 0, list: "Tasks" },
-  { id: "t2", subject: "Call Metro Property Management about claim 48190", status: "Not Started", priority: "Normal", percent: 0, list: "Tasks", due: "2026-10-21" },
+  { id: "t2", subject: "Call Metro Property Management about invoice 48190", status: "Not Started", priority: "Normal", percent: 0, list: "Tasks", due: "2026-10-21" },
   { id: "t3", subject: "Confirm Saturday estimate day volunteers", status: "Not Started", priority: "Normal", percent: 0, list: "Tasks" },
 ];
 
@@ -258,9 +258,9 @@ export const outlookModule5Sims: Record<string, SimDefinition[]> = {
           steps: [{ action: { kind: "command", id: "todo.due", value: "Tomorrow" }, requires: { selection: "task:t4" }, selectHint: 'Select "Order rosin paper" first.' }],
         },
         {
-          instruction: 'Mark "Call Metro Property Management about claim 48190" as important.',
+          instruction: 'Mark "Call Metro Property Management about invoice 48190" as important.',
           hint: "Select the star at the right end of the task.",
-          steps: [{ action: { kind: "command", id: "todo.important" }, requires: { selection: "task:t2" }, selectHint: 'Select "Call Metro Property Management about claim 48190" first.' }],
+          steps: [{ action: { kind: "command", id: "todo.important" }, requires: { selection: "task:t2" }, selectHint: 'Select "Call Metro Property Management about invoice 48190" first.' }],
         },
         {
           instruction: 'Add "Confirm Saturday estimate day volunteers" to My Day.',

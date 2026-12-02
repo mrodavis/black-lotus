@@ -60,7 +60,7 @@ export const techFoundationsModules: TechFoundationsModule[] = [
       "How to apply professional file organization habits in an office setting",
     ],
     scenario:
-      "Harborline Builders has a shared network drive for all customer documents, staff memos, and billing records. You need to organize a folder for a new estimator joining the practice, move last month's reports into an archive folder, and find a customer file from six months ago — all in your first hour.",
+      "Harborline Builders has a shared network drive for all customer documents, staff memos, and billing records. You need to organize a folder for a new estimator joining the company, move last month's reports into an archive folder, and find a customer file from six months ago — all in your first hour.",
   },
   {
     moduleNumber: 3,
@@ -79,7 +79,7 @@ export const techFoundationsModules: TechFoundationsModule[] = [
       "How to practice safe browsing habits that protect the office network",
     ],
     scenario:
-      "Your supervisor at Harborline Builders asks you to research the current flu vaccine guidelines from the CDC, find the phone number for the county health department, and verify the office address on Google Maps — all while managing five browser tabs without slowing down your computer.",
+      "Your supervisor at Harborline Builders asks you to research OSHA's current heat safety guidance for outdoor crews, find the phone number for the town building department, and verify the office address on Google Maps — all while managing five browser tabs without slowing down your computer.",
   },
   {
     moduleNumber: 4,
@@ -98,7 +98,7 @@ export const techFoundationsModules: TechFoundationsModule[] = [
       "How to apply email etiquette rules that protect your professional reputation",
     ],
     scenario:
-      "As the front desk assistant at Harborline Builders, you are responsible for the main office inbox. Each morning you receive 30–50 emails from customers, insurance companies, referring estimators, and vendors. You need to respond professionally, route messages to the right people, and keep the inbox organized so nothing falls through the cracks.",
+      "As the front desk assistant at Harborline Builders, you are responsible for the main office inbox. Each morning you receive 30–50 emails from customers, suppliers, subcontractors, and building inspectors. You need to respond professionally, route messages to the right people, and keep the inbox organized so nothing falls through the cracks.",
   },
   {
     moduleNumber: 5,
@@ -163,7 +163,7 @@ export const techFoundationsModules: TechFoundationsModule[] = [
     title: "Cybersecurity Fundamentals",
     emoji: "🔐",
     description:
-      "Recognize digital threats, protect your accounts, and understand the data security responsibilities that every office professional must meet — especially in healthcare.",
+      "Recognize digital threats, protect your accounts, and understand the data security responsibilities that every office professional must meet, especially when handling customer information.",
     lessons: module8Lessons,
     level: "Intermediate",
     estimatedMinutes: 75,
@@ -171,10 +171,10 @@ export const techFoundationsModules: TechFoundationsModule[] = [
       "How to recognize the most common cybersecurity threats targeting office workers",
       "How to create strong passwords and use multi-factor authentication",
       "How to identify phishing emails and social engineering attacks before falling for them",
-      "How to handle customer data securely in compliance with HIPAA requirements",
+      "How to handle customer data securely in line with New York's SHIELD Act",
     ],
     scenario:
-      "Harborline Builders was nearly the victim of a phishing attack last year — a staff member almost clicked a fake invoice link that would have exposed customer records. Your supervisor has made cybersecurity awareness a priority for every new hire. This module ensures you can recognize threats, protect your accounts, and handle PHI in a way that keeps the practice safe.",
+      "Harborline Builders was nearly the victim of a phishing attack last year — a staff member almost clicked a fake invoice link that would have exposed customer records. Your supervisor has made cybersecurity awareness a priority for every new hire. This module ensures you can recognize threats, protect your accounts, and handle customer information in a way that keeps the company safe.",
   },
 
   {
@@ -194,7 +194,7 @@ export const techFoundationsModules: TechFoundationsModule[] = [
       "A four-question framework for evaluating any new technology before adopting it",
     ],
     scenario:
-      "A colleague at Harborline asks why email arrives unencrypted, why phishing works so well, and why the practice needs so many security add-ons for something that is supposed to just work. The honest answer is historical: the network was built by researchers who trusted each other, and security was never among its original requirements.",
+      "A colleague at Harborline asks why email arrives unencrypted, why phishing works so well, and why the company needs so many security add-ons for something that is supposed to just work. The honest answer is historical: the network was built by researchers who trusted each other, and security was never among its original requirements.",
   },
 
   {

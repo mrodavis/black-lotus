@@ -79,7 +79,7 @@ export const outlookModule2Lessons: Lesson[] = [
               { id: "bcc", label: "Bcc" },
             ],
             items: [
-              { id: "r1", text: "The billing clerk you are asking to process a claim", bucket: "to" },
+              { id: "r1", text: "The billing clerk you are asking to process a payment", bucket: "to" },
               { id: "r2", text: "Your supervisor, who asked to be kept informed", bucket: "cc" },
               { id: "r3", text: "Twelve customers getting an estimate day reminder", bucket: "bcc" },
               { id: "r4", text: "The vendor who must send you a price quote", bucket: "to" },

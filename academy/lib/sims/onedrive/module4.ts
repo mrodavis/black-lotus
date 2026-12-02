@@ -30,7 +30,7 @@ function versionItems(): OdItem[] {
         modifiedBy: P.omar.email,
         text: ["Phone Script - New Customers", "Hi, Harborline.", "What do you want?"],
         versions: [
-          { id: "ps2", label: "2.0", modified: "October 2 at 11:20 AM", by: "amorgan@harborlinebuilders.example", size: "27 KB", text: ["Phone Script - New Customers", "Thank you for calling Harborline Builders. This is Alex. How can I help you?", "Ask for the caller's name, date of birth, and insurance."] },
+          { id: "ps2", label: "2.0", modified: "October 2 at 11:20 AM", by: "amorgan@harborlinebuilders.example", size: "27 KB", text: ["Phone Script - New Customers", "Thank you for calling Harborline Builders. This is Alex. How can I help you?", "Ask for the caller's name, address, and best callback number."] },
           { id: "ps1", label: "1.0", modified: "September 29 at 3:00 PM", by: "amorgan@harborlinebuilders.example", size: "20 KB", text: ["Phone Script - New Customers", "Draft"] },
         ],
       };

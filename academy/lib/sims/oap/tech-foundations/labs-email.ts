@@ -12,10 +12,10 @@ import { DENISE, KEISHA, METRO, NEWS, OMAR, PATEL, harborline } from "@/lib/sims
 
 const ME = person("Jordan Rivera", "jordan.rivera@harborline.example");
 const REYES = person("Carlos Reyes", "carlos.reyes@example.net");
-const CLAIMS = METRO; // claims@metropm.example.com
+const PAYABLES = METRO; // payables@metropm.example.com
 const VENDOR = person("BrightPath Building Supply", "orders@brightpathsupply.example.com");
-const CLINICAL = person("Harborline Field Staff", "clinical@harborline.example");
-const RIVERSIDE = person("Riverside Family Practice", "records@riversidefamily.example.com");
+const CREW = person("Harborline Field Crew", "crew@harborline.example");
+const ELECTRIC = person("Riverside Electric Office", "office@riversideelectric.example.com");
 
 const NEW_MAIL: Pick<SimStep, "action" | "alt"> = { action: { kind: "command", id: "mail.newEmail" }, alt: [{ kind: "command", id: "item.new" }] };
 const SEND: SimStep = { action: { kind: "command", id: "compose.send" }, alt: [{ kind: "command", id: "compose.requestSend" }] };
@@ -25,7 +25,7 @@ const root = (name: string): SimStep => ({ action: { kind: "dialog", id: "newFol
 
 /** The Jordan Rivera mailbox at Harborline (the Tech Foundations office assistant). */
 const box = (messages: Parameters<typeof harborline>[0], extra: Parameters<typeof harborline>[1] = {}) =>
-  harborline(messages, { account: ME, directory: [DENISE, PATEL, KEISHA, OMAR, CLINICAL], ...extra });
+  harborline(messages, { account: ME, directory: [DENISE, PATEL, KEISHA, OMAR, CREW], ...extra });
 
 export const labsEmailSims: Record<string, SimDefinition[]> = {
   "module-4::email-fundamentals": [
@@ -60,7 +60,7 @@ export const labsEmailSims: Record<string, SimDefinition[]> = {
           ],
         },
         { instruction: 'Create a folder named "Customer Inquiries".', hint: "Right-click your email address at the top of the folder list › Create new folder, or select Create new folder at the bottom of the list. Type the name and press Enter.", steps: [root("Customer Inquiries")] },
-        { instruction: 'Create a folder named "Insurance & Billing".', hint: "Create new folder › type Insurance & Billing › Enter.", steps: [root("Insurance & Billing")] },
+        { instruction: 'Create a folder named "Invoices & Payments".', hint: "Create new folder › type Invoices & Payments › Enter.", steps: [root("Invoices & Payments")] },
         { instruction: 'Create a folder named "Staff Communications".', hint: "Create new folder › type Staff Communications › Enter.", steps: [root("Staff Communications")] },
         { instruction: 'Create a folder named "Vendors".', hint: "Create new folder › type Vendors › Enter.", steps: [root("Vendors")] },
         {
@@ -97,9 +97,9 @@ export const labsEmailSims: Record<string, SimDefinition[]> = {
         },
         {
           instruction:
-            'Insurance follow-up: email Metro Property Management Claims (claims@metropm.example.com) about claim "BR-4892", which hasn\'t been processed. Put the claim number in the subject and ask for a status update in the message.',
-          hint: "New mail › To › a specific subject such as Status Request: Claim BR-4892 › state your purpose in the first sentence › Send.",
-          steps: [NEW_MAIL, { action: { kind: "type", target: "compose.to", value: recipients(CLAIMS.email) } }, subjectHas("BR-4892"), bodyHas("status update"), SEND],
+            'Payment follow-up: email Metro Property Management Payables (payables@metropm.example.com) about invoice "BR-4892", which hasn\'t been paid. Put the invoice number in the subject and ask for a status update in the message.',
+          hint: "New mail › To › a specific subject such as Status Request: Invoice BR-4892 › state your purpose in the first sentence › Send.",
+          steps: [NEW_MAIL, { action: { kind: "type", target: "compose.to", value: recipients(PAYABLES.email) } }, subjectHas("BR-4892"), bodyHas("status update"), SEND],
         },
         {
           instruction:
@@ -109,15 +109,15 @@ export const labsEmailSims: Record<string, SimDefinition[]> = {
         },
         {
           instruction:
-            'Internal memo: email the field staff (clinical@harborline.example) that Tuesday\'s schedule changed because an estimator is out, and that customers have been notified. Use "Schedule" in the subject.',
+            'Internal memo: email the field crew (crew@harborline.example) that Tuesday\'s schedule changed because an estimator is out, and that customers have been notified. Use "Schedule" in the subject.',
           hint: "New mail › To › subject such as Schedule Update: Tuesday › two or three friendly sentences › Send.",
-          steps: [NEW_MAIL, { action: { kind: "type", target: "compose.to", value: recipients(CLINICAL.email) } }, subjectHas("Schedule"), bodyHas("notified"), SEND],
+          steps: [NEW_MAIL, { action: { kind: "type", target: "compose.to", value: recipients(CREW.email) } }, subjectHas("Schedule"), bodyHas("notified"), SEND],
         },
         {
           instruction:
-            'Referring office: email Riverside Family Practice (records@riversidefamily.example.com) to request records for a customer\'s upcoming procedure, within "14 days". Use "Records Request" in the subject and leave customer details for your practice\'s secure method.',
+            'Subcontractor: email Riverside Electric (office@riversideelectric.example.com) to request the inspection records for a customer\'s panel upgrade within "14 days". Use "Records Request" in the subject and leave customer details for the company\'s secure method.',
           hint: "New mail › To › subject Records Request › explain what you need and by when, and say you will send customer details through the company's secure method › Send.",
-          steps: [NEW_MAIL, { action: { kind: "type", target: "compose.to", value: recipients(RIVERSIDE.email) } }, subjectHas("Records Request"), bodyHas("14 days"), SEND],
+          steps: [NEW_MAIL, { action: { kind: "type", target: "compose.to", value: recipients(ELECTRIC.email) } }, subjectHas("Records Request"), bodyHas("14 days"), SEND],
         },
       ],
     },
@@ -135,11 +135,11 @@ export const labsEmailSims: Record<string, SimDefinition[]> = {
       minutes: 10,
       initial: box(
         [
-          msg("m1", CLAIMS, "Claim 48213 processed", "Claim 48213 has been processed.", "2026-10-20T08:20", { to: [ME], external: true }),
+          msg("m1", PAYABLES, "Invoice 48213 paid", "Invoice 48213 has been paid.", "2026-10-20T08:20", { to: [ME], external: true }),
           msg("m2", PATEL, "Call back the electrical subcontractor", "Please call Riverside Electric back today about Thursday's panel upgrade slot.", "2026-10-20T08:05", { to: [ME] }),
           msg("m3", NEWS, "This week: 5 ways to shorten customer wait times", "Contractor Office Weekly.", "2026-10-20T06:00", { to: [ME], external: true }),
           msg("m4", KEISHA, "Trip fee list for October", "Can you check the trip fee list against the schedule this week?", "2026-10-19T15:00", { to: [ME] }),
-          msg("m5", CLAIMS, "Claim 48190 needs more information", "Claim 48190 is pending.", "2026-10-19T13:10", { to: [ME], external: true }),
+          msg("m5", PAYABLES, "Invoice 48190 needs more information", "Invoice 48190 is on hold.", "2026-10-19T13:10", { to: [ME], external: true }),
         ],
         {
           folders: [
@@ -151,23 +151,23 @@ export const labsEmailSims: Record<string, SimDefinition[]> = {
         },
       ),
       tasks: [
-        { instruction: 'Create a folder named "Insurance & Billing".', hint: "Right-click your email address › Create new folder (or Create new folder at the bottom of the list) › type the name › Enter.", steps: [root("Insurance & Billing")] },
+        { instruction: 'Create a folder named "Invoices & Payments".', hint: "Right-click your email address › Create new folder (or Create new folder at the bottom of the list) › type the name › Enter.", steps: [root("Invoices & Payments")] },
         {
-          instruction: 'Inside Insurance & Billing, create a subfolder named "Metro Property Management".',
-          hint: "Right-click Insurance & Billing › Create new subfolder › type Metro Property Management › Enter.",
-          steps: [{ action: { kind: "dialog", id: "newFolder", values: { name: "Metro Property Management", parent: "Insurance & Billing" } } }],
+          instruction: 'Inside Invoices & Payments, create a subfolder named "Metro Property Management".',
+          hint: "Right-click Invoices & Payments › Create new subfolder › type Metro Property Management › Enter.",
+          steps: [{ action: { kind: "dialog", id: "newFolder", values: { name: "Metro Property Management", parent: "Invoices & Payments" } } }],
         },
         { instruction: 'Create a folder named "Work Orders".', hint: "Create new folder › Work Orders › Enter.", steps: [root("Work Orders")] },
         { instruction: 'Create a folder named "@Action".', hint: "Create new folder › @Action › Enter. The @ sign sorts it near the top.", steps: [root("@Action")] },
         {
-          instruction: 'Create a rule named "Metro claims": messages from claims@metropm.example.com move to the Metro Property Management folder.',
+          instruction: 'Create a rule named "Metro payments": messages from payables@metropm.example.com move to the Metro Property Management folder.',
           hint: "Settings › Mail › Rules › Add new rule. Name it, choose From and type the address, choose Move to › Metro Property Management, and select Save.",
           steps: [
             {
               action: {
                 kind: "dialog",
                 id: "newRule",
-                values: { name: "Metro claims", condition: "From", conditionValue: [CLAIMS.email, CLAIMS.name], action: "Move to", actionValue: "Metro Property Management" },
+                values: { name: "Metro payments", condition: "From", conditionValue: [PAYABLES.email, PAYABLES.name], action: "Move to", actionValue: "Metro Property Management" },
               },
             },
           ],
@@ -178,10 +178,10 @@ export const labsEmailSims: Record<string, SimDefinition[]> = {
           steps: [{ action: { kind: "dialog", id: "createRuleQuick", values: { folder: "Reference" } }, requires: { selection: "msg:m3" }, selectHint: "Select the Contractor Office Weekly message first." }],
         },
         {
-          instruction: 'Flag Raj Patel\'s "Call back the electrical subcontractor" for today and Keisha\'s "Trip fee list for October" for this week.',
-          hint: "Select each message › the arrow next to Flag / Unflag (or right-click › Flag) and choose today for Raj Patel's message and this week for Keisha's.",
+          instruction: 'Flag Anita Patel\'s "Call back the electrical subcontractor" for today and Keisha\'s "Trip fee list for October" for this week.',
+          hint: "Select each message › the arrow next to Flag / Unflag (or right-click › Flag) and choose today for Anita Patel's message and this week for Keisha's.",
           steps: [
-            { action: { kind: "command", id: "item.followUp", value: "Today" }, requires: { selection: "msg:m2" }, selectHint: "Select Raj Patel's message first." },
+            { action: { kind: "command", id: "item.followUp", value: "Today" }, requires: { selection: "msg:m2" }, selectHint: "Select Anita Patel's message first." },
             { action: { kind: "command", id: "item.followUp", value: "This Week" }, requires: { selection: "msg:m4" }, selectHint: "Select Keisha's message next." },
           ],
         },
@@ -208,7 +208,7 @@ export const labsEmailSims: Record<string, SimDefinition[]> = {
         msg("m1", DENISE, "Coverage next month", "Jordan, please set your automatic replies before your three days off next month.", "2026-10-20T08:10", { to: [ME] }),
         msg("s1", ME, "Signed contract copies", "Hi Keisha, the signed contract scans are attached. Jordan", "2026-10-19T15:30", { folder: "sent", to: [KEISHA], read: true, attachments: [{ name: "Signed Contract Scans.pdf", size: "640 KB" }] }),
         msg("s2", ME, "Question", "can u call me", "2026-10-19T11:02", { folder: "sent", to: [OMAR], read: true }),
-        msg("s3", ME, "Status Request: Claim 48190", "Hello,\n\nI am writing to ask for the status of claim 48190, submitted on October 1.\n\nThank you,\nJordan Rivera", "2026-10-18T09:40", { folder: "sent", to: [CLAIMS], read: true }),
+        msg("s3", ME, "Status Request: Invoice 48190", "Hello,\n\nI am writing to ask for the status of invoice 48190, submitted on October 1.\n\nThank you,\nJordan Rivera", "2026-10-18T09:40", { folder: "sent", to: [PAYABLES], read: true }),
       ]),
       tasks: [
         {

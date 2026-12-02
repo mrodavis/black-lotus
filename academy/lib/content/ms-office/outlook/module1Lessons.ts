@@ -293,7 +293,7 @@ export const outlookModule1Lessons: Lesson[] = [
               { id: "p2", text: "Folder pane", match: "Open the Junk Email folder" },
               { id: "p3", text: "Message list", match: "See every message in the Inbox, newest first" },
               { id: "p4", text: "Reading pane", match: "Read the selected message without opening a window" },
-              { id: "p5", text: "Search box", match: "Find every message that mentions a claim number" },
+              { id: "p5", text: "Search box", match: "Find every message that mentions an invoice number" },
               { id: "p6", text: "Settings button", match: "Change your signature or automatic replies" },
             ],
             explanation: "The window reads left to right: navigation bar (which app), folder pane (which folder), message list (which message), reading pane (the message itself). Search and Settings sit in the title bar so they are always in the same place.",
@@ -336,7 +336,7 @@ export const outlookModule1Lessons: Lesson[] = [
           },
           {
             type: "tip",
-            text: "Search sits at the top of the window no matter which app you are in. Type a name, a subject word or a claim number and press Enter. You will learn search filters in Module 3.",
+            text: "Search sits at the top of the window no matter which app you are in. Type a name, a subject word or an invoice number and press Enter. You will learn search filters in Module 3.",
           },
           {
             type: "worked-example",
@@ -523,7 +523,7 @@ export const outlookModule1Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "In a construction office, email about appointments, claims and work orders can be part of the company's records. Never empty Deleted Items or delete groups of messages to make room without checking your practice's retention policy with your supervisor.",
+            text: "In a construction office, email about appointments, invoices and work orders can be part of the company's records. Never empty Deleted Items or delete groups of messages to make room without checking your practice's retention policy with your supervisor.",
           },
         ],
       },

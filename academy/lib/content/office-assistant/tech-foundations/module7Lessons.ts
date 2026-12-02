@@ -49,7 +49,7 @@ export const module7Lessons: Lesson[] = [
             items: [
               "OneDrive is personal cloud storage — it is your individual file space, accessible only to you (unless you specifically share something). Use OneDrive for documents you are working on that belong to you: your draft emails, your personal notes, your in-progress reports. Think of it as your personal work desk drawer.",
               "SharePoint is organizational shared storage — it is shared with the whole team (or specific groups). Documents that all staff need access to — templates, policies, customer intake forms, billing records — live in SharePoint, not in anyone's personal OneDrive. You can add a SharePoint library to File Explorer by syncing it or by adding a shortcut to it in your OneDrive (Add shortcut to My files). Think of it as the shared filing cabinet in the break room.",
-              "Know which to use for each document type — a draft report you are working on alone: OneDrive. The final approved staff handbook that everyone accesses: SharePoint. A customer record that billing and field staff both need: SharePoint (if HIPAA requirements are met by your organization's setup). When in doubt, ask your supervisor — using the wrong storage location can affect who can access a file and whether it is included in the correct backup.",
+              "Know which to use for each document type — a draft report you are working on alone: OneDrive. The final approved staff handbook that everyone accesses: SharePoint. A customer record that billing and field staff both need: SharePoint (in a library set up so only the right people can open it). When in doubt, ask your supervisor — using the wrong storage location can affect who can access a file and whether it is included in the correct backup.",
             ],
           },
         ],
@@ -93,7 +93,7 @@ export const module7Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "OneDrive and SharePoint access is tied to your Microsoft 365 account — meaning all files are accessible from the web if someone has your username and password. Never share your Microsoft 365 credentials with anyone, including a colleague who 'just needs to check one file.' Use the proper sharing features (covered in the next lesson) instead. Additionally, confirm with your IT department which SharePoint libraries are HIPAA-compliant before saving any customer information to cloud storage. Not all cloud configurations meet HIPAA's Business Associate Agreement requirements.",
+            text: "OneDrive and SharePoint access is tied to your Microsoft 365 account — meaning all files are accessible from the web if someone has your username and password. Never share your Microsoft 365 credentials with anyone, including a colleague who 'just needs to check one file.' Use the proper sharing features (covered in the next lesson) instead. Additionally, confirm with your IT department which SharePoint libraries are approved for customer information before saving any of it to cloud storage. Not every library has the access controls customer files need.",
           },
         ],
       },
@@ -126,7 +126,7 @@ export const module7Lessons: Lesson[] = [
     challenge: [
       {
         type: "paragraph",
-        text: "Explore your OneDrive setup and practice understanding sync status. You can sign in to OneDrive on the web on BEOC classroom computers, but the OneDrive sync app in File Explorer may be blocked there.",
+        text: "Explore your OneDrive setup and practice understanding sync status. You can usually sign in to OneDrive on the web on a school computer, but the OneDrive sync app in File Explorer may be blocked there.",
       },
       {
         type: "list",
@@ -161,7 +161,7 @@ export const module7Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "Your supervisor needs to review a customer communication template you drafted before it goes live. The billing manager needs editing access to the monthly expense report. And a referring estimator's office has requested that you share the updated work order form — but only for viewing, not editing. All three require different sharing permissions, and all three must be handled without attaching files to email. This lesson teaches you the correct way to share through Microsoft 365.",
+            text: "Your supervisor needs to review a customer communication template you drafted before it goes live. The billing manager needs editing access to the monthly expense report. And a subcontractor's office has asked you to share the updated work order form — but only for viewing, not editing. All three require different sharing permissions, and all three must be handled without attaching files to email. This lesson teaches you the correct way to share through Microsoft 365.",
           },
         ],
       },
@@ -177,7 +177,7 @@ export const module7Lessons: Lesson[] = [
             items: [
               "To share a file from OneDrive: right-click the file in File Explorer (or on the OneDrive website) and select Share. In the Share window, type the recipient's name or email address in Add a name, group, or email, choose the permission (Can edit or Can view; Word documents also offer Can review, and work or school accounts offer Can't download), add an optional message, and select Send. The recipient receives an email with a link that opens the file in their browser or desktop app.",
               "Link-sharing is better than email attachment for collaboration — when you email an attachment, recipients each have their own copy, and version control becomes impossible if multiple people edit simultaneously. When you share a OneDrive link, everyone accesses the same single file. All changes are synchronized in real time and a single version history is maintained.",
-              "Permission levels control what recipients can do — 'Can view' allows the recipient to read the file but not make changes (use this for external parties who should only read the document, such as the referring estimator's office in the scenario above). 'Can edit' allows full editing rights (use this for internal colleagues who need to make changes). Never grant edit access to an external party for a document containing customer information without supervisor approval.",
+              "Permission levels control what recipients can do — 'Can view' allows the recipient to read the file but not make changes (use this for external parties who should only read the document, such as the subcontractor's office in the scenario above). 'Can edit' allows full editing rights (use this for internal colleagues who need to make changes). Never grant edit access to an external party for a document containing customer information without supervisor approval.",
               "Link settings, expiration, and passwords — in the Share window, select the gear next to Copy link to choose who the link works for: Anyone, People in your organization, People with existing access, or People you choose. Links that work for Anyone can also have an expiration date (the link stops working after it) and a password. Personal accounts need a Microsoft 365 subscription for those two options, and work or school organizations may turn options off. Never use an Anyone link for customer information; share it only with the specific people you choose.",
             ],
           },
@@ -192,7 +192,7 @@ export const module7Lessons: Lesson[] = [
             ],
             items: [
               { id: "a", text: "The billing manager updates the monthly expense report", bucket: "edit" },
-              { id: "b", text: "A referring estimator's office needs to read the updated work order form", bucket: "view" },
+              { id: "b", text: "A subcontractor's office needs to read the updated work order form", bucket: "view" },
               { id: "c", text: "Your co-worker is writing half of the new procedures document with you", bucket: "edit" },
               { id: "d", text: "The whole office needs to read the holiday schedule", bucket: "view" },
             ],
@@ -230,7 +230,7 @@ export const module7Lessons: Lesson[] = [
             items: [
               "To view and manage who has access to a file: right-click the file in OneDrive and select Manage access. Its People, Groups, and Links tabs show everyone with access, their permission, and the sharing links that exist. Change a person's permission, choose Remove direct access, remove a link, or select Stop sharing to remove everyone's access at once.",
               "Revoke access when it is no longer needed — when a staff member leaves the company, is reassigned, or when an external collaboration concludes, remove their access to shared files immediately. In a construction office, former employees retaining access to shared files is a potential data breach. Your IT department typically handles account deactivation, but knowing to request it is important.",
-              "Audit sharing regularly — quarterly, review the Manage Access panel for your most sensitive shared documents and confirm that all current access holders still have a legitimate need. Remove any who do not. This practice is a component of HIPAA's minimum necessary access principle.",
+              "Audit sharing regularly — quarterly, review the Manage Access panel for your most sensitive shared documents and confirm that all current access holders still have a legitimate need. Remove any who do not. This puts the need-to-know principle into practice: people get access only to what their work requires.",
             ],
           },
         ],
@@ -241,7 +241,7 @@ export const module7Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "Sharing a OneDrive or SharePoint link to a file containing PHI with an external party — even a referring estimator — may require a Business Associate Agreement to be in place between your practice and the recipient's organization. Do not share files containing customer information externally without confirming with your supervisor that the appropriate agreements and security controls are in place. The convenience of link sharing does not override HIPAA sharing restrictions. When in doubt, route the file through your organization's secure messaging or fax system instead.",
+            text: "Sharing a OneDrive or SharePoint link to a file containing private customer information with an outside party, even a trusted subcontractor, needs your supervisor's approval. New York's SHIELD Act expects a business to choose service providers that can protect the data and to require that protection in their contracts. Do not share files containing customer information externally without confirming with your supervisor that the right agreements and security controls are in place. The convenience of link sharing does not override company sharing rules. When in doubt, send the file through the company's approved secure method instead.",
           },
         ],
       },
@@ -250,7 +250,7 @@ export const module7Lessons: Lesson[] = [
         blocks: [
           {
             type: "tip",
-            text: "AI Task: Ask an AI assistant: 'Explain Microsoft 365 file sharing best practices for a construction office. Include: when to share via link vs. email attachment, how to set appropriate permissions for different recipients (internal staff vs. external estimators vs. vendors), when to set link expiration dates, and how to revoke access. Make the guidance practical and specific to healthcare.' Compare the response to your office's current sharing practices and identify any gaps.",
+            text: "AI Task: Ask an AI assistant: 'Explain Microsoft 365 file sharing best practices for a construction office. Include: when to share via link vs. email attachment, how to set appropriate permissions for different recipients (internal staff vs. subcontractors vs. vendors), when to set link expiration dates, and how to revoke access. Make the guidance practical and specific to a contracting company.' Compare the response to your office's current sharing practices and identify any gaps.",
           },
         ],
       },
@@ -259,7 +259,7 @@ export const module7Lessons: Lesson[] = [
         blocks: [
           {
             type: "knowledge-check",
-            question: "A referring estimator's office asks you to share the updated work order form so they can see the latest version at any time. What is the correct sharing approach?",
+            question: "A subcontractor's office asks you to share the updated work order form so they can see the latest version at any time. What is the correct sharing approach?",
             options: [
               "Email the work order form as a PDF attachment — do not share live links externally",
               "Share a OneDrive link with 'Can view' permission and set an expiration date, after confirming with your supervisor that this is compliant with your data sharing agreements",
@@ -274,7 +274,7 @@ export const module7Lessons: Lesson[] = [
     challenge: [
       {
         type: "paragraph",
-        text: "Practice sharing files with appropriate permission levels. OneDrive on the web works on BEOC classroom computers; work with a classmate.",
+        text: "Practice sharing files with appropriate permission levels. OneDrive on the web usually works on school computers; work with a classmate.",
       },
       {
         type: "list",
@@ -389,7 +389,7 @@ export const module7Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "Teams messages and meeting recordings are stored and may be retained as part of your organization's communication records. Do not use Teams chat for personal conversations, complaints about colleagues, or any communication that would be inappropriate in a formal written memo — because Teams messages are just as retrievable as email for compliance and HR investigations. In a construction office context, do not share customer PHI in Teams unless your IT department has confirmed that your Teams environment meets HIPAA security requirements and is covered by a Business Associate Agreement.",
+            text: "Teams messages and meeting recordings are stored and may be retained as part of your organization's communication records. Do not use Teams chat for personal conversations, complaints about colleagues, or any communication that would be inappropriate in a formal written memo — because Teams messages are just as retrievable as email for compliance and HR investigations. In a construction office context, do not share private customer information in Teams unless your IT department has confirmed that the company's Teams setup is approved for it.",
           },
         ],
       },
@@ -398,7 +398,7 @@ export const module7Lessons: Lesson[] = [
         blocks: [
           {
             type: "tip",
-            text: "AI Task: Ask an AI assistant: 'Create a Microsoft Teams Quick Start Guide for a new construction office front desk assistant who has never used Teams before. Include: how to send a chat message, how to join a scheduled meeting, how to share a file in a channel, how to use @mentions correctly, and 3 important etiquette rules for a professional healthcare environment.' Customize the guide with your team name and channel names from your actual Teams workspace.",
+            text: "AI Task: Ask an AI assistant: 'Create a Microsoft Teams Quick Start Guide for a new construction office front desk assistant who has never used Teams before. Include: how to send a chat message, how to join a scheduled meeting, how to share a file in a channel, how to use @mentions correctly, and 3 important etiquette rules for a professional office.' Customize the guide with your team name and channel names from your actual Teams workspace.",
           },
         ],
       },
@@ -422,7 +422,7 @@ export const module7Lessons: Lesson[] = [
     challenge: [
       {
         type: "paragraph",
-        text: "Complete a guided exploration of Microsoft Teams' core features. BEOC classroom computers can't sign in to Teams, so on a school computer, do this in the Challenge Lab below.",
+        text: "Complete a guided exploration of Microsoft Teams' core features. Many school computers can't sign in to Teams, so on a school computer, do this in the Challenge Lab below.",
       },
       {
         type: "list",
@@ -457,7 +457,7 @@ export const module7Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "A staff member at a nearby office signed into their work Microsoft 365 account from a personal laptop at a coffee shop using the coffee shop's public Wi-Fi. Their account was later compromised — a hacker used the session to access shared customer files in Teams and export a list of customer names and appointment dates. The breach affected 400 customers and triggered a HIPAA notification process that cost the office over $40,000 to manage. Every decision in this lesson is about preventing exactly this kind of incident.",
+            text: "A staff member at a nearby office signed into their work Microsoft 365 account from a personal laptop at a coffee shop using the coffee shop's public Wi-Fi. Their account was later compromised — a hacker used the session to access shared customer files in Teams and export a list of customer names, addresses, and the bank account numbers from their check payments. The breach affected 400 customers and triggered New York's data breach notification process, which cost the office over $40,000 to manage. Every decision in this lesson is about preventing exactly this kind of incident.",
           },
         ],
       },
@@ -471,7 +471,7 @@ export const module7Lessons: Lesson[] = [
           {
             type: "list",
             items: [
-              "Use Multi-Factor Authentication (MFA) — MFA adds a second verification step after your password when you sign in (typically a code sent to your phone or an authenticator app notification), so a stolen password alone is much less useful to an attacker. Many healthcare employers require MFA, and it is a widely recommended safeguard. HIPAA's Security Rule does not name MFA today; HHS has proposed an update that would require it, but that rule is not final. If your organization offers MFA as an option, turn it on.",
+              "Use Multi-Factor Authentication (MFA) — MFA adds a second verification step after your password when you sign in (typically a code sent to your phone or an authenticator app notification), so a stolen password alone is much less useful to an attacker. Many employers require MFA, and it is one of the most widely recommended safeguards for any business that keeps customer information. If your organization offers MFA as an option, turn it on.",
               "Avoid signing in to your work Microsoft 365 account on public computers — computers in libraries, hotel business centers, or other public places may have malware that captures what you type. If you must use a shared computer (such as a classroom computer), don't choose to stay signed in, sign out when you finish, and close the browser. For remote work, use the device and network your organization approves.",
               "Sign out of cloud accounts when done on a non-work device — in Outlook web, Teams web, or SharePoint, click your account icon and select Sign Out. Close the browser after signing out. This prevents session persistence that can be exploited on a shared or family device.",
               "Change your password immediately if you suspect a compromise — if you notice unfamiliar sign-in activity (check Recent Activity at myaccount.microsoft.com), change your password immediately and notify IT. Speed matters in credential compromise scenarios — the faster the password changes, the shorter the attacker's window.",
@@ -491,7 +491,7 @@ export const module7Lessons: Lesson[] = [
             items: [
               "Check the connection before you sign in — look for https and the lock icon in the address bar, make sure the Wi-Fi name is the one the business actually offers (ask staff), and never type your work password on a page you reached from an unexpected link. Encryption doesn't protect you from a fake website.",
               "Follow your organization's remote-access rules — many construction offices require a VPN (Virtual Private Network) or an approved device for job systems outside the office. If your office provides a VPN, use it whenever its policy says to. Keep multifactor authentication on, and keep your device's software up to date.",
-              "The office Wi-Fi is more secure than public Wi-Fi, but is not impenetrable — avoid transmitting sensitive information over the showroom guest Wi-Fi (which is the same network customers use). All clinical and administrative work should use the staff-only network.",
+              "The office Wi-Fi is more secure than public Wi-Fi, but is not impenetrable — avoid transmitting sensitive information over the showroom guest Wi-Fi (which is the same network customers use). All office work should use the staff-only network.",
             ],
           },
         ],
@@ -508,7 +508,7 @@ export const module7Lessons: Lesson[] = [
             items: [
               "Audit your shared files regularly — check the Manage Access panel for any file you have shared (as covered in the previous lesson) every quarter. Remove access from anyone who no longer needs it. In a contracting company with staff turnover, outdated sharing permissions accumulate quickly.",
               "Use 'View' access by default for external sharing — when in doubt about which permission level to grant an external party, always start with 'Can view.' Upgrade to 'Can edit' only when you have a specific, confirmed need. It is easy to upgrade permissions; it is harder to undo damage from edit access that should not have been granted.",
-              "Report accidental sharing immediately — if you accidentally shared a file with the wrong person (especially a file containing PHI), notify your supervisor and IT immediately. Do not wait to see if the recipient noticed. In a HIPAA breach scenario, the timeliness of the notification and response is a factor in regulatory assessment. Early, transparent reporting is always the correct response to accidental disclosure.",
+              "Report accidental sharing immediately — if you accidentally shared a file with the wrong person (especially a file containing private customer information), notify your supervisor and IT immediately. Do not wait to see if the recipient noticed. If it turns out to be a data breach, New York law gives the company 30 days from discovering it to notify the affected customers, and every day you wait uses up part of that time. Early, transparent reporting is always the correct response to accidental disclosure.",
             ],
           },
           {
@@ -586,7 +586,7 @@ export const module7Lessons: Lesson[] = [
       {
         type: "callout",
         variant: "success",
-        text: "Deliverable: Submit your Security info screenshot, sign-in activity screenshot, sharing permissions table, and Cloud Security Checklist to your instructor or course folder. On a school computer, submit your Challenge Lab results page (Print or save results) in place of the two screenshots and the table, plus your checklist. This cloud security audit is the type of regular review that HIPAA Security Rule compliance programs require — and completing it once builds the habit of doing it regularly.",
+        text: "Deliverable: Submit your Security info screenshot, sign-in activity screenshot, sharing permissions table, and Cloud Security Checklist to your instructor or course folder. On a school computer, submit your Challenge Lab results page (Print or save results) in place of the two screenshots and the table, plus your checklist. This cloud security audit is the kind of regular check the SHIELD Act's reasonable safeguards call for, since the law lists regularly testing and monitoring key controls. Completing it once builds the habit of doing it regularly.",
       },
     ],
   },

@@ -15,7 +15,7 @@ export const module5Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "The front desk at Harborline Builders checks in 40 to 60 customers a day. Each check-in means typing a name, a date of birth, an insurance member ID, and visit details. Suppose a check-in takes about 60 words of typing. At 25 words per minute (WPM), that is about 2.4 minutes of typing; at 50 WPM, about 1.2 minutes. Across 50 check-ins, the difference is about an hour a day. Speed is only half of it: a hunt-and-peck typist looks down for every key and has to find their place on the screen again after each glance, which is exactly when digits get swapped. A touch typist keeps their eyes on the screen and the source document and catches mistakes as they happen.",
+            text: "The front desk at Harborline Builders logs 40 to 60 customer calls and walk-ins a day. Each one means typing a name, an address, a phone number, and job details. Suppose an entry takes about 60 words of typing. At 25 words per minute (WPM), that is about 2.4 minutes of typing; at 50 WPM, about 1.2 minutes. Across 50 entries, the difference is about an hour a day. Speed is only half of it: a hunt-and-peck typist looks down for every key and has to find their place on the screen again after each glance, which is exactly when digits get swapped. A touch typist keeps their eyes on the screen and the source document and catches mistakes as they happen.",
           },
         ],
       },
@@ -87,7 +87,7 @@ export const module5Lessons: Lesson[] = [
             items: [
               "Accuracy before speed. In the early stages, focus on pressing the correct key with the correct finger, not on going fast. Speed comes as accuracy becomes automatic, while practicing faster than you can type accurately builds the wrong habits. Aim for 95% accuracy or better before you push for speed; the Typing Lab's key lessons do not pass a drill below 95%.",
               "Short, regular sessions work better than occasional long ones. Twenty minutes of focused practice on most days builds skill faster than one three-hour session a week. At Harborline Builders, new staff practice for a few minutes at the start of each shift.",
-              "Practice in the Typing Lab. BEOC Digital's Typing Lab has 28 key lessons that start at the home row and add a few keys at a time, 1- to 5-minute timed tests with construction office passages, and workplace drills for data entry, the numeric keypad, and trade terms. It saves your progress in your browser, so you can see your improvement over time, and nothing you type is sent anywhere.",
+              "Practice in the Typing Lab. The academy's Typing Lab has 28 key lessons that start at the home row and add a few keys at a time, 1- to 5-minute timed tests with construction office passages, and workplace drills for data entry, the numeric keypad, and trade terms. It saves your progress in your browser, so you can see your improvement over time, and nothing you type is sent anywhere.",
               "Resist looking at the keyboard. This is the hardest discipline and the most important. Every glance down breaks the eye-to-screen flow that makes typing efficient. If you feel lost, stop, find the bumps on F and J by feel, and continue. The urge to look fades with practice.",
             ],
           },
@@ -116,7 +116,7 @@ export const module5Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "Typing errors in customer records have real consequences. A transposed digit in a date of birth can get an insurance claim denied, and a misspelled medication name in a note can affect customer care. As your speed grows, never trade accuracy for speed in clinical data entry. A typo in a practice letter is a minor embarrassment; a typo in a customer record can become a medical error. Accuracy always comes first in JobTrack and billing systems.",
+            text: "Typing errors in customer records have real consequences. A transposed digit in a house number can send a crew to the wrong address, and a wrong measurement on an order can bring the wrong materials to the job. As your speed grows, never trade accuracy for speed in data entry. A typo in a newsletter is a minor embarrassment; a typo in a work order can cost a day of work. Accuracy always comes first in JobTrack and billing systems.",
           },
         ],
       },
@@ -278,7 +278,7 @@ export const module5Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "Windows logo key+L should become the most automatic of all your keyboard habits at Harborline Builders. Every time you stand up from your workstation, to help a customer at the window, answer a phone across the room, or grab something from the printer, lock your screen first. A customer record left visible on an unlocked, unattended screen exposes protected health information even if no one happens to look. Make Windows+L as automatic as standing up.",
+            text: "Windows logo key+L should become the most automatic of all your keyboard habits at Harborline Builders. Every time you stand up from your workstation, to help a customer at the window, answer a phone across the room, or grab something from the printer, lock your screen first. A customer record left visible on an unlocked, unattended screen exposes the customer's private information even if no one happens to look. Make Windows+L as automatic as standing up.",
           },
         ],
       },
@@ -346,7 +346,7 @@ export const module5Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "A billing staff member at Harborline Builders submitted an insurance claim for customer John R. Martin, but the date of birth in his registration read January 12 instead of January 21. The insurance company denied the claim because the date did not match its records. The billing team had to find the mistake, correct the registration, and send a corrected claim, and the payment was delayed for weeks. The error took seconds to make and hours to fix. This lesson teaches the habits that stop errors like this before they are saved.",
+            text: "A billing staff member at Harborline Builders sent Metro Property Management an invoice for a repair at one of its buildings, but the job number on the invoice read 4521 instead of 4512. Metro's payables team rejected the invoice because the number did not match its purchase order. The billing team had to find the mistake, correct the record, and send a corrected invoice, and the payment was delayed for weeks. The error took seconds to make and hours to fix. This lesson teaches the habits that stop errors like this before they are saved.",
           },
         ],
       },
@@ -355,15 +355,15 @@ export const module5Lessons: Lesson[] = [
         blocks: [
           {
             type: "paragraph",
-            text: "In casual typing, a small error rate is acceptable. In a construction office, accurate data is a clinical and financial requirement, because errors in customer records, billing, and scheduling have real consequences:",
+            text: "In casual typing, a small error rate is acceptable. In a construction office, accurate data is a safety and financial requirement, because errors in customer records, billing, and scheduling have real consequences:",
           },
           {
             type: "list",
             items: [
               "Double-check every number. Numbers are the most error-prone data in manual entry because transpositions (12 instead of 21) are easy to make and hard to spot. Read each number back against the source document before you move to the next field. It takes three seconds and can save hours.",
-              "Verify the spelling of names. A customer named 'Gonzalez' entered as 'Gonzales' will not match the insurance company's records, and the claim can be rejected. Confirm the spelling of customer, estimator, and medication names against the official source: the signed contract, the photo ID, or the prescription.",
-              "Copy and paste long codes when you can. Insurance member IDs and authorization numbers are often long strings of letters and digits. (An estimator's NPI, the National Estimator Identifier, is always 10 digits.) If the code is available digitally, copying it removes the chance of a typing error.",
-              "Enter data once and reuse it. If the same insurance ID must appear in three fields, enter it once and copy it to the others instead of retyping it three times. Data entered once stays consistent.",
+              "Verify the spelling of names. A customer named 'Gonzalez' entered as 'Gonzales' will not match the account or the permit, and an invoice or permit application can be rejected. Confirm the spelling of customer, supplier, and street names against the official source: the signed contract, the photo ID, or the permit.",
+              "Copy and paste long codes when you can. Permit numbers, account numbers, and product SKUs are often long strings of letters and digits. If the code is available digitally, copying it removes the chance of a typing error.",
+              "Enter data once and reuse it. If the same permit number must appear in three fields, enter it once and copy it to the others instead of retyping it three times. Data entered once stays consistent.",
             ],
           },
         ],
@@ -380,7 +380,7 @@ export const module5Lessons: Lesson[] = [
             items: [
               "Gather all source documents before you start. For a new customer registration, that means the photo ID, the signed contract, and the completed intake form. Starting with missing information leads to guessing, interruptions, and half-filled forms.",
               "Work left to right and top to bottom through every form. JobTrack and billing screens are designed to be completed in order, and jumping around makes it easy to skip a required field. If you cannot fill a field yet, flag it clearly and come back to it.",
-              "Read it back. After entering critical data (customer ID, date of birth, procedure code, medication), stop and read every field back against the source document before you save. This one habit catches most data entry errors.",
+              "Read it back. After entering critical data (customer ID, address, measurements, quantities), stop and read every field back against the source document before you save. This one habit catches most data entry errors.",
               "Use the Tab key. In most forms and JobTrack systems, Tab moves to the next field and Shift+Tab moves back. Tab-driven entry is faster than clicking and keeps your hands in typing position.",
             ],
           },
@@ -403,7 +403,7 @@ export const module5Lessons: Lesson[] = [
             type: "list",
             items: [
               "In JobTrack, follow your office's correction process. The history of changes is part of the job file, so job systems usually do not let you simply overwrite customer data. The typical process adds a correction, marks the original entry as corrected, and records who made the change and when.",
-              "For billing, a corrected claim replaces the original claim; it is not a second claim. Check with your billing supervisor before sending one so it is processed correctly and does not create a duplicate charge.",
+              "For billing, a corrected invoice replaces the original invoice; it is not a second invoice. Check with your billing supervisor before sending one so it is handled correctly and does not create a duplicate charge.",
               "Report corrections you discover. If you find an error someone else made, do not fix it silently. Tell your supervisor what was wrong and what you changed. This creates an audit trail and can reveal a training need or a system problem.",
             ],
           },
@@ -415,7 +415,7 @@ export const module5Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "Accurate data entry in a construction office is a customer safety issue, not just an efficiency issue. A wrong medication dose, a missing allergy, or a transposed date of birth can harm a customer and create liability for the practice. If you are not sure an entry is correct, do not guess and move on. Stop, verify, and ask your supervisor. An incomplete record that you flag for follow-up is far better than a complete record with a wrong value.",
+            text: "Accurate data entry in a construction office is a safety and money issue, not just an efficiency issue. A wrong size on a material order, a missing note about a gas line, or a transposed address can put a crew at risk and create liability for the company. If you are not sure an entry is correct, do not guess and move on. Stop, verify, and ask your supervisor. An incomplete record that you flag for follow-up is far better than a complete record with a wrong value.",
           },
         ],
       },
@@ -424,7 +424,7 @@ export const module5Lessons: Lesson[] = [
         blocks: [
           {
             type: "tip",
-            text: "AI Task: Ask an AI assistant such as Microsoft Copilot or ChatGPT: 'Create a data entry quality checklist for a construction office front desk assistant. Include separate sections for customer registration, insurance information, appointment scheduling, and billing codes, with 3 to 5 specific verification steps in each.' Edit the checklist to match what you learned in this lesson and keep it at your workstation.",
+            text: "AI Task: Ask an AI assistant such as Microsoft Copilot or ChatGPT: 'Create a data entry quality checklist for a construction office front desk assistant. Include separate sections for new customer intake, job details, appointment scheduling, and invoicing, with 3 to 5 specific verification steps in each.' Edit the checklist to match what you learned in this lesson and keep it at your workstation.",
           },
         ],
       },
@@ -433,7 +433,7 @@ export const module5Lessons: Lesson[] = [
         blocks: [
           {
             type: "knowledge-check",
-            question: "You just entered a customer's 12-digit insurance member ID into JobTrack. What should you do next?",
+            question: "You just entered a customer's 12-digit account number into JobTrack. What should you do next?",
             options: [
               "Move to the next field immediately to save time",
               "Ask the customer to read the ID aloud again",
@@ -536,7 +536,7 @@ export const module5Lessons: Lesson[] = [
             type: "list",
             items: [
               "Find your weakest keys and drill them. The Typing Lab's test results list your problem keys and link to the key lesson for each one. Often these are reach keys far from the home row, such as the number row and the keys your pinkies reach. Spend the first few minutes of a session on them before moving to full passages.",
-              "Practice with real office content. Typing real workplace text (customer names, appointment confirmations, insurance terms, and phrases like 'permit verification required') makes your improvement show up directly at work. Every Typing Lab passage and drill is written from a construction office.",
+              "Practice with real office content. Typing real workplace text (customer names, appointment confirmations, trade terms, and phrases like 'permit verification required') makes your improvement show up directly at work. Every Typing Lab passage and drill is written from a construction office.",
               "Alternate speed and accuracy. Try a short burst at your top speed to push your ceiling (the Typing Lab's pace car race is good for this), then a longer session slightly slower with the goal of zero errors. The burst stretches your speed; the slower session locks in accuracy.",
               "Track progress over many tests. Take a timed test at about the same time of day a few times a week. Progress is not a straight line, and some days will be flat or lower. The trend across many tests, which the Typing Lab's My Progress page charts for you, is the true measure.",
             ],
@@ -553,14 +553,14 @@ export const module5Lessons: Lesson[] = [
           {
             type: "list",
             items: [
-              "Common trade terms to practice: hypertension, hyperlipidemia, gastroesophageal, myocardial infarction, electrocardiogram, pharmaceutical, immunization, ophthalmology, otolaryngology, endocrinology, orthopedic, neurological, cardiovascular, and gastrointestinal. These words appear constantly in notes, billing descriptions, and work order letters.",
-              "Some abbreviations are too easy to misread. The Joint Commission, which accredits hospitals, keeps an official 'Do Not Use' list of abbreviations that have caused errors. For example, 'q.d.' (daily) has been mistaken for 'q.i.d.' (four times a day), so the list says to write 'daily' instead. Use only the abbreviations your office has approved, and read abbreviations back the way you read back numbers.",
+              "Common trade terms to practice: reciprocating saw, oriented strand board, pressure-treated, galvanized, load-bearing, joist hanger, ground-fault circuit interrupter, polyvinyl chloride, certificate of occupancy, and polyurethane. These words appear constantly in estimates, material orders, and work orders.",
+              "Some abbreviations and symbols are too easy to misread. A foot mark (') and an inch mark (\") look almost alike, so 10' and 10\" can be confused, and that is a difference of twelve times. When in doubt, write 'ft' and 'in'. Use only the abbreviations your office has approved, and read abbreviations back the way you read back numbers.",
               "Let Word's AutoCorrect type long names for you. In Word for Microsoft 365, AutoCorrect can expand a short code into a full phrase, such as 'lma' into 'Harborline Builders'. Select File > Options > Proofing > AutoCorrect Options, type the code in the Replace box and the full text in the With box, then select Add. Choose codes that are not real words, so they never expand by accident.",
             ],
           },
           {
             type: "link",
-            href: "/typing-lab/drills/medical-terms",
+            href: "/typing-lab/drills/trade-terms",
             label: "Practice these terms: Typing Lab, trade terms drill",
           },
         ],
@@ -571,7 +571,7 @@ export const module5Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "Practice only with fictional data. The Typing Lab uses made-up customers and numbers and does not send what you type anywhere. Never type or paste real customer names, ID numbers, or any other protected health information (PHI) into a practice website, a typing game, or any app your employer has not approved. Putting real PHI into an unapproved site is a privacy breach, whether or not the site saves it.",
+            text: "Practice only with fictional data. The Typing Lab uses made-up customers and numbers and does not send what you type anywhere. Never type or paste real customer names, ID numbers, or any other private customer information into a practice website, a typing game, or any app your employer has not approved. Putting real customer information into an unapproved site breaks company policy and exposes it, whether or not the site saves it.",
           },
         ],
       },
@@ -580,7 +580,7 @@ export const module5Lessons: Lesson[] = [
         blocks: [
           {
             type: "tip",
-            text: "AI Task: Ask an AI assistant such as Microsoft Copilot or ChatGPT: 'Generate 20 realistic but fully fictional customer registration entries for typing practice. Each entry should include a first name, last name, date of birth, street address, phone number using the 555-01XX range, a made-up insurance company name, and a member ID. Make everything clearly fictional.' Type the list into a Word table using Tab to move between cells, then read each row back.",
+            text: "AI Task: Ask an AI assistant such as Microsoft Copilot or ChatGPT: 'Generate 20 realistic but fully fictional customer registration entries for typing practice. Each entry should include a first name, last name, date of birth, street address, phone number using the 555-01XX range, a made-up job type, and a job number. Make everything clearly fictional.' Type the list into a Word table using Tab to move between cells, then read each row back.",
           },
         ],
       },
@@ -593,7 +593,7 @@ export const module5Lessons: Lesson[] = [
             options: [
               "55 WPM, because speed is the priority in a busy front office",
               "40 WPM with 99% accuracy, because accuracy is critical for customer data and 40 WPM keeps up with most front desk work",
-              "Both are equally acceptable for clinical data entry",
+              "Both are equally acceptable for customer data entry",
               "Neither, because both should reach 70 WPM before working with customer data",
             ],
             correctIndex: 1,
@@ -637,7 +637,7 @@ export const module5Lessons: Lesson[] = [
       },
       {
         type: "link",
-        href: "/typing-lab/drills/medical-terms",
+        href: "/typing-lab/drills/trade-terms",
         label: "Open the Typing Lab: trade terms drill",
       },
       {

@@ -26,7 +26,7 @@ export const outlookModule3Lessons: Lesson[] = [
           {
             type: "scenario",
             role: "You are organizing the Harborline front desk mailbox.",
-            text: "The Inbox has 140 messages: work order confirmations, insurance notices from three carriers, vendor invoices, newsletters, and a few messages that actually need you today. Denise asks for a system so that anyone covering the desk can find a work order in seconds.",
+            text: "The Inbox has 140 messages: work order confirmations, payment notices from three property managers, vendor invoices, newsletters, and a few messages that actually need you today. Denise asks for a system so that anyone covering the desk can find a work order in seconds.",
             task: "Build a short list of folders that matches the work, and keep the Inbox for messages that still need action.",
           },
           {
@@ -39,7 +39,7 @@ export const outlookModule3Lessons: Lesson[] = [
             columns: ["Folder", "What goes in it"],
             rows: [
               ["Work Orders", "Work order requests and confirmations from other offices"],
-              ["Insurance & Billing › Metro Property Management", "Claim and permit approval messages, one subfolder per busy sender"],
+              ["Invoices & Payments › Metro Property Management", "Payment and permit approval messages, one subfolder per busy sender"],
               ["Vendors", "Quotes, orders and invoices"],
               ["Staff & Internal", "Schedules and procedures from coworkers"],
               ["Newsletters", "Subscriptions you read later (a rule can fill this for you)"],
@@ -55,7 +55,7 @@ export const outlookModule3Lessons: Lesson[] = [
             type: "list",
             items: [
               "Top-level folder: right-click your email address in the folder pane (or point to it and select More options) and choose Create new folder. Type the name and press Enter. You can also select Create new folder at the bottom of your folder list.",
-              "Subfolder: right-click the folder it belongs in, such as Inbox or Insurance & Billing, and choose Create new subfolder.",
+              "Subfolder: right-click the folder it belongs in, such as Inbox or Invoices & Payments, and choose Create new subfolder.",
               "Move a message: select it, then Home tab › Move to, and pick the folder. You can also drag it onto the folder, or right-click it › Move.",
               "Move several at once: click the first message, then hold Ctrl and click the others. Shift+click selects everything between two messages.",
               "Rename or delete a folder you made: right-click it. Built-in folders such as Inbox and Sent Items can't be renamed or deleted.",
@@ -79,13 +79,13 @@ export const outlookModule3Lessons: Lesson[] = [
             prompt: "Drag each message into the folder where you would file it.",
             buckets: [
               { id: "ref", label: "Work Orders" },
-              { id: "ins", label: "Insurance & Billing" },
+              { id: "ins", label: "Invoices & Payments" },
               { id: "ven", label: "Vendors" },
               { id: "inbox", label: "Leave in Inbox" },
             ],
             items: [
               { id: "m1", text: "Electrical subcontractor: \"Work order received, we will call the customer\"", bucket: "ref" },
-              { id: "m2", text: "Metro Property Management: \"Claim 48213 processed\"", bucket: "ins" },
+              { id: "m2", text: "Metro Property Management: \"Invoice 48213 paid\"", bucket: "ins" },
               { id: "m3", text: "BrightPath: \"Invoice BP-20817\"", bucket: "ven" },
               { id: "m4", text: "Anita Patel: \"Please call the customer back today\"", bucket: "inbox" },
               { id: "m5", text: "Metro Property Management: \"Permit approval needed\" (you must act)", bucket: "inbox" },
@@ -104,15 +104,15 @@ export const outlookModule3Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "Folders don't change who can see a message, and they don't replace your company's records rules. Keep email about customer care, claims and work orders in the company mailbox, never in personal email or a USB drive.",
+            text: "Folders don't change who can see a message, and they don't replace your company's records rules. Keep email about customers, invoices and work orders in the company mailbox, never in personal email or a USB drive.",
           },
           {
             type: "worked-example",
             title: "Setting up for the next person on the desk",
             task: "Make the Harborline mailbox easy for whoever covers the front desk tomorrow.",
             steps: [
-              { move: "Create Work Orders under the Inbox, and Metro Property Management under Insurance & Billing.", why: "Folders named for the work answer the questions people actually ask." },
-              { move: "Ctrl+click both Metro claim messages and move them together.", why: "Moving in batches is faster and keeps related messages together." },
+              { move: "Create Work Orders under the Inbox, and Metro Property Management under Invoices & Payments.", why: "Folders named for the work answer the questions people actually ask." },
+              { move: "Ctrl+click both Metro payment messages and move them together.", why: "Moving in batches is faster and keeps related messages together." },
               { move: "Add Work Orders to Favorites.", why: "Work Orders are checked many times a day; Favorites keeps the folder at the top." },
               { move: "Archive the newsletter you already read.", why: "It's finished but harmless to keep. The Inbox now shows only work left to do." },
             ],
@@ -125,8 +125,8 @@ export const outlookModule3Lessons: Lesson[] = [
         blocks: [
           {
             type: "knowledge-check",
-            question: "How do you make a folder inside Insurance & Billing in new Outlook?",
-            options: ["Folder tab › New Folder", "Right-click Insurance & Billing › Create new subfolder", "Settings › Mail › Folders", "Drag a message onto the folder"],
+            question: "How do you make a folder inside Invoices & Payments in new Outlook?",
+            options: ["Folder tab › New Folder", "Right-click Invoices & Payments › Create new subfolder", "Settings › Mail › Folders", "Drag a message onto the folder"],
             correctIndex: 1,
             explanation: "Right-click the folder that will hold the new one and choose Create new subfolder.",
             optionRationales: [
@@ -139,11 +139,11 @@ export const outlookModule3Lessons: Lesson[] = [
           {
             type: "knowledge-check",
             question: "Which message should stay in the Inbox?",
-            options: ["A processed claim notice", "An invoice that was already paid", "An estimator's request to call a customer back today", "A newsletter you read"],
+            options: ["A processed payment notice", "An invoice that was already paid", "An estimator's request to call a customer back today", "A newsletter you read"],
             correctIndex: 2,
             explanation: "The Inbox holds work that isn't done yet. The callback still needs you.",
             optionRationales: [
-              "A processed claim is finished; file it.",
+              "A paid invoice is finished; file it.",
               "A paid invoice is finished; file it under Vendors.",
               "Correct. It still needs action.",
               "A read newsletter can be archived or deleted.",
@@ -217,7 +217,7 @@ export const outlookModule3Lessons: Lesson[] = [
             prompt: "Match each situation to the tool that handles it best.",
             items: [
               { id: "c1", text: "Category", match: "Show at a glance which messages are for billing" },
-              { id: "c2", text: "Flag", match: "Remind yourself to call an insurance company tomorrow" },
+              { id: "c2", text: "Flag", match: "Remind yourself to call a property manager tomorrow" },
               { id: "c3", text: "Pin", match: "Keep the office procedure list at the top of the Inbox" },
               { id: "c4", text: "Snooze", match: "Hide next week's agenda until next week" },
             ],
@@ -339,7 +339,7 @@ export const outlookModule3Lessons: Lesson[] = [
           {
             type: "scenario",
             role: "You manage the Harborline front desk inbox.",
-            text: "Every Monday a newsletter arrives. Every day Metro Property Management sends claim notices, and BrightPath sends a promotion. You file them by hand every time.",
+            text: "Every Monday a newsletter arrives. Every day Metro Property Management sends payment notices, and BrightPath sends a promotion. You file them by hand every time.",
             task: "Turn the filing you do by hand into rules, and use Sweep to clear the backlog.",
           },
           {
@@ -364,7 +364,7 @@ export const outlookModule3Lessons: Lesson[] = [
           {
             type: "image",
             src: `${IMG}/rules-settings.png`,
-            alt: "Settings, Mail, Rules in new Outlook with a rule named Metro claims: condition From claims@metropm.example.com, action Move to Insurance & Billing, and the Run rule now button",
+            alt: "Settings, Mail, Rules in new Outlook with a rule named Metro payments: condition From payables@metropm.example.com, action Move to Invoices & Payments, and the Run rule now button",
             caption: "Settings › Mail › Rules. The play button runs a rule on messages already in your Inbox.",
           },
           {
@@ -384,8 +384,8 @@ export const outlookModule3Lessons: Lesson[] = [
             items: [
               { id: "r1", text: "Open Settings › Mail › Rules" },
               { id: "r2", text: "Select Add new rule and name it" },
-              { id: "r3", text: "Add a condition: From claims@metropm.example.com" },
-              { id: "r4", text: "Add an action: Move to Insurance & Billing" },
+              { id: "r3", text: "Add a condition: From payables@metropm.example.com" },
+              { id: "r4", text: "Add an action: Move to Invoices & Payments" },
               { id: "r5", text: "Select Save" },
               { id: "r6", text: "Select Run rule now to file the messages you already have" },
             ],
@@ -411,7 +411,7 @@ export const outlookModule3Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "Don't sweep or rule-delete mail that might be a record, such as claim notices or inspection messages. Move those to a folder instead, and delete only mail with no future value.",
+            text: "Don't sweep or rule-delete mail that might be a record, such as payment notices or inspection messages. Move those to a folder instead, and delete only mail with no future value.",
           },
         ],
       },
@@ -496,7 +496,7 @@ export const outlookModule3Lessons: Lesson[] = [
           {
             type: "scenario",
             role: "You are answering the phones at the Harborline front desk.",
-            text: "A customer calls about claim 48213. Keisha wants to know which spreadsheets she sent you this month. Luis can't find the paint room log he emailed weeks ago, which someone archived.",
+            text: "A customer calls about invoice 48213. Keisha wants to know which spreadsheets she sent you this month. Luis can't find the paint room log he emailed weeks ago, which someone archived.",
             task: "Find each message in under a minute, without scrolling.",
           },
           {
@@ -516,10 +516,10 @@ export const outlookModule3Lessons: Lesson[] = [
             rows: [
               ["from:keisha", "Messages from Keisha"],
               ["from:\"Keisha Grant\"", "Messages from a full name (quotes around names with spaces)"],
-              ["subject:claim", "Messages with \"claim\" in the subject"],
+              ["subject:invoice", "Messages with \"invoice\" in the subject"],
               ["hasattachment:yes", "Messages with attachments"],
               ["received:\"this week\"", "Messages received this week"],
-              ["claim AND metro", "Messages with both words (AND, OR and NOT must be in capital letters)"],
+              ["invoice AND metro", "Messages with both words (AND, OR and NOT must be in capital letters)"],
             ],
           },
           {
@@ -529,7 +529,7 @@ export const outlookModule3Lessons: Lesson[] = [
             prompt: "Match each request to the search that finds it.",
             items: [
               { id: "s1", text: "from:keisha hasattachment:yes", match: "Keisha's messages that have files attached" },
-              { id: "s2", text: "48213", match: "Anything about claim number 48213" },
+              { id: "s2", text: "48213", match: "Anything about invoice number 48213" },
               { id: "s3", text: "subject:work order", match: "Messages with \"work order\" in the subject" },
               { id: "s4", text: "paint room log", match: "Luis's archived temperature log" },
             ],
@@ -551,7 +551,7 @@ export const outlookModule3Lessons: Lesson[] = [
           },
           {
             type: "tip",
-            text: "Never search by a customer's full name and address on a shared screen where others can see the results. Use claim numbers or account numbers when you can.",
+            text: "Never search by a customer's full name and address on a shared screen where others can see the results. Use invoice numbers or job numbers when you can.",
           },
         ],
       },
@@ -626,7 +626,7 @@ export const outlookModule3Lessons: Lesson[] = [
           {
             type: "scenario",
             role: "You process billing mail at the Harborline front desk.",
-            text: "Each time you finish with a billing message you do the same three clicks: mark it read, open Move to, choose Insurance & Billing. You do it thirty times a day.",
+            text: "Each time you finish with a billing message you do the same three clicks: mark it read, open Move to, choose Invoices & Payments. You do it thirty times a day.",
             task: "Turn those clicks into one quick step, and set up Focused Inbox so billing and inspection notices don't get lost under newsletters.",
           },
           {
@@ -635,7 +635,7 @@ export const outlookModule3Lessons: Lesson[] = [
             items: [
               "On the Home tab, select the arrow next to Quick steps and choose Manage quick steps.",
               "Under Quick steps in Settings, select New quick step.",
-              "Name it, then under Choose an action pick the first action, such as Move to folder › Insurance & Billing.",
+              "Name it, then under Choose an action pick the first action, such as Move to folder › Invoices & Payments.",
               "Select Add another action for more, such as Mark as read.",
               "Optionally choose a shortcut (Ctrl+Shift+5 through 9) and add a description that shows when you point to the quick step.",
               "Select Save. Your quick step appears in the Quick steps menu on the Home tab.",
@@ -679,9 +679,9 @@ export const outlookModule3Lessons: Lesson[] = [
               { id: "f2", text: "A contractor office newsletter", bucket: "other" },
               { id: "f3", text: "The office manager", bucket: "focused" },
               { id: "f4", text: "A vendor's daily promotions", bucket: "other" },
-              { id: "f5", text: "An insurance carrier's claim notices", bucket: "focused" },
+              { id: "f5", text: "An insurance carrier's payment notices", bucket: "focused" },
             ],
-            explanation: "Anything that affects customers, claims or the schedule belongs in Focused. Marketing and newsletters belong in Other.",
+            explanation: "Anything that affects customers, payments or the schedule belongs in Focused. Marketing and newsletters belong in Other.",
           },
         ],
       },

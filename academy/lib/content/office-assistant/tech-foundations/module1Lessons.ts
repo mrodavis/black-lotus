@@ -103,7 +103,7 @@ export const module1Lessons: Lesson[] = [
             items: [
               "If your computer is running slowly, the most common causes are: not enough RAM for the programs you have open, too many programs starting automatically at login, a fragmented or nearly full HDD, malware consuming processing power, or simply needing a restart to clear temporary files. Restarting resolves surprisingly many performance issues and should always be the first step.",
               "Task Manager (press Ctrl+Shift+Esc) shows you exactly what is using your CPU, RAM, and disk space in real time — this is the single most useful diagnostic tool for performance problems. If one program is consuming 90% of CPU or RAM, that program is causing your slowdown. You can end an unresponsive app in Task Manager by right-clicking it on the Processes page and selecting End task.",
-              "Regular maintenance keeps computers running well — this includes installing Windows updates (Settings > Windows Update), removing programs you no longer use (Settings > Apps > Installed apps), and emptying the Recycle Bin when it accumulates deleted files. At a healthcare office, IT typically manages scheduled maintenance, but understanding what good maintenance looks like helps you recognize when a machine has been neglected.",
+              "Regular maintenance keeps computers running well — this includes installing Windows updates (Settings > Windows Update), removing programs you no longer use (Settings > Apps > Installed apps), and emptying the Recycle Bin when it accumulates deleted files. At most offices, IT manages scheduled maintenance, but understanding what good maintenance looks like helps you recognize when a machine has been neglected.",
             ],
           },
         ],
@@ -265,7 +265,7 @@ export const module1Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "At Harborline Builders, the network drive contains customer records protected by HIPAA. Browsing folders that contain customer data as a matter of curiosity — rather than for a specific work task — is a potential HIPAA violation even if you do not open any files. Access only the folders your role requires. If you accidentally navigate into a restricted folder, close it immediately and note the incident in case it needs to be reported. Your access to the network drive is logged, and IT can see which folders were opened and by whom.",
+            text: "At Harborline Builders, the network drive holds customer records: home addresses, alarm and gate codes, and payment details. Browsing folders that hold customer data out of curiosity, rather than for a specific work task, breaks company policy even if you do not open any files. Access only the folders your role requires. If you accidentally navigate into a restricted folder, close it immediately and note the incident in case it needs to be reported. Your access to the network drive is logged, and IT can see which folders were opened and by whom.",
           },
         ],
       },
@@ -413,7 +413,7 @@ export const module1Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "At Harborline Builders, you should only install software that has been approved by IT or your supervisor. Installing unauthorized software — even seemingly harmless utilities or browser extensions — can introduce malware, conflict with clinical software, or violate the company's IT security policy. If you think a program would make your job easier, propose it to your supervisor or IT department rather than installing it on your own. The same applies to browser extensions: ask before adding them to a work computer.",
+            text: "At Harborline Builders, you should only install software that has been approved by IT or your supervisor. Installing unauthorized software — even seemingly harmless utilities or browser extensions — can introduce malware, conflict with job-management software, or violate the company's IT security policy. If you think a program would make your job easier, propose it to your supervisor or IT department rather than installing it on your own. The same applies to browser extensions: ask before adding them to a work computer.",
           },
         ],
       },
@@ -544,7 +544,7 @@ export const module1Lessons: Lesson[] = [
         blocks: [
           {
             type: "paragraph",
-            text: "Windows Update downloads and installs security patches, feature improvements, and hardware driver updates. In a construction office, keeping systems updated is not just good practice — it is a component of HIPAA security compliance:",
+            text: "Windows Update downloads and installs security patches, feature improvements, and hardware driver updates. In a construction office, keeping systems updated is more than good practice. New York's SHIELD Act expects every business that keeps customers' private information to have reasonable safeguards against attacks, and current updates are one of the most basic:",
           },
           {
             type: "list",

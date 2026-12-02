@@ -24,7 +24,7 @@ export const onedriveModule6Sims: Record<string, SimDefinition[]> = {
         items: [
           ...baseItems(),
           D("f-chatfiles", "Microsoft Teams Chat Files", "root", { modified: "October 16" }),
-          F("chat-claims", "Claim Follow-Up List.xlsx", "f-chatfiles", { modified: "October 16", access: [{ email: P.kevin.email, perm: "Can edit" }], sharedVia: "Teams chat with Kevin Patel" }),
+          F("chat-claims", "Invoice Follow-Up List.xlsx", "f-chatfiles", { modified: "October 16", access: [{ email: P.kevin.email, perm: "Can edit" }], sharedVia: "Teams chat with Kevin Patel" }),
           D("f-recordings", "Recordings", "root", { modified: "Monday" }),
           F("rec-huddle", "Monday Staff Huddle - Meeting Recording.mp4", "f-recordings", { modified: "Monday", size: "212 MB", meeting: "m-huddle" }),
           F("mt-agenda", "Staff Huddle Agenda.docx", undefined, { owner: P.maria.email, modifiedBy: P.maria.email, modified: "Monday", sharedVia: "Monday Staff Huddle" }),
