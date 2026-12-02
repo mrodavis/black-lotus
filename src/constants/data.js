@@ -164,7 +164,7 @@ export const academyFoundations = [
   { code: "MO",   path: "/learning-paths/ms-office", title: "Microsoft Office", es: "Microsoft Office" },
   { code: "GW",   path: "/learning-paths/google-workspace", title: "Google Workspace", es: "Google Workspace" },
   { code: "TYP",  path: "/typing-lab", title: "Typing Lab", es: "Laboratorio de Mecanografía" },
-  { code: "OAP",  title: "Office Administrative Professional", es: "Profesional Administrativo de Oficina" },
+  { code: "OAP",  path: "/learning-paths/office-assistant", title: "Office Administrative Professional", es: "Profesional Administrativo de Oficina" },
   { code: "CR",   path: "/learning-paths/programs/career-readiness", title: "Career Readiness", es: "Preparación Profesional" },
 ];
 

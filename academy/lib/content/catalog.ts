@@ -143,7 +143,7 @@ export const foundations: CatalogItem[] = [
     esDescription:
       "Maneja la oficina de un negocio de oficios: despacho, programación, correo con clientes, registros y las herramientas en la nube detrás de todo.",
     href: "/learning-paths/office-assistant",
-    status: "coming-soon",
+    status: "open",
   },
 ];
 

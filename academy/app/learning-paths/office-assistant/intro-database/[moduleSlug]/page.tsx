@@ -1,5 +1,6 @@
 import { notFound } from "next/navigation";
 import ModuleIndexTemplate from "@/components/ModuleIndexTemplate";
+import { T } from "@/lib/i18n";
 import { introDatabaseModules } from "@/lib/content/office-assistant/intro-database";
 
 export default async function ModulePage({
@@ -23,7 +24,7 @@ export default async function ModulePage({
     <ModuleIndexTemplate
       courseId="oap/intro-database"
       courseSlug="intro-database"
-      courseTitle="Managing Office Data"
+      courseTitle="Managing Office Data" esCourseTitle="Manejo de datos de oficina"
       basePath="office-assistant"
       breadcrumbRootLabel="Managing Office Data"
       breadcrumbRootHref="/learning-paths/office-assistant"
@@ -58,7 +59,7 @@ export default async function ModulePage({
         <div className="space-y-6 mb-10">
           <div className="bg-white border border-gray-200 rounded-xl p-6 shadow-sm">
             <h3 className="text-xl font-semibold text-gray-900 mb-3">
-              What You&apos;ll Learn
+              <T en="What you'll learn" es="Lo que vas a aprender" />
             </h3>
             <ul className="list-disc pl-6 text-gray-700 space-y-1">
               {module.whatYoullLearn.map((item, i) => (
@@ -68,7 +69,7 @@ export default async function ModulePage({
           </div>
           <div className="bg-yellow-50 border-l-4 border-yellow-400 p-6 rounded-xl">
             <h3 className="text-lg font-semibold text-gray-900 mb-2">
-              Real-World Scenario
+              <T en="Real-world scenario" es="Situación real" />
             </h3>
             <p className="text-gray-700">{module.scenario}</p>
           </div>

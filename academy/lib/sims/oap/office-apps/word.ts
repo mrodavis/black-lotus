@@ -1245,7 +1245,7 @@ export const wordSims: Record<string, SimDefinition[]> = {
             {
               action: { kind: "command", id: "comment.reply", value: "Yes. I will add two examples in Draft 4." },
               requires: { selection: "p4" },
-              selectHint: "Click Renee Alvarez's comment about “run our practice” first.",
+              selectHint: "Click Renee Alvarez's comment about “run our business” first.",
             },
           ],
         },

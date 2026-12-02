@@ -136,7 +136,7 @@ export const module1Lessons: Lesson[] = [
     slug: "types-of-office-records",
     title: "Types of Office Records and How They Are Used",
     description:
-      "Map the categories of records a construction office creates and manages — and understand the flow of data between them that makes the practice run.",
+      "Map the categories of records a construction office creates and manages — and understand the flow of data between them that makes the company run.",
     duration: "15 min",
     sections: [
       {
@@ -193,7 +193,7 @@ export const module1Lessons: Lesson[] = [
           {
             type: "list",
             items: [
-              "Appointment records link a customer, an estimator, a date and time, and a visit type — each appointment record should capture enough information to prepare for the visit (reason for visit, whether the customer is new or established, permit verification status). When appointments are rescheduled or canceled, those changes should be recorded with reasons — this data helps the practice analyze no-show rates and optimize scheduling.",
+              "Appointment records link a customer, an estimator, a date and time, and a visit type — each appointment record should capture enough information to prepare for the visit (reason for visit, whether the customer is new or established, permit verification status). When appointments are rescheduled or canceled, those changes should be recorded with reasons — this data helps the company analyze no-show rates and optimize scheduling.",
               "Estimator schedules define when each estimator is available, how long each appointment type should be, and which appointment types each estimator sees. When scheduling conflicts arise, it is usually because estimator schedule data is not being respected or is outdated. Keeping schedule templates accurate prevents double-booking and customer wait-time problems.",
               "Work order records track work handed to a subcontractor, such as an electrician or plumber. Work orders must be documented so the project manager knows the outcome and so the subcontractor's bill can be checked against what was ordered.",
             ],
@@ -254,7 +254,7 @@ export const module1Lessons: Lesson[] = [
       {
         type: "callout",
         variant: "success",
-        text: "Deliverable: Submit your data flow table and explanatory paragraph to your instructor. This exercise demonstrates that you understand how data flows through a practice — a mental model that makes every data entry decision more intentional and accurate.",
+        text: "Deliverable: Submit your data flow table and explanatory paragraph to your instructor. This exercise demonstrates that you understand how data flows through a company — a mental model that makes every data entry decision more intentional and accurate.",
       },
     ],
   },
@@ -400,7 +400,7 @@ export const module1Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "The front desk team at Harborline Builders tracks customer appointment data in Excel. It works fine with 200 customers. But as the practice grows to 800 customers with 60+ appointments per day, the spreadsheet becomes unwieldy — it crashes, data validation is impossible, and multiple staff cannot edit it simultaneously without creating conflicts. Your supervisor is asking whether to continue improving the spreadsheet or move to Access. This lesson gives you the framework to make that recommendation.",
+            text: "The front desk team at Harborline Builders tracks customer appointment data in Excel. It works fine with 200 customers. But as the company grows to 800 customers with 60+ appointments per day, the spreadsheet becomes unwieldy — it crashes, data validation is impossible, and multiple staff cannot edit it simultaneously without creating conflicts. Your supervisor is asking whether to continue improving the spreadsheet or move to Access. This lesson gives you the framework to make that recommendation.",
           },
         ],
       },
@@ -435,7 +435,7 @@ export const module1Lessons: Lesson[] = [
               "Multiple related data categories — Excel handles one flat table well but creating relationships between multiple tables is clunky and error-prone. When your data has customers, appointments, estimators, and jobs that all need to connect, Access (or another relational database) is the right tool.",
               "Multi-user access — multiple people trying to edit the same Excel file simultaneously creates version conflicts and file corruption risk. Access databases support multi-user access with record-level locking, allowing multiple staff members to enter data simultaneously without conflict.",
               "Data validation and enforcement — Excel can apply data validation rules, but they are easily overridden and do not enforce referential integrity. Access enforces data type rules, referential integrity, and input masks at the database level, preventing a wide category of data entry errors that Excel cannot stop.",
-              "Large data volumes — Excel has a hard row limit of 1,048,576 rows, and performance degrades significantly well before that limit for complex files. For a practice with hundreds of thousands of billing records over several years, Excel is not viable. Access handles millions of records efficiently, and enterprise-level databases (SQL Server, Oracle) handle billions.",
+              "Large data volumes — Excel has a hard row limit of 1,048,576 rows, and performance degrades significantly well before that limit for complex files. For a company with hundreds of thousands of billing records over several years, Excel is not viable. Access handles millions of records efficiently, and enterprise-level databases (SQL Server, Oracle) handle billions.",
               "Custom data entry forms and reports — Access includes form and report designers that create professional, staff-friendly data entry interfaces and formatted printed reports without requiring any programming. Creating a custom form in Excel requires VBA macros, which are complex and fragile. Access forms are simpler to build and more reliable.",
             ],
           },

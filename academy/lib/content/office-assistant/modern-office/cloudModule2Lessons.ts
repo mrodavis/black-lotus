@@ -56,7 +56,7 @@ export const cloudModule2Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "The cloud is not automatically cheaper, and vendors rarely lead with that. It converts a large upfront purchase into a permanent operating cost, which is often the right trade for a small practice that cannot maintain a server properly — but over five years the total can exceed buying outright. Evaluate it on reliability, maintenance burden, and expertise you do not have, and treat any cost saving as something to verify rather than assume.",
+            text: "The cloud is not automatically cheaper, and vendors rarely lead with that. It converts a large upfront purchase into a permanent operating cost, which is often the right trade for a small company that cannot maintain a server properly — but over five years the total can exceed buying outright. Evaluate it on reliability, maintenance burden, and expertise you do not have, and treat any cost saving as something to verify rather than assume.",
           },
           {
             type: "table",
@@ -71,7 +71,7 @@ export const cloudModule2Lessons: Lesson[] = [
           {
             type: "knowledge-check",
             question:
-              "What is the most accurate description of the change a practice makes when it moves from an on-premises server to the cloud?",
+              "What is the most accurate description of the change a company makes when it moves from an on-premises server to the cloud?",
             options: [
               "It eliminates its technology costs entirely",
               "It exchanges owning and maintaining hardware for renting managed capacity, trading a large upfront cost for a permanent operating cost",
@@ -212,7 +212,7 @@ export const cloudModule2Lessons: Lesson[] = [
           "Classify each as IaaS, PaaS, or SaaS: Google Docs, Amazon EC2, Microsoft 365, Azure App Service, Dropbox, a hosted JobTrack.",
           "For the three vendor proposals in the scenario, identify each model and say what the company would need to staff for in each case.",
           "Draw the responsibility table for a SaaS JobTrack, marking each layer as practice or vendor.",
-          "List four things a practice must do to secure a SaaS application, given that the vendor secures the infrastructure.",
+          "List four things a company must do to secure a SaaS application, given that the vendor secures the infrastructure.",
         ],
       },
     ],

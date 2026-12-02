@@ -273,7 +273,7 @@ export const cloudModule6Lessons: Lesson[] = [
           "Find the data usage policy for an AI tool you use. Determine whether your input is retained and whether it may be used for training. Note how hard it was to find.",
           "Check whether that vendor offers a data protection agreement, and on which tier.",
           "Take a realistic workplace request containing sensitive details and rewrite it as a generic prompt that gets the same help with nothing identifiable.",
-          "Draft a three-rule policy for your practice on AI use, covering what may never be entered, what requires approval, and who to ask.",
+          "Draft a three-rule policy for your company on AI use, covering what may never be entered, what requires approval, and who to ask.",
         ],
       },
     ],

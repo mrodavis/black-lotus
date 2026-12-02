@@ -2,6 +2,7 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import { techFoundationsModules } from "@/lib/content/office-assistant/tech-foundations";
 import Monogram from "@/components/Monogram";
+import { T } from "@/lib/i18n";
 import {
   classExerciseHref,
   techFoundationsClassExerciseCount,
@@ -11,7 +12,7 @@ import {
 export const metadata: Metadata = {
   title: "Class Exercises | Technology Foundations",
   description:
-    "Practice labs, simulators, and the Unit 1 review from Digital Literacy I, organized by topic. Self-paced.",
+    "Practice labs, simulators, and the Unit 1 review for Technology Foundations, organized by topic. Self-paced.",
 };
 
 const kindStyles: Record<string, string> = {
@@ -28,17 +29,17 @@ export default function TechFoundationsClassExercisesPage() {
       {/* Breadcrumb */}
       <nav aria-label="Breadcrumb" className="mb-8 text-sm text-gray-600">
         <Link href="/learning-paths/office-assistant" className="hover:text-primary-600">
-          Office Assistant
+          <T en="Office Administrative Professional" es="Profesional administrativo de oficina" />
         </Link>
         <span className="mx-2">/</span>
         <Link
           href="/learning-paths/office-assistant/tech-foundations"
           className="hover:text-primary-600"
         >
-          Technology Foundations
+          <T en="Technology Foundations" es="Fundamentos de tecnología" />
         </Link>
         <span className="mx-2">/</span>
-        <span className="text-gray-900 font-medium">Class Exercises</span>
+        <span className="text-gray-900 font-medium"><T en="Class exercises" es="Ejercicios de clase" /></span>
       </nav>
 
       {/* Header */}
@@ -47,25 +48,23 @@ export default function TechFoundationsClassExercisesPage() {
           <Monogram text="CE" tone="amber" size="lg" />
           <div>
             <h1 className="text-4xl md:text-5xl font-bold text-gray-900 mb-4">
-              Class Exercises
+              <T en="Class exercises" es="Ejercicios de clase" />
             </h1>
             <p className="text-xl text-gray-600 leading-relaxed max-w-3xl">
-              {techFoundationsClassExerciseCount} labs, simulators, and reviews,
-              organized by topic. Work through a lab at your own pace, practice
-              with the simulators, or get ready for the Unit 1 exam.
+              <T
+                en={`${techFoundationsClassExerciseCount} labs, simulators, and reviews, organized by topic. Work through a lab at your own pace, practice with the simulators, or get ready for the Unit 1 review.`}
+                es={`${techFoundationsClassExerciseCount} laboratorios, simuladores y repasos, organizados por tema. Haz un laboratorio a tu ritmo, practica con los simuladores o prepárate para el repaso de la Unidad 1.`}
+              />
             </p>
           </div>
         </div>
 
         <div className="max-w-3xl bg-primary-50 border-l-4 border-primary-500 p-5 rounded-xl text-gray-700">
           <p>
-            <span className="font-semibold text-gray-900">
-              Practice here, then submit.{" "}
-            </span>
-            The practice packets save your answers in this browser and build a
-            packet you can download. Submit that packet to your instructor or
-            course folder (BEOC students: the matching assignment folder in
-            Brightspace). Nothing on these pages is graded or sent anywhere.
+            <T
+              en="Practice here, then submit. The practice packets save your answers in this browser and build a packet you can download. Hand that packet to your instructor or save it in your course folder. Nothing on these pages is graded or sent anywhere."
+              es="Practica aquí y luego entrega. Los paquetes de práctica guardan tus respuestas en este navegador y crean un paquete que puedes descargar. Entrégalo a tu instructor o guárdalo en tu carpeta del curso. Nada en estas páginas se califica ni se envía a ningún lugar."
+            />
           </p>
         </div>
       </div>
@@ -93,7 +92,7 @@ export default function TechFoundationsClassExercisesPage() {
               </p>
               {relatedModules.length > 0 && (
                 <p className="mb-5 text-sm text-gray-600">
-                  Lessons:{" "}
+                  <T en="Lessons:" es="Lecciones:" />{" "}
                   {relatedModules.map((m, i) => (
                     <span key={m.moduleSlug}>
                       {i > 0 && " · "}
@@ -101,7 +100,7 @@ export default function TechFoundationsClassExercisesPage() {
                         href={`/learning-paths/office-assistant/tech-foundations/${m.moduleSlug}`}
                         className="font-semibold text-primary-600 hover:text-primary-800"
                       >
-                        Module {m.moduleNumber}: {m.title}
+                        <T en="Module" es="Módulo" /> {m.moduleNumber}: {m.title}
                       </Link>
                     </span>
                   ))}
@@ -133,7 +132,7 @@ export default function TechFoundationsClassExercisesPage() {
                           {exercise.features}
                         </span>
                         <span className="shrink-0 font-semibold text-primary-600 group-hover:text-primary-800">
-                          Open →
+                          <T en="Open" es="Abrir" /> →
                         </span>
                       </div>
                     </a>

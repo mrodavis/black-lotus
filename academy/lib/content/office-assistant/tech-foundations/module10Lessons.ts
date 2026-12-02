@@ -158,7 +158,7 @@ export const module10Lessons: Lesson[] = [
     challenge: [
       {
         type: "paragraph",
-        text: "Evaluate real software the way a practice should.",
+        text: "Evaluate real software the way a business should.",
       },
       {
         type: "list",
@@ -308,7 +308,7 @@ export const module10Lessons: Lesson[] = [
     challenge: [
       {
         type: "paragraph",
-        text: "Inventory and assess, the way a practice should before adding devices.",
+        text: "Inventory and assess, the way a business should before adding devices.",
       },
       {
         type: "list",
@@ -318,7 +318,7 @@ export const module10Lessons: Lesson[] = [
           "For three of them, find out whether the manufacturer still issues security updates. Note where you looked.",
           "Write a short IoT policy for a small construction office covering passwords, network placement, inventory, and end-of-support devices. Keep it to one page.",
           "Explain in three sentences why a compromised camera is more serious than a compromised thermostat, and why both still matter.",
-          "School and office networks don't let students into the router. On a school computer, do steps 1 and 2 in the Challenge Lab below: it gives you a practice office's router and the manufacturers' support pages.",
+          "School and office networks don't let students into the router. On a school computer, do steps 1 and 2 in the Challenge Lab below: it gives you an office's router and the manufacturers' support pages.",
         ],
       },
       {

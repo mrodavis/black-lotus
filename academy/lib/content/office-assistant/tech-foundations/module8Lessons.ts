@@ -15,7 +15,7 @@ export const module8Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "Healthcare organizations are a favorite target for cyberattacks: they hold valuable customer data, they cannot afford to be offline (which pressures them to pay ransoms quickly), and busy staff may not have had security training. The damage can reach far beyond one office. In 2024, a ransomware attack on Change Healthcare, part of UnitedHealth Group, had what the U.S. Department of Health and Human Services (HHS) called a widespread impact on customers and health care estimators nationwide, and the company later reported to HHS that about 192.7 million people were affected. Harborline Builders had its own near-miss phishing attack last year. This module ensures you understand how to recognize and avoid the threats that are aimed at offices like yours.",
+            text: "Small businesses are a favorite target for cyberattacks: they hold customer and payment data, they cannot afford to be offline (which pressures them to pay ransoms quickly), and busy staff may not have had security training. One stolen password can be enough. In May 2021, attackers got into Colonial Pipeline, which carries fuel to much of the East Coast, through an old VPN account protected by a single password and no multi-factor authentication. The company shut the pipeline down for several days, fuel shortages followed, and it paid a ransom of about $4.4 million, part of which the U.S. Justice Department later recovered. Harborline Builders had its own near-miss phishing attack last year. This module ensures you understand how to recognize and avoid the threats that are aimed at offices like yours.",
           },
         ],
       },
@@ -155,7 +155,7 @@ export const module8Lessons: Lesson[] = [
       {
         type: "callout",
         variant: "success",
-        text: "Deliverable: Submit your PDF, plus either your Challenge Lab results page (select Print or save results on the lab's finish screen) or your Windows Security screenshot, to your instructor or course folder. The PDF will be evaluated on accuracy (research quality), completeness (all threat types covered), and usability (could a new employee follow the incident response steps on their first day). This document represents the type of security training material a healthcare organization's compliance officer might distribute to all staff.",
+        text: "Deliverable: Submit your PDF, plus either your Challenge Lab results page (select Print or save results on the lab's finish screen) or your Windows Security screenshot, to your instructor or course folder. The PDF will be evaluated on accuracy (research quality), completeness (all threat types covered), and usability (could a new employee follow the incident response steps on their first day). This document represents the type of security training material a company's security coordinator might give to all staff.",
       },
     ],
   },
@@ -312,7 +312,7 @@ export const module8Lessons: Lesson[] = [
       {
         type: "callout",
         variant: "success",
-        text: "Deliverable: Submit your password audit table plus either your Challenge Lab results page (select Print or save results on the lab's finish screen) or your breach-check, password generator, and Security info screenshots to your instructor or course folder. Do not submit any actual passwords. This audit is the security hygiene review that every healthcare professional should complete when starting a new role.",
+        text: "Deliverable: Submit your password audit table plus either your Challenge Lab results page (select Print or save results on the lab's finish screen) or your breach-check, password generator, and Security info screenshots to your instructor or course folder. Do not submit any actual passwords. This audit is the security hygiene review every office professional should complete when starting a new role.",
       },
     ],
   },
@@ -345,7 +345,7 @@ export const module8Lessons: Lesson[] = [
           {
             type: "list",
             items: [
-              "The sender address — look at the actual email address, not just the display name. A phishing email may show 'Microsoft Security Team' as the sender name while the actual address is 'security@microsoft-alerts.biz.' In Outlook, point to or select the sender's name to see the actual address. The domain (@microsoft.com for Microsoft, @hhs.gov for HHS) must match the legitimate organization — not a look-alike.",
+              "The sender address — look at the actual email address, not just the display name. A phishing email may show 'Microsoft Security Team' as the sender name while the actual address is 'security@microsoft-alerts.biz.' In Outlook, point to or select the sender's name to see the actual address. The domain (@microsoft.com for Microsoft, @irs.gov for the IRS) must match the legitimate organization — not a look-alike.",
               "The link destination — point to any link without clicking to see its actual destination in a tooltip or at the bottom of the window. 'Click here to verify' pointing to 'microsoftonline-security.com' is not a Microsoft address. Real Microsoft sign-in pages are at login.microsoftonline.com (work or school accounts) and login.live.com (personal accounts), and Microsoft 365 apps such as Outlook and Word increasingly run on addresses ending in cloud.microsoft (Microsoft is the only registrant of the .microsoft domain). Check the root domain carefully — attackers use subdomains like 'login.microsoft-account-verify.net' where 'login.microsoft' looks right but the root domain is 'microsoft-account-verify.net.'",
               "Urgency and threats — phishing emails almost always create artificial urgency: 'within 24 hours,' 'account will be suspended,' 'immediate action required,' 'final notice.' Legitimate services do not suspend accounts without significant advance warning through multiple channels. Any email that demands immediate action with threats of account closure, legal action, or financial penalty should be treated as suspicious until verified through an independent channel.",
               "Generic greetings — phishing emails sent to large numbers of people cannot personalize each one. 'Dear Customer,' 'Dear User,' 'Dear Account Holder' in an email supposedly from a service that knows your name is a warning sign. Do not rely on spelling mistakes, though: AI writing tools let attackers send polished, error-free messages, so judge the sender, the link, and the request instead.",

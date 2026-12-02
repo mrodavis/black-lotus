@@ -1,14 +1,14 @@
 /**
- * Class exercises ported from Brightspace.
+ * Class exercises, first built for BEOC Digital and re-themed for Harborline
+ * Builders.
  *
  * Each exercise is a self-contained static page in
  * public/class-exercises/<course>/<slug>.html. The pages keep their original
- * styling and answer logic. beocdigital is self-paced, so the pages carry no
+ * styling and answer logic. The Academy is self-paced, so the pages carry no
  * class dates, meeting times, week numbers, or due dates: a submit note says
- * what to submit ("to your instructor or course folder", with the Brightspace
- * folder named for BEOC students), never when. Groups are labeled by topic or
- * skill, not by week. Slugs and file names are unchanged because Brightspace
- * links point to them; group ids are kept too, so existing #anchors still work.
+ * what to submit ("to your instructor or course folder"), never when. Groups
+ * are labeled by topic or skill, not by week. Slugs and group ids are kept
+ * from the originals so existing #anchors still work.
  * This file is the one list the index pages and the related lesson and skill
  * pages read from.
  */

@@ -275,7 +275,7 @@ export const module9Lessons: Lesson[] = [
           },
           {
             type: "paragraph",
-            text: "The trend has a consequence worth naming: as devices became connected, the important resource stopped being the machine and became the data and the network. A modern workstation is largely a window onto services running elsewhere, which is why a practice can lose a computer without losing any work — and why losing network access stops everything.",
+            text: "The trend has a consequence worth naming: as devices became connected, the important resource stopped being the machine and became the data and the network. A modern workstation is largely a window onto services running elsewhere, which is why a company can lose a computer without losing any work — and why losing network access stops everything.",
           },
           {
             type: "worked-example",
