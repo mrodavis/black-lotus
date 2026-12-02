@@ -154,7 +154,7 @@ export const academyTracks = [
   { code: "CON", open: true, path: "/learning-paths/programs/construction-core", title: "Construction Core", es: "Construcción Básica", modules: ["Site safety and OSHA 30", "Tools and materials", "Blueprint reading", "Carpentry and framing basics"] },
   { code: "MEP", open: true, path: "/learning-paths/programs/electrical-plumbing-hvac", title: "Electrical, Plumbing & HVAC", es: "Electricidad, Plomería y HVAC", modules: ["Electrical fundamentals and code basics", "Residential plumbing systems", "HVAC fundamentals and EPA 608 prep", "Troubleshooting and service calls"] },
   { code: "CDL", open: true, path: "/learning-paths/programs/cdl-logistics", title: "CDL & Logistics", es: "CDL y Logística", modules: ["CDL permit prep", "Pre-trip inspection", "Route planning for trucks", "Hauling and junk removal operations"] },
-  { code: "WSL", open: false, title: "Welding & Solar Install", es: "Soldadura e Instalación Solar", modules: ["Welding safety and processes", "Metal fabrication basics", "Solar PV fundamentals", "Rooftop install and safety"] },
+  { code: "WSL", open: true, path: "/learning-paths/programs/welding-solar", title: "Welding & Solar Install", es: "Soldadura e Instalación Solar", modules: ["Welding safety and processes", "Metal fabrication basics", "Solar PV fundamentals", "Rooftop install and safety"] },
 ];
 
 // Foundations, most first built for the BEOC Digital Skills Portal. `path` set means it's live on the Academy.

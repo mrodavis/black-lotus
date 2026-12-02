@@ -63,7 +63,7 @@ export const tradeTracks: CatalogItem[] = [
     esDescription:
       "Seguridad y procesos de soldadura, fabricación de metal básica, fundamentos de energía solar fotovoltaica, y seguridad en instalaciones en techos.",
     href: "/learning-paths/programs/welding-solar",
-    status: "coming-soon",
+    status: "open",
   },
 ];
 
