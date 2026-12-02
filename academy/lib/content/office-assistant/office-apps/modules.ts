@@ -28,7 +28,7 @@ export const officeAppsModules: OfficeAppsModule[] = [
     title: "Word Essentials",
     emoji: "📝",
     description:
-      "Learn to create, format, and deliver professional documents in Microsoft Word for Microsoft 365 — from your first letter to polished, print-ready reports.",
+      "Learn to create, format, and deliver professional documents in Microsoft Word for Microsoft 365: from your first letter to polished, print-ready reports.",
     lessons: module1Lessons,
     level: "Beginner",
     estimatedMinutes: 80,
@@ -39,7 +39,7 @@ export const officeAppsModules: OfficeAppsModule[] = [
       "How to work with tables and page layout tools",
     ],
     scenario:
-      "You just joined Harborline Builders as an office assistant. Your supervisor asks you to create a professional customer welcome letter, a staff memo, and a formatted supply list — all before end of day.",
+      "You just joined Harborline Builders as an office assistant. Your supervisor asks you to create a professional customer welcome letter, a staff memo, and a formatted supply list: all before end of day.",
   },
 
   {
@@ -68,7 +68,7 @@ export const officeAppsModules: OfficeAppsModule[] = [
     title: "Excel Essentials",
     emoji: "📊",
     description:
-      "Build the foundational Excel skills every office professional needs — entering data, formatting worksheets, writing formulas, and organizing information in tables.",
+      "Build the foundational Excel skills every office professional needs: entering data, formatting worksheets, writing formulas, and organizing information in tables.",
     lessons: module3Lessons,
     level: "Beginner",
     estimatedMinutes: 85,
@@ -88,7 +88,7 @@ export const officeAppsModules: OfficeAppsModule[] = [
     title: "Excel Advanced",
     emoji: "📈",
     description:
-      "Elevate your Excel skills with charts, PivotTables, advanced functions, and data protection — building dashboards and analysis tools for real construction office workflows.",
+      "Elevate your Excel skills with charts, PivotTables, advanced functions, and data protection: building dashboards and analysis tools for real construction office workflows.",
     lessons: module4Lessons,
     level: "Intermediate",
     estimatedMinutes: 90,
@@ -108,7 +108,7 @@ export const officeAppsModules: OfficeAppsModule[] = [
     title: "PowerPoint",
     emoji: "🖥️",
     description:
-      "Design and deliver professional presentations in PowerPoint for Microsoft 365 — from staff orientation decks to customer education slide shows — with polish, confidence, and purpose.",
+      "Design and deliver professional presentations in PowerPoint for Microsoft 365, from staff orientation decks to customer education slide shows, with polish, confidence, and purpose.",
     lessons: module5Lessons,
     level: "Beginner",
     estimatedMinutes: 80,
@@ -128,7 +128,7 @@ export const officeAppsModules: OfficeAppsModule[] = [
     title: "Outlook & Integration",
     emoji: "📬",
     description:
-      "Master professional email management, calendar coordination, and integrated Office workflows — connecting Word, Excel, and PowerPoint through Outlook for a seamless practice operation.",
+      "Master professional email management, calendar coordination, and integrated Office workflows: connecting Word, Excel, and PowerPoint through Outlook for a seamless practice operation.",
     lessons: module6Lessons,
     level: "Intermediate",
     estimatedMinutes: 85,
@@ -148,7 +148,7 @@ export const officeAppsModules: OfficeAppsModule[] = [
     title: "Google Workspace",
     emoji: "🌐",
     description:
-      "Work in Google Docs, Sheets, and Slides — the cloud half of every application pairing in this course — and learn when each is the better tool than its Microsoft counterpart.",
+      "Work in Google Docs, Sheets, and Slides, the cloud half of every application pairing in this course, and learn when each is the better tool than its Microsoft counterpart.",
     lessons: module7Lessons,
     level: "Intermediate",
     estimatedMinutes: 70,
@@ -159,7 +159,7 @@ export const officeAppsModules: OfficeAppsModule[] = [
       "Choose between a Google and a Microsoft application for a given task",
     ],
     scenario:
-      "Harborline Builders keeps Microsoft Office for finished documents and uses Google Workspace for anything several people work on at once. Your supervisor asks you to draft the new customer welcome letter for three reviewers, keep the shared supply log current across three staff, and build the in-service deck with two colleagues — all before Friday. Each job needs the cloud tools, and the finished letter still needs Word.",
+      "Harborline Builders keeps Microsoft Office for finished documents and uses Google Workspace for anything several people work on at once. Your supervisor asks you to draft the new customer welcome letter for three reviewers, keep the shared supply log current across three staff, and build the in-service deck with two colleagues, all before Friday. Each job needs the cloud tools, and the finished letter still needs Word.",
   },
 
   {
@@ -179,6 +179,6 @@ export const officeAppsModules: OfficeAppsModule[] = [
       "Create basic database objects: tables, forms, and reports",
     ],
     scenario:
-      "The customer contact list at Harborline Builders is a spreadsheet with one row per appointment, so a customer who has booked eleven jobs has her address stored eleven times. She moves, four rows get updated, and the company now holds two addresses with no way to tell which is current. Your supervisor asks you to rebuild it properly — which means understanding why a database stores each fact exactly once.",
+      "The customer contact list at Harborline Builders is a spreadsheet with one row per appointment, so a customer who has booked eleven jobs has her address stored eleven times. She moves, four rows get updated, and the company now holds two addresses with no way to tell which is current. Your supervisor asks you to rebuild it properly, which means understanding why a database stores each fact exactly once.",
   },
 ];

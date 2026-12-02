@@ -31,7 +31,7 @@ export const excelModule1Lessons: Lesson[] = [
          },
          {
            type: "paragraph",
-           text: "Excel's power rests on one idea: every cell has an address. Columns are lettered, rows are numbered, and their intersection names the cell — C7 is column C, row 7. Because each cell has a stable address, a formula can refer to it, and when the value at that address changes, everything referring to it recalculates. That is the whole basis of a spreadsheet.",
+           text: "Excel's power rests on one idea: every cell has an address. Columns are lettered, rows are numbered, and their intersection names the cell: C7 is column C, row 7. Because each cell has a stable address, a formula can refer to it, and when the value at that address changes, everything referring to it recalculates. That is the whole basis of a spreadsheet.",
          },
          {
            type: "paragraph",
@@ -42,7 +42,7 @@ export const excelModule1Lessons: Lesson[] = [
            terms: [
              {
                term: "Cell reference",
-               definition: "A cell's address, formed from its column letter and row number — C7. Formulas use references rather than values so they update when the data changes.",
+               definition: "A cell's address, formed from its column letter and row number, C7. Formulas use references rather than values so they update when the data changes.",
              },
              {
                term: "Range",
@@ -245,9 +245,9 @@ export const excelModule1Lessons: Lesson[] = [
             "The Quick Access Toolbar",
           ],
           correctIndex: 2,
-          explanation: "The Ribbon holds Excel's commands, grouped into tabs by task — Home for formatting, Formulas for functions, Data for sorting and filtering. The formula bar and status bar display information about your data rather than housing commands.",
+          explanation: "The Ribbon holds Excel's commands, grouped into tabs by task: Home for formatting, Formulas for functions, Data for sorting and filtering. The formula bar and status bar display information about your data rather than housing commands.",
           optionRationales: [
-            "The status bar reports information — the sum of your selection, the zoom level, the current mode. It displays rather than commands.",
+            "The status bar reports information: the sum of your selection, the zoom level, the current mode. It displays rather than commands.",
             "The formula bar shows and edits the contents of the active cell. It is essential, but it is not where commands live.",
             "Correct. The Ribbon organizes Excel's commands into task-based tabs.",
             "The Quick Access Toolbar holds a few shortcuts you choose. It is a convenience layer over the Ribbon, not the source of commands.",
@@ -302,7 +302,7 @@ export const excelModule1Lessons: Lesson[] = [
            type: "scenario",
            role: "You maintain the supply budget at Harborline Builders.",
            text: "You sort a 900-row sheet, but you select only one column instead of the whole range. Every name is now attached to the wrong number and you cannot tell which row was which. You saved ten minutes ago. Ctrl+Z has already been exhausted.",
-           task: "Understand what cloud storage gives you beyond access from anywhere — specifically, the ability to go back.",
+           task: "Understand what cloud storage gives you beyond access from anywhere: specifically, the ability to go back.",
          },
          {
            type: "paragraph",
@@ -310,12 +310,12 @@ export const excelModule1Lessons: Lesson[] = [
          },
          {
            type: "paragraph",
-           text: "Excel damage is often silent. A mis-sorted column, a formula overwritten with a typed number, a deleted row — none of these announce themselves, and you may not notice for days, long past what undo can reach. Version history is the only realistic recovery, and it exists only for cloud-stored files.",
+           text: "Excel damage is often silent. A mis-sorted column, a formula overwritten with a typed number, a deleted row: none of these announce themselves, and you may not notice for days, long past what undo can reach. Version history is the only realistic recovery, and it exists only for cloud-stored files.",
          },
          {
            type: "callout",
            variant: "warning",
-           text: "AutoSave changes a habit you may rely on. With AutoSave on, every change is written immediately — there is no 'close without saving' to abandon an experiment. Before trying something drastic on a live workbook, use File > Save a Copy first and experiment on the copy.",
+           text: "AutoSave changes a habit you may rely on. With AutoSave on, every change is written immediately: there is no 'close without saving' to abandon an experiment. Before trying something drastic on a live workbook, use File > Save a Copy first and experiment on the copy.",
          },
          {
            type: "callout",
@@ -463,7 +463,7 @@ export const excelModule1Lessons: Lesson[] = [
              [
                ".csv",
                "Plain comma-separated text",
-               "Holds one sheet of values only — no formulas, formatting, or multiple tabs",
+               "Holds one sheet of values only: no formulas, formatting, or multiple tabs",
              ],
              [
                ".xltx",
@@ -480,7 +480,7 @@ export const excelModule1Lessons: Lesson[] = [
          {
            type: "callout",
            variant: "warning",
-           text: "Saving an .xlsx as .csv discards everything except the values on the current sheet — formulas become their results, formatting disappears, and other sheets are simply not saved. Excel warns you, and the warning is worth reading. CSV is an exchange format for moving data between systems, not a format to keep your work in.",
+           text: "Saving an .xlsx as .csv discards everything except the values on the current sheet: formulas become their results, formatting disappears, and other sheets are simply not saved. Excel warns you, and the warning is worth reading. CSV is an exchange format for moving data between systems, not a format to keep your work in.",
          },
        ],
      },
@@ -674,7 +674,7 @@ export const excelModule1Lessons: Lesson[] = [
          },
          {
            type: "paragraph",
-           text: "A workbook carries everything: hidden sheets, hidden rows and columns, filtered-out data, comments, defined names, cell formulas revealing your method, and file metadata naming the author. Hiding is a display setting, not a security control — hidden data is fully present in the file.",
+           text: "A workbook carries everything: hidden sheets, hidden rows and columns, filtered-out data, comments, defined names, cell formulas revealing your method, and file metadata naming the author. Hiding is a display setting, not a security control: hidden data is fully present in the file.",
          },
          {
            type: "paragraph",
@@ -687,7 +687,7 @@ export const excelModule1Lessons: Lesson[] = [
            steps: [
              {
                move: "Run File > Info > Check for Issues > Inspect Document.",
-               why: "The Document Inspector reports hidden worksheets, hidden rows and columns, comments, and personal metadata. It surfaces things you have genuinely forgotten about — which is exactly the category of information that causes problems.",
+               why: "The Document Inspector reports hidden worksheets, hidden rows and columns, comments, and personal metadata. It surfaces things you have genuinely forgotten about, which is exactly the category of information that causes problems.",
              },
              {
                move: "Decide what the recipient actually needs: numbers, or data to work with.",
@@ -695,11 +695,11 @@ export const excelModule1Lessons: Lesson[] = [
              },
              {
                move: "For numbers only, set the print area and export with File > Export > Create PDF/XPS.",
-               why: "Setting the print area first is what keeps the PDF to the summary rather than 900 rows of source data. The PDF then contains only what was visible — nothing hidden travels with it.",
+               why: "Setting the print area first is what keeps the PDF to the summary rather than 900 rows of source data. The PDF then contains only what was visible: nothing hidden travels with it.",
              },
              {
                move: "If you must send the workbook, save a copy and delete what should not travel.",
-               why: "Delete the hidden sheets in the copy rather than re-hiding them. Hiding is reversible by the recipient; deletion is not. Never edit the original for this — work on the copy so your own source data stays intact.",
+               why: "Delete the hidden sheets in the copy rather than re-hiding them. Hiding is reversible by the recipient; deletion is not. Never edit the original for this: work on the copy so your own source data stays intact.",
              },
            ],
            result: "The manager receives exactly the summary, with no hidden sheets, no vendor pricing, and no formulas exposing the method.",

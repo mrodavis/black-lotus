@@ -4,7 +4,7 @@ import { useState } from "react";
 const SCENARIO =
   "Your manager, Sarah Chen, has just sent you an email inviting you to interview for a promotion to Senior Administrative Assistant next Tuesday at 2:00 PM. Write a professional reply confirming your attendance.";
 
-const SAMPLE_ANSWER = `Subject: Re: Interview for Senior Administrative Assistant — Tuesday Confirmed
+const SAMPLE_ANSWER = `Subject: Re: Interview for Senior Administrative Assistant, Tuesday Confirmed
 
 Dear Sarah,
 
@@ -64,7 +64,7 @@ export default function EmailExercise() {
             type="text"
             value={subject}
             onChange={(e) => setSubject(e.target.value)}
-            placeholder="Re: Interview Invitation — Senior Admin Assistant"
+            placeholder="Re: Interview Invitation, Senior Admin Assistant"
             disabled={submitted}
             className="w-full border border-gray-300 rounded-xl px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-blue-400 disabled:bg-gray-50"
           />
@@ -129,16 +129,16 @@ export default function EmailExercise() {
                 <p className="text-sm font-semibold text-gray-700">
                   Score: {score} / {CHECKLIST.length}
                   {score === CHECKLIST.length && (
-                    <span className="text-green-600 ml-2">— Great work!</span>
+                    <span className="text-green-600 ml-2">Great work!</span>
                   )}
                   {score >= 4 && score < CHECKLIST.length && (
                     <span className="text-amber-600 ml-2">
-                      — Good, review the missing items
+                      Good, review the missing items
                     </span>
                   )}
                   {score < 4 && score > 0 && (
                     <span className="text-red-600 ml-2">
-                      — Review the lesson and try again
+                      Review the lesson and try again
                     </span>
                   )}
                 </p>

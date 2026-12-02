@@ -39,7 +39,7 @@ export const wordModule6Lessons: Lesson[] = [
                },
                {
                  type: "paragraph",
-                 text: "Orientation should follow the content. Portrait suits text, because it produces comfortable line lengths. Landscape suits wide tables, timelines, and charts that do not fit across a portrait page. A landscape page of body text has lines so long they are tiring to read — if you are reaching for landscape to fit text, the real fix is usually columns.",
+                 text: "Orientation should follow the content. Portrait suits text, because it produces comfortable line lengths. Landscape suits wide tables, timelines, and charts that do not fit across a portrait page. A landscape page of body text has lines so long they are tiring to read: if you are reaching for landscape to fit text, the real fix is usually columns.",
                },
                {
                  type: "table",
@@ -551,12 +551,12 @@ export const wordModule6Lessons: Lesson[] = [
            {
              type: "scenario",
              role: "You are formatting a twelve-page policy document at Harborline Builders.",
-             text: "You separate paragraphs by pressing Enter twice throughout. Your supervisor asks for slightly tighter spacing. There is no setting to change — the spacing is made of empty paragraphs, so you must find and delete a hundred and forty of them by hand, and some of them are now stranded at the tops of pages.",
+             text: "You separate paragraphs by pressing Enter twice throughout. Your supervisor asks for slightly tighter spacing. There is no setting to change: the spacing is made of empty paragraphs, so you must find and delete a hundred and forty of them by hand, and some of them are now stranded at the tops of pages.",
              task: "Create vertical space with paragraph spacing settings, so it can be adjusted everywhere in one action.",
            },
            {
              type: "paragraph",
-             text: "Space Before and Space After are properties of a paragraph, set in the Paragraph dialog or under Layout > Spacing. Because they are properties, they can be changed globally — or built into a style, so every paragraph using that style updates at once. Blank paragraphs are content, and content has to be edited one instance at a time.",
+             text: "Space Before and Space After are properties of a paragraph, set in the Paragraph dialog or under Layout > Spacing. Because they are properties, they can be changed globally, or built into a style, so every paragraph using that style updates at once. Blank paragraphs are content, and content has to be edited one instance at a time.",
            },
            {
              type: "paragraph",
@@ -589,7 +589,7 @@ export const wordModule6Lessons: Lesson[] = [
                [
                  "Dense reference table",
                  "Single",
-                 "Minimal — the structure does the separating",
+                 "Minimal: the structure does the separating",
                ],
              ],
            },
@@ -695,7 +695,7 @@ export const wordModule6Lessons: Lesson[] = [
               "Double line spacing increases the gap between every line inside a paragraph, not the gap between paragraphs.",
               "Correct. Space Before and After are paragraph properties, adjustable everywhere at once and safe at page boundaries.",
               "Increase Indent moves the paragraph horizontally. It has no effect on vertical space.",
-              "Column spacing controls the gutter between columns in a multi-column layout — horizontal, not vertical.",
+              "Column spacing controls the gutter between columns in a multi-column layout, horizontal, not vertical.",
             ],
           },
         ],
@@ -806,7 +806,7 @@ export const wordModule6Lessons: Lesson[] = [
          },
          {
            type: "tip",
-           text: "Turn on Show/Hide (¶ on the Home tab, or Ctrl+Shift+8) to see breaks as labeled dotted lines. When a document's layout is misbehaving in a way you cannot explain, this is the first diagnostic — an unexpected section break is one of the most common causes.",
+           text: "Turn on Show/Hide (¶ on the Home tab, or Ctrl+Shift+8) to see breaks as labeled dotted lines. When a document's layout is misbehaving in a way you cannot explain, this is the first diagnostic: an unexpected section break is one of the most common causes.",
          },
        ],
      },
@@ -981,10 +981,10 @@ export const wordModule6Lessons: Lesson[] = [
           correctIndex: 0,
           explanation: "A page break moves subsequent content to the next page while keeping it in the same section, so margins, orientation, and headers are unchanged. Ctrl+Enter inserts one.",
           optionRationales: [
-            "Correct. A page break starts a new page while leaving the section — and therefore the layout settings — unchanged.",
+            "Correct. A page break starts a new page while leaving the section, and therefore the layout settings, unchanged.",
             "A column break moves content to the top of the next column, which only reaches a new page in the last column of a page.",
             "A continuous section break starts a new section without starting a new page, so it deliberately does not force a page change.",
-            "A Next Page section break does start a new page, but it also creates a new section. When you only need a new page, that is more than you want — the extra section can cause header and numbering surprises later.",
+            "A Next Page section break does start a new page, but it also creates a new section. When you only need a new page, that is more than you want: the extra section can cause header and numbering surprises later.",
           ],
         },
       ],
@@ -1038,7 +1038,7 @@ export const wordModule6Lessons: Lesson[] = [
          {
            type: "scenario",
            role: "You are laying out the customer newsletter at Harborline Builders.",
-           text: "Your first draft runs the text full width across the page. Readers report it feels like hard work, though they cannot say why. The sentences are fine. The lines are simply too long — the eye keeps losing its place traveling back to the start of the next one.",
+           text: "Your first draft runs the text full width across the page. Readers report it feels like hard work, though they cannot say why. The sentences are fine. The lines are simply too long: the eye keeps losing its place traveling back to the start of the next one.",
            task: "Use columns to bring the line length into the range people read comfortably.",
          },
          {
@@ -1056,7 +1056,7 @@ export const wordModule6Lessons: Lesson[] = [
          {
            type: "callout",
            variant: "info",
-           text: "Two columns suit letter-size portrait pages. Three is workable for short items such as listings but gets tight for body text — narrow columns force awkward hyphenation and ragged spacing. If a three-column layout looks cramped, the answer is usually two columns or a smaller font, not narrower gutters.",
+           text: "Two columns suit letter-size portrait pages. Three is workable for short items such as listings but gets tight for body text: narrow columns force awkward hyphenation and ragged spacing. If a three-column layout looks cramped, the answer is usually two columns or a smaller font, not narrower gutters.",
          },
        ],
      },
@@ -1068,7 +1068,7 @@ export const wordModule6Lessons: Lesson[] = [
         {
           type: "paragraph",
           text:
-            "Columns allow text to flow from top to bottom in one column, then continue at the top of the next column—similar to newspapers or newsletters.",
+            "Columns allow text to flow from top to bottom in one column, then continue at the top of the next column: similar to newspapers or newsletters.",
         },
         {
           type: "paragraph",

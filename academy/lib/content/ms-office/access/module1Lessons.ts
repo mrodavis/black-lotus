@@ -26,7 +26,7 @@ export const accessModule1Lessons: Lesson[] = [
           },
           {
             type: "paragraph",
-            text: "Excel stores a grid of values. Access stores related tables, each describing one kind of thing, linked so that every fact is recorded exactly once. That difference sounds academic until data changes — and data always changes.",
+            text: "Excel stores a grid of values. Access stores related tables, each describing one kind of thing, linked so that every fact is recorded exactly once. That difference sounds academic until data changes, and data always changes.",
           },
           {
             type: "paragraph",
@@ -70,7 +70,7 @@ export const accessModule1Lessons: Lesson[] = [
               {
                 term: "Design view",
                 definition:
-                  "Shows an object's structure — its fields, types, and properties — rather than its contents.",
+                  "Shows an object's structure (its fields, types, and properties) rather than its contents.",
               },
               {
                 term: ".accdb",
@@ -89,7 +89,7 @@ export const accessModule1Lessons: Lesson[] = [
             caption: "The Access objects",
             columns: ["Object", "Job", "Think of it as"],
             rows: [
-              ["Table", "Stores the data", "The filing cabinet — the only place data actually lives"],
+              ["Table", "Stores the data", "The filing cabinet: the only place data actually lives"],
               ["Query", "Asks a question of the data", "A saved question, re-answered against current data"],
               ["Form", "Interface for entering and viewing records", "The data entry screen staff use"],
               ["Report", "Formats data for printing", "The printed output"],
@@ -102,7 +102,7 @@ export const accessModule1Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "Access saves record edits the moment you move off a row. There is no Ctrl+S for data, and only the record you just left can be undone (Ctrl+Z), and only until you start editing another. This is the biggest adjustment coming from Excel, where nothing is committed until you save. Before working on a live database, make a copy of the file — and make another before any structural change.",
+            text: "Access saves record edits the moment you move off a row. There is no Ctrl+S for data, and only the record you just left can be undone (Ctrl+Z), and only until you start editing another. This is the biggest adjustment coming from Excel, where nothing is committed until you save. Before working on a live database, make a copy of the file, and make another before any structural change.",
           },
           {
             type: "callout",
@@ -115,7 +115,7 @@ export const accessModule1Lessons: Lesson[] = [
               "You delete a query from an Access database. What happens to the data it displayed?",
             options: [
               "The data is deleted along with the query",
-              "Nothing — data lives in tables, and only the saved question is removed",
+              "Nothing: data lives in tables, and only the saved question is removed",
               "The data is moved to a temporary table",
               "The data becomes read-only until the query is recreated",
             ],
@@ -124,7 +124,7 @@ export const accessModule1Lessons: Lesson[] = [
               "Only tables store data. A query is a saved question that runs against table data each time it opens, so deleting it removes the question and leaves every record untouched.",
             optionRationales: [
               "Queries display data; they never own it. Deleting one cannot delete records.",
-              "Correct. The data remains in its tables — you have lost only the saved question.",
+              "Correct. The data remains in its tables: you have lost only the saved question.",
               "There is no such temporary table. The data never left its own table.",
               "Table data is unaffected by whether any query exists.",
             ],
@@ -153,7 +153,7 @@ export const accessModule1Lessons: Lesson[] = [
     slug: "database-design-principles",
     title: "Designing a Database Before You Build It",
     description:
-      "Plan tables, keys, and relationships on paper first — the step that determines whether the database works or has to be rebuilt.",
+      "Plan tables, keys, and relationships on paper first: the step that determines whether the database works or has to be rebuilt.",
     duration: "24 min",
     videoUrl: "https://www.youtube.com/embed/J35myb3rDIA",
     objectives: [
@@ -169,7 +169,7 @@ export const accessModule1Lessons: Lesson[] = [
           {
             type: "scenario",
             role: "You are rebuilding the appointment records at Harborline Builders.",
-            text: "The flat spreadsheet holds customer name, address, phone, appointment date, estimator, and reason — one row per appointment. Rebuilt in Access as a single table it would have exactly the same problems it has now, just in a different application.",
+            text: "The flat spreadsheet holds customer name, address, phone, appointment date, estimator, and reason: one row per appointment. Rebuilt in Access as a single table it would have exactly the same problems it has now, just in a different application.",
             task: "Split the data into tables so each fact is stored once, before creating anything in Access.",
           },
           {
@@ -191,7 +191,7 @@ export const accessModule1Lessons: Lesson[] = [
               },
               {
                 move: "Move each fact to the table it belongs to.",
-                why: "The address describes the customer, not the appointment, so it belongs in Customers. This is the step that eliminates the eleven copies. If a fact is about the customer, it goes in the customer's row — once.",
+                why: "The address describes the customer, not the appointment, so it belongs in Customers. This is the step that eliminates the eleven copies. If a fact is about the customer, it goes in the customer's row, once.",
               },
               {
                 move: "Link Appointments to the others with foreign keys.",
@@ -199,7 +199,7 @@ export const accessModule1Lessons: Lesson[] = [
               },
               {
                 move: "Check that every field holds exactly one fact.",
-                why: "A field holding 'Jane Okafor' should be two fields; one holding a full address should be several. Combined fields cannot be sorted or filtered reliably — you cannot sort by surname if the surname is buried inside a full-name field.",
+                why: "A field holding 'Jane Okafor' should be two fields; one holding a full address should be several. Combined fields cannot be sorted or filtered reliably: you cannot sort by surname if the surname is buried inside a full-name field.",
               },
             ],
             result:
@@ -224,7 +224,7 @@ export const accessModule1Lessons: Lesson[] = [
               "In a customer database, why is a phone number a poor choice for a primary key?",
             options: [
               "Phone numbers are too long to index efficiently",
-              "Phone numbers change, may be shared, and may be missing — a key must be unique, stable, and always present",
+              "Phone numbers change, may be shared, and may be missing: a key must be unique, stable, and always present",
               "Access does not permit text fields as primary keys",
               "Phone numbers are protected information and cannot be keys",
             ],

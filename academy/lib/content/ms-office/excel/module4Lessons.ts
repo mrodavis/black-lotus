@@ -41,7 +41,7 @@ export const excelModule4Lessons: Lesson[] = [
          },
          {
            type: "paragraph",
-           text: "Excel evaluates in a fixed order regardless of how the formula reads left to right: parentheses first, then exponents, then multiplication and division, then addition and subtraction. Operators at the same level evaluate left to right. So =2+3*4 is 14, not 20 — the multiplication happens first.",
+           text: "Excel evaluates in a fixed order regardless of how the formula reads left to right: parentheses first, then exponents, then multiplication and division, then addition and subtraction. Operators at the same level evaluate left to right. So =2+3*4 is 14, not 20: the multiplication happens first.",
          },
          {
            type: "table",
@@ -81,7 +81,7 @@ export const excelModule4Lessons: Lesson[] = [
          },
          {
            type: "tip",
-           text: "Add parentheses even where precedence already gives the right answer. =(C2*D2)+(E2*F2) and =C2*D2+E2*F2 produce the same number, but the first states its intent, and the next person to edit it — quite possibly you — will not have to work out whether the omission was deliberate.",
+           text: "Add parentheses even where precedence already gives the right answer. =(C2*D2)+(E2*F2) and =C2*D2+E2*F2 produce the same number, but the first states its intent, and the next person to edit it, quite possibly you, will not have to work out whether the omission was deliberate.",
          },
          {
            type: "callout",
@@ -293,7 +293,7 @@ export const excelModule4Lessons: Lesson[] = [
         {
           type: "paragraph",
           text:
-            "When operators share the same priority level—such as multiplication and division—Excel evaluates them from left to right.",
+            "When operators share the same priority level, such as multiplication and division, Excel evaluates them from left to right.",
         },
       ],
     },
@@ -412,7 +412,7 @@ export const excelModule4Lessons: Lesson[] = [
          {
            type: "scenario",
            role: "You apply a tax rate across the supply sheet at Harborline Builders.",
-           text: "The rate is in F1. You write =E2*F1 in the first row and fill down. Row 3 becomes =E3*F2, row 4 becomes =E4*F3 — the reference slid down with the formula, off the rate and into empty cells. Every row below the first is now wrong, and most show a plausible-looking zero.",
+           text: "The rate is in F1. You write =E2*F1 in the first row and fill down. Row 3 becomes =E3*F2, row 4 becomes =E4*F3: the reference slid down with the formula, off the rate and into empty cells. Every row below the first is now wrong, and most show a plausible-looking zero.",
            task: "Control which parts of a reference move when a formula is copied.",
          },
          {
@@ -421,7 +421,7 @@ export const excelModule4Lessons: Lesson[] = [
          },
          {
            type: "paragraph",
-           text: "A dollar sign freezes the part it precedes. $F$1 is fully absolute and never moves. F$1 locks the row but lets the column shift. $F1 locks the column but lets the row shift. These mixed forms are what let a single formula fill across a whole grid — a rate table where one axis is fixed by row and the other by column.",
+           text: "A dollar sign freezes the part it precedes. $F$1 is fully absolute and never moves. F$1 locks the row but lets the column shift. $F1 locks the column but lets the row shift. These mixed forms are what let a single formula fill across a whole grid: a rate table where one axis is fixed by row and the other by column.",
          },
          {
            type: "table",
@@ -444,12 +444,12 @@ export const excelModule4Lessons: Lesson[] = [
              ],
              [
                "F$1",
-               "Mixed — row locked",
+               "Mixed: row locked",
                "Column shifts, row stays at 1",
              ],
              [
                "$F1",
-               "Mixed — column locked",
+               "Mixed: column locked",
                "Row shifts, column stays at F",
              ],
            ],
@@ -541,7 +541,7 @@ export const excelModule4Lessons: Lesson[] = [
         {
           type: "paragraph",
           text:
-            "If a formula uses a value that should not change — such as a tax rate — we must lock the reference.",
+            "If a formula uses a value that should not change, such as a tax rate, we must lock the reference.",
         },
         {
           type: "image",
@@ -727,7 +727,7 @@ export const excelModule4Lessons: Lesson[] = [
           correctIndex: 3,
           explanation: "The dollar sign locks the part of the reference that follows it. $F$1 is fully absolute and never shifts when copied; F$1 and $F1 lock only the row or only the column.",
           optionRationales: [
-            "The ampersand joins text values together — =A1&\" \"&B1 concatenates. It has nothing to do with reference behavior.",
+            "The ampersand joins text values together: =A1&\" \"&B1 concatenates. It has nothing to do with reference behavior.",
             "The asterisk is the multiplication operator, and also a wildcard in searches.",
             "The hash appears in error displays like ##### and in modern spill references, but it does not make a reference absolute.",
             "Correct. The dollar sign locks the column or row it precedes, so $F$1 never moves when copied.",
@@ -863,7 +863,7 @@ export const excelModule4Lessons: Lesson[] = [
              [
                "=AVERAGE(A1:A10)",
                "The mean",
-               "Skips empty cells but includes zeros — these give different answers",
+               "Skips empty cells but includes zeros: these give different answers",
              ],
              [
                "=COUNT(A1:A10)",
@@ -1133,7 +1133,7 @@ export const excelModule4Lessons: Lesson[] = [
             "There is no ADD function in Excel. This returns #NAME?, the error meaning Excel does not recognize a name in the formula.",
             "There is no TOTAL function either. It also returns #NAME?.",
             "Correct. SUM adds all numeric values in the specified range.",
-            "COUNT returns how many cells contain numbers — it would give 10, not the total of the values.",
+            "COUNT returns how many cells contain numbers: it would give 10, not the total of the values.",
           ],
         },
       ],

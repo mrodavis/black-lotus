@@ -31,7 +31,7 @@ export const module9Lessons: Lesson[] = [
           },
           {
             type: "paragraph",
-            text: "The internet was not designed as a consumer product. It began as a research project to connect a handful of universities and defense laboratories, and its founding assumptions — a small number of known, trusted participants — are visible in almost every security problem we have now.",
+            text: "The internet was not designed as a consumer product. It began as a research project to connect a handful of universities and defense laboratories, and its founding assumptions (a small number of known, trusted participants) are visible in almost every security problem we have now.",
           },
           {
             type: "table",
@@ -46,12 +46,12 @@ export const module9Lessons: Lesson[] = [
               [
                 "1969",
                 "ARPANET's first node-to-node message",
-                "Four connected sites — the first working version of the idea",
+                "Four connected sites: the first working version of the idea",
               ],
               [
                 "1970s",
                 "TCP/IP developed",
-                "A common protocol letting different networks interconnect — the actual birth of an 'internet'",
+                "A common protocol letting different networks interconnect: the actual birth of an 'internet'",
               ],
               [
                 "1983",
@@ -66,7 +66,7 @@ export const module9Lessons: Lesson[] = [
               [
                 "1989-1991",
                 "Tim Berners-Lee proposes and releases the World Wide Web",
-                "HTTP, HTML, and URLs — a way to link documents across the network",
+                "HTTP, HTML, and URLs: a way to link documents across the network",
               ],
               [
                 "1993",
@@ -134,14 +134,14 @@ export const module9Lessons: Lesson[] = [
               {
                 term: "The World Wide Web",
                 definition:
-                  "One service that runs on the internet — linked documents delivered over HTTP. Not a synonym for the internet.",
+                  "One service that runs on the internet: linked documents delivered over HTTP. Not a synonym for the internet.",
               },
             ],
           },
           {
             type: "callout",
             variant: "info",
-            text: "The internet and the web are not the same thing, and the distinction is genuinely useful. The internet is the network — the cables, routers, and protocols. The web is one application running on it, alongside email, video calls, file transfer, and the traffic the company's JobTrack generates. When a colleague says 'the internet is down,' the useful diagnostic question is which of those has actually stopped.",
+            text: "The internet and the web are not the same thing, and the distinction is genuinely useful. The internet is the network: the cables, routers, and protocols. The web is one application running on it, alongside email, video calls, file transfer, and the traffic the company's JobTrack generates. When a colleague says 'the internet is down,' the useful diagnostic question is which of those has actually stopped.",
           },
           {
             type: "knowledge-check",
@@ -155,7 +155,7 @@ export const module9Lessons: Lesson[] = [
             ],
             correctIndex: 1,
             explanation:
-              "Packet switching splits data into pieces that find their own way to the destination. If a link goes down, packets route around it. That resilience was the founding requirement — and note that security was not, which is why encryption had to be added later.",
+              "Packet switching splits data into pieces that find their own way to the destination. If a link goes down, packets route around it. That resilience was the founding requirement, and note that security was not, which is why encryption had to be added later.",
             optionRationales: [
               "Cost was a consideration but not the driving one. Resilience was the design goal.",
               "Correct. Independent routing means no single failure stops the delivery.",
@@ -241,7 +241,7 @@ export const module9Lessons: Lesson[] = [
               ],
               [
                 "2000s",
-                "Smartphones — a connected computer in a pocket",
+                "Smartphones: a connected computer in a pocket",
                 "Effectively everyone",
               ],
               [
@@ -275,7 +275,7 @@ export const module9Lessons: Lesson[] = [
           },
           {
             type: "paragraph",
-            text: "The trend has a consequence worth naming: as devices became connected, the important resource stopped being the machine and became the data and the network. A modern workstation is largely a window onto services running elsewhere, which is why a company can lose a computer without losing any work — and why losing network access stops everything.",
+            text: "The trend has a consequence worth naming: as devices became connected, the important resource stopped being the machine and became the data and the network. A modern workstation is largely a window onto services running elsewhere, which is why a company can lose a computer without losing any work, and why losing network access stops everything.",
           },
           {
             type: "worked-example",
@@ -319,7 +319,7 @@ export const module9Lessons: Lesson[] = [
               "The consistent movement is toward smaller, cheaper, more connected devices, each generation reaching people the previous one could not. Mainframes needed trained operators; smartphones are used by billions with no training at all.",
             optionRationales: [
               "The opposite happened. Each generation became more usable, which is why the audience widened.",
-              "Correct. Smaller, cheaper, more connected — and therefore accessible to progressively more people.",
+              "Correct. Smaller, cheaper, more connected, and therefore accessible to progressively more people.",
               "Cloud computing does re-centralize processing, but access is now universal rather than institutional. The direction of access has been consistently outward.",
               "Generations overlap rather than replace. Mainframes still run banking and airline systems today.",
             ],

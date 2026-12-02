@@ -7,12 +7,12 @@ const MEETING = {
   attendees: "You, Sarah (Manager), James (Sales), Priya (Design)",
   keyPoints: [
     "James: Q2 sales exceeded target by 12%",
-    "Priya presented new homepage mockups — team voted to move forward with Option B",
+    "Priya presented new homepage mockups: team voted to move forward with Option B",
     "Action items: James to draft follow-up email to top 5 clients by Friday; Priya to finalize mockup by next Monday",
   ],
 };
 
-const SAMPLE_RECAP = `Subject: Meeting Recap — Weekly Team Sync, April 24
+const SAMPLE_RECAP = `Subject: Meeting Recap, Weekly Team Sync, April 24
 
 Hi team,
 
@@ -21,7 +21,7 @@ Here's a summary from our meeting this morning.
 Attendees: Sarah, James, Priya, [Your Name]
 
 Key Updates:
-- James: Q2 sales exceeded target by 12% — great work!
+- James: Q2 sales exceeded target by 12%, great work!
 - Priya: New homepage mockups presented; team selected Option B to move forward.
 
 Action Items:
@@ -101,7 +101,7 @@ export default function MeetingExercise() {
             onChange={(e) => setEmail(e.target.value)}
             rows={12}
             placeholder={
-              "Subject: Meeting Recap — Weekly Team Sync, April 24\n\nHi team,\n\nHere's a quick summary from today's meeting..."
+              "Subject: Meeting Recap, Weekly Team Sync, April 24\n\nHi team,\n\nHere's a quick summary from today's meeting..."
             }
             disabled={submitted}
             className="w-full border border-gray-300 rounded-xl px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-blue-400 resize-none font-mono disabled:bg-gray-50"
@@ -150,12 +150,12 @@ export default function MeetingExercise() {
                 Score: {score} / {CHECKLIST.length}
                 {score === CHECKLIST.length && (
                   <span className="text-green-600 ml-2">
-                    — Excellent recap!
+                    Excellent recap!
                   </span>
                 )}
                 {score >= 3 && score < CHECKLIST.length && (
                   <span className="text-amber-600 ml-2">
-                    — Good, review the missing items
+                    Good, review the missing items
                   </span>
                 )}
               </p>

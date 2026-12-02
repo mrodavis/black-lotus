@@ -46,7 +46,7 @@ export const modernOfficeModules: ModernOfficeModule[] = [
       "How to specify a workstation from the job it must do, within a budget",
     ],
     scenario:
-      "Before you can reason about where computing happens in the cloud, you need a clear picture of where it happens on the machine in front of you. The cloud is not magic — it is somebody else's computers, in a building, running the same components sitting on your desk. Harborline is also replacing four workstations at $900 each, and someone has to specify them.",
+      "Before you can reason about where computing happens in the cloud, you need a clear picture of where it happens on the machine in front of you. The cloud is not magic: it is somebody else's computers, in a building, running the same components sitting on your desk. Harborline is also replacing four workstations at $900 each, and someone has to specify them.",
   },
   {
     moduleNumber: 2,
@@ -54,7 +54,7 @@ export const modernOfficeModules: ModernOfficeModule[] = [
     title: "Cloud Computing Basics",
     emoji: "☁️",
     description:
-      "Understand what the cloud actually is, and learn the three service models — IaaS, PaaS, and SaaS — by what each leaves you responsible for.",
+      "Understand what the cloud actually is, and learn the three service models (IaaS, PaaS, and SaaS) by what each leaves you responsible for.",
     lessons: cloudModule2Lessons,
     level: "Beginner",
     estimatedMinutes: 46,
@@ -84,7 +84,7 @@ export const modernOfficeModules: ModernOfficeModule[] = [
       "A file naming convention that sorts and searches correctly",
     ],
     scenario:
-      "The shared drive at Harborline holds 1,400 files across four levels of folders, with names like 'letter final v2.docx' and 'letter FINAL USE THIS.docx'. Nobody can find anything, so people save new copies instead of searching — which makes it worse every week.",
+      "The shared drive at Harborline holds 1,400 files across four levels of folders, with names like 'letter final v2.docx' and 'letter FINAL USE THIS.docx'. Nobody can find anything, so people save new copies instead of searching, which makes it worse every week.",
   },
   {
     moduleNumber: 4,
@@ -141,7 +141,7 @@ export const modernOfficeModules: ModernOfficeModule[] = [
       "What happens to a prompt after you submit it, and what must never be put in one",
     ],
     scenario:
-      "A scheduling vendor tells Harborline its product is 'AI-powered.' That could mean a language model, a statistical predictor, or a set of if-then rules written in 2015 — all marketed identically, all carrying different risks. Meanwhile a colleague has been pasting draft letters containing customer names into a free AI assistant to improve the wording.",
+      "A scheduling vendor tells Harborline its product is 'AI-powered.' That could mean a language model, a statistical predictor, or a set of if-then rules written in 2015: all marketed identically, all carrying different risks. Meanwhile a colleague has been pasting draft letters containing customer names into a free AI assistant to improve the wording.",
   },
   {
     moduleNumber: 7,
@@ -160,7 +160,7 @@ export const modernOfficeModules: ModernOfficeModule[] = [
       "How to match verification effort to the consequences of being wrong",
     ],
     scenario:
-      "You ask an AI tool to summarize New York's payroll record retention requirements. The answer is well organized, appropriately hedged, and cites a specific section of the regulation with a specific retention period. The section number does not exist — and nothing about the response looked wrong.",
+      "You ask an AI tool to summarize New York's payroll record retention requirements. The answer is well organized, appropriately hedged, and cites a specific section of the regulation with a specific retention period. The section number does not exist, and nothing about the response looked wrong.",
   },
 
   {
@@ -240,7 +240,7 @@ export const modernOfficeModules: ModernOfficeModule[] = [
       "How to coordinate a full week of office meetings",
     ],
     scenario:
-      "Your manager at TOR Tech is unavailable this week. You're responsible for every meeting on the calendar — booking, rescheduling, and making sure nothing falls through.",
+      "Your manager at TOR Tech is unavailable this week. You're responsible for every meeting on the calendar: booking, rescheduling, and making sure nothing falls through.",
   },
 
   {
@@ -309,7 +309,7 @@ export const modernOfficeModules: ModernOfficeModule[] = [
     title: "Final Simulation",
     emoji: "🏆",
     description:
-      "Apply all your skills in a realistic office simulation — scheduling, communication, documents, CRM, and AI — and build your professional portfolio.",
+      "Apply all your skills in a realistic office simulation (scheduling, communication, documents, CRM, and AI) and build your professional portfolio.",
     lessons: module8Lessons,
     level: "Advanced",
     estimatedMinutes: 120,

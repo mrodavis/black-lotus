@@ -5,7 +5,7 @@ export const module1Lessons: Lesson[] = [
     slug: "hardware-basics",
     title: "Hardware Basics: Understanding Your Computer",
     description:
-      "Learn the key components inside and outside a computer — CPU, RAM, storage, and peripherals — so you can speak confidently about the technology you use every day.",
+      "Learn the key components inside and outside a computer (CPU, RAM, storage, and peripherals) so you can speak confidently about the technology you use every day.",
     duration: "15 min",
     sections: [
       {
@@ -23,16 +23,16 @@ export const module1Lessons: Lesson[] = [
         blocks: [
           {
             type: "paragraph",
-            text: "Every computer — whether a desktop tower, laptop, or all-in-one — is built from the same core components. Understanding what each one does helps you use your computer more effectively and communicate with IT staff or vendors when something goes wrong.",
+            text: "Every computer (whether a desktop tower, laptop, or all-in-one) is built from the same core components. Understanding what each one does helps you use your computer more effectively and communicate with IT staff or vendors when something goes wrong.",
           },
           {
             type: "list",
             items: [
-              "The CPU (Central Processing Unit) is the brain of the computer — it executes every instruction, calculation, and operation the computer performs. A faster CPU means programs open more quickly, files save faster, and the computer handles multiple tasks without slowing down. At Harborline Builders, a computer with a modern multi-core CPU can run the job management software system, Outlook, and Word simultaneously without freezing.",
-              "RAM (Random Access Memory) is the computer's short-term working memory — it holds the data and programs that are currently in use. More RAM means you can have more programs and browser tabs open at once without the computer slowing down. Windows 11 requires at least 4 GB of RAM, but an office workstation that runs JobTrack software, email, and productivity tools at the same time works better with 8 GB, and 16 GB is comfortable.",
-              "Storage is where your files, programs, and operating system live permanently — even when the computer is off. There are two main types: HDDs (Hard Disk Drives) which are older and slower but less expensive, and SSDs (Solid State Drives) which are significantly faster, more durable, and now the standard in modern workstations. To find out which kind your computer has, open Task Manager › Performance › Disk 0 (C:): the drive type (SSD or HDD) appears under its name.",
-              "The motherboard is the main circuit board that connects all components — CPU, RAM, storage, and expansion cards all plug into the motherboard. You will rarely interact with the motherboard directly, but understanding it exists helps you understand why upgrading one component sometimes requires upgrading others.",
-              "The power supply converts electricity from the wall outlet into the voltages needed by the computer's components. Desktops have a visible power supply unit (PSU); laptops have an external power adapter (brick) that does the same job. A failing power supply can cause random shutdowns and restarts — a useful thing to know when troubleshooting.",
+              "The CPU (Central Processing Unit) is the brain of the computer: it executes every instruction, calculation, and operation the computer performs. A faster CPU means programs open more quickly, files save faster, and the computer handles multiple tasks without slowing down. At Harborline Builders, a computer with a modern multi-core CPU can run the job management software system, Outlook, and Word simultaneously without freezing.",
+              "RAM (Random Access Memory) is the computer's short-term working memory: it holds the data and programs that are currently in use. More RAM means you can have more programs and browser tabs open at once without the computer slowing down. Windows 11 requires at least 4 GB of RAM, but an office workstation that runs JobTrack software, email, and productivity tools at the same time works better with 8 GB, and 16 GB is comfortable.",
+              "Storage is where your files, programs, and operating system live permanently, even when the computer is off. There are two main types: HDDs (Hard Disk Drives) which are older and slower but less expensive, and SSDs (Solid State Drives) which are significantly faster, more durable, and now the standard in modern workstations. To find out which kind your computer has, open Task Manager › Performance › Disk 0 (C:): the drive type (SSD or HDD) appears under its name.",
+              "The motherboard is the main circuit board that connects all components: CPU, RAM, storage, and expansion cards all plug into the motherboard. You will rarely interact with the motherboard directly, but understanding it exists helps you understand why upgrading one component sometimes requires upgrading others.",
+              "The power supply converts electricity from the wall outlet into the voltages needed by the computer's components. Desktops have a visible power supply unit (PSU); laptops have an external power adapter (brick) that does the same job. A failing power supply can cause random shutdowns and restarts: a useful thing to know when troubleshooting.",
             ],
           },
         ],
@@ -42,15 +42,15 @@ export const module1Lessons: Lesson[] = [
         blocks: [
           {
             type: "paragraph",
-            text: "Peripheral devices are everything connected to the main computer unit — they fall into two categories: input devices (sending information to the computer) and output devices (receiving information from the computer). Office assistants work with peripherals constantly:",
+            text: "Peripheral devices are everything connected to the main computer unit: they fall into two categories: input devices (sending information to the computer) and output devices (receiving information from the computer). Office assistants work with peripherals constantly:",
           },
           {
             type: "list",
             items: [
-              "Input devices send data into the computer — the keyboard types text and commands, the mouse controls the cursor and clicks, the scanner converts paper documents into digital files, and the webcam captures video for virtual meetings. At a construction office front desk, the keyboard and mouse are your primary input tools, followed by the document scanner for customer intake forms.",
-              "Output devices send information from the computer to the user — the monitor displays everything visually, the printer produces physical documents, and speakers output audio for video calls and system sounds. Monitors come in different sizes and resolutions; a higher resolution (such as 1920x1080 Full HD) displays more detail and reduces eye strain during long work sessions.",
-              "USB ports are the most common way to connect peripherals — keyboards, mice, printers, USB drives, and phone chargers all use USB connections. Modern computers may have USB-A ports (the standard rectangular type), USB-C ports (smaller, oval), or both. If a device is not being recognized, a different USB port on the same computer often resolves the issue.",
-              "Monitors typically connect via HDMI or DisplayPort cables — both carry both video and audio signals. Older monitors may use VGA, a blue connector with screws that carries video only. If you need to connect two monitors to one computer (common in busy office environments), you will need either two video ports on the computer or a docking station. Dual monitors help staff who work across multiple applications at the same time.",
+              "Input devices send data into the computer: the keyboard types text and commands, the mouse controls the cursor and clicks, the scanner converts paper documents into digital files, and the webcam captures video for virtual meetings. At a construction office front desk, the keyboard and mouse are your primary input tools, followed by the document scanner for customer intake forms.",
+              "Output devices send information from the computer to the user: the monitor displays everything visually, the printer produces physical documents, and speakers output audio for video calls and system sounds. Monitors come in different sizes and resolutions; a higher resolution (such as 1920x1080 Full HD) displays more detail and reduces eye strain during long work sessions.",
+              "USB ports are the most common way to connect peripherals: keyboards, mice, printers, USB drives, and phone chargers all use USB connections. Modern computers may have USB-A ports (the standard rectangular type), USB-C ports (smaller, oval), or both. If a device is not being recognized, a different USB port on the same computer often resolves the issue.",
+              "Monitors typically connect via HDMI or DisplayPort cables: both carry both video and audio signals. Older monitors may use VGA, a blue connector with screws that carries video only. If you need to connect two monitors to one computer (common in busy office environments), you will need either two video ports on the computer or a docking station. Dual monitors help staff who work across multiple applications at the same time.",
             ],
           },
           {
@@ -96,14 +96,14 @@ export const module1Lessons: Lesson[] = [
         blocks: [
           {
             type: "paragraph",
-            text: "As an office professional, you do not need to be an IT expert — but understanding a few key performance concepts lets you recognize when something is wrong and describe the problem accurately to someone who can fix it:",
+            text: "As an office professional, you do not need to be an IT expert, but understanding a few key performance concepts lets you recognize when something is wrong and describe the problem accurately to someone who can fix it:",
           },
           {
             type: "list",
             items: [
               "If your computer is running slowly, the most common causes are: not enough RAM for the programs you have open, too many programs starting automatically at login, a fragmented or nearly full HDD, malware consuming processing power, or simply needing a restart to clear temporary files. Restarting resolves surprisingly many performance issues and should always be the first step.",
-              "Task Manager (press Ctrl+Shift+Esc) shows you exactly what is using your CPU, RAM, and disk space in real time — this is the single most useful diagnostic tool for performance problems. If one program is consuming 90% of CPU or RAM, that program is causing your slowdown. You can end an unresponsive app in Task Manager by right-clicking it on the Processes page and selecting End task.",
-              "Regular maintenance keeps computers running well — this includes installing Windows updates (Settings > Windows Update), removing programs you no longer use (Settings > Apps > Installed apps), and emptying the Recycle Bin when it accumulates deleted files. At most offices, IT manages scheduled maintenance, but understanding what good maintenance looks like helps you recognize when a machine has been neglected.",
+              "Task Manager (press Ctrl+Shift+Esc) shows you exactly what is using your CPU, RAM, and disk space in real time: this is the single most useful diagnostic tool for performance problems. If one program is consuming 90% of CPU or RAM, that program is causing your slowdown. You can end an unresponsive app in Task Manager by right-clicking it on the Processes page and selecting End task.",
+              "Regular maintenance keeps computers running well: this includes installing Windows updates (Settings > Windows Update), removing programs you no longer use (Settings > Apps > Installed apps), and emptying the Recycle Bin when it accumulates deleted files. At most offices, IT manages scheduled maintenance, but understanding what good maintenance looks like helps you recognize when a machine has been neglected.",
             ],
           },
         ],
@@ -114,7 +114,7 @@ export const module1Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "Do not open a desktop computer case or attempt to install hardware unless you are specifically authorized to do so by IT. At Harborline Builders, unauthorized modifications to workstations can void warranties, create security vulnerabilities, and violate compliance requirements. If you believe hardware is failing, document the symptoms (what is happening, when it started, what changed recently) and report them to IT or your supervisor. Your role is to recognize and communicate hardware issues — not to repair them independently.",
+            text: "Do not open a desktop computer case or attempt to install hardware unless you are specifically authorized to do so by IT. At Harborline Builders, unauthorized modifications to workstations can void warranties, create security vulnerabilities, and violate compliance requirements. If you believe hardware is failing, document the symptoms (what is happening, when it started, what changed recently) and report them to IT or your supervisor. Your role is to recognize and communicate hardware issues, not to repair them independently.",
           },
         ],
       },
@@ -134,10 +134,10 @@ export const module1Lessons: Lesson[] = [
             type: "knowledge-check",
             question: "Your computer is running very slowly when you have Outlook, JobTrack system, and Word open at the same time. Which component is most likely the bottleneck?",
             options: [
-              "The monitor — the resolution is too high",
-              "The power supply — it cannot handle all three programs",
-              "RAM — the computer does not have enough working memory for all open programs",
-              "The USB ports — too many devices are connected",
+              "The monitor: the resolution is too high",
+              "The power supply: it cannot handle all three programs",
+              "RAM: the computer does not have enough working memory for all open programs",
+              "The USB ports: too many devices are connected",
             ],
             correctIndex: 2,
           },
@@ -176,7 +176,7 @@ export const module1Lessons: Lesson[] = [
     slug: "navigating-windows",
     title: "Navigating Windows: The Desktop and Taskbar",
     description:
-      "Get confident with the Windows desktop, Start menu, taskbar, and File Explorer — the everyday environment every office professional lives in.",
+      "Get confident with the Windows desktop, Start menu, taskbar, and File Explorer: the everyday environment every office professional lives in.",
     duration: "15 min",
     sections: [
       {
@@ -185,7 +185,7 @@ export const module1Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "A new front desk staff member at Harborline Builders has never used Windows before — they have only used phones and tablets. On their first day, they cannot find JobTrack application, do not know how to switch between the customer record and their email, and accidentally close a document without saving it. Learning to navigate Windows fluently is not optional for office work — it is the foundation everything else is built on.",
+            text: "A new front desk staff member at Harborline Builders has never used Windows before: they have only used phones and tablets. On their first day, they cannot find JobTrack application, do not know how to switch between the customer record and their email, and accidentally close a document without saving it. Learning to navigate Windows fluently is not optional for office work: it is the foundation everything else is built on.",
           },
         ],
       },
@@ -194,15 +194,15 @@ export const module1Lessons: Lesson[] = [
         blocks: [
           {
             type: "paragraph",
-            text: "The Windows desktop is your home base — the screen you see when you log in. Every element on the desktop has a specific purpose, and learning them makes navigating Windows feel natural rather than uncertain:",
+            text: "The Windows desktop is your home base: the screen you see when you log in. Every element on the desktop has a specific purpose, and learning them makes navigating Windows feel natural rather than uncertain:",
           },
           {
             type: "list",
             items: [
-              "The desktop is the main work surface — it can hold shortcuts (icons) to programs and files you access frequently. In an office setting, your desktop should be organized: keep only the icons you use daily (JobTrack system, Word, Outlook) and avoid cluttering it with dozens of unrelated shortcuts, which makes it harder to find what you need quickly.",
-              "The Start menu (select the Start button, the Windows logo on the taskbar, or press the Windows key) is the central launcher for all programs on your computer. In Windows 11 the taskbar is centered by default, so Start sits at the left of the centered icons rather than in the screen's corner. You can click any pinned app to open it immediately, or type the name of any program in the search box at the top to find it instantly. Knowing that you can type to search is the most important shortcut in the Start menu — it is faster than scrolling through an alphabetical list.",
-              "Pinning programs to the Start menu or taskbar is the most efficient way to access frequently used applications — search for the app (or find it in Start), right-click it, and choose Pin to Start or Pin to taskbar (in the All apps list, Pin to taskbar is under More). If the app is already open, right-click its taskbar button and select Pin to taskbar. To remove it later, right-click the pinned button and select Unpin from taskbar. At Harborline Builders, you should pin at minimum: your JobTrack software, Outlook, Word, and File Explorer. This saves you from searching for them dozens of times per day.",
-              "The Search bar on the taskbar (or Windows key + S) searches your entire computer — installed programs, files, settings, and the web — simultaneously. If you cannot find something, search for it. Typing 'printer' opens printer settings. Typing 'sound' opens sound settings. This is faster than navigating through the Settings menu for most tasks.",
+              "The desktop is the main work surface: it can hold shortcuts (icons) to programs and files you access frequently. In an office setting, your desktop should be organized: keep only the icons you use daily (JobTrack system, Word, Outlook) and avoid cluttering it with dozens of unrelated shortcuts, which makes it harder to find what you need quickly.",
+              "The Start menu (select the Start button, the Windows logo on the taskbar, or press the Windows key) is the central launcher for all programs on your computer. In Windows 11 the taskbar is centered by default, so Start sits at the left of the centered icons rather than in the screen's corner. You can click any pinned app to open it immediately, or type the name of any program in the search box at the top to find it instantly. Knowing that you can type to search is the most important shortcut in the Start menu: it is faster than scrolling through an alphabetical list.",
+              "Pinning programs to the Start menu or taskbar is the most efficient way to access frequently used applications: search for the app (or find it in Start), right-click it, and choose Pin to Start or Pin to taskbar (in the All apps list, Pin to taskbar is under More). If the app is already open, right-click its taskbar button and select Pin to taskbar. To remove it later, right-click the pinned button and select Unpin from taskbar. At Harborline Builders, you should pin at minimum: your JobTrack software, Outlook, Word, and File Explorer. This saves you from searching for them dozens of times per day.",
+              "The Search bar on the taskbar (or Windows key + S) searches your entire computer (installed programs, files, settings, and the web) simultaneously. If you cannot find something, search for it. Typing 'printer' opens printer settings. Typing 'sound' opens sound settings. This is faster than navigating through the Settings menu for most tasks.",
             ],
           },
         ],
@@ -212,15 +212,15 @@ export const module1Lessons: Lesson[] = [
         blocks: [
           {
             type: "paragraph",
-            text: "The taskbar at the bottom of the screen is your real-time workspace manager — it shows what is currently open and lets you switch between programs without minimizing everything to find what you need:",
+            text: "The taskbar at the bottom of the screen is your real-time workspace manager: it shows what is currently open and lets you switch between programs without minimizing everything to find what you need:",
           },
           {
             type: "list",
             items: [
-              "Every open program appears as a button on the taskbar — click it once to bring that window to the front, click it again to minimize it. When multiple windows of the same program are open (such as two Word documents), hovering over the taskbar button shows thumbnails of each window so you can choose the right one.",
-              "Alt+Tab is the keyboard shortcut for switching between open windows — hold Alt and press Tab repeatedly to cycle through every open window. Release Alt to select the highlighted window. This is the fastest way to switch between programs during busy multi-tasking situations, such as copying data from an Excel spreadsheet into a customer record form.",
-              "Snap layouts allow you to arrange two or more windows side by side on your screen — drag a window to the left edge of the screen to snap it to the left half, or drag to the right edge to snap right. Windows 11 adds snap layouts: hover over a window's maximize button or press Windows logo key + Z, then pick a spot in a preset grid. You can also press Windows logo key + Left or Right arrow to snap the window you are using. Side-by-side layouts are essential when you need to reference one document while typing in another.",
-              "The system tray (bottom-right corner of the taskbar) shows background processes like antivirus, OneDrive sync status, volume, network connection, and the clock. A small icon here that you do not recognize is usually a program running in the background — right-click it to see options. The network icon tells you instantly whether you are connected to the office Wi-Fi or ethernet.",
+              "Every open program appears as a button on the taskbar: click it once to bring that window to the front, click it again to minimize it. When multiple windows of the same program are open (such as two Word documents), hovering over the taskbar button shows thumbnails of each window so you can choose the right one.",
+              "Alt+Tab is the keyboard shortcut for switching between open windows: hold Alt and press Tab repeatedly to cycle through every open window. Release Alt to select the highlighted window. This is the fastest way to switch between programs during busy multi-tasking situations, such as copying data from an Excel spreadsheet into a customer record form.",
+              "Snap layouts allow you to arrange two or more windows side by side on your screen: drag a window to the left edge of the screen to snap it to the left half, or drag to the right edge to snap right. Windows 11 adds snap layouts: hover over a window's maximize button or press Windows logo key + Z, then pick a spot in a preset grid. You can also press Windows logo key + Left or Right arrow to snap the window you are using. Side-by-side layouts are essential when you need to reference one document while typing in another.",
+              "The system tray (bottom-right corner of the taskbar) shows background processes like antivirus, OneDrive sync status, volume, network connection, and the clock. A small icon here that you do not recognize is usually a program running in the background: right-click it to see options. The network icon tells you instantly whether you are connected to the office Wi-Fi or ethernet.",
             ],
           },
         ],
@@ -235,10 +235,10 @@ export const module1Lessons: Lesson[] = [
           {
             type: "list",
             items: [
-              "The left panel (Navigation pane) shows your computer's folder structure — Home is at the top (its Quick access section shows your pinned folders, such as Desktop, Documents, and Downloads), followed by OneDrive, This PC (your local drives), and any mapped network drives. At Harborline Builders, the shared network drive for customer documents appears here as a mapped drive with a drive letter (like Z: or P:).",
-              "The right panel shows the contents of whatever folder is selected in the left panel — files and subfolders appear here. You can change the view (icons, list, or details) with View on the command bar at the top of the window. The Details view (showing file name, date modified, type, and size in columns) is the most useful view for office file management because it shows the information you need to identify the right file quickly.",
-              "The address bar at the top of File Explorer shows your current location in the folder hierarchy — for example: 'This PC > Documents > Customer Files > 2025.' You can click any segment of the address bar to jump directly to that folder, or type a new path and press Enter to navigate there directly.",
-              "Back and Forward buttons (left arrows at the top) work just like a web browser — press Back to return to the previous folder you were viewing. This is useful when you navigate deep into a folder structure and need to return without clicking through the left panel again.",
+              "The left panel (Navigation pane) shows your computer's folder structure: Home is at the top (its Quick access section shows your pinned folders, such as Desktop, Documents, and Downloads), followed by OneDrive, This PC (your local drives), and any mapped network drives. At Harborline Builders, the shared network drive for customer documents appears here as a mapped drive with a drive letter (like Z: or P:).",
+              "The right panel shows the contents of whatever folder is selected in the left panel: files and subfolders appear here. You can change the view (icons, list, or details) with View on the command bar at the top of the window. The Details view (showing file name, date modified, type, and size in columns) is the most useful view for office file management because it shows the information you need to identify the right file quickly.",
+              "The address bar at the top of File Explorer shows your current location in the folder hierarchy, for example: 'This PC > Documents > Customer Files > 2025.' You can click any segment of the address bar to jump directly to that folder, or type a new path and press Enter to navigate there directly.",
+              "Back and Forward buttons (left arrows at the top) work just like a web browser: press Back to return to the previous folder you were viewing. This is useful when you navigate deep into a folder structure and need to return without clicking through the left panel again.",
             ],
           },
           {
@@ -285,10 +285,10 @@ export const module1Lessons: Lesson[] = [
             type: "knowledge-check",
             question: "You need to switch quickly from your email to a customer record in JobTrack system without using the mouse. What is the fastest keyboard shortcut?",
             options: [
-              "Ctrl+Tab — it cycles through open browser tabs",
-              "Alt+Tab — it cycles through all open windows",
-              "Windows key+D — it shows the desktop",
-              "Ctrl+Alt+Delete — it opens the task switcher",
+              "Ctrl+Tab: it cycles through open browser tabs",
+              "Alt+Tab: it cycles through all open windows",
+              "Windows key+D: it shows the desktop",
+              "Ctrl+Alt+Delete: it opens the task switcher",
             ],
             correctIndex: 1,
           },
@@ -327,7 +327,7 @@ export const module1Lessons: Lesson[] = [
     slug: "managing-programs",
     title: "Managing Programs and Applications",
     description:
-      "Learn to install, uninstall, update, and switch between programs efficiently — keeping your workstation organized and running smoothly.",
+      "Learn to install, uninstall, update, and switch between programs efficiently: keeping your workstation organized and running smoothly.",
     duration: "15 min",
     sections: [
       {
@@ -336,7 +336,7 @@ export const module1Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "Harborline Builders has just subscribed to a new scheduling software. Your supervisor asks you to install it on your workstation, uninstall the old version first, and confirm the new version works before the end of the morning. An hour later, Word stops responding in the middle of an important document. You need to handle both situations calmly and competently — that is exactly what this lesson prepares you for.",
+            text: "Harborline Builders has just subscribed to a new scheduling software. Your supervisor asks you to install it on your workstation, uninstall the old version first, and confirm the new version works before the end of the morning. An hour later, Word stops responding in the middle of an important document. You need to handle both situations calmly and competently: that is exactly what this lesson prepares you for.",
           },
         ],
       },
@@ -350,10 +350,10 @@ export const module1Lessons: Lesson[] = [
           {
             type: "list",
             items: [
-              "Installing software typically involves downloading an installer file (.exe or .msi) from the vendor's official website and running it. Double-click the downloaded file, follow the installation wizard's prompts (usually just clicking Next and then Install), and wait for completion. Always download software only from the vendor's official website or from a source your IT department has approved — downloading from unofficial sites is a major security risk.",
-              "Uninstalling software is done through Settings > Apps > Installed apps — find the program you want to remove, select More (…) next to it, and select Uninstall. Do not simply delete the program's shortcut from your desktop — that only removes the shortcut, not the program itself. Proper uninstallation removes all associated files and registry entries.",
-              "Running programs as Administrator is sometimes required for installation — if an installer prompts 'Do you want to allow this app to make changes to your device,' this is the User Account Control (UAC) dialog and clicking Yes is normal for legitimate software installers. If you are uncertain whether a prompt is legitimate, cancel and confirm with IT before proceeding.",
-              "Some enterprise software — including JobTrack systems and billing software used in construction offices — may require your IT administrator to install it, because it needs elevated permissions. If an installation fails with a permissions error, stop and contact IT rather than attempting workarounds.",
+              "Installing software typically involves downloading an installer file (.exe or .msi) from the vendor's official website and running it. Double-click the downloaded file, follow the installation wizard's prompts (usually just clicking Next and then Install), and wait for completion. Always download software only from the vendor's official website or from a source your IT department has approved: downloading from unofficial sites is a major security risk.",
+              "Uninstalling software is done through Settings > Apps > Installed apps: find the program you want to remove, select More (…) next to it, and select Uninstall. Do not simply delete the program's shortcut from your desktop: that only removes the shortcut, not the program itself. Proper uninstallation removes all associated files and registry entries.",
+              "Running programs as Administrator is sometimes required for installation: if an installer prompts 'Do you want to allow this app to make changes to your device,' this is the User Account Control (UAC) dialog and clicking Yes is normal for legitimate software installers. If you are uncertain whether a prompt is legitimate, cancel and confirm with IT before proceeding.",
+              "Some enterprise software, including JobTrack systems and billing software used in construction offices, may require your IT administrator to install it, because it needs elevated permissions. If an installation fails with a permissions error, stop and contact IT rather than attempting workarounds.",
             ],
           },
         ],
@@ -363,14 +363,14 @@ export const module1Lessons: Lesson[] = [
         blocks: [
           {
             type: "paragraph",
-            text: "Software updates are not optional extras — they include critical security patches that protect the office from cyberattacks. Here is how to manage updates responsibly in an office setting:",
+            text: "Software updates are not optional extras: they include critical security patches that protect the office from cyberattacks. Here is how to manage updates responsibly in an office setting:",
           },
           {
             type: "list",
             items: [
               "Windows Update (Settings > Windows Update) downloads and installs security patches, feature updates, and driver updates for Windows itself. In a managed office environment, IT usually controls when Windows Updates are installed to minimize disruption. If you see a pending update notification, check with your supervisor before restarting, because a restart might interrupt a long-running job process.",
               "Application updates should be installed promptly when they include security fixes. Many apps, including Microsoft 365 apps and web browsers such as Edge and Chrome, download their updates in the background and finish installing when you close and reopen them. When an app asks you to restart it to finish updating, do so at a natural break in your work.",
-              "Restart counts as maintenance — many updates do not fully apply until the computer is restarted. At Harborline Builders, restart your workstation at the start or end of each shift rather than leaving it on indefinitely. A computer that has not been restarted in weeks may have pending updates causing performance issues.",
+              "Restart counts as maintenance: many updates do not fully apply until the computer is restarted. At Harborline Builders, restart your workstation at the start or end of each shift rather than leaving it on indefinitely. A computer that has not been restarted in weeks may have pending updates causing performance issues.",
             ],
           },
         ],
@@ -385,10 +385,10 @@ export const module1Lessons: Lesson[] = [
           {
             type: "list",
             items: [
-              "Wait briefly before assuming a program is truly frozen — some operations (saving a large file, loading a complex document) take longer than expected and look like freezing. If the program shows 'Not Responding' in the title bar and has been that way for more than 60 seconds, it is safe to assume it is frozen.",
-              "Use Task Manager to force-close frozen programs safely — press Ctrl+Shift+Esc, find the frozen program on the Processes page (its Status column says Not responding), right-click it, and select End task. The program closes immediately. Any unsaved work in that program will be lost, but the rest of your programs remain open and unaffected.",
-              "Check for recovered files after a crash — Word, Excel, and PowerPoint save recovery information for open documents every few minutes. When you reopen the program after a crash, it offers the recovered version of your document. Open it and save it right away before continuing.",
-              "If programs are freezing frequently, it is a sign of a deeper problem — low RAM, failing storage, overheating, or a software conflict. Note the frequency and which programs are involved, and report it to IT. Do not ignore chronic freezing because it typically gets worse over time.",
+              "Wait briefly before assuming a program is truly frozen: some operations (saving a large file, loading a complex document) take longer than expected and look like freezing. If the program shows 'Not Responding' in the title bar and has been that way for more than 60 seconds, it is safe to assume it is frozen.",
+              "Use Task Manager to force-close frozen programs safely: press Ctrl+Shift+Esc, find the frozen program on the Processes page (its Status column says Not responding), right-click it, and select End task. The program closes immediately. Any unsaved work in that program will be lost, but the rest of your programs remain open and unaffected.",
+              "Check for recovered files after a crash: Word, Excel, and PowerPoint save recovery information for open documents every few minutes. When you reopen the program after a crash, it offers the recovered version of your document. Open it and save it right away before continuing.",
+              "If programs are freezing frequently, it is a sign of a deeper problem: low RAM, failing storage, overheating, or a software conflict. Note the frequency and which programs are involved, and report it to IT. Do not ignore chronic freezing because it typically gets worse over time.",
             ],
           },
           {
@@ -413,7 +413,7 @@ export const module1Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "At Harborline Builders, you should only install software that has been approved by IT or your supervisor. Installing unauthorized software — even seemingly harmless utilities or browser extensions — can introduce malware, conflict with job-management software, or violate the company's IT security policy. If you think a program would make your job easier, propose it to your supervisor or IT department rather than installing it on your own. The same applies to browser extensions: ask before adding them to a work computer.",
+            text: "At Harborline Builders, you should only install software that has been approved by IT or your supervisor. Installing unauthorized software, even seemingly harmless utilities or browser extensions, can introduce malware, conflict with job-management software, or violate the company's IT security policy. If you think a program would make your job easier, propose it to your supervisor or IT department rather than installing it on your own. The same applies to browser extensions: ask before adding them to a work computer.",
           },
         ],
       },
@@ -475,7 +475,7 @@ export const module1Lessons: Lesson[] = [
     slug: "system-settings",
     title: "System Settings and Keeping Windows Updated",
     description:
-      "Navigate Windows Settings confidently — adjust display, sound, and accessibility options, and understand the update process that keeps your workstation secure.",
+      "Navigate Windows Settings confidently: adjust display, sound, and accessibility options, and understand the update process that keeps your workstation secure.",
     duration: "15 min",
     sections: [
       {
@@ -484,7 +484,7 @@ export const module1Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "A colleague at Harborline Builders is having trouble reading the small text on the office's billing software. Another staff member cannot hear the hold music when transferring customers. A third has a workstation that has not been updated in months. You know where to find display settings, sound settings, and Windows Update — and you help all three in under 10 minutes. That is the value of knowing your way around Windows Settings.",
+            text: "A colleague at Harborline Builders is having trouble reading the small text on the office's billing software. Another staff member cannot hear the hold music when transferring customers. A third has a workstation that has not been updated in months. You know where to find display settings, sound settings, and Windows Update, and you help all three in under 10 minutes. That is the value of knowing your way around Windows Settings.",
           },
         ],
       },
@@ -498,10 +498,10 @@ export const module1Lessons: Lesson[] = [
           {
             type: "list",
             items: [
-              "System settings control the most commonly needed options — Display (screen brightness, resolution, scale), Sound (volume levels, output and input devices), Notifications (which apps can send alerts, and Do not disturb), Power & battery (when the screen turns off and when the computer sleeps), and About (your computer's name, specifications, and Windows version). These are the settings you will visit most often as an office professional.",
-              "Display settings are critical for comfortable extended work sessions — access them via Settings > System > Display. Adjust Brightness for your lighting environment (higher in bright rooms, lower in dim ones to reduce eye strain). Under Scale & layout, the Scale setting controls how large text, apps, and icons appear — set it to 125% or 150% if text looks too small on a high-resolution monitor. The screen Resolution setting should match your monitor's native resolution (usually 1920×1080) for the sharpest image.",
-              "Sound settings control which device plays audio and captures your voice — Settings > System > Sound. Under Output, select the correct speaker or headset. Under Input, select your microphone; to test it, select > next to the microphone, then under Input settings select Start test, speak normally, and select Stop test. During a video call, if your voice cannot be heard, this is where the fix almost always lives. If sound still does not work, run the automated audio troubleshooter in the Get Help app.",
-              "Personalization settings (Settings > Personalization) control the desktop background, theme colors, lock screen image, and Start menu layout. In an office environment, personal customization should be modest — use a professional desktop background (or the default), and keep the theme settings to the defaults unless your supervisor or IT has established a consistent look for all workstations.",
+              "System settings control the most commonly needed options: Display (screen brightness, resolution, scale), Sound (volume levels, output and input devices), Notifications (which apps can send alerts, and Do not disturb), Power & battery (when the screen turns off and when the computer sleeps), and About (your computer's name, specifications, and Windows version). These are the settings you will visit most often as an office professional.",
+              "Display settings are critical for comfortable extended work sessions: access them via Settings > System > Display. Adjust Brightness for your lighting environment (higher in bright rooms, lower in dim ones to reduce eye strain). Under Scale & layout, the Scale setting controls how large text, apps, and icons appear: set it to 125% or 150% if text looks too small on a high-resolution monitor. The screen Resolution setting should match your monitor's native resolution (usually 1920×1080) for the sharpest image.",
+              "Sound settings control which device plays audio and captures your voice, Settings > System > Sound. Under Output, select the correct speaker or headset. Under Input, select your microphone; to test it, select > next to the microphone, then under Input settings select Start test, speak normally, and select Stop test. During a video call, if your voice cannot be heard, this is where the fix almost always lives. If sound still does not work, run the automated audio troubleshooter in the Get Help app.",
+              "Personalization settings (Settings > Personalization) control the desktop background, theme colors, lock screen image, and Start menu layout. In an office environment, personal customization should be modest: use a professional desktop background (or the default), and keep the theme settings to the defaults unless your supervisor or IT has established a consistent look for all workstations.",
             ],
           },
         ],
@@ -516,10 +516,10 @@ export const module1Lessons: Lesson[] = [
           {
             type: "list",
             items: [
-              "Text size can be increased independently of the full display scale — in Accessibility > Text size, drag the slider and select Apply to make text larger without changing icon sizes or screen resolution. This is helpful for staff who find the default font size hard to read without needing a full display scale increase.",
-              "Magnifier is a built-in tool that zooms in on any part of the screen — press Windows key + Plus (+) to activate it and Windows key + Esc to close it. Useful for reading small-print sections of PDFs or zooming into a chart in JobTrack system without changing any permanent settings.",
-              "Contrast themes make text and interface elements much easier to distinguish for users with low vision — go to Accessibility > Contrast themes, choose a theme, and select Apply. To go back to the normal colors, choose None and select Apply. Knowing how to undo a contrast theme helps when a coworker turns one on by accident.",
-              "Mouse pointer settings in Accessibility > Mouse pointer and touch let you increase the pointer size and change its color to make it easier to track on large monitors — especially useful for staff working on high-resolution displays where the default cursor can be difficult to locate quickly.",
+              "Text size can be increased independently of the full display scale: in Accessibility > Text size, drag the slider and select Apply to make text larger without changing icon sizes or screen resolution. This is helpful for staff who find the default font size hard to read without needing a full display scale increase.",
+              "Magnifier is a built-in tool that zooms in on any part of the screen: press Windows key + Plus (+) to activate it and Windows key + Esc to close it. Useful for reading small-print sections of PDFs or zooming into a chart in JobTrack system without changing any permanent settings.",
+              "Contrast themes make text and interface elements much easier to distinguish for users with low vision: go to Accessibility > Contrast themes, choose a theme, and select Apply. To go back to the normal colors, choose None and select Apply. Knowing how to undo a contrast theme helps when a coworker turns one on by accident.",
+              "Mouse pointer settings in Accessibility > Mouse pointer and touch let you increase the pointer size and change its color to make it easier to track on large monitors, especially useful for staff working on high-resolution displays where the default cursor can be difficult to locate quickly.",
             ],
           },
           {
@@ -550,9 +550,9 @@ export const module1Lessons: Lesson[] = [
             type: "list",
             items: [
               "Security updates are released by Microsoft on the second Tuesday of every month (called Patch Tuesday) and address newly discovered vulnerabilities that attackers could exploit. A computer that is months or years behind on updates has known, documented vulnerabilities that hackers actively target. At Harborline Builders, unpatched computers are a liability to customer data security.",
-              "Feature updates (new versions of Windows 11, typically released once per year) add new features. These take longer to install than security patches and may require a restart. In a managed IT environment, IT usually tests and schedules feature updates — do not install them independently if your office has an IT policy, as they can temporarily disrupt workflow.",
-              "To check for and install updates: Settings > Windows Update > Check for updates. If updates are found, select Download & install. When updates require a restart, select Schedule the restart and pick a time outside office hours — never force a restart mid-shift without completing and saving your current work.",
-              "Updates should not stay paused — on the Windows Update page, Pause updates stops updates for a set period, and when the pause limit is reached Windows makes you install the latest updates before you can pause again. If updates are paused or managed on your workstation, ask your IT department why; it may be an intentional policy.",
+              "Feature updates (new versions of Windows 11, typically released once per year) add new features. These take longer to install than security patches and may require a restart. In a managed IT environment, IT usually tests and schedules feature updates: do not install them independently if your office has an IT policy, as they can temporarily disrupt workflow.",
+              "To check for and install updates: Settings > Windows Update > Check for updates. If updates are found, select Download & install. When updates require a restart, select Schedule the restart and pick a time outside office hours, never force a restart mid-shift without completing and saving your current work.",
+              "Updates should not stay paused: on the Windows Update page, Pause updates stops updates for a set period, and when the pause limit is reached Windows makes you install the latest updates before you can pause again. If updates are paused or managed on your workstation, ask your IT department why; it may be an intentional policy.",
             ],
           },
         ],
@@ -563,7 +563,7 @@ export const module1Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "Some settings in Windows — particularly in the Control Panel, Group Policy, and registry — can break important functionality if changed incorrectly and should only be modified by IT staff. If you access Settings and see an option that is grayed out or says 'Your organization manages this setting,' that means IT has locked it intentionally. Do not attempt to bypass these restrictions. Stick to the safe, user-level settings covered in this lesson: display, sound, accessibility, and Windows Update in the Settings app.",
+            text: "Some settings in Windows (particularly in the Control Panel, Group Policy, and registry) can break important functionality if changed incorrectly and should only be modified by IT staff. If you access Settings and see an option that is grayed out or says 'Your organization manages this setting,' that means IT has locked it intentionally. Do not attempt to bypass these restrictions. Stick to the safe, user-level settings covered in this lesson: display, sound, accessibility, and Windows Update in the Settings app.",
           },
         ],
       },
@@ -585,7 +585,7 @@ export const module1Lessons: Lesson[] = [
             options: [
               "Click 'Restart Now' immediately so updates finish before customers arrive",
               "Use 'Schedule the restart' to set the restart for after office hours",
-              "Cancel the update — security patches are optional",
+              "Cancel the update: security patches are optional",
               "Unplug the computer to prevent the restart",
             ],
             correctIndex: 1,

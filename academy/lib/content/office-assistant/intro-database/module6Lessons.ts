@@ -27,12 +27,12 @@ export const module6Lessons: Lesson[] = [
           {
             type: "scenario",
             role: "You maintain the practice database at Harborline Builders.",
-            text: "A query built by a previous employee returns the wrong customers, and its Design view grid spans four tables with criteria scattered across a dozen columns. Read as SQL it is eight lines, and the error — a filter on the wrong table — is visible in about twenty seconds.",
+            text: "A query built by a previous employee returns the wrong customers, and its Design view grid spans four tables with criteria scattered across a dozen columns. Read as SQL it is eight lines, and the error, a filter on the wrong table, is visible in about twenty seconds.",
             task: "Learn to read SQL, because it is often the fastest way to understand what a query is doing.",
           },
           {
             type: "paragraph",
-            text: "SQL — Structured Query Language — is the standard language for asking questions of a relational database. Access's Design view is a visual builder that writes SQL for you. Every query you build in the grid exists as a SQL statement, viewable at any time through View > SQL View.",
+            text: "SQL, Structured Query Language, is the standard language for asking questions of a relational database. Access's Design view is a visual builder that writes SQL for you. Every query you build in the grid exists as a SQL statement, viewable at any time through View > SQL View.",
           },
           {
             type: "paragraph",
@@ -79,7 +79,7 @@ ORDER BY LastName ASC;`,
           },
           {
             type: "paragraph",
-            text: "Read that as a sentence: return the last name, first name, and date of birth, from the Customers table, for rows where the city is Freeport, sorted by last name. The order of the clauses is fixed — SELECT, FROM, WHERE, ORDER BY — and Access will reject a statement that puts them in another order.",
+            text: "Read that as a sentence: return the last name, first name, and date of birth, from the Customers table, for rows where the city is Freeport, sorted by last name. The order of the clauses is fixed (SELECT, FROM, WHERE, ORDER BY) and Access will reject a statement that puts them in another order.",
           },
           {
             type: "table",
@@ -112,11 +112,11 @@ ORDER BY LastName ASC;`,
               },
               {
                 move: "Read the WHERE clause and check which table each condition applies to.",
-                why: "This is where filter bugs live. A condition written against the Appointments table's city field rather than the Customers table's will filter the wrong thing — and in the grid, the two look nearly identical because the column header shows only the field name.",
+                why: "This is where filter bugs live. A condition written against the Appointments table's city field rather than the Customers table's will filter the wrong thing, and in the grid, the two look nearly identical because the column header shows only the field name.",
               },
               {
                 move: "Check how AND and OR are combined, and whether parentheses are present.",
-                why: "WHERE A AND B OR C does not mean what most people assume, because AND binds more tightly than OR. Missing parentheses around an OR group is the second most common query bug, and it produces exactly this symptom — far more rows than expected.",
+                why: "WHERE A AND B OR C does not mean what most people assume, because AND binds more tightly than OR. Missing parentheses around an OR group is the second most common query bug, and it produces exactly this symptom: far more rows than expected.",
               },
               {
                 move: "Fix it in SQL view, then switch back to Design view to confirm.",
@@ -204,7 +204,7 @@ ORDER BY OrderDate;`,
           },
           {
             type: "paragraph",
-            text: "The bracketed text is not a field name — Access recognizes that and treats it as a prompt, showing it to the user as a dialog. One query now covers every date range anyone will ever ask for.",
+            text: "The bracketed text is not a field name: Access recognizes that and treats it as a prompt, showing it to the user as a dialog. One query now covers every date range anyone will ever ask for.",
           },
           {
             type: "paragraph",
@@ -213,7 +213,7 @@ ORDER BY OrderDate;`,
           {
             type: "callout",
             variant: "warning",
-            text: "Never store a calculated value in a table when you can compute it in a query. A stored TotalCost becomes wrong the moment someone edits Quantity or UnitCost, and nothing warns you — the table now contains a number that contradicts its own inputs. Calculate it in the query and it is correct by construction, every time it runs.",
+            text: "Never store a calculated value in a table when you can compute it in a query. A stored TotalCost becomes wrong the moment someone edits Quantity or UnitCost, and nothing warns you: the table now contains a number that contradicts its own inputs. Calculate it in the query and it is correct by construction, every time it runs.",
           },
           {
             type: "table",

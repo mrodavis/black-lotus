@@ -31,11 +31,11 @@ export const wordModule2Lessons: Lesson[] = [
              type: "scenario",
              role: "You are assembling a customer handout at Harborline Builders.",
              text: "A project manager sends you three paragraphs pasted from a manufacturer's website. You drop them into your handout and the text arrives in blue Arial 14 with a gray background, nothing like the rest of your document. You spend eleven minutes manually re-formatting it. There is a keystroke that would have prevented all eleven.",
-             task: "Learn to control what comes along when text moves — and to select exactly the text you mean, the first time.",
+             task: "Learn to control what comes along when text moves, and to select exactly the text you mean, the first time.",
            },
            {
              type: "paragraph",
-             text: "Every edit in Word begins with a selection. Word applies commands to whatever is selected, so imprecise selection is the root cause of a surprising share of formatting problems — the stray space that gets bolded, the paragraph mark that carries its formatting into the next paragraph. Learning to select with intent removes a whole category of mistakes before it starts.",
+             text: "Every edit in Word begins with a selection. Word applies commands to whatever is selected, so imprecise selection is the root cause of a surprising share of formatting problems: the stray space that gets bolded, the paragraph mark that carries its formatting into the next paragraph. Learning to select with intent removes a whole category of mistakes before it starts.",
            },
            {
              type: "table",
@@ -80,7 +80,7 @@ export const wordModule2Lessons: Lesson[] = [
            },
            {
              type: "paragraph",
-             text: "The clipboard is the second idea. Cut removes text and holds it; copy duplicates it and holds it; paste places what is held. What most people never learn is that paste has options. Pasting normally brings the source formatting with it, which is why website text arrives looking like a website. Ctrl+Shift+V, or Paste Special > Keep Text Only, brings the words and leaves the formatting behind — and it is the single most useful keystroke in this lesson.",
+             text: "The clipboard is the second idea. Cut removes text and holds it; copy duplicates it and holds it; paste places what is held. What most people never learn is that paste has options. Pasting normally brings the source formatting with it, which is why website text arrives looking like a website. Ctrl+Shift+V, or Paste Special > Keep Text Only, brings the words and leaves the formatting behind, and it is the single most useful keystroke in this lesson.",
            },
            {
              type: "callout",
@@ -209,14 +209,14 @@ export const wordModule2Lessons: Lesson[] = [
             steps: [
               {
                 move: "Select the source text on the web page and copy it with Ctrl+C.",
-                why: "Standard so far. The problem is not the copy — it is that the clipboard is carrying HTML formatting along with the words, and a normal paste will honor it.",
+                why: "Standard so far. The problem is not the copy: it is that the clipboard is carrying HTML formatting along with the words, and a normal paste will honor it.",
               },
               {
                 move: "In Word, place the insertion point where the text belongs, then press Ctrl+Shift+V.",
                 why: "This is Paste Text Only. Word discards the source fonts, colors, and background shading and inserts plain characters, which immediately take on the formatting of the paragraph they land in. The eleven minutes of cleanup never happen.",
               },
               {
-                move: "If you already pasted normally, press Ctrl+Z and redo it — do not clean up by hand.",
+                move: "If you already pasted normally, press Ctrl+Z and redo it: do not clean up by hand.",
                 why: "Manually stripping formatting almost always leaves something behind: a hidden style, a character-level color, a residual background. Undoing and re-pasting correctly takes two seconds and leaves nothing.",
               },
               {
@@ -244,7 +244,7 @@ export const wordModule2Lessons: Lesson[] = [
             correctIndex: 2,
             explanation: "Ctrl+C copies the selection to the clipboard, leaving the original in place. Its neighbors are worth learning together: Ctrl+X cuts (removes and holds), Ctrl+V pastes, and Ctrl+Z undoes.",
             optionRationales: [
-              "Ctrl+X is cut — it removes the selected text and holds it on the clipboard rather than leaving it in place.",
+              "Ctrl+X is cut: it removes the selected text and holds it on the clipboard rather than leaving it in place.",
               "Ctrl+V pastes whatever is currently on the clipboard. It is the other half of the operation, not the copy itself.",
               "Correct. Ctrl+C copies the selection to the clipboard and leaves the original text untouched.",
               "Ctrl+Z is undo, which reverses your last action. Useful, but unrelated to the clipboard.",
@@ -302,15 +302,15 @@ export const wordModule2Lessons: Lesson[] = [
            type: "scenario",
            role: "You are producing a discharge instruction sheet at Harborline Builders.",
            text: "A homeowner needs to know two things above all: stay off the new deck stain for 48 hours, and call immediately if water shows up under the new window. You have written both. They sit in the middle of a wall of identical gray text, and the homeowner will read neither.",
-           task: "Use formatting to make the most important information impossible to miss — and to make everything else recede.",
+           task: "Use formatting to make the most important information impossible to miss, and to make everything else recede.",
          },
          {
            type: "paragraph",
-           text: "Emphasis works by contrast, which means it is a budget. If you bold six things on a page, you have bolded nothing — the reader's eye has no landing place. A page with two bold phrases directs attention exactly where you want it. The discipline is not learning what the buttons do; it is restraint about how often you press them.",
+           text: "Emphasis works by contrast, which means it is a budget. If you bold six things on a page, you have bolded nothing: the reader's eye has no landing place. A page with two bold phrases directs attention exactly where you want it. The discipline is not learning what the buttons do; it is restraint about how often you press them.",
          },
          {
            type: "paragraph",
-           text: "Conventions matter too, because readers have absorbed them. Bold signals importance and survives scanning. Italic signals a title, a term being defined, or a mild emphasis, and it is harder to read in long runs. Underline, on screen, reads as a hyperlink — underlining ordinary text is the fastest way to make readers click something that is not there. Use bold for emphasis and reserve underline for links.",
+           text: "Conventions matter too, because readers have absorbed them. Bold signals importance and survives scanning. Italic signals a title, a term being defined, or a mild emphasis, and it is harder to read in long runs. Underline, on screen, reads as a hyperlink: underlining ordinary text is the fastest way to make readers click something that is not there. Use bold for emphasis and reserve underline for links.",
          },
          {
            type: "table",
@@ -329,7 +329,7 @@ export const wordModule2Lessons: Lesson[] = [
              [
                "Italic",
                "Title of a work, a defined term, or light emphasis",
-               "Long passages — it slows reading",
+               "Long passages: it slows reading",
              ],
              [
                "Underline",
@@ -339,19 +339,19 @@ export const wordModule2Lessons: Lesson[] = [
              [
                "ALL CAPS",
                "Short labels and warnings only",
-               "Sentences — capitals remove word shape and slow reading",
+               "Sentences: capitals remove word shape and slow reading",
              ],
              [
                "Color",
                "Category or status, when there is a legend",
-               "Color alone as the only signal — it fails for colorblind readers",
+               "Color alone as the only signal: it fails for colorblind readers",
              ],
            ],
          },
          {
            type: "callout",
            variant: "warning",
-           text: "Never let color be the only thing carrying meaning. Roughly one in twelve men has some form of color vision deficiency, and a red 'urgent' line that is otherwise identical to the rest of the text is invisible to them. Pair color with bold, an icon, or a word — 'Urgent: call the office' works for everyone.",
+           text: "Never let color be the only thing carrying meaning. Roughly one in twelve men has some form of color vision deficiency, and a red 'urgent' line that is otherwise identical to the rest of the text is invisible to them. Pair color with bold, an icon, or a word: 'Urgent: call the office' works for everyone.",
          },
          {
            type: "tip",
@@ -593,7 +593,7 @@ export const wordModule2Lessons: Lesson[] = [
             "Strikethrough",
           ],
           correctIndex: 1,
-          explanation: "Italic slants the letterforms. It conventionally marks titles, defined terms, or light emphasis — but it is harder to read in long passages, so keep italic runs short.",
+          explanation: "Italic slants the letterforms. It conventionally marks titles, defined terms, or light emphasis, but it is harder to read in long passages, so keep italic runs short.",
           optionRationales: [
             "Bold thickens the strokes to signal importance. It does not slant the letters.",
             "Correct. Italic slants the letterforms, conventionally marking titles, defined terms, or gentle emphasis.",
@@ -655,12 +655,12 @@ export const wordModule2Lessons: Lesson[] = [
            {
              type: "scenario",
              role: "You maintain company documents at Harborline Builders.",
-             text: "The company's billing contact changes and you must update the name in a forty-page policy manual. You open Replace, type the old surname, type the new one, and click Replace All. Word reports 63 replacements. The name appeared 61 times — the other two were inside the words 'Manning' and 'planning,' which are now nonsense.",
+             text: "The company's billing contact changes and you must update the name in a forty-page policy manual. You open Replace, type the old surname, type the new one, and click Replace All. Word reports 63 replacements. The name appeared 61 times: the other two were inside the words 'Manning' and 'planning,' which are now nonsense.",
              task: "Learn the two checkboxes that turn Replace All from a risk into a reliable tool.",
            },
            {
              type: "paragraph",
-             text: "Find (Ctrl+F) opens the Navigation pane and lists every match, letting you jump between them. Replace (Ctrl+H) swaps one string for another. The power of Replace All is genuine — it does in one second what would take forty minutes by hand — and so is its danger, because it does exactly what you asked across the entire document, including places you did not think about.",
+             text: "Find (Ctrl+F) opens the Navigation pane and lists every match, letting you jump between them. Replace (Ctrl+H) swaps one string for another. The power of Replace All is genuine, it does in one second what would take forty minutes by hand, and so is its danger, because it does exactly what you asked across the entire document, including places you did not think about.",
            },
            {
              type: "paragraph",
@@ -685,7 +685,7 @@ export const wordModule2Lessons: Lesson[] = [
                },
                {
                  move: "Click Replace All, then read the count Word reports.",
-                 why: "The count is a free verification. If you expected about sixty and Word says sixty-one, that is plausible. If it says two hundred, something matched far more broadly than you intended — press Ctrl+Z immediately, before doing anything else.",
+                 why: "The count is a free verification. If you expected about sixty and Word says sixty-one, that is plausible. If it says two hundred, something matched far more broadly than you intended: press Ctrl+Z immediately, before doing anything else.",
                },
              ],
              result: "Sixty-one accurate replacements and no corrupted words, verified by a count that matched expectation.",
@@ -693,7 +693,7 @@ export const wordModule2Lessons: Lesson[] = [
            },
            {
              type: "tip",
-             text: "Replace also works on formatting. With the cursor in the Find field, click Format > Font to search for, say, all red text and replace it with black — useful for stripping the editing marks out of a draft that circulated for comment.",
+             text: "Replace also works on formatting. With the cursor in the Find field, click Format > Font to search for, say, all red text and replace it with black: useful for stripping the editing marks out of a draft that circulated for comment.",
            },
          ],
        },
@@ -859,7 +859,7 @@ export const wordModule2Lessons: Lesson[] = [
            type: "scenario",
            role: "You are writing front-desk procedures at Harborline Builders.",
            text: "You document the new-job intake process as a bulleted list. A new hire reads it, schedules the crew before the customer signs the estimate, and sends a truck to a job that was never approved. The steps were all correct. Nothing told the reader they had to happen in order.",
-           task: "Use list type to communicate whether sequence matters — because readers genuinely read it that way.",
+           task: "Use list type to communicate whether sequence matters: because readers genuinely read it that way.",
          },
          {
            type: "paragraph",
@@ -867,7 +867,7 @@ export const wordModule2Lessons: Lesson[] = [
          },
          {
            type: "paragraph",
-           text: "There is also a mechanical reason to use Word's list formatting rather than typing numbers yourself. A real numbered list renumbers itself when you insert or delete an item. A list of hand-typed numbers does not — insert a step in the middle and you must retype everything below it, and sooner or later a document goes out with two step fours. Let Word own the numbering.",
+           text: "There is also a mechanical reason to use Word's list formatting rather than typing numbers yourself. A real numbered list renumbers itself when you insert or delete an item. A list of hand-typed numbers does not: insert a step in the middle and you must retype everything below it, and sooner or later a document goes out with two step fours. Let Word own the numbering.",
          },
          {
            type: "table",
@@ -1060,10 +1060,10 @@ export const wordModule2Lessons: Lesson[] = [
             "Custom symbol list",
           ],
           correctIndex: 2,
-          explanation: "Numbers signal sequence, so numbered lists are correct whenever the steps must happen in order. Bullets signal membership in a set, which tells the reader that order does not matter — a genuinely misleading signal on a procedure.",
+          explanation: "Numbers signal sequence, so numbered lists are correct whenever the steps must happen in order. Bullets signal membership in a set, which tells the reader that order does not matter: a genuinely misleading signal on a procedure.",
           optionRationales: [
             "Bullets tell the reader the items form a set with no required order, which is precisely the wrong signal for a sequence.",
-            "Multilevel lists express hierarchy — sections and subsections. They can be numbered, but the hierarchy is what they are for.",
+            "Multilevel lists express hierarchy: sections and subsections. They can be numbered, but the hierarchy is what they are for.",
             "Correct. Numbers communicate sequence, and Word renumbers automatically when you insert or remove a step.",
             "Custom symbols change how a bullet looks. That is decoration; it does not convey order.",
           ],
@@ -1122,7 +1122,7 @@ export const wordModule2Lessons: Lesson[] = [
          {
            type: "scenario",
            role: "You are publishing the customer resources page at Harborline Builders.",
-           text: "Your document has nine links, and every one says 'click here.' A customer using a screen reader asks it to list the links on the page — a standard way to navigate. The software reads: click here, click here, click here, nine times. The page is unusable, and nothing about it looks wrong on screen.",
+           text: "Your document has nine links, and every one says 'click here.' A customer using a screen reader asks it to list the links on the page: a standard way to navigate. The software reads: click here, click here, click here, nine times. The page is unusable, and nothing about it looks wrong on screen.",
            task: "Write link text that says where the link goes, so the document works for everyone reading it.",
          },
          {
@@ -1136,7 +1136,7 @@ export const wordModule2Lessons: Lesson[] = [
          {
            type: "callout",
            variant: "warning",
-           text: "Printed documents cannot be clicked. If a document will be printed as well as read on screen, write the destination so it survives on paper — 'visit harborlinebuilders.example/forms' — or add the address in parentheses after a descriptive link. A printed page full of blue underlined 'click here' is a dead end.",
+           text: "Printed documents cannot be clicked. If a document will be printed as well as read on screen, write the destination so it survives on paper, 'visit harborlinebuilders.example/forms', or add the address in parentheses after a descriptive link. A printed page full of blue underlined 'click here' is a dead end.",
          },
          {
            type: "tip",
@@ -1278,7 +1278,7 @@ export const wordModule2Lessons: Lesson[] = [
           optionRationales: [
             "Double-clicking selects the word under the cursor. It edits the link text rather than following the link.",
             "Correct. Ctrl+click follows the link, while a plain click places the insertion point so you can edit the text.",
-            "Right-click does offer Open Hyperlink on its menu, so this works — but it is three actions where Ctrl+click is one, and it is not the standard method.",
+            "Right-click does offer Open Hyperlink on its menu, so this works, but it is three actions where Ctrl+click is one, and it is not the standard method.",
             "Pressing Enter with a link selected replaces the selected text with a new paragraph. That deletes the link rather than following it.",
           ],
         },
@@ -1335,12 +1335,12 @@ export const wordModule2Lessons: Lesson[] = [
          {
            type: "scenario",
            role: "You are preparing packets for tomorrow's new-hire orientation at Harborline Builders.",
-           text: "You send forty copies of a six-page packet to the printer. Two hundred and forty sheets later, you discover a seventh page containing one orphaned line — 'Thank you for choosing Harborline.' Forty extra sheets, forty stapling errors, and a recycling bin full of paper.",
+           text: "You send forty copies of a six-page packet to the printer. Two hundred and forty sheets later, you discover a seventh page containing one orphaned line: 'Thank you for choosing Harborline.' Forty extra sheets, forty stapling errors, and a recycling bin full of paper.",
            task: "Use the print pane to catch layout problems before they become physical objects.",
          },
          {
            type: "paragraph",
-           text: "The print pane in Backstage view shows the document as the printer will produce it, including margins the screen view can hide. Check the page count first — a document that shows six pages on screen and seven in preview has an orphaned line, a stray page break, or an empty paragraph at the end. Deleting that is thirty seconds of work that saves forty sheets.",
+           text: "The print pane in Backstage view shows the document as the printer will produce it, including margins the screen view can hide. Check the page count first: a document that shows six pages on screen and seven in preview has an orphaned line, a stray page break, or an empty paragraph at the end. Deleting that is thirty seconds of work that saves forty sheets.",
          },
          {
            type: "table",
@@ -1533,7 +1533,7 @@ export const wordModule2Lessons: Lesson[] = [
           correctIndex: 2,
           explanation: "File > Print opens Backstage view with a live preview beside the settings, so you can check pagination and margins and adjust settings in the same place before committing to paper.",
           optionRationales: [
-            "The View tab changes how you see the document while editing — Read Mode, zoom, multiple pages. It is not the print preview.",
+            "The View tab changes how you see the document while editing: Read Mode, zoom, multiple pages. It is not the print preview.",
             "The Home tab holds text formatting commands. Nothing there previews printed output.",
             "Correct. File > Print shows a live preview next to the print settings, so you can catch and fix problems before printing.",
             "The Page Layout dialog sets margins, orientation, and paper size. It changes the layout but does not preview the printed result.",

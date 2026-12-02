@@ -49,7 +49,7 @@ export const techFoundationsModules: TechFoundationsModule[] = [
     title: "File Management & Organization",
     emoji: "🗂️",
     description:
-      "Master the skills that keep every office organized — create, name, move, copy, and search files and folders with confidence.",
+      "Master the skills that keep every office organized: create, name, move, copy, and search files and folders with confidence.",
     lessons: module2Lessons,
     level: "Beginner",
     estimatedMinutes: 70,
@@ -60,7 +60,7 @@ export const techFoundationsModules: TechFoundationsModule[] = [
       "How to apply professional file organization habits in an office setting",
     ],
     scenario:
-      "Harborline Builders has a shared network drive for all customer documents, staff memos, and billing records. You need to organize a folder for a new estimator joining the company, move last month's reports into an archive folder, and find a customer file from six months ago — all in your first hour.",
+      "Harborline Builders has a shared network drive for all customer documents, staff memos, and billing records. You need to organize a folder for a new estimator joining the company, move last month's reports into an archive folder, and find a customer file from six months ago: all in your first hour.",
   },
   {
     moduleNumber: 3,
@@ -79,7 +79,7 @@ export const techFoundationsModules: TechFoundationsModule[] = [
       "How to practice safe browsing habits that protect the office network",
     ],
     scenario:
-      "Your supervisor at Harborline Builders asks you to research OSHA's current heat safety guidance for outdoor crews, find the phone number for the town building department, and verify the office address on Google Maps — all while managing five browser tabs without slowing down your computer.",
+      "Your supervisor at Harborline Builders asks you to research OSHA's current heat safety guidance for outdoor crews, find the phone number for the town building department, and verify the office address on Google Maps: all while managing five browser tabs without slowing down your computer.",
   },
   {
     moduleNumber: 4,
@@ -136,7 +136,7 @@ export const techFoundationsModules: TechFoundationsModule[] = [
       "How to set up and use video conferencing hardware professionally",
     ],
     scenario:
-      "At Harborline Builders, you are the go-to person when equipment stops working. A paper jam in the showroom printer, a scanner that will not connect, a monitor that went dark — these happen every week, and your supervisor expects you to resolve them without calling IT for every minor issue.",
+      "At Harborline Builders, you are the go-to person when equipment stops working. A paper jam in the showroom printer, a scanner that will not connect, a monitor that went dark: these happen every week, and your supervisor expects you to resolve them without calling IT for every minor issue.",
   },
   {
     moduleNumber: 7,
@@ -144,7 +144,7 @@ export const techFoundationsModules: TechFoundationsModule[] = [
     title: "Cloud Storage & Collaboration",
     emoji: "☁️",
     description:
-      "Use OneDrive, SharePoint, and Microsoft Teams to store, share, and collaborate on documents from anywhere — the way modern offices actually work.",
+      "Use OneDrive, SharePoint, and Microsoft Teams to store, share, and collaborate on documents from anywhere: the way modern offices actually work.",
     lessons: module7Lessons,
     level: "Intermediate",
     estimatedMinutes: 70,
@@ -155,7 +155,7 @@ export const techFoundationsModules: TechFoundationsModule[] = [
       "How to apply cloud security practices that protect customer data and office files",
     ],
     scenario:
-      "Harborline Builders has moved to Microsoft 365. Your supervisor expects you to store all documents in OneDrive, share meeting notes with the team through Teams, and co-author the weekly schedule with two other staff members simultaneously — all without creating duplicate files or losing any version history.",
+      "Harborline Builders has moved to Microsoft 365. Your supervisor expects you to store all documents in OneDrive, share meeting notes with the team through Teams, and co-author the weekly schedule with two other staff members simultaneously: all without creating duplicate files or losing any version history.",
   },
   {
     moduleNumber: 8,
@@ -174,7 +174,7 @@ export const techFoundationsModules: TechFoundationsModule[] = [
       "How to handle customer data securely in line with New York's SHIELD Act",
     ],
     scenario:
-      "Harborline Builders was nearly the victim of a phishing attack last year — a staff member almost clicked a fake invoice link that would have exposed customer records. Your supervisor has made cybersecurity awareness a priority for every new hire. This module ensures you can recognize threats, protect your accounts, and handle customer information in a way that keeps the company safe.",
+      "Harborline Builders was nearly the victim of a phishing attack last year: a staff member almost clicked a fake invoice link that would have exposed customer records. Your supervisor has made cybersecurity awareness a priority for every new hire. This module ensures you can recognize threats, protect your accounts, and handle customer information in a way that keeps the company safe.",
   },
 
   {
@@ -214,6 +214,6 @@ export const techFoundationsModules: TechFoundationsModule[] = [
       "How to design a segmented SOHO network for a small contracting company",
     ],
     scenario:
-      "Harborline Builders is opening a second location needing eight workstations, staff and customer wireless, four IoT devices, and a link to the main office. The vendor has quoted a single flat network for everyone — a design that would put a customer's phone on the same network as the workstation holding customer records.",
+      "Harborline Builders is opening a second location needing eight workstations, staff and customer wireless, four IoT devices, and a link to the main office. The vendor has quoted a single flat network for everyone: a design that would put a customer's phone on the same network as the workstation holding customer records.",
   },
 ];

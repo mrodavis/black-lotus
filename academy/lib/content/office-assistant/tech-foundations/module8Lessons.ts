@@ -5,7 +5,7 @@ export const module8Lessons: Lesson[] = [
     slug: "cybersecurity-threats",
     title: "Understanding Cybersecurity Threats",
     description:
-      "Recognize the most common digital threats targeting office workers and small businesses — so you can identify them before they cause harm.",
+      "Recognize the most common digital threats targeting office workers and small businesses, so you can identify them before they cause harm.",
     duration: "20 min",
     videoUrl: "https://www.youtube.com/embed/-ca2pZkCaRc",
     sections: [
@@ -29,10 +29,10 @@ export const module8Lessons: Lesson[] = [
           {
             type: "list",
             items: [
-              "Malware is malicious software designed to damage, disrupt, or gain unauthorized access to computer systems — it includes viruses (self-replicating code that attaches to files), worms (self-propagating malware that spreads across networks without user action), trojans (malware disguised as legitimate software), spyware (software that monitors your activity and sends data to attackers), and adware (software that generates unwanted advertisements). Most malware enters through email attachments, unsafe downloads, or exploiting unpatched software vulnerabilities.",
-              "Ransomware is a particularly damaging form of malware — it encrypts the files on an infected computer and on any network drives it can reach, then demands payment (usually in cryptocurrency) for the decryption key. Many ransomware groups also copy the data before encrypting it and threaten to publish it if the victim does not pay. Ransomware attacks have shut down companies of every size for days or weeks at a time. Backups are the main way to recover: files kept in offline backups, or in cloud storage with version history, can be restored without paying. Backups cannot undo the theft of a copy, though, which is why stopping the attack in the first place still matters.",
+              "Malware is malicious software designed to damage, disrupt, or gain unauthorized access to computer systems: it includes viruses (self-replicating code that attaches to files), worms (self-propagating malware that spreads across networks without user action), trojans (malware disguised as legitimate software), spyware (software that monitors your activity and sends data to attackers), and adware (software that generates unwanted advertisements). Most malware enters through email attachments, unsafe downloads, or exploiting unpatched software vulnerabilities.",
+              "Ransomware is a particularly damaging form of malware: it encrypts the files on an infected computer and on any network drives it can reach, then demands payment (usually in cryptocurrency) for the decryption key. Many ransomware groups also copy the data before encrypting it and threaten to publish it if the victim does not pay. Ransomware attacks have shut down companies of every size for days or weeks at a time. Backups are the main way to recover: files kept in offline backups, or in cloud storage with version history, can be restored without paying. Backups cannot undo the theft of a copy, though, which is why stopping the attack in the first place still matters.",
               "Data breaches occur when unauthorized parties gain access to protected information. For a contractor, that usually means customers' private information: names together with card or bank account numbers, driver's license numbers, or account passwords. Breaches may result from malware, stolen credentials, lost devices, or unauthorized insider access. New York's SHIELD Act requires a business to notify affected New York residents as quickly as possible and no later than 30 days after discovering a breach, and to tell the state Attorney General, the Department of State, the State Police, and the Department of Financial Services.",
-              "Insider threats come from people with legitimate access who misuse it — either maliciously (intentionally stealing customer data to sell) or negligently (accidentally sharing information incorrectly). Insider threat mitigation includes access controls (only accessing what your role requires), activity monitoring (IT systems that log unusual access patterns), and training (ensuring staff know what authorized use looks like).",
+              "Insider threats come from people with legitimate access who misuse it, either maliciously (intentionally stealing customer data to sell) or negligently (accidentally sharing information incorrectly). Insider threat mitigation includes access controls (only accessing what your role requires), activity monitoring (IT systems that log unusual access patterns), and training (ensuring staff know what authorized use looks like).",
             ],
           },
         ],
@@ -42,15 +42,15 @@ export const module8Lessons: Lesson[] = [
         blocks: [
           {
             type: "paragraph",
-            text: "Cybercriminals do not always attack computer systems directly — they frequently target the humans who use those systems, because tricking a person is often easier than breaking a security control:",
+            text: "Cybercriminals do not always attack computer systems directly: they frequently target the humans who use those systems, because tricking a person is often easier than breaking a security control:",
           },
           {
             type: "list",
             items: [
-              "Phishing is the most common attack method — attackers send deceptive emails designed to look like legitimate communications from trusted sources (Microsoft, your bank, the IRS, a supplier, a customer). The goal is to get you to click a malicious link or open an infected attachment. In a construction office, common phishing lures include fake license or certification renewal notices, fake supplier invoices and portal sign-in pages, and fake IT security alerts.",
-              "Spear phishing is a more targeted version of phishing — instead of sending a generic mass email, attackers research specific individuals and craft emails personalized to them. A spear phishing email to Harborline Builders might reference the company's address, the name of a real estimator, or a recent event — making it appear far more legitimate than a generic phishing email.",
-              "Vishing (voice phishing) uses phone calls — attackers call claiming to be from IT support, the IRS, a vendor, or even your office's management, and attempt to obtain passwords, login credentials, or sensitive information verbally. Legitimate IT support will never call you and ask for your password over the phone. If you receive such a call, hang up and call IT directly using the number you already have on file.",
-              "USB drops — attackers leave USB drives in parking lots or showrooms, or mail them to offices, labeled 'Payroll Data' or 'Important Records.' Some hold files that install malware when someone opens them out of curiosity; others are disguised devices that act like a keyboard and type commands the moment they are plugged in. Never plug an unknown USB drive into a work computer. Turn any unexplained USB drive found in or near the office over to IT without plugging it in.",
+              "Phishing is the most common attack method: attackers send deceptive emails designed to look like legitimate communications from trusted sources (Microsoft, your bank, the IRS, a supplier, a customer). The goal is to get you to click a malicious link or open an infected attachment. In a construction office, common phishing lures include fake license or certification renewal notices, fake supplier invoices and portal sign-in pages, and fake IT security alerts.",
+              "Spear phishing is a more targeted version of phishing: instead of sending a generic mass email, attackers research specific individuals and craft emails personalized to them. A spear phishing email to Harborline Builders might reference the company's address, the name of a real estimator, or a recent event: making it appear far more legitimate than a generic phishing email.",
+              "Vishing (voice phishing) uses phone calls: attackers call claiming to be from IT support, the IRS, a vendor, or even your office's management, and attempt to obtain passwords, login credentials, or sensitive information verbally. Legitimate IT support will never call you and ask for your password over the phone. If you receive such a call, hang up and call IT directly using the number you already have on file.",
+              "USB drops: attackers leave USB drives in parking lots or showrooms, or mail them to offices, labeled 'Payroll Data' or 'Important Records.' Some hold files that install malware when someone opens them out of curiosity; others are disguised devices that act like a keyboard and type commands the moment they are plugged in. Never plug an unknown USB drive into a work computer. Turn any unexplained USB drive found in or near the office over to IT without plugging it in.",
             ],
           },
           {
@@ -90,10 +90,10 @@ export const module8Lessons: Lesson[] = [
           {
             type: "list",
             items: [
-              "Stop — do not continue using the computer or account if you suspect a compromise. Close suspicious applications but do not power off the computer (forensic evidence may be preserved on running systems). Disconnect from the network if you can (unplug ethernet or disable Wi-Fi) to prevent further malware spread.",
-              "Report immediately — notify your supervisor and IT as soon as possible. Do not wait to see if the problem gets worse or try to fix it yourself unless specifically authorized to do so. When customer information may be involved, early reporting matters even more: New York's 30-day notice deadline starts when the problem is discovered.",
-              "Document what happened — write down (on paper, not on the potentially compromised computer) exactly what you observed: what email or website prompted the concern, what you clicked, what messages appeared, and at what time. This information is critical for IT's forensic investigation.",
-              "Do not communicate about the incident via the potentially compromised system — if your email may be compromised, use a phone or another device to contact IT. Using the compromised email to report the breach may alert the attacker.",
+              "Stop: do not continue using the computer or account if you suspect a compromise. Close suspicious applications but do not power off the computer (forensic evidence may be preserved on running systems). Disconnect from the network if you can (unplug ethernet or disable Wi-Fi) to prevent further malware spread.",
+              "Report immediately: notify your supervisor and IT as soon as possible. Do not wait to see if the problem gets worse or try to fix it yourself unless specifically authorized to do so. When customer information may be involved, early reporting matters even more: New York's 30-day notice deadline starts when the problem is discovered.",
+              "Document what happened: write down (on paper, not on the potentially compromised computer) exactly what you observed: what email or website prompted the concern, what you clicked, what messages appeared, and at what time. This information is critical for IT's forensic investigation.",
+              "Do not communicate about the incident via the potentially compromised system: if your email may be compromised, use a phone or another device to contact IT. Using the compromised email to report the breach may alert the attacker.",
             ],
           },
         ],
@@ -104,7 +104,7 @@ export const module8Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "If you click on a phishing link or open a malicious attachment and realize your mistake immediately — stop and report it to IT right away, even if nothing visible has happened yet. Many malware infections take time to activate, and immediate IT response can stop the malware before it causes harm. The consequences of NOT reporting a security incident are dramatically worse than the temporary embarrassment of admitting a mistake. Your organization depends on early reporting to contain incidents before they become breaches.",
+            text: "If you click on a phishing link or open a malicious attachment and realize your mistake immediately: stop and report it to IT right away, even if nothing visible has happened yet. Many malware infections take time to activate, and immediate IT response can stop the malware before it causes harm. The consequences of NOT reporting a security incident are dramatically worse than the temporary embarrassment of admitting a mistake. Your organization depends on early reporting to contain incidents before they become breaches.",
           },
         ],
       },
@@ -126,8 +126,8 @@ export const module8Lessons: Lesson[] = [
             options: [
               "Plug it in to your workstation to check if it contains real payroll data",
               "Take it home to check on a personal computer so it cannot harm the office",
-              "Report it to IT without plugging it in — it may be a USB drop attack",
-              "Leave it where it is — it is not your responsibility",
+              "Report it to IT without plugging it in: it may be a USB drop attack",
+              "Leave it where it is: it is not your responsibility",
             ],
             correctIndex: 2,
             explanation:
@@ -188,10 +188,10 @@ export const module8Lessons: Lesson[] = [
           {
             type: "list",
             items: [
-              "Length is the most important factor — every additional character multiplies the number of possible passwords an attacker has to try, so a 16-character password is vastly harder to crack than an 8-character one. A 20-character password of random lowercase letters is more secure than an 8-character password with symbols. The current guidelines from NIST (the National Institute of Standards and Technology), SP 800-63B-4 published in 2025, say a password that is the only thing protecting an account must be at least 15 characters (at least 8 when the account also uses multi-factor authentication), that systems should allow passwords of at least 64 characters, and that systems must not force a mix of uppercase letters, numbers, and symbols. Length beats complexity.",
-              "Avoid predictable patterns — attackers use dictionaries of common and previously breached passwords, plus common substitution patterns (3 for E, @ for A, 0 for O). 'P@ssw0rd' is no more secure than 'Password' to a modern cracking tool that tests all common substitution variants, and NIST has systems reject passwords that appear on those lists. 'Tr0ub4dor&3' is famous for being hard to remember and still easy to crack. 'correct-horse-battery-staple' became famous for showing that several random common words strung together are both more memorable and more secure — but that exact phrase is now on every attacker's list, so choose your own random words.",
-              "Never reuse passwords across different accounts — if any one account is breached (as in the scenario above), attackers immediately try your exposed password against every other service using the same username or email. This attack is called credential stuffing and is automated — within minutes of a breach, attackers attempt your exposed credentials against hundreds of sites. A unique password for every account limits breach damage to one account.",
-              "Change passwords only when there is reason to — NIST's guidelines say systems should not force password changes on a schedule (every 90 days, for example), because scheduled changes push people toward predictable patterns ('Password1,' 'Password2'). Change a password when you know or suspect it has been compromised, such as after a service you use reports a breach. If your employer still requires scheduled changes, follow its policy.",
+              "Length is the most important factor: every additional character multiplies the number of possible passwords an attacker has to try, so a 16-character password is vastly harder to crack than an 8-character one. A 20-character password of random lowercase letters is more secure than an 8-character password with symbols. The current guidelines from NIST (the National Institute of Standards and Technology), SP 800-63B-4 published in 2025, say a password that is the only thing protecting an account must be at least 15 characters (at least 8 when the account also uses multi-factor authentication), that systems should allow passwords of at least 64 characters, and that systems must not force a mix of uppercase letters, numbers, and symbols. Length beats complexity.",
+              "Avoid predictable patterns: attackers use dictionaries of common and previously breached passwords, plus common substitution patterns (3 for E, @ for A, 0 for O). 'P@ssw0rd' is no more secure than 'Password' to a modern cracking tool that tests all common substitution variants, and NIST has systems reject passwords that appear on those lists. 'Tr0ub4dor&3' is famous for being hard to remember and still easy to crack. 'correct-horse-battery-staple' became famous for showing that several random common words strung together are both more memorable and more secure, but that exact phrase is now on every attacker's list, so choose your own random words.",
+              "Never reuse passwords across different accounts: if any one account is breached (as in the scenario above), attackers immediately try your exposed password against every other service using the same username or email. This attack is called credential stuffing and is automated: within minutes of a breach, attackers attempt your exposed credentials against hundreds of sites. A unique password for every account limits breach damage to one account.",
+              "Change passwords only when there is reason to: NIST's guidelines say systems should not force password changes on a schedule (every 90 days, for example), because scheduled changes push people toward predictable patterns ('Password1,' 'Password2'). Change a password when you know or suspect it has been compromised, such as after a service you use reports a breach. If your employer still requires scheduled changes, follow its policy.",
             ],
           },
           {
@@ -223,15 +223,15 @@ export const module8Lessons: Lesson[] = [
         blocks: [
           {
             type: "paragraph",
-            text: "The only practical way to have a unique, strong password for every account is to use a password manager — software that generates, stores, and fills in passwords securely:",
+            text: "The only practical way to have a unique, strong password for every account is to use a password manager: software that generates, stores, and fills in passwords securely:",
           },
           {
             type: "list",
             items: [
-              "A password manager stores all your passwords in an encrypted vault protected by one strong master password — you only need to remember one very strong master password, and the password manager handles everything else. Popular options include Bitwarden (free, open source), 1Password (business-focused), and Dashlane. Your IT department may have a specific recommendation or requirement for which password manager to use for work accounts.",
-              "Password managers generate strong random passwords for new accounts — when you create a new account, use the password manager's generator to create a random password of 20 or more characters (or a passphrase of five or more random words). You never need to see, type, or remember it — the manager fills it in automatically when you log in. This is the correct solution to the password reuse problem: unique, random passwords for every account, no memorization required.",
-              "Browsers have password managers too — Microsoft Edge and Google Chrome can save your passwords and sync them to your account, which is far better than reusing passwords. (Microsoft Authenticator stopped saving and filling in passwords in 2025; Microsoft moved those saved passwords to Microsoft Edge.) On a shared workstation, though, anyone using the same browser profile can use the saved passwords, so do not save work passwords in a shared browser, and follow your IT department's rule about which password manager to use for work accounts.",
-              "The master password must be exceptional — since one master password protects all others, make it long (20+ characters), unique (not used anywhere else), and memorable only to you. A passphrase of five or more random words works well: 'purple-telescope-mountain-river-lantern.' Write it on paper and store it in a physically secure location (not a sticky note on your monitor), or use a backup method provided by the password manager.",
+              "A password manager stores all your passwords in an encrypted vault protected by one strong master password: you only need to remember one very strong master password, and the password manager handles everything else. Popular options include Bitwarden (free, open source), 1Password (business-focused), and Dashlane. Your IT department may have a specific recommendation or requirement for which password manager to use for work accounts.",
+              "Password managers generate strong random passwords for new accounts: when you create a new account, use the password manager's generator to create a random password of 20 or more characters (or a passphrase of five or more random words). You never need to see, type, or remember it: the manager fills it in automatically when you log in. This is the correct solution to the password reuse problem: unique, random passwords for every account, no memorization required.",
+              "Browsers have password managers too: Microsoft Edge and Google Chrome can save your passwords and sync them to your account, which is far better than reusing passwords. (Microsoft Authenticator stopped saving and filling in passwords in 2025; Microsoft moved those saved passwords to Microsoft Edge.) On a shared workstation, though, anyone using the same browser profile can use the saved passwords, so do not save work passwords in a shared browser, and follow your IT department's rule about which password manager to use for work accounts.",
+              "The master password must be exceptional: since one master password protects all others, make it long (20+ characters), unique (not used anywhere else), and memorable only to you. A passphrase of five or more random words works well: 'purple-telescope-mountain-river-lantern.' Write it on paper and store it in a physically secure location (not a sticky note on your monitor), or use a backup method provided by the password manager.",
             ],
           },
         ],
@@ -241,7 +241,7 @@ export const module8Lessons: Lesson[] = [
         blocks: [
           {
             type: "paragraph",
-            text: "MFA is the single most effective security measure available to an individual user — it means that even if an attacker obtains your password, they still cannot access your account without the second factor:",
+            text: "MFA is the single most effective security measure available to an individual user: it means that even if an attacker obtains your password, they still cannot access your account without the second factor:",
           },
           {
             type: "list",
@@ -249,8 +249,8 @@ export const module8Lessons: Lesson[] = [
               "What counts as MFA: something you know (password) + something you have (phone with an authentication app or SMS code) + something you are (fingerprint or face). Any combination of two or more of these factors is MFA. The most common combination for work accounts is a password plus an authentication app.",
               "Authentication apps (Microsoft Authenticator, Google Authenticator) either send a sign-in request to your phone or show a new 6-digit code every 30 seconds. Microsoft Authenticator uses number matching: when you sign in, the sign-in screen shows a number, and you type that number into the app to approve. Even if an attacker has your password, they cannot finish signing in without your phone. App-based MFA is significantly more secure than codes sent by text message (which can be intercepted through SIM swapping attacks), though SMS MFA is far better than no MFA.",
               "Passkeys are the strongest sign-in most people can use today. A passkey replaces the password with a secret key stored on your phone or computer and unlocked with your fingerprint, face, or PIN. Your browser or phone will only use a passkey on the real website it was created for, so a fake sign-in page cannot trick you into handing it over; that is what security experts mean by phishing-resistant. Many services now offer passkeys. A work or school Microsoft account can add one from the Security info page (+ Add sign-in method › Passkey in Microsoft Authenticator) when the organization allows it.",
-              "Enable MFA on every account that offers it — at minimum: your Microsoft 365 work account, JobTrack, any supplier portal, and any billing system. If a service does not offer MFA, be aware that it is more vulnerable and treat its password accordingly.",
-              "MFA fatigue attacks are real — attackers who already have your password trigger sign-in request after sign-in request, hoping you approve one just to make them stop. Number matching makes this harder (you cannot type the right number for a sign-in screen you cannot see), but a sign-in request you did not start is always a warning sign. Deny it, notify IT immediately, and change your password: someone else has it.",
+              "Enable MFA on every account that offers it: at minimum: your Microsoft 365 work account, JobTrack, any supplier portal, and any billing system. If a service does not offer MFA, be aware that it is more vulnerable and treat its password accordingly.",
+              "MFA fatigue attacks are real: attackers who already have your password trigger sign-in request after sign-in request, hoping you approve one just to make them stop. Number matching makes this harder (you cannot type the right number for a sign-in screen you cannot see), but a sign-in request you did not start is always a warning sign. Deny it, notify IT immediately, and change your password: someone else has it.",
             ],
           },
         ],
@@ -261,7 +261,7 @@ export const module8Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "Never share passwords or sign-in codes — not with colleagues, not with supervisors, not with IT support over the phone. If a colleague needs access to a system, request that IT grant them access through the proper account provisioning process. If someone claiming to be IT calls you and asks for your password or a code from your authenticator app to 'fix a problem,' hang up and call IT back using a number you know is real. Legitimate IT staff do not need your password to work on your account — they have administrative access through other means. Password sharing is a policy violation and a security incident at Harborline Builders.",
+            text: "Never share passwords or sign-in codes: not with colleagues, not with supervisors, not with IT support over the phone. If a colleague needs access to a system, request that IT grant them access through the proper account provisioning process. If someone claiming to be IT calls you and asks for your password or a code from your authenticator app to 'fix a problem,' hang up and call IT back using a number you know is real. Legitimate IT staff do not need your password to work on your account: they have administrative access through other means. Password sharing is a policy violation and a security incident at Harborline Builders.",
           },
         ],
       },
@@ -281,10 +281,10 @@ export const module8Lessons: Lesson[] = [
             type: "knowledge-check",
             question: "You receive five Microsoft Authenticator sign-in requests in a row, but you are not signing in to anything. What does this indicate and what should you do?",
             options: [
-              "There is a bug in the Authenticator app — restart it",
+              "There is a bug in the Authenticator app, restart it",
               "Approve one of them to stop the notifications",
-              "An attacker who has your password is attempting an MFA fatigue attack — deny every request, notify IT immediately, and change your password",
-              "Your phone is syncing with a new device — approve the first request",
+              "An attacker who has your password is attempting an MFA fatigue attack: deny every request, notify IT immediately, and change your password",
+              "Your phone is syncing with a new device: approve the first request",
             ],
             correctIndex: 2,
             explanation:
@@ -302,7 +302,7 @@ export const module8Lessons: Lesson[] = [
         type: "list",
         ordered: true,
         items: [
-          "List 5 accounts you use regularly (work email, JobTrack, a supplier portal, personal email, a social or professional account). For each, answer: Is the password unique? Is it at least 15 characters? Is MFA (or a passkey) turned on? Create a simple table. Do not record the actual passwords — just rate each one Strong/Weak based on these criteria.",
+          "List 5 accounts you use regularly (work email, JobTrack, a supplier portal, personal email, a social or professional account). For each, answer: Is the password unique? Is it at least 15 characters? Is MFA (or a passkey) turned on? Create a simple table. Do not record the actual passwords, just rate each one Strong/Weak based on these criteria.",
           "On your own device, go to haveibeenpwned.com and check whether your personal email address appears in any known data breaches. Screenshot the results. If it appears in a breach, change that account's password right away (step 3 shows how to make a strong one).",
           "Use a password manager's generator (Bitwarden's free web vault works in any browser) to create a random password of at least 20 characters, or a passphrase of five or more random words. Screenshot the generator to show it works, and use the result for any account you need to change. Do not submit the password itself.",
           "Add Microsoft Authenticator to your Microsoft 365 work or school account: go to mysignins.microsoft.com/security-info, select + Add sign-in method, choose Microsoft Authenticator, and follow the steps on screen (your organization may also offer Passkey in Microsoft Authenticator). For a personal Microsoft account, go to account.microsoft.com/security › Manage how I sign in › Add a new way to sign in or verify. Screenshot the page that shows Authenticator listed as a method.",
@@ -321,7 +321,7 @@ export const module8Lessons: Lesson[] = [
     slug: "phishing-social-engineering",
     title: "Recognizing Phishing and Social Engineering",
     description:
-      "Identify phishing emails, suspicious links, and social engineering attempts before they succeed — the single most important skill for preventing security incidents in a construction office.",
+      "Identify phishing emails, suspicious links, and social engineering attempts before they succeed: the single most important skill for preventing security incidents in a construction office.",
     duration: "20 min",
     videoUrl: "https://www.youtube.com/embed/7B_mw5tShns",
     sections: [
@@ -331,7 +331,7 @@ export const module8Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "You receive an email that appears to be from Microsoft: 'Your Microsoft 365 account has been compromised. Please click here to verify your identity within 24 hours or your account will be suspended.' The email has the Microsoft logo, professional formatting, and a link that reads 'microsoftonline-security.com.' You know something is wrong — this lesson teaches you exactly what to look for, why this is phishing, and what to do with it.",
+            text: "You receive an email that appears to be from Microsoft: 'Your Microsoft 365 account has been compromised. Please click here to verify your identity within 24 hours or your account will be suspended.' The email has the Microsoft logo, professional formatting, and a link that reads 'microsoftonline-security.com.' You know something is wrong: this lesson teaches you exactly what to look for, why this is phishing, and what to do with it.",
           },
         ],
       },
@@ -345,12 +345,12 @@ export const module8Lessons: Lesson[] = [
           {
             type: "list",
             items: [
-              "The sender address — look at the actual email address, not just the display name. A phishing email may show 'Microsoft Security Team' as the sender name while the actual address is 'security@microsoft-alerts.biz.' In Outlook, point to or select the sender's name to see the actual address. The domain (@microsoft.com for Microsoft, @irs.gov for the IRS) must match the legitimate organization — not a look-alike.",
-              "The link destination — point to any link without clicking to see its actual destination in a tooltip or at the bottom of the window. 'Click here to verify' pointing to 'microsoftonline-security.com' is not a Microsoft address. Real Microsoft sign-in pages are at login.microsoftonline.com (work or school accounts) and login.live.com (personal accounts), and Microsoft 365 apps such as Outlook and Word increasingly run on addresses ending in cloud.microsoft (Microsoft is the only registrant of the .microsoft domain). Check the root domain carefully — attackers use subdomains like 'login.microsoft-account-verify.net' where 'login.microsoft' looks right but the root domain is 'microsoft-account-verify.net.'",
-              "Urgency and threats — phishing emails almost always create artificial urgency: 'within 24 hours,' 'account will be suspended,' 'immediate action required,' 'final notice.' Legitimate services do not suspend accounts without significant advance warning through multiple channels. Any email that demands immediate action with threats of account closure, legal action, or financial penalty should be treated as suspicious until verified through an independent channel.",
-              "Generic greetings — phishing emails sent to large numbers of people cannot personalize each one. 'Dear Customer,' 'Dear User,' 'Dear Account Holder' in an email supposedly from a service that knows your name is a warning sign. Do not rely on spelling mistakes, though: AI writing tools let attackers send polished, error-free messages, so judge the sender, the link, and the request instead.",
-              "Attachments claiming to be invoices, contracts, or important documents — Office for Windows now blocks macros in files that come from the internet by default, so attackers also use other tricks: HTML attachments that open a fake sign-in page, links to a 'shared document' that asks you to sign in, and files that tell you to select Enable Content or Unblock. Never open an attachment from an unexpected email without verifying the sender is legitimate through a separate channel (call the sender, do not reply to the email).",
-              "QR codes and text messages — the same tricks arrive as texts (smishing) and as QR codes in an email or on a flyer. A QR code hides its destination until you scan it, and scanning moves you to your phone, away from the work computer's protections. Treat a QR code in an unexpected message exactly like a link.",
+              "The sender address: look at the actual email address, not just the display name. A phishing email may show 'Microsoft Security Team' as the sender name while the actual address is 'security@microsoft-alerts.biz.' In Outlook, point to or select the sender's name to see the actual address. The domain (@microsoft.com for Microsoft, @irs.gov for the IRS) must match the legitimate organization, not a look-alike.",
+              "The link destination: point to any link without clicking to see its actual destination in a tooltip or at the bottom of the window. 'Click here to verify' pointing to 'microsoftonline-security.com' is not a Microsoft address. Real Microsoft sign-in pages are at login.microsoftonline.com (work or school accounts) and login.live.com (personal accounts), and Microsoft 365 apps such as Outlook and Word increasingly run on addresses ending in cloud.microsoft (Microsoft is the only registrant of the .microsoft domain). Check the root domain carefully: attackers use subdomains like 'login.microsoft-account-verify.net' where 'login.microsoft' looks right but the root domain is 'microsoft-account-verify.net.'",
+              "Urgency and threats: phishing emails almost always create artificial urgency: 'within 24 hours,' 'account will be suspended,' 'immediate action required,' 'final notice.' Legitimate services do not suspend accounts without significant advance warning through multiple channels. Any email that demands immediate action with threats of account closure, legal action, or financial penalty should be treated as suspicious until verified through an independent channel.",
+              "Generic greetings: phishing emails sent to large numbers of people cannot personalize each one. 'Dear Customer,' 'Dear User,' 'Dear Account Holder' in an email supposedly from a service that knows your name is a warning sign. Do not rely on spelling mistakes, though: AI writing tools let attackers send polished, error-free messages, so judge the sender, the link, and the request instead.",
+              "Attachments claiming to be invoices, contracts, or important documents: Office for Windows now blocks macros in files that come from the internet by default, so attackers also use other tricks: HTML attachments that open a fake sign-in page, links to a 'shared document' that asks you to sign in, and files that tell you to select Enable Content or Unblock. Never open an attachment from an unexpected email without verifying the sender is legitimate through a separate channel (call the sender, do not reply to the email).",
+              "QR codes and text messages: the same tricks arrive as texts (smishing) and as QR codes in an email or on a flyer. A QR code hides its destination until you scan it, and scanning moves you to your phone, away from the work computer's protections. Treat a QR code in an unexpected message exactly like a link.",
             ],
           },
         ],
@@ -365,10 +365,10 @@ export const module8Lessons: Lesson[] = [
           {
             type: "list",
             items: [
-              "Authority — attackers impersonate authority figures (your CEO, your IT manager, a government official, an estimator) to create compliance. 'This is Karen Walsh — I need you to transfer $500 in gift cards to cover an emergency expense and I'll reimburse you' is a common executive impersonation scam. Real authority figures follow established procedures for financial transactions — they do not ask you to break protocol in an urgent, unverifiable situation.",
-              "Scarcity and urgency — creating time pressure prevents you from thinking clearly or verifying the request. 'If you do not provide this information in the next 10 minutes, the account will be deleted permanently' is designed to make you act before you can think. Slow down. Legitimate urgency is almost always verifiable — a real emergency at the office does not require you to bypass security procedures.",
-              "Reciprocity — attackers provide something (a 'free' software tool, a helpful piece of information, a favor) to create a feeling of obligation. This is less common in email phishing but frequent in phone and chat-based social engineering: 'I noticed a problem with your account and fixed it — I just need your verification code to confirm the fix.' Nothing they 'fixed' requires your password or verification code in return.",
-              "Liking and familiarity — attackers research their targets and reference familiar details (your name, your organization, a recent news event about your office) to seem trustworthy. A spear phishing email that references a specific estimator's name, a recent procedure, or a current customer situation feels legitimate because the details are real. The attacker found this information through public sources, social media, or a prior breach. Familiarity is not verification.",
+              "Authority: attackers impersonate authority figures (your CEO, your IT manager, a government official, an estimator) to create compliance. 'This is Karen Walsh: I need you to transfer $500 in gift cards to cover an emergency expense and I'll reimburse you' is a common executive impersonation scam. Real authority figures follow established procedures for financial transactions: they do not ask you to break protocol in an urgent, unverifiable situation.",
+              "Scarcity and urgency: creating time pressure prevents you from thinking clearly or verifying the request. 'If you do not provide this information in the next 10 minutes, the account will be deleted permanently' is designed to make you act before you can think. Slow down. Legitimate urgency is almost always verifiable: a real emergency at the office does not require you to bypass security procedures.",
+              "Reciprocity: attackers provide something (a 'free' software tool, a helpful piece of information, a favor) to create a feeling of obligation. This is less common in email phishing but frequent in phone and chat-based social engineering: 'I noticed a problem with your account and fixed it: I just need your verification code to confirm the fix.' Nothing they 'fixed' requires your password or verification code in return.",
+              "Liking and familiarity: attackers research their targets and reference familiar details (your name, your organization, a recent news event about your office) to seem trustworthy. A spear phishing email that references a specific estimator's name, a recent procedure, or a current customer situation feels legitimate because the details are real. The attacker found this information through public sources, social media, or a prior breach. Familiarity is not verification.",
             ],
           },
         ],
@@ -383,10 +383,10 @@ export const module8Lessons: Lesson[] = [
           {
             type: "list",
             items: [
-              "Do not click, reply, or forward a suspicious email to coworkers — any of these actions can trigger malware, confirm your email address is active (making you a better phishing target in the future), or spread the phishing email to your colleagues.",
-              "Report it to IT using your organization's reporting tool — in Outlook (the new Outlook, classic Outlook, and Outlook on the web), select the message, then Report › Report phishing. Your IT department may also provide its own reporting button. Alternatively, forward the email as an attachment (not inline) to your IT security contact. Reporting suspicious emails helps IT block the sender, warn others, and track attack campaigns targeting your organization.",
-              "Verify through an independent channel if you are uncertain — if an email claiming to be from Microsoft says your account is compromised, do not click the link in the email. Open a browser tab and type an address you know yourself (myaccount.microsoft.com for a work or school account, account.microsoft.com for a personal one) to check your account. If an email claiming to be from a vendor asks you to pay an invoice, call the vendor using a number from their official website (not from the email) to verify.",
-              "Delete confirmed phishing emails after reporting — once you have reported a phishing email to IT, delete it from your inbox (reporting it in Outlook usually moves it out of your inbox for you). Do not leave suspicious emails where they might be accidentally opened later.",
+              "Do not click, reply, or forward a suspicious email to coworkers: any of these actions can trigger malware, confirm your email address is active (making you a better phishing target in the future), or spread the phishing email to your colleagues.",
+              "Report it to IT using your organization's reporting tool: in Outlook (the new Outlook, classic Outlook, and Outlook on the web), select the message, then Report › Report phishing. Your IT department may also provide its own reporting button. Alternatively, forward the email as an attachment (not inline) to your IT security contact. Reporting suspicious emails helps IT block the sender, warn others, and track attack campaigns targeting your organization.",
+              "Verify through an independent channel if you are uncertain: if an email claiming to be from Microsoft says your account is compromised, do not click the link in the email. Open a browser tab and type an address you know yourself (myaccount.microsoft.com for a work or school account, account.microsoft.com for a personal one) to check your account. If an email claiming to be from a vendor asks you to pay an invoice, call the vendor using a number from their official website (not from the email) to verify.",
+              "Delete confirmed phishing emails after reporting: once you have reported a phishing email to IT, delete it from your inbox (reporting it in Outlook usually moves it out of your inbox for you). Do not leave suspicious emails where they might be accidentally opened later.",
             ],
           },
         ],
@@ -397,7 +397,7 @@ export const module8Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "If you are ever asked to click a link, open an attachment, or provide credentials in an email and you feel uncertain — trust that uncertainty. The cost of pausing to verify is zero. The cost of a phishing click that leads to a ransomware infection at Harborline Builders could shut down the office for days and expose thousands of customer records. When you receive a suspicious email, you are literally the last line of defense between the attacker and the office's data. That responsibility matters — and so does your judgment.",
+            text: "If you are ever asked to click a link, open an attachment, or provide credentials in an email and you feel uncertain, trust that uncertainty. The cost of pausing to verify is zero. The cost of a phishing click that leads to a ransomware infection at Harborline Builders could shut down the office for days and expose thousands of customer records. When you receive a suspicious email, you are literally the last line of defense between the attacker and the office's data. That responsibility matters, and so does your judgment.",
           },
         ],
       },
@@ -419,7 +419,7 @@ export const module8Lessons: Lesson[] = [
             options: [
               "Click the link and change your password immediately to prevent account lockout",
               "Reply to the email asking if it is legitimate",
-              "Do not click the link — go to your organization's IT portal directly or call IT using a number from the official company directory to verify",
+              "Do not click the link: go to your organization's IT portal directly or call IT using a number from the official company directory to verify",
               "Forward the email to all colleagues to warn them",
             ],
             correctIndex: 2,
@@ -467,7 +467,7 @@ export const module8Lessons: Lesson[] = [
       {
         type: "callout",
         variant: "success",
-        text: "Deliverable: Submit your 5-indicator analysis, your sorting-game score with the messages that fooled you, your HB Phishing Guide PDF, and your reflection to your instructor or course folder. If you used the Challenge Labs, add their results pages (select Print or save results on each lab's finish screen). The game shows your recognition ability today; the guide shows your ability to train others — both are valuable skills in any office.",
+        text: "Deliverable: Submit your 5-indicator analysis, your sorting-game score with the messages that fooled you, your HB Phishing Guide PDF, and your reflection to your instructor or course folder. If you used the Challenge Labs, add their results pages (select Print or save results on each lab's finish screen). The game shows your recognition ability today; the guide shows your ability to train others: both are valuable skills in any office.",
       },
     ],
   },
@@ -539,11 +539,11 @@ export const module8Lessons: Lesson[] = [
           {
             type: "list",
             items: [
-              "Screen privacy — position your monitor so that customers in the showroom or at the counter cannot read the screen. Use a privacy screen filter if your workstation faces a public area. Lock your screen (Windows+L) whenever you step away, even briefly. A customer's name and appointment information visible to other customers in the showroom is a privacy violation.",
+              "Screen privacy: position your monitor so that customers in the showroom or at the counter cannot read the screen. Use a privacy screen filter if your workstation faces a public area. Lock your screen (Windows+L) whenever you step away, even briefly. A customer's name and appointment information visible to other customers in the showroom is a privacy violation.",
               "Paper records: print only what is necessary and collect printouts from the printer promptly. A customer's intake form or signed contract left in the printer tray can be seen by anyone who walks by. Shred paper with customer information rather than placing it in a recycling bin; the SHIELD Act lists secure disposal among its reasonable safeguards. Post-it notes with customer names or appointment details should be secured or shredded, not stuck to a monitor or left on a desk.",
-              "Verbal communication — be mindful of conversations about customers in areas where others can hear: the showroom, hallways, and shared spaces. Never read out a customer's address, alarm code, or payment details where others can hear. Quietly asking 'Can you confirm the address on the job?' is better than announcing it to a crowded showroom, and a gate code should never be said aloud at the counter.",
-              "Email and electronic messaging — as covered in Module 4, never send card numbers, bank account numbers, or alarm and gate codes by ordinary email. Use the company's secure method for anything like that. Before clicking Send on any email with customer information, verify the recipient address character by character.",
-              "AI tools — never paste customer information into an AI chatbot or other online tool the company has not approved for it. A vendor that handles customer information for the company needs approval and a contract that requires it to protect the data, and a free consumer tool has neither.",
+              "Verbal communication: be mindful of conversations about customers in areas where others can hear: the showroom, hallways, and shared spaces. Never read out a customer's address, alarm code, or payment details where others can hear. Quietly asking 'Can you confirm the address on the job?' is better than announcing it to a crowded showroom, and a gate code should never be said aloud at the counter.",
+              "Email and electronic messaging: as covered in Module 4, never send card numbers, bank account numbers, or alarm and gate codes by ordinary email. Use the company's secure method for anything like that. Before clicking Send on any email with customer information, verify the recipient address character by character.",
+              "AI tools: never paste customer information into an AI chatbot or other online tool the company has not approved for it. A vendor that handles customer information for the company needs approval and a contract that requires it to protect the data, and a free consumer tool has neither.",
             ],
           },
           {
@@ -558,15 +558,15 @@ export const module8Lessons: Lesson[] = [
         blocks: [
           {
             type: "paragraph",
-            text: "Despite best efforts, breaches occur. Your response to a potential breach — how fast you act, how accurately you document, and how honestly you report — significantly affects the outcome:",
+            text: "Despite best efforts, breaches occur. Your response to a potential breach (how fast you act, how accurately you document, and how honestly you report) significantly affects the outcome:",
           },
           {
             type: "list",
             items: [
               "Under the SHIELD Act, a breach is unauthorized access to or acquisition of computerized private information. Company policy treats every slip as an incident to report: sending a customer record to the wrong person, losing a device that holds customer files, a ransomware attack, or a staff member viewing a customer record out of curiosity. Not every incident is a legal breach, but all must be assessed and documented.",
-              "Report suspected breaches immediately to your supervisor — the company's breach response procedure begins with internal reporting, and New York's 30-day notice clock starts when the problem is discovered. Do not attempt to handle a suspected breach alone or without notifying supervisors. The risk of an unnoticed or unreported breach is greater than the discomfort of reporting one.",
-              "Document what you know — time, date, what customer information was involved, who was affected, how the disclosure occurred, and what steps have been taken. Written documentation from the first moments of the incident provides the foundation for the assessment the company's security coordinator must complete.",
-              "Understand that your role is to report, not investigate — the breach response process is managed by the company's security coordinator and IT support. Your job is to identify the incident, stop any ongoing disclosure if possible (close the wrong email before sending, retrieve a document left in a public area), report immediately, and document accurately. Let the designated responders take it from there.",
+              "Report suspected breaches immediately to your supervisor: the company's breach response procedure begins with internal reporting, and New York's 30-day notice clock starts when the problem is discovered. Do not attempt to handle a suspected breach alone or without notifying supervisors. The risk of an unnoticed or unreported breach is greater than the discomfort of reporting one.",
+              "Document what you know: time, date, what customer information was involved, who was affected, how the disclosure occurred, and what steps have been taken. Written documentation from the first moments of the incident provides the foundation for the assessment the company's security coordinator must complete.",
+              "Understand that your role is to report, not investigate: the breach response process is managed by the company's security coordinator and IT support. Your job is to identify the incident, stop any ongoing disclosure if possible (close the wrong email before sending, retrieve a document left in a public area), report immediately, and document accurately. Let the designated responders take it from there.",
             ],
           },
           {
@@ -612,8 +612,8 @@ export const module8Lessons: Lesson[] = [
             type: "knowledge-check",
             question: "A customer asks you to email their inspection results to them. The email they give you does not match what is in the system. What should you do?",
             options: [
-              "Send to the email they provided — they know their own email address",
-              "Verify their identity, confirm the correct email address through your system, and send through your organization's secure messaging channel (not standard email) — or offer another delivery method",
+              "Send to the email they provided: they know their own email address",
+              "Verify their identity, confirm the correct email address through your system, and send through your organization's secure messaging channel (not standard email), or offer another delivery method",
               "Print the results and give them at the counter instead without confirming anything",
               "Tell them inspection results cannot be shared by any method",
             ],
@@ -632,7 +632,7 @@ export const module8Lessons: Lesson[] = [
         ordered: true,
         items: [
           "Identify three potential privacy risk scenarios in your own front desk workflow (or in the scenarios described in this module). For each scenario, describe: the risk, what rule it relates to (the SHIELD Act, PCI DSS for cards, or company policy), and the correct prevention step. Format as a 3-row table.",
-          "Write a Customer Privacy Checklist for Front Desk Staff with 10 specific daily habits (one sentence each) that prevent the most common ways customer information gets exposed. This should be actionable and specific — not just 'protect customer information' but 'shred all printed customer documents rather than placing them in the recycling bin.'",
+          "Write a Customer Privacy Checklist for Front Desk Staff with 10 specific daily habits (one sentence each) that prevent the most common ways customer information gets exposed. This should be actionable and specific, not just 'protect customer information' but 'shred all printed customer documents rather than placing them in the recycling bin.'",
           "Draft a Breach Response Quick Reference for Harborline Builders: a 5-step numbered procedure for what to do in the first 30 minutes after discovering a possible breach of customer information. Write it clearly enough for a first-day employee to follow under stress.",
           "Combine all three deliverables into a single Word document called 'HB_PrivacyTraining_FrontDesk.docx'. Apply Heading styles for each section, use consistent formatting, and export as PDF.",
         ],
@@ -640,7 +640,7 @@ export const module8Lessons: Lesson[] = [
       {
         type: "callout",
         variant: "success",
-        text: "Deliverable: Submit your Privacy Training PDF to your instructor or course folder. It will be evaluated on accuracy (correct privacy and SHIELD Act concepts), specificity (actionable enough for a new hire to follow), and completeness (all three components present). This document represents the kind of training resource that a contracting company's security coordinator would actually distribute to new staff — and completing it demonstrates that you have internalized customer privacy requirements at a professional level.",
+        text: "Deliverable: Submit your Privacy Training PDF to your instructor or course folder. It will be evaluated on accuracy (correct privacy and SHIELD Act concepts), specificity (actionable enough for a new hire to follow), and completeness (all three components present). This document represents the kind of training resource that a contracting company's security coordinator would actually distribute to new staff, and completing it demonstrates that you have internalized customer privacy requirements at a professional level.",
       },
     ],
   },

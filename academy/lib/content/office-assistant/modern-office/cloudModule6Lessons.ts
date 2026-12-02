@@ -57,7 +57,7 @@ export const cloudModule6Lessons: Lesson[] = [
               {
                 term: "Generative AI",
                 definition:
-                  "Models that produce new content — text, images, code — rather than only classifying or predicting.",
+                  "Models that produce new content (text, images, code) rather than only classifying or predicting.",
               },
               {
                 term: "Prompt",
@@ -68,7 +68,7 @@ export const cloudModule6Lessons: Lesson[] = [
           },
           {
             type: "paragraph",
-            text: "A large language model works by predicting likely next words, over and over, given everything before them. That description sounds reductive, and it genuinely is how these systems operate. The output is fluent because the patterns it learned are fluent — not because the system checked whether the content is true.",
+            text: "A large language model works by predicting likely next words, over and over, given everything before them. That description sounds reductive, and it genuinely is how these systems operate. The output is fluent because the patterns it learned are fluent, not because the system checked whether the content is true.",
           },
           {
             type: "callout",
@@ -87,7 +87,7 @@ export const cloudModule6Lessons: Lesson[] = [
               ],
               [
                 "Machine learning classifier",
-                "Predicting categories from many examples — spam, no-show risk",
+                "Predicting categories from many examples: spam, no-show risk",
                 "Explaining why; handling cases unlike its training data",
               ],
               [
@@ -99,7 +99,7 @@ export const cloudModule6Lessons: Lesson[] = [
           },
           {
             type: "paragraph",
-            text: "These models are delivered as cloud services for a straightforward reason: training and running them requires hardware far beyond a workstation. This is the IaaS/PaaS/SaaS stack from Module 2 in its newest form — you consume AI as SaaS, over the internet, with all the shared-responsibility implications that carries. Your prompt leaves your building.",
+            text: "These models are delivered as cloud services for a straightforward reason: training and running them requires hardware far beyond a workstation. This is the IaaS/PaaS/SaaS stack from Module 2 in its newest form: you consume AI as SaaS, over the internet, with all the shared-responsibility implications that carries. Your prompt leaves your building.",
           },
           {
             type: "knowledge-check",
@@ -107,7 +107,7 @@ export const cloudModule6Lessons: Lesson[] = [
               "An AI assistant states the load a specific beam size can carry with complete confidence. What does that confidence tell you about the accuracy of the claim?",
             options: [
               "It indicates high accuracy, since the model was trained on engineering texts",
-              "Nothing — the model generates fluent text regardless of whether the content is correct",
+              "Nothing: the model generates fluent text regardless of whether the content is correct",
               "It means the claim came from a verified building code source",
               "It indicates the model checked the claim before answering",
             ],
@@ -160,12 +160,12 @@ export const cloudModule6Lessons: Lesson[] = [
           {
             type: "scenario",
             role: "You draft a difficult letter at Harborline Builders.",
-            text: "To get help with the wording, you paste the draft into a free AI assistant. The draft contains a customer's name, home address, and alarm code. That content has now left the company, been transmitted to a third party, and may be retained — and under the free tier's terms, may be used to improve the service.",
+            text: "To get help with the wording, you paste the draft into a free AI assistant. The draft contains a customer's name, home address, and alarm code. That content has now left the company, been transmitted to a third party, and may be retained, and under the free tier's terms, may be used to improve the service.",
             task: "Understand where your input actually goes, before you decide what may be put into these tools.",
           },
           {
             type: "paragraph",
-            text: "AI services sit squarely in the models from Module 2. A consumer chat assistant is SaaS — a finished application you simply use. An API a developer builds against is closer to PaaS. Renting GPU capacity to run your own model is IaaS. The same shared responsibility applies at every level: the estimator secures the infrastructure, and your data remains yours to govern.",
+            text: "AI services sit squarely in the models from Module 2. A consumer chat assistant is SaaS: a finished application you simply use. An API a developer builds against is closer to PaaS. Renting GPU capacity to run your own model is IaaS. The same shared responsibility applies at every level: the estimator secures the infrastructure, and your data remains yours to govern.",
           },
           {
             type: "table",
@@ -218,7 +218,7 @@ export const cloudModule6Lessons: Lesson[] = [
             steps: [
               {
                 move: "Decide what you actually need help with.",
-                why: "You need help with tone and structure, not with this customer's specifics. Naming the real need reveals that the identifying details are not required for the task at all — which is usually the case.",
+                why: "You need help with tone and structure, not with this customer's specifics. Naming the real need reveals that the identifying details are not required for the task at all, which is usually the case.",
               },
               {
                 move: "Write the request generically, with no identifiers.",
@@ -226,7 +226,7 @@ export const cloudModule6Lessons: Lesson[] = [
               },
               {
                 move: "If you need structural feedback on your own draft, replace every identifier with a placeholder first.",
-                why: "[CUSTOMER NAME], [DATE], [CONDITION]. Do this in a separate scratch copy, not in the real letter, so there is no chance of sending the placeholder version. And read the whole draft while doing it — identifiers hide in sentences you did not write.",
+                why: "[CUSTOMER NAME], [DATE], [CONDITION]. Do this in a separate scratch copy, not in the real letter, so there is no chance of sending the placeholder version. And read the whole draft while doing it: identifiers hide in sentences you did not write.",
               },
               {
                 move: "Apply the suggested wording to the real letter yourself, in your own system.",
@@ -243,7 +243,7 @@ export const cloudModule6Lessons: Lesson[] = [
             question:
               "You want help rewording a letter about a customer's missed appointment. What is the appropriate approach?",
             options: [
-              "Paste the letter in — AI providers have strong security",
+              "Paste the letter in: AI providers have strong security",
               "Ask for help with the general situation using no identifiers, then apply the wording yourself",
               "Paste it but delete the conversation afterwards",
               "Change only the customer's surname and paste the rest",

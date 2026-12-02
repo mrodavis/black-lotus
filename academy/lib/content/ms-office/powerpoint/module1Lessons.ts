@@ -31,7 +31,7 @@ export const powerpointModule1Lessons: Lesson[] = [
          },
          {
            type: "paragraph",
-           text: "The most useful principle in this entire course is that the audience cannot read and listen at the same time. Text-heavy slides force a choice, and the audience reliably chooses reading — which makes the presenter redundant. Slides should carry the few things that genuinely benefit from being seen: an image, a number, a chart, a short phrase that anchors what you are saying.",
+           text: "The most useful principle in this entire course is that the audience cannot read and listen at the same time. Text-heavy slides force a choice, and the audience reliably chooses reading, which makes the presenter redundant. Slides should carry the few things that genuinely benefit from being seen: an image, a number, a chart, a short phrase that anchors what you are saying.",
          },
          {
            type: "paragraph",
@@ -46,7 +46,7 @@ export const powerpointModule1Lessons: Lesson[] = [
              },
              {
                term: "Layout",
-               definition: "A named arrangement of placeholders — Title Slide, Title and Content, Two Content. Chosen per slide.",
+               definition: "A named arrangement of placeholders: Title Slide, Title and Content, Two Content. Chosen per slide.",
              },
              {
                term: "Slide Master",
@@ -358,7 +358,7 @@ export const powerpointModule1Lessons: Lesson[] = [
             "The slide navigation pane on the left",
           ],
           correctIndex: 2,
-          explanation: "The Ribbon organizes PowerPoint's commands into task-based tabs — Home for text and slides, Insert for objects, Design for themes, Transitions and Animations for motion.",
+          explanation: "The Ribbon organizes PowerPoint's commands into task-based tabs: Home for text and slides, Insert for objects, Design for themes, Transitions and Animations for motion.",
           optionRationales: [
             "The status bar reports the slide number, view controls, and zoom. It displays information rather than housing commands.",
             "The Quick Access Toolbar holds a few shortcuts you choose yourself. It is a convenience layer over the Ribbon.",
@@ -426,7 +426,7 @@ export const powerpointModule1Lessons: Lesson[] = [
          {
            type: "callout",
            variant: "warning",
-           text: "Never let the cloud be your only copy of something you must present. Networks fail in conference rooms specifically. Before any presentation that matters, put a copy on a USB drive or the local desktop, and export a PDF as a last-resort fallback — a PDF will open on literally any machine, and a static deck is far better than no deck.",
+           text: "Never let the cloud be your only copy of something you must present. Networks fail in conference rooms specifically. Before any presentation that matters, put a copy on a USB drive or the local desktop, and export a PDF as a last-resort fallback: a PDF will open on literally any machine, and a static deck is far better than no deck.",
          },
          {
            type: "tip",
@@ -604,17 +604,17 @@ export const powerpointModule1Lessons: Lesson[] = [
          {
            type: "scenario",
            role: "You produce recurring briefings at Harborline Builders.",
-           text: "Every month you rebuild the same deck: the same title arrangement, the same colors, the same closing slide. Twenty minutes each time, spent re-making decisions you already made in January — and the decks still do not quite match each other.",
+           text: "Every month you rebuild the same deck: the same title arrangement, the same colors, the same closing slide. Twenty minutes each time, spent re-making decisions you already made in January, and the decks still do not quite match each other.",
            task: "Build the company's design once as a template, then start every deck from it.",
          },
          {
            type: "paragraph",
-           text: "A template supplies the theme, the slide layouts, and often placeholder content — all the structural decisions. Starting from one means starting with the design settled, so your attention goes to the argument rather than to fonts.",
+           text: "A template supplies the theme, the slide layouts, and often placeholder content: all the structural decisions. Starting from one means starting with the design settled, so your attention goes to the argument rather than to fonts.",
          },
          {
            type: "callout",
            variant: "info",
-           text: "Judge a template by its layouts, not its title slide. Many attractive templates supply three usable layouts and nothing else, so the moment you need a comparison slide or a full-width chart you are improvising with text boxes — and the consistency you chose the template for is gone. Open the Slide Master and look at what layouts exist before committing to a template.",
+           text: "Judge a template by its layouts, not its title slide. Many attractive templates supply three usable layouts and nothing else, so the moment you need a comparison slide or a full-width chart you are improvising with text boxes, and the consistency you chose the template for is gone. Open the Slide Master and look at what layouts exist before committing to a template.",
          },
        ],
      },
@@ -875,7 +875,7 @@ sections: [
            [
              "PDF",
              "Layout and fonts; loses animation and video",
-             "Distributing to read — opens anywhere",
+             "Distributing to read: opens anywhere",
            ],
            [
              "MP4 video",
@@ -897,7 +897,7 @@ sections: [
        {
          type: "callout",
          variant: "warning",
-         text: "Fonts are the most common cause of a deck that looks wrong on someone else's machine. If a font is not installed there, PowerPoint substitutes another and your layout reflows — text overflows placeholders and line breaks land in the wrong places. File > Options > Save > Embed fonts in the file prevents it, and PDF sidesteps the problem entirely.",
+         text: "Fonts are the most common cause of a deck that looks wrong on someone else's machine. If a font is not installed there, PowerPoint substitutes another and your layout reflows: text overflows placeholders and line breaks land in the wrong places. File > Options > Save > Embed fonts in the file prevents it, and PDF sidesteps the problem entirely.",
        },
      ],
    },
@@ -929,7 +929,7 @@ sections: [
     {
       type: "paragraph",
       text:
-        "Save writes over the file you opened. That is what you want when you are updating your own work — and it is exactly the wrong thing when you opened an existing deck to build a new one from it. Whenever a file is your starting point rather than your subject, use Save As first, before you change anything.",
+        "Save writes over the file you opened. That is what you want when you are updating your own work, and it is exactly the wrong thing when you opened an existing deck to build a new one from it. Whenever a file is your starting point rather than your subject, use Save As first, before you change anything.",
     },
     {
       type: "paragraph",
@@ -971,7 +971,7 @@ sections: [
     {
       type: "paragraph",
       text:
-        "Name the file so a stranger could identify it in a folder list: subject, audience, and date in year-month order — \"2026-10-14 Staff Orientation - New Hires.pptx\". Year-first dates sort chronologically automatically. \"Presentation1 final v2 FINAL.pptx\" is the file nobody can find in March.",
+        "Name the file so a stranger could identify it in a folder list: subject, audience, and date in year-month order, \"2026-10-14 Staff Orientation - New Hires.pptx\". Year-first dates sort chronologically automatically. \"Presentation1 final v2 FINAL.pptx\" is the file nobody can find in March.",
     },
     {
       type: "image",
@@ -992,7 +992,7 @@ sections: [
     {
       type: "paragraph",
       text:
-        "Match the format to what the recipient needs to do. A .pptx is editable — right for a colleague who will revise it, and wrong for a deck you do not want altered. A PowerPoint Show (.ppsx) opens straight into the slide show, which suits handing a deck to someone who will present but not edit. A PDF opens anywhere, locks the layout, and drops animation and video.",
+        "Match the format to what the recipient needs to do. A .pptx is editable: right for a colleague who will revise it, and wrong for a deck you do not want altered. A PowerPoint Show (.ppsx) opens straight into the slide show, which suits handing a deck to someone who will present but not edit. A PDF opens anywhere, locks the layout, and drops animation and video.",
     },
     {
       type: "image",
@@ -1029,12 +1029,12 @@ sections: [
     {
       type: "paragraph",
       text:
-        "Sharing requires the file to be in OneDrive or SharePoint — that is what a share link points at. If the Share button offers to upload first, it is telling you the file is currently local and cannot be shared as a link.",
+        "Sharing requires the file to be in OneDrive or SharePoint: that is what a share link points at. If the Share button offers to upload first, it is telling you the file is currently local and cannot be shared as a link.",
     },
     {
       type: "paragraph",
       text:
-        "Choose the permission deliberately. \"Can view\" is right for most recipients; \"can edit\" is for genuine co-authors. And permissions outlive the task — a link shared for one afternoon still works next year unless someone removes it. When a project ends, check who still has access to anything sensitive and remove anyone who no longer needs it.",
+        "Choose the permission deliberately. \"Can view\" is right for most recipients; \"can edit\" is for genuine co-authors. And permissions outlive the task: a link shared for one afternoon still works next year unless someone removes it. When a project ends, check who still has access to anything sensitive and remove anyone who no longer needs it.",
     },
     {
       type: "image",
@@ -1076,7 +1076,7 @@ sections: [
     {
       type: "paragraph",
       text:
-        "Open the recovered version and check it before you close the pane — once you dismiss it, the recovery files are cleared. Compare it against the last version you saved, since the recovered copy may be newer or older depending on when the snapshot was taken.",
+        "Open the recovered version and check it before you close the pane: once you dismiss it, the recovery files are cleared. Compare it against the last version you saved, since the recovered copy may be newer or older depending on when the snapshot was taken.",
     },
     {
       type: "image",
@@ -1117,7 +1117,7 @@ sections: [
       correctIndex: 2,
       explanation: "PDF preserves layout and fonts exactly and is not casually editable, so it is right for distributing a deck people should read rather than change. It does lose animation, transitions, and embedded video.",
       optionRationales: [
-        "A .pptx is fully editable, which is precisely what you are trying to avoid — and it also risks font substitution on the recipient's machine.",
+        "A .pptx is fully editable, which is precisely what you are trying to avoid, and it also risks font substitution on the recipient's machine.",
         "Sharing with collaborators grants editing access, which is the opposite of the goal.",
         "Correct. PDF locks the layout and fonts and is not casually editable.",
         "Mark as Final is only an advisory flag. It shows a notice and is dismissed with one click, so it prevents nothing.",
@@ -1185,7 +1185,7 @@ sections: [
          },
          {
            type: "paragraph",
-           text: "Free text boxes place themselves wherever you drop them, which is why title jitter happens. They have a legitimate role — a caption over an image, an annotation on a diagram — but they should never be doing a placeholder's job.",
+           text: "Free text boxes place themselves wherever you drop them, which is why title jitter happens. They have a legitimate role (a caption over an image, an annotation on a diagram) but they should never be doing a placeholder's job.",
          },
          {
            type: "worked-example",
@@ -1202,7 +1202,7 @@ sections: [
              },
              {
                move: "If the text does not fit, cut the text rather than shrinking the font.",
-               why: "PowerPoint offers to autofit by reducing the size, which is how a deck ends up with eight different body sizes. Overflow is a signal that the slide is carrying too much — move the detail to the notes, which is where it belonged.",
+               why: "PowerPoint offers to autofit by reducing the size, which is how a deck ends up with eight different body sizes. Overflow is a signal that the slide is carrying too much: move the detail to the notes, which is where it belonged.",
              },
              {
                move: "Use Outline View to check the slide's place in the argument.",

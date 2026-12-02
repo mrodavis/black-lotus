@@ -5,7 +5,7 @@ export const module2Lessons: Lesson[] = [
     slug: "files-folders-drives",
     title: "Files, Folders, and Drives Explained",
     description:
-      "Understand how a computer organizes data into files, folders, and drives — and how that structure maps to the real-world filing systems you already know.",
+      "Understand how a computer organizes data into files, folders, and drives, and how that structure maps to the real-world filing systems you already know.",
     duration: "15 min",
     sections: [
       {
@@ -14,7 +14,7 @@ export const module2Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "A new customer at Harborline Builders filled out paperwork that needs to be scanned and saved to the correct folder on the network drive. A billing invoice arrived by email and needs to be downloaded into the Billing folder for this month. And a staff member accidentally saved a file to the Desktop instead of the proper network location. All three tasks require you to understand how files, folders, and drives work — and this lesson gives you exactly that foundation.",
+            text: "A new customer at Harborline Builders filled out paperwork that needs to be scanned and saved to the correct folder on the network drive. A billing invoice arrived by email and needs to be downloaded into the Billing folder for this month. And a staff member accidentally saved a file to the Desktop instead of the proper network location. All three tasks require you to understand how files, folders, and drives work, and this lesson gives you exactly that foundation.",
           },
         ],
       },
@@ -23,15 +23,15 @@ export const module2Lessons: Lesson[] = [
         blocks: [
           {
             type: "paragraph",
-            text: "A file is a named container of data stored on a computer — every document, photo, spreadsheet, email attachment, and program is a file. Understanding files means understanding how they are named, what type they are, and where they live:",
+            text: "A file is a named container of data stored on a computer: every document, photo, spreadsheet, email attachment, and program is a file. Understanding files means understanding how they are named, what type they are, and where they live:",
           },
           {
             type: "list",
             items: [
-              "Every file has a name and an extension — the extension is the three or four letters after the period in the file name, and it tells Windows (and you) what type of data the file contains. .docx is a Word document. .xlsx is an Excel spreadsheet. .pdf is a PDF document. .jpg is a photo. .mp4 is a video. At a construction office, you will work primarily with .docx, .xlsx, .pdf, and scanned image files (.pdf or .tif from the scanner).",
-              "File names should be descriptive and consistent — a file named 'Document1' or 'Scan001.pdf' is nearly impossible to find later. A file named 'Rodriguez_Maria_NewCustomer_Intake_2025-05.pdf' is immediately identifiable by anyone who needs it. Good file naming is a professional habit that saves significant time during records retrieval.",
-              "File size matters for storage and email — small text documents (.docx files) are typically 20–100 KB. PDFs with scanned images can be 1–5 MB each. Photos are usually 2–8 MB. Large files take longer to open, save, and email. When a scanned customer form is unexpectedly large, it is usually because the scanner was set to too high a resolution — 200–300 DPI is appropriate for office documents.",
-              "Hidden files and system files exist on every computer but are not visible by default — they are hidden to prevent accidental deletion. You should never need to access hidden files in a normal office workflow. If you search for a file and cannot find it, check that you are looking in the right folder rather than assuming the file is hidden.",
+              "Every file has a name and an extension: the extension is the three or four letters after the period in the file name, and it tells Windows (and you) what type of data the file contains. .docx is a Word document. .xlsx is an Excel spreadsheet. .pdf is a PDF document. .jpg is a photo. .mp4 is a video. At a construction office, you will work primarily with .docx, .xlsx, .pdf, and scanned image files (.pdf or .tif from the scanner).",
+              "File names should be descriptive and consistent: a file named 'Document1' or 'Scan001.pdf' is nearly impossible to find later. A file named 'Rodriguez_Maria_NewCustomer_Intake_2025-05.pdf' is immediately identifiable by anyone who needs it. Good file naming is a professional habit that saves significant time during records retrieval.",
+              "File size matters for storage and email: small text documents (.docx files) are typically 20–100 KB. PDFs with scanned images can be 1–5 MB each. Photos are usually 2–8 MB. Large files take longer to open, save, and email. When a scanned customer form is unexpectedly large, it is usually because the scanner was set to too high a resolution: 200–300 DPI is appropriate for office documents.",
+              "Hidden files and system files exist on every computer but are not visible by default: they are hidden to prevent accidental deletion. You should never need to access hidden files in a normal office workflow. If you search for a file and cannot find it, check that you are looking in the right folder rather than assuming the file is hidden.",
             ],
           },
         ],
@@ -41,15 +41,15 @@ export const module2Lessons: Lesson[] = [
         blocks: [
           {
             type: "paragraph",
-            text: "Folders are containers that hold files — and other folders (called subfolders). A well-organized folder structure is the difference between a filing system that anyone can navigate and one that only the person who created it can find their way through:",
+            text: "Folders are containers that hold files: and other folders (called subfolders). A well-organized folder structure is the difference between a filing system that anyone can navigate and one that only the person who created it can find their way through:",
           },
           {
             type: "list",
             items: [
-              "Think of folder structure like a physical filing cabinet — the drives are the cabinet, the top-level folders are the drawers, and subfolders are the hanging folders and manila folders inside. At Harborline Builders, the network drive might be organized as: Network Drive (Z:) > Customer Files > 2025 > January > Rodriguez_Maria. Every level of that hierarchy serves a navigation purpose.",
-              "Nesting too deep creates friction — a folder structure that is more than four or five levels deep becomes difficult to navigate. If you find yourself clicking through seven subfolders to reach a file, the structure has become too granular. A good rule is: if you can describe the path in one clear sentence, the structure is about right.",
-              "Top-level folders should reflect major categories of work — for a construction office, top-level folders might be: Customer Files, Billing, Staff, Vendor Contracts, Policies & Procedures, and Marketing. Everything else lives inside these categories. Do not create new top-level folders without discussing with your supervisor — shared drives require organizational agreement to stay consistent.",
-              "Subfolder naming conventions should match parent folders — if customer file folders are named 'LastName_FirstName,' subfolder names should follow a consistent pattern too. Inconsistency makes search and sorting harder. Agree on naming conventions with your team before creating a new folder hierarchy.",
+              "Think of folder structure like a physical filing cabinet: the drives are the cabinet, the top-level folders are the drawers, and subfolders are the hanging folders and manila folders inside. At Harborline Builders, the network drive might be organized as: Network Drive (Z:) > Customer Files > 2025 > January > Rodriguez_Maria. Every level of that hierarchy serves a navigation purpose.",
+              "Nesting too deep creates friction: a folder structure that is more than four or five levels deep becomes difficult to navigate. If you find yourself clicking through seven subfolders to reach a file, the structure has become too granular. A good rule is: if you can describe the path in one clear sentence, the structure is about right.",
+              "Top-level folders should reflect major categories of work: for a construction office, top-level folders might be: Customer Files, Billing, Staff, Vendor Contracts, Policies & Procedures, and Marketing. Everything else lives inside these categories. Do not create new top-level folders without discussing with your supervisor: shared drives require organizational agreement to stay consistent.",
+              "Subfolder naming conventions should match parent folders: if customer file folders are named 'LastName_FirstName,' subfolder names should follow a consistent pattern too. Inconsistency makes search and sorting harder. Agree on naming conventions with your team before creating a new folder hierarchy.",
             ],
           },
         ],
@@ -59,14 +59,14 @@ export const module2Lessons: Lesson[] = [
         blocks: [
           {
             type: "paragraph",
-            text: "In a modern office, files can live in three different types of locations — and knowing where they are affects whether colleagues can access them, whether they are backed up, and what happens if your computer fails:",
+            text: "In a modern office, files can live in three different types of locations, and knowing where they are affects whether colleagues can access them, whether they are backed up, and what happens if your computer fails:",
           },
           {
             type: "list",
             items: [
-              "Local drives (C: drive) store files on your own computer — files saved here are only accessible from your workstation. This is appropriate for personal notes, draft documents you have not finished, or temporary files. It is NOT appropriate for customer records, billing files, or any file that needs to be accessed by a colleague or survive if your computer fails. At Harborline Builders, saving customer records locally also breaks the company's data security policy.",
-              "Network drives (mapped drives like Z: or P:) store files on a central server — any authorized staff member can access them from their own workstation. Files here are typically backed up automatically by IT. This is the correct location for all practice-related documents: customer files, billing records, staff communications, and templates. Always confirm with your supervisor which network drive is the correct location for a new type of file.",
-              "Cloud storage (OneDrive, SharePoint) works like a network drive but is accessible from anywhere with an internet connection — it is increasingly common in construction offices that use Microsoft 365. OneDrive files sync automatically between your computer and the cloud, so you can work on a document from home or on a different workstation if needed. In an office with proper IT setup, the network drive and OneDrive may be the same location — SharePoint drives can be mapped like network drives.",
+              "Local drives (C: drive) store files on your own computer, files saved here are only accessible from your workstation. This is appropriate for personal notes, draft documents you have not finished, or temporary files. It is NOT appropriate for customer records, billing files, or any file that needs to be accessed by a colleague or survive if your computer fails. At Harborline Builders, saving customer records locally also breaks the company's data security policy.",
+              "Network drives (mapped drives like Z: or P:) store files on a central server, any authorized staff member can access them from their own workstation. Files here are typically backed up automatically by IT. This is the correct location for all practice-related documents: customer files, billing records, staff communications, and templates. Always confirm with your supervisor which network drive is the correct location for a new type of file.",
+              "Cloud storage (OneDrive, SharePoint) works like a network drive but is accessible from anywhere with an internet connection: it is increasingly common in construction offices that use Microsoft 365. OneDrive files sync automatically between your computer and the cloud, so you can work on a document from home or on a different workstation if needed. In an office with proper IT setup, the network drive and OneDrive may be the same location: SharePoint drives can be mapped like network drives.",
             ],
           },
           {
@@ -158,7 +158,7 @@ export const module2Lessons: Lesson[] = [
     slug: "file-operations",
     title: "Creating, Moving, Copying, and Deleting Files",
     description:
-      "Master the hands-on file operations — create, rename, copy, move, and safely delete files and folders — that office professionals perform dozens of times every day.",
+      "Master the hands-on file operations (create, rename, copy, move, and safely delete files and folders) that office professionals perform dozens of times every day.",
     duration: "20 min",
     sections: [
       {
@@ -167,7 +167,7 @@ export const module2Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "It is end-of-month at Harborline Builders. You need to move all of January's billing files into an archive folder, copy the updated supply order template to three different department folders, rename last year's policy documents to include the year in the file name, and permanently delete 20 duplicate files that have been cluttering the network drive. Each of these tasks requires a different file operation — and knowing exactly which one to use prevents mistakes that can be costly to undo.",
+            text: "It is end-of-month at Harborline Builders. You need to move all of January's billing files into an archive folder, copy the updated supply order template to three different department folders, rename last year's policy documents to include the year in the file name, and permanently delete 20 duplicate files that have been cluttering the network drive. Each of these tasks requires a different file operation, and knowing exactly which one to use prevents mistakes that can be costly to undo.",
           },
         ],
       },
@@ -176,14 +176,14 @@ export const module2Lessons: Lesson[] = [
         blocks: [
           {
             type: "paragraph",
-            text: "Creating new files and folders and renaming existing ones are the most basic file operations — but doing them correctly requires attention to naming conventions and location:",
+            text: "Creating new files and folders and renaming existing ones are the most basic file operations, but doing them correctly requires attention to naming conventions and location:",
           },
           {
             type: "list",
             items: [
-              "To create a new folder in File Explorer: navigate to the location where the folder should live, right-click in an empty area of the right panel, select New > Folder, type the folder name, and press Enter. Alternatively, select New › Folder on the command bar at the top of File Explorer. Always name folders before pressing Enter — changing a folder name after files have been saved inside it does not affect the files, but links or shortcuts pointing to the old path may break.",
-              "To rename a file or folder: click it once to select it, then press F2 (the rename keyboard shortcut), type the new name, and press Enter. Alternatively, right-click and choose Rename. When renaming files, be careful not to accidentally change or delete the file extension — if you rename 'Report.docx' to 'Report' (removing .docx), Windows may not know how to open it until you add the extension back.",
-              "File name characters to avoid: Windows does not allow the following characters in file names: / \\ : * ? \" < > | — using any of these will produce an error. Hyphens (-), underscores (_), and periods (.) are safe. Spaces are technically allowed but can cause problems when files are accessed by programs or shared with other systems. Many offices prefer underscores instead of spaces for maximum compatibility.",
+              "To create a new folder in File Explorer: navigate to the location where the folder should live, right-click in an empty area of the right panel, select New > Folder, type the folder name, and press Enter. Alternatively, select New › Folder on the command bar at the top of File Explorer. Always name folders before pressing Enter: changing a folder name after files have been saved inside it does not affect the files, but links or shortcuts pointing to the old path may break.",
+              "To rename a file or folder: click it once to select it, then press F2 (the rename keyboard shortcut), type the new name, and press Enter. Alternatively, right-click and choose Rename. When renaming files, be careful not to accidentally change or delete the file extension: if you rename 'Report.docx' to 'Report' (removing .docx), Windows may not know how to open it until you add the extension back.",
+              "File name characters to avoid: Windows does not allow the following characters in file names: / \\ : * ? \" < > |, using any of these will produce an error. Hyphens (-), underscores (_), and periods (.) are safe. Spaces are technically allowed but can cause problems when files are accessed by programs or shared with other systems. Many offices prefer underscores instead of spaces for maximum compatibility.",
             ],
           },
         ],
@@ -193,13 +193,13 @@ export const module2Lessons: Lesson[] = [
         blocks: [
           {
             type: "paragraph",
-            text: "Copying and moving are different operations with very different outcomes — choosing the wrong one can leave you with duplicate files in the wrong places or files missing from where they should be:",
+            text: "Copying and moving are different operations with very different outcomes: choosing the wrong one can leave you with duplicate files in the wrong places or files missing from where they should be:",
           },
           {
             type: "list",
             items: [
-              "Copying a file creates a duplicate — the original stays in its current location AND a copy appears in the new location. Use Copy when you need the file to exist in two places simultaneously: for example, copying a template to each department folder so all departments have their own editable version. Keyboard shortcut: Ctrl+C to copy, navigate to the destination, Ctrl+V to paste.",
-              "Moving a file transfers the file to a new location — the original is removed from its old location and now exists only in the new location. Use Move when you want to reorganize: for example, moving last month's billing files into an archive folder. In File Explorer, you can drag a file while holding nothing to move it (within the same drive), or use Ctrl+X to cut, navigate to the destination, and Ctrl+V to paste.",
+              "Copying a file creates a duplicate: the original stays in its current location AND a copy appears in the new location. Use Copy when you need the file to exist in two places simultaneously: for example, copying a template to each department folder so all departments have their own editable version. Keyboard shortcut: Ctrl+C to copy, navigate to the destination, Ctrl+V to paste.",
+              "Moving a file transfers the file to a new location: the original is removed from its old location and now exists only in the new location. Use Move when you want to reorganize: for example, moving last month's billing files into an archive folder. In File Explorer, you can drag a file while holding nothing to move it (within the same drive), or use Ctrl+X to cut, navigate to the destination, and Ctrl+V to paste.",
               "An important distinction: dragging between different drives (e.g., from C: to Z:) copies by default, not moves. To move across drives, hold Shift while dragging, or use Cut (Ctrl+X) and Paste (Ctrl+V). If you drag and end up with duplicates when you wanted a move, undo the action immediately with Ctrl+Z before doing anything else.",
               "To move or copy multiple files at once: select the first file, then hold Shift and click the last file to select a continuous range, or hold Ctrl and click individual files to select non-adjacent ones. Then cut or copy the selection. This is much faster than moving files one at a time when reorganizing large folders.",
             ],
@@ -226,15 +226,15 @@ export const module2Lessons: Lesson[] = [
         blocks: [
           {
             type: "paragraph",
-            text: "Deleting files is permanent once the Recycle Bin is emptied — and in a professional setting, accidentally deleting the wrong file can mean losing work that cannot be recreated. Here is how to delete responsibly:",
+            text: "Deleting files is permanent once the Recycle Bin is emptied, and in a professional setting, accidentally deleting the wrong file can mean losing work that cannot be recreated. Here is how to delete responsibly:",
           },
           {
             type: "list",
             items: [
-              "Sending files to the Recycle Bin is the default delete — select the file and press Delete (or right-click > Delete). The file is moved to the Recycle Bin and is NOT immediately deleted. You can restore it from the Recycle Bin at any time until the Recycle Bin is emptied. This is your safety net for accidental deletions.",
-              "Permanently deleting files bypasses the Recycle Bin — press Shift+Delete to delete a file without sending it to the Recycle Bin first. Only use Shift+Delete when you are completely certain you want the file gone immediately. For routine file cleanup, always use the normal Delete key so the Recycle Bin provides a recovery window.",
-              "Empty the Recycle Bin deliberately, not automatically — right-click the Recycle Bin icon on the Desktop and choose 'Empty Recycle Bin' when you are sure none of the files inside are needed. Never set Windows to auto-empty the Recycle Bin on a schedule if you manage important files, because an accidental deletion discovered the next day cannot be recovered from an emptied Recycle Bin without IT backup restoration.",
-              "For customer records, deleting files may require authorization — at Harborline Builders, you should never permanently delete customer records without explicit supervisor authorization, even if the records appear to be duplicates. Customer records may have legal retention requirements. If you are unsure whether a file should be deleted, archive it in a 'Review for Deletion' folder and consult your supervisor.",
+              "Sending files to the Recycle Bin is the default delete: select the file and press Delete (or right-click > Delete). The file is moved to the Recycle Bin and is NOT immediately deleted. You can restore it from the Recycle Bin at any time until the Recycle Bin is emptied. This is your safety net for accidental deletions.",
+              "Permanently deleting files bypasses the Recycle Bin: press Shift+Delete to delete a file without sending it to the Recycle Bin first. Only use Shift+Delete when you are completely certain you want the file gone immediately. For routine file cleanup, always use the normal Delete key so the Recycle Bin provides a recovery window.",
+              "Empty the Recycle Bin deliberately, not automatically: right-click the Recycle Bin icon on the Desktop and choose 'Empty Recycle Bin' when you are sure none of the files inside are needed. Never set Windows to auto-empty the Recycle Bin on a schedule if you manage important files, because an accidental deletion discovered the next day cannot be recovered from an emptied Recycle Bin without IT backup restoration.",
+              "For customer records, deleting files may require authorization: at Harborline Builders, you should never permanently delete customer records without explicit supervisor authorization, even if the records appear to be duplicates. Customer records may have legal retention requirements. If you are unsure whether a file should be deleted, archive it in a 'Review for Deletion' folder and consult your supervisor.",
             ],
           },
         ],
@@ -265,7 +265,7 @@ export const module2Lessons: Lesson[] = [
             type: "knowledge-check",
             question: "You need to make the supply order template available in three different department folders so each department can edit their own version. Which file operation should you use?",
             options: [
-              "Move the file three times — once per department folder",
+              "Move the file three times: once per department folder",
               "Copy the file and paste it into each of the three folders",
               "Rename the file three times",
               "Delete the original and create three new blank files",
@@ -316,7 +316,7 @@ export const module2Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "An estimator at Harborline Builders needs the consultation notes from a customer visit in September. It is now May. The file could be on the network drive, in Outlook, or on a backup. You have three minutes to find it before the estimator's next appointment. Without knowing how to search effectively — and without a consistent naming convention for the file — you are guessing. With the right search skills and naming system, you find it in 30 seconds.",
+            text: "An estimator at Harborline Builders needs the consultation notes from a customer visit in September. It is now May. The file could be on the network drive, in Outlook, or on a backup. You have three minutes to find it before the estimator's next appointment. Without knowing how to search effectively, and without a consistent naming convention for the file, you are guessing. With the right search skills and naming system, you find it in 30 seconds.",
           },
         ],
       },
@@ -325,14 +325,14 @@ export const module2Lessons: Lesson[] = [
         blocks: [
           {
             type: "paragraph",
-            text: "Windows offers multiple ways to search for files — learning each one lets you choose the fastest approach based on what you know about the file:",
+            text: "Windows offers multiple ways to search for files: learning each one lets you choose the fastest approach based on what you know about the file:",
           },
           {
             type: "list",
             items: [
-              "The File Explorer search bar (top-right corner) searches the current folder and all subfolders for files matching your search term. Type any part of the file name, and results appear in real time. This is best when you know roughly where the file is — for example, searching inside the Customer Files folder for a specific customer's last name.",
+              "The File Explorer search bar (top-right corner) searches the current folder and all subfolders for files matching your search term. Type any part of the file name, and results appear in real time. This is best when you know roughly where the file is, for example, searching inside the Customer Files folder for a specific customer's last name.",
               "Windows search (the Search box on the taskbar, or Windows logo key + S) searches your computer's apps, settings, and indexed files at once. Type the file name or a word you remember from the file. Results are grouped by type (apps, settings, documents), and the best match appears at the top with Open file location next to it. This is fastest when you have no idea where the file is saved.",
-              "Sorting search results adds precision — the results list shows Date modified, Type, Size, and the folder each file is in. If you search for 'Rodriguez' and get 50 results, select the Date modified column heading to bring the most recent files to the top, or Type to group PDFs together. This is an underused habit that speeds up document retrieval in large shared drives.",
+              "Sorting search results adds precision: the results list shows Date modified, Type, Size, and the folder each file is in. If you search for 'Rodriguez' and get 50 results, select the Date modified column heading to bring the most recent files to the top, or Type to group PDFs together. This is an underused habit that speeds up document retrieval in large shared drives.",
               "Searching inside files: Windows keeps a search index, and for files with text it indexes their contents too, so a word you remember from inside a document can find it. By default (the Classic setting) the index covers your Documents, Pictures, and Music folders and the desktop; locations outside the index are searched more slowly. To find emails that mention a topic, use the search box in Outlook instead.",
             ],
           },
@@ -343,16 +343,16 @@ export const module2Lessons: Lesson[] = [
         blocks: [
           {
             type: "paragraph",
-            text: "A file naming convention is an agreed-upon format for naming files consistently across an organization. Good naming conventions are one of the highest-leverage habits in office work — they save hours of searching over time and enable any staff member to find any file without asking the person who created it:",
+            text: "A file naming convention is an agreed-upon format for naming files consistently across an organization. Good naming conventions are one of the highest-leverage habits in office work: they save hours of searching over time and enable any staff member to find any file without asking the person who created it:",
           },
           {
             type: "list",
             items: [
-              "Include identifying information first — the most important identifiers should appear at the start of the file name so they are visible even when file names are truncated. For customer documents, last name first: 'Rodriguez_Maria_' makes all documents for this customer sort together alphabetically and appear in the name when the full name is cut off in a column view.",
-              "Include a date in YYYY-MM-DD or YYYY-MM format at the end — dates in this format sort chronologically when files are sorted alphabetically, because year comes before month and month before day. A file named 'Rodriguez_Maria_Intake_2025-05' will automatically appear above 'Rodriguez_Maria_Intake_2025-06' in alphabetical sort, giving you natural chronological order without extra effort.",
-              "Include the document type — what kind of document is it? Intake, Estimate, Permit, Invoice, Contract, Policy. Adding the document type in the middle of the name makes file lists scannable at a glance. 'Smith_James_Permit_2025-03' is immediately recognizable without opening it.",
-              "Avoid vague names — 'Final,' 'Updated,' 'New,' 'Revised,' and 'v2' are temporary labels that become meaningless over time. If a document goes through multiple revisions, use dates to distinguish versions: 'PolicyHandbook_2025-01' is clearer than 'PolicyHandbook_Final_v2.' When a final approved version replaces a draft, delete or archive the draft rather than keeping both with confusing names.",
-              "Keep names reasonable in length — file names longer than 60 characters become difficult to read in file lists. Abbreviate when necessary (e.g., HB for Harborline Builders) as long as the abbreviation is documented and consistently used by all staff.",
+              "Include identifying information first: the most important identifiers should appear at the start of the file name so they are visible even when file names are truncated. For customer documents, last name first: 'Rodriguez_Maria_' makes all documents for this customer sort together alphabetically and appear in the name when the full name is cut off in a column view.",
+              "Include a date in YYYY-MM-DD or YYYY-MM format at the end: dates in this format sort chronologically when files are sorted alphabetically, because year comes before month and month before day. A file named 'Rodriguez_Maria_Intake_2025-05' will automatically appear above 'Rodriguez_Maria_Intake_2025-06' in alphabetical sort, giving you natural chronological order without extra effort.",
+              "Include the document type: what kind of document is it? Intake, Estimate, Permit, Invoice, Contract, Policy. Adding the document type in the middle of the name makes file lists scannable at a glance. 'Smith_James_Permit_2025-03' is immediately recognizable without opening it.",
+              "Avoid vague names: 'Final,' 'Updated,' 'New,' 'Revised,' and 'v2' are temporary labels that become meaningless over time. If a document goes through multiple revisions, use dates to distinguish versions: 'PolicyHandbook_2025-01' is clearer than 'PolicyHandbook_Final_v2.' When a final approved version replaces a draft, delete or archive the draft rather than keeping both with confusing names.",
+              "Keep names reasonable in length: file names longer than 60 characters become difficult to read in file lists. Abbreviate when necessary (e.g., HB for Harborline Builders) as long as the abbreviation is documented and consistently used by all staff.",
             ],
           },
         ],
@@ -367,9 +367,9 @@ export const module2Lessons: Lesson[] = [
           {
             type: "list",
             items: [
-              "Sort by Date modified to find recently changed files — in Details view, select the Date modified column heading (or choose Sort › Date modified on the command bar). Select it again to reverse the order. The most recently saved file appears at the top, which is useful when you know you just worked on something but cannot remember exactly what it was named.",
-              "Sort by Name for alphabetical browsing — this is the most useful sort when looking for a specific customer's files in a folder organized by last name. Alphabetical sort with consistent naming means you can scan to 'R' for Rodriguez in seconds.",
-              "Group files by type to distinguish documents from spreadsheets from PDFs at a glance — right-click an empty area of the folder and choose Group by > Type. All PDFs appear together, all Word documents together, making it easy to find a specific format when you know you are looking for, for example, a PDF form.",
+              "Sort by Date modified to find recently changed files: in Details view, select the Date modified column heading (or choose Sort › Date modified on the command bar). Select it again to reverse the order. The most recently saved file appears at the top, which is useful when you know you just worked on something but cannot remember exactly what it was named.",
+              "Sort by Name for alphabetical browsing: this is the most useful sort when looking for a specific customer's files in a folder organized by last name. Alphabetical sort with consistent naming means you can scan to 'R' for Rodriguez in seconds.",
+              "Group files by type to distinguish documents from spreadsheets from PDFs at a glance: right-click an empty area of the folder and choose Group by > Type. All PDFs appear together, all Word documents together, making it easy to find a specific format when you know you are looking for, for example, a PDF form.",
             ],
           },
           {
@@ -471,7 +471,7 @@ export const module2Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "Harborline Builders is expanding and adding two new front desk staff. Your supervisor asks you to document the office's file management system so the new hires can follow it from day one. You need to write a simple guide covering: where to save files, how to name them, when to archive old files, and how to avoid creating duplicate or orphaned files. This lesson gives you everything you need to build that system — and follow it yourself.",
+            text: "Harborline Builders is expanding and adding two new front desk staff. Your supervisor asks you to document the office's file management system so the new hires can follow it from day one. You need to write a simple guide covering: where to save files, how to name them, when to archive old files, and how to avoid creating duplicate or orphaned files. This lesson gives you everything you need to build that system, and follow it yourself.",
           },
         ],
       },
@@ -480,15 +480,15 @@ export const module2Lessons: Lesson[] = [
         blocks: [
           {
             type: "paragraph",
-            text: "Version control is the practice of managing changes to documents over time so you always know which version is current, what changed between versions, and who made changes. Without version control, offices end up with folders full of files named 'Final,' 'Final2,' 'REAL Final,' and 'ActualFinal_USETHIS' — a situation that causes real errors:",
+            text: "Version control is the practice of managing changes to documents over time so you always know which version is current, what changed between versions, and who made changes. Without version control, offices end up with folders full of files named 'Final,' 'Final2,' 'REAL Final,' and 'ActualFinal_USETHIS': a situation that causes real errors:",
           },
           {
             type: "list",
             items: [
-              "Use dates, not version numbers, to distinguish drafts — 'StaffPolicy_2025-04-Draft.docx' and 'StaffPolicy_2025-05-Approved.docx' are immediately understandable in any order. 'StaffPolicy_v3_Final.docx' requires context to interpret and becomes meaningless when a v4 exists.",
-              "When a document is finalized and approved, delete or move drafts to an Archive folder — keeping both the draft and the final version in the same working folder creates confusion. Move drafts to a 'Drafts' or 'Archive' subfolder so the working folder contains only the current, active version.",
-              "Track Changes in Word (Review > Track Changes) is the correct tool for collaborative editing — it records every change made to a document, who made it, and when. Use Track Changes when multiple people need to edit the same document rather than creating a new copy for each reviewer. When the final version is approved, Accept All Changes (Review > Accept > Accept All Changes in Document) to create a clean final copy.",
-              "OneDrive and SharePoint keep version history automatically — with the OneDrive sync app, right-click a file in File Explorer and select Version history to see and restore an earlier version. Personal OneDrive accounts keep versions for 30 days; for work or school accounts, your organization's settings decide (and an administrator can turn versioning off). This is a powerful safety net that eliminates the need for manual 'save as v2' copies when cloud storage is properly configured.",
+              "Use dates, not version numbers, to distinguish drafts: 'StaffPolicy_2025-04-Draft.docx' and 'StaffPolicy_2025-05-Approved.docx' are immediately understandable in any order. 'StaffPolicy_v3_Final.docx' requires context to interpret and becomes meaningless when a v4 exists.",
+              "When a document is finalized and approved, delete or move drafts to an Archive folder: keeping both the draft and the final version in the same working folder creates confusion. Move drafts to a 'Drafts' or 'Archive' subfolder so the working folder contains only the current, active version.",
+              "Track Changes in Word (Review > Track Changes) is the correct tool for collaborative editing: it records every change made to a document, who made it, and when. Use Track Changes when multiple people need to edit the same document rather than creating a new copy for each reviewer. When the final version is approved, Accept All Changes (Review > Accept > Accept All Changes in Document) to create a clean final copy.",
+              "OneDrive and SharePoint keep version history automatically: with the OneDrive sync app, right-click a file in File Explorer and select Version history to see and restore an earlier version. Personal OneDrive accounts keep versions for 30 days; for work or school accounts, your organization's settings decide (and an administrator can turn versioning off). This is a powerful safety net that eliminates the need for manual 'save as v2' copies when cloud storage is properly configured.",
             ],
           },
         ],
@@ -498,15 +498,15 @@ export const module2Lessons: Lesson[] = [
         blocks: [
           {
             type: "paragraph",
-            text: "Archiving means moving inactive files out of working folders into a designated archive location — it keeps working directories uncluttered without deleting files that may still be needed later. Good housekeeping is a monthly habit:",
+            text: "Archiving means moving inactive files out of working folders into a designated archive location: it keeps working directories uncluttered without deleting files that may still be needed later. Good housekeeping is a monthly habit:",
           },
           {
             type: "list",
             items: [
-              "Archive on a schedule — at the end of each month or quarter, move all closed or completed files from the active working folders into an Archive folder organized by year and month. This keeps working folders showing only current, active documents and reduces search time dramatically.",
-              "Do not archive and delete at the same time — when moving files to an archive, leave them in the archive for at least 90 days before considering deletion, in case they are needed for a follow-up task, audit, or records request. Customer records have legal retention periods: tax rules, warranty terms and New York's six-year time limit for contract lawsuits all affect how long job files must be kept, and the company's records policy follows them. Never delete customer records without explicit authorization from your supervisor and confirmation of the retention requirements.",
-              "Identify and remove duplicates regularly — search for files with the same or very similar names in the same folder. If you find duplicates, confirm which is the latest version before deleting the others. A monthly 10-minute housekeeping session prevents the accumulation of hundreds of duplicate files that slow down search and create confusion.",
-              "Empty deleted items regularly — the Recycle Bin (on the desktop) and Deleted Items folder (in Outlook) accumulate deleted content until manually emptied. Empty the Recycle Bin monthly after confirming you do not need any of its contents. In classic Outlook for Windows, you can have Deleted Items emptied automatically when Outlook closes: File > Options > Advanced > 'Empty Deleted Items folders when exiting Outlook.'",
+              "Archive on a schedule: at the end of each month or quarter, move all closed or completed files from the active working folders into an Archive folder organized by year and month. This keeps working folders showing only current, active documents and reduces search time dramatically.",
+              "Do not archive and delete at the same time: when moving files to an archive, leave them in the archive for at least 90 days before considering deletion, in case they are needed for a follow-up task, audit, or records request. Customer records have legal retention periods: tax rules, warranty terms and New York's six-year time limit for contract lawsuits all affect how long job files must be kept, and the company's records policy follows them. Never delete customer records without explicit authorization from your supervisor and confirmation of the retention requirements.",
+              "Identify and remove duplicates regularly: search for files with the same or very similar names in the same folder. If you find duplicates, confirm which is the latest version before deleting the others. A monthly 10-minute housekeeping session prevents the accumulation of hundreds of duplicate files that slow down search and create confusion.",
+              "Empty deleted items regularly: the Recycle Bin (on the desktop) and Deleted Items folder (in Outlook) accumulate deleted content until manually emptied. Empty the Recycle Bin monthly after confirming you do not need any of its contents. In classic Outlook for Windows, you can have Deleted Items emptied automatically when Outlook closes: File > Options > Advanced > 'Empty Deleted Items folders when exiting Outlook.'",
             ],
           },
         ],
@@ -516,14 +516,14 @@ export const module2Lessons: Lesson[] = [
         blocks: [
           {
             type: "paragraph",
-            text: "Understanding how your organization's backup system works — and what it does not cover — helps you avoid losing work and ensures you make safe decisions about where to save files:",
+            text: "Understanding how your organization's backup system works, and what it does not cover, helps you avoid losing work and ensures you make safe decisions about where to save files:",
           },
           {
             type: "list",
             items: [
-              "Network drives are typically backed up by IT on a daily or nightly schedule — files saved to the network drive before midnight are included in that day's backup. Files you save to the local C: drive are NOT backed up unless IT has specifically configured backup for local drives. This is the most important backup concept: local storage is not backed up.",
-              "Cloud storage in Microsoft 365 (OneDrive/SharePoint) includes version history as a form of backup — but it is not a substitute for a formal IT-managed backup. Ransomware attacks can encrypt cloud-synced files too, which is why enterprise Microsoft 365 plans include additional backup and recovery features. You do not need to manage these, but you should know they exist.",
-              "Ask your supervisor or IT: 'What is our backup schedule and retention period, and what drives or locations are included?' The answer determines how you should behave in a storage emergency — how far back IT can restore, and what locations are safe to use for important files.",
+              "Network drives are typically backed up by IT on a daily or nightly schedule: files saved to the network drive before midnight are included in that day's backup. Files you save to the local C: drive are NOT backed up unless IT has specifically configured backup for local drives. This is the most important backup concept: local storage is not backed up.",
+              "Cloud storage in Microsoft 365 (OneDrive/SharePoint) includes version history as a form of backup, but it is not a substitute for a formal IT-managed backup. Ransomware attacks can encrypt cloud-synced files too, which is why enterprise Microsoft 365 plans include additional backup and recovery features. You do not need to manage these, but you should know they exist.",
+              "Ask your supervisor or IT: 'What is our backup schedule and retention period, and what drives or locations are included?' The answer determines how you should behave in a storage emergency, how far back IT can restore, and what locations are safe to use for important files.",
             ],
           },
         ],
@@ -534,7 +534,7 @@ export const module2Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "Proper file management at a construction office is not just an organizational preference — it is a compliance requirement. New York's SHIELD Act requires businesses to protect customers' private information with reasonable safeguards, and tax rules, warranties and contract law set how long job files must be kept. Poor file management that results in lost customer records, unauthorized access, or accidental deletion is a potential compliance violation with serious legal consequences. Treat every customer file you manage with the same care you would expect your own job files to receive.",
+            text: "Proper file management at a construction office is not just an organizational preference: it is a compliance requirement. New York's SHIELD Act requires businesses to protect customers' private information with reasonable safeguards, and tax rules, warranties and contract law set how long job files must be kept. Poor file management that results in lost customer records, unauthorized access, or accidental deletion is a potential compliance violation with serious legal consequences. Treat every customer file you manage with the same care you would expect your own job files to receive.",
           },
         ],
       },
@@ -582,7 +582,7 @@ export const module2Lessons: Lesson[] = [
       {
         type: "callout",
         variant: "success",
-        text: "Deliverable: Submit both the .docx and PDF versions of your File Management Guide to your instructor. It will be evaluated on whether a new employee could follow it without additional explanation — clear instructions, complete coverage of all five sections, and professional formatting. This capstone exercise demonstrates that you have not only learned file management but can teach it.",
+        text: "Deliverable: Submit both the .docx and PDF versions of your File Management Guide to your instructor. It will be evaluated on whether a new employee could follow it without additional explanation: clear instructions, complete coverage of all five sections, and professional formatting. This capstone exercise demonstrates that you have not only learned file management but can teach it.",
       },
     ],
   },

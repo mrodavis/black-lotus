@@ -40,7 +40,7 @@ export const powerpointModule2Lessons: Lesson[] = [
          },
          {
            type: "paragraph",
-           text: "Font size is the other half. Twenty-four point is a sensible floor for body text — not for aesthetics, but because it is what remains legible from the back of a room. If your content only fits at eighteen point, the slide has too much on it, and shrinking the type just makes it unreadable as well as crowded.",
+           text: "Font size is the other half. Twenty-four point is a sensible floor for body text, not for aesthetics, but because it is what remains legible from the back of a room. If your content only fits at eighteen point, the slide has too much on it, and shrinking the type just makes it unreadable as well as crowded.",
          },
          {
            type: "table",
@@ -87,7 +87,7 @@ text:
 {
 type: "paragraph",
 text:
-"Dragging works, and there are faster ways worth knowing: double-click selects a word, triple-click selects a paragraph, and Ctrl+A selects everything in the placeholder. Precise selection matters because PowerPoint applies formatting to exactly what is highlighted — a stray trailing space picked up in the selection is how one word ends up a different size.",
+"Dragging works, and there are faster ways worth knowing: double-click selects a word, triple-click selects a paragraph, and Ctrl+A selects everything in the placeholder. Precise selection matters because PowerPoint applies formatting to exactly what is highlighted: a stray trailing space picked up in the selection is how one word ends up a different size.",
 },
 {
 type: "image",
@@ -108,7 +108,7 @@ blocks: [
 {
 type: "paragraph",
 text:
-"Copy leaves the original in place; cut removes it. The keyboard versions are worth using — Ctrl+C, Ctrl+X, Ctrl+V — because they work identically in Word, Excel, and your browser.",
+"Copy leaves the original in place; cut removes it. The keyboard versions are worth using (Ctrl+C, Ctrl+X, Ctrl+V) because they work identically in Word, Excel, and your browser.",
 },
 {
 type: "paragraph",
@@ -337,7 +337,7 @@ sections: [
        },
        {
          type: "paragraph",
-         text: "Bullets signal a set with no order. Numbers signal sequence. Using bullets for a procedure actively misinforms, because readers take the formatting as meaning — the same rule that applies in Word applies here, and matters more, because a slide gets a glance rather than a careful read.",
+         text: "Bullets signal a set with no order. Numbers signal sequence. Using bullets for a procedure actively misinforms, because readers take the formatting as meaning: the same rule that applies in Word applies here, and matters more, because a slide gets a glance rather than a careful read.",
        },
        {
          type: "paragraph",
@@ -345,7 +345,7 @@ sections: [
        },
        {
          type: "tip",
-         text: "Tab demotes a bullet to the next level and Shift+Tab promotes it, which works as you type. If you find yourself needing a third or fourth level on a slide, the content has outgrown the format — split it into several slides or move it to a handout.",
+         text: "Tab demotes a bullet to the next level and Shift+Tab promotes it, which works as you type. If you find yourself needing a third or fourth level on a slide, the content has outgrown the format: split it into several slides or move it to a handout.",
        },
      ],
    },
@@ -522,7 +522,7 @@ blocks: [
   explanation: "Numbers communicate sequence. Use them whenever steps must happen in a particular order; bullets tell the audience the order does not matter, which misleads them on a procedure.",
   optionRationales: [
     "Visual variety is not a reason to change list type. The list type carries meaning, and choosing it for looks misinforms.",
-    "That is exactly when bullets are appropriate — numbers would imply an order that does not exist.",
+    "That is exactly when bullets are appropriate: numbers would imply an order that does not exist.",
     "Correct. Numbers signal sequence, so use them whenever order matters.",
     "Item count has no bearing on the choice. If anything, more than five or six items suggests the slide should be split.",
   ],
@@ -595,7 +595,7 @@ sections: [
        {
          type: "callout",
          variant: "warning",
-         text: "Reducing line spacing to fit more content is treating the symptom. Crowding means the slide is carrying more than a slide can carry — the fix is to split it or move detail to the notes. A slide that only fits at 0.8 spacing and 16 point will not be read by anyone beyond the second row.",
+         text: "Reducing line spacing to fit more content is treating the symptom. Crowding means the slide is carrying more than a slide can carry: the fix is to split it or move detail to the notes. A slide that only fits at 0.8 spacing and 16 point will not be read by anyone beyond the second row.",
        },
      ],
    },
@@ -830,7 +830,7 @@ blocks: [
   explanation: "Line spacing controls the vertical gap between lines within a paragraph. On a slide, adequate spacing is what keeps lines from merging visually when projected at a distance.",
   optionRationales: [
     "Font size is a separate setting. Line spacing changes the gaps between lines, not the size of the characters.",
-    "Correct. It adds space between lines, which improves legibility — especially when projected.",
+    "Correct. It adds space between lines, which improves legibility, especially when projected.",
     "Position on the slide is controlled by moving the placeholder. Line spacing works inside it.",
     "Indent level is changed with Tab and Shift+Tab or the indent buttons. Spacing and indentation are independent.",
   ],
@@ -904,7 +904,7 @@ sections: [
        {
          type: "callout",
          variant: "info",
-         text: "Replace Fonts, on the Replace dropdown, swaps one typeface for another everywhere in the deck. It is the correct fix when you inherit a presentation using a font your machine does not have, and far faster than selecting text on every slide. Check the deck afterwards — different fonts have different widths, so text that fitted before may now overflow its placeholder.",
+         text: "Replace Fonts, on the Replace dropdown, swaps one typeface for another everywhere in the deck. It is the correct fix when you inherit a presentation using a font your machine does not have, and far faster than selecting text on every slide. Check the deck afterwards: different fonts have different widths, so text that fitted before may now overflow its placeholder.",
        },
        {
          type: "tip",

@@ -26,7 +26,7 @@ export const cloudModule2Lessons: Lesson[] = [
           },
           {
             type: "paragraph",
-            text: "Cloud computing means using computing resources — servers, storage, applications — over the internet, provided and maintained by someone else, and paid for as you use them. The defining shift is from owning capacity to renting it.",
+            text: "Cloud computing means using computing resources (servers, storage, applications) over the internet, provided and maintained by someone else, and paid for as you use them. The defining shift is from owning capacity to renting it.",
           },
           {
             type: "table",
@@ -45,7 +45,7 @@ export const cloudModule2Lessons: Lesson[] = [
             caption: "Owning versus renting",
             columns: ["Consideration", "On-premises", "Cloud"],
             rows: [
-              ["Upfront cost", "High — you buy the hardware", "Low — you pay as you go"],
+              ["Upfront cost", "High: you buy the hardware", "Low: you pay as you go"],
               ["Ongoing cost", "Lower, but plus maintenance and staff", "Continuous subscription, forever"],
               ["Maintenance", "Yours: patching, backups, replacement", "The estimator's"],
               ["Scaling", "Buy more hardware and wait", "Change a setting"],
@@ -56,7 +56,7 @@ export const cloudModule2Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "The cloud is not automatically cheaper, and vendors rarely lead with that. It converts a large upfront purchase into a permanent operating cost, which is often the right trade for a small company that cannot maintain a server properly — but over five years the total can exceed buying outright. Evaluate it on reliability, maintenance burden, and expertise you do not have, and treat any cost saving as something to verify rather than assume.",
+            text: "The cloud is not automatically cheaper, and vendors rarely lead with that. It converts a large upfront purchase into a permanent operating cost, which is often the right trade for a small company that cannot maintain a server properly, but over five years the total can exceed buying outright. Evaluate it on reliability, maintenance burden, and expertise you do not have, and treat any cost saving as something to verify rather than assume.",
           },
           {
             type: "table",
@@ -132,7 +132,7 @@ export const cloudModule2Lessons: Lesson[] = [
           },
           {
             type: "paragraph",
-            text: "The three models form a stack. At each level upward, the estimator manages more and you manage less — gaining convenience and losing control. There is no best model; there is only the right amount of responsibility for what you are trying to do.",
+            text: "The three models form a stack. At each level upward, the estimator manages more and you manage less: gaining convenience and losing control. There is no best model; there is only the right amount of responsibility for what you are trying to do.",
           },
           {
             type: "table",
@@ -152,17 +152,17 @@ export const cloudModule2Lessons: Lesson[] = [
             type: "key-terms",
             terms: [
               {
-                term: "IaaS — Infrastructure as a Service",
+                term: "IaaS: Infrastructure as a Service",
                 definition:
                   "Rented virtual machines, storage, and networking. You install and maintain everything above the hardware. Examples: Amazon EC2, Azure Virtual Machines.",
               },
               {
-                term: "PaaS — Platform as a Service",
+                term: "PaaS: Platform as a Service",
                 definition:
                   "A managed environment for running applications you write, without managing the servers or operating system. Examples: Azure App Service, Google App Engine.",
               },
               {
-                term: "SaaS — Software as a Service",
+                term: "SaaS: Software as a Service",
                 definition:
                   "A finished application you simply use. Examples: Google Workspace, Microsoft 365, most JobTrack systems.",
               },
@@ -170,20 +170,20 @@ export const cloudModule2Lessons: Lesson[] = [
           },
           {
             type: "paragraph",
-            text: "A useful analogy is transport. IaaS is leasing a car — you drive, fuel, and maintain it. PaaS is a rental with servicing included — you drive, someone else maintains. SaaS is a taxi — you state a destination and someone else handles everything. The analogy also captures the trade: the taxi is easiest and gives you the least control over the route.",
+            text: "A useful analogy is transport. IaaS is leasing a car: you drive, fuel, and maintain it. PaaS is a rental with servicing included: you drive, someone else maintains. SaaS is a taxi: you state a destination and someone else handles everything. The analogy also captures the trade: the taxi is easiest and gives you the least control over the route.",
           },
           {
             type: "callout",
             variant: "warning",
-            text: "Notice that data is the customer's responsibility in every model, including SaaS. The estimator secures the infrastructure; you remain responsible for who has access, whether sharing is configured correctly, and whether the data should be there at all. Most cloud breaches are customer misconfiguration rather than estimator failure — an open storage bucket or an over-shared document, not a hacked data center.",
+            text: "Notice that data is the customer's responsibility in every model, including SaaS. The estimator secures the infrastructure; you remain responsible for who has access, whether sharing is configured correctly, and whether the data should be there at all. Most cloud breaches are customer misconfiguration rather than estimator failure: an open storage bucket or an over-shared document, not a hacked data center.",
           },
           {
             type: "knowledge-check",
             question:
               "A practice uses a browser-based scheduling application. The vendor manages the servers, the operating system, and the application itself. What remains the company's responsibility?",
             options: [
-              "Nothing — the vendor manages everything in a SaaS model",
-              "Its data, and who has access to it — including whether accounts and sharing are configured correctly",
+              "Nothing: the vendor manages everything in a SaaS model",
+              "Its data, and who has access to it, including whether accounts and sharing are configured correctly",
               "Patching the operating system the application runs on",
               "Maintaining the physical servers in the vendor's data center",
             ],

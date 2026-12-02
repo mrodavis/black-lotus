@@ -32,7 +32,7 @@ export const powerpointModule8Lessons: Lesson[] = [
          {
            type: "scenario",
            role: "You present to external partners at Harborline Builders.",
-           text: "Slide four carries a typo in a heading, three inches tall on the screen. A reviewer's comment is also still attached — 'is this number even right?' — visible to the room.",
+           text: "Slide four carries a typo in a heading, three inches tall on the screen. A reviewer's comment is also still attached, 'is this number even right?', visible to the room.",
            task: "Clear comments and proofread properly before anything is projected.",
          },
          {
@@ -365,9 +365,9 @@ export const powerpointModule8Lessons: Lesson[] = [
           type: "list",
           ordered: false,
           items: [
-            "From Beginning — starts the presentation from the first slide (F5).",
-            "From Current Slide — starts from whichever slide is currently selected (Shift+F5).",
-            "Custom Slide Show — presents a subset of slides in a custom order.",
+            "From Beginning: starts the presentation from the first slide (F5).",
+            "From Current Slide: starts from whichever slide is currently selected (Shift+F5).",
+            "Custom Slide Show: presents a subset of slides in a custom order.",
           ],
         },
         {
@@ -425,7 +425,7 @@ export const powerpointModule8Lessons: Lesson[] = [
         {
           type: "paragraph",
           text:
-            "Presenter View is built for two displays — your screen and the projector — and PowerPoint decides which is which. If your notes appear on the projector and the slides on your laptop, use Display Settings at the top of Presenter View and choose Swap Presenter View and Slide Show. Check this in the actual room before the audience arrives; it is the most common thing that goes wrong in the first thirty seconds.",
+            "Presenter View is built for two displays, your screen and the projector, and PowerPoint decides which is which. If your notes appear on the projector and the slides on your laptop, use Display Settings at the top of Presenter View and choose Swap Presenter View and Slide Show. Check this in the actual room before the audience arrives; it is the most common thing that goes wrong in the first thirty seconds.",
         },
         {
           type: "image",
@@ -457,7 +457,7 @@ export const powerpointModule8Lessons: Lesson[] = [
         {
           type: "paragraph",
           text:
-            "The notes pane is where the sentences you plan to say belong. Moving them off the slide is what lets you cut a slide down to the few words that benefit from being seen — the audience cannot read and listen at once, and given the choice they read.",
+            "The notes pane is where the sentences you plan to say belong. Moving them off the slide is what lets you cut a slide down to the few words that benefit from being seen: the audience cannot read and listen at once, and given the choice they read.",
         },
         {
           type: "image",
@@ -561,7 +561,7 @@ export const powerpointModule8Lessons: Lesson[] = [
         {
           type: "paragraph",
           text:
-            "Two more keys are worth knowing. B blanks the screen to black and W to white — press either when discussion starts, so the slide stops competing with the conversation. Typing a slide number then Enter jumps straight there, which is how you answer a question about slide 22 without clicking through fourteen slides while everyone watches.",
+            "Two more keys are worth knowing. B blanks the screen to black and W to white: press either when discussion starts, so the slide stops competing with the conversation. Typing a slide number then Enter jumps straight there, which is how you answer a question about slide 22 without clicking through fourteen slides while everyone watches.",
         },
         {
           type: "paragraph",
@@ -609,7 +609,7 @@ export const powerpointModule8Lessons: Lesson[] = [
           correctIndex: 2,
           explanation: "Presenter View shows your speaker notes, the next slide, and an elapsed timer on your screen, while the audience display shows only the current slide.",
           optionRationales: [
-            "The theme is visible to everyone — it is how the slides look.",
+            "The theme is visible to everyone: it is how the slides look.",
             "Animations play on the audience display as designed.",
             "Correct. Presenter View privately shows notes, the next slide, and a timer.",
             "File details are not shown in Presenter View.",
@@ -705,7 +705,7 @@ export const powerpointModule8Lessons: Lesson[] = [
          {
            type: "callout",
            variant: "info",
-           text: "Package Presentation for CD is badly named — it produces a folder, and CDs are long gone. What it actually does is still useful: it bundles the presentation with all linked media and embedded fonts, so the whole thing works on a machine that has neither. Copy that folder to a USB drive when you are presenting somewhere unfamiliar.",
+           text: "Package Presentation for CD is badly named: it produces a folder, and CDs are long gone. What it actually does is still useful: it bundles the presentation with all linked media and embedded fonts, so the whole thing works on a machine that has neither. Copy that folder to a USB drive when you are presenting somewhere unfamiliar.",
          },
        ],
      },
@@ -802,7 +802,7 @@ export const powerpointModule8Lessons: Lesson[] = [
         {
           type: "paragraph",
           text:
-            "PDF locks the layout and fonts so the deck renders identically anywhere, which also solves the font-substitution problem — if a recipient lacks a font you used, PowerPoint silently swaps it and your text reflows. PDF drops animation, transitions, and embedded video, so it suits a deck to be read rather than watched.",
+            "PDF locks the layout and fonts so the deck renders identically anywhere, which also solves the font-substitution problem: if a recipient lacks a font you used, PowerPoint silently swaps it and your text reflows. PDF drops animation, transitions, and embedded video, so it suits a deck to be read rather than watched.",
         },
         {
           type: "image",
@@ -812,7 +812,7 @@ export const powerpointModule8Lessons: Lesson[] = [
         {
           type: "paragraph",
           text:
-            "Click Options before publishing to control what is included — all slides, a range of slides, or hidden slides.",
+            "Click Options before publishing to control what is included: all slides, a range of slides, or hidden slides.",
         },
         {
           type: "image",
@@ -834,7 +834,7 @@ export const powerpointModule8Lessons: Lesson[] = [
         {
           type: "paragraph",
           text:
-            "PowerPoint can export your entire presentation — including animations and transitions — as a standalone video file that plays without PowerPoint.",
+            "PowerPoint can export your entire presentation, including animations and transitions, as a standalone video file that plays without PowerPoint.",
         },
         {
           type: "paragraph",

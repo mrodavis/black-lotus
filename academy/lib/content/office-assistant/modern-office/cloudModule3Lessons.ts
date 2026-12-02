@@ -21,7 +21,7 @@ export const cloudModule3Lessons: Lesson[] = [
           {
             type: "scenario",
             role: "You work the front desk at Harborline Builders.",
-            text: "You move between JobTrack, Outlook, a browser, and a spreadsheet constantly. Done with the mouse — minimize, find, click, restore — each switch costs several seconds. Across a day of hundreds of switches, that is a meaningful part of your time spent managing windows rather than doing work.",
+            text: "You move between JobTrack, Outlook, a browser, and a spreadsheet constantly. Done with the mouse (minimize, find, click, restore) each switch costs several seconds. Across a day of hundreds of switches, that is a meaningful part of your time spent managing windows rather than doing work.",
             task: "Learn the navigation shortcuts that make window management nearly free.",
           },
           {
@@ -29,7 +29,7 @@ export const cloudModule3Lessons: Lesson[] = [
             caption: "Shortcuts worth learning first",
             columns: ["Keys", "Does"],
             rows: [
-              ["Windows key", "Opens the Start menu — then just type to search"],
+              ["Windows key", "Opens the Start menu: then just type to search"],
               ["Windows + E", "Opens File Explorer"],
               ["Windows + D", "Shows the desktop; press again to restore"],
               ["Windows + L", "Locks the workstation immediately"],
@@ -42,7 +42,7 @@ export const cloudModule3Lessons: Lesson[] = [
           },
           {
             type: "paragraph",
-            text: "The Start menu's search is the fastest route to almost anything. Press the Windows key and start typing — applications, files, and settings all appear. Learning this one habit replaces most menu navigation entirely.",
+            text: "The Start menu's search is the fastest route to almost anything. Press the Windows key and start typing: applications, files, and settings all appear. Learning this one habit replaces most menu navigation entirely.",
           },
           {
             type: "paragraph",
@@ -51,7 +51,7 @@ export const cloudModule3Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "Windows + L should become the most automatic keystroke you have. Every time you step away from a workstation — to the printer, to answer the phone, to help someone at the window — lock it first. A customer record visible on an unattended screen is a privacy exposure whether or not anyone actually reads it, and locking takes under a second.",
+            text: "Windows + L should become the most automatic keystroke you have. Every time you step away from a workstation (to the printer, to answer the phone, to help someone at the window) lock it first. A customer record visible on an unattended screen is a privacy exposure whether or not anyone actually reads it, and locking takes under a second.",
           },
           {
             type: "knowledge-check",
@@ -112,12 +112,12 @@ export const cloudModule3Lessons: Lesson[] = [
           {
             type: "scenario",
             role: "You inherit the shared drive at Harborline Builders.",
-            text: "It contains 1,400 files across four levels of folders. Names include 'letter final.docx', 'letter final v2.docx', 'letter FINAL USE THIS.docx', and 'Copy of Copy of intake form.docx'. Nobody can find anything, so people save new copies rather than search — which makes it worse every week.",
+            text: "It contains 1,400 files across four levels of folders. Names include 'letter final.docx', 'letter final v2.docx', 'letter FINAL USE THIS.docx', and 'Copy of Copy of intake form.docx'. Nobody can find anything, so people save new copies rather than search, which makes it worse every week.",
             task: "Design a structure and naming convention that stays usable as it grows.",
           },
           {
             type: "paragraph",
-            text: "Folder structure should mirror how people look for things, not how they were created. Most offices organize by function, then by year, then by type — because that is the order someone actually thinks in when searching: what kind of thing, from when.",
+            text: "Folder structure should mirror how people look for things, not how they were created. Most offices organize by function, then by year, then by type: because that is the order someone actually thinks in when searching: what kind of thing, from when.",
           },
           {
             type: "code",
@@ -171,7 +171,7 @@ export const cloudModule3Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "Year-first dates — 2026-09-01 rather than 09-01-2026 — are the single highest-value naming habit. They sort chronologically in every file list automatically, with no effort and no special tooling. Once you have used them for a month, the alternative starts to look broken.",
+            text: "Year-first dates, 2026-09-01 rather than 09-01-2026, are the single highest-value naming habit. They sort chronologically in every file list automatically, with no effort and no special tooling. Once you have used them for a month, the alternative starts to look broken.",
           },
           {
             type: "knowledge-check",

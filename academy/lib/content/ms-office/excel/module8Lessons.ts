@@ -36,12 +36,12 @@ LESSON 1 – DYNAMIC ARRAYS AND XLOOKUP
         {
           type: "scenario",
           role: "You maintain the supply tracker at Harborline Builders.",
-          text: "Your supervisor wants a live list of every item below its reorder level, sorted by category, on its own sheet. The old way is a helper column, a filter, and a copy-paste every time the data changes — which means it is stale within a day and someone eventually forgets to redo it.",
+          text: "Your supervisor wants a live list of every item below its reorder level, sorted by category, on its own sheet. The old way is a helper column, a filter, and a copy-paste every time the data changes, which means it is stale within a day and someone eventually forgets to redo it.",
           task: "Write one formula that produces the whole list and updates itself.",
         },
         {
           type: "paragraph",
-          text: "A dynamic array formula returns more than one result. You write it in a single cell and Excel fills — spills — the results into the cells beneath and beside it automatically. The spilled range has a blue border when you select the formula cell, and you cannot type into it; it belongs to the formula.",
+          text: "A dynamic array formula returns more than one result. You write it in a single cell and Excel fills, spills, the results into the cells beneath and beside it automatically. The spilled range has a blue border when you select the formula cell, and you cannot type into it; it belongs to the formula.",
         },
         {
           type: "paragraph",
@@ -62,7 +62,7 @@ LESSON 1 – DYNAMIC ARRAYS AND XLOOKUP
         {
           type: "callout",
           variant: "version",
-          text: "Dynamic arrays and XLOOKUP work in Excel for Microsoft 365, Excel 2024, and Excel 2021. They do not exist in Excel 2019 or earlier, which is now out of support. If you type =XLOOKUP( on an older machine and get #NAME?, the formula is not wrong — the function is not there. Opening a newer workbook in Excel 2019 shows the same formula as _xlfn.XLOOKUP with a #NAME? error, which is Excel telling you it does not recognize a function the file was built with.",
+          text: "Dynamic arrays and XLOOKUP work in Excel for Microsoft 365, Excel 2024, and Excel 2021. They do not exist in Excel 2019 or earlier, which is now out of support. If you type =XLOOKUP( on an older machine and get #NAME?, the formula is not wrong: the function is not there. Opening a newer workbook in Excel 2019 shows the same formula as _xlfn.XLOOKUP with a #NAME? error, which is Excel telling you it does not recognize a function the file was built with.",
         },
       ],
     },
@@ -84,7 +84,7 @@ LESSON 1 – DYNAMIC ARRAYS AND XLOOKUP
           rows: [
             ["Formula", "=VLOOKUP(A2, Items!A:D, 4, FALSE)", "=XLOOKUP(A2, Items[Name], Items[Price])"],
             ["Can look left", "No", "Yes"],
-            ["Breaks if a column is inserted", "Yes — the position number is now wrong", "No — the return range moves with it"],
+            ["Breaks if a column is inserted", "Yes, the position number is now wrong", "No, the return range moves with it"],
             ["Default match type", "Approximate, unless you add FALSE", "Exact"],
             ["Handles 'not found'", "Returns #N/A; needs IFERROR wrapped around it", "Fourth argument: =XLOOKUP(A2, names, prices, \"Not found\")"],
           ],
@@ -96,11 +96,11 @@ LESSON 1 – DYNAMIC ARRAYS AND XLOOKUP
           steps: [
             {
               move: "Start with FILTER alone and check what it returns.",
-              why: "=FILTER(A2:E900, D2:D900<E2:E900) returns the matching rows and nothing else. Building one function at a time is how you find which part is wrong when something misbehaves — nesting first and debugging afterwards is much harder.",
+              why: "=FILTER(A2:E900, D2:D900<E2:E900) returns the matching rows and nothing else. Building one function at a time is how you find which part is wrong when something misbehaves: nesting first and debugging afterwards is much harder.",
             },
             {
               move: "Add a message for the case where nothing matches.",
-              why: "=FILTER(A2:E900, D2:D900<E2:E900, \"All items in stock\") — without the third argument, a fully stocked week returns #CALC!, which looks like a broken spreadsheet rather than good news.",
+              why: "=FILTER(A2:E900, D2:D900<E2:E900, \"All items in stock\"), without the third argument, a fully stocked week returns #CALC!, which looks like a broken spreadsheet rather than good news.",
             },
             {
               move: "Wrap it in SORT to order by category.",
@@ -108,7 +108,7 @@ LESSON 1 – DYNAMIC ARRAYS AND XLOOKUP
             },
             {
               move: "Leave the cells below and to the right of the formula empty.",
-              why: "The result needs room to spill. Anything already sitting in the spill range produces #SPILL!, and the fix is to clear those cells — not to change the formula.",
+              why: "The result needs room to spill. Anything already sitting in the spill range produces #SPILL!, and the fix is to clear those cells, not to change the formula.",
             },
           ],
           result:
@@ -122,7 +122,7 @@ LESSON 1 – DYNAMIC ARRAYS AND XLOOKUP
           columns: ["Error", "Means", "Fix"],
           rows: [
             ["#SPILL!", "Something is blocking the range the result needs", "Clear the cells in the spill range"],
-            ["#NAME?", "Excel does not recognize the function name", "Check the spelling — or check whether your version has it"],
+            ["#NAME?", "Excel does not recognize the function name", "Check the spelling: or check whether your version has it"],
             ["#CALC!", "A dynamic array returned an empty result", "Add the if-empty argument to FILTER"],
           ],
         },
@@ -132,13 +132,13 @@ LESSON 1 – DYNAMIC ARRAYS AND XLOOKUP
             "You write =XLOOKUP(A2, Items, Prices) and Excel returns #NAME?. What is the most likely cause?",
           options: [
             "The lookup value in A2 does not exist in the Items range",
-            "Your version of Excel does not have XLOOKUP — it requires Microsoft 365, Excel 2021, or Excel 2024",
+            "Your version of Excel does not have XLOOKUP: it requires Microsoft 365, Excel 2021, or Excel 2024",
             "The Items and Prices ranges are different sizes",
             "The formula needs an equals sign",
           ],
           correctIndex: 1,
           explanation:
-            "#NAME? means Excel does not recognize a name in the formula — a misspelled function, or a function this version does not have. XLOOKUP was introduced with Microsoft 365 and is absent from Excel 2019, so on a 2019 machine the formula is correct and unavailable.",
+            "#NAME? means Excel does not recognize a name in the formula: a misspelled function, or a function this version does not have. XLOOKUP was introduced with Microsoft 365 and is absent from Excel 2019, so on a 2019 machine the formula is correct and unavailable.",
           optionRationales: [
             "A missing lookup value returns #N/A, not #NAME?. That is the error that means 'not found'.",
             "Correct. #NAME? means the function name is unrecognized, and XLOOKUP does not exist in Excel 2019.",
@@ -197,7 +197,7 @@ LESSON 2 – LINKED DATA TYPES AND ANALYZE DATA (slug kept)
         },
         {
           type: "paragraph",
-          text: "A linked data type turns a cell's text into a record with fields behind it. Select a column of city names, choose Data > Geography, and Excel matches each to a place. A small icon appears in the cell, and clicking it opens a card of fields — population, area, leader, and so on. You pull a field into a neighboring cell with the dot operator: =A2.Population.",
+          text: "A linked data type turns a cell's text into a record with fields behind it. Select a column of city names, choose Data > Geography, and Excel matches each to a place. A small icon appears in the cell, and clicking it opens a card of fields: population, area, leader, and so on. You pull a field into a neighboring cell with the dot operator: =A2.Population.",
         },
         {
           type: "table",
@@ -216,7 +216,7 @@ LESSON 2 – LINKED DATA TYPES AND ANALYZE DATA (slug kept)
         {
           type: "callout",
           variant: "warning",
-          text: "A linked data type is a live connection to an external service, which has three consequences. The values change when the source updates, so a figure in a report you saved last month may not be the figure someone sees today. The cells go stale or error without a connection. And ambiguous names get matched wrongly — a city name that exists in four states will be matched to one of them, and Excel does not ask which. Always check what it matched before you rely on it.",
+          text: "A linked data type is a live connection to an external service, which has three consequences. The values change when the source updates, so a figure in a report you saved last month may not be the figure someone sees today. The cells go stale or error without a connection. And ambiguous names get matched wrongly: a city name that exists in four states will be matched to one of them, and Excel does not ask which. Always check what it matched before you rely on it.",
         },
       ],
     },
@@ -225,7 +225,7 @@ LESSON 2 – LINKED DATA TYPES AND ANALYZE DATA (slug kept)
       blocks: [
         {
           type: "paragraph",
-          text: "Analyze Data — previously called Ideas — examines a table and proposes charts, patterns, and summaries. Select any cell in a well-formed table, click Analyze Data on the Home tab, and a pane offers visualizations you can insert with one click. You can also type a question in plain language, such as 'total cost by category'.",
+          text: "Analyze Data, previously called Ideas, examines a table and proposes charts, patterns, and summaries. Select any cell in a well-formed table, click Analyze Data on the Home tab, and a pane offers visualizations you can insert with one click. You can also type a question in plain language, such as 'total cost by category'.",
         },
         {
           type: "paragraph",
@@ -243,7 +243,7 @@ LESSON 2 – LINKED DATA TYPES AND ANALYZE DATA (slug kept)
           steps: [
             {
               move: "Check the underlying numbers before repeating the claim.",
-              why: "The tool read your table. If the table has a data problem — a duplicated row, a decimal error, a category typo splitting one thing into two — the pattern is real in the data and false in the world.",
+              why: "The tool read your table. If the table has a data problem (a duplicated row, a decimal error, a category typo splitting one thing into two) the pattern is real in the data and false in the world.",
             },
             {
               move: "Ask whether anything changed that would explain it.",
@@ -255,7 +255,7 @@ LESSON 2 – LINKED DATA TYPES AND ANALYZE DATA (slug kept)
             },
             {
               move: "Report it as a question rather than a conclusion.",
-              why: "'Category X is up 31% in Q3 — I have checked the data and it looks correct, and I don't know why' is genuinely useful. Presenting it as a finding invites a decision built on an unverified number.",
+              why: "'Category X is up 31% in Q3: I have checked the data and it looks correct, and I don't know why' is genuinely useful. Presenting it as a finding invites a decision built on an unverified number.",
             },
           ],
           result:
@@ -269,13 +269,13 @@ LESSON 2 – LINKED DATA TYPES AND ANALYZE DATA (slug kept)
             "Analyze Data returns no useful suggestions for your table. What is the most likely cause?",
           options: [
             "The table has too few rows for the feature to work",
-            "The data layout breaks the rules — merged cells, blank rows, multiple header rows, or mixed data types in a column",
+            "The data layout breaks the rules: merged cells, blank rows, multiple header rows, or mixed data types in a column",
             "Analyze Data only works on data imported from an external source",
             "The workbook needs to be saved before the feature runs",
           ],
           correctIndex: 1,
           explanation:
-            "Analyze Data expects the same structure every other Excel data tool expects: one header row, one record per row, no blanks or merged cells inside the range, and one data type per column. When it finds nothing, the table is usually the problem — which makes it a quick check on your own layout.",
+            "Analyze Data expects the same structure every other Excel data tool expects: one header row, one record per row, no blanks or merged cells inside the range, and one data type per column. When it finds nothing, the table is usually the problem, which makes it a quick check on your own layout.",
           optionRationales: [
             "It works on small tables. Very few rows limit what patterns exist, but that is not why it returns nothing.",
             "Correct. Layout problems are the usual cause, and they are the same ones that break sorting, filtering, and PivotTables.",
@@ -290,7 +290,7 @@ LESSON 2 – LINKED DATA TYPES AND ANALYZE DATA (slug kept)
   challenge: [
     {
       type: "paragraph",
-      text: "These features need a Microsoft 365 account. If your machine does not have them, do the written parts — the judgment matters more than the clicking.",
+      text: "These features need a Microsoft 365 account. If your machine does not have them, do the written parts: the judgment matters more than the clicking.",
     },
     {
       type: "list",
@@ -298,7 +298,7 @@ LESSON 2 – LINKED DATA TYPES AND ANALYZE DATA (slug kept)
       items: [
         "Enter four city names, convert them to the Geography data type, and pull population and state into adjacent columns using the dot operator.",
         "Find a city name that exists in more than one state. Convert it and record which one Excel matched it to, and how you would have known if it were wrong.",
-        "Run Analyze Data on a clean table and note the three suggestions it makes. Then break the table deliberately — merge two header cells — and run it again. Record the difference.",
+        "Run Analyze Data on a clean table and note the three suggestions it makes. Then break the table deliberately, merge two header cells, and run it again. Record the difference.",
         "For one suggestion it produced, write three sentences: what it claims, what you would verify before repeating it, and what you still would not know.",
       ],
     },
@@ -339,7 +339,7 @@ LESSON 3 – ICONS, DRAWING TOOLS, AND MODERN COLLABORATION
         {
           type: "callout",
           variant: "info",
-          text: "An icon should carry meaning, not fill space. A warning triangle beside a below-reorder row helps; a decorative flourish in a corner costs the reader a moment of attention and returns nothing. And an icon must never be the only signal — pair it with a word, because an icon alone is not readable by a screen reader unless you give it alt text, and its meaning may not be obvious to everyone.",
+          text: "An icon should carry meaning, not fill space. A warning triangle beside a below-reorder row helps; a decorative flourish in a corner costs the reader a moment of attention and returns nothing. And an icon must never be the only signal: pair it with a word, because an icon alone is not readable by a screen reader unless you give it alt text, and its meaning may not be obvious to everyone.",
         },
         {
           type: "table",
@@ -364,23 +364,23 @@ LESSON 3 – ICONS, DRAWING TOOLS, AND MODERN COLLABORATION
       blocks: [
         {
           type: "paragraph",
-          text: "Co-authoring lets several people edit one workbook at the same time, with each person's selection visible and labelled. It requires the file to be stored in OneDrive or SharePoint, and it requires AutoSave to be on — which is the same requirement, since AutoSave only works on cloud-stored files.",
+          text: "Co-authoring lets several people edit one workbook at the same time, with each person's selection visible and labelled. It requires the file to be stored in OneDrive or SharePoint, and it requires AutoSave to be on, which is the same requirement, since AutoSave only works on cloud-stored files.",
         },
         {
           type: "callout",
           variant: "warning",
-          text: "If AutoSave is greyed out, the file is not in OneDrive or SharePoint. That is also the first thing to check when a colleague says they cannot see your changes — almost always someone is working on a downloaded copy rather than the shared file, and two divergent versions are being created.",
+          text: "If AutoSave is greyed out, the file is not in OneDrive or SharePoint. That is also the first thing to check when a colleague says they cannot see your changes: almost always someone is working on a downloaded copy rather than the shared file, and two divergent versions are being created.",
         },
         {
           type: "paragraph",
-          text: "Sheet View solves the problem co-authoring creates. In a shared workbook, sorting or filtering normally changes the view for everyone — so one person looking for a vendor rearranges the sheet under a colleague who is mid-entry. Sheet View gives you a private sort and filter that nobody else sees. Find it on the View tab, and note that it changes only what you see, never the underlying data.",
+          text: "Sheet View solves the problem co-authoring creates. In a shared workbook, sorting or filtering normally changes the view for everyone, so one person looking for a vendor rearranges the sheet under a colleague who is mid-entry. Sheet View gives you a private sort and filter that nobody else sees. Find it on the View tab, and note that it changes only what you see, never the underlying data.",
         },
         {
           type: "table",
           caption: "Collaboration features and what each needs",
           columns: ["Feature", "Requires", "Note"],
           rows: [
-            ["AutoSave", "File in OneDrive or SharePoint", "Saves continuously — there is no 'close without saving'"],
+            ["AutoSave", "File in OneDrive or SharePoint", "Saves continuously: there is no 'close without saving'"],
             ["Co-authoring", "File in OneDrive or SharePoint", "Each editor's selection is shown and named"],
             ["Sheet View", "File in OneDrive or SharePoint; Excel for Microsoft 365, 2024, or 2021", "Private sorting and filtering in a shared file"],
             ["Version History", "File in OneDrive or SharePoint", "File > Info > Version History; the only real recovery from a bad edit"],
@@ -390,14 +390,14 @@ LESSON 3 – ICONS, DRAWING TOOLS, AND MODERN COLLABORATION
         {
           type: "callout",
           variant: "warning",
-          text: "With AutoSave on, every change is written immediately and there is no unsaved state to abandon. Before trying something drastic on a shared workbook — a large sort, a bulk delete, a restructure — use File > Save a Copy and experiment on the copy. Version History can recover the previous state, but only if you notice in time and know where to look.",
+          text: "With AutoSave on, every change is written immediately and there is no unsaved state to abandon. Before trying something drastic on a shared workbook (a large sort, a bulk delete, a restructure) use File > Save a Copy and experiment on the copy. Version History can recover the previous state, but only if you notice in time and know where to look.",
         },
         {
           type: "knowledge-check",
           question:
             "You are working in a shared workbook and need to sort by vendor to find something, but a colleague is entering data at the same time. What should you use?",
           options: [
-            "Sort normally — the workbook will resolve any conflict",
+            "Sort normally: the workbook will resolve any conflict",
             "Sheet View, which gives you a private sort that nobody else sees",
             "Download a copy, sort it, then upload it again",
             "Ask your colleague to stop working while you sort",
@@ -406,7 +406,7 @@ LESSON 3 – ICONS, DRAWING TOOLS, AND MODERN COLLABORATION
           explanation:
             "Sorting a shared workbook normally rearranges it for everyone, which is genuinely disruptive to someone mid-entry and is how data lands in the wrong row. Sheet View gives you a private sort and filter that leaves everyone else's view untouched.",
           optionRationales: [
-            "A sort is not a conflict to resolve — it applies to everyone immediately, which is exactly the problem.",
+            "A sort is not a conflict to resolve: it applies to everyone immediately, which is exactly the problem.",
             "Correct. Sheet View is built for this: a private view in a shared file.",
             "Downloading creates a second version, and re-uploading overwrites whatever your colleague did in the meantime.",
             "This works but stops someone else's work for something that has a built-in solution.",
@@ -428,7 +428,7 @@ LESSON 3 – ICONS, DRAWING TOOLS, AND MODERN COLLABORATION
         "Add a status column to your supply tracker using a formula, then place an icon beside the header. Give the icon alt text and explain in one sentence why the column matters more than the icon.",
         "Save the workbook to OneDrive and confirm AutoSave turns on. Note what the AutoSave toggle looked like before and after.",
         "Share it with a classmate as an editor. While they have it open, use Sheet View to sort by category and confirm their view does not change.",
-        "Make a deliberate bad edit — delete a column — then recover it through File > Info > Version History. Write down the steps, because this is the one you will need under pressure someday.",
+        "Make a deliberate bad edit, delete a column, then recover it through File > Info > Version History. Write down the steps, because this is the one you will need under pressure someday.",
       ],
     },
   ],

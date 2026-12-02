@@ -36,17 +36,17 @@ export const powerpointModule5Lessons: Lesson[] = [
          },
          {
            type: "paragraph",
-           text: "A picture earns its place when it shows something words handle poorly — what a form looks like, where a control sits, how a workflow branches, what a trend does. A screenshot of the actual JobTrack screen teaches. A stock photo of anonymous workers does not.",
+           text: "A picture earns its place when it shows something words handle poorly: what a form looks like, where a control sits, how a workflow branches, what a trend does. A screenshot of the actual JobTrack screen teaches. A stock photo of anonymous workers does not.",
          },
          {
            type: "callout",
            variant: "warning",
-           text: "Images found through a web search are not free to use. Most are copyrighted, and using one in materials your organization distributes creates real exposure. Use PowerPoint's built-in stock images, photographs your practice owns, or sources with an explicit license that permits your use — and keep a note of where each came from.",
+           text: "Images found through a web search are not free to use. Most are copyrighted, and using one in materials your organization distributes creates real exposure. Use PowerPoint's built-in stock images, photographs your practice owns, or sources with an explicit license that permits your use, and keep a note of where each came from.",
          },
          {
            type: "callout",
            variant: "warning",
-           text: "Screenshots of job systems are a particular risk. Before capturing any screen showing customer data, use a training or demo environment, or fully redact the information — and redact by editing the image itself, not by covering it with a shape. A shape laid over a name in PowerPoint can simply be dragged aside by anyone who opens the file.",
+           text: "Screenshots of job systems are a particular risk. Before capturing any screen showing customer data, use a training or demo environment, or fully redact the information, and redact by editing the image itself, not by covering it with a shape. A shape laid over a name in PowerPoint can simply be dragged aside by anyone who opens the file.",
          },
        ],
      },
@@ -71,7 +71,7 @@ export const powerpointModule5Lessons: Lesson[] = [
           type: "callout",
           variant: "info",
           text:
-            "A strong presentation doesn’t just tell—it shows. Use visuals to support your message, not replace it.",
+            "A strong presentation doesn’t just tell: it shows. Use visuals to support your message, not replace it.",
         },
       ],
     },
@@ -249,7 +249,7 @@ export const powerpointModule5Lessons: Lesson[] = [
           type: "callout",
           variant: "warning",
           text:
-            "Avoid stretching images using side handles—this will distort the picture.",
+            "Avoid stretching images using side handles: this will distort the picture.",
         },
       ],
     },
@@ -447,7 +447,7 @@ export const powerpointModule5Lessons: Lesson[] = [
            },
            {
              type: "paragraph",
-             text: "Dragging a side or top handle changes one dimension only, which distorts the image — obvious and unflattering on any photo containing a face. Always drag a corner handle, which preserves the aspect ratio, and hold Shift if you want to be certain.",
+             text: "Dragging a side or top handle changes one dimension only, which distorts the image: obvious and unflattering on any photo containing a face. Always drag a corner handle, which preserves the aspect ratio, and hold Shift if you want to be certain.",
            },
            {
              type: "paragraph",
@@ -456,7 +456,7 @@ export const powerpointModule5Lessons: Lesson[] = [
            {
              type: "callout",
              variant: "warning",
-             text: "Check 'Delete cropped areas of pictures' when compressing. Cropping only hides the removed region — the pixels remain in the file, and anyone can drag the crop handles back out to reveal them. If you cropped a photo to remove a customer in the background, that person is still in the file until you delete the cropped areas.",
+             text: "Check 'Delete cropped areas of pictures' when compressing. Cropping only hides the removed region: the pixels remain in the file, and anyone can drag the crop handles back out to reveal them. If you cropped a photo to remove a customer in the background, that person is still in the file until you delete the cropped areas.",
            },
            {
              type: "tip",
@@ -490,7 +490,7 @@ export const powerpointModule5Lessons: Lesson[] = [
             type: "callout",
             variant: "info",
             text:
-              "Think of formatting as polishing your image—this is where your presentation starts to look professional instead of basic.",
+              "Think of formatting as polishing your image: this is where your presentation starts to look professional instead of basic.",
           },
         ],
       },
@@ -838,7 +838,7 @@ export const powerpointModule5Lessons: Lesson[] = [
          },
          {
            type: "paragraph",
-           text: "Diagrams are worth building when structure is the point — a sequence, a branch, a hierarchy. Bullets flatten all of these into a list of equal-looking items, which is exactly what loses the structure.",
+           text: "Diagrams are worth building when structure is the point: a sequence, a branch, a hierarchy. Bullets flatten all of these into a list of equal-looking items, which is exactly what loses the structure.",
          },
          {
            type: "table",
@@ -852,7 +852,7 @@ export const powerpointModule5Lessons: Lesson[] = [
              [
                "Sizing",
                "White squares at corners and edges",
-               "Resizes — use corners to keep proportions",
+               "Resizes: use corners to keep proportions",
              ],
              [
                "Rotation",
@@ -1229,7 +1229,7 @@ export const powerpointModule5Lessons: Lesson[] = [
             "Edit Shape → Change Shape",
           ],
           correctIndex: 3,
-          explanation: "Edit Shape > Change Shape swaps the shape's geometry while preserving its size, position, text, and formatting — so you never have to rebuild and re-style it.",
+          explanation: "Edit Shape > Change Shape swaps the shape's geometry while preserving its size, position, text, and formatting, so you never have to rebuild and re-style it.",
           optionRationales: [
             "Shape Fill changes the interior color, not the geometry.",
             "Shape Effects adds shadows and reflections, leaving the shape itself unchanged.",
@@ -1298,7 +1298,7 @@ export const powerpointModule5Lessons: Lesson[] = [
          {
            type: "scenario",
            role: "You finish the workflow diagram at Harborline Builders.",
-           text: "Five boxes positioned by dragging. Projected at three meters wide, the small misalignments become very visible, and the diagram reads as careless — which is not a good impression for a document describing a job process.",
+           text: "Five boxes positioned by dragging. Projected at three meters wide, the small misalignments become very visible, and the diagram reads as careless, which is not a good impression for a document describing a job process.",
            task: "Use alignment and distribution so the layout is exact, then group it so it stays that way.",
          },
          {

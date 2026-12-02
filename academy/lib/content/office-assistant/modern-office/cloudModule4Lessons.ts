@@ -43,7 +43,7 @@ export const cloudModule4Lessons: Lesson[] = [
           },
           {
             type: "paragraph",
-            text: "Continuous saving is the habit change that catches people. There is no unsaved state to abandon, so 'close without saving' does not exist as an escape route. Before experimenting on a document that matters, make a copy — File > Make a copy — because undo is your only other option.",
+            text: "Continuous saving is the habit change that catches people. There is no unsaved state to abandon, so 'close without saving' does not exist as an escape route. Before experimenting on a document that matters, make a copy, File > Make a copy, because undo is your only other option.",
           },
           {
             type: "callout",
@@ -114,7 +114,7 @@ export const cloudModule4Lessons: Lesson[] = [
           },
           {
             type: "paragraph",
-            text: "Cloud sharing is genuinely convenient, which is exactly why it is dangerous. A link created in five seconds keeps working indefinitely, travels wherever it is forwarded, and grants access to whatever the folder contains later — not only what it contained when the link was made.",
+            text: "Cloud sharing is genuinely convenient, which is exactly why it is dangerous. A link created in five seconds keeps working indefinitely, travels wherever it is forwarded, and grants access to whatever the folder contains later, not only what it contained when the link was made.",
           },
           {
             type: "table",
@@ -134,7 +134,7 @@ export const cloudModule4Lessons: Lesson[] = [
             steps: [
               {
                 move: "Share with named people rather than creating a link.",
-                why: "Named sharing ties access to identities you can audit and revoke individually. A link is a bearer token — whoever holds it has access, and you cannot tell who that is or how it reached them.",
+                why: "Named sharing ties access to identities you can audit and revoke individually. A link is a bearer token: whoever holds it has access, and you cannot tell who that is or how it reached them.",
               },
               {
                 move: "Give reviewers Commenter, not Editor.",
@@ -142,11 +142,11 @@ export const cloudModule4Lessons: Lesson[] = [
               },
               {
                 move: "For the external consultant, set an expiry date on the access.",
-                why: "External access should never be open-ended. An expiry means it ends whether or not anyone remembers to remove it — which is the realistic assumption, since nobody remembers.",
+                why: "External access should never be open-ended. An expiry means it ends whether or not anyone remembers to remove it, which is the realistic assumption, since nobody remembers.",
               },
               {
                 move: "Check what else is in the folder before sharing the folder.",
-                why: "Folder sharing grants access to everything inside, now and in future. This is exactly how the staff records in the scenario became exposed — nobody re-examined the folder after the link was made. Share the file when the file is what they need.",
+                why: "Folder sharing grants access to everything inside, now and in future. This is exactly how the staff records in the scenario became exposed: nobody re-examined the folder after the link was made. Share the file when the file is what they need.",
               },
               {
                 move: "Review and revoke access when the project ends.",
@@ -170,7 +170,7 @@ export const cloudModule4Lessons: Lesson[] = [
             ],
             correctIndex: 1,
             explanation:
-              "A folder share is a standing grant to a container. Anything placed in it afterwards inherits that access automatically, so a share made for one purpose silently extends to files nobody evaluated — which is precisely what happened with the staff records.",
+              "A folder share is a standing grant to a container. Anything placed in it afterwards inherits that access automatically, so a share made for one purpose silently extends to files nobody evaluated, which is precisely what happened with the staff records.",
             optionRationales: [
               "Transfer speed has nothing to do with the risk.",
               "Correct. Access extends to future contents, which nobody re-evaluates.",

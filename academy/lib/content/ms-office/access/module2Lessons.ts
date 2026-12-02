@@ -47,7 +47,7 @@ export const accessModule2Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "Store an identifier you would never calculate with — a phone number, a ZIP code, a customer ID — as Short Text, not Number. A Number field strips leading zeros, so ZIP code 07030 becomes 7030. The test is simple: if you would never add two of these values together, it is text.",
+            text: "Store an identifier you would never calculate with (a phone number, a ZIP code, a customer ID) as Short Text, not Number. A Number field strips leading zeros, so ZIP code 07030 becomes 7030. The test is simple: if you would never add two of these values together, it is text.",
           },
           {
             type: "table",
@@ -70,7 +70,7 @@ export const accessModule2Lessons: Lesson[] = [
             steps: [
               {
                 move: "Create the table in Design view, not by typing into a datasheet.",
-                why: "Design view makes you name each field and choose its type deliberately. Building by typing lets Access guess, and it guesses Short Text far too often — which is exactly how the scenario above happens.",
+                why: "Design view makes you name each field and choose its type deliberately. Building by typing lets Access guess, and it guesses Short Text far too often, which is exactly how the scenario above happens.",
               },
               {
                 move: "Add ItemID as AutoNumber and set it as the primary key.",
@@ -78,7 +78,7 @@ export const accessModule2Lessons: Lesson[] = [
               },
               {
                 move: "Set types by purpose: Quantity as Number, UnitCost as Currency, LastOrdered as Date/Time.",
-                why: "Each type rejects data that does not belong. Currency specifically avoids the floating-point rounding that makes money columns fail to reconcile by a cent — a real problem with ordinary decimal fields.",
+                why: "Each type rejects data that does not belong. Currency specifically avoids the floating-point rounding that makes money columns fail to reconcile by a cent: a real problem with ordinary decimal fields.",
               },
               {
                 move: "Add a Validation Rule of >=0 on Quantity, with Validation Text explaining it.",
@@ -105,7 +105,7 @@ export const accessModule2Lessons: Lesson[] = [
             ],
             correctIndex: 1,
             explanation:
-              "A Number field treats 07030 as 7030, dropping the leading zero and corrupting every ZIP in the Northeast. ZIP codes are identifiers rather than quantities — you never add two together — so they belong in a text field.",
+              "A Number field treats 07030 as 7030, dropping the leading zero and corrupting every ZIP in the Northeast. ZIP codes are identifiers rather than quantities, you never add two together, so they belong in a text field.",
             optionRationales: [
               "They look numeric, but a Number field strips leading zeros and corrupts any ZIP starting with 0.",
               "Correct. Short Text preserves leading zeros, and ZIP codes are identifiers rather than quantities.",
@@ -161,11 +161,11 @@ export const accessModule2Lessons: Lesson[] = [
               },
               {
                 move: "Drag CustomerID from Customers onto CustomerID in Appointments.",
-                why: "Drag from the 'one' side to the 'many' side — from the primary key to the foreign key. Access reads the direction to decide which table is which, and dragging the wrong way produces a relationship that does not mean what you intended.",
+                why: "Drag from the 'one' side to the 'many' side: from the primary key to the foreign key. Access reads the direction to decide which table is which, and dragging the wrong way produces a relationship that does not mean what you intended.",
               },
               {
                 move: "Tick Enforce Referential Integrity before clicking Create.",
-                why: "This is the whole point of the exercise, and it is off by default. Without it you get a line on a diagram and no enforcement — Access will happily accept an appointment for CustomerID 4471 when no such customer exists.",
+                why: "This is the whole point of the exercise, and it is off by default. Without it you get a line on a diagram and no enforcement: Access will happily accept an appointment for CustomerID 4471 when no such customer exists.",
               },
               {
                 move: "Confirm Access reports the relationship as One-To-Many.",
@@ -177,7 +177,7 @@ export const accessModule2Lessons: Lesson[] = [
               },
             ],
             result: "Appointments can only reference real customers, and a customer with appointments on file cannot be deleted.",
-            takeaway: "Drag from the one side to the many side, and tick Enforce Referential Integrity — it is off by default, and without it the relationship is decorative.",
+            takeaway: "Drag from the one side to the many side, and tick Enforce Referential Integrity: it is off by default, and without it the relationship is decorative.",
           },
         ],
       },
@@ -229,7 +229,7 @@ export const accessModule2Lessons: Lesson[] = [
             ],
             correctIndex: 1,
             explanation:
-              "Referential integrity prevents orphaned records. Since the appointments reference that CustomerID, Access refuses the deletion until those child records are dealt with. That refusal is the feature working — it is what stops twelve appointments pointing at a customer who no longer exists.",
+              "Referential integrity prevents orphaned records. Since the appointments reference that CustomerID, Access refuses the deletion until those child records are dealt with. That refusal is the feature working: it is what stops twelve appointments pointing at a customer who no longer exists.",
             optionRationales: [
               "That is what cascade delete would do, and it is off in this scenario.",
               "Correct. Access blocks the deletion to prevent orphaned appointment records.",

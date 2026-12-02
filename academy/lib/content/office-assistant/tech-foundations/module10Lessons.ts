@@ -42,12 +42,12 @@ export const module10Lessons: Lesson[] = [
               [
                 "Native app",
                 "Installed on the device, written for its operating system",
-                "Fast, works offline, full device access — but must be built per platform and updated on each",
+                "Fast, works offline, full device access: but must be built per platform and updated on each",
               ],
               [
                 "Web app",
                 "In a browser, on a remote server",
-                "Any device, always current, nothing to install — but needs a connection",
+                "Any device, always current, nothing to install: but needs a connection",
               ],
               [
                 "OEM software",
@@ -63,7 +63,7 @@ export const module10Lessons: Lesson[] = [
           },
           {
             type: "paragraph",
-            text: "OEM stands for original equipment manufacturer. OEM software is what arrives on a device from whoever made it — the printer utility, the manufacturer's support tool, the preloaded trial suites. It is written for that specific hardware, which is its advantage, and it is frequently abandoned once the hardware generation is superseded, which is its risk. On a Windows PC you can usually spot it in Settings › Apps › Installed apps: its publisher is the company that made the computer or the printer.",
+            text: "OEM stands for original equipment manufacturer. OEM software is what arrives on a device from whoever made it: the printer utility, the manufacturer's support tool, the preloaded trial suites. It is written for that specific hardware, which is its advantage, and it is frequently abandoned once the hardware generation is superseded, which is its risk. On a Windows PC you can usually spot it in Settings › Apps › Installed apps: its publisher is the company that made the computer or the printer.",
           },
           {
             type: "drag-drop",
@@ -125,7 +125,7 @@ export const module10Lessons: Lesson[] = [
           },
           {
             type: "paragraph",
-            text: "Maintenance is where most of a program's life is spent, and it is the stage people forget when evaluating software. Operating systems change, security vulnerabilities are discovered, and regulations shift. Software that is not actively maintained does not stay still — it decays, because the world around it moves.",
+            text: "Maintenance is where most of a program's life is spent, and it is the stage people forget when evaluating software. Operating systems change, security vulnerabilities are discovered, and regulations shift. Software that is not actively maintained does not stay still: it decays, because the world around it moves.",
           },
           {
             type: "callout",
@@ -165,7 +165,7 @@ export const module10Lessons: Lesson[] = [
         ordered: true,
         items: [
           "List five applications you use regularly and classify each as native, web, OEM, or enterprise.",
-          "Choose one and research: who maintains it, how often it is updated, and where it stores your data. Note anything you could not find out — that gap is itself a finding.",
+          "Choose one and research: who maintains it, how often it is updated, and where it stores your data. Note anything you could not find out: that gap is itself a finding.",
           "Write five questions you would put to a vendor before the company adopted software handling customer information.",
           "Find one piece of OEM software on a computer you use (Settings › Apps › Installed apps; look for an app whose publisher is the company that made the computer or printer). Check the manufacturer's support page to see whether it is still supported, and write two sentences on the risk if it is not. On a school computer, do this in the Challenge Lab below.",
         ],
@@ -201,7 +201,7 @@ export const module10Lessons: Lesson[] = [
           },
           {
             type: "paragraph",
-            text: "The Internet of Things describes everyday objects with a processor, a network connection, and usually sensors — devices that collect and transmit data without anyone operating them. The paint room monitor is the clearest example of why this matters: paint, caulk, and adhesives can be ruined by freezing or heat, so it tracks temperature continuously and alerts staff before stock spoils, which is a genuinely better outcome than someone checking a dial twice a day.",
+            text: "The Internet of Things describes everyday objects with a processor, a network connection, and usually sensors: devices that collect and transmit data without anyone operating them. The paint room monitor is the clearest example of why this matters: paint, caulk, and adhesives can be ruined by freezing or heat, so it tracks temperature continuously and alerts staff before stock spoils, which is a genuinely better outcome than someone checking a dial twice a day.",
           },
           {
             type: "table",
@@ -238,7 +238,7 @@ export const module10Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "IoT devices are the weakest security link on most small networks. They frequently ship with default passwords, receive updates rarely or never, and are rarely inventoried — nobody thinks of a thermostat as a computer requiring patching. An attacker who compromises one is inside the network, and from there can reach anything else on it. This is the reason network segmentation, covered in the next lesson, matters so much.",
+            text: "IoT devices are the weakest security link on most small networks. They frequently ship with default passwords, receive updates rarely or never, and are rarely inventoried: nobody thinks of a thermostat as a computer requiring patching. An attacker who compromises one is inside the network, and from there can reach anything else on it. This is the reason network segmentation, covered in the next lesson, matters so much.",
           },
           {
             type: "table",
@@ -356,12 +356,12 @@ export const module10Lessons: Lesson[] = [
               {
                 term: "LAN",
                 definition:
-                  "Local Area Network — the devices in one location, connected to each other.",
+                  "Local Area Network: the devices in one location, connected to each other.",
               },
               {
                 term: "WAN",
                 definition:
-                  "Wide Area Network — connections spanning locations. The internet is the largest WAN.",
+                  "Wide Area Network: connections spanning locations. The internet is the largest WAN.",
               },
               {
                 term: "Modem",
@@ -414,7 +414,7 @@ export const module10Lessons: Lesson[] = [
               },
               {
                 move: "Give the guest network internet access only, with no route to any internal segment.",
-                why: "Waiting-room customers need the internet, not the company's systems. Guest isolation is a standard router feature and takes minutes to enable — and skipping it is one of the most common small-office mistakes.",
+                why: "Waiting-room customers need the internet, not the company's systems. Guest isolation is a standard router feature and takes minutes to enable, and skipping it is one of the most common small-office mistakes.",
               },
               {
                 move: "Connect the two offices with a VPN over the internet.",
@@ -459,7 +459,7 @@ export const module10Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "A flat network — everything on one segment — means any compromised device can reach every other. A customer's malware-infected phone on the same network as a workstation with JobTrack open is a direct path to customers' private information. Segmentation is the single most valuable network security measure available to a small business, and on most business routers it costs nothing but configuration time.",
+            text: "A flat network, everything on one segment, means any compromised device can reach every other. A customer's malware-infected phone on the same network as a workstation with JobTrack open is a direct path to customers' private information. Segmentation is the single most valuable network security measure available to a small business, and on most business routers it costs nothing but configuration time.",
           },
           {
             type: "knowledge-check",

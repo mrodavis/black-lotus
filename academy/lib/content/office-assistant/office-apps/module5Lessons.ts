@@ -12,39 +12,39 @@ export const module5Lessons: Lesson[] = [
     slides: [
       {
         src: "/images/office-assistant/office-apps/module-5/intro-to-powerpoint-2019/slide-01.jpg",
-        alt: "Welcome to Microsoft PowerPoint — the presentation tool of every professional office",
+        alt: "Welcome to Microsoft PowerPoint: the presentation tool of every professional office",
       },
       {
         src: "/images/office-assistant/office-apps/module-5/intro-to-powerpoint-2019/slide-02.jpg",
-        alt: "The PowerPoint Interface — Ribbon, Slide Panel, Notes Panel, and Status Bar",
+        alt: "The PowerPoint Interface: Ribbon, Slide Panel, Notes Panel, and Status Bar",
       },
       {
         src: "/images/office-assistant/office-apps/module-5/intro-to-powerpoint-2019/slide-03.jpg",
-        alt: "Slide Views — Normal, Outline, Slide Sorter, Reading View, and Presenter View",
+        alt: "Slide Views: Normal, Outline, Slide Sorter, Reading View, and Presenter View",
       },
       {
         src: "/images/office-assistant/office-apps/module-5/intro-to-powerpoint-2019/slide-04.jpg",
-        alt: "Creating a Presentation — blank presentation vs template gallery",
+        alt: "Creating a Presentation: blank presentation vs template gallery",
       },
       {
         src: "/images/office-assistant/office-apps/module-5/intro-to-powerpoint-2019/slide-05.jpg",
-        alt: "Slide Layouts — choosing the right layout for each type of content",
+        alt: "Slide Layouts: choosing the right layout for each type of content",
       },
       {
         src: "/images/office-assistant/office-apps/module-5/intro-to-powerpoint-2019/slide-06.jpg",
-        alt: "Managing Slides — adding, duplicating, deleting, and reordering in Slide Sorter",
+        alt: "Managing Slides: adding, duplicating, deleting, and reordering in Slide Sorter",
       },
       {
         src: "/images/office-assistant/office-apps/module-5/intro-to-powerpoint-2019/slide-07.jpg",
-        alt: "Saving Formats — .pptx vs .ppsx (slideshow) vs .pdf and when each is appropriate",
+        alt: "Saving Formats: .pptx vs .ppsx (slideshow) vs .pdf and when each is appropriate",
       },
       {
         src: "/images/office-assistant/office-apps/module-5/intro-to-powerpoint-2019/slide-08.jpg",
-        alt: "Speaker Notes — adding presenter notes below each slide for delivery support",
+        alt: "Speaker Notes: adding presenter notes below each slide for delivery support",
       },
       {
         src: "/images/office-assistant/office-apps/module-5/intro-to-powerpoint-2019/slide-09.jpg",
-        alt: "Knowledge Check — identifying the correct PowerPoint element or view for a given task",
+        alt: "Knowledge Check: identifying the correct PowerPoint element or view for a given task",
       },
     ],
 
@@ -55,7 +55,7 @@ export const module5Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "Your supervisor at Harborline Builders has just handed you the staff orientation presentation files from last year — a 15-slide .pptx file that needs to be updated for new hires starting next month. Before you can update a single slide, you need to understand how PowerPoint is organized: where to find the slides panel, how to switch views to see the whole deck at once, how to add and delete slides safely, and how to save a version that runs automatically without needing someone to click through it at the kiosk in the showroom. This lesson covers all of that.",
+            text: "Your supervisor at Harborline Builders has just handed you the staff orientation presentation files from last year: a 15-slide .pptx file that needs to be updated for new hires starting next month. Before you can update a single slide, you need to understand how PowerPoint is organized: where to find the slides panel, how to switch views to see the whole deck at once, how to add and delete slides safely, and how to save a version that runs automatically without needing someone to click through it at the kiosk in the showroom. This lesson covers all of that.",
           },
         ],
       },
@@ -64,14 +64,14 @@ export const module5Lessons: Lesson[] = [
         blocks: [
           {
             type: "paragraph",
-            text: "PowerPoint's interface is organized around the slide as the unit of content — everything is designed to help you create, view, arrange, and present individual slides efficiently. Understanding the interface's key zones is the first step toward working confidently in PowerPoint:",
+            text: "PowerPoint's interface is organized around the slide as the unit of content: everything is designed to help you create, view, arrange, and present individual slides efficiently. Understanding the interface's key zones is the first step toward working confidently in PowerPoint:",
           },
           {
             type: "list",
             items: [
-              "The Ribbon in PowerPoint includes tabs designed specifically for presentation work — Home (basic formatting), Insert (everything you can add to a slide), Design (themes and visual settings), Transitions (slide-to-slide movement effects), Animations (how content enters and exits within a slide), Slide Show (presentation delivery settings), Review, and View. The Design and Animations tabs are unique to PowerPoint and contain the tools that most distinguish presentation work from document work.",
+              "The Ribbon in PowerPoint includes tabs designed specifically for presentation work: Home (basic formatting), Insert (everything you can add to a slide), Design (themes and visual settings), Transitions (slide-to-slide movement effects), Animations (how content enters and exits within a slide), Slide Show (presentation delivery settings), Review, and View. The Design and Animations tabs are unique to PowerPoint and contain the tools that most distinguish presentation work from document work.",
               "The Slide Panel on the left side of the Normal view shows thumbnail images of every slide in the presentation in order. Click any thumbnail to jump to that slide. Drag thumbnails up or down to reorder slides. Right-click a thumbnail for options to add, duplicate, delete, or hide slides. This panel is your primary navigation tool when working on a multi-slide presentation.",
-              "The Notes Panel is the area below the main slide editing canvas where you type speaker notes — the talking points, data reminders, and cues that the presenter sees on their laptop screen during the presentation but the audience never sees. Every slide should have speaker notes in a professional presentation. Click and drag the divider between the canvas and the Notes Panel to make the notes area larger when writing detailed notes.",
+              "The Notes Panel is the area below the main slide editing canvas where you type speaker notes: the talking points, data reminders, and cues that the presenter sees on their laptop screen during the presentation but the audience never sees. Every slide should have speaker notes in a professional presentation. Click and drag the divider between the canvas and the Notes Panel to make the notes area larger when writing detailed notes.",
               "The Status Bar at the bottom of the window shows the current slide number out of total slides (e.g., 'Slide 3 of 15'), the current view name, a zoom slider, and the Notes button for toggling the Notes Panel. The slide count indicator helps you understand how far through the deck you are at any moment.",
             ],
           },
@@ -87,11 +87,11 @@ export const module5Lessons: Lesson[] = [
           {
             type: "list",
             items: [
-              "Normal view is the primary editing view — it shows one slide at a time at full size in the center canvas, with the slide panel on the left and the notes panel below. This is where you spend most of your time building individual slides. Use Normal view whenever you are editing, formatting, or adding content to specific slides.",
-              "Slide Sorter view (View > Slide Sorter or the icon at the bottom right of the screen) shows all slides as small thumbnails in a grid — giving you a bird's-eye view of the entire presentation's visual flow. Use Slide Sorter view when you need to reorder slides (drag and drop), delete multiple slides at once, or assess whether your slide design is visually consistent across the deck. You cannot edit slide content in Slide Sorter view — only reorganize the order.",
-              "Outline view (View > Outline View) shows only the text content of each slide as a hierarchical text outline — no images, no design elements. This view is ideal for reviewing whether your presentation content tells a clear, logical story, and for making large-scale text revisions without distraction from the visual design. The outline is also useful for checking that every slide has a title and that the content hierarchy makes sense.",
-              "Reading View presents the slideshow in a window (not full screen) with simple forward/back navigation — useful for reviewing the presentation as a viewer experience without committing to the full-screen presentation mode. Use Reading View for a personal review pass before the actual presentation.",
-              "Presenter View is the delivery mode — it shows your current slide on the projected screen while your laptop screen shows the current slide, next slide thumbnail, speaker notes, and a timer simultaneously. This view is set up in the Slide Show tab and requires a second monitor or projector connection. Presenter View is the professional delivery standard for any presentation at Harborline Builders.",
+              "Normal view is the primary editing view: it shows one slide at a time at full size in the center canvas, with the slide panel on the left and the notes panel below. This is where you spend most of your time building individual slides. Use Normal view whenever you are editing, formatting, or adding content to specific slides.",
+              "Slide Sorter view (View > Slide Sorter or the icon at the bottom right of the screen) shows all slides as small thumbnails in a grid: giving you a bird's-eye view of the entire presentation's visual flow. Use Slide Sorter view when you need to reorder slides (drag and drop), delete multiple slides at once, or assess whether your slide design is visually consistent across the deck. You cannot edit slide content in Slide Sorter view, only reorganize the order.",
+              "Outline view (View > Outline View) shows only the text content of each slide as a hierarchical text outline: no images, no design elements. This view is ideal for reviewing whether your presentation content tells a clear, logical story, and for making large-scale text revisions without distraction from the visual design. The outline is also useful for checking that every slide has a title and that the content hierarchy makes sense.",
+              "Reading View presents the slideshow in a window (not full screen) with simple forward/back navigation: useful for reviewing the presentation as a viewer experience without committing to the full-screen presentation mode. Use Reading View for a personal review pass before the actual presentation.",
+              "Presenter View is the delivery mode: it shows your current slide on the projected screen while your laptop screen shows the current slide, next slide thumbnail, speaker notes, and a timer simultaneously. This view is set up in the Slide Show tab and requires a second monitor or projector connection. Presenter View is the professional delivery standard for any presentation at Harborline Builders.",
             ],
           },
         ],
@@ -106,10 +106,10 @@ export const module5Lessons: Lesson[] = [
           {
             type: "list",
             items: [
-              "Adding slides: right-click in the Slide Panel and choose 'New Slide,' or press Ctrl+M. Each new slide inherits a default layout — usually 'Title and Content.' To change the layout, right-click the slide thumbnail and choose Layout, then select the appropriate option from the layout gallery.",
-              "Slide layouts are pre-built content arrangements — common layouts include Title Slide (large title, subtitle), Title and Content (title with a content placeholder), Two Content (two side-by-side content areas), Title Only (just a title bar), and Blank (empty). Always choose the layout that matches your content structure rather than inserting unstructured text boxes — layout-based content is more consistent and easier to maintain.",
-              "Saving as .pptx preserves all editing capabilities — transitions, animations, notes, slide layouts, and themes. Use .pptx for working files that you will continue editing. Saving as .ppsx (PowerPoint Show) creates a file that opens directly in full-screen slideshow mode when double-clicked — ideal for kiosk presentations or files sent to someone who needs to run the show without accidentally entering edit mode. Saving as PDF creates a static snapshot of all slides — ideal for sharing the presentation content via email when the recipient does not need to run the slideshow.",
-              "AutoSave and AutoRecover in PowerPoint work identically to Word — AutoSave is available when saving to OneDrive, and AutoRecover saves a backup every 10 minutes. Press Ctrl+S frequently during a long editing session. PowerPoint files can be large (especially with embedded images and video), so saving to the network rather than local only is strongly recommended.",
+              "Adding slides: right-click in the Slide Panel and choose 'New Slide,' or press Ctrl+M. Each new slide inherits a default layout, usually 'Title and Content.' To change the layout, right-click the slide thumbnail and choose Layout, then select the appropriate option from the layout gallery.",
+              "Slide layouts are pre-built content arrangements: common layouts include Title Slide (large title, subtitle), Title and Content (title with a content placeholder), Two Content (two side-by-side content areas), Title Only (just a title bar), and Blank (empty). Always choose the layout that matches your content structure rather than inserting unstructured text boxes: layout-based content is more consistent and easier to maintain.",
+              "Saving as .pptx preserves all editing capabilities: transitions, animations, notes, slide layouts, and themes. Use .pptx for working files that you will continue editing. Saving as .ppsx (PowerPoint Show) creates a file that opens directly in full-screen slideshow mode when double-clicked: ideal for kiosk presentations or files sent to someone who needs to run the show without accidentally entering edit mode. Saving as PDF creates a static snapshot of all slides: ideal for sharing the presentation content via email when the recipient does not need to run the slideshow.",
+              "AutoSave and AutoRecover in PowerPoint work identically to Word: AutoSave is available when saving to OneDrive, and AutoRecover saves a backup every 10 minutes. Press Ctrl+S frequently during a long editing session. PowerPoint files can be large (especially with embedded images and video), so saving to the network rather than local only is strongly recommended.",
             ],
           },
         ],
@@ -120,8 +120,8 @@ export const module5Lessons: Lesson[] = [
           {
             type: "image",
             src: "/images/office-assistant/office-apps/module-5/intro-to-powerpoint-2019/infographic.png",
-            alt: "PowerPoint Interface Quick Reference — labeled diagram of the Ribbon tabs, Slide Panel, Notes Panel, Status Bar view buttons, slide layout gallery overview, file format comparison (.pptx vs .ppsx vs .pdf), and view mode use cases",
-            caption: "PowerPoint Interface Quick Reference — navigating the presentation creation environment",
+            alt: "PowerPoint Interface Quick Reference: labeled diagram of the Ribbon tabs, Slide Panel, Notes Panel, Status Bar view buttons, slide layout gallery overview, file format comparison (.pptx vs .ppsx vs .pdf), and view mode use cases",
+            caption: "PowerPoint Interface Quick Reference: navigating the presentation creation environment",
           },
         ],
       },
@@ -131,7 +131,7 @@ export const module5Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "Presentations created at Harborline Builders for staff orientation, customer education, or estimator meetings may contain confidential practice information — staff salaries, customer statistics, estimator schedules, or operational procedures. Save all work-related presentations to the company's network drive, not to a personal USB, personal cloud drive, or personal laptop. If you email a presentation file to a presenter before a meeting, use the company's email system — not a personal email account. When a presentation is no longer needed (e.g., after a staff meeting), do not leave it open or accessible on a shared computer without closing the file and returning to the desktop.",
+            text: "Presentations created at Harborline Builders for staff orientation, customer education, or estimator meetings may contain confidential practice information: staff salaries, customer statistics, estimator schedules, or operational procedures. Save all work-related presentations to the company's network drive, not to a personal USB, personal cloud drive, or personal laptop. If you email a presentation file to a presenter before a meeting, use the company's email system, not a personal email account. When a presentation is no longer needed (e.g., after a staff meeting), do not leave it open or accessible on a shared computer without closing the file and returning to the desktop.",
           },
         ],
       },
@@ -171,10 +171,10 @@ export const module5Lessons: Lesson[] = [
         type: "list",
         ordered: true,
         items: [
-          "Open PowerPoint and create a new blank presentation. On slide 1, type 'Harborline Builders — New Staff Orientation' as the title and 'Welcome to the Team' as the subtitle.",
-          "Add 9 more slides using Ctrl+M for a total of 10 slides. Give each slide a title using these names in order: Welcome and Our Culture, Office Layout and Access, Key Systems and Tools, Customer Communication Standards, Privacy Basics, Emergency Procedures, Scheduling and Time-Off, Estimator and Staff Directory, Your First Day — Next Steps. Use the 'Title and Content' layout for slides 2–9 and the 'Title Only' layout for slide 10.",
+          "Open PowerPoint and create a new blank presentation. On slide 1, type 'Harborline Builders: New Staff Orientation' as the title and 'Welcome to the Team' as the subtitle.",
+          "Add 9 more slides using Ctrl+M for a total of 10 slides. Give each slide a title using these names in order: Welcome and Our Culture, Office Layout and Access, Key Systems and Tools, Customer Communication Standards, Privacy Basics, Emergency Procedures, Scheduling and Time-Off, Estimator and Staff Directory, Your First Day, Next Steps. Use the 'Title and Content' layout for slides 2–9 and the 'Title Only' layout for slide 10.",
           "Switch to Slide Sorter view and reorder the slides by dragging so that 'Privacy Basics' appears as slide 4 (before 'Customer Communication Standards'). Confirm the new order, then switch back to Normal view.",
-          "Add speaker notes to slides 1, 2, and 3 — each note should be at least 2 sentences describing what the presenter should say for that slide.",
+          "Add speaker notes to slides 1, 2, and 3: each note should be at least 2 sentences describing what the presenter should say for that slide.",
           "Save the file as 'Staff Orientation – Harborline Builders.pptx.' Then save a second copy as a .ppsx file (PowerPoint Show) and open it to confirm it launches directly in slideshow mode. Close the show and return to the editing environment.",
         ],
       },
@@ -190,46 +190,46 @@ export const module5Lessons: Lesson[] = [
     slug: "slide-design-and-themes",
     title: "Slide Design, Themes, and Layouts",
     description:
-      "Design professional, visually consistent slides using PowerPoint themes, Slide Master view, and SmartArt — applying typography principles, color theory, and the 6×6 content rule for effective presentations.",
+      "Design professional, visually consistent slides using PowerPoint themes, Slide Master view, and SmartArt: applying typography principles, color theory, and the 6×6 content rule for effective presentations.",
     duration: "20 min",
     videoUrl: "https://www.youtube.com/embed/_gYShFl6i94",
 
     slides: [
       {
         src: "/images/office-assistant/office-apps/module-5/slide-design-and-themes/slide-01.jpg",
-        alt: "The 6×6 Rule — maximum 6 lines per slide, maximum 6 words per line for clear messaging",
+        alt: "The 6×6 Rule: maximum 6 lines per slide, maximum 6 words per line for clear messaging",
       },
       {
         src: "/images/office-assistant/office-apps/module-5/slide-design-and-themes/slide-02.jpg",
-        alt: "Typography for Presentations — font size hierarchy, sans-serif recommendation, max 3 fonts",
+        alt: "Typography for Presentations: font size hierarchy, sans-serif recommendation, max 3 fonts",
       },
       {
         src: "/images/office-assistant/office-apps/module-5/slide-design-and-themes/slide-03.jpg",
-        alt: "Applying Document Themes — colors, fonts, and effects gallery in the Design tab",
+        alt: "Applying Document Themes: colors, fonts, and effects gallery in the Design tab",
       },
       {
         src: "/images/office-assistant/office-apps/module-5/slide-design-and-themes/slide-04.jpg",
-        alt: "Slide Master View — making global design changes that apply to every slide at once",
+        alt: "Slide Master View: making global design changes that apply to every slide at once",
       },
       {
         src: "/images/office-assistant/office-apps/module-5/slide-design-and-themes/slide-05.jpg",
-        alt: "Slide Layouts and When to Use Each — Title Slide, Title and Content, Two Content, Blank",
+        alt: "Slide Layouts and When to Use Each: Title Slide, Title and Content, Two Content, Blank",
       },
       {
         src: "/images/office-assistant/office-apps/module-5/slide-design-and-themes/slide-06.jpg",
-        alt: "Text Boxes — inserting, formatting, and resizing free-floating text elements",
+        alt: "Text Boxes: inserting, formatting, and resizing free-floating text elements",
       },
       {
         src: "/images/office-assistant/office-apps/module-5/slide-design-and-themes/slide-07.jpg",
-        alt: "Color Principles — contrast, brand consistency, and accessible color combinations",
+        alt: "Color Principles: contrast, brand consistency, and accessible color combinations",
       },
       {
         src: "/images/office-assistant/office-apps/module-5/slide-design-and-themes/slide-08.jpg",
-        alt: "SmartArt — converting bullet lists into visual diagrams for processes and hierarchies",
+        alt: "SmartArt: converting bullet lists into visual diagrams for processes and hierarchies",
       },
       {
         src: "/images/office-assistant/office-apps/module-5/slide-design-and-themes/slide-09.jpg",
-        alt: "Knowledge Check — identifying design rule violations in a sample slide",
+        alt: "Knowledge Check: identifying design rule violations in a sample slide",
       },
     ],
 
@@ -240,7 +240,7 @@ export const module5Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "You open last year's Harborline Builders orientation presentation and immediately see the problem: every slide uses a different font, some slides have bright yellow text on a white background (unreadable), several slides are packed with 12 bullet points of small text, and the logo appears in a different corner on every other slide. This presentation does not look like it came from one professional organization — it looks like seven different people each formatted one slide. Your job is to redesign it with a consistent theme, apply the 6×6 rule to clean up overcrowded slides, and use Slide Master to ensure every slide looks unified. This lesson shows you how.",
+            text: "You open last year's Harborline Builders orientation presentation and immediately see the problem: every slide uses a different font, some slides have bright yellow text on a white background (unreadable), several slides are packed with 12 bullet points of small text, and the logo appears in a different corner on every other slide. This presentation does not look like it came from one professional organization: it looks like seven different people each formatted one slide. Your job is to redesign it with a consistent theme, apply the 6×6 rule to clean up overcrowded slides, and use Slide Master to ensure every slide looks unified. This lesson shows you how.",
           },
         ],
       },
@@ -249,15 +249,15 @@ export const module5Lessons: Lesson[] = [
         blocks: [
           {
             type: "paragraph",
-            text: "Effective slide design is not about making slides beautiful — it is about making them readable, clear, and appropriate for the audience and context. These principles apply in every professional presentation setting:",
+            text: "Effective slide design is not about making slides beautiful: it is about making them readable, clear, and appropriate for the audience and context. These principles apply in every professional presentation setting:",
           },
           {
             type: "list",
             items: [
-              "The 6×6 rule: a maximum of 6 lines of text per slide and a maximum of 6 words per line keeps slides scannable and forces the presenter to summarize key points rather than reading paragraph text aloud. When you find yourself typing a 4-sentence bullet point, that is a sign to move the detail to speaker notes and keep only the key phrase on the slide. Audiences cannot read dense slide text and listen to the presenter simultaneously — one of the two will lose.",
-              "Font size hierarchy makes the slide's information structure immediately visible — slide titles should be 36–44pt bold (large, authoritative), main bullet points should be 24–28pt, and sub-bullets should be 20–22pt. Never use body text smaller than 18pt in a projected presentation — text smaller than that is unreadable beyond the first 3 rows of seats. The font size alone should tell the viewer which is the most important idea on the slide.",
-              "Sans-serif fonts are the professional choice for presentations — Aptos (the current Microsoft 365 default), Calibri, Arial, Segoe UI, and Helvetica are clean at large sizes and project clearly. Serif fonts like Times New Roman, while appropriate for documents, have thin strokes that blur and lose readability when projected at low resolution. Use a maximum of 2–3 fonts in a presentation: one for titles, one for body text, and optionally a third for accent labels. More fonts signal visual disorder.",
-              "Contrast is the most critical design principle for presentations — light text on a dark background and dark text on a light background both work, but the contrast ratio must be high. Light blue text on a white background looks fine on your monitor but disappears on a projected screen. Dark navy text on white, white text on dark blue, and black text on light gray are all high-contrast, readable combinations. Avoid pastels on white, red on green, and any color combination that would be invisible to someone with color blindness.",
+              "The 6×6 rule: a maximum of 6 lines of text per slide and a maximum of 6 words per line keeps slides scannable and forces the presenter to summarize key points rather than reading paragraph text aloud. When you find yourself typing a 4-sentence bullet point, that is a sign to move the detail to speaker notes and keep only the key phrase on the slide. Audiences cannot read dense slide text and listen to the presenter simultaneously: one of the two will lose.",
+              "Font size hierarchy makes the slide's information structure immediately visible: slide titles should be 36–44pt bold (large, authoritative), main bullet points should be 24–28pt, and sub-bullets should be 20–22pt. Never use body text smaller than 18pt in a projected presentation: text smaller than that is unreadable beyond the first 3 rows of seats. The font size alone should tell the viewer which is the most important idea on the slide.",
+              "Sans-serif fonts are the professional choice for presentations: Aptos (the current Microsoft 365 default), Calibri, Arial, Segoe UI, and Helvetica are clean at large sizes and project clearly. Serif fonts like Times New Roman, while appropriate for documents, have thin strokes that blur and lose readability when projected at low resolution. Use a maximum of 2–3 fonts in a presentation: one for titles, one for body text, and optionally a third for accent labels. More fonts signal visual disorder.",
+              "Contrast is the most critical design principle for presentations: light text on a dark background and dark text on a light background both work, but the contrast ratio must be high. Light blue text on a white background looks fine on your monitor but disappears on a projected screen. Dark navy text on white, white text on dark blue, and black text on light gray are all high-contrast, readable combinations. Avoid pastels on white, red on green, and any color combination that would be invisible to someone with color blindness.",
             ],
           },
         ],
@@ -267,14 +267,14 @@ export const module5Lessons: Lesson[] = [
         blocks: [
           {
             type: "paragraph",
-            text: "Themes and Slide Master are the two tools that make a presentation visually consistent — themes control the overall visual identity and Slide Master lets you make design changes that automatically apply to every slide in the deck:",
+            text: "Themes and Slide Master are the two tools that make a presentation visually consistent: themes control the overall visual identity and Slide Master lets you make design changes that automatically apply to every slide in the deck:",
           },
           {
             type: "list",
             items: [
-              "Applying a theme: click the Design tab and browse the Themes gallery. Hover over any theme to preview it on the current slide, then click to apply it to the entire presentation. Each theme includes a coordinated font pair (heading font + body font) and a color palette. For Harborline Builders, choose a clean, professional theme — 'Office,' 'Facet,' or 'Retrospect' themes project credibility and seriousness appropriate for a professional business. Avoid themes with decorative flourishes, stock photos as backgrounds, or novelty fonts.",
-              "Slide Master view makes global design changes that cascade to every slide automatically — access it via View > Slide Master. The large slide at the top of the left panel is the Master slide, and every design element placed here (logo, background color, font choices, footer) appears on every slide in the deck. Use Slide Master to: add the company logo to a corner of every slide, change the title font for all slides at once, set a consistent footer with 'Harborline Builders | Confidential,' and define the brand colors for the entire presentation. Exit Slide Master by clicking View > Normal or the 'Close Master View' button.",
-              "Individual slide layouts (visible as sub-slides below the Master in Slide Master view) define the specific design for each layout type — Title Slide, Title and Content, Two Content, etc. You can customize individual layouts within the Master view to have specific background images, different font sizes, or additional static elements that appear only on slides using that layout. This is how you create a unique cover slide layout while keeping a different, consistent layout for all content slides.",
+              "Applying a theme: click the Design tab and browse the Themes gallery. Hover over any theme to preview it on the current slide, then click to apply it to the entire presentation. Each theme includes a coordinated font pair (heading font + body font) and a color palette. For Harborline Builders, choose a clean, professional theme: 'Office,' 'Facet,' or 'Retrospect' themes project credibility and seriousness appropriate for a professional business. Avoid themes with decorative flourishes, stock photos as backgrounds, or novelty fonts.",
+              "Slide Master view makes global design changes that cascade to every slide automatically: access it via View > Slide Master. The large slide at the top of the left panel is the Master slide, and every design element placed here (logo, background color, font choices, footer) appears on every slide in the deck. Use Slide Master to: add the company logo to a corner of every slide, change the title font for all slides at once, set a consistent footer with 'Harborline Builders | Confidential,' and define the brand colors for the entire presentation. Exit Slide Master by clicking View > Normal or the 'Close Master View' button.",
+              "Individual slide layouts (visible as sub-slides below the Master in Slide Master view) define the specific design for each layout type: Title Slide, Title and Content, Two Content, etc. You can customize individual layouts within the Master view to have specific background images, different font sizes, or additional static elements that appear only on slides using that layout. This is how you create a unique cover slide layout while keeping a different, consistent layout for all content slides.",
             ],
           },
         ],
@@ -289,9 +289,9 @@ export const module5Lessons: Lesson[] = [
           {
             type: "list",
             items: [
-              "Placeholders are the pre-positioned content areas defined by the slide layout — when you click a placeholder and type, the text is formatted according to the layout's style and positioned correctly within the layout's design. Use placeholders for all primary slide content. Editing the placeholder through Slide Master ensures every slide's content position is consistent across the deck.",
-              "Text boxes (Insert > Text Box) are free-floating text elements that can be placed anywhere on the slide, independent of the layout structure. Use text boxes for callouts, labels, or annotations that fall outside the layout's placeholder areas. Avoid using text boxes as a substitute for placeholders — text box content does not benefit from the Slide Master's style consistency and is harder to maintain across many slides.",
-              "SmartArt converts a flat bullet list into a visual diagram — select a list of text, right-click, and choose 'Convert to SmartArt,' or click Insert > SmartArt. PowerPoint offers SmartArt for lists, processes (sequential steps with arrows), cycles, hierarchies (org charts), relationships, and matrices. For the Harborline Builders orientation deck, the agenda slide becomes far more visually engaging as a 'Basic Block List' SmartArt than as a plain bulleted list. For a customer check-in workflow, the 'Upward Arrow' process diagram tells the sequential story more clearly than numbered bullets.",
+              "Placeholders are the pre-positioned content areas defined by the slide layout: when you click a placeholder and type, the text is formatted according to the layout's style and positioned correctly within the layout's design. Use placeholders for all primary slide content. Editing the placeholder through Slide Master ensures every slide's content position is consistent across the deck.",
+              "Text boxes (Insert > Text Box) are free-floating text elements that can be placed anywhere on the slide, independent of the layout structure. Use text boxes for callouts, labels, or annotations that fall outside the layout's placeholder areas. Avoid using text boxes as a substitute for placeholders: text box content does not benefit from the Slide Master's style consistency and is harder to maintain across many slides.",
+              "SmartArt converts a flat bullet list into a visual diagram: select a list of text, right-click, and choose 'Convert to SmartArt,' or click Insert > SmartArt. PowerPoint offers SmartArt for lists, processes (sequential steps with arrows), cycles, hierarchies (org charts), relationships, and matrices. For the Harborline Builders orientation deck, the agenda slide becomes far more visually engaging as a 'Basic Block List' SmartArt than as a plain bulleted list. For a customer check-in workflow, the 'Upward Arrow' process diagram tells the sequential story more clearly than numbered bullets.",
             ],
           },
         ],
@@ -302,8 +302,8 @@ export const module5Lessons: Lesson[] = [
           {
             type: "image",
             src: "/images/office-assistant/office-apps/module-5/slide-design-and-themes/infographic.png",
-            alt: "Slide Design Quick Reference — 6×6 rule diagram, font size hierarchy chart, theme application steps, Slide Master navigation guide, SmartArt type selection matrix, and contrast dos/don'ts examples",
-            caption: "Slide Design Quick Reference — professional presentation design for Harborline Builders",
+            alt: "Slide Design Quick Reference: 6×6 rule diagram, font size hierarchy chart, theme application steps, Slide Master navigation guide, SmartArt type selection matrix, and contrast dos/don'ts examples",
+            caption: "Slide Design Quick Reference: professional presentation design for Harborline Builders",
           },
         ],
       },
@@ -313,7 +313,7 @@ export const module5Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "Slide design choices in customer-facing presentations carry additional responsibility — a customer education slide deck about storm preparation, home safety, or caring for a new deck must be designed for maximum readability by a general audience that may include older customers with low vision, customers with limited English proficiency, and customers in stressful situations. In these presentations, minimum 24pt font, high contrast (dark on light or light on dark), short sentences (not trade jargon), and simple diagrams are not just design preferences — they are accessibility requirements. Before finalizing any customer-facing presentation at Harborline Builders, have it reviewed by a project manager to confirm the advice is accurate and the design is accessible.",
+            text: "Slide design choices in customer-facing presentations carry additional responsibility: a customer education slide deck about storm preparation, home safety, or caring for a new deck must be designed for maximum readability by a general audience that may include older customers with low vision, customers with limited English proficiency, and customers in stressful situations. In these presentations, minimum 24pt font, high contrast (dark on light or light on dark), short sentences (not trade jargon), and simple diagrams are not just design preferences: they are accessibility requirements. Before finalizing any customer-facing presentation at Harborline Builders, have it reviewed by a project manager to confirm the advice is accurate and the design is accessible.",
           },
         ],
       },
@@ -322,7 +322,7 @@ export const module5Lessons: Lesson[] = [
         blocks: [
           {
             type: "tip",
-            text: "AI Task: Ask an AI assistant: 'Review this slide content and rewrite it following the 6×6 rule for a professional construction office presentation. Original slide: \"Customer Communication Standards — As staff members at Harborline Builders we are expected to greet every customer by name within 30 seconds of their arrival, maintain direct eye contact during conversations while demonstrating active listening skills, use plain language avoiding trade terminology when speaking with customers, and always escort customers to examination rooms rather than giving verbal directions.\" Rewrite this as a maximum 6-bullet, 6-word-per-bullet slide with the full detail moved to speaker notes.' Apply the same 6×6 revision process to 3 slides from your orientation deck.",
+            text: "AI Task: Ask an AI assistant: 'Review this slide content and rewrite it following the 6×6 rule for a professional construction office presentation. Original slide: \"Customer Communication Standards, As staff members at Harborline Builders we are expected to greet every customer by name within 30 seconds of their arrival, maintain direct eye contact during conversations while demonstrating active listening skills, use plain language avoiding trade terminology when speaking with customers, and always escort customers to examination rooms rather than giving verbal directions.\" Rewrite this as a maximum 6-bullet, 6-word-per-bullet slide with the full detail moved to speaker notes.' Apply the same 6×6 revision process to 3 slides from your orientation deck.",
           },
         ],
       },
@@ -335,7 +335,7 @@ export const module5Lessons: Lesson[] = [
             options: [
               "The Design tab > Themes gallery",
               "The Home tab > Font group",
-              "View > Slide Master — editing the Master slide",
+              "View > Slide Master: editing the Master slide",
               "Insert > Header and Footer",
             ],
             correctIndex: 2,
@@ -347,16 +347,16 @@ export const module5Lessons: Lesson[] = [
     challenge: [
       {
         type: "paragraph",
-        text: "Redesign your 10-slide Harborline Builders orientation presentation applying all slide design principles from this lesson — consistent theme, Slide Master branding, 6×6 compliance, and SmartArt on the agenda slide.",
+        text: "Redesign your 10-slide Harborline Builders orientation presentation applying all slide design principles from this lesson: consistent theme, Slide Master branding, 6×6 compliance, and SmartArt on the agenda slide.",
       },
       {
         type: "list",
         ordered: true,
         items: [
           "Apply a professional theme to your orientation deck (choose 'Office,' 'Facet,' or 'Retrospect' from the Design tab). Verify the font pair is a sans-serif combination appropriate for presentations.",
-          "Enter Slide Master view and add 'Harborline Builders' as a small text footer in the bottom-left of the Master slide. Add 'Confidential — Internal Use Only' in small text at the bottom-right. Confirm both appear on all slides (except the Title Slide layout, which you should customize separately to have a clean cover without the footer). Exit Slide Master.",
+          "Enter Slide Master view and add 'Harborline Builders' as a small text footer in the bottom-left of the Master slide. Add 'Confidential: Internal Use Only' in small text at the bottom-right. Confirm both appear on all slides (except the Title Slide layout, which you should customize separately to have a clean cover without the footer). Exit Slide Master.",
           "Review all 10 slides for 6×6 compliance. Any slide with more than 6 bullet points must be edited to reduce to 6 or fewer, with the removed content moved to speaker notes. Any bullet point with more than 6 words must be shortened. Document in a note which slides you changed and what was moved to speaker notes.",
-          "On the agenda slide (Slide 2 or 3 — 'Your First Day / What We'll Cover'), replace the bulleted list of agenda items with a SmartArt diagram using the 'Basic Block List' or 'Vertical Box List' style. Ensure all 10 orientation topics appear in the SmartArt.",
+          "On the agenda slide (Slide 2 or 3: 'Your First Day / What We'll Cover'), replace the bulleted list of agenda items with a SmartArt diagram using the 'Basic Block List' or 'Vertical Box List' style. Ensure all 10 orientation topics appear in the SmartArt.",
           "Apply consistent formatting across all content slides: title font 36pt bold, bullet text 24pt, sub-bullet 20pt. Confirm contrast is high (test by projecting or zooming out). Save as 'Staff Orientation – Redesigned – Harborline Builders.pptx.'",
         ],
       },
@@ -379,7 +379,7 @@ export const module5Lessons: Lesson[] = [
     slides: [
       {
         src: "/images/office-assistant/office-apps/module-5/adding-media-and-animations/slide-01.jpg",
-        alt: "Inserting Images — from file, online search, and stock image library in PowerPoint",
+        alt: "Inserting Images: from file, online search, and stock image library in PowerPoint",
       },
       {
         src: "/images/office-assistant/office-apps/module-5/adding-media-and-animations/slide-02.jpg",
@@ -387,31 +387,31 @@ export const module5Lessons: Lesson[] = [
       },
       {
         src: "/images/office-assistant/office-apps/module-5/adding-media-and-animations/slide-03.jpg",
-        alt: "Icons and Shapes — inserting, formatting, aligning, and grouping objects on a slide",
+        alt: "Icons and Shapes: inserting, formatting, aligning, and grouping objects on a slide",
       },
       {
         src: "/images/office-assistant/office-apps/module-5/adding-media-and-animations/slide-04.jpg",
-        alt: "Slide Transitions — applying, setting duration, sound, and advance trigger",
+        alt: "Slide Transitions: applying, setting duration, sound, and advance trigger",
       },
       {
         src: "/images/office-assistant/office-apps/module-5/adding-media-and-animations/slide-05.jpg",
-        alt: "Animation Types — entrance, emphasis, exit, and motion path animations",
+        alt: "Animation Types: entrance, emphasis, exit, and motion path animations",
       },
       {
         src: "/images/office-assistant/office-apps/module-5/adding-media-and-animations/slide-06.jpg",
-        alt: "The Animation Pane — controlling order, timing, and triggers for multiple animations",
+        alt: "The Animation Pane: controlling order, timing, and triggers for multiple animations",
       },
       {
         src: "/images/office-assistant/office-apps/module-5/adding-media-and-animations/slide-07.jpg",
-        alt: "Video Insertion — embedding vs linking and basic video playback settings",
+        alt: "Video Insertion: embedding vs linking and basic video playback settings",
       },
       {
         src: "/images/office-assistant/office-apps/module-5/adding-media-and-animations/slide-08.jpg",
-        alt: "When NOT to Use Animations — professionalism guardrails for workplace presentations",
+        alt: "When NOT to Use Animations: professionalism guardrails for workplace presentations",
       },
       {
         src: "/images/office-assistant/office-apps/module-5/adding-media-and-animations/slide-09.jpg",
-        alt: "Knowledge Check — selecting appropriate animation and transition choices for a given context",
+        alt: "Knowledge Check: selecting appropriate animation and transition choices for a given context",
       },
     ],
 
@@ -422,7 +422,7 @@ export const module5Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "Your supervisor at Harborline Builders wants three things added to the updated orientation deck: a professional team photo on the introduction slide, icons representing each department on the department overview slide, and a brief welcome video from the estimator owner embedded in the first slide. She also mentions that last year's presenter 'had too many spinning and bouncing effects' and asks you to keep animations minimal and professional. This lesson covers the media tools you need — and the professional judgment about when less is more.",
+            text: "Your supervisor at Harborline Builders wants three things added to the updated orientation deck: a professional team photo on the introduction slide, icons representing each department on the department overview slide, and a brief welcome video from the estimator owner embedded in the first slide. She also mentions that last year's presenter 'had too many spinning and bouncing effects' and asks you to keep animations minimal and professional. This lesson covers the media tools you need, and the professional judgment about when less is more.",
           },
         ],
       },
@@ -431,15 +431,15 @@ export const module5Lessons: Lesson[] = [
         blocks: [
           {
             type: "paragraph",
-            text: "Images make presentations more engaging and more memorable than text alone — but images must be inserted, sized, and managed correctly to avoid bloated file sizes, distorted proportions, and slow-loading slideshows:",
+            text: "Images make presentations more engaging and more memorable than text alone, but images must be inserted, sized, and managed correctly to avoid bloated file sizes, distorted proportions, and slow-loading slideshows:",
           },
           {
             type: "list",
             items: [
               "To insert an image: click Insert > Pictures > This Device (to insert from your computer), Online Pictures (to search the web through Bing; check each image's license before you use it), or Stock Images (for PowerPoint's built-in royalty-free image and icon library). For the team photo on the introduction slide, insert it from the company's network drive using This Device. For decorative icons on department slides, use Stock Images > Icons for clean, scalable vector icons that resize without losing quality.",
-              "Resizing images correctly maintains the aspect ratio — drag a corner handle (not a side handle) to resize. Dragging a side handle stretches or squishes the image disproportionately, which looks unprofessional. Hold Shift while dragging a corner handle to make sure the proportions stay the same. Double-clicking the image opens the Picture Format tab on the Ribbon, where you can type exact height and width values in the Size group. For more size options, open the Format Picture pane by right-clicking the image and choosing Format Picture, or by clicking the dialog box launcher in the corner of the Size group.",
-              "Cropping removes unwanted portions of an image — click the image, then click Picture Format > Crop. Black crop handles appear on the image edges. Drag the crop handles to define the area you want to keep, then press Enter or click outside the image to confirm the crop. The cropped area is not deleted — it is hidden, and you can re-crop at any time. Use 'Crop to Shape' (Picture Format > Crop > Crop to Shape) to crop an image into a circle, rectangle, or any other shape for decorative effect.",
-              "Compress images to reduce file size — presentations with many high-resolution photos can grow to 50+ MB, which makes email delivery and loading slow. Select an image, click Picture Format > Compress Pictures. Choose 'E-mail (96 ppi)' for presentations shared digitally, or 'Print (220 ppi)' for presentations that will also be printed as handouts. Uncheck 'Apply only to this picture' to compress all images in the presentation at once.",
+              "Resizing images correctly maintains the aspect ratio: drag a corner handle (not a side handle) to resize. Dragging a side handle stretches or squishes the image disproportionately, which looks unprofessional. Hold Shift while dragging a corner handle to make sure the proportions stay the same. Double-clicking the image opens the Picture Format tab on the Ribbon, where you can type exact height and width values in the Size group. For more size options, open the Format Picture pane by right-clicking the image and choosing Format Picture, or by clicking the dialog box launcher in the corner of the Size group.",
+              "Cropping removes unwanted portions of an image: click the image, then click Picture Format > Crop. Black crop handles appear on the image edges. Drag the crop handles to define the area you want to keep, then press Enter or click outside the image to confirm the crop. The cropped area is not deleted: it is hidden, and you can re-crop at any time. Use 'Crop to Shape' (Picture Format > Crop > Crop to Shape) to crop an image into a circle, rectangle, or any other shape for decorative effect.",
+              "Compress images to reduce file size: presentations with many high-resolution photos can grow to 50+ MB, which makes email delivery and loading slow. Select an image, click Picture Format > Compress Pictures. Choose 'E-mail (96 ppi)' for presentations shared digitally, or 'Print (220 ppi)' for presentations that will also be printed as handouts. Uncheck 'Apply only to this picture' to compress all images in the presentation at once.",
             ],
           },
         ],
@@ -449,14 +449,14 @@ export const module5Lessons: Lesson[] = [
         blocks: [
           {
             type: "paragraph",
-            text: "Multiple objects on a slide — images, icons, text boxes, shapes — need to be aligned and organized for a professional appearance. PowerPoint's alignment and grouping tools make precise positioning effortless:",
+            text: "Multiple objects on a slide (images, icons, text boxes, shapes) need to be aligned and organized for a professional appearance. PowerPoint's alignment and grouping tools make precise positioning effortless:",
           },
           {
             type: "list",
             items: [
               "Aligning multiple objects: select multiple objects (Shift+Click or Ctrl+Click each one), then click Picture Format or Shape Format > Arrange > Align. Choose from align left, center, right (horizontal), or top, middle, bottom (vertical). For a row of 4 department icons, use 'Align Middle' to ensure all icons share the same vertical center, then 'Distribute Horizontally' to space them evenly across the slide. These alignment tools prevent the 'placed by eye' uneven look that signals rushed work.",
-              "Grouping multiple objects binds them into one object that can be moved, resized, and formatted as a unit — select all objects you want to group, right-click, and choose 'Group.' The grouped object moves and resizes as one piece, which is essential when you have an image with an overlaid text caption or a logo with a surrounding decorative shape. Ungroup anytime by right-clicking and choosing 'Ungroup.'",
-              "Shapes in PowerPoint (Insert > Shapes) include hundreds of options — rectangles, circles, arrows, callouts, stars, banners — all of which can be filled with color, given a border, and resized or rotated freely. Shapes are commonly used as colored background blocks behind text (for contrast), as directional arrows in process diagrams, as callout bubbles pointing to specific image elements, and as decorative accent elements in the slide footer or header zone.",
+              "Grouping multiple objects binds them into one object that can be moved, resized, and formatted as a unit: select all objects you want to group, right-click, and choose 'Group.' The grouped object moves and resizes as one piece, which is essential when you have an image with an overlaid text caption or a logo with a surrounding decorative shape. Ungroup anytime by right-clicking and choosing 'Ungroup.'",
+              "Shapes in PowerPoint (Insert > Shapes) include hundreds of options (rectangles, circles, arrows, callouts, stars, banners) all of which can be filled with color, given a border, and resized or rotated freely. Shapes are commonly used as colored background blocks behind text (for contrast), as directional arrows in process diagrams, as callout bubbles pointing to specific image elements, and as decorative accent elements in the slide footer or header zone.",
             ],
           },
         ],
@@ -466,15 +466,15 @@ export const module5Lessons: Lesson[] = [
         blocks: [
           {
             type: "paragraph",
-            text: "Transitions and animations are powerful tools for directing audience attention — and the most commonly misused tools in PowerPoint. Professional presentations use them sparingly, purposefully, and conservatively:",
+            text: "Transitions and animations are powerful tools for directing audience attention, and the most commonly misused tools in PowerPoint. Professional presentations use them sparingly, purposefully, and conservatively:",
           },
           {
             type: "list",
             items: [
-              "Slide transitions are the visual effect that plays as one slide changes to the next — click the Transitions tab to see the gallery. Professional presentations use simple, subtle transitions: 'Fade,' 'Push,' or 'Wipe' are appropriate. Apply one transition style to all slides (click Transitions > Apply to All) for consistency. Set the duration to 0.5–1.0 seconds — transitions faster than 0.3 seconds are barely noticeable, while transitions slower than 2 seconds make the presenter feel like they are waiting. Never use 'Cube,' 'Orbit,' 'Honeycomb,' 'Ripple,' or any transition with a dramatic 3D effect in a professional workplace presentation.",
-              "Object animations control how individual elements appear or move on a slide — select an object and click Animations > Add Animation. Entrance animations bring objects onto the slide (Fade and Appear are the professional standard). Emphasis animations call attention to existing elements (Pulse is a subtle choice). Exit animations remove elements from the slide. Motion paths create custom movement paths across the slide. Use animations to reveal bullet points one at a time (preventing the audience from reading ahead) or to bring a diagram element in at the right moment in a spoken explanation — not for spectacle.",
-              "The Animation Pane (Animations > Animation Pane) shows all animations on the current slide in order, with timing controls for each — you can set each animation to start On Click, With Previous (simultaneously with the previous animation), or After Previous (automatically after the previous animation ends). Use the Animation Pane to sequence and fine-tune complex animated diagrams. For a simple bullet-by-bullet reveal, set all text animations to start On Click.",
-              "When NOT to use animations: never use animations in a presentation that will be distributed as a PDF (animations do not export to PDF and the slides will appear in their final state). Avoid animations in presentations viewed by audiences who may have motion sensitivity (some animated effects can trigger discomfort or dizziness). Avoid animations in formal safety or regulatory presentations — the visual busyness undermines the professional authority of the content. When in doubt, use Fade entrance animations only and no exit animations.",
+              "Slide transitions are the visual effect that plays as one slide changes to the next: click the Transitions tab to see the gallery. Professional presentations use simple, subtle transitions: 'Fade,' 'Push,' or 'Wipe' are appropriate. Apply one transition style to all slides (click Transitions > Apply to All) for consistency. Set the duration to 0.5–1.0 seconds: transitions faster than 0.3 seconds are barely noticeable, while transitions slower than 2 seconds make the presenter feel like they are waiting. Never use 'Cube,' 'Orbit,' 'Honeycomb,' 'Ripple,' or any transition with a dramatic 3D effect in a professional workplace presentation.",
+              "Object animations control how individual elements appear or move on a slide: select an object and click Animations > Add Animation. Entrance animations bring objects onto the slide (Fade and Appear are the professional standard). Emphasis animations call attention to existing elements (Pulse is a subtle choice). Exit animations remove elements from the slide. Motion paths create custom movement paths across the slide. Use animations to reveal bullet points one at a time (preventing the audience from reading ahead) or to bring a diagram element in at the right moment in a spoken explanation, not for spectacle.",
+              "The Animation Pane (Animations > Animation Pane) shows all animations on the current slide in order, with timing controls for each: you can set each animation to start On Click, With Previous (simultaneously with the previous animation), or After Previous (automatically after the previous animation ends). Use the Animation Pane to sequence and fine-tune complex animated diagrams. For a simple bullet-by-bullet reveal, set all text animations to start On Click.",
+              "When NOT to use animations: never use animations in a presentation that will be distributed as a PDF (animations do not export to PDF and the slides will appear in their final state). Avoid animations in presentations viewed by audiences who may have motion sensitivity (some animated effects can trigger discomfort or dizziness). Avoid animations in formal safety or regulatory presentations: the visual busyness undermines the professional authority of the content. When in doubt, use Fade entrance animations only and no exit animations.",
             ],
           },
         ],
@@ -484,13 +484,13 @@ export const module5Lessons: Lesson[] = [
         blocks: [
           {
             type: "paragraph",
-            text: "Video and audio add significant engagement to presentations when used purposefully — an estimator's welcome message embedded in the orientation deck, or a short instructional video clip in a customer education deck, can be more impactful than any amount of slide text:",
+            text: "Video and audio add significant engagement to presentations when used purposefully: an estimator's welcome message embedded in the orientation deck, or a short instructional video clip in a customer education deck, can be more impactful than any amount of slide text:",
           },
           {
             type: "list",
             items: [
-              "To insert a video: click Insert > Video > This Device (to embed a video file from your computer) or Online Video (to embed a YouTube or other online video by URL). Embedding a video incorporates the video file inside the .pptx file — the presentation works without an internet connection. Linking to an online video requires internet access during the presentation. For reliable workplace presentations, always embed the video rather than linking to an online source.",
-              "Video playback settings control how the video behaves during the presentation — select the video, click Video Format > Playback. Set 'Start' to 'Automatically' if the video should play as soon as the slide appears, or 'On Click' if the presenter triggers it. Check 'Loop until Stopped' for continuous playback (appropriate for showroom displays). Check 'Rewind after Playing' if the video should return to its first frame after finishing. 'Play Full Screen' expands the video to fill the screen during playback.",
+              "To insert a video: click Insert > Video > This Device (to embed a video file from your computer) or Online Video (to embed a YouTube or other online video by URL). Embedding a video incorporates the video file inside the .pptx file: the presentation works without an internet connection. Linking to an online video requires internet access during the presentation. For reliable workplace presentations, always embed the video rather than linking to an online source.",
+              "Video playback settings control how the video behaves during the presentation: select the video, click Video Format > Playback. Set 'Start' to 'Automatically' if the video should play as soon as the slide appears, or 'On Click' if the presenter triggers it. Check 'Loop until Stopped' for continuous playback (appropriate for showroom displays). Check 'Rewind after Playing' if the video should return to its first frame after finishing. 'Play Full Screen' expands the video to fill the screen during playback.",
             ],
           },
         ],
@@ -501,8 +501,8 @@ export const module5Lessons: Lesson[] = [
           {
             type: "image",
             src: "/images/office-assistant/office-apps/module-5/adding-media-and-animations/infographic.png",
-            alt: "Media, Animations, and Transitions Quick Reference — image compression steps, alignment and grouping guide, approved vs avoid transition list, animation type use cases, Animation Pane timing controls, and video embedding vs linking comparison",
-            caption: "Media, Animations, and Transitions Quick Reference — professional multimedia choices for Harborline Builders",
+            alt: "Media, Animations, and Transitions Quick Reference: image compression steps, alignment and grouping guide, approved vs avoid transition list, animation type use cases, Animation Pane timing controls, and video embedding vs linking comparison",
+            caption: "Media, Animations, and Transitions Quick Reference: professional multimedia choices for Harborline Builders",
           },
         ],
       },
@@ -512,7 +512,7 @@ export const module5Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "All images, icons, and video clips used in Harborline Builders presentations must be either owned by the company, licensed for commercial use, or sourced from royalty-free libraries. Do not copy images from Google Image Search and paste them into a presentation — the majority of search results are copyrighted and using them without a license exposes the company to potential copyright infringement claims. Use PowerPoint's built-in Stock Images library (Insert > Stock Images) for royalty-free photos and icons, or use licensed stock photo sites with a company subscription. For photos or video showing actual customers or the inside of their homes, get the customer's written permission before using them in any presentation, even an internal staff meeting.",
+            text: "All images, icons, and video clips used in Harborline Builders presentations must be either owned by the company, licensed for commercial use, or sourced from royalty-free libraries. Do not copy images from Google Image Search and paste them into a presentation: the majority of search results are copyrighted and using them without a license exposes the company to potential copyright infringement claims. Use PowerPoint's built-in Stock Images library (Insert > Stock Images) for royalty-free photos and icons, or use licensed stock photo sites with a company subscription. For photos or video showing actual customers or the inside of their homes, get the customer's written permission before using them in any presentation, even an internal staff meeting.",
           },
         ],
       },
@@ -546,7 +546,7 @@ export const module5Lessons: Lesson[] = [
     challenge: [
       {
         type: "paragraph",
-        text: "Enhance your Harborline Builders orientation presentation with professional media, a purposeful animation sequence, and a consistent transition — demonstrating that you can add visual interest without sacrificing professionalism.",
+        text: "Enhance your Harborline Builders orientation presentation with professional media, a purposeful animation sequence, and a consistent transition: demonstrating that you can add visual interest without sacrificing professionalism.",
       },
       {
         type: "list",
@@ -555,7 +555,7 @@ export const module5Lessons: Lesson[] = [
           "On the Title Slide (slide 1), insert a professional stock image from PowerPoint's Insert > Stock Images library that evokes a construction office or team environment. Resize it to fill the right half of the slide, crop it to a rectangle shape, and apply a subtle picture effect (Soft Edge). Add a colored shape rectangle over the left half as a background for the title text.",
           "On the 'Estimator and Staff Directory' slide, insert 3 placeholder icons (one per fictional estimator) from Insert > Stock Images > Icons using a person or professional icon. Align all 3 icons using the Align > Distribute Horizontally tool. Group each icon with a text box containing the estimator's name and specialty below it.",
           "Apply a 'Fade' transition to all 10 slides (Transitions > Fade > Apply to All) with a duration of 0.75 seconds. Verify no other transitions are applied to any slide.",
-          "On the 'Customer Communication Standards' slide (or equivalent content slide), add Fade entrance animations to each bullet point that trigger On Click — so the presenter reveals one bullet at a time. Open the Animation Pane and confirm all 4–6 bullets appear in the correct order. Preview the animations using the Play All button.",
+          "On the 'Customer Communication Standards' slide (or equivalent content slide), add Fade entrance animations to each bullet point that trigger On Click, so the presenter reveals one bullet at a time. Open the Animation Pane and confirm all 4–6 bullets appear in the correct order. Preview the animations using the Play All button.",
           "Insert a short video placeholder: on slide 1 or slide 2, insert an online YouTube video (search for a general 'welcome to the team' or construction office video). Set playback to On Click. Test the video plays within the presentation. Compress all images in the file (Picture Format > Compress Pictures > E-mail 96 ppi). Save as 'Staff Orientation – With Media – Harborline Builders.pptx.'",
         ],
       },
@@ -578,39 +578,39 @@ export const module5Lessons: Lesson[] = [
     slides: [
       {
         src: "/images/office-assistant/office-apps/module-5/presenting-and-delivery/slide-01.jpg",
-        alt: "Starting a Slide Show — from beginning (F5), from current slide (Shift+F5), and setup options",
+        alt: "Starting a Slide Show: from beginning (F5), from current slide (Shift+F5), and setup options",
       },
       {
         src: "/images/office-assistant/office-apps/module-5/presenting-and-delivery/slide-02.jpg",
-        alt: "Presenter View — current slide, next slide preview, speaker notes, timer, and laser pointer",
+        alt: "Presenter View: current slide, next slide preview, speaker notes, timer, and laser pointer",
       },
       {
         src: "/images/office-assistant/office-apps/module-5/presenting-and-delivery/slide-03.jpg",
-        alt: "Keyboard Shortcuts During Presentation — B, W, Escape, arrow keys, Ctrl+P for pen",
+        alt: "Keyboard Shortcuts During Presentation: B, W, Escape, arrow keys, Ctrl+P for pen",
       },
       {
         src: "/images/office-assistant/office-apps/module-5/presenting-and-delivery/slide-04.jpg",
-        alt: "Custom Slide Range — presenting only a subset of slides without deleting the rest",
+        alt: "Custom Slide Range: presenting only a subset of slides without deleting the rest",
       },
       {
         src: "/images/office-assistant/office-apps/module-5/presenting-and-delivery/slide-05.jpg",
-        alt: "Hiding Slides — keeping backup slides in the deck without showing them by default",
+        alt: "Hiding Slides: keeping backup slides in the deck without showing them by default",
       },
       {
         src: "/images/office-assistant/office-apps/module-5/presenting-and-delivery/slide-06.jpg",
-        alt: "Rehearse Timings — recording per-slide timing for auto-advance presentations",
+        alt: "Rehearse Timings: recording per-slide timing for auto-advance presentations",
       },
       {
         src: "/images/office-assistant/office-apps/module-5/presenting-and-delivery/slide-07.jpg",
-        alt: "Printing Handouts — 1, 2, 3, 4, 6, and 9 slides per page layout options",
+        alt: "Printing Handouts: 1, 2, 3, 4, 6, and 9 slides per page layout options",
       },
       {
         src: "/images/office-assistant/office-apps/module-5/presenting-and-delivery/slide-08.jpg",
-        alt: "Exporting as Video and Packaging for USB — distribution options for offline delivery",
+        alt: "Exporting as Video and Packaging for USB: distribution options for offline delivery",
       },
       {
         src: "/images/office-assistant/office-apps/module-5/presenting-and-delivery/slide-09.jpg",
-        alt: "Knowledge Check — selecting the correct delivery setting for a given presentation scenario",
+        alt: "Knowledge Check: selecting the correct delivery setting for a given presentation scenario",
       },
     ],
 
@@ -630,15 +630,15 @@ export const module5Lessons: Lesson[] = [
         blocks: [
           {
             type: "paragraph",
-            text: "Presenter View is the professional delivery standard — it separates what the audience sees (the full-screen slide) from what the presenter sees (a control panel with notes, next slide preview, and timer). Setting it up correctly before a presentation takes 2 minutes and prevents the embarrassing situation of your notes being projected on the screen:",
+            text: "Presenter View is the professional delivery standard: it separates what the audience sees (the full-screen slide) from what the presenter sees (a control panel with notes, next slide preview, and timer). Setting it up correctly before a presentation takes 2 minutes and prevents the embarrassing situation of your notes being projected on the screen:",
           },
           {
             type: "list",
             items: [
               "To enable Presenter View: connect a second monitor or projector, go to the Slide Show tab > Monitors group > check 'Use Presenter View.' When you start the slideshow, your laptop shows the Presenter View panel while the projector shows the full-screen slide. The Presenter View panel displays: the current slide (large, centered), the next slide thumbnail (upper right), the full speaker notes for the current slide (scrollable, large text), a slide counter, and a timer showing elapsed time.",
-              "Pressing F5 starts the slideshow from Slide 1. Pressing Shift+F5 starts from the currently selected slide — useful for rehearsing a specific section or resuming a presentation you paused mid-way. Press Escape at any time to exit the slideshow and return to the editing view.",
-              "Keyboard shortcuts during a live presentation keep the presenter's attention on the audience rather than the laptop — arrow keys (right, left, up, down) advance or go back one slide. Pressing B blacks out the screen (shows a black slide), useful during discussion breaks when you want to remove the visual distraction without stopping the presentation. Pressing W whites out the screen (shows a white slide). Press B or W again to return to the current slide. Pressing Ctrl+P activates the Pen tool, turning the cursor into a virtual pen for circling or underlining elements on the slide during discussion.",
-              "The Laser Pointer (press Ctrl+L or right-click during presentation and choose 'Laser Pointer') turns the cursor into a bright red dot that visually highlights where on the slide you are pointing — far more effective than trying to point with a mouse cursor. The Highlighter (right-click > Pointer Options > Highlighter) lets you draw colored highlights directly on the slide during the presentation.",
+              "Pressing F5 starts the slideshow from Slide 1. Pressing Shift+F5 starts from the currently selected slide: useful for rehearsing a specific section or resuming a presentation you paused mid-way. Press Escape at any time to exit the slideshow and return to the editing view.",
+              "Keyboard shortcuts during a live presentation keep the presenter's attention on the audience rather than the laptop: arrow keys (right, left, up, down) advance or go back one slide. Pressing B blacks out the screen (shows a black slide), useful during discussion breaks when you want to remove the visual distraction without stopping the presentation. Pressing W whites out the screen (shows a white slide). Press B or W again to return to the current slide. Pressing Ctrl+P activates the Pen tool, turning the cursor into a virtual pen for circling or underlining elements on the slide during discussion.",
+              "The Laser Pointer (press Ctrl+L or right-click during presentation and choose 'Laser Pointer') turns the cursor into a bright red dot that visually highlights where on the slide you are pointing: far more effective than trying to point with a mouse cursor. The Highlighter (right-click > Pointer Options > Highlighter) lets you draw colored highlights directly on the slide during the presentation.",
             ],
           },
         ],
@@ -648,14 +648,14 @@ export const module5Lessons: Lesson[] = [
         blocks: [
           {
             type: "paragraph",
-            text: "Professional presenters always have more slides than they present — backup slides, detail slides, appendix data — and need precise control over which slides the audience sees and in what order:",
+            text: "Professional presenters always have more slides than they present (backup slides, detail slides, appendix data) and need precise control over which slides the audience sees and in what order:",
           },
           {
             type: "list",
             items: [
-              "Custom Slide Show lets you define a named subset of slides to present without the rest — go to Slide Show > Custom Slide Show > Custom Shows > New. Name your show (e.g., 'Orientation – Short Version'), add the slides you want to include in order, and click OK. Run the custom show by going back to Slide Show > Custom Slide Show and selecting your named show. This is useful when you have one deck but need to present different subsets to different audiences (e.g., the full 10-slide orientation for new hires, but only slides 1–5 for a brief 5-minute overview for returning staff).",
-              "Hiding slides keeps them in the file but skips them during the normal slideshow — right-click the slide thumbnail in the Slide Panel and choose 'Hide Slide.' Hidden slides are shown with a strikethrough number in the panel. During the presentation, hidden slides are automatically skipped. You can still jump to a hidden slide manually by pressing the slide number key and Enter. Hide slide 8 for the orientation presentation (which is under revision) so it does not appear in the normal flow but remains in the file for future use.",
-              "Rehearse Timings records how long you spend on each slide — go to Slide Show > Rehearse Timings and PowerPoint starts the slideshow with a timer visible. Click through your presentation as you would in real life, speaking through each slide. When done, PowerPoint saves the per-slide timings and asks if you want to use them for auto-advance. If you accept, the slideshow will automatically advance to the next slide after the recorded time, without requiring clicks — appropriate for kiosk or unattended loop presentations. For live presenter-led presentations, do not use auto-advance timing.",
+              "Custom Slide Show lets you define a named subset of slides to present without the rest: go to Slide Show > Custom Slide Show > Custom Shows > New. Name your show (e.g., 'Orientation – Short Version'), add the slides you want to include in order, and click OK. Run the custom show by going back to Slide Show > Custom Slide Show and selecting your named show. This is useful when you have one deck but need to present different subsets to different audiences (e.g., the full 10-slide orientation for new hires, but only slides 1–5 for a brief 5-minute overview for returning staff).",
+              "Hiding slides keeps them in the file but skips them during the normal slideshow: right-click the slide thumbnail in the Slide Panel and choose 'Hide Slide.' Hidden slides are shown with a strikethrough number in the panel. During the presentation, hidden slides are automatically skipped. You can still jump to a hidden slide manually by pressing the slide number key and Enter. Hide slide 8 for the orientation presentation (which is under revision) so it does not appear in the normal flow but remains in the file for future use.",
+              "Rehearse Timings records how long you spend on each slide: go to Slide Show > Rehearse Timings and PowerPoint starts the slideshow with a timer visible. Click through your presentation as you would in real life, speaking through each slide. When done, PowerPoint saves the per-slide timings and asks if you want to use them for auto-advance. If you accept, the slideshow will automatically advance to the next slide after the recorded time, without requiring clicks: appropriate for kiosk or unattended loop presentations. For live presenter-led presentations, do not use auto-advance timing.",
             ],
           },
         ],
@@ -665,15 +665,15 @@ export const module5Lessons: Lesson[] = [
         blocks: [
           {
             type: "paragraph",
-            text: "Distributing a presentation before or after a meeting in an appropriate format is as important as delivering it well — the right format makes the content accessible to people who were not present and serves as a reference document after the meeting:",
+            text: "Distributing a presentation before or after a meeting in an appropriate format is as important as delivering it well: the right format makes the content accessible to people who were not present and serves as a reference document after the meeting:",
           },
           {
             type: "list",
             items: [
-              "Printing handouts: press Ctrl+P to open the Print dialog. In the 'Settings' section, click the 'Full Page Slides' dropdown and choose from Handouts options: 1, 2, 3, 4, 6, or 9 slides per page. The 3-slides-per-page handout is the professional standard for presenter-led meetings — it shows 3 slides in a column on the left with horizontal lines for note-taking on the right. For a reference handout to be filed after the meeting, 6 or 9 slides per page saves paper while still showing all content legibly.",
-              "Export as PDF: File > Export > Create PDF/XPS produces a static PDF with one slide per page (or per the handout layout if you set it in the print dialog). PDF is the appropriate format for emailing the presentation to someone who needs to read it but not run the slideshow. Confirm animations and transitions are not preserved in PDF — each slide appears in its final state.",
+              "Printing handouts: press Ctrl+P to open the Print dialog. In the 'Settings' section, click the 'Full Page Slides' dropdown and choose from Handouts options: 1, 2, 3, 4, 6, or 9 slides per page. The 3-slides-per-page handout is the professional standard for presenter-led meetings: it shows 3 slides in a column on the left with horizontal lines for note-taking on the right. For a reference handout to be filed after the meeting, 6 or 9 slides per page saves paper while still showing all content legibly.",
+              "Export as PDF: File > Export > Create PDF/XPS produces a static PDF with one slide per page (or per the handout layout if you set it in the print dialog). PDF is the appropriate format for emailing the presentation to someone who needs to read it but not run the slideshow. Confirm animations and transitions are not preserved in PDF: each slide appears in its final state.",
               "Export as Video: File > Export > Create a Video converts the entire presentation (including animations and transitions) into an MP4 video file. This is ideal for customer showroom kiosks, online training content, and recorded webinars. Set the video quality (Full HD (1080p) for screen display, HD (720p) for email distribution) and the seconds per slide for any slides without timed animations.",
-              "Package for CD/USB: File > Export > Package Presentation for CD bundles the presentation file and all linked media files (videos, custom fonts) into one folder that can be copied to a USB drive. This ensures the presentation runs correctly on any computer — even one without the specific fonts or media files installed. Use this when presenting from an unfamiliar conference room computer.",
+              "Package for CD/USB: File > Export > Package Presentation for CD bundles the presentation file and all linked media files (videos, custom fonts) into one folder that can be copied to a USB drive. This ensures the presentation runs correctly on any computer, even one without the specific fonts or media files installed. Use this when presenting from an unfamiliar conference room computer.",
             ],
           },
         ],
@@ -684,8 +684,8 @@ export const module5Lessons: Lesson[] = [
           {
             type: "image",
             src: "/images/office-assistant/office-apps/module-5/presenting-and-delivery/infographic.png",
-            alt: "Presentation Delivery Quick Reference — Presenter View layout diagram, keyboard shortcuts reference card, Custom Slide Show creation steps, Hide Slide indicator guide, Rehearse Timings workflow, handout layout options comparison, and export format selection guide",
-            caption: "Presentation Delivery Quick Reference — from Presenter View to USB packaging",
+            alt: "Presentation Delivery Quick Reference: Presenter View layout diagram, keyboard shortcuts reference card, Custom Slide Show creation steps, Hide Slide indicator guide, Rehearse Timings workflow, handout layout options comparison, and export format selection guide",
+            caption: "Presentation Delivery Quick Reference: from Presenter View to USB packaging",
           },
         ],
       },
@@ -695,7 +695,7 @@ export const module5Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "Before presenting in a conference room or external venue, always test the setup — connect to the projector, start the slideshow in Presenter View, and verify that notes appear on your laptop screen rather than the projected display. If Presenter View is not available (single-display setup), print your speaker notes (File > Print > Notes Pages layout) and place them beside the keyboard. Never rely on reading projected speaker notes aloud to the audience — it is unprofessional and signals poor preparation. If presenting a Harborline Builders deck to an external audience (a customer group, a work order partner meeting, or a community home show), review the deck for any internal-only information (financial data, staff performance, operational metrics) that should not be shared externally, and create a separate external version if needed.",
+            text: "Before presenting in a conference room or external venue, always test the setup: connect to the projector, start the slideshow in Presenter View, and verify that notes appear on your laptop screen rather than the projected display. If Presenter View is not available (single-display setup), print your speaker notes (File > Print > Notes Pages layout) and place them beside the keyboard. Never rely on reading projected speaker notes aloud to the audience: it is unprofessional and signals poor preparation. If presenting a Harborline Builders deck to an external audience (a customer group, a work order partner meeting, or a community home show), review the deck for any internal-only information (financial data, staff performance, operational metrics) that should not be shared externally, and create a separate external version if needed.",
           },
         ],
       },
@@ -704,7 +704,7 @@ export const module5Lessons: Lesson[] = [
         blocks: [
           {
             type: "tip",
-            text: "AI Task: Ask an AI assistant: 'Write detailed speaker notes for the first 5 slides of a new staff orientation presentation at a construction office. The slide titles are: (1) Welcome to Harborline Builders, (2) Our Culture and Mission, (3) Office Layout and Access, (4) Privacy Basics for New Staff, (5) Your First Day — What to Expect. For each slide, write 3–5 sentences of natural, conversational presenter script that I can read comfortably during the presentation.' Add the generated speaker notes to your orientation deck, then rehearse the presentation using Slide Show > Rehearse Timings and note how long it takes.",
+            text: "AI Task: Ask an AI assistant: 'Write detailed speaker notes for the first 5 slides of a new staff orientation presentation at a construction office. The slide titles are: (1) Welcome to Harborline Builders, (2) Our Culture and Mission, (3) Office Layout and Access, (4) Privacy Basics for New Staff, (5) Your First Day, What to Expect. For each slide, write 3–5 sentences of natural, conversational presenter script that I can read comfortably during the presentation.' Add the generated speaker notes to your orientation deck, then rehearse the presentation using Slide Show > Rehearse Timings and note how long it takes.",
           },
         ],
       },
@@ -715,10 +715,10 @@ export const module5Lessons: Lesson[] = [
             type: "knowledge-check",
             question: "During a live presentation at Harborline Builders, the estimator owner asks a question that requires a 5-minute discussion. You want to black out the projection screen so the audience focuses on the conversation rather than the slide. Which keyboard shortcut does this?",
             options: [
-              "Escape — to exit the slideshow",
-              "B — to display a black screen and resume with B or any key",
-              "Ctrl+P — to activate the pen tool",
-              "F5 — to restart the slideshow from the beginning",
+              "Escape: to exit the slideshow",
+              "B: to display a black screen and resume with B or any key",
+              "Ctrl+P: to activate the pen tool",
+              "F5: to restart the slideshow from the beginning",
             ],
             correctIndex: 1,
           },
@@ -736,7 +736,7 @@ export const module5Lessons: Lesson[] = [
         ordered: true,
         items: [
           "Open your orientation presentation. Hide slide 8 (whichever slide you marked as 'under revision' earlier). Confirm the slide shows a strikethrough number in the slide panel and verify it is skipped during a test slideshow run.",
-          "Create a Custom Slide Show named 'Orientation — Short Version' containing only slides 1, 2, 3, 4, and 10 (Welcome, Culture, Office Layout, Privacy Basics, and Next Steps). Test the custom show by running it via Slide Show > Custom Slide Show.",
+          "Create a Custom Slide Show named 'Orientation: Short Version' containing only slides 1, 2, 3, 4, and 10 (Welcome, Culture, Office Layout, Privacy Basics, and Next Steps). Test the custom show by running it via Slide Show > Custom Slide Show.",
           "Run Slide Show > Rehearse Timings. Present all visible slides (not hidden slide 8) at a natural pace, spending at least 20 seconds per slide. When finished, save the timings but do NOT set them as the auto-advance timing (decline that option). Note in a text document the total time recorded.",
           "Print the presentation as handouts: use the 3-slides-per-page layout. Take a screenshot of the Print Preview showing the 3-per-page layout with note lines. Then change to Notes Pages layout and screenshot that as well to show speaker notes included.",
           "Export the full presentation (all 10 slides, not the custom show) as a PDF named 'Staff Orientation PDF – Harborline Builders.pdf.' Export a second copy using File > Export > Package Presentation for CD into a folder named 'Orientation USB Package.' Verify the folder contains the .pptx file and any media.",
@@ -745,7 +745,7 @@ export const module5Lessons: Lesson[] = [
       {
         type: "callout",
         variant: "success",
-        text: "Deliverable: Submit to your instructor: (1) the .pptx file with hidden slide 8 and Custom Slide Show configured, (2) the PDF export, (3) the USB package folder (zipped), and (4) two screenshots (3-per-page handout preview and Notes Pages preview). Your submission confirms you can configure a presentation for live delivery, export it in multiple formats, and package it for offline distribution — a complete professional presentation workflow.",
+        text: "Deliverable: Submit to your instructor: (1) the .pptx file with hidden slide 8 and Custom Slide Show configured, (2) the PDF export, (3) the USB package folder (zipped), and (4) two screenshots (3-per-page handout preview and Notes Pages preview). Your submission confirms you can configure a presentation for live delivery, export it in multiple formats, and package it for offline distribution: a complete professional presentation workflow.",
       },
     ],
   },
@@ -754,14 +754,14 @@ export const module5Lessons: Lesson[] = [
     slug: "powerpoint-capstone",
     title: "Hands-On: Build a Staff Orientation Presentation",
     description:
-      "Apply every PowerPoint skill in a single complete capstone project — build a polished 10-slide staff orientation presentation for Harborline Builders, complete with theme, SmartArt, images, animations, speaker notes, and PDF export.",
+      "Apply every PowerPoint skill in a single complete capstone project: build a polished 10-slide staff orientation presentation for Harborline Builders, complete with theme, SmartArt, images, animations, speaker notes, and PDF export.",
     duration: "30 min",
     videoUrl: "https://www.youtube.com/embed/UmOJXAr_riE",
 
     slides: [
       {
         src: "/images/office-assistant/office-apps/module-5/powerpoint-capstone/slide-01.jpg",
-        alt: "10-Slide Orientation Deck Structure — the complete slide flow from Welcome to Next Steps",
+        alt: "10-Slide Orientation Deck Structure: the complete slide flow from Welcome to Next Steps",
       },
       {
         src: "/images/office-assistant/office-apps/module-5/powerpoint-capstone/slide-02.jpg",
@@ -769,23 +769,23 @@ export const module5Lessons: Lesson[] = [
       },
       {
         src: "/images/office-assistant/office-apps/module-5/powerpoint-capstone/slide-03.jpg",
-        alt: "SmartArt for the Agenda Slide — converting the topic list to a visual diagram",
+        alt: "SmartArt for the Agenda Slide: converting the topic list to a visual diagram",
       },
       {
         src: "/images/office-assistant/office-apps/module-5/powerpoint-capstone/slide-04.jpg",
-        alt: "Team Photo Placeholder and Department Icons — visual storytelling on the intro slide",
+        alt: "Team Photo Placeholder and Department Icons: visual storytelling on the intro slide",
       },
       {
         src: "/images/office-assistant/office-apps/module-5/powerpoint-capstone/slide-05.jpg",
-        alt: "Slide Transitions and On-Click Bullet Animations — consistent, minimal effects",
+        alt: "Slide Transitions and On-Click Bullet Animations: consistent, minimal effects",
       },
       {
         src: "/images/office-assistant/office-apps/module-5/powerpoint-capstone/slide-06.jpg",
-        alt: "Speaker Notes on Every Slide — presenter script for confident delivery",
+        alt: "Speaker Notes on Every Slide: presenter script for confident delivery",
       },
       {
         src: "/images/office-assistant/office-apps/module-5/powerpoint-capstone/slide-07.jpg",
-        alt: "Configuring Presenter View — dual-display setup for live delivery",
+        alt: "Configuring Presenter View: dual-display setup for live delivery",
       },
       {
         src: "/images/office-assistant/office-apps/module-5/powerpoint-capstone/slide-08.jpg",
@@ -793,7 +793,7 @@ export const module5Lessons: Lesson[] = [
       },
       {
         src: "/images/office-assistant/office-apps/module-5/powerpoint-capstone/slide-09.jpg",
-        alt: "Knowledge Check — reviewing the complete PowerPoint capstone workflow",
+        alt: "Knowledge Check: reviewing the complete PowerPoint capstone workflow",
       },
     ],
 
@@ -804,7 +804,7 @@ export const module5Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "The office manager at Harborline Builders has given you full ownership of the new staff orientation presentation. Four new employees are starting next Monday and they need a professional, informative, visually engaging 10-slide orientation deck delivered in three formats: as a .pptx for live presentation, as a PDF emailed to new hires before their start date, and as a packaged folder on the conference room USB drive as backup. You have all the skills you need — this capstone is the integration challenge that proves it.",
+            text: "The office manager at Harborline Builders has given you full ownership of the new staff orientation presentation. Four new employees are starting next Monday and they need a professional, informative, visually engaging 10-slide orientation deck delivered in three formats: as a .pptx for live presentation, as a PDF emailed to new hires before their start date, and as a packaged folder on the conference room USB drive as backup. You have all the skills you need: this capstone is the integration challenge that proves it.",
           },
         ],
       },
@@ -813,21 +813,21 @@ export const module5Lessons: Lesson[] = [
         blocks: [
           {
             type: "paragraph",
-            text: "A well-structured orientation deck follows a logical progression — opening with warmth, moving through essential information, and closing with clear next steps. Every slide should earn its place in the deck by serving a specific purpose for the new employee:",
+            text: "A well-structured orientation deck follows a logical progression: opening with warmth, moving through essential information, and closing with clear next steps. Every slide should earn its place in the deck by serving a specific purpose for the new employee:",
           },
           {
             type: "list",
             items: [
-              "Slide 1 — Welcome: Title Slide layout with 'Welcome to Harborline Builders,' the date, and a professional stock image of a finished kitchen or a crew at work. This is the first thing new employees see when they walk into the orientation room — it should project warmth, professionalism, and pride in the organization.",
-              "Slide 2 — Agenda: Title and Content layout with a SmartArt 'Vertical Box List' or 'Basic Block List' showing all 8 topics to be covered in order. This orients new hires to the structure of the session and sets their expectations for the next 45 minutes.",
-              "Slide 3 — About Harborline Builders: a brief history (year founded, specialties offered, customer volume, staff count). Maximum 5 bullet points following the 6×6 rule. This gives new employees context for the organization they are joining.",
-              "Slide 4 — Meet the Team: a grid of name/title labels for each estimator and department head. If available, include stock icon placeholders for photos. New hires need to know who's who from day one.",
-              "Slide 5 — Office Policies: 5–6 key policies every new employee must know immediately (dress code, break schedule, personal device policy, parking, attendance/punctuality). Formatted as a clean numbered list.",
-              "Slide 6 — Key Systems Overview: icons representing each major system — JobTrack job management software, phone system, scheduling software, email/calendar. One icon + system name + one-sentence description per system. This is where a department icon SmartArt visual shines.",
-              "Slide 7 — Customer Communication Standards: 4–5 standards in bullet form (greet by name, escort don't direct, use plain language, protect customer details). Apply On-Click entrance animations to reveal each standard one at a time during the verbal explanation.",
-              "Slide 8 — Customer Privacy Basics: 3 key reminders (never discuss customer info in public areas, always log out of JobTrack, report any potential breach immediately). Use a bold, high-contrast design with a warning icon to signal importance.",
-              "Slide 9 — Contact Information: a reference table with key contacts — office manager, crew lead manager, scheduling coordinator, billing coordinator — with name, extension, and email. This slide should be designed for readability as a handout printout.",
-              "Slide 10 — Your First Day — Welcome Message: a warm closing slide with a short welcome quote or message from the estimator owner, the company's mission statement, and the presenter's contact information for follow-up questions.",
+              "Slide 1. Welcome: Title Slide layout with 'Welcome to Harborline Builders,' the date, and a professional stock image of a finished kitchen or a crew at work. This is the first thing new employees see when they walk into the orientation room: it should project warmth, professionalism, and pride in the organization.",
+              "Slide 2. Agenda: Title and Content layout with a SmartArt 'Vertical Box List' or 'Basic Block List' showing all 8 topics to be covered in order. This orients new hires to the structure of the session and sets their expectations for the next 45 minutes.",
+              "Slide 3. About Harborline Builders: a brief history (year founded, specialties offered, customer volume, staff count). Maximum 5 bullet points following the 6×6 rule. This gives new employees context for the organization they are joining.",
+              "Slide 4. Meet the Team: a grid of name/title labels for each estimator and department head. If available, include stock icon placeholders for photos. New hires need to know who's who from day one.",
+              "Slide 5. Office Policies: 5–6 key policies every new employee must know immediately (dress code, break schedule, personal device policy, parking, attendance/punctuality). Formatted as a clean numbered list.",
+              "Slide 6. Key Systems Overview: icons representing each major system, JobTrack job management software, phone system, scheduling software, email/calendar. One icon + system name + one-sentence description per system. This is where a department icon SmartArt visual shines.",
+              "Slide 7. Customer Communication Standards: 4–5 standards in bullet form (greet by name, escort don't direct, use plain language, protect customer details). Apply On-Click entrance animations to reveal each standard one at a time during the verbal explanation.",
+              "Slide 8. Customer Privacy Basics: 3 key reminders (never discuss customer info in public areas, always log out of JobTrack, report any potential breach immediately). Use a bold, high-contrast design with a warning icon to signal importance.",
+              "Slide 9. Contact Information: a reference table with key contacts (office manager, crew lead manager, scheduling coordinator, billing coordinator) with name, extension, and email. This slide should be designed for readability as a handout printout.",
+              "Slide 10. Your First Day: Welcome Message: a warm closing slide with a short welcome quote or message from the estimator owner, the company's mission statement, and the presenter's contact information for follow-up questions.",
             ],
           },
         ],
@@ -837,7 +837,7 @@ export const module5Lessons: Lesson[] = [
         blocks: [
           {
             type: "paragraph",
-            text: "To earn a passing grade on this capstone, your presentation must meet all of the following professional quality standards — the same standards that would be applied by a supervisor reviewing a real deliverable before a real orientation session:",
+            text: "To earn a passing grade on this capstone, your presentation must meet all of the following professional quality standards: the same standards that would be applied by a supervisor reviewing a real deliverable before a real orientation session:",
           },
           {
             type: "list",
@@ -846,7 +846,7 @@ export const module5Lessons: Lesson[] = [
               "6×6 compliance: every content slide must have 6 or fewer text lines and 6 or fewer words per line. Any slide that exceeds this after editing must have the excess content moved to speaker notes. This cannot be waived.",
               "Speaker notes on every slide: at least 2 sentences of presenter script in the Notes Panel for every one of the 10 slides. These notes should be detailed enough that a different presenter could deliver the deck cold without needing additional preparation.",
               "SmartArt on the agenda slide, consistent Fade transitions on all slides, and On-Click reveal animations on slides 7 (Customer Communication Standards) and 8 (Privacy Basics).",
-              "PDF export and .ppsx export both completed and verified — open each file to confirm they render correctly before submission.",
+              "PDF export and .ppsx export both completed and verified: open each file to confirm they render correctly before submission.",
             ],
           },
         ],
@@ -861,11 +861,11 @@ export const module5Lessons: Lesson[] = [
           {
             type: "list",
             items: [
-              "File is accessible on the conference room laptop — stored on the network drive, USB backup packaged, or both. Do not rely on a single access point for a time-critical presentation.",
-              "Slideshow runs from beginning to end without errors — test every slide in Presenter View to confirm all animations fire correctly, all transitions play, and no '#' reference errors appear where images or text should be.",
-              "Presenter View is configured correctly — start the slideshow in Presenter View and confirm that speaker notes appear on the laptop screen, not the projected display.",
-              "Handouts are printed and stapled — 3-per-page handout layout, one packet per attendee, printed before the orientation room opens.",
-              "PDF version was emailed to new hires the business day before orientation — confirm receipt by checking the Sent folder in Outlook.",
+              "File is accessible on the conference room laptop: stored on the network drive, USB backup packaged, or both. Do not rely on a single access point for a time-critical presentation.",
+              "Slideshow runs from beginning to end without errors: test every slide in Presenter View to confirm all animations fire correctly, all transitions play, and no '#' reference errors appear where images or text should be.",
+              "Presenter View is configured correctly: start the slideshow in Presenter View and confirm that speaker notes appear on the laptop screen, not the projected display.",
+              "Handouts are printed and stapled: 3-per-page handout layout, one packet per attendee, printed before the orientation room opens.",
+              "PDF version was emailed to new hires the business day before orientation: confirm receipt by checking the Sent folder in Outlook.",
             ],
           },
         ],
@@ -876,8 +876,8 @@ export const module5Lessons: Lesson[] = [
           {
             type: "image",
             src: "/images/office-assistant/office-apps/module-5/powerpoint-capstone/infographic.png",
-            alt: "PowerPoint Capstone Quality Checklist — 10-slide structure requirements, theme and Slide Master verification steps, 6×6 compliance review guide, speaker notes requirements, animation and transition checklist, and pre-delivery verification list",
-            caption: "PowerPoint Capstone Quality Checklist — everything required for a professional orientation deck",
+            alt: "PowerPoint Capstone Quality Checklist: 10-slide structure requirements, theme and Slide Master verification steps, 6×6 compliance review guide, speaker notes requirements, animation and transition checklist, and pre-delivery verification list",
+            caption: "PowerPoint Capstone Quality Checklist: everything required for a professional orientation deck",
           },
         ],
       },
@@ -887,7 +887,7 @@ export const module5Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "The staff orientation presentation becomes part of the official onboarding record at Harborline Builders — new employees may refer to it months after their start date for policy reminders, contact information, and system guidance. This means the content must be accurate at the time of distribution and updated whenever policies, key contacts, or systems change. If the office manager, phone system, or privacy contact information in the deck becomes outdated, new hires who consult the presentation will have incorrect information. Assign one person (the office assistant — you) as the owner of the orientation deck with a reminder to review and update it before each new hire cohort. Never distribute a presentation with outdated contact information or superseded policy language.",
+            text: "The staff orientation presentation becomes part of the official onboarding record at Harborline Builders: new employees may refer to it months after their start date for policy reminders, contact information, and system guidance. This means the content must be accurate at the time of distribution and updated whenever policies, key contacts, or systems change. If the office manager, phone system, or privacy contact information in the deck becomes outdated, new hires who consult the presentation will have incorrect information. Assign one person (the office assistant: you) as the owner of the orientation deck with a reminder to review and update it before each new hire cohort. Never distribute a presentation with outdated contact information or superseded policy language.",
           },
         ],
       },
@@ -896,7 +896,7 @@ export const module5Lessons: Lesson[] = [
         blocks: [
           {
             type: "tip",
-            text: "AI Task: Ask an AI assistant: 'Write the complete content for a 10-slide staff orientation presentation for Harborline Builders following this structure: [paste your slide titles]. For each slide, provide: the main title, 4–6 bullet points following the 6×6 rule (maximum 6 words each), and 3–4 sentences of presenter speaker notes. Keep all content professional, warm, and appropriate for a construction company's staff orientation.' Use the complete output to finalize all text content in your capstone presentation — then apply the design, themes, SmartArt, animations, and formatting on top of the AI-generated content structure.",
+            text: "AI Task: Ask an AI assistant: 'Write the complete content for a 10-slide staff orientation presentation for Harborline Builders following this structure: [paste your slide titles]. For each slide, provide: the main title, 4–6 bullet points following the 6×6 rule (maximum 6 words each), and 3–4 sentences of presenter speaker notes. Keep all content professional, warm, and appropriate for a construction company's staff orientation.' Use the complete output to finalize all text content in your capstone presentation: then apply the design, themes, SmartArt, animations, and formatting on top of the AI-generated content structure.",
           },
         ],
       },
@@ -907,7 +907,7 @@ export const module5Lessons: Lesson[] = [
             type: "knowledge-check",
             question: "Which three file formats should you produce when delivering the Harborline Builders staff orientation presentation to maximize accessibility for all use cases?",
             options: [
-              ".pptx only — one format is sufficient for all delivery needs",
+              ".pptx only: one format is sufficient for all delivery needs",
               ".pptx for live editing, .pdf for email distribution, .ppsx for kiosk/USB auto-play",
               ".doc, .xlsx, and .pptx to cover all Office applications",
               ".pdf and .jpg (individual slide images) for maximum compatibility",
@@ -921,16 +921,16 @@ export const module5Lessons: Lesson[] = [
     challenge: [
       {
         type: "paragraph",
-        text: "Build the complete, production-ready 10-slide Harborline Builders staff orientation presentation integrating every skill from this module. Your submission must include the .pptx, .ppsx, and PDF versions — all three reviewed and confirmed correct.",
+        text: "Build the complete, production-ready 10-slide Harborline Builders staff orientation presentation integrating every skill from this module. Your submission must include the .pptx, .ppsx, and PDF versions: all three reviewed and confirmed correct.",
       },
       {
         type: "list",
         ordered: true,
         items: [
-          "Build all 10 slides following the structure from this lesson (Welcome, Agenda, About Us, Meet the Team, Office Policies, Key Systems, Customer Communication Standards, Privacy Basics, Contact Information, Welcome Message). Each slide must use the correct layout (Title Slide for slide 1, Title and Content for slides 2–9, Title Only or Blank for slide 10). All content must comply with the 6×6 rule — no exceptions.",
+          "Build all 10 slides following the structure from this lesson (Welcome, Agenda, About Us, Meet the Team, Office Policies, Key Systems, Customer Communication Standards, Privacy Basics, Contact Information, Welcome Message). Each slide must use the correct layout (Title Slide for slide 1, Title and Content for slides 2–9, Title Only or Blank for slide 10). All content must comply with the 6×6 rule, no exceptions.",
           "Apply a professional theme, configure the Slide Master with 'Harborline Builders | Confidential' footer on all slides except the Title Slide, and verify consistent font size hierarchy (36pt+ titles, 24pt+ bullets) throughout all 10 slides.",
           "Add visual elements: stock image on slide 1, SmartArt agenda on slide 2, icons on slide 6 (Key Systems). Apply Fade transitions to all 10 slides. Apply On-Click entrance animations to slide 7 and slide 8 bullet points.",
-          "Add speaker notes to every one of the 10 slides — minimum 2 complete sentences per slide of presenter script. Notes should be detailed enough for a substitute presenter to deliver the session without additional preparation.",
+          "Add speaker notes to every one of the 10 slides: minimum 2 complete sentences per slide of presenter script. Notes should be detailed enough for a substitute presenter to deliver the session without additional preparation.",
           "Export: (1) Save as 'Staff Orientation – Final – Harborline Builders.pptx.' (2) Save as .ppsx (Staff Orientation – Kiosk.ppsx). (3) Export as PDF (Staff Orientation – Pre-Read – Harborline Builders.pdf). (4) Package for CD/USB into a folder named 'Orientation Delivery Package.' Open and verify each format before submitting.",
         ],
       },

@@ -67,7 +67,7 @@ export const cloudModule5Lessons: Lesson[] = [
             steps: [
               {
                 move: "Note what does work, not only what does not.",
-                why: "Outlook receiving mail proves the machine has a working internet connection. That single observation eliminates the router, the ISP, and the wireless in one step — which is most of what 'the internet is down' would have implied.",
+                why: "Outlook receiving mail proves the machine has a working internet connection. That single observation eliminates the router, the ISP, and the wireless in one step, which is most of what 'the internet is down' would have implied.",
               },
               {
                 move: "Check whether another device reaches the same service.",
@@ -75,7 +75,7 @@ export const cloudModule5Lessons: Lesson[] = [
               },
               {
                 move: "Try the service by IP address if you have it, or try a different site.",
-                why: "This separates a DNS failure from a service failure. If the name fails but the address works, DNS is the problem — a genuinely common cause that looks exactly like the site being down.",
+                why: "This separates a DNS failure from a service failure. If the name fails but the address works, DNS is the problem: a genuinely common cause that looks exactly like the site being down.",
               },
               {
                 move: "Check the vendor's status page from a working device.",
@@ -97,7 +97,7 @@ export const cloudModule5Lessons: Lesson[] = [
               "A workstation cannot load any website by name, but loads a site correctly when its numeric IP address is typed directly. What is failing?",
             options: [
               "The internet connection itself",
-              "DNS — name resolution is failing, though connectivity is fine",
+              "DNS: name resolution is failing, though connectivity is fine",
               "The web browser needs reinstalling",
               "The websites are all down simultaneously",
             ],
@@ -107,7 +107,7 @@ export const cloudModule5Lessons: Lesson[] = [
             optionRationales: [
               "The connection is demonstrably working, since the numeric address loads the site.",
               "Correct. Connectivity is fine; name resolution is broken.",
-              "The browser is functioning — it successfully loaded a page by address.",
+              "The browser is functioning: it successfully loaded a page by address.",
               "Every site failing at once while direct addresses work points to name resolution, not to the sites themselves.",
             ],
           },
@@ -155,7 +155,7 @@ export const cloudModule5Lessons: Lesson[] = [
           },
           {
             type: "paragraph",
-            text: "A LAN is a local area network — the devices in one location, connected to each other, typically owned and managed by the organization. A WAN is a wide area network spanning locations, usually over infrastructure someone else owns. The internet is the largest WAN there is.",
+            text: "A LAN is a local area network: the devices in one location, connected to each other, typically owned and managed by the organization. A WAN is a wide area network spanning locations, usually over infrastructure someone else owns. The internet is the largest WAN there is.",
           },
           {
             type: "table",
@@ -172,7 +172,7 @@ export const cloudModule5Lessons: Lesson[] = [
           },
           {
             type: "paragraph",
-            text: "Inside a LAN, each device has an IP address. A switch forwards traffic to the intended recipient rather than broadcasting it to everyone, which is what makes a switched network both fast and reasonably private. The router is the boundary — it connects the LAN to everything beyond it and decides what may cross.",
+            text: "Inside a LAN, each device has an IP address. A switch forwards traffic to the intended recipient rather than broadcasting it to everyone, which is what makes a switched network both fast and reasonably private. The router is the boundary: it connects the LAN to everything beyond it and decides what may cross.",
           },
           {
             type: "table",
@@ -189,7 +189,7 @@ export const cloudModule5Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "The two offices are connected across the internet using a VPN, which encrypts traffic so it crosses public infrastructure safely. This gives the company a private link at a fraction of the cost of a dedicated line — and for traffic that may include customer information, the encryption is a requirement rather than an optimization.",
+            text: "The two offices are connected across the internet using a VPN, which encrypts traffic so it crosses public infrastructure safely. This gives the company a private link at a fraction of the cost of a dedicated line, and for traffic that may include customer information, the encryption is a requirement rather than an optimization.",
           },
           {
             type: "knowledge-check",
@@ -207,7 +207,7 @@ export const cloudModule5Lessons: Lesson[] = [
             optionRationales: [
               "A VPN adds encryption overhead, so it is marginally slower rather than faster.",
               "Correct. It creates an encrypted tunnel over public infrastructure.",
-              "No new cabling is involved — that is precisely the cost advantage over a dedicated line.",
+              "No new cabling is involved: that is precisely the cost advantage over a dedicated line.",
               "Each office still pays for its own internet service.",
             ],
           },

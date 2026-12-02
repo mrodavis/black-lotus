@@ -63,25 +63,25 @@ const m1: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "Retaliation for raising a safety concern is illegal, and there is a deadline. A complaint about retaliation under the OSH Act must generally be filed within 30 days of the retaliatory act — that window is short and it is not widely known. If you are disciplined or dismissed after raising a hazard, act quickly rather than waiting to see whether things settle down.",
+            text: "Retaliation for raising a safety concern is illegal, and there is a deadline. A complaint about retaliation under the OSH Act must generally be filed within 30 days of the retaliatory act: that window is short and it is not widely known. If you are disciplined or dismissed after raising a hazard, act quickly rather than waiting to see whether things settle down.",
           },
           {
             type: "paragraph",
-            text: "You may file a safety complaint with OSHA and request that your name not be revealed to your employer. Complaints can be filed online, by phone, by mail, or in person at an area office. You do not need to prove the violation — describing what you have seen is enough to prompt a review.",
+            text: "You may file a safety complaint with OSHA and request that your name not be revealed to your employer. Complaints can be filed online, by phone, by mail, or in person at an area office. You do not need to prove the violation: describing what you have seen is enough to prompt a review.",
           },
           {
             type: "knowledge-check",
             question:
               "Your employer tells you that you must buy your own hard hat and safety glasses. Is that correct?",
             options: [
-              "Yes — PPE is a personal expense",
-              "No — most required PPE must be provided by the employer at no cost, with limited exceptions such as ordinary safety-toe footwear and prescription eyewear",
+              "Yes, PPE is a personal expense",
+              "No, most required PPE must be provided by the employer at no cost, with limited exceptions such as ordinary safety-toe footwear and prescription eyewear",
               "Yes, but only for temporary workers",
               "It depends entirely on the state",
             ],
             correctIndex: 1,
             explanation:
-              "OSHA requires employers to pay for most PPE needed to comply with its standards. There are narrow exceptions — notably everyday safety-toe boots and prescription safety eyewear that employees take off-site — but hard hats and general safety glasses are the employer's responsibility.",
+              "OSHA requires employers to pay for most PPE needed to comply with its standards. There are narrow exceptions, notably everyday safety-toe boots and prescription safety eyewear that employees take off-site, but hard hats and general safety glasses are the employer's responsibility.",
             optionRationales: [
               "The general rule is the opposite: the employer pays.",
               "Correct, including the limited exceptions.",
@@ -125,7 +125,7 @@ const m1: Lesson[] = [
           {
             type: "scenario",
             role: "You are walking a site for the first time.",
-            text: "There is a lot to look at. Focusing on everything means focusing on nothing — so start with the four categories that account for the majority of construction deaths, because if those are controlled the site is usually being run properly.",
+            text: "There is a lot to look at. Focusing on everything means focusing on nothing, so start with the four categories that account for the majority of construction deaths, because if those are controlled the site is usually being run properly.",
             task: "Learn the four, and learn what each looks like before it causes harm.",
           },
           {
@@ -142,11 +142,11 @@ const m1: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "Falls are the leading cause of death in construction, and the trigger height in construction is generally six feet above a lower level. General industry uses four feet. That difference matters and is commonly confused — verify the standard for the work you are actually doing rather than assuming one figure covers everything.",
+            text: "Falls are the leading cause of death in construction, and the trigger height in construction is generally six feet above a lower level. General industry uses four feet. That difference matters and is commonly confused: verify the standard for the work you are actually doing rather than assuming one figure covers everything.",
           },
           {
             type: "paragraph",
-            text: "Trenching deserves specific mention because it kills quickly and the danger is not intuitive. A cubic yard of soil weighs roughly as much as a small car, and a collapse gives no warning and no time to escape. Protective systems — sloping, shoring, or shielding — are generally required at five feet, and a competent person must inspect the excavation daily and after any rain.",
+            text: "Trenching deserves specific mention because it kills quickly and the danger is not intuitive. A cubic yard of soil weighs roughly as much as a small car, and a collapse gives no warning and no time to escape. Protective systems (sloping, shoring, or shielding) are generally required at five feet, and a competent person must inspect the excavation daily and after any rain.",
           },
           {
             type: "worked-example",
@@ -155,7 +155,7 @@ const m1: Lesson[] = [
             steps: [
               {
                 move: "Ask whether the fall hazard can be removed rather than protected against.",
-                why: "The hierarchy of controls puts elimination first. Doing the work from the ground, or from a lift, removes the hazard entirely — which is always better than managing it. This question is skipped far too often.",
+                why: "The hierarchy of controls puts elimination first. Doing the work from the ground, or from a lift, removes the hazard entirely, which is always better than managing it. This question is skipped far too often.",
               },
               {
                 move: "If it cannot, check what protection is in place at the edge.",
@@ -184,7 +184,7 @@ const m1: Lesson[] = [
             options: ["Four feet", "Six feet", "Ten feet", "Whenever the worker feels unsafe"],
             correctIndex: 1,
             explanation:
-              "Construction generally requires fall protection at six feet above a lower level. General industry uses four feet, which is why the two are often confused — check the standard that applies to the work being done.",
+              "Construction generally requires fall protection at six feet above a lower level. General industry uses four feet, which is why the two are often confused: check the standard that applies to the work being done.",
             optionRationales: [
               "Four feet is the general industry trigger, not construction.",
               "Correct for construction, with scaffolding and steel erection having their own provisions.",
@@ -243,18 +243,18 @@ const m2: Lesson[] = [
             caption: "The SDS sections you will actually use",
             columns: ["Section", "Tells you"],
             rows: [
-              ["1 — Identification", "What it is and who makes it"],
-              ["2 — Hazards", "The pictograms, signal word, and hazard statements"],
-              ["4 — First aid", "What to do on exposure — the section to find in an emergency"],
-              ["7 — Handling and storage", "How to use and store it safely"],
-              ["8 — Exposure controls / PPE", "What protection is required"],
+              ["1: Identification", "What it is and who makes it"],
+              ["2: Hazards", "The pictograms, signal word, and hazard statements"],
+              ["4: First aid", "What to do on exposure: the section to find in an emergency"],
+              ["7: Handling and storage", "How to use and store it safely"],
+              ["8: Exposure controls / PPE", "What protection is required"],
               ["Signal word", "DANGER for more severe hazards, WARNING for less"],
             ],
           },
           {
             type: "callout",
             variant: "warning",
-            text: "An unlabeled container is itself a violation, and it is also a practical danger — an SDS is useless if nobody knows which sheet applies. Never use a chemical from a container you cannot identify, and never decant into an unlabeled secondary container. Learn where the SDS binder or terminal is on day one, not on the day someone is splashed.",
+            text: "An unlabeled container is itself a violation, and it is also a practical danger: an SDS is useless if nobody knows which sheet applies. Never use a chemical from a container you cannot identify, and never decant into an unlabeled secondary container. Learn where the SDS binder or terminal is on day one, not on the day someone is splashed.",
           },
           {
             type: "table",
@@ -264,7 +264,7 @@ const m2: Lesson[] = [
               ["Falling objects", "Hard hat"],
               ["Flying particles, splash", "Safety glasses, goggles, or face shield"],
               ["Noise above the action level", "Ear plugs or muffs, with hearing conservation"],
-              ["Dust, fumes, vapors", "Respirator — requires fit testing, medical clearance, and training"],
+              ["Dust, fumes, vapors", "Respirator: requires fit testing, medical clearance, and training"],
               ["Cuts, chemicals, heat", "Gloves matched to the specific hazard"],
               ["Vehicle traffic", "High-visibility garment of the correct class"],
             ],
@@ -272,7 +272,7 @@ const m2: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "Respirators are not simply PPE you put on. Using one requires a medical evaluation, a fit test for the specific make and model, and training — because an unfitted respirator provides far less protection than its rating suggests while feeling entirely adequate. Facial hair that crosses the seal breaks it regardless of fit testing.",
+            text: "Respirators are not simply PPE you put on. Using one requires a medical evaluation, a fit test for the specific make and model, and training: because an unfitted respirator provides far less protection than its rating suggests while feeling entirely adequate. Facial hair that crosses the seal breaks it regardless of fit testing.",
           },
           {
             type: "knowledge-check",
@@ -281,11 +281,11 @@ const m2: Lesson[] = [
             options: ["Section 1, Identification", "Section 2, Hazards", "Section 4, First aid measures", "Section 8, Exposure controls"],
             correctIndex: 2,
             explanation:
-              "Section 4 gives first aid measures by route of exposure. Because the sixteen sections are in a fixed order on every SDS, you can go straight to the number without reading the document — which is the point of standardizing the format.",
+              "Section 4 gives first aid measures by route of exposure. Because the sixteen sections are in a fixed order on every SDS, you can go straight to the number without reading the document, which is the point of standardizing the format.",
             optionRationales: [
               "Section 1 identifies the product and supplier.",
               "Section 2 describes the hazards but not the response.",
-              "Correct — Section 4 is first aid, and its position is the same on every SDS.",
+              "Correct, Section 4 is first aid, and its position is the same on every SDS.",
               "Section 8 covers PPE and exposure limits, which is prevention rather than response.",
             ],
           },
@@ -293,7 +293,7 @@ const m2: Lesson[] = [
       },
     ],
     challenge: [
-      { type: "paragraph", text: "Work with a real SDS — they are freely available for almost any product." },
+      { type: "paragraph", text: "Work with a real SDS: they are freely available for almost any product." },
       {
         type: "list",
         ordered: true,
@@ -330,7 +330,7 @@ const m2: Lesson[] = [
           },
           {
             type: "paragraph",
-            text: "Temporary traffic control is governed by the Manual on Uniform Traffic Control Devices, which most states adopt or adapt. It defines the zones a work area is divided into, and the distances between them are calculated from the speed of approaching traffic — not estimated on site.",
+            text: "Temporary traffic control is governed by the Manual on Uniform Traffic Control Devices, which most states adopt or adapt. It defines the zones a work area is divided into, and the distances between them are calculated from the speed of approaching traffic, not estimated on site.",
           },
           {
             type: "table",
@@ -359,13 +359,13 @@ const m2: Lesson[] = [
               ["To stop traffic", "Face traffic, hold the STOP face toward them, raise the free arm palm out"],
               ["To let traffic proceed", "Show the SLOW face and motion with the free hand"],
               ["To slow traffic", "Show SLOW and lower the free hand in a slowing motion"],
-              ["Escape route", "Planned before work starts — where you go if a vehicle does not stop"],
+              ["Escape route", "Planned before work starts: where you go if a vehicle does not stop"],
             ],
           },
           {
             type: "callout",
             variant: "info",
-            text: "Two things distinguish a safe flagger station: it is visible to approaching drivers with enough distance to stop, and it is never in the path of traffic. Stand on the shoulder or in a closed lane, not in a live one. And know your escape route before you need it — a flagger who has to decide where to go in the moment does not have time to decide.",
+            text: "Two things distinguish a safe flagger station: it is visible to approaching drivers with enough distance to stop, and it is never in the path of traffic. Stand on the shoulder or in a closed lane, not in a live one. And know your escape route before you need it: a flagger who has to decide where to go in the moment does not have time to decide.",
           },
           {
             type: "callout",
@@ -384,7 +384,7 @@ const m2: Lesson[] = [
             ],
             correctIndex: 1,
             explanation:
-              "The buffer space exists specifically to be empty. It is the margin for a driver who does not slow or stop in time, and putting anything in it — vehicles, materials, or people — removes the protection it provides.",
+              "The buffer space exists specifically to be empty. It is the margin for a driver who does not slow or stop in time, and putting anything in it (vehicles, materials, or people) removes the protection it provides.",
             optionRationales: [
               "Storing materials there defeats its entire purpose.",
               "Correct. It is deliberately empty space.",
@@ -396,7 +396,7 @@ const m2: Lesson[] = [
       },
     ],
     challenge: [
-      { type: "paragraph", text: "Traffic control is governed by published standards — work from them." },
+      { type: "paragraph", text: "Traffic control is governed by published standards: work from them." },
       {
         type: "list",
         ordered: true,
@@ -426,7 +426,7 @@ export const osha30: Program = {
   description:
     "Concept preparation for the OSHA 30-Hour Construction course: worker rights, the Focus Four hazards, hazard communication, PPE, and work zone flagging.",
   overview:
-    "This is preparation for an authorized OSHA 30 course, not the course itself — see the note below, which matters. It covers the reasoning behind the standards: why fall protection triggers where it does, why the buffer space in a work zone is deliberately empty, why an unlabeled container is both a violation and a practical danger. It also covers the part workers most often do not know, which is what rights they have and how short the deadline is for acting on retaliation.",
+    "This is preparation for an authorized OSHA 30 course, not the course itself: see the note below, which matters. It covers the reasoning behind the standards: why fall protection triggers where it does, why the buffer space in a work zone is deliberately empty, why an unlabeled container is both a violation and a practical danger. It also covers the part workers most often do not know, which is what rights they have and how short the deadline is for acting on retaliation.",
   outcomes: [
     "Describe the General Duty Clause and the rights workers hold under the OSH Act",
     "Recognize retaliation and know the deadline for acting on it",
@@ -445,7 +445,7 @@ export const osha30: Program = {
     "Warehouse, maintenance, and industrial roles",
   ],
   credentialNote:
-    "IMPORTANT — this coursework does not issue an OSHA card and cannot. The OSHA 30-Hour Construction Outreach card comes only from an OSHA-authorized trainer, or an OSHA-accepted online provider, delivering the full course with verified contact hours; there is no challenge exam or shortcut. OSHA itself says the card shows you completed the course and is not a certification or license. Anyone selling you a card without the full course is selling a card that will not stand up. In New York City, workers on many construction sites also need a Site Safety Training (SST) card from the Department of Buildings: OSHA 30 counts toward the 40-hour worker card, and supervisors need 62 hours. Flagger training is separate again and comes through a recognized program such as ATSSA. Use this course to arrive at the authorized training already understanding the material, not in place of it. Standards, trigger heights, and local requirements change; OSHA's published standards, your state plan, and NYC DOB are always the authority.",
+    "IMPORTANT: this coursework does not issue an OSHA card and cannot. The OSHA 30-Hour Construction Outreach card comes only from an OSHA-authorized trainer, or an OSHA-accepted online provider, delivering the full course with verified contact hours; there is no challenge exam or shortcut. OSHA itself says the card shows you completed the course and is not a certification or license. Anyone selling you a card without the full course is selling a card that will not stand up. In New York City, workers on many construction sites also need a Site Safety Training (SST) card from the Department of Buildings: OSHA 30 counts toward the 40-hour worker card, and supervisors need 62 hours. Flagger training is separate again and comes through a recognized program such as ATSSA. Use this course to arrive at the authorized training already understanding the material, not in place of it. Standards, trigger heights, and local requirements change; OSHA's published standards, your state plan, and NYC DOB are always the authority.",
   relatedCertifications: [
     { name: "OSHA 30-Hour Construction Outreach card", body: "OSHA-authorized trainers and OSHA-accepted online providers", note: "Requires the full authorized course with verified hours. OSHA construction cards do not expire. Cannot be earned from this coursework." },
     { name: "OSHA 10-Hour Construction", body: "OSHA-authorized trainers and OSHA-accepted online providers", note: "The shorter entry-level card, with the same authorized-provider requirement." },
@@ -467,11 +467,11 @@ export const osha30: Program = {
       whatYoullLearn: [
         "The General Duty Clause and the seven rights every worker holds",
         "Retaliation protection, and the short deadline for acting on it",
-        "Falls, struck-by, caught-in, and electrocution — and the control for each",
+        "Falls, struck-by, caught-in, and electrocution: and the control for each",
         "The hierarchy of controls, and treating fall arrest as a whole system",
       ],
       scenario:
-        "A guardrail is missing on a scaffold and your foreman says it is fine for one day. You need the job. Most workers in that position say nothing — and most do not know the law is on their side, or that the deadline for acting on retaliation is thirty days.",
+        "A guardrail is missing on a scaffold and your foreman says it is fine for one day. You need the job. Most workers in that position say nothing, and most do not know the law is on their side, or that the deadline for acting on retaliation is thirty days.",
     },
     {
       moduleNumber: 2,
@@ -491,7 +491,7 @@ export const osha30: Program = {
         "Standard flagging signals, station placement, and planning an escape route",
       ],
       scenario:
-        "You are handed a decanted container nobody can identify. Later you are assigned to flag a two-lane road, protected by a vest, a sign, and drivers paying attention — and only two of those three are reliable.",
+        "You are handed a decanted container nobody can identify. Later you are assigned to flag a two-lane road, protected by a vest, a sign, and drivers paying attention, and only two of those three are reliable.",
     },
   ],
 };

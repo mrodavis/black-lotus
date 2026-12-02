@@ -5,7 +5,7 @@ export const module2Lessons: Lesson[] = [
     slug: "excel-data-table-structure",
     title: "Structuring a Data Table in Excel",
     description:
-      "Learn the rules for building a properly structured Excel data table — consistent headers, clean data types, one-record-per-row discipline, and no merged cells.",
+      "Learn the rules for building a properly structured Excel data table: consistent headers, clean data types, one-record-per-row discipline, and no merged cells.",
     duration: "20 min",
     sections: [
       {
@@ -14,7 +14,7 @@ export const module2Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "The appointment tracking spreadsheet at Harborline Builders has 600 rows. The first 20 rows were entered by one staff member using consistent headers. The next 200 rows were added by a second person who spelled some column headers differently and occasionally merged two appointments into one cell. The last 380 rows are from a third person who added three new columns without headers. Sorting by date does not work, filtering by estimator produces random results, and the whole file is a data management disaster. This lesson teaches you how to build the spreadsheet correctly from the start — and how to recognize and fix the most common structural errors.",
+            text: "The appointment tracking spreadsheet at Harborline Builders has 600 rows. The first 20 rows were entered by one staff member using consistent headers. The next 200 rows were added by a second person who spelled some column headers differently and occasionally merged two appointments into one cell. The last 380 rows are from a third person who added three new columns without headers. Sorting by date does not work, filtering by estimator produces random results, and the whole file is a data management disaster. This lesson teaches you how to build the spreadsheet correctly from the start, and how to recognize and fix the most common structural errors.",
           },
         ],
       },
@@ -28,11 +28,11 @@ export const module2Lessons: Lesson[] = [
           {
             type: "list",
             items: [
-              "Rule 1 — One row per record: each row in the table should contain exactly one data record. A single cell should never contain multiple customers, multiple appointments, or multiple values separated by commas. If a customer has two phone numbers, the correct approach is either a second phone number column or a second row — not 'Cell: 555-1234 / Home: 555-5678' crammed into one cell.",
-              "Rule 2 — One column per field: each column should contain one and only one type of information. 'First Name' and 'Last Name' should be separate columns, not combined in one 'Name' column. This allows you to sort by last name, search by first name, and format them independently. Never merge meaning into a single column.",
-              "Rule 3 — Consistent headers in row 1 only: the first row should contain short, descriptive headers with no spaces, special characters, or merged cells. Use names like 'LastName', 'DOB', 'AccountNo', 'ApptDate', 'EstimatorID'. Do not repeat headers partway through the table. Do not leave row 1 blank and start headers in row 2.",
-              "Rule 4 — Consistent data types per column: every cell in a given column should contain the same type of data. A column named 'Date of Birth' should contain only dates — not some dates, some text, and some blank cells with notes written in them. Inconsistent data types break every calculation and sort that uses that column.",
-              "Rule 5 — No blank rows or columns within the data: blank rows inside the table break filtering, sorting, and any formula that tries to reference the whole table. A blank row signals to Excel that the table ends there. If you need visual separation, use conditional formatting or freeze panes instead.",
+              "Rule 1: One row per record: each row in the table should contain exactly one data record. A single cell should never contain multiple customers, multiple appointments, or multiple values separated by commas. If a customer has two phone numbers, the correct approach is either a second phone number column or a second row, not 'Cell: 555-1234 / Home: 555-5678' crammed into one cell.",
+              "Rule 2: One column per field: each column should contain one and only one type of information. 'First Name' and 'Last Name' should be separate columns, not combined in one 'Name' column. This allows you to sort by last name, search by first name, and format them independently. Never merge meaning into a single column.",
+              "Rule 3: Consistent headers in row 1 only: the first row should contain short, descriptive headers with no spaces, special characters, or merged cells. Use names like 'LastName', 'DOB', 'AccountNo', 'ApptDate', 'EstimatorID'. Do not repeat headers partway through the table. Do not leave row 1 blank and start headers in row 2.",
+              "Rule 4: Consistent data types per column: every cell in a given column should contain the same type of data. A column named 'Date of Birth' should contain only dates, not some dates, some text, and some blank cells with notes written in them. Inconsistent data types break every calculation and sort that uses that column.",
+              "Rule 5: No blank rows or columns within the data: blank rows inside the table break filtering, sorting, and any formula that tries to reference the whole table. A blank row signals to Excel that the table ends there. If you need visual separation, use conditional formatting or freeze panes instead.",
             ],
           },
         ],
@@ -47,9 +47,9 @@ export const module2Lessons: Lesson[] = [
           {
             type: "list",
             items: [
-              "Converting to a Table activates automatic filter dropdowns on every header — click any header's dropdown to sort or filter by that column instantly. This is one of the most useful features for data management tasks: filtering the appointment list by estimator, date range, or visit type takes seconds.",
-              "Tables auto-expand when you add new rows — when you type in the row directly below the table, Excel automatically extends the table to include the new row. This is significantly more reliable than manually selecting new rows to include in formulas and PivotTables.",
-              "Table column references in formulas use names instead of cell addresses — instead of =SUM(D2:D500), a formula using a Table reference looks like =SUM(Table1[Total Cost]). This is readable, self-documenting, and automatically expands when new rows are added. It also does not break when rows are inserted or deleted.",
+              "Converting to a Table activates automatic filter dropdowns on every header: click any header's dropdown to sort or filter by that column instantly. This is one of the most useful features for data management tasks: filtering the appointment list by estimator, date range, or visit type takes seconds.",
+              "Tables auto-expand when you add new rows: when you type in the row directly below the table, Excel automatically extends the table to include the new row. This is significantly more reliable than manually selecting new rows to include in formulas and PivotTables.",
+              "Table column references in formulas use names instead of cell addresses: instead of =SUM(D2:D500), a formula using a Table reference looks like =SUM(Table1[Total Cost]). This is readable, self-documenting, and automatically expands when new rows are added. It also does not break when rows are inserted or deleted.",
               "To create a Table: click any cell in your structured data range, press Ctrl+T (or Insert > Table), confirm the range and whether row 1 has headers, and click OK. Excel applies default formatting. Rename the table to something meaningful in the Table Design tab: 'Customers' or 'Appointments' instead of the default 'Table1.'",
             ],
           },
@@ -65,10 +65,10 @@ export const module2Lessons: Lesson[] = [
           {
             type: "list",
             items: [
-              "Merged cells — merged cells are the enemy of data analysis. They prevent sorting, filtering, and formula referencing from working correctly. In a data table, never use merged cells. Unmerge all cells in the data area: select the data, Home > Alignment > Merge & Center dropdown > Unmerge Cells.",
-              "Mixed data types in date columns — a Date of Birth column with some entries as real dates (right-aligned by default, like 1/22/1978) and others as text (left-aligned, sometimes with a small green triangle in the corner, like '01/22/1978' or 'January 22, 1978') will not sort correctly and cannot be used in date calculations. Changing the format alone does not turn text into dates: convert the text entries with the DATEVALUE function, then apply a consistent date format: Home > Number > Short Date.",
-              "Subtotals or summary rows mixed into the data — some spreadsheets have monthly subtotals inserted within the data range (a row saying 'January Total: $12,450' between January and February data). These rows break every analysis tool. Move summary rows below the main data table, or better, generate them with a PivotTable.",
-              "Invisible leading or trailing spaces — text cells that look identical ('Neighbor' and 'Neighbor ' with a trailing space) are treated as different values by filtering, VLOOKUP, and sorting. Use the TRIM function to remove extra spaces: create a helper column with =TRIM(A2) and paste values over the original column.",
+              "Merged cells: merged cells are the enemy of data analysis. They prevent sorting, filtering, and formula referencing from working correctly. In a data table, never use merged cells. Unmerge all cells in the data area: select the data, Home > Alignment > Merge & Center dropdown > Unmerge Cells.",
+              "Mixed data types in date columns: a Date of Birth column with some entries as real dates (right-aligned by default, like 1/22/1978) and others as text (left-aligned, sometimes with a small green triangle in the corner, like '01/22/1978' or 'January 22, 1978') will not sort correctly and cannot be used in date calculations. Changing the format alone does not turn text into dates: convert the text entries with the DATEVALUE function, then apply a consistent date format: Home > Number > Short Date.",
+              "Subtotals or summary rows mixed into the data: some spreadsheets have monthly subtotals inserted within the data range (a row saying 'January Total: $12,450' between January and February data). These rows break every analysis tool. Move summary rows below the main data table, or better, generate them with a PivotTable.",
+              "Invisible leading or trailing spaces: text cells that look identical ('Neighbor' and 'Neighbor ' with a trailing space) are treated as different values by filtering, VLOOKUP, and sorting. Use the TRIM function to remove extra spaces: create a helper column with =TRIM(A2) and paste values over the original column.",
             ],
           },
         ],
@@ -79,7 +79,7 @@ export const module2Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "A shared data file that multiple staff members contribute to must have documented standards — what goes in each column, what format dates should be in, what abbreviations are acceptable. Without documented standards, structural erosion is inevitable: each new staff member adds data in a slightly different format, and within months the table is unusable for analysis. Before asking staff to enter data into a shared spreadsheet, write a one-page data entry guide that every contributor must follow. This is a front desk professional's responsibility, not just an IT task.",
+            text: "A shared data file that multiple staff members contribute to must have documented standards: what goes in each column, what format dates should be in, what abbreviations are acceptable. Without documented standards, structural erosion is inevitable: each new staff member adds data in a slightly different format, and within months the table is unusable for analysis. Before asking staff to enter data into a shared spreadsheet, write a one-page data entry guide that every contributor must follow. This is a front desk professional's responsibility, not just an IT task.",
           },
         ],
       },
@@ -99,7 +99,7 @@ export const module2Lessons: Lesson[] = [
             type: "knowledge-check",
             question: "A column in your customer spreadsheet shows some dates right-aligned and some left-aligned. When you sort by this column, the dates are not in chronological order. What is the problem and how do you fix it?",
             options: [
-              "The sort direction is wrong — change from A to Z to Z to A",
+              "The sort direction is wrong: change from A to Z to Z to A",
               "The column has mixed data types (some dates, some text strings that look like dates). Convert the text entries to true dates (for example, with DATEVALUE), then apply one consistent Date format.",
               "The column needs to be converted to a Table before sorting works",
               "The dates in text format need to be moved to a separate column",
@@ -136,7 +136,7 @@ export const module2Lessons: Lesson[] = [
     slug: "sorting-filtering-searching",
     title: "Sorting, Filtering, and Finding Records",
     description:
-      "Find any record in seconds using Excel's sort, filter, and search tools — the core data retrieval skills that make a well-structured table actually useful.",
+      "Find any record in seconds using Excel's sort, filter, and search tools: the core data retrieval skills that make a well-structured table actually useful.",
     duration: "15 min",
     sections: [
       {
@@ -154,15 +154,15 @@ export const module2Lessons: Lesson[] = [
         blocks: [
           {
             type: "paragraph",
-            text: "Sorting rearranges all rows in a table based on the values in one or more columns — it does not delete or change any data, only the order in which rows appear:",
+            text: "Sorting rearranges all rows in a table based on the values in one or more columns: it does not delete or change any data, only the order in which rows appear:",
           },
           {
             type: "list",
             items: [
-              "Single-column sort — click any cell in the column you want to sort by, then click the Sort A to Z (ascending) or Sort Z to A (descending) button in the Data tab. For a date column, Sort Oldest to Newest puts dates in chronological order. The fastest method: with an Excel Table, click the dropdown arrow in the column header and choose Sort A to Z from the dropdown menu.",
-              "Multi-level sort — when you need to sort by more than one column (e.g., first by estimator, then by appointment date within each estimator), use Data > Sort to open the Sort dialog. Add a primary sort level (Estimator), then click Add Level and add a secondary level (AppointmentDate). The table is sorted by estimator first, then by date within each estimator group.",
-              "Custom sort order — for categorical data that has a logical order that is not alphabetical (e.g., January, February, March rather than alphabetical February, January, March), use Data > Sort > Order > Custom List. Excel includes months and days of the week as built-in custom lists, or you can create your own.",
-              "Sorting does not affect the data — you can sort any way and then sort again in a different order. The original data is never changed by sorting. However, if you have a table with an autonumber ID column, sorting by ID always restores the original entry order.",
+              "Single-column sort: click any cell in the column you want to sort by, then click the Sort A to Z (ascending) or Sort Z to A (descending) button in the Data tab. For a date column, Sort Oldest to Newest puts dates in chronological order. The fastest method: with an Excel Table, click the dropdown arrow in the column header and choose Sort A to Z from the dropdown menu.",
+              "Multi-level sort: when you need to sort by more than one column (e.g., first by estimator, then by appointment date within each estimator), use Data > Sort to open the Sort dialog. Add a primary sort level (Estimator), then click Add Level and add a secondary level (AppointmentDate). The table is sorted by estimator first, then by date within each estimator group.",
+              "Custom sort order: for categorical data that has a logical order that is not alphabetical (e.g., January, February, March rather than alphabetical February, January, March), use Data > Sort > Order > Custom List. Excel includes months and days of the week as built-in custom lists, or you can create your own.",
+              "Sorting does not affect the data: you can sort any way and then sort again in a different order. The original data is never changed by sorting. However, if you have a table with an autonumber ID column, sorting by ID always restores the original entry order.",
             ],
           },
         ],
@@ -172,16 +172,16 @@ export const module2Lessons: Lesson[] = [
         blocks: [
           {
             type: "paragraph",
-            text: "Filtering hides rows that do not match your criteria so you can focus on a specific subset of data — the hidden rows are not deleted, just temporarily invisible:",
+            text: "Filtering hides rows that do not match your criteria so you can focus on a specific subset of data: the hidden rows are not deleted, just temporarily invisible:",
           },
           {
             type: "list",
             items: [
-              "Basic filter — with an Excel Table, click the dropdown arrow in any column header to see the filter options for that column. Uncheck 'Select All' and check only the values you want to see (e.g., 'Karen Walsh' in the EstimatorID column). All rows with other estimator names are hidden; only Karen Walsh's appointments are visible. A funnel icon appears in the header to indicate an active filter.",
-              "Date filters — click the dropdown on a date column to see date-specific filter options: 'This Month,' 'Next Week,' 'Before [date],' 'After [date],' and custom date ranges. These are far faster than scrolling or manually specifying date values.",
-              "Text filters — use 'Text Filters > Contains' to filter for any cell that contains a specific word or phrase. 'Text Filters > Begins With' finds entries starting with a specific string. These are useful for finding all records where the LeadSource field contains 'Neighbor' even if some are 'Neighbor Referral' and others are 'Neighbor Flyer.'",
-              "Clearing filters — to show all rows again, click the filter dropdown and choose 'Clear Filter from [column name],' or click the Clear button in the Data tab to clear all filters at once. Forgetting to clear filters before printing or sharing a spreadsheet is a common mistake — always check whether filters are active before finalizing a report.",
-              "Multiple filters — you can apply filters on multiple columns simultaneously. For example, filter by EstimatorID = 'Karen Walsh' AND VisitType = 'New Customer' to see only Karen Walsh's new customer appointments. Both filters are active at the same time.",
+              "Basic filter: with an Excel Table, click the dropdown arrow in any column header to see the filter options for that column. Uncheck 'Select All' and check only the values you want to see (e.g., 'Karen Walsh' in the EstimatorID column). All rows with other estimator names are hidden; only Karen Walsh's appointments are visible. A funnel icon appears in the header to indicate an active filter.",
+              "Date filters: click the dropdown on a date column to see date-specific filter options: 'This Month,' 'Next Week,' 'Before [date],' 'After [date],' and custom date ranges. These are far faster than scrolling or manually specifying date values.",
+              "Text filters: use 'Text Filters > Contains' to filter for any cell that contains a specific word or phrase. 'Text Filters > Begins With' finds entries starting with a specific string. These are useful for finding all records where the LeadSource field contains 'Neighbor' even if some are 'Neighbor Referral' and others are 'Neighbor Flyer.'",
+              "Clearing filters: to show all rows again, click the filter dropdown and choose 'Clear Filter from [column name],' or click the Clear button in the Data tab to clear all filters at once. Forgetting to clear filters before printing or sharing a spreadsheet is a common mistake: always check whether filters are active before finalizing a report.",
+              "Multiple filters: you can apply filters on multiple columns simultaneously. For example, filter by EstimatorID = 'Karen Walsh' AND VisitType = 'New Customer' to see only Karen Walsh's new customer appointments. Both filters are active at the same time.",
             ],
           },
         ],
@@ -196,9 +196,9 @@ export const module2Lessons: Lesson[] = [
           {
             type: "list",
             items: [
-              "Ctrl+F opens the Find dialog — type a value and press Enter to jump to the first cell containing that value. Press Find Next to move to the next occurrence. Use 'Find All' to see a list of all cells containing the search term at once.",
-              "Ctrl+H opens Find & Replace — type the old value in 'Find what' and the new value in 'Replace with,' then click Replace All to update every instance in the spreadsheet simultaneously. This is how you fix a systemic data entry error: if 'Home Show' was consistently misspelled as 'BleuCross BlueShield' across 200 rows, Fix it in one Replace All action instead of 200 individual corrections.",
-              "Use Find & Replace carefully with Replace All — always click 'Find All' first to review how many cells will be affected and confirm they are all the intended targets. A hasty Replace All on partial text can change values you did not intend to change.",
+              "Ctrl+F opens the Find dialog: type a value and press Enter to jump to the first cell containing that value. Press Find Next to move to the next occurrence. Use 'Find All' to see a list of all cells containing the search term at once.",
+              "Ctrl+H opens Find & Replace: type the old value in 'Find what' and the new value in 'Replace with,' then click Replace All to update every instance in the spreadsheet simultaneously. This is how you fix a systemic data entry error: if 'Home Show' was consistently misspelled as 'BleuCross BlueShield' across 200 rows, Fix it in one Replace All action instead of 200 individual corrections.",
+              "Use Find & Replace carefully with Replace All: always click 'Find All' first to review how many cells will be affected and confirm they are all the intended targets. A hasty Replace All on partial text can change values you did not intend to change.",
             ],
           },
         ],
@@ -230,7 +230,7 @@ export const module2Lessons: Lesson[] = [
             question: "You apply a filter to show only appointments for Karen Walsh. Then you print the spreadsheet and give it to your supervisor. She asks why the data only shows Karen Walsh's customers and not everyone else. What most likely happened?",
             options: [
               "The print settings were wrong and only printed one page",
-              "You forgot to clear the filter before printing — only the visible (filtered) rows printed",
+              "You forgot to clear the filter before printing, only the visible (filtered) rows printed",
               "The spreadsheet was saved with the filter permanently applied",
               "The printer skipped rows due to a paper jam",
             ],
@@ -257,7 +257,7 @@ export const module2Lessons: Lesson[] = [
       {
         type: "callout",
         variant: "success",
-        text: "Deliverable: Submit your four screenshots to your instructor. These exercises confirm you can answer the most common office manager data questions in under 60 seconds — a key productivity skill for any data-facing role in a construction office.",
+        text: "Deliverable: Submit your four screenshots to your instructor. These exercises confirm you can answer the most common office manager data questions in under 60 seconds: a key productivity skill for any data-facing role in a construction office.",
       },
     ],
   },
@@ -266,7 +266,7 @@ export const module2Lessons: Lesson[] = [
     slug: "excel-data-functions",
     title: "Using Excel Functions for Data Analysis",
     description:
-      "Write the data analysis functions — VLOOKUP, COUNTIF, SUMIF, and IFERROR — that transform raw appointment and billing data into actionable answers.",
+      "Write the data analysis functions (VLOOKUP, COUNTIF, SUMIF, and IFERROR) that transform raw appointment and billing data into actionable answers.",
     duration: "20 min",
     sections: [
       {
@@ -275,7 +275,7 @@ export const module2Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "Your supervisor at Harborline Builders asks for a quick analysis before the monthly meeting: how many appointments did each estimator have in May, what is the total billed amount for Neighbor customers, and which customer IDs appear in the billing sheet but not in the customer registration sheet. Three questions, three functions — COUNTIF, SUMIF, and VLOOKUP. This lesson teaches you all three and adds IFERROR to handle the inevitable mismatches gracefully.",
+            text: "Your supervisor at Harborline Builders asks for a quick analysis before the monthly meeting: how many appointments did each estimator have in May, what is the total billed amount for Neighbor customers, and which customer IDs appear in the billing sheet but not in the customer registration sheet. Three questions, three functions: COUNTIF, SUMIF, and VLOOKUP. This lesson teaches you all three and adds IFERROR to handle the inevitable mismatches gracefully.",
           },
         ],
       },
@@ -284,14 +284,14 @@ export const module2Lessons: Lesson[] = [
         blocks: [
           {
             type: "paragraph",
-            text: "COUNTIF counts the number of cells in a range that meet a single condition — one of the most useful functions for generating quick summaries from a data table:",
+            text: "COUNTIF counts the number of cells in a range that meet a single condition: one of the most useful functions for generating quick summaries from a data table:",
           },
           {
             type: "list",
             items: [
-              "Syntax: =COUNTIF(range, criteria) — range is the column to check, criteria is the condition to match. To count how many appointments belong to Karen Walsh: =COUNTIF(Appointments[EstimatorID], \"Karen Walsh\"). To count Karen Walsh's appointments in one month you would use COUNTIFS (plural) which supports multiple criteria.",
-              "COUNTIFS extends COUNTIF to multiple conditions — =COUNTIFS(Appointments[EstimatorID],\"Karen Walsh\",Appointments[VisitType],\"New Customer\") counts only Karen Walsh's new customer appointments. Each pair of arguments is a range + criteria combination, and all conditions must be true for a row to be counted.",
-              "Use cell references instead of typed values for flexibility — =COUNTIF(Appointments[EstimatorID],H2) where H2 contains 'Karen Walsh' is more flexible than hardcoding the name in the formula. When you change the estimator name in H2, the count updates automatically. This makes it easy to build an estimator summary table where each row shows the count for a different estimator.",
+              "Syntax: =COUNTIF(range, criteria), range is the column to check, criteria is the condition to match. To count how many appointments belong to Karen Walsh: =COUNTIF(Appointments[EstimatorID], \"Karen Walsh\"). To count Karen Walsh's appointments in one month you would use COUNTIFS (plural) which supports multiple criteria.",
+              "COUNTIFS extends COUNTIF to multiple conditions: =COUNTIFS(Appointments[EstimatorID],\"Karen Walsh\",Appointments[VisitType],\"New Customer\") counts only Karen Walsh's new customer appointments. Each pair of arguments is a range + criteria combination, and all conditions must be true for a row to be counted.",
+              "Use cell references instead of typed values for flexibility: =COUNTIF(Appointments[EstimatorID],H2) where H2 contains 'Karen Walsh' is more flexible than hardcoding the name in the formula. When you change the estimator name in H2, the count updates automatically. This makes it easy to build an estimator summary table where each row shows the count for a different estimator.",
             ],
           },
         ],
@@ -301,14 +301,14 @@ export const module2Lessons: Lesson[] = [
         blocks: [
           {
             type: "paragraph",
-            text: "SUMIF adds up numeric values in one column, but only for rows where another column meets a condition — the financial analysis companion to COUNTIF:",
+            text: "SUMIF adds up numeric values in one column, but only for rows where another column meets a condition: the financial analysis companion to COUNTIF:",
           },
           {
             type: "list",
             items: [
-              "Syntax: =SUMIF(range, criteria, sum_range) — range is the column to check against the condition, criteria is the condition, and sum_range is the column whose values you want to add. To find the total billed amount for Neighbor customers: =SUMIF(Appointments[LeadSource],\"Neighbor\",Appointments[BilledAmount]).",
-              "SUMIFS extends to multiple conditions — =SUMIFS(Appointments[BilledAmount],Appointments[LeadSource],\"Neighbor\",Appointments[EstimatorID],\"Karen Walsh\") sums only Neighbor billings for Karen Walsh specifically. Note the argument order changes: the sum range comes first in SUMIFS.",
-              "Use SUMIF for monthly financial summaries — pair it with a list of lead sources on the left and SUMIF formulas on the right to build an automatic monthly revenue summary by lead source. Every time new appointment rows are added to the Table, the summary formulas update instantly.",
+              "Syntax: =SUMIF(range, criteria, sum_range), range is the column to check against the condition, criteria is the condition, and sum_range is the column whose values you want to add. To find the total billed amount for Neighbor customers: =SUMIF(Appointments[LeadSource],\"Neighbor\",Appointments[BilledAmount]).",
+              "SUMIFS extends to multiple conditions: =SUMIFS(Appointments[BilledAmount],Appointments[LeadSource],\"Neighbor\",Appointments[EstimatorID],\"Karen Walsh\") sums only Neighbor billings for Karen Walsh specifically. Note the argument order changes: the sum range comes first in SUMIFS.",
+              "Use SUMIF for monthly financial summaries: pair it with a list of lead sources on the left and SUMIF formulas on the right to build an automatic monthly revenue summary by lead source. Every time new appointment rows are added to the Table, the summary formulas update instantly.",
             ],
           },
         ],
@@ -318,15 +318,15 @@ export const module2Lessons: Lesson[] = [
         blocks: [
           {
             type: "paragraph",
-            text: "VLOOKUP retrieves a value from another table based on a matching key — the critical function for connecting data from two related tables (like customers and appointments):",
+            text: "VLOOKUP retrieves a value from another table based on a matching key: the critical function for connecting data from two related tables (like customers and appointments):",
           },
           {
             type: "list",
             items: [
-              "Syntax: =VLOOKUP(lookup_value, table_array, col_index_num, [range_lookup]) — lookup_value is the key you are searching for, table_array is the range containing the lookup table, col_index_num is which column of that table to return, and range_lookup should almost always be FALSE (for exact match).",
-              "Example: If the Appointments sheet has CustomerIDs and you want the customer's last name from the Customers sheet — =VLOOKUP(A2,Customers!A:C,2,FALSE). This looks for the CustomerID in column A2, searches the Customers sheet columns A through C, and returns the value from the 2nd column of that range (LastName).",
-              "VLOOKUP only looks left-to-right — the lookup column must be the leftmost column in the table_array. If your key column is not on the left, use XLOOKUP, which can return values from either side of the lookup column (it is in current versions of Excel but not in Excel 2016 or 2019), or INDEX/MATCH. VLOOKUP still works everywhere, and you will meet it in many existing workbooks.",
-              "VLOOKUP returns #N/A when no match is found — this happens when a Customer ID in the Appointments sheet does not exist in the Customers sheet (a data integrity problem). Wrap VLOOKUP in IFERROR to handle these gracefully.",
+              "Syntax: =VLOOKUP(lookup_value, table_array, col_index_num, [range_lookup]), lookup_value is the key you are searching for, table_array is the range containing the lookup table, col_index_num is which column of that table to return, and range_lookup should almost always be FALSE (for exact match).",
+              "Example: If the Appointments sheet has CustomerIDs and you want the customer's last name from the Customers sheet, =VLOOKUP(A2,Customers!A:C,2,FALSE). This looks for the CustomerID in column A2, searches the Customers sheet columns A through C, and returns the value from the 2nd column of that range (LastName).",
+              "VLOOKUP only looks left-to-right: the lookup column must be the leftmost column in the table_array. If your key column is not on the left, use XLOOKUP, which can return values from either side of the lookup column (it is in current versions of Excel but not in Excel 2016 or 2019), or INDEX/MATCH. VLOOKUP still works everywhere, and you will meet it in many existing workbooks.",
+              "VLOOKUP returns #N/A when no match is found: this happens when a Customer ID in the Appointments sheet does not exist in the Customers sheet (a data integrity problem). Wrap VLOOKUP in IFERROR to handle these gracefully.",
             ],
           },
         ],
@@ -336,14 +336,14 @@ export const module2Lessons: Lesson[] = [
         blocks: [
           {
             type: "paragraph",
-            text: "IFERROR wraps any formula and returns a custom value if that formula produces an error — essential for professional-looking spreadsheets that do not show #N/A or #VALUE! errors:",
+            text: "IFERROR wraps any formula and returns a custom value if that formula produces an error: essential for professional-looking spreadsheets that do not show #N/A or #VALUE! errors:",
           },
           {
             type: "list",
             items: [
-              "Syntax: =IFERROR(formula, value_if_error) — if the formula returns any error (#N/A, #VALUE!, #DIV/0!, etc.), display value_if_error instead. For a VLOOKUP that might not find a match: =IFERROR(VLOOKUP(A2,Customers!A:C,2,FALSE),\"Customer Not Found\"). The error is suppressed and a meaningful message appears instead.",
+              "Syntax: =IFERROR(formula, value_if_error), if the formula returns any error (#N/A, #VALUE!, #DIV/0!, etc.), display value_if_error instead. For a VLOOKUP that might not find a match: =IFERROR(VLOOKUP(A2,Customers!A:C,2,FALSE),\"Customer Not Found\"). The error is suppressed and a meaningful message appears instead.",
               "Common error_if_value choices: empty string \"\" (shows blank cell instead of error), \"Not Found\", \"Missing\" (descriptive message), 0 (for numeric formulas where an error should be treated as zero). Choose based on what makes the most sense for the reader of the spreadsheet.",
-              "Use IFERROR for diagnostic purposes too — if you want to find all the #N/A errors from a VLOOKUP to identify data mismatches, do not use IFERROR. Let the errors appear so you can see which rows have no match — then investigate those mismatches as data quality issues.",
+              "Use IFERROR for diagnostic purposes too: if you want to find all the #N/A errors from a VLOOKUP to identify data mismatches, do not use IFERROR. Let the errors appear so you can see which rows have no match: then investigate those mismatches as data quality issues.",
             ],
           },
         ],
@@ -354,7 +354,7 @@ export const module2Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "Spreadsheet formulas that produce results can be wrong for reasons that are not visually obvious — a SUMIF that returns $0 is not necessarily correct if the criteria text does not exactly match the data. Before relying on formula results for financial decisions or reports, always do a manual spot check: pick 3–5 rows manually, verify they should or should not be included in the count or sum, and confirm the formula's result matches your manual count. Formula validation is part of responsible data management.",
+            text: "Spreadsheet formulas that produce results can be wrong for reasons that are not visually obvious: a SUMIF that returns $0 is not necessarily correct if the criteria text does not exactly match the data. Before relying on formula results for financial decisions or reports, always do a manual spot check: pick 3–5 rows manually, verify they should or should not be included in the count or sum, and confirm the formula's result matches your manual count. Formula validation is part of responsible data management.",
           },
         ],
       },
@@ -374,8 +374,8 @@ export const module2Lessons: Lesson[] = [
             type: "knowledge-check",
             question: "Your VLOOKUP formula returns #N/A for some rows in your appointment spreadsheet. What does this most likely mean?",
             options: [
-              "The formula syntax is incorrect — rewrite it",
-              "Those rows have a CustomerID that does not exist in the Customers lookup table — a data integrity problem to investigate",
+              "The formula syntax is incorrect: rewrite it",
+              "Those rows have a CustomerID that does not exist in the Customers lookup table: a data integrity problem to investigate",
               "The column index number is too high",
               "Excel cannot process that many rows",
             ],
@@ -411,7 +411,7 @@ export const module2Lessons: Lesson[] = [
     slug: "excel-reports",
     title: "Creating Simple Reports from Excel Data",
     description:
-      "Turn a data table into a professional, printable report using PivotTables, formatting, and charts — the output that managers and practice owners actually read.",
+      "Turn a data table into a professional, printable report using PivotTables, formatting, and charts: the output that managers and practice owners actually read.",
     duration: "20 min",
     sections: [
       {
@@ -420,7 +420,7 @@ export const module2Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "The office manager at Harborline Builders needs a monthly appointment report every first Monday. It should show: total appointments by estimator, total appointments by visit type, a breakdown by lead source, and a line chart of daily appointment volume for the month. She does not want to see raw data — she wants a clean, readable one-page summary she can bring to the estimators' meeting. This lesson teaches you to build exactly that.",
+            text: "The office manager at Harborline Builders needs a monthly appointment report every first Monday. It should show: total appointments by estimator, total appointments by visit type, a breakdown by lead source, and a line chart of daily appointment volume for the month. She does not want to see raw data: she wants a clean, readable one-page summary she can bring to the estimators' meeting. This lesson teaches you to build exactly that.",
           },
         ],
       },
@@ -429,16 +429,16 @@ export const module2Lessons: Lesson[] = [
         blocks: [
           {
             type: "paragraph",
-            text: "A PivotTable summarizes data from a large table into a compact, configurable summary report — it is the most powerful and time-saving analysis tool in Excel for data management tasks:",
+            text: "A PivotTable summarizes data from a large table into a compact, configurable summary report: it is the most powerful and time-saving analysis tool in Excel for data management tasks:",
           },
           {
             type: "list",
             items: [
-              "Creating a PivotTable: click any cell in your data Table, then go to Insert > PivotTable. Excel suggests a new sheet. Click OK. The PivotTable Fields pane appears on the right — drag fields from the field list into the Rows, Columns, Values, and Filters areas to build your summary.",
+              "Creating a PivotTable: click any cell in your data Table, then go to Insert > PivotTable. Excel suggests a new sheet. Click OK. The PivotTable Fields pane appears on the right: drag fields from the field list into the Rows, Columns, Values, and Filters areas to build your summary.",
               "Example: drag EstimatorID to Rows and AppointmentID to Values (Excel will count the appointments). The result is a table showing total appointments per estimator. Drag LeadSource to Columns to cross-tabulate by both estimator and lead source in a single step.",
-              "Change the value summary type — by default, PivotTable counts for text fields and sums for numeric fields. To change from Sum to Count, right-click any value cell in the PivotTable and choose Value Field Settings > Summarize Values By > Count. For a BilledAmount sum, choose Sum.",
-              "Refresh the PivotTable when new data is added — PivotTables do not update automatically when new rows are added to the source table. Right-click anywhere in the PivotTable and choose Refresh, or go to PivotTable Analyze > Refresh. Set a habit of refreshing before presenting any PivotTable-based report.",
-              "PivotTable slicers are visual filters — click PivotTable Analyze > Insert Slicer to add a visual filter button panel. Click an estimator button to filter the PivotTable to that estimator instantly. Slicers make PivotTables interactive for presentations.",
+              "Change the value summary type: by default, PivotTable counts for text fields and sums for numeric fields. To change from Sum to Count, right-click any value cell in the PivotTable and choose Value Field Settings > Summarize Values By > Count. For a BilledAmount sum, choose Sum.",
+              "Refresh the PivotTable when new data is added: PivotTables do not update automatically when new rows are added to the source table. Right-click anywhere in the PivotTable and choose Refresh, or go to PivotTable Analyze > Refresh. Set a habit of refreshing before presenting any PivotTable-based report.",
+              "PivotTable slicers are visual filters: click PivotTable Analyze > Insert Slicer to add a visual filter button panel. Click an estimator button to filter the PivotTable to that estimator instantly. Slicers make PivotTables interactive for presentations.",
             ],
           },
         ],
@@ -448,13 +448,13 @@ export const module2Lessons: Lesson[] = [
         blocks: [
           {
             type: "paragraph",
-            text: "Charts visualize trends and comparisons that are hard to see in raw numbers — the right chart type communicates insights instantly:",
+            text: "Charts visualize trends and comparisons that are hard to see in raw numbers: the right chart type communicates insights instantly:",
           },
           {
             type: "list",
             items: [
               "Select the data to chart: click any cell in a summary table, select the entire table (Ctrl+A), then go to Insert > Charts and choose the chart type. Excel recommends appropriate chart types based on your data selection.",
-              "Chart types for construction office reports: Bar/Column charts compare values across categories (appointments per estimator, revenue by lead source). Line charts show trends over time (daily or weekly appointment volume). Pie charts show proportions (percentage of appointments per visit type) — use these sparingly as they become hard to read with more than 5 slices.",
+              "Chart types for construction office reports: Bar/Column charts compare values across categories (appointments per estimator, revenue by lead source). Line charts show trends over time (daily or weekly appointment volume). Pie charts show proportions (percentage of appointments per visit type): use these sparingly as they become hard to read with more than 5 slices.",
               "Format charts for professional presentation: add a descriptive title (click the chart title and type), label the axes (Chart Design > Add Chart Element > Axis Titles), and remove unnecessary gridlines and legends when the chart is self-explanatory. A chart for a manager's report should tell its story immediately without the reader needing to study it.",
             ],
           },
@@ -465,15 +465,15 @@ export const module2Lessons: Lesson[] = [
         blocks: [
           {
             type: "paragraph",
-            text: "A great analysis that prints badly — cut off, scattered across multiple pages, with tiny unreadable text — loses most of its value. Professional Excel reports are designed for the printed or PDF page:",
+            text: "A great analysis that prints badly (cut off, scattered across multiple pages, with tiny unreadable text) loses most of its value. Professional Excel reports are designed for the printed or PDF page:",
           },
           {
             type: "list",
             items: [
-              "Set the print area: select the cells you want to print, go to Page Layout > Print Area > Set Print Area. Only the selected area will print — this prevents blank rows, extra columns, and the raw data table from appearing in the printed report.",
+              "Set the print area: select the cells you want to print, go to Page Layout > Print Area > Set Print Area. Only the selected area will print: this prevents blank rows, extra columns, and the raw data table from appearing in the printed report.",
               "Fit to one page: in Page Layout > Scale to Fit, set Width to 1 page and Height to 1 page (or 'Automatic' for Height if the content is longer). This scales the content to fit one printed page without cutting off any columns.",
               "Add headers and footers: Page Layout > Page Setup > Header/Footer. Add the report name in the header center and the date and page number in the footer. In a professional setting, every printed report should be identifiable and dated without needing to open the file.",
-              "Preview before printing: Ctrl+P opens the Print dialog with a live preview. Review every page of the preview before printing. A poorly formatted report that requires 12 reprints wastes paper and time — one careful preview prevents this.",
+              "Preview before printing: Ctrl+P opens the Print dialog with a live preview. Review every page of the preview before printing. A poorly formatted report that requires 12 reprints wastes paper and time: one careful preview prevents this.",
             ],
           },
         ],
@@ -507,7 +507,7 @@ export const module2Lessons: Lesson[] = [
               "Delete the PivotTable and create a new one",
               "Manually add the new totals to the PivotTable",
               "Right-click the PivotTable and select Refresh to update it with the new data",
-              "Sort the source table — PivotTables update automatically when the data is sorted",
+              "Sort the source table: PivotTables update automatically when the data is sorted",
             ],
             correctIndex: 2,
           },
@@ -525,8 +525,8 @@ export const module2Lessons: Lesson[] = [
         items: [
           "Create a new sheet called 'Monthly Report.' Build a PivotTable summarizing total appointments and total billed amount by EstimatorID. Screenshot the completed PivotTable.",
           "Create a second PivotTable (or modify the first) to show appointment counts by LeadSource. Screenshot.",
-          "Create a column chart from the Estimator PivotTable showing appointment count per estimator. Add a title: 'Appointments by Estimator — May.' Screenshot the chart.",
-          "Set a print area covering both PivotTables and the chart. Format the print area to fit on one page with a header ('Harborline Builders — Monthly Appointment Summary') and footer (date + page number). Use Ctrl+P to preview and screenshot the print preview.",
+          "Create a column chart from the Estimator PivotTable showing appointment count per estimator. Add a title: 'Appointments by Estimator: May.' Screenshot the chart.",
+          "Set a print area covering both PivotTables and the chart. Format the print area to fit on one page with a header ('Harborline Builders: Monthly Appointment Summary') and footer (date + page number). Use Ctrl+P to preview and screenshot the print preview.",
         ],
       },
       {

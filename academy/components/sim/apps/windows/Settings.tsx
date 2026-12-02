@@ -298,7 +298,7 @@ function AddDeviceDialog() {
       {stage === "done" && (
         <>
           <p className="mb-2 text-[16px]">Your device is ready to go!</p>
-          <div className="flex items-center gap-3 rounded p-3" style={{ background: T.bg }}><G n="check" s={20} /> {pick} — Connected</div>
+          <div className="flex items-center gap-3 rounded p-3" style={{ background: T.bg }}><G n="check" s={20} /> {pick}: Connected</div>
         </>
       )}
     </Modal>

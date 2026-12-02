@@ -20,13 +20,13 @@ function getModule3Exercises(slug: string) {
           <MicroExercise
             question="What's wrong with using bold text instead of a Heading style for section headers?"
             options={[
-              "Nothing — bold text and Heading styles look the same",
+              "Nothing: bold text and Heading styles look the same",
               "Bold text ruins document scannability and creates no navigable structure",
               "Heading styles only work in Microsoft Word",
               "Bold text makes the document harder to email",
             ]}
             correctIndex={1}
-            explanation="Heading styles do more than change how text looks — they create a navigable document structure that screen readers, table-of-contents generators, and PDF viewers can all detect. Bold text is just a visual style with none of those benefits."
+            explanation="Heading styles do more than change how text looks: they create a navigable document structure that screen readers, table-of-contents generators, and PDF viewers can all detect. Bold text is just a visual style with none of those benefits."
           />
           <DocumentReviewExercise />
         </>
@@ -44,7 +44,7 @@ function getModule3Exercises(slug: string) {
               "It locks the document so no one else can edit it",
             ]}
             correctIndex={1}
-            explanation="When you modify a style in the Styles panel, every piece of text using that style updates instantly — that is the power of styles over manual formatting. One change, document-wide consistency."
+            explanation="When you modify a style in the Styles panel, every piece of text using that style updates instantly: that is the power of styles over manual formatting. One change, document-wide consistency."
           />
           <StyleMatchExercise />
         </>
@@ -56,13 +56,13 @@ function getModule3Exercises(slug: string) {
           <MicroExercise
             question="You type the number 7500 directly into the total cell instead of writing a formula. What is the problem with this?"
             options={[
-              "Nothing — typing the number is faster and just as accurate",
+              "Nothing: typing the number is faster and just as accurate",
               "The cell will display an error message",
               "The total will not update if any of the underlying data changes",
               "Spreadsheets only accept formulas in the bottom row",
             ]}
             correctIndex={2}
-            explanation="A typed number is a static value — it never changes no matter what happens to the data above it. If a contract value is updated, your total will silently be wrong. Always use =SUM() so the total recalculates automatically."
+            explanation="A typed number is a static value: it never changes no matter what happens to the data above it. If a contract value is updated, your total will silently be wrong. Always use =SUM() so the total recalculates automatically."
           />
           <SpreadsheetAuditExercise />
         </>
@@ -80,7 +80,7 @@ function getModule3Exercises(slug: string) {
               "Move all formulas to a hidden tab",
             ]}
             correctIndex={1}
-            explanation="Protecting formula cells locks them against accidental edits while still allowing teammates to update data rows. A single deleted =SUM formula in a shared tracker can corrupt cost totals for everyone — protect it before you share, not after."
+            explanation="Protecting formula cells locks them against accidental edits while still allowing teammates to update data rows. A single deleted =SUM formula in a shared tracker can corrupt cost totals for everyone: protect it before you share, not after."
           />
           <TrackerBuilderExercise />
         </>
@@ -105,7 +105,7 @@ function getModule2Exercises(slug: string) {
               "email from me",
             ]}
             correctIndex={2}
-            explanation="A strong subject line is specific and professional — it tells the reader exactly what the email is about before they open it."
+            explanation="A strong subject line is specific and professional: it tells the reader exactly what the email is about before they open it."
           />
           <EmailExercise />
         </>
@@ -118,7 +118,7 @@ function getModule2Exercises(slug: string) {
             question="A teammate posts a project update. What's the most professional way to acknowledge it?"
             options={[
               "Send them a DM saying 'k'",
-              "Ignore it — it doesn't affect you",
+              "Ignore it: it doesn't affect you",
               "React with a relevant emoji (✅ or 👍) or reply in-thread",
               "Post a new message in a different channel",
             ]}
@@ -160,7 +160,7 @@ function getModule2Exercises(slug: string) {
               "Delete everything older than a week",
             ]}
             correctIndex={2}
-            explanation="Inbox Zero isn't about having zero emails — it's about making a deliberate decision on every email so nothing gets lost or forgotten."
+            explanation="Inbox Zero isn't about having zero emails: it's about making a deliberate decision on every email so nothing gets lost or forgotten."
           />
           <InboxExercise />
         </>

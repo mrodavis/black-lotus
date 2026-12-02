@@ -16,12 +16,12 @@ const EMAILS: Email[] = [
   {
     id: 1,
     from: "sarah.chen@company.com",
-    subject: "Re: Q3 Budget Report — your feedback needed",
+    subject: "Re: Q3 Budget Report, your feedback needed",
     preview:
       "Hi, I've attached the Q3 report. Can you review sections 2–4 and send your comments by Thursday? Thanks.",
     correctAction: "reply",
     reason:
-      "This requires your input and has a deadline — reply promptly with your feedback.",
+      "This requires your input and has a deadline: reply promptly with your feedback.",
   },
   {
     id: 2,
@@ -31,7 +31,7 @@ const EMAILS: Email[] = [
       "Top stories this week: 5 trends in digital marketing, how AI is changing...",
     correctAction: "delete",
     reason:
-      "An unsolicited newsletter you didn't sign up for — unsubscribe or delete it.",
+      "An unsolicited newsletter you didn't sign up for: unsubscribe or delete it.",
   },
   {
     id: 3,
@@ -41,17 +41,17 @@ const EMAILS: Email[] = [
       "Reminder: benefits open enrollment ends Friday. Log into the portal to make your selections.",
     correctAction: "archive",
     reason:
-      "FYI only — read it, take action in the HR portal, then archive the email.",
+      "FYI only: read it, take action in the HR portal, then archive the email.",
   },
   {
     id: 4,
     from: "james.wilson@company.com",
-    subject: "Vendor invoice approval — needs sign-off",
+    subject: "Vendor invoice approval: needs sign-off",
     preview:
-      "Hey, got an invoice from Apex Supplies for $1,200. Not sure who approves these — can you handle it?",
+      "Hey, got an invoice from Apex Supplies for $1,200. Not sure who approves these: can you handle it?",
     correctAction: "delegate",
     reason:
-      "Not your responsibility — forward it to the right person (e.g., Finance team).",
+      "Not your responsibility: forward it to the right person (e.g., Finance team).",
   },
   {
     id: 5,
@@ -60,7 +60,7 @@ const EMAILS: Email[] = [
     preview:
       "Just wanted to say thank you for stepping in on the client call. Really appreciated it!",
     correctAction: "archive",
-    reason: "A kind note — no action required. Read it and archive.",
+    reason: "A kind note: no action required. Read it and archive.",
   },
 ];
 
@@ -210,17 +210,17 @@ export default function InboxExercise() {
                 Score: {correctCount} / {EMAILS.length}
                 {correctCount === EMAILS.length && (
                   <span className="text-green-600 ml-2">
-                    — Perfect! Inbox under control.
+                    Perfect! Inbox under control.
                   </span>
                 )}
                 {correctCount >= 3 && correctCount < EMAILS.length && (
                   <span className="text-amber-600 ml-2">
-                    — Good, review the misses above.
+                    Good, review the misses above.
                   </span>
                 )}
                 {correctCount < 3 && (
                   <span className="text-red-600 ml-2">
-                    — Review the inbox strategies and try again.
+                    Review the inbox strategies and try again.
                   </span>
                 )}
               </p>

@@ -33,7 +33,7 @@ export const module8Lessons: Lesson[] = [
           },
           {
             type: "paragraph",
-            text: "A spreadsheet stores a grid of values. A database stores related tables, each describing one kind of thing, linked so that each fact is recorded once. That difference sounds academic until data changes — and data always changes.",
+            text: "A spreadsheet stores a grid of values. A database stores related tables, each describing one kind of thing, linked so that each fact is recorded once. That difference sounds academic until data changes, and data always changes.",
           },
           {
             type: "paragraph",
@@ -45,7 +45,7 @@ export const module8Lessons: Lesson[] = [
               {
                 term: "Table",
                 definition:
-                  "A collection of records about one kind of thing — customers, appointments, estimators. One table per kind of thing.",
+                  "A collection of records about one kind of thing, customers, appointments, estimators. One table per kind of thing.",
               },
               {
                 term: "Record (row)",
@@ -70,7 +70,7 @@ export const module8Lessons: Lesson[] = [
               {
                 term: "Redundancy",
                 definition:
-                  "The same fact stored in more than one place — the condition that allows a database to contradict itself.",
+                  "The same fact stored in more than one place: the condition that allows a database to contradict itself.",
               },
             ],
           },
@@ -109,7 +109,7 @@ export const module8Lessons: Lesson[] = [
           {
             type: "worked-example",
             title: "Splitting one flat list into proper tables",
-            task: "Turn the appointment spreadsheet — customer name, address, phone, appointment date, estimator, reason — into a sound table design.",
+            task: "Turn the appointment spreadsheet (customer name, address, phone, appointment date, estimator, reason) into a sound table design.",
             steps: [
               {
                 move: "List the distinct kinds of thing the data describes.",
@@ -117,11 +117,11 @@ export const module8Lessons: Lesson[] = [
               },
               {
                 move: "Give each table a primary key that will never change.",
-                why: "CustomerID, EstimatorID, AppointmentID — usually auto-numbered. A name is a poor key because names repeat and people change them; a phone number is worse because it changes often. A key's only job is to identify, so it should carry no other meaning.",
+                why: "CustomerID, EstimatorID, AppointmentID: usually auto-numbered. A name is a poor key because names repeat and people change them; a phone number is worse because it changes often. A key's only job is to identify, so it should carry no other meaning.",
               },
               {
                 move: "Move each fact to the table it actually belongs to.",
-                why: "The address describes the customer, not the appointment, so it belongs in Customers. This is the step that eliminates the eleven copies. If a fact is about the customer, it goes in the customer's row — once.",
+                why: "The address describes the customer, not the appointment, so it belongs in Customers. This is the step that eliminates the eleven copies. If a fact is about the customer, it goes in the customer's row, once.",
               },
               {
                 move: "Link Appointments to the other tables with foreign keys.",
@@ -129,7 +129,7 @@ export const module8Lessons: Lesson[] = [
               },
               {
                 move: "Check that every field holds exactly one fact.",
-                why: "A field holding 'Jane Okafor' should be two fields, and one holding '123 Main St, Freeport NY 11520' should be several. Combined fields cannot be sorted or filtered reliably — you cannot sort by surname if the surname is buried in a full-name field.",
+                why: "A field holding 'Jane Okafor' should be two fields, and one holding '123 Main St, Freeport NY 11520' should be several. Combined fields cannot be sorted or filtered reliably: you cannot sort by surname if the surname is buried in a full-name field.",
               },
             ],
             result:
@@ -143,7 +143,7 @@ export const module8Lessons: Lesson[] = [
               "In a customer database, why is a customer's phone number a poor choice for a primary key?",
             options: [
               "Phone numbers are too long to index efficiently",
-              "Phone numbers change, and may be shared or missing — a key must be unique, stable, and always present",
+              "Phone numbers change, and may be shared or missing: a key must be unique, stable, and always present",
               "Access does not permit text fields as primary keys",
               "Phone numbers are protected information and cannot be keys",
             ],
@@ -211,7 +211,7 @@ export const module8Lessons: Lesson[] = [
               [
                 "Table",
                 "Stores the data",
-                "The filing cabinet — the only place data actually lives",
+                "The filing cabinet: the only place data actually lives",
               ],
               [
                 "Query",
@@ -246,7 +246,7 @@ export const module8Lessons: Lesson[] = [
               ],
               [
                 "Design view",
-                "The structure — fields, data types, properties",
+                "The structure: fields, data types, properties",
                 "Change what the object is, not what it contains",
               ],
             ],
@@ -254,7 +254,7 @@ export const module8Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "Access saves record edits the moment you move off a row — there is no Ctrl+S, and only the record you just left can be undone (Ctrl+Z), and only until you start editing another. This is the single biggest adjustment for anyone coming from Excel, where nothing is committed until you save. Before working on a live database, make a copy. Before a structural change, make another.",
+            text: "Access saves record edits the moment you move off a row: there is no Ctrl+S, and only the record you just left can be undone (Ctrl+Z), and only until you start editing another. This is the single biggest adjustment for anyone coming from Excel, where nothing is committed until you save. Before working on a live database, make a copy. Before a structural change, make another.",
           },
           {
             type: "paragraph",
@@ -266,7 +266,7 @@ export const module8Lessons: Lesson[] = [
               "You delete a query from an Access database. What happens to the data it displayed?",
             options: [
               "The data is deleted along with the query",
-              "Nothing — the data lives in tables, and only the saved question is removed",
+              "Nothing: the data lives in tables, and only the saved question is removed",
               "The data is moved to a temporary table",
               "The data becomes read-only until the query is recreated",
             ],
@@ -275,7 +275,7 @@ export const module8Lessons: Lesson[] = [
               "Only tables store data. A query is a saved question that runs against table data each time it opens, so deleting it removes the question and leaves every record untouched.",
             optionRationales: [
               "Queries display data; they do not own it. Deleting one cannot delete records.",
-              "Correct. The data remains in its tables — you have lost only the saved question.",
+              "Correct. The data remains in its tables: you have lost only the saved question.",
               "There is no such temporary table. The data never moved out of its own table.",
               "Table data is unaffected by the existence of any query.",
             ],
@@ -344,7 +344,7 @@ export const module8Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "Store an identifier that is never calculated with — a phone number, a ZIP code, a customer ID — as Short Text, not Number. A Number field strips leading zeros, so ZIP code 07030 becomes 7030. The test is simple: if you would never add two of these values together, it is text.",
+            text: "Store an identifier that is never calculated with (a phone number, a ZIP code, a customer ID) as Short Text, not Number. A Number field strips leading zeros, so ZIP code 07030 becomes 7030. The test is simple: if you would never add two of these values together, it is text.",
           },
           {
             type: "worked-example",
@@ -353,7 +353,7 @@ export const module8Lessons: Lesson[] = [
             steps: [
               {
                 move: "Create the table in Design view rather than by typing into a datasheet.",
-                why: "Design view makes you name each field and choose its type deliberately. Building by typing into a datasheet lets Access guess the types, and it guesses Short Text far too often — which is how the scenario above happens.",
+                why: "Design view makes you name each field and choose its type deliberately. Building by typing into a datasheet lets Access guess the types, and it guesses Short Text far too often, which is how the scenario above happens.",
               },
               {
                 move: "Add ItemID as AutoNumber and set it as the primary key.",
@@ -361,7 +361,7 @@ export const module8Lessons: Lesson[] = [
               },
               {
                 move: "Set types by what each field is for: Quantity as Number, UnitCost as Currency, LastOrdered as Date/Time.",
-                why: "Each type rejects data that does not belong. Currency specifically avoids the floating-point rounding that makes money columns fail to reconcile by a cent — a real problem with ordinary decimal number fields.",
+                why: "Each type rejects data that does not belong. Currency specifically avoids the floating-point rounding that makes money columns fail to reconcile by a cent: a real problem with ordinary decimal number fields.",
               },
               {
                 move: "Set field properties: Required on the fields that must be filled, and a Default Value where one is sensible.",
@@ -393,7 +393,7 @@ export const module8Lessons: Lesson[] = [
             ],
             correctIndex: 1,
             explanation:
-              "A Number field treats 07030 as the value 7030 and drops the leading zero, corrupting every ZIP code in the Northeast. ZIP codes are identifiers rather than quantities — you never add two together — so they belong in a text field.",
+              "A Number field treats 07030 as the value 7030 and drops the leading zero, corrupting every ZIP code in the Northeast. ZIP codes are identifiers rather than quantities, you never add two together, so they belong in a text field.",
             optionRationales: [
               "They look numeric, but a Number field strips leading zeros and would corrupt any ZIP beginning with 0.",
               "Correct. Short Text preserves leading zeros, and ZIP codes are identifiers rather than quantities.",
@@ -414,7 +414,7 @@ export const module8Lessons: Lesson[] = [
         ordered: true,
         items: [
           "In Access, create a database named 'Harborline Supplies'. Build a table in Design view with fields for item name, category, quantity on hand, unit cost, reorder level, and last ordered date. Choose a deliberate data type for each and set an AutoNumber primary key.",
-          "Set Required on item name and quantity, and give category a sensible default. Enter six records and try to save one with a blank item name — note exactly what Access does.",
+          "Set Required on item name and quantity, and give category a sensible default. Enter six records and try to save one with a blank item name: note exactly what Access does.",
           "Generate a form for the table. Reorder the fields to match the order someone would read them off a delivery note, and enter two more records through the form.",
           "Generate a report, open Print Preview, and adjust it until it fits the page width. Write two sentences on what you had to change and why the default was not usable.",
         ],

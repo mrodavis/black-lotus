@@ -28,9 +28,9 @@ export const module1Lessons: Lesson[] = [
           {
             type: "list",
             items: [
-              "Data is raw facts or observations — numbers, names, dates, codes, and values that have not yet been processed or organized into a meaningful context. '07/22/1978,' 'Rodriguez,' 'Neighbor,' '90210' are data points. Individually, they do not tell you much without context.",
-              "Information is data that has been organized, processed, and given context — it answers a question or supports a decision. 'Customer Maria Rodriguez, born July 22, 1978, covered by Neighbor, resides in ZIP 90210, has an appointment on May 20' is information. The same underlying data points now form a complete, actionable picture.",
-              "In a construction office, the transformation from raw data to useful information requires structure — a consistent format, a defined place for each piece of information, and a system for retrieving it reliably. Without structure, data becomes noise. With structure, it becomes a powerful operational tool.",
+              "Data is raw facts or observations: numbers, names, dates, codes, and values that have not yet been processed or organized into a meaningful context. '07/22/1978,' 'Rodriguez,' 'Neighbor,' '90210' are data points. Individually, they do not tell you much without context.",
+              "Information is data that has been organized, processed, and given context: it answers a question or supports a decision. 'Customer Maria Rodriguez, born July 22, 1978, covered by Neighbor, resides in ZIP 90210, has an appointment on May 20' is information. The same underlying data points now form a complete, actionable picture.",
+              "In a construction office, the transformation from raw data to useful information requires structure: a consistent format, a defined place for each piece of information, and a system for retrieving it reliably. Without structure, data becomes noise. With structure, it becomes a powerful operational tool.",
               "Data quality directly affects how the company runs. Inaccurate data (a wrong job address) sends a crew to the wrong house. Missing data (no phone number) prevents customer contact. Duplicate data (the same customer entered twice) creates confusion in records and double-billing. Every professional who enters, maintains, or retrieves data contributes to or degrades the quality of the company's information system.",
             ],
           },
@@ -46,11 +46,11 @@ export const module1Lessons: Lesson[] = [
           {
             type: "list",
             items: [
-              "Customer demographic data — name, date of birth, address, phone number, email, emergency contact, and Social Security number. This data changes (people move, change phone numbers) and must be verified at regular intervals. It is the foundation for everything else: billing cannot work without accurate customer identification data.",
+              "Customer demographic data: name, date of birth, address, phone number, email, emergency contact, and Social Security number. This data changes (people move, change phone numbers) and must be verified at regular intervals. It is the foundation for everything else: billing cannot work without accurate customer identification data.",
               "Job data: the scope of work, cost codes, materials used, inspection results, change orders, and field notes. Estimators and crew leads enter most of it, but office staff often handle the intake data that starts each job record (what the customer needs, who referred them, which estimator visited).",
               "Billing and financial data: estimates and contracts, deposits, invoices and their status, payments received and outstanding balances, and lien waivers from suppliers. This data must reconcile accurately or the company cannot operate financially.",
-              "Scheduling and operational data — appointment dates and times, estimator assignments, visit types (new customer vs. follow-up), cancellations, and no-shows. Scheduling data supports customer flow management and estimator productivity analysis.",
-              "Administrative data — staff information, vendor contracts, policy documents, and compliance records. This data supports office operations and is subject to its own retention requirements.",
+              "Scheduling and operational data: appointment dates and times, estimator assignments, visit types (new customer vs. follow-up), cancellations, and no-shows. Scheduling data supports customer flow management and estimator productivity analysis.",
+              "Administrative data: staff information, vendor contracts, policy documents, and compliance records. This data supports office operations and is subject to its own retention requirements.",
             ],
           },
         ],
@@ -60,12 +60,12 @@ export const module1Lessons: Lesson[] = [
         blocks: [
           {
             type: "paragraph",
-            text: "Poor data management has real operational, financial, and legal consequences — and good data management creates concrete competitive and quality advantages:",
+            text: "Poor data management has real operational, financial, and legal consequences, and good data management creates concrete competitive and quality advantages:",
           },
           {
             type: "list",
             items: [
-              "Operational efficiency — when data is organized and accessible, staff spend less time searching and more time serving customers. A well-managed customer database means any staff member can answer a customer question in seconds rather than minutes.",
+              "Operational efficiency: when data is organized and accessible, staff spend less time searching and more time serving customers. A well-managed customer database means any staff member can answer a customer question in seconds rather than minutes.",
               "Cash flow: accurate billing data directly affects payment. An invoice sent with the wrong amount, the wrong customer, or a missing change order gets disputed. Each dispute takes staff time to investigate and correct, and some end in money the company never collects. Clean data is the foundation of steady cash flow.",
               "Compliance and audit readiness: tax authorities, the state labor department, insurers, and building departments all expect records to be kept. A company with organized, complete, retrievable records is ready for an audit at any time. A company with scattered, incomplete records faces real risk when one comes.",
               "Crew safety: accurate notes about a house (asbestos in an older home, a dog in the yard, a gas line by the work area) keep people from getting hurt. Data management is not just an office function. It is a safety issue.",
@@ -79,7 +79,7 @@ export const module1Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "Every piece of data you handle in a construction office — entering, modifying, retrieving, or deleting — becomes part of an official record. Careless data entry creates errors that affect customers and the company. Looking at records you have no reason to see breaks company policy and can expose private customer information. Deleting records without authorization can destroy files the company is required to keep. Treat every entry as part of the customer's permanent job file, because it is.",
+            text: "Every piece of data you handle in a construction office (entering, modifying, retrieving, or deleting) becomes part of an official record. Careless data entry creates errors that affect customers and the company. Looking at records you have no reason to see breaks company policy and can expose private customer information. Deleting records without authorization can destroy files the company is required to keep. Treat every entry as part of the customer's permanent job file, because it is.",
           },
         ],
       },
@@ -99,10 +99,10 @@ export const module1Lessons: Lesson[] = [
             type: "knowledge-check",
             question: "A customer's record shows two different dates of birth in two different systems. This is an example of which data quality problem?",
             options: [
-              "Timeliness — the data is out of date",
-              "Completeness — a required field is missing",
-              "Consistency — the same data point has different values in different locations",
-              "Accuracy — both entries are wrong",
+              "Timeliness: the data is out of date",
+              "Completeness: a required field is missing",
+              "Consistency: the same data point has different values in different locations",
+              "Accuracy: both entries are wrong",
             ],
             correctIndex: 2,
           },
@@ -118,7 +118,7 @@ export const module1Lessons: Lesson[] = [
         type: "list",
         ordered: true,
         items: [
-          "Create a Word table with 5 columns: Data Type, Example Value, Accuracy Issue?, Completeness Issue?, Consistency Issue?. Fill in 8 rows using fictional customer data you create — deliberately include at least 3 rows with data quality problems.",
+          "Create a Word table with 5 columns: Data Type, Example Value, Accuracy Issue?, Completeness Issue?, Consistency Issue?. Fill in 8 rows using fictional customer data you create: deliberately include at least 3 rows with data quality problems.",
           "For each problem row, write a one-sentence description of the problem and its potential consequence (disputed invoice, customer contact failure, duplicate record, etc.).",
           "Write a 2-paragraph Data Quality Summary as if reporting to your supervisor: describe what you found in the data and recommend two specific process improvements that would prevent the most common errors going forward.",
           "Save as 'DataQualityAssessment_[YourName].docx' and export as PDF.",
@@ -136,7 +136,7 @@ export const module1Lessons: Lesson[] = [
     slug: "types-of-office-records",
     title: "Types of Office Records and How They Are Used",
     description:
-      "Map the categories of records a construction office creates and manages — and understand the flow of data between them that makes the company run.",
+      "Map the categories of records a construction office creates and manages, and understand the flow of data between them that makes the company run.",
     duration: "15 min",
     sections: [
       {
@@ -154,7 +154,7 @@ export const module1Lessons: Lesson[] = [
         blocks: [
           {
             type: "paragraph",
-            text: "Customer records are the central data category in a contracting company — all other records connect to them in some way:",
+            text: "Customer records are the central data category in a contracting company: all other records connect to them in some way:",
           },
           {
             type: "list",
@@ -178,7 +178,7 @@ export const module1Lessons: Lesson[] = [
             items: [
               "Invoices are billing documents sent to the customer. They include the customer's name and job address, the dates of work, the cost codes for each part of the job, and any change orders. When storm damage is covered by the homeowner's insurance, the invoice may also carry the insurance claim number. An invoice is the record of what was billed, to whom, when, and for how much, and keeping invoices straight is one of the most data-heavy jobs in a construction office.",
               "Payment records show what was paid against each invoice, by whom, and when, along with deposits and any adjustments. Posting payments to the billing system accurately is essential. A missed payment or a wrong adjustment compounds over time into large gaps in the books.",
-              "Customer financial records track amounts owed and paid by the customer — trip fees collected at the time of service, outstanding balances, payment plans, and write-offs. Keeping these records current is both a financial and customer relations function.",
+              "Customer financial records track amounts owed and paid by the customer: trip fees collected at the time of service, outstanding balances, payment plans, and write-offs. Keeping these records current is both a financial and customer relations function.",
             ],
           },
         ],
@@ -193,7 +193,7 @@ export const module1Lessons: Lesson[] = [
           {
             type: "list",
             items: [
-              "Appointment records link a customer, an estimator, a date and time, and a visit type — each appointment record should capture enough information to prepare for the visit (reason for visit, whether the customer is new or established, permit verification status). When appointments are rescheduled or canceled, those changes should be recorded with reasons — this data helps the company analyze no-show rates and optimize scheduling.",
+              "Appointment records link a customer, an estimator, a date and time, and a visit type: each appointment record should capture enough information to prepare for the visit (reason for visit, whether the customer is new or established, permit verification status). When appointments are rescheduled or canceled, those changes should be recorded with reasons: this data helps the company analyze no-show rates and optimize scheduling.",
               "Estimator schedules define when each estimator is available, how long each appointment type should be, and which appointment types each estimator sees. When scheduling conflicts arise, it is usually because estimator schedule data is not being respected or is outdated. Keeping schedule templates accurate prevents double-booking and customer wait-time problems.",
               "Work order records track work handed to a subcontractor, such as an electrician or plumber. Work orders must be documented so the project manager knows the outcome and so the subcontractor's bill can be checked against what was ordered.",
             ],
@@ -206,7 +206,7 @@ export const module1Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "Understanding which records you are authorized to access, create, modify, and delete is as important as understanding the records themselves. Your role at Harborline Builders defines your data access scope. Opening billing records if you are a scheduling coordinator, or payroll records if you are a billing clerk, may be outside your authorized scope even if the systems technically allow it. Always stay within your authorized data scope — and if you are ever uncertain whether you are authorized to access a particular record, ask your supervisor before accessing it.",
+            text: "Understanding which records you are authorized to access, create, modify, and delete is as important as understanding the records themselves. Your role at Harborline Builders defines your data access scope. Opening billing records if you are a scheduling coordinator, or payroll records if you are a billing clerk, may be outside your authorized scope even if the systems technically allow it. Always stay within your authorized data scope, and if you are ever uncertain whether you are authorized to access a particular record, ask your supervisor before accessing it.",
           },
         ],
       },
@@ -228,8 +228,8 @@ export const module1Lessons: Lesson[] = [
             options: [
               "The job file, because the field notes have the wrong address",
               "The customer master record, because the address was entered incorrectly when the customer first called",
-              "The scheduling record — the appointment type is wrong",
-              "The work order record — the requesting estimator entered the wrong customer",
+              "The scheduling record: the appointment type is wrong",
+              "The work order record: the requesting estimator entered the wrong customer",
             ],
             correctIndex: 1,
           },
@@ -247,14 +247,14 @@ export const module1Lessons: Lesson[] = [
         items: [
           "Create a table in Word with 4 columns: Step in Customer Visit, Record Type Created, Key Data Entered, Who Enters It. Fill in rows for: Phone scheduling, Estimate visit, Signed contract, Permit application, Job completion, Invoice, Payment posting.",
           "For each row, identify one specific data field that, if entered incorrectly, would cause a problem downstream (e.g., a wrong job address on the contract puts the wrong address on the permit application).",
-          "Write a paragraph describing which record type you consider most critical to get right and why — use a specific example from the table to support your reasoning.",
+          "Write a paragraph describing which record type you consider most critical to get right and why: use a specific example from the table to support your reasoning.",
           "Save the completed document as 'CustomerDataFlow_[YourName].docx'.",
         ],
       },
       {
         type: "callout",
         variant: "success",
-        text: "Deliverable: Submit your data flow table and explanatory paragraph to your instructor. This exercise demonstrates that you understand how data flows through a company — a mental model that makes every data entry decision more intentional and accurate.",
+        text: "Deliverable: Submit your data flow table and explanatory paragraph to your instructor. This exercise demonstrates that you understand how data flows through a company: a mental model that makes every data entry decision more intentional and accurate.",
       },
     ],
   },
@@ -263,7 +263,7 @@ export const module1Lessons: Lesson[] = [
     slug: "database-concepts",
     title: "From Paper to Digital: How Databases Organize Data",
     description:
-      "Learn the core concepts of database design — tables, records, fields, data types, and relationships — that underlie every digital data management system.",
+      "Learn the core concepts of database design (tables, records, fields, data types, and relationships) that underlie every digital data management system.",
     duration: "20 min",
     sections: [
       {
@@ -272,7 +272,7 @@ export const module1Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "A physical filing cabinet at Harborline Builders holds customer charts organized by last name. Each chart is a folder (record) containing multiple forms (fields). The cabinet itself is organized by a consistent system (table structure). The job files retention schedule tells you how long to keep each chart (data management policy). This physical filing system is actually an excellent analog for understanding how a database works — and this lesson makes that connection explicit.",
+            text: "A physical filing cabinet at Harborline Builders holds customer charts organized by last name. Each chart is a folder (record) containing multiple forms (fields). The cabinet itself is organized by a consistent system (table structure). The job files retention schedule tells you how long to keep each chart (data management policy). This physical filing system is actually an excellent analog for understanding how a database works, and this lesson makes that connection explicit.",
           },
         ],
       },
@@ -281,15 +281,15 @@ export const module1Lessons: Lesson[] = [
         blocks: [
           {
             type: "paragraph",
-            text: "The fundamental building blocks of any database are tables, records, and fields — understanding these three concepts unlocks all the rest of database theory:",
+            text: "The fundamental building blocks of any database are tables, records, and fields: understanding these three concepts unlocks all the rest of database theory:",
           },
           {
             type: "list",
             items: [
-              "A table is a collection of related data organized in rows and columns — like a spreadsheet, but with strict rules about what data goes in each column. A 'Customers' table contains one entry per customer. An 'Appointments' table contains one entry per appointment. Each table stores one type of entity consistently, and all rows in the table have the same structure.",
-              "A record is one complete entry in a table — one row. In the Customers table, a record is all the information for one customer: their ID, name, phone number, address, and lead source. In the Appointments table, a record is one appointment: the appointment ID, the customer it belongs to, the estimator, the date, and the visit type.",
-              "A field is one piece of information in a record — one column. In the Customers table, fields include: CustomerID, FirstName, LastName, DateOfBirth, Phone, AccountNo. Each field has a name (which tells you what information it holds) and a data type (which tells the database what kind of data is allowed in that field).",
-              "Data types define what kind of data can go in a field — Text (for names and addresses), Number (for IDs and quantities), Date/Time (for dates of birth and appointment dates), Currency (for payment amounts), and Yes/No (for true/false values like 'Is active customer?'). Using the correct data type is critical: storing dates as text makes date calculations impossible. Storing numbers as text prevents arithmetic. Data type decisions made at the table design stage affect everything the database can do.",
+              "A table is a collection of related data organized in rows and columns, like a spreadsheet, but with strict rules about what data goes in each column. A 'Customers' table contains one entry per customer. An 'Appointments' table contains one entry per appointment. Each table stores one type of entity consistently, and all rows in the table have the same structure.",
+              "A record is one complete entry in a table, one row. In the Customers table, a record is all the information for one customer: their ID, name, phone number, address, and lead source. In the Appointments table, a record is one appointment: the appointment ID, the customer it belongs to, the estimator, the date, and the visit type.",
+              "A field is one piece of information in a record, one column. In the Customers table, fields include: CustomerID, FirstName, LastName, DateOfBirth, Phone, AccountNo. Each field has a name (which tells you what information it holds) and a data type (which tells the database what kind of data is allowed in that field).",
+              "Data types define what kind of data can go in a field: Text (for names and addresses), Number (for IDs and quantities), Date/Time (for dates of birth and appointment dates), Currency (for payment amounts), and Yes/No (for true/false values like 'Is active customer?'). Using the correct data type is critical: storing dates as text makes date calculations impossible. Storing numbers as text prevents arithmetic. Data type decisions made at the table design stage affect everything the database can do.",
             ],
           },
         ],
@@ -299,14 +299,14 @@ export const module1Lessons: Lesson[] = [
         blocks: [
           {
             type: "paragraph",
-            text: "Every table needs a way to uniquely identify each record — this is the role of the primary key:",
+            text: "Every table needs a way to uniquely identify each record: this is the role of the primary key:",
           },
           {
             type: "list",
             items: [
-              "A primary key is a field (or combination of fields) whose value is unique for every record in the table — no two records can have the same primary key value, and the primary key field cannot be empty (null). In the Customers table, the CustomerID field serves as the primary key. Even if two customers are named Maria Rodriguez with the same date of birth, their CustomerIDs are different.",
-              "Auto-number (AutoNumber) primary keys are generated automatically by the database — each new record gets the next sequential number (1, 2, 3...) without any user input. This is the most common and reliable approach for primary keys in construction office databases because it completely removes the risk of duplicate or missing key values.",
-              "Natural keys vs. surrogate keys — a natural key uses a real-world identifier that is naturally unique (like a phone number or an email address). A surrogate key is a system-generated identifier with no real-world meaning (like an auto-number CustomerID). In customer databases, auto-number surrogate keys are preferred for primary keys. Phone numbers and emails change, and two people can share them. The surrogate key is stable.",
+              "A primary key is a field (or combination of fields) whose value is unique for every record in the table: no two records can have the same primary key value, and the primary key field cannot be empty (null). In the Customers table, the CustomerID field serves as the primary key. Even if two customers are named Maria Rodriguez with the same date of birth, their CustomerIDs are different.",
+              "Auto-number (AutoNumber) primary keys are generated automatically by the database: each new record gets the next sequential number (1, 2, 3...) without any user input. This is the most common and reliable approach for primary keys in construction office databases because it completely removes the risk of duplicate or missing key values.",
+              "Natural keys vs. surrogate keys: a natural key uses a real-world identifier that is naturally unique (like a phone number or an email address). A surrogate key is a system-generated identifier with no real-world meaning (like an auto-number CustomerID). In customer databases, auto-number surrogate keys are preferred for primary keys. Phone numbers and emails change, and two people can share them. The surrogate key is stable.",
             ],
           },
         ],
@@ -316,14 +316,14 @@ export const module1Lessons: Lesson[] = [
         blocks: [
           {
             type: "paragraph",
-            text: "The real power of a database over a single spreadsheet is the ability to relate tables to each other — answering questions that span multiple data categories:",
+            text: "The real power of a database over a single spreadsheet is the ability to relate tables to each other: answering questions that span multiple data categories:",
           },
           {
             type: "list",
             items: [
-              "A relationship connects records in one table to records in another using a shared field — typically the primary key of one table appearing as a field (called the foreign key) in another table. In the Appointments table, the CustomerID field is a foreign key that refers to the CustomerID primary key in the Customers table. This link means every appointment record knows which customer it belongs to.",
-              "One-to-many is the most common relationship type — one customer can have many appointments, but each appointment belongs to exactly one customer. The 'one' side has the primary key (Customers.CustomerID), and the 'many' side has the foreign key (Appointments.CustomerID). This relationship structure prevents data redundancy: customer contact information is stored once in the Customers table, not repeated in every appointment record.",
-              "Referential integrity is a database rule that enforces valid relationships — it prevents you from creating an appointment record that refers to a customer ID that does not exist in the Customers table, and prevents you from deleting a customer who has existing appointment records. This rule keeps data consistent and prevents 'orphaned' records (appointments with no valid customer).",
+              "A relationship connects records in one table to records in another using a shared field, typically the primary key of one table appearing as a field (called the foreign key) in another table. In the Appointments table, the CustomerID field is a foreign key that refers to the CustomerID primary key in the Customers table. This link means every appointment record knows which customer it belongs to.",
+              "One-to-many is the most common relationship type: one customer can have many appointments, but each appointment belongs to exactly one customer. The 'one' side has the primary key (Customers.CustomerID), and the 'many' side has the foreign key (Appointments.CustomerID). This relationship structure prevents data redundancy: customer contact information is stored once in the Customers table, not repeated in every appointment record.",
+              "Referential integrity is a database rule that enforces valid relationships: it prevents you from creating an appointment record that refers to a customer ID that does not exist in the Customers table, and prevents you from deleting a customer who has existing appointment records. This rule keeps data consistent and prevents 'orphaned' records (appointments with no valid customer).",
             ],
           },
         ],
@@ -334,7 +334,7 @@ export const module1Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "Database design decisions made at the outset are difficult and expensive to change after data has been entered. If you are involved in designing or modifying a practice database — even a simple Access database — take the time to think through the structure carefully before entering data. A field added later can require updating thousands of existing records. A relationship defined incorrectly can cascade errors across the entire database. When in doubt, consult with your supervisor or IT before making structural changes to a production database.",
+            text: "Database design decisions made at the outset are difficult and expensive to change after data has been entered. If you are involved in designing or modifying a practice database, even a simple Access database, take the time to think through the structure carefully before entering data. A field added later can require updating thousands of existing records. A relationship defined incorrectly can cascade errors across the entire database. When in doubt, consult with your supervisor or IT before making structural changes to a production database.",
           },
         ],
       },
@@ -354,10 +354,10 @@ export const module1Lessons: Lesson[] = [
             type: "knowledge-check",
             question: "In a construction office database, the Appointments table has a CustomerID field that refers to the Customers table. What is the CustomerID in the Appointments table called?",
             options: [
-              "Primary key — it uniquely identifies each appointment",
-              "Foreign key — it is a reference to the primary key of the Customers table",
-              "Index field — it speeds up searches on the appointments table",
-              "Auto-number — it is automatically assigned by the database",
+              "Primary key: it uniquely identifies each appointment",
+              "Foreign key: it is a reference to the primary key of the Customers table",
+              "Index field: it speeds up searches on the appointments table",
+              "Auto-number: it is automatically assigned by the database",
             ],
             correctIndex: 1,
           },
@@ -382,7 +382,7 @@ export const module1Lessons: Lesson[] = [
       {
         type: "callout",
         variant: "success",
-        text: "Deliverable: Submit your table designs, relationship diagram, data quality observation, and primary key justification to your instructor. This paper design is exactly the kind of planning exercise database professionals complete before building any real system — thinking before building prevents costly mistakes.",
+        text: "Deliverable: Submit your table designs, relationship diagram, data quality observation, and primary key justification to your instructor. This paper design is exactly the kind of planning exercise database professionals complete before building any real system: thinking before building prevents costly mistakes.",
       },
     ],
   },
@@ -391,7 +391,7 @@ export const module1Lessons: Lesson[] = [
     slug: "excel-vs-access",
     title: "Choosing the Right Tool: Excel vs. Microsoft Access",
     description:
-      "Understand when to use Excel and when to use Access for office data management — making the right tool choice at the start prevents significant rework later.",
+      "Understand when to use Excel and when to use Access for office data management: making the right tool choice at the start prevents significant rework later.",
     duration: "15 min",
     sections: [
       {
@@ -400,7 +400,7 @@ export const module1Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "The front desk team at Harborline Builders tracks customer appointment data in Excel. It works fine with 200 customers. But as the company grows to 800 customers with 60+ appointments per day, the spreadsheet becomes unwieldy — it crashes, data validation is impossible, and multiple staff cannot edit it simultaneously without creating conflicts. Your supervisor is asking whether to continue improving the spreadsheet or move to Access. This lesson gives you the framework to make that recommendation.",
+            text: "The front desk team at Harborline Builders tracks customer appointment data in Excel. It works fine with 200 customers. But as the company grows to 800 customers with 60+ appointments per day, the spreadsheet becomes unwieldy: it crashes, data validation is impossible, and multiple staff cannot edit it simultaneously without creating conflicts. Your supervisor is asking whether to continue improving the spreadsheet or move to Access. This lesson gives you the framework to make that recommendation.",
           },
         ],
       },
@@ -409,15 +409,15 @@ export const module1Lessons: Lesson[] = [
         blocks: [
           {
             type: "paragraph",
-            text: "Excel is the right tool for a specific category of data tasks — and forcing it to do more than it is designed for creates problems:",
+            text: "Excel is the right tool for a specific category of data tasks, and forcing it to do more than it is designed for creates problems:",
           },
           {
             type: "list",
             items: [
-              "Excel is ideal for analysis, calculation, and reporting — when you need to sum, average, chart, or analyze a set of data, Excel's formula engine and charting tools are unmatched. A monthly expense summary, an estimator productivity analysis, or a budget variance report are all appropriate Excel use cases.",
-              "Excel works well for small, single-user data sets — up to a few thousand rows where one person is responsible for the data and no complex relational structure is needed. A personal log of mileage, a list of vendor contacts, or a reference table of procedure codes are all manageable in Excel.",
-              "Excel is appropriate for temporary or exploratory data work — if you are analyzing data once to answer a specific question and do not need a long-term, maintained data system, Excel is faster to set up than a formal database.",
-              "Excel is the output format for reports generated from databases — even when Access or a job management system system is the primary data source, Excel is often the final format for reports that managers review, because of Excel's superior charting, formatting, and distribution capabilities.",
+              "Excel is ideal for analysis, calculation, and reporting: when you need to sum, average, chart, or analyze a set of data, Excel's formula engine and charting tools are unmatched. A monthly expense summary, an estimator productivity analysis, or a budget variance report are all appropriate Excel use cases.",
+              "Excel works well for small, single-user data sets: up to a few thousand rows where one person is responsible for the data and no complex relational structure is needed. A personal log of mileage, a list of vendor contacts, or a reference table of procedure codes are all manageable in Excel.",
+              "Excel is appropriate for temporary or exploratory data work: if you are analyzing data once to answer a specific question and do not need a long-term, maintained data system, Excel is faster to set up than a formal database.",
+              "Excel is the output format for reports generated from databases, even when Access or a job management system system is the primary data source, Excel is often the final format for reports that managers review, because of Excel's superior charting, formatting, and distribution capabilities.",
             ],
           },
         ],
@@ -432,11 +432,11 @@ export const module1Lessons: Lesson[] = [
           {
             type: "list",
             items: [
-              "Multiple related data categories — Excel handles one flat table well but creating relationships between multiple tables is clunky and error-prone. When your data has customers, appointments, estimators, and jobs that all need to connect, Access (or another relational database) is the right tool.",
-              "Multi-user access — multiple people trying to edit the same Excel file simultaneously creates version conflicts and file corruption risk. Access databases support multi-user access with record-level locking, allowing multiple staff members to enter data simultaneously without conflict.",
-              "Data validation and enforcement — Excel can apply data validation rules, but they are easily overridden and do not enforce referential integrity. Access enforces data type rules, referential integrity, and input masks at the database level, preventing a wide category of data entry errors that Excel cannot stop.",
-              "Large data volumes — Excel has a hard row limit of 1,048,576 rows, and performance degrades significantly well before that limit for complex files. For a company with hundreds of thousands of billing records over several years, Excel is not viable. Access handles millions of records efficiently, and enterprise-level databases (SQL Server, Oracle) handle billions.",
-              "Custom data entry forms and reports — Access includes form and report designers that create professional, staff-friendly data entry interfaces and formatted printed reports without requiring any programming. Creating a custom form in Excel requires VBA macros, which are complex and fragile. Access forms are simpler to build and more reliable.",
+              "Multiple related data categories: Excel handles one flat table well but creating relationships between multiple tables is clunky and error-prone. When your data has customers, appointments, estimators, and jobs that all need to connect, Access (or another relational database) is the right tool.",
+              "Multi-user access: multiple people trying to edit the same Excel file simultaneously creates version conflicts and file corruption risk. Access databases support multi-user access with record-level locking, allowing multiple staff members to enter data simultaneously without conflict.",
+              "Data validation and enforcement: Excel can apply data validation rules, but they are easily overridden and do not enforce referential integrity. Access enforces data type rules, referential integrity, and input masks at the database level, preventing a wide category of data entry errors that Excel cannot stop.",
+              "Large data volumes: Excel has a hard row limit of 1,048,576 rows, and performance degrades significantly well before that limit for complex files. For a company with hundreds of thousands of billing records over several years, Excel is not viable. Access handles millions of records efficiently, and enterprise-level databases (SQL Server, Oracle) handle billions.",
+              "Custom data entry forms and reports: Access includes form and report designers that create professional, staff-friendly data entry interfaces and formatted printed reports without requiring any programming. Creating a custom form in Excel requires VBA macros, which are complex and fragile. Access forms are simpler to build and more reliable.",
             ],
           },
         ],
@@ -487,10 +487,10 @@ export const module1Lessons: Lesson[] = [
             type: "knowledge-check",
             question: "Harborline Builders needs a system where three front desk staff can simultaneously enter customer registrations, and data must be validated to prevent wrong date formats and missing required fields. Which tool is most appropriate?",
             options: [
-              "Excel — it is more familiar to staff and easier to use",
-              "Microsoft Access — it supports multi-user access and enforces data validation at the database level",
-              "A Word document — it is the most flexible format",
-              "Email — it creates a record of each entry automatically",
+              "Excel: it is more familiar to staff and easier to use",
+              "Microsoft Access: it supports multi-user access and enforces data validation at the database level",
+              "A Word document: it is the most flexible format",
+              "Email: it creates a record of each entry automatically",
             ],
             correctIndex: 1,
           },
@@ -508,14 +508,14 @@ export const module1Lessons: Lesson[] = [
         items: [
           "For each of the following scenarios, write a recommendation (Excel or Access) and a 3-sentence justification: (A) A list of 50 vendor phone numbers and contact names for the front desk reference binder. (B) A customer appointment database that tracks 1,500 customers across 4 estimators with 80 appointments per day. (C) A one-time quarterly billing summary showing total revenue by type of job.",
           "For scenario B, sketch the table structure you would recommend (on paper or in Word): which tables, what fields, and how they relate.",
-          "Write a one-paragraph recommendation memo to your supervisor explaining which scenarios require Access and which can stay in Excel — with clear, non-technical reasoning an office manager would find persuasive.",
+          "Write a one-paragraph recommendation memo to your supervisor explaining which scenarios require Access and which can stay in Excel: with clear, non-technical reasoning an office manager would find persuasive.",
           "Save as 'ToolSelectionAnalysis_[YourName].docx'.",
         ],
       },
       {
         type: "callout",
         variant: "success",
-        text: "Deliverable: Submit your tool selection analysis, table sketch, and recommendation memo to your instructor. This exercise demonstrates that you can make informed, justified data management decisions — the kind of judgment a supervisor relies on when planning data systems.",
+        text: "Deliverable: Submit your tool selection analysis, table sketch, and recommendation memo to your instructor. This exercise demonstrates that you can make informed, justified data management decisions: the kind of judgment a supervisor relies on when planning data systems.",
       },
     ],
   },

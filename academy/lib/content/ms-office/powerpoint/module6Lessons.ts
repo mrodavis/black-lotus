@@ -31,7 +31,7 @@ sections: [
        {
          type: "scenario",
          role: "You present to the board at Harborline Builders.",
-         text: "You give each slide a different transition — one spins, one checkerboards, one flips in three dimensions. The board remembers the effects and not a single figure. Each transition also adds a second and a half, which across forty slides is a minute of watching animation.",
+         text: "You give each slide a different transition: one spins, one checkerboards, one flips in three dimensions. The board remembers the effects and not a single figure. Each transition also adds a second and a half, which across forty slides is a minute of watching animation.",
          task: "Use one subtle transition throughout, or none at all.",
        },
        {
@@ -40,11 +40,11 @@ sections: [
        },
        {
          type: "paragraph",
-         text: "The working guidance is: pick one subtle transition — Fade or Push — apply it to every slide with Apply To All, and set the duration to around 0.5 seconds. Consistency makes the transition invisible, which is exactly what you want. Anything the audience notices is competing with your content.",
+         text: "The working guidance is: pick one subtle transition, Fade or Push, apply it to every slide with Apply To All, and set the duration to around 0.5 seconds. Consistency makes the transition invisible, which is exactly what you want. Anything the audience notices is competing with your content.",
        },
        {
          type: "tip",
-         text: "Reserve a distinct transition for genuine structural breaks — the move from one section to the next. Used sparingly it becomes a signal that the topic is changing, which is real communication rather than decoration.",
+         text: "Reserve a distinct transition for genuine structural breaks: the move from one section to the next. Used sparingly it becomes a signal that the topic is changing, which is real communication rather than decoration.",
        },
      ],
    },
@@ -401,7 +401,7 @@ alt: "Final slideshow with transitions applied",
          {
            type: "scenario",
            role: "You explain a four-stage process at Harborline Builders.",
-           text: "All four stages appear at once and the audience reads ahead to stage four while you are still on stage one. Revealing each stage as you reach it keeps everyone with you — which is the one thing animation genuinely does well.",
+           text: "All four stages appear at once and the audience reads ahead to stage four while you are still on stage one. Revealing each stage as you reach it keeps everyone with you, which is the one thing animation genuinely does well.",
            task: "Use animation to control when information arrives, and leave it alone otherwise.",
          },
          {
@@ -437,7 +437,7 @@ alt: "Final slideshow with transitions applied",
          {
            type: "callout",
            variant: "info",
-           text: "The Animation Pane (Animations > Animation Pane) lists every animation on the slide in order, with its trigger and duration. On any slide with more than two animations it is the only practical way to see and reorder the sequence — dragging entries in the pane is far easier than guessing from the numbered markers on the slide.",
+           text: "The Animation Pane (Animations > Animation Pane) lists every animation on the slide in order, with its trigger and duration. On any slide with more than two animations it is the only practical way to see and reorder the sequence: dragging entries in the pane is far easier than guessing from the numbered markers on the slide.",
          },
        ],
      },
@@ -448,7 +448,7 @@ alt: "Final slideshow with transitions applied",
         {
           type: "paragraph",
           text:
-            "Animations in PowerPoint control how individual objects — text, images, and shapes — appear, move, or disappear on a slide.",
+            "Animations in PowerPoint control how individual objects (text, images, and shapes) appear, move, or disappear on a slide.",
         },
         {
           type: "paragraph",
@@ -470,16 +470,16 @@ alt: "Final slideshow with transitions applied",
         {
           type: "paragraph",
           text:
-            "Entrance brings something onto the slide, Emphasis draws attention to something already there, Exit removes it, and Motion Path moves it along a route you draw. Entrance is the one with a legitimate everyday use — revealing points as you discuss them — and the other three are usually decoration.",
+            "Entrance brings something onto the slide, Emphasis draws attention to something already there, Exit removes it, and Motion Path moves it along a route you draw. Entrance is the one with a legitimate everyday use, revealing points as you discuss them, and the other three are usually decoration.",
         },
         {
           type: "list",
           ordered: false,
           items: [
-            "Entrance — controls how an object appears on the slide (e.g., Fade, Fly In, Appear).",
-            "Emphasis — draws attention to an object that is already visible (e.g., Pulse, Spin, Grow/Shrink).",
-            "Exit — controls how an object leaves the slide (e.g., Fade Out, Fly Out).",
-            "Motion Paths — moves an object along a defined path on the slide.",
+            "Entrance: controls how an object appears on the slide (e.g., Fade, Fly In, Appear).",
+            "Emphasis: draws attention to an object that is already visible (e.g., Pulse, Spin, Grow/Shrink).",
+            "Exit: controls how an object leaves the slide (e.g., Fade Out, Fly Out).",
+            "Motion Paths: moves an object along a defined path on the slide.",
           ],
         },
         {
@@ -579,15 +579,15 @@ alt: "Final slideshow with transitions applied",
         {
           type: "paragraph",
           text:
-            "Start decides what triggers it: On Click waits for you, With Previous fires alongside the animation before it, and After Previous fires automatically once that one finishes. Duration sets the speed — under half a second for most things, because anything slower makes the audience wait. Delay staggers a sequence without needing extra clicks.",
+            "Start decides what triggers it: On Click waits for you, With Previous fires alongside the animation before it, and After Previous fires automatically once that one finishes. Duration sets the speed: under half a second for most things, because anything slower makes the audience wait. Delay staggers a sequence without needing extra clicks.",
         },
         {
           type: "list",
           ordered: false,
           items: [
-            "Start — On Click (default), With Previous (plays at the same time as the animation before it), or After Previous (plays automatically after the previous animation ends).",
-            "Duration — how long the animation takes to complete.",
-            "Delay — how many seconds to wait before the animation begins.",
+            "Start: On Click (default), With Previous (plays at the same time as the animation before it), or After Previous (plays automatically after the previous animation ends).",
+            "Duration: how long the animation takes to complete.",
+            "Delay: how many seconds to wait before the animation begins.",
           ],
         },
         {
@@ -752,7 +752,7 @@ alt: "Final slideshow with transitions applied",
          {
            type: "callout",
            variant: "warning",
-           text: "Never let audio be the only way information is conveyed. Deaf and hard-of-hearing viewers, and anyone watching with the sound off — which is most people in a showroom — receive nothing. Any narration needs on-screen text carrying the same content. Music must be licensed for the use; commercial recordings are not free to play in a public waiting area.",
+           text: "Never let audio be the only way information is conveyed. Deaf and hard-of-hearing viewers, and anyone watching with the sound off, which is most people in a showroom, receive nothing. Any narration needs on-screen text carrying the same content. Music must be licensed for the use; commercial recordings are not free to play in a public waiting area.",
          },
        ],
      },
@@ -837,7 +837,7 @@ alt: "Final slideshow with transitions applied",
         {
           type: "paragraph",
           text:
-            "Audio stops when the slide changes unless you also turn on Play Across Slides on the Playback tab. That is the setting people miss when background music cuts out one slide in — the file is fine, it simply belongs to the slide it was inserted on.",
+            "Audio stops when the slide changes unless you also turn on Play Across Slides on the Playback tab. That is the setting people miss when background music cuts out one slide in: the file is fine, it simply belongs to the slide it was inserted on.",
         },
         {
           type: "image",
@@ -848,9 +848,9 @@ alt: "Final slideshow with transitions applied",
           type: "list",
           ordered: false,
           items: [
-            "In Click Sequence — audio plays when you reach it during your click sequence.",
-            "Automatically — audio starts as soon as the slide appears.",
-            "When Clicked On — audio only plays when the audience clicks the icon.",
+            "In Click Sequence: audio plays when you reach it during your click sequence.",
+            "Automatically: audio starts as soon as the slide appears.",
+            "When Clicked On: audio only plays when the audience clicks the icon.",
           ],
         },
         {
@@ -893,7 +893,7 @@ alt: "Final slideshow with transitions applied",
         {
           type: "paragraph",
           text:
-            "Trimming in PowerPoint is non-destructive: it changes the start and end points used during playback and leaves the original file whole, so you can always widen the trim again. It does not shrink the file, though — the untrimmed audio is still embedded, which matters when you are emailing the deck.",
+            "Trimming in PowerPoint is non-destructive: it changes the start and end points used during playback and leaves the original file whole, so you can always widen the trim again. It does not shrink the file, though: the untrimmed audio is still embedded, which matters when you are emailing the deck.",
         },
         {
           type: "paragraph",
@@ -1015,7 +1015,7 @@ alt: "Final slideshow with transitions applied",
          },
          {
            type: "paragraph",
-           text: "Video inserted from your PC is embedded in the file, which is what makes the deck portable — at the cost of size. Online video is linked, so it needs a working connection and an unblocked site at presentation time. Conference room networks frequently block video platforms.",
+           text: "Video inserted from your PC is embedded in the file, which is what makes the deck portable: at the cost of size. Online video is linked, so it needs a working connection and an unblocked site at presentation time. Conference room networks frequently block video platforms.",
          },
          {
            type: "paragraph",
@@ -1024,7 +1024,7 @@ alt: "Final slideshow with transitions applied",
          {
            type: "callout",
            variant: "warning",
-           text: "Before presenting from another machine, run File > Info > Optimize Media Compatibility. It embeds and re-encodes media into formats that play reliably elsewhere. Then test the deck on the actual presentation machine — media is the most common single point of failure in a presentation, and it fails silently until you are standing in front of people.",
+           text: "Before presenting from another machine, run File > Info > Optimize Media Compatibility. It embeds and re-encodes media into formats that play reliably elsewhere. Then test the deck on the actual presentation machine: media is the most common single point of failure in a presentation, and it fails silently until you are standing in front of people.",
          },
        ],
      },
@@ -1136,7 +1136,7 @@ alt: "Final slideshow with transitions applied",
         {
           type: "paragraph",
           text:
-            "The Start setting works the same as audio — In Click Sequence, Automatically, or When Clicked On.",
+            "The Start setting works the same as audio: In Click Sequence, Automatically, or When Clicked On.",
         },
         {
           type: "paragraph",
@@ -1147,10 +1147,10 @@ alt: "Final slideshow with transitions applied",
           type: "list",
           ordered: false,
           items: [
-            "Play Full Screen — expands the video to fill the entire screen during playback.",
-            "Hide While Not Playing — hides the video frame until it starts playing.",
-            "Loop until Stopped — repeats the video continuously.",
-            "Rewind after Playing — returns the video to the first frame when it ends.",
+            "Play Full Screen: expands the video to fill the entire screen during playback.",
+            "Hide While Not Playing: hides the video frame until it starts playing.",
+            "Loop until Stopped: repeats the video continuously.",
+            "Rewind after Playing: returns the video to the first frame when it ends.",
           ],
         },
         {
@@ -1187,7 +1187,7 @@ alt: "Final slideshow with transitions applied",
         {
           type: "tip",
           text:
-            "Trimming is non-destructive — the original video file is not modified. You can re-open the dialog and adjust the markers at any time.",
+            "Trimming is non-destructive: the original video file is not modified. You can re-open the dialog and adjust the markers at any time.",
         },
       ],
     },

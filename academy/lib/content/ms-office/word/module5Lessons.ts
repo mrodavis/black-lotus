@@ -40,11 +40,11 @@ LESSON 1 – INSERTING TABLES
          },
          {
            type: "paragraph",
-           text: "Anything with genuine rows and columns belongs in a table. Cells hold their alignment no matter what you type into them, columns resize as a unit, and the structure carries meaning that spaces and tabs cannot. Spaces produce alignment that is accidental — it holds only until the content changes.",
+           text: "Anything with genuine rows and columns belongs in a table. Cells hold their alignment no matter what you type into them, columns resize as a unit, and the structure carries meaning that spaces and tabs cannot. Spaces produce alignment that is accidental: it holds only until the content changes.",
          },
          {
            type: "paragraph",
-           text: "There is an accessibility dimension too. A screen reader announces a real table's structure — 'row 3, column 2, Denise Okafor' — so a blind user can navigate it. Columns faked with tabs are read as one long run of words with no relationships at all.",
+           text: "There is an accessibility dimension too. A screen reader announces a real table's structure ('row 3, column 2, Denise Okafor') so a blind user can navigate it. Columns faked with tabs are read as one long run of words with no relationships at all.",
          },
          {
            type: "callout",
@@ -53,7 +53,7 @@ LESSON 1 – INSERTING TABLES
          },
          {
            type: "tip",
-           text: "Tab moves to the next cell and Shift+Tab moves back. Pressing Tab in the last cell adds a new row — which is the fastest way to build a table, since you never need to decide the row count in advance. To insert an actual tab character inside a cell, press Ctrl+Tab.",
+           text: "Tab moves to the next cell and Shift+Tab moves back. Pressing Tab in the last cell adds a new row, which is the fastest way to build a table, since you never need to decide the row count in advance. To insert an actual tab character inside a cell, press Ctrl+Tab.",
          },
        ],
      },
@@ -237,11 +237,11 @@ LESSON 2 – MODIFYING TABLES
            type: "scenario",
            role: "You are formatting the quarterly supply report at Harborline Builders.",
            text: "The table is accurate and nobody can read it. Every cell has a heavy border, the header row looks identical to the data, and the columns are all the same width whether they hold a date or a paragraph. The reader has to work to find anything.",
-           task: "Format the table so its structure does the reading work — headers that announce themselves, columns sized to their content.",
+           task: "Format the table so its structure does the reading work: headers that announce themselves, columns sized to their content.",
          },
          {
            type: "paragraph",
-           text: "Merging cells combines adjacent cells into one, which is how you build a header spanning several columns — a single 'Q3 Expenses' cell above three month columns. Splitting does the reverse. Both are on the Table Layout tab, and both operate on whatever you have selected.",
+           text: "Merging cells combines adjacent cells into one, which is how you build a header spanning several columns: a single 'Q3 Expenses' cell above three month columns. Splitting does the reverse. Both are on the Table Layout tab, and both operate on whatever you have selected.",
          },
          {
            type: "paragraph",
@@ -419,7 +419,7 @@ LESSON 2 – MODIFYING TABLES
           optionRationales: [
             "Correct. Selected adjacent cells become a single cell, which is how you build a spanning header.",
             "That describes copying and pasting. Merging changes the structure of the table, not the contents of cells.",
-            "Sequential numbering is not a Word table feature at all — that is Excel's fill handle. Merging alters structure only.",
+            "Sequential numbering is not a Word table feature at all: that is Excel's fill handle. Merging alters structure only.",
             "Removing borders is a formatting change under Table Design > Borders. The cells remain separate; merging genuinely combines them.",
           ],
         },
@@ -479,12 +479,12 @@ LESSON 3 – INSERTING CHARTS
          {
            type: "scenario",
            role: "You are preparing the quarterly report at Harborline Builders.",
-           text: "You need to show how supply spending changed across six months. You choose a pie chart because it looks good. A pie chart cannot show change over time — it shows composition at one moment. The reader sees six slices and no trend, and asks you to redo it.",
+           text: "You need to show how supply spending changed across six months. You choose a pie chart because it looks good. A pie chart cannot show change over time: it shows composition at one moment. The reader sees six slices and no trend, and asks you to redo it.",
            task: "Match the chart type to the question, so the picture answers what the reader is actually asking.",
          },
          {
            type: "paragraph",
-           text: "Inserting a chart in Word opens a small spreadsheet window holding the chart's data. Replace the sample values with yours and the chart redraws. That data lives inside the Word file, which is convenient for a small static chart and a poor choice for figures that update — for those, build the chart in Excel and paste it as a link, so refreshing the workbook updates the document.",
+           text: "Inserting a chart in Word opens a small spreadsheet window holding the chart's data. Replace the sample values with yours and the chart redraws. That data lives inside the Word file, which is convenient for a small static chart and a poor choice for figures that update: for those, build the chart in Excel and paste it as a link, so refreshing the workbook updates the document.",
          },
          {
            type: "table",
@@ -498,7 +498,7 @@ LESSON 3 – INSERTING CHARTS
              [
                "How did this change over time?",
                "Line",
-               "A continuous line is read as continuity — the shape is the trend",
+               "A continuous line is read as continuity: the shape is the trend",
              ],
              [
                "How do these categories compare?",
@@ -556,7 +556,7 @@ LESSON 3 – INSERTING CHARTS
         {
           type: "paragraph",
           text:
-            "After inserting a chart, a small Excel-style spreadsheet opens next to it. Edit the sample data in this window — the chart updates automatically as you type. Close the data window when you are done.",
+            "After inserting a chart, a small Excel-style spreadsheet opens next to it. Edit the sample data in this window: the chart updates automatically as you type. Close the data window when you are done.",
         },
         {
           type: "image",
@@ -727,11 +727,11 @@ LESSON 4 – MAIL MERGE BASICS
          },
          {
            type: "paragraph",
-           text: "Mail merge combines two things. The main document is the letter — everything that stays the same, plus merge fields marking where personal data belongs. The data source is the list — a Word table, an Excel sheet, or Outlook contacts — with one row per recipient and one column per field. Merging produces one output letter per row.",
+           text: "Mail merge combines two things. The main document is the letter: everything that stays the same, plus merge fields marking where personal data belongs. The data source is the list (a Word table, an Excel sheet, or Outlook contacts) with one row per recipient and one column per field. Merging produces one output letter per row.",
          },
          {
            type: "paragraph",
-           text: "Most merge failures are data problems, not Word problems. Your data source needs a clean header row where every column has a distinct name, no blank rows in the middle, and consistent formatting — because whatever is in the cell is what appears in the letter. A date stored as text as '3/4' will print as '3/4', not as March 4.",
+           text: "Most merge failures are data problems, not Word problems. Your data source needs a clean header row where every column has a distinct name, no blank rows in the middle, and consistent formatting: because whatever is in the cell is what appears in the letter. A date stored as text as '3/4' will print as '3/4', not as March 4.",
          },
          {
            type: "worked-example",
@@ -748,11 +748,11 @@ LESSON 4 – MAIL MERGE BASICS
              },
              {
                move: "Insert merge fields where personal data belongs, including the address block.",
-               why: "Fields appear in chevrons as «FirstName». Use Address Block rather than assembling address lines from individual fields — it handles missing second address lines correctly instead of leaving a blank line in the middle of the address.",
+               why: "Fields appear in chevrons as «FirstName». Use Address Block rather than assembling address lines from individual fields: it handles missing second address lines correctly instead of leaving a blank line in the middle of the address.",
              },
              {
                move: "Click Preview Results and step through several records, including the last one.",
-               why: "This is the step that catches everything: a missing surname, a date that came through as a serial number, a customer whose name overflows the line. Check the first, a few in the middle, and the last — the last record is where truncated data sources reveal themselves.",
+               why: "This is the step that catches everything: a missing surname, a date that came through as a serial number, a customer whose name overflows the line. Check the first, a few in the middle, and the last: the last record is where truncated data sources reveal themselves.",
              },
              {
                move: "Finish & Merge > Edit Individual Documents, not straight to print.",
@@ -899,7 +899,7 @@ LESSON 4 – MAIL MERGE BASICS
             "It defines the styles and themes applied to each letter",
           ],
           correctIndex: 1,
-          explanation: "The data source is the list — one row per recipient, one column per field. The main document holds the letter and the merge fields. Word combines them to produce one output letter per row of the data source.",
+          explanation: "The data source is the list: one row per recipient, one column per field. The main document holds the letter and the merge fields. Word combines them to produce one output letter per row of the data source.",
           optionRationales: [
             "That describes the main document, which holds the letter text and the field placeholders.",
             "Correct. The data source is the recipient list, with one row per person and one column per piece of information.",

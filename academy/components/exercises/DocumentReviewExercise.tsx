@@ -19,7 +19,7 @@ const DOCUMENT = {
     },
     {
       label: "File Sent As",
-      value: "Q2 Client Summary.docx — emailed directly to the client",
+      value: "Q2 Client Summary.docx: emailed directly to the client",
     },
   ],
 };
@@ -35,7 +35,7 @@ const CRITERIA: {
     label: "The document includes a proper title",
     correctPass: true,
     explanation:
-      "The document has a title — that part is correct. Every professional document must start with one.",
+      "The document has a title: that part is correct. Every professional document must start with one.",
   },
   {
     id: "headers",
@@ -221,17 +221,17 @@ export default function DocumentReviewExercise() {
                 Score: {correctCount} / {CRITERIA.length}
                 {correctCount === CRITERIA.length && (
                   <span className="text-green-600 ml-2">
-                    — Perfect review! You know the standards.
+                    Perfect review! You know the standards.
                   </span>
                 )}
                 {correctCount >= 3 && correctCount < CRITERIA.length && (
                   <span className="text-amber-600 ml-2">
-                    — Good eye. Review the explanations above.
+                    Good eye. Review the explanations above.
                   </span>
                 )}
                 {correctCount < 3 && (
                   <span className="text-red-600 ml-2">
-                    — Revisit the lesson and try again.
+                    Revisit the lesson and try again.
                   </span>
                 )}
               </p>

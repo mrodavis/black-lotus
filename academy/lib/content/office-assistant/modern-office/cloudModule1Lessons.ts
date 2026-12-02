@@ -24,12 +24,12 @@ export const cloudModule1Lessons: Lesson[] = [
           {
             type: "scenario",
             role: "You are starting the Cloud Technology with AI course at Black Lotus Academy.",
-            text: "Before you can reason about where computing happens in the cloud, you need a clear picture of where it happens on a machine in front of you. The cloud is not magic — it is somebody else's computers, in a building, running the same components sitting on your desk.",
+            text: "Before you can reason about where computing happens in the cloud, you need a clear picture of where it happens on a machine in front of you. The cloud is not magic: it is somebody else's computers, in a building, running the same components sitting on your desk.",
             task: "Build a precise mental model of a computer, so 'the cloud' becomes a location rather than a mystery.",
           },
           {
             type: "paragraph",
-            text: "A computer is a device that accepts input, processes it according to instructions, produces output, and stores data for later. Every computer follows this model — a phone, a laptop, a server in a data center, the machine in a paint room. What changes between them is scale, not structure.",
+            text: "A computer is a device that accepts input, processes it according to instructions, produces output, and stores data for later. Every computer follows this model: a phone, a laptop, a server in a data center, the machine in a paint room. What changes between them is scale, not structure.",
           },
           {
             type: "table",
@@ -47,7 +47,7 @@ export const cloudModule1Lessons: Lesson[] = [
             terms: [
               {
                 term: "Hardware",
-                definition: "The physical parts you could pick up — the components themselves.",
+                definition: "The physical parts you could pick up: the components themselves.",
               },
               {
                 term: "Software",
@@ -77,7 +77,7 @@ export const cloudModule1Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "The distinction between RAM and storage is the one worth getting right early. RAM is the desk you work on — fast, limited, and cleared when you leave. Storage is the filing cabinet — slower, much larger, and it keeps its contents. A machine that feels slow with many programs open usually needs more RAM; one that takes a long time to start up usually needs a faster drive.",
+            text: "The distinction between RAM and storage is the one worth getting right early. RAM is the desk you work on: fast, limited, and cleared when you leave. Storage is the filing cabinet: slower, much larger, and it keeps its contents. A machine that feels slow with many programs open usually needs more RAM; one that takes a long time to start up usually needs a faster drive.",
           },
           {
             type: "knowledge-check",
@@ -114,7 +114,7 @@ export const cloudModule1Lessons: Lesson[] = [
           "Find the specifications of a computer you use: CPU model, RAM, storage type and size. On Windows, Settings > System > About shows most of it.",
           "Classify each component you found as input, processing, output, or storage.",
           "Specify a workstation for a construction office front desk running a job management system, a browser with many tabs, and Office. Justify each choice in a sentence.",
-          "Specify a second machine for the same budget optimized for a different job — say, a machine that mostly displays a waiting-room slideshow. Explain what you changed and why.",
+          "Specify a second machine for the same budget optimized for a different job: say, a machine that mostly displays a waiting-room slideshow. Explain what you changed and why.",
         ],
       },
     ],
@@ -165,7 +165,7 @@ export const cloudModule1Lessons: Lesson[] = [
             steps: [
               {
                 move: "Start from the workload, not the price list.",
-                why: "The workload is many applications open simultaneously, none of them computationally heavy. That immediately says RAM matters more than CPU here — and knowing that before looking at prices stops you being sold a fast processor you cannot use.",
+                why: "The workload is many applications open simultaneously, none of them computationally heavy. That immediately says RAM matters more than CPU here, and knowing that before looking at prices stops you being sold a fast processor you cannot use.",
               },
               {
                 move: "Fix the non-negotiables first: an SSD and 16 GB of RAM.",
@@ -177,7 +177,7 @@ export const cloudModule1Lessons: Lesson[] = [
               },
               {
                 move: "Add a second monitor rather than upgrading the first.",
-                why: "Front-desk staff work across JobTrack and a browser constantly. Two screens removes continuous window-switching — usually the single most valuable thing you can buy at this budget, and the one most often left out.",
+                why: "Front-desk staff work across JobTrack and a browser constantly. Two screens removes continuous window-switching, usually the single most valuable thing you can buy at this budget, and the one most often left out.",
               },
               {
                 move: "Check the warranty and support terms before finalizing.",

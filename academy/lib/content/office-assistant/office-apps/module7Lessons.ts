@@ -35,7 +35,7 @@ export const module7Lessons: Lesson[] = [
           },
           {
             type: "paragraph",
-            text: "Those three properties make Docs excellent for drafting and collaboration. Word remains stronger for precise page layout, long structured documents, mail merge, and anything that must print exactly as designed. A practice that uses both is not being indecisive — it is matching the tool to the job.",
+            text: "Those three properties make Docs excellent for drafting and collaboration. Word remains stronger for precise page layout, long structured documents, mail merge, and anything that must print exactly as designed. A practice that uses both is not being indecisive: it is matching the tool to the job.",
           },
           {
             type: "table",
@@ -85,7 +85,7 @@ export const module7Lessons: Lesson[] = [
               {
                 term: "Suggesting mode",
                 definition:
-                  "An editing mode where your changes appear as proposals the owner can accept or reject — the Docs counterpart to Word's Track Changes.",
+                  "An editing mode where your changes appear as proposals the owner can accept or reject: the Docs counterpart to Word's Track Changes.",
               },
               {
                 term: "Sharing permission",
@@ -101,7 +101,7 @@ export const module7Lessons: Lesson[] = [
         blocks: [
           {
             type: "paragraph",
-            text: "Most formatting works the way it does in Word, and the keyboard shortcuts are deliberately the same — Ctrl+B for bold, Ctrl+I for italic, Ctrl+K for a link. What differs is where things live and what the application assumes.",
+            text: "Most formatting works the way it does in Word, and the keyboard shortcuts are deliberately the same: Ctrl+B for bold, Ctrl+I for italic, Ctrl+K for a link. What differs is where things live and what the application assumes.",
           },
           {
             type: "table",
@@ -135,7 +135,7 @@ export const module7Lessons: Lesson[] = [
               },
               {
                 move: "Share with the three reviewers as Commenter, not Editor.",
-                why: "Commenters can raise points and suggest, but cannot silently change the text. For a review round this is what you want — you keep authorship, and every suggestion is something you actively accept or reject.",
+                why: "Commenters can raise points and suggest, but cannot silently change the text. For a review round this is what you want: you keep authorship, and every suggestion is something you actively accept or reject.",
               },
               {
                 move: "Resolve each comment thread as you address it.",
@@ -168,7 +168,7 @@ export const module7Lessons: Lesson[] = [
             ],
             correctIndex: 1,
             explanation:
-              "Commenter allows comments and suggested edits while leaving the text under your control — every suggestion is something you accept or reject. Editor would let them change the document directly, and Viewer would prevent them from giving feedback in the document at all.",
+              "Commenter allows comments and suggested edits while leaving the text under your control: every suggestion is something you accept or reject. Editor would let them change the document directly, and Viewer would prevent them from giving feedback in the document at all.",
             optionRationales: [
               "Editor permits direct changes to the text, which is exactly what you said you did not want for this review round.",
               "Correct. Commenters can comment and suggest; the author decides what is accepted.",
@@ -188,9 +188,9 @@ export const module7Lessons: Lesson[] = [
         type: "list",
         ordered: true,
         items: [
-          "Create a Google Doc named 'New Customer Welcome — Harborline Builders'. Structure it with a Title, two Heading 1 sections, and body text under each. Confirm all three appear in the document outline (click the Show tabs & outlines icon at the top left of the document).",
+          "Create a Google Doc named 'New Customer Welcome: Harborline Builders'. Structure it with a Title, two Heading 1 sections, and body text under each. Confirm all three appear in the document outline (click the Show tabs & outlines icon at the top left of the document).",
           "Share it with a classmate as Commenter and ask them to suggest one change. Accept it, then open File > Version history and identify the version before their suggestion.",
-          "Download the document as both .docx and PDF. Open the .docx in Word and note every formatting difference you can find — there will be some.",
+          "Download the document as both .docx and PDF. Open the .docx in Word and note every formatting difference you can find: there will be some.",
           "Write three sentences on when you would draft in Docs and finish in Word, using a specific task from a construction office as your example.",
         ],
       },
@@ -295,7 +295,7 @@ export const module7Lessons: Lesson[] = [
               [
                 "GOOGLETRANSLATE",
                 "Translates text in a cell",
-                "Rough first-pass translation — never for contracts or safety instructions",
+                "Rough first-pass translation: never for contracts or safety instructions",
               ],
               [
                 "SPARKLINE",
@@ -307,7 +307,7 @@ export const module7Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "Protect the formula columns before sharing a spreadsheet several people will edit. Data > Protect sheets and ranges lets you restrict specific ranges to specific people while leaving the data entry columns open. Without it, the most common outcome is exactly what happens in Excel — someone tabs into a formula cell and types over it, and the sheet is quietly wrong from then on.",
+            text: "Protect the formula columns before sharing a spreadsheet several people will edit. Data > Protect sheets and ranges lets you restrict specific ranges to specific people while leaving the data entry columns open. Without it, the most common outcome is exactly what happens in Excel: someone tabs into a formula cell and types over it, and the sheet is quietly wrong from then on.",
           },
           {
             type: "knowledge-check",
@@ -341,7 +341,7 @@ export const module7Lessons: Lesson[] = [
         type: "list",
         ordered: true,
         items: [
-          "Create a Google Sheet named 'Supply Log — Harborline'. Add columns for Item, Category, Quantity, Unit Cost, and Total Cost. Enter eight rows of sample data.",
+          "Create a Google Sheet named 'Supply Log: Harborline'. Add columns for Item, Category, Quantity, Unit Cost, and Total Cost. Enter eight rows of sample data.",
           "In Total Cost, write a formula multiplying Quantity by Unit Cost, and fill it down. Add a total row using SUM.",
           "Use Data > Protect sheets and ranges to protect the Total Cost column and the total row, leaving the other columns editable. Share the sheet with a classmate as Editor and confirm they cannot alter the protected cells.",
           "Add a Category dropdown using Data > Data validation with four options, then write two sentences explaining what validation prevents that protection does not.",
@@ -377,7 +377,7 @@ export const module7Lessons: Lesson[] = [
           },
           {
             type: "paragraph",
-            text: "What Slides changes is access. The deck lives in Drive, several people can build it simultaneously, and it presents from any browser — which removes the most common presentation failure, which is the file being on the wrong computer.",
+            text: "What Slides changes is access. The deck lives in Drive, several people can build it simultaneously, and it presents from any browser, which removes the most common presentation failure, which is the file being on the wrong computer.",
           },
           {
             type: "table",

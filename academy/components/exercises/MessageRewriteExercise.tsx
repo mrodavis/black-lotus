@@ -7,7 +7,7 @@ const MESSAGES = [
     original: "hey did u see the doc?? we need to talk asap its urgent pls respond",
     hint: "Be specific about which document, why it's urgent, and suggest a clear next step.",
     sample:
-      "Hi [Name], just wanted to check if you had a chance to review the Q3 Budget doc I shared yesterday. I need your input by EOD — can we connect for 15 minutes this afternoon?",
+      "Hi [Name], just wanted to check if you had a chance to review the Q3 Budget doc I shared yesterday. I need your input by EOD: can we connect for 15 minutes this afternoon?",
   },
   {
     label: "Message 2",
@@ -21,7 +21,7 @@ const MESSAGES = [
     original: "meeting tomorrow 9am everyone needs to be there",
     hint: "Include context, give a proper heads-up, and make it a request rather than a demand.",
     sample:
-      "Hi team — quick heads-up that we have a team sync tomorrow at 9:00 AM to review the Q4 roadmap. Please confirm your attendance if you're able to join. Thanks!",
+      "Hi team: quick heads-up that we have a team sync tomorrow at 9:00 AM to review the Q4 roadmap. Please confirm your attendance if you're able to join. Thanks!",
   },
 ];
 

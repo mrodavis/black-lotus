@@ -18,7 +18,7 @@ const ELEMENTS: {
     badgeLabel: "Formatted as: bold + font size 24",
     correctStyle: "Title",
     explanation:
-      "The main document title should use the Title style from the Styles panel — not manual bold and font size. The Title style locks it into the template structure and makes it recognizable to table-of-contents generators.",
+      "The main document title should use the Title style from the Styles panel, not manual bold and font size. The Title style locks it into the template structure and makes it recognizable to table-of-contents generators.",
   },
   {
     id: "section-overview",
@@ -27,7 +27,7 @@ const ELEMENTS: {
     badgeLabel: "Formatted as: bold + font size 18",
     correctStyle: "Heading 1",
     explanation:
-      "Top-level section headers use Heading 1. Manually bolding and enlarging text looks the same on screen but creates no navigable structure — screen readers and PDF viewers cannot detect it.",
+      "Top-level section headers use Heading 1. Manually bolding and enlarging text looks the same on screen but creates no navigable structure: screen readers and PDF viewers cannot detect it.",
   },
   {
     id: "body-intro",
@@ -37,7 +37,7 @@ const ELEMENTS: {
     badgeLabel: "Formatted as: default text, no style applied",
     correctStyle: "Normal / Body Text",
     explanation:
-      "Paragraph content belongs in Normal or Body Text style. This ensures consistent font, size, and spacing across every paragraph in the document — and makes global updates instant if the template ever changes.",
+      "Paragraph content belongs in Normal or Body Text style. This ensures consistent font, size, and spacing across every paragraph in the document, and makes global updates instant if the template ever changes.",
   },
   {
     id: "sub-section",
@@ -46,7 +46,7 @@ const ELEMENTS: {
     badgeLabel: "Formatted as: bold + italic",
     correctStyle: "Heading 2",
     explanation:
-      "Sub-sections within a major section use Heading 2. Bold italic text looks like a sub-header but carries no structural meaning — Heading 2 creates a proper hierarchy that the document outline can navigate.",
+      "Sub-sections within a major section use Heading 2. Bold italic text looks like a sub-header but carries no structural meaning: Heading 2 creates a proper hierarchy that the document outline can navigate.",
   },
   {
     id: "body-findings",
@@ -56,7 +56,7 @@ const ELEMENTS: {
     badgeLabel: "Formatted as: default text, no style applied",
     correctStyle: "Normal / Body Text",
     explanation:
-      "All body paragraphs use Normal or Body Text — not default unstyled text. Applying the style explicitly ensures the paragraph inherits the template's font, line spacing, and paragraph spacing rules.",
+      "All body paragraphs use Normal or Body Text, not default unstyled text. Applying the style explicitly ensures the paragraph inherits the template's font, line spacing, and paragraph spacing rules.",
   },
 ];
 
@@ -99,7 +99,7 @@ export default function StyleMatchExercise() {
           <p className="font-semibold text-blue-800 mb-1">The Scenario</p>
           <p className="text-blue-700 text-sm">
             A colleague named Jordan submitted a draft of the Q3 Project Status
-            Report. Every element was formatted manually — no built-in styles
+            Report. Every element was formatted manually, with no built-in styles
             were applied. For each element below, select the correct style it
             should use from the Styles panel.
           </p>
@@ -158,8 +158,8 @@ export default function StyleMatchExercise() {
                   >
                     <span className="font-semibold">
                       {isCorrect
-                        ? `Correct — ${el.correctStyle}. `
-                        : `Incorrect — this should be ${el.correctStyle}. `}
+                        ? `Correct: ${el.correctStyle}. `
+                        : `Incorrect. This should be ${el.correctStyle}. `}
                     </span>
                     {el.explanation}
                   </div>
@@ -184,17 +184,17 @@ export default function StyleMatchExercise() {
                 Score: {correctCount} / {ELEMENTS.length}
                 {correctCount === ELEMENTS.length && (
                   <span className="text-green-600 ml-2">
-                    — Perfect. You know your styles.
+                    Perfect. You know your styles.
                   </span>
                 )}
                 {correctCount >= 3 && correctCount < ELEMENTS.length && (
                   <span className="text-amber-600 ml-2">
-                    — Good. Review the explanations above.
+                    Good. Review the explanations above.
                   </span>
                 )}
                 {correctCount < 3 && (
                   <span className="text-red-600 ml-2">
-                    — Revisit the lesson and try again.
+                    Revisit the lesson and try again.
                   </span>
                 )}
               </p>

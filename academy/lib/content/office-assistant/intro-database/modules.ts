@@ -39,7 +39,7 @@ export const introDatabaseModules: IntroDatabaseModule[] = [
       "When to use Excel vs. Microsoft Access for different data management needs",
     ],
     scenario:
-      "Harborline Builders has been managing customer records in a mix of paper files, scattered spreadsheets, and a notes folder on the shared drive. The billing team cannot reconcile payments without manually checking three different places. Your supervisor asks you to help design a better system — and to understand why a database approach would solve problems that spreadsheets alone cannot.",
+      "Harborline Builders has been managing customer records in a mix of paper files, scattered spreadsheets, and a notes folder on the shared drive. The billing team cannot reconcile payments without manually checking three different places. Your supervisor asks you to help design a better system, and to understand why a database approach would solve problems that spreadsheets alone cannot.",
   },
   {
     moduleNumber: 2,
@@ -47,7 +47,7 @@ export const introDatabaseModules: IntroDatabaseModule[] = [
     title: "Excel as a Data Tool",
     emoji: "📊",
     description:
-      "Use Microsoft Excel as a powerful data management tool — structure data tables correctly, sort and filter records, write lookup functions, and generate simple reports.",
+      "Use Microsoft Excel as a powerful data management tool: structure data tables correctly, sort and filter records, write lookup functions, and generate simple reports.",
     lessons: module2Lessons,
     level: "Beginner",
     estimatedMinutes: 75,
@@ -58,7 +58,7 @@ export const introDatabaseModules: IntroDatabaseModule[] = [
       "How to create simple summary reports from Excel data",
     ],
     scenario:
-      "Harborline Builders tracks customer appointments in a spreadsheet, but it is disorganized — no consistent headers, mixed data types, and no way to quickly find how many appointments a specific estimator has this month. Your supervisor asks you to restructure the spreadsheet and create a simple monthly summary report.",
+      "Harborline Builders tracks customer appointments in a spreadsheet, but it is disorganized: no consistent headers, mixed data types, and no way to quickly find how many appointments a specific estimator has this month. Your supervisor asks you to restructure the spreadsheet and create a simple monthly summary report.",
   },
   {
     moduleNumber: 3,
@@ -66,7 +66,7 @@ export const introDatabaseModules: IntroDatabaseModule[] = [
     title: "Introduction to Microsoft Access",
     emoji: "🏛️",
     description:
-      "Get started with Microsoft Access — understand what makes it different from Excel, build your first database tables, and enter and edit records in a structured environment.",
+      "Get started with Microsoft Access: understand what makes it different from Excel, build your first database tables, and enter and edit records in a structured environment.",
     lessons: module3Lessons,
     level: "Intermediate",
     estimatedMinutes: 75,
@@ -85,7 +85,7 @@ export const introDatabaseModules: IntroDatabaseModule[] = [
     title: "Queries, Forms & Reports",
     emoji: "🔍",
     description:
-      "Build the three most powerful Access tools — queries that find and analyze data, forms that make data entry easy, and reports that present information professionally.",
+      "Build the three most powerful Access tools: queries that find and analyze data, forms that make data entry easy, and reports that present information professionally.",
     lessons: module4Lessons,
     level: "Intermediate",
     estimatedMinutes: 80,
@@ -104,7 +104,7 @@ export const introDatabaseModules: IntroDatabaseModule[] = [
     title: "Data Integrity & Records Management",
     emoji: "🔒",
     description:
-      "Ensure your data stays accurate, consistent, and protected — with validation rules, backup strategies, records retention knowledge, and a complete office data management system.",
+      "Ensure your data stays accurate, consistent, and protected: with validation rules, backup strategies, records retention knowledge, and a complete office data management system.",
     lessons: module5Lessons,
     level: "Intermediate",
     estimatedMinutes: 70,
@@ -135,7 +135,7 @@ export const introDatabaseModules: IntroDatabaseModule[] = [
       "Create calculated fields, and explain why calculations do not belong in tables",
     ],
     scenario:
-      "A query built by a previous employee at Harborline returns the wrong customers, and its Design view grid spans four tables with criteria scattered across a dozen columns. Read as SQL it is eight lines, and the error — a filter applied to the wrong table — is visible in about twenty seconds.",
+      "A query built by a previous employee at Harborline returns the wrong customers, and its Design view grid spans four tables with criteria scattered across a dozen columns. Read as SQL it is eight lines, and the error, a filter applied to the wrong table, is visible in about twenty seconds.",
   },
 
   {
@@ -155,7 +155,7 @@ export const introDatabaseModules: IntroDatabaseModule[] = [
       "Place group and report totals in the correct sections",
     ],
     scenario:
-      "The office manager wants supply spending shown as departments down the side and months across the top, and last year's records moved into an archive because the active table has grown slow. Both jobs need query types that go beyond SELECT — and one of them permanently deletes data.",
+      "The office manager wants supply spending shown as departments down the side and months across the top, and last year's records moved into an archive because the active table has grown slow. Both jobs need query types that go beyond SELECT, and one of them permanently deletes data.",
   },
 
   {
@@ -175,6 +175,6 @@ export const introDatabaseModules: IntroDatabaseModule[] = [
       "Choose between validation, a query, a macro, and VBA for a given task",
     ],
     scenario:
-      "Every morning five staff at Harborline perform the same nine-step routine, and two of them do it differently — one regularly forgets the filter and works from yesterday's list. Meanwhile the manager wants a button that checks every item, groups low stock by vendor, and emails the order list. One of those is a macro; the other genuinely needs code.",
+      "Every morning five staff at Harborline perform the same nine-step routine, and two of them do it differently: one regularly forgets the filter and works from yesterday's list. Meanwhile the manager wants a button that checks every item, groups low stock by vendor, and emails the order list. One of those is a macro; the other genuinely needs code.",
   },
 ];

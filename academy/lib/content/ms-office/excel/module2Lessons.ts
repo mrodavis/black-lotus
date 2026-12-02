@@ -37,11 +37,11 @@ export const excelModule2Lessons: Lesson[] = [
           },
           {
             type: "paragraph",
-            text: "Every entry is classified the moment you press Enter: number, date, or text. That classification governs everything afterwards — whether it sums, how it sorts, whether a formula can use it. Numbers align right by default and text aligns left, which gives you a free visual check: a column of right-aligned figures with one left-aligned entry has one text value hiding in it.",
+            text: "Every entry is classified the moment you press Enter: number, date, or text. That classification governs everything afterwards: whether it sums, how it sorts, whether a formula can use it. Numbers align right by default and text aligns left, which gives you a free visual check: a column of right-aligned figures with one left-aligned entry has one text value hiding in it.",
           },
           {
             type: "paragraph",
-            text: "To force text, format the cells as Text before typing, or begin the entry with an apostrophe: '03-4521. The apostrophe is not stored — it tells Excel to keep what follows verbatim. This is the standard fix for catalog numbers, account codes, and any identifier with leading zeros.",
+            text: "To force text, format the cells as Text before typing, or begin the entry with an apostrophe: '03-4521. The apostrophe is not stored: it tells Excel to keep what follows verbatim. This is the standard fix for catalog numbers, account codes, and any identifier with leading zeros.",
           },
           {
             type: "table",
@@ -60,7 +60,7 @@ export const excelModule2Lessons: Lesson[] = [
               [
                 "Two cells containing 5 and 10",
                 "15, 20, 25",
-                "Two cells establish a pattern — a step of 5",
+                "Two cells establish a pattern: a step of 5",
               ],
               [
                 "A cell containing Monday",
@@ -179,10 +179,10 @@ export const excelModule2Lessons: Lesson[] = [
               "Inserts a new row below the selected cell",
             ],
             correctIndex: 2,
-            explanation: "The fill handle — the small square at the bottom-right of a selection — copies content into adjacent cells or continues a pattern. Select two cells that establish a step and it extends the series rather than repeating the value.",
+            explanation: "The fill handle, the small square at the bottom-right of a selection, copies content into adjacent cells or continues a pattern. Select two cells that establish a step and it extends the series rather than repeating the value.",
             optionRationales: [
               "Clearing contents is done with the Delete key or Home > Clear. The fill handle adds content rather than removing it.",
-              "Fill color is applied from the Home tab's paint bucket. The fill handle fills cells with content, not with color — an easy confusion given the name.",
+              "Fill color is applied from the Home tab's paint bucket. The fill handle fills cells with content, not with color: an easy confusion given the name.",
               "Correct. It copies a value or continues a detected pattern into the cells you drag across.",
               "Inserting rows is done by right-clicking a row header and choosing Insert. The fill handle does not change the structure of the sheet.",
             ],
@@ -253,7 +253,7 @@ export const excelModule2Lessons: Lesson[] = [
          },
          {
            type: "paragraph",
-           text: "'Center Across Selection' gives the same visual result without the damage. Select the cells, open Format Cells > Alignment, and set Horizontal to Center Across Selection. The text appears centered across the range while every cell remains individually addressable — so sorting and filtering keep working.",
+           text: "'Center Across Selection' gives the same visual result without the damage. Select the cells, open Format Cells > Alignment, and set Horizontal to Center Across Selection. The text appears centered across the range while every cell remains individually addressable, so sorting and filtering keep working.",
          },
          {
            type: "callout",
@@ -262,7 +262,7 @@ export const excelModule2Lessons: Lesson[] = [
          },
          {
            type: "tip",
-           text: "Double-clicking the boundary between two column headers AutoFits that column to its widest entry. Select every column first and one double-click sizes them all — the fastest way to make an inherited sheet readable.",
+           text: "Double-clicking the boundary between two column headers AutoFits that column to its widest entry. Select every column first and one double-click sizes them all: the fastest way to make an inherited sheet readable.",
          },
        ],
      },
@@ -619,7 +619,7 @@ export const excelModule2Lessons: Lesson[] = [
          },
          {
            type: "paragraph",
-           text: "The rule is that color may reinforce meaning but must never be the only thing carrying it. Add a status column reading 'Over budget,' or a symbol, or bold. Then the red shading is a helpful accent rather than the sole signal — and the report still works in greyscale.",
+           text: "The rule is that color may reinforce meaning but must never be the only thing carrying it. Add a status column reading 'Over budget,' or a symbol, or bold. Then the red shading is a helpful accent rather than the sole signal, and the report still works in greyscale.",
          },
          {
            type: "paragraph",
@@ -627,7 +627,7 @@ export const excelModule2Lessons: Lesson[] = [
          },
          {
            type: "tip",
-           text: "A widely used convention marks input cells — the ones a person types into — in one distinct color, and leaves calculated cells unshaded. Anyone opening the workbook then knows immediately which cells are safe to change and which contain formulas they would break.",
+           text: "A widely used convention marks input cells, the ones a person types into, in one distinct color, and leaves calculated cells unshaded. Anyone opening the workbook then knows immediately which cells are safe to change and which contain formulas they would break.",
          },
        ],
      },
@@ -899,7 +899,7 @@ export const excelModule2Lessons: Lesson[] = [
           explanation: "Fill Color sets the background of the cell. Font Color changes the text itself, and Border Color affects only the cell's outline.",
           optionRationales: [
             "Font Color changes the color of the characters, leaving the cell background unchanged.",
-            "Cell Styles apply a saved combination of formatting, which may include a fill — but the specific control for the background is Fill Color.",
+            "Cell Styles apply a saved combination of formatting, which may include a fill, but the specific control for the background is Fill Color.",
             "Correct. Fill Color sets the cell's background color.",
             "Border Color affects the lines around the cell, not the area inside it.",
           ],
@@ -974,7 +974,7 @@ export const excelModule2Lessons: Lesson[] = [
          },
          {
            type: "paragraph",
-           text: "Number formatting changes appearance only. A cell holding 1240.4567 formatted to no decimals displays 1240, but every formula referring to it uses 1240.4567. This is why a column of rounded-looking numbers produces a total that appears not to add up — the total is correct, and the display is what is lying.",
+           text: "Number formatting changes appearance only. A cell holding 1240.4567 formatted to no decimals displays 1240, but every formula referring to it uses 1240.4567. This is why a column of rounded-looking numbers produces a total that appears not to add up: the total is correct, and the display is what is lying.",
          },
          {
            type: "paragraph",
@@ -997,7 +997,7 @@ export const excelModule2Lessons: Lesson[] = [
              [
                "Percentage",
                "25%",
-               "Excel multiplies by 100 to display — typing 25 into a percent cell gives 2500%",
+               "Excel multiplies by 100 to display: typing 25 into a percent cell gives 2500%",
              ],
              [
                "Currency",
@@ -1012,14 +1012,14 @@ export const excelModule2Lessons: Lesson[] = [
              [
                "Text",
                "0.25",
-               "Excel stops treating it as a number — it will not sum",
+               "Excel stops treating it as a number: it will not sum",
              ],
            ],
          },
          {
            type: "callout",
            variant: "info",
-           text: "Dates are stored as serial numbers counting from 1 January 1900, which is why a date can suddenly display as 45,292 if the format is reset to General. The data is intact — apply a date format and it returns. It is also why dates can be used in arithmetic: subtracting one date from another gives the number of days between them.",
+           text: "Dates are stored as serial numbers counting from 1 January 1900, which is why a date can suddenly display as 45,292 if the format is reset to General. The data is intact: apply a date format and it returns. It is also why dates can be used in arithmetic: subtracting one date from another gives the number of days between them.",
          },
        ],
      },
@@ -1272,7 +1272,7 @@ export const excelModule2Lessons: Lesson[] = [
          {
            type: "scenario",
            role: "You maintain the supply budget at Harborline Builders.",
-           text: "The totals row contains typed numbers your predecessor calculated by hand. A price correction arrives for one item. The item's cost updates, the totals do not, and the workbook now quietly disagrees with itself — with nothing on screen indicating a problem.",
+           text: "The totals row contains typed numbers your predecessor calculated by hand. A price correction arrives for one item. The item's cost updates, the totals do not, and the workbook now quietly disagrees with itself: with nothing on screen indicating a problem.",
            task: "Build formulas that recalculate, so the workbook can never fall out of step with its own data.",
          },
          {
@@ -1295,7 +1295,7 @@ export const excelModule2Lessons: Lesson[] = [
              [
                "#####",
                "The column is too narrow to display the value",
-               "Widen the column — the value is fine",
+               "Widen the column: the value is fine",
              ],
              [
                "#DIV/0!",
@@ -1335,7 +1335,7 @@ export const excelModule2Lessons: Lesson[] = [
              },
              {
                move: "In E2 enter =C2*D2 for quantity times unit price.",
-               why: "References rather than numbers. If the quantity in C2 changes, the line total follows immediately — the sheet can never disagree with its own inputs.",
+               why: "References rather than numbers. If the quantity in C2 changes, the line total follows immediately: the sheet can never disagree with its own inputs.",
              },
              {
                move: "Select E2 and double-click the fill handle to copy down the column.",

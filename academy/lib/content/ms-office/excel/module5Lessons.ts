@@ -78,7 +78,7 @@ export const excelModule5Lessons: Lesson[] = [
          },
          {
            type: "tip",
-           text: "Put titles and notes on a separate sheet, or above a blank row that sits outside the range you select. Keep the data region itself clean — a rectangle with a header row and nothing else. Presentation belongs on the output sheet, not in the data.",
+           text: "Put titles and notes on a separate sheet, or above a blank row that sits outside the range you select. Keep the data region itself clean: a rectangle with a header row and nothing else. Presentation belongs on the output sheet, not in the data.",
          },
        ],
      },
@@ -320,7 +320,7 @@ export const excelModule5Lessons: Lesson[] = [
             "Cell Styles",
           ],
           correctIndex: 2,
-          explanation: "Conditional Formatting applies formatting automatically based on rules you define, so cells change appearance as their values change. It is dynamic — unlike manually applied formatting, which stays put.",
+          explanation: "Conditional Formatting applies formatting automatically based on rules you define, so cells change appearance as their values change. It is dynamic: unlike manually applied formatting, which stays put.",
           optionRationales: [
             "Data Validation restricts what can be entered into a cell. It prevents bad input rather than highlighting it after the fact.",
             "Sparklines are miniature charts drawn inside a single cell. They visualize a trend rather than highlighting cells by rule.",
@@ -396,7 +396,7 @@ export const excelModule5Lessons: Lesson[] = [
             },
             {
               type: "paragraph",
-              text: "Freeze Panes keeps chosen rows and columns fixed while the rest scrolls. The rule that catches everyone: Excel freezes everything above and to the left of the selected cell. To freeze row 1 and column A together, select B2 — not A1 — and then Freeze Panes.",
+              text: "Freeze Panes keeps chosen rows and columns fixed while the rest scrolls. The rule that catches everyone: Excel freezes everything above and to the left of the selected cell. To freeze row 1 and column A together, select B2, not A1, and then Freeze Panes.",
             },
             {
               type: "table",
@@ -415,7 +415,7 @@ export const excelModule5Lessons: Lesson[] = [
                 [
                   "To compare row 5 with row 400",
                   "Split",
-                  "View > Split — each pane scrolls independently",
+                  "View > Split: each pane scrolls independently",
                 ],
                 [
                   "Two sheets side by side",
@@ -431,7 +431,7 @@ export const excelModule5Lessons: Lesson[] = [
             },
             {
               type: "tip",
-              text: "View > New Window opens a second window onto the same workbook — not a copy. Edits in one appear instantly in the other, so you can watch a summary sheet update as you type into the data sheet. Arrange All tiles them side by side.",
+              text: "View > New Window opens a second window onto the same workbook, not a copy. Edits in one appear instantly in the other, so you can watch a summary sheet update as you type into the data sheet. Arrange All tiles them side by side.",
             },
           ],
         },
@@ -650,7 +650,7 @@ export const excelModule5Lessons: Lesson[] = [
             "Applies bold formatting to all cells in the row",
             ],
             correctIndex: 2,
-            explanation: "Freezing keeps the top row fixed on screen while the rest of the sheet scrolls beneath it, so column headers stay visible at any row. It affects display only — nothing about the data changes.",
+            explanation: "Freezing keeps the top row fixed on screen while the rest of the sheet scrolls beneath it, so column headers stay visible at any row. It affects display only: nothing about the data changes.",
             optionRationales: [
               "Freezing does not restrict editing. Preventing edits is sheet protection, a separate feature.",
               "The row can still be deleted. Freezing is purely a viewing setting.",
@@ -732,16 +732,16 @@ export const excelModule5Lessons: Lesson[] = [
          },
          {
            type: "paragraph",
-           text: "This is the error worth being genuinely careful about, because it is silent and often unrecoverable. Sorting one selected column reorders only that column. Every other column stays put, so the association between a name and its data is destroyed — and nothing on screen indicates anything is wrong.",
+           text: "This is the error worth being genuinely careful about, because it is silent and often unrecoverable. Sorting one selected column reorders only that column. Every other column stays put, so the association between a name and its data is destroyed, and nothing on screen indicates anything is wrong.",
          },
          {
            type: "paragraph",
-           text: "The safe method is to click a single cell inside the data and use Data > Sort. Excel then detects the whole contiguous range and sorts complete rows, keeping records together. If a warning offers to 'Expand the selection,' always accept it — that dialog is Excel catching this exact mistake.",
+           text: "The safe method is to click a single cell inside the data and use Data > Sort. Excel then detects the whole contiguous range and sorts complete rows, keeping records together. If a warning offers to 'Expand the selection,' always accept it: that dialog is Excel catching this exact mistake.",
          },
          {
            type: "callout",
            variant: "warning",
-           text: "If you realize you have mis-sorted, press Ctrl+Z immediately and do nothing else first. Once you save and close, the original pairing is gone — there is no way to reconstruct which name belonged to which quantity. This is the strongest practical argument for storing working files in OneDrive, where version history can recover the previous state.",
+           text: "If you realize you have mis-sorted, press Ctrl+Z immediately and do nothing else first. Once you save and close, the original pairing is gone: there is no way to reconstruct which name belonged to which quantity. This is the strongest practical argument for storing working files in OneDrive, where version history can recover the previous state.",
          },
          {
            type: "tip",
@@ -955,7 +955,7 @@ export const excelModule5Lessons: Lesson[] = [
         {
           type: "paragraph",
           text:
-            "Alphabetical order is not always logical. For example, T-shirt sizes should follow Small, Medium, Large, X-Large — not alphabetical order.",
+            "Alphabetical order is not always logical. For example, T-shirt sizes should follow Small, Medium, Large, X-Large, not alphabetical order.",
         },
         {
           type: "paragraph",
@@ -1003,7 +1003,7 @@ export const excelModule5Lessons: Lesson[] = [
             "Multi-level sort",
           ],
           correctIndex: 2,
-          explanation: "An ascending sort runs smallest to largest — A to Z for text, earliest to latest for dates, lowest to highest for numbers.",
+          explanation: "An ascending sort runs smallest to largest: A to Z for text, earliest to latest for dates, lowest to highest for numbers.",
           optionRationales: [
             "Descending is the reverse: Z to A, latest to earliest, highest to lowest.",
             "A custom sort defines a non-alphabetical order, such as Low, Medium, High. Useful, but not what A to Z means.",
@@ -1082,15 +1082,15 @@ challenge: [
          },
          {
            type: "paragraph",
-           text: "Filtering hides rows that do not match. The data is entirely intact and returns when the filter is cleared — which is what makes it safe. But SUM and AVERAGE include hidden rows, because they operate on the range, not on what happens to be visible.",
+           text: "Filtering hides rows that do not match. The data is entirely intact and returns when the filter is cleared, which is what makes it safe. But SUM and AVERAGE include hidden rows, because they operate on the range, not on what happens to be visible.",
          },
          {
            type: "paragraph",
-           text: "=SUBTOTAL(109, E2:E900) is the fix: it sums only visible rows and updates as the filter changes. The 109 specifies sum-ignoring-hidden-rows. There is a parallel code for each function — 101 for average, 102 for count of numbers, 103 for count of non-empty cells. Converting the range to an Excel Table gives you a Total Row that uses SUBTOTAL automatically.",
+           text: "=SUBTOTAL(109, E2:E900) is the fix: it sums only visible rows and updates as the filter changes. The 109 specifies sum-ignoring-hidden-rows. There is a parallel code for each function: 101 for average, 102 for count of numbers, 103 for count of non-empty cells. Converting the range to an Excel Table gives you a Total Row that uses SUBTOTAL automatically.",
          },
          {
            type: "tip",
-           text: "When a filter is active, Excel's status bar reports the count of visible rows, and the filtered column's dropdown arrow shows a funnel icon. If a sheet looks like it is missing data, check for that funnel before concluding anything was deleted — an unnoticed filter is a very common false alarm.",
+           text: "When a filter is active, Excel's status bar reports the count of visible rows, and the filtered column's dropdown arrow shows a funnel icon. If a sheet looks like it is missing data, check for that funnel before concluding anything was deleted: an unnoticed filter is a very common false alarm.",
          },
        ],
      },
@@ -1105,7 +1105,7 @@ challenge: [
         {
           type: "paragraph",
           text:
-            "When a worksheet has a lot of rows, it’s hard (and honestly pointless) to scroll forever hunting for what you need. Filters let you temporarily hide rows that don’t match your criteria—without deleting anything.",
+            "When a worksheet has a lot of rows, it’s hard (and honestly pointless) to scroll forever hunting for what you need. Filters let you temporarily hide rows that don’t match your criteria, without deleting anything.",
         },
         {
           type: "paragraph",
@@ -1236,7 +1236,7 @@ challenge: [
         {
           type: "paragraph",
           text:
-            "Filters are cumulative—meaning each new filter further narrows your results. This is how you go from “a lot of rows” to “exactly what I need.”",
+            "Filters are cumulative: meaning each new filter further narrows your results. This is how you go from “a lot of rows” to “exactly what I need.”",
         },
         {
           type: "paragraph",
@@ -1438,7 +1438,7 @@ challenge: [
             "Highlights matching cells with a color",
           ],
           correctIndex: 2,
-          explanation: "A filter temporarily hides rows that do not match your criteria. The data is untouched and returns the moment the filter is cleared — but be aware that ordinary SUM and AVERAGE still include the hidden rows.",
+          explanation: "A filter temporarily hides rows that do not match your criteria. The data is untouched and returns the moment the filter is cleared, but be aware that ordinary SUM and AVERAGE still include the hidden rows.",
           optionRationales: [
             "Nothing is deleted. Clearing the filter brings every row back, which is what makes filtering safe to use freely.",
             "Filtering and sorting are independent. A filter changes which rows are visible, not their order.",
@@ -1514,7 +1514,7 @@ challenge: [
          {
            type: "scenario",
            role: "You summarize spending by category at Harborline Builders.",
-           text: "You run Data > Subtotal on the supply sheet without sorting it first. Excel inserts a subtotal every time the category changes from one row to the next — producing forty-one subtotals across a sheet with four categories.",
+           text: "You run Data > Subtotal on the supply sheet without sorting it first. Excel inserts a subtotal every time the category changes from one row to the next: producing forty-one subtotals across a sheet with four categories.",
            task: "Sort by the grouping column first, so each category occupies one contiguous block.",
          },
          {
@@ -1523,12 +1523,12 @@ challenge: [
          },
          {
            type: "paragraph",
-           text: "Subtotals add an outline down the left edge with numbered buttons. Clicking 1 shows the grand total alone, 2 shows category subtotals, and 3 shows every row. That collapsibility is the real benefit — the same sheet serves both a manager wanting four numbers and an analyst wanting all 900 rows.",
+           text: "Subtotals add an outline down the left edge with numbered buttons. Clicking 1 shows the grand total alone, 2 shows category subtotals, and 3 shows every row. That collapsibility is the real benefit: the same sheet serves both a manager wanting four numbers and an analyst wanting all 900 rows.",
          },
          {
            type: "callout",
            variant: "info",
-           text: "Subtotals insert real rows into your data, which means the range is no longer a clean data set — sorting it again will scramble the subtotal rows in with the data. Remove them with Data > Subtotal > Remove All before doing anything else with the range. For repeated analysis, a PivotTable is the better tool, because it summarizes without altering the source at all.",
+           text: "Subtotals insert real rows into your data, which means the range is no longer a clean data set: sorting it again will scramble the subtotal rows in with the data. Remove them with Data > Subtotal > Remove All before doing anything else with the range. For repeated analysis, a PivotTable is the better tool, because it summarizes without altering the source at all.",
          },
        ],
      },
@@ -1791,7 +1791,7 @@ challenge: [
           correctIndex: 2,
           explanation: "Subtotal inserts summary rows into a sorted data set, calculating a sum, average, count, or similar for each group, and adds a collapsible outline so you can move between summary and detail.",
           optionRationales: [
-            "Subtotal does not sort — which is exactly the trap. You must sort by the grouping column yourself first, or you get a subtotal at every change of value.",
+            "Subtotal does not sort: which is exactly the trap. You must sort by the grouping column yourself first, or you get a subtotal at every change of value.",
             "Removing duplicates is a separate command on the Data tab.",
             "Correct. It calculates summary values for each group and adds an outline for collapsing detail.",
             "Converting to a Table is Insert > Table, a different feature. Subtotal inserts summary rows into the existing range.",
@@ -1864,7 +1864,7 @@ challenge: [
            {
              type: "scenario",
              role: "You monitor stock levels at Harborline Builders.",
-             text: "You highlight the below-reorder items in red by hand. A week later the quantities have all changed, but the red highlights have not — they are still marking the items that were low last week. The color is now actively misleading.",
+             text: "You highlight the below-reorder items in red by hand. A week later the quantities have all changed, but the red highlights have not: they are still marking the items that were low last week. The color is now actively misleading.",
              task: "Make the formatting a rule about the data, so it can never go stale.",
            },
            {
@@ -1883,7 +1883,7 @@ challenge: [
                [
                  "Highlight Cells Rules",
                  "Formatting when a condition is met",
-                 "Flagging exceptions — below reorder, over budget",
+                 "Flagging exceptions: below reorder, over budget",
                ],
                [
                  "Top/Bottom Rules",
@@ -1898,7 +1898,7 @@ challenge: [
                [
                  "Color Scales",
                  "A color gradient across the range",
-                 "Seeing the distribution — where the highs and lows cluster",
+                 "Seeing the distribution: where the highs and lows cluster",
                ],
                [
                  "Icon Sets",
@@ -1931,7 +1931,7 @@ challenge: [
                },
                {
                  move: "Add a status column reading 'Reorder' driven by the same condition.",
-                 why: "Color alone fails in greyscale printing and for colorblind readers, and it cannot be filtered on. A text column can be filtered, sorted, and counted — the color becomes a helpful accent rather than the only signal.",
+                 why: "Color alone fails in greyscale printing and for colorblind readers, and it cannot be filtered on. A text column can be filtered, sorted, and counted: the color becomes a helpful accent rather than the only signal.",
                },
              ],
              result: "Rows that flag themselves as stock falls, with a text status that also works on paper and can be filtered.",
@@ -2143,7 +2143,7 @@ challenge: [
             explanation: "Color Scales apply a gradient across the range, so each cell's color reflects its value relative to the others. It is the fastest way to see how values are distributed.",
             optionRationales: [
               "Highlight Cells Rules apply one fixed format when a condition is met, rather than a gradient across values.",
-              "Icon Sets place a symbol in the cell — an arrow or traffic light — instead of shading it.",
+              "Icon Sets place a symbol in the cell, an arrow or traffic light, instead of shading it.",
               "Data Bars draw a bar inside each cell proportional to its value. Close, but the bar is a shape rather than a color gradient.",
               "Correct. Color Scales shade cells along a gradient according to their values.",
             ],

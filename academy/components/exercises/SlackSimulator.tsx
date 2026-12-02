@@ -33,7 +33,7 @@ const SCENARIOS: Record<Channel, { messages: Message[]; prompt: string }> = {
       {
         sender: "Jordan (Manager)",
         avatar: "J",
-        text: "Let's get a volunteer — please respond here so we can coordinate.",
+        text: "Let's get a volunteer: please respond here so we can coordinate.",
         time: "9:07 AM",
       },
     ],
@@ -45,7 +45,7 @@ const SCENARIOS: Record<Channel, { messages: Message[]; prompt: string }> = {
       {
         sender: "Alex (PM)",
         avatar: "A",
-        text: "Heads-up everyone — the client moved the deadline for the onboarding deck. We now have until Wednesday instead of Friday.",
+        text: "Heads-up everyone: the client moved the deadline for the onboarding deck. We now have until Wednesday instead of Friday.",
         time: "10:15 AM",
       },
       {
@@ -69,7 +69,7 @@ const SCENARIOS: Record<Channel, { messages: Message[]; prompt: string }> = {
       {
         sender: "Riley (QA)",
         avatar: "R",
-        text: "Found a bug in the export feature — files aren't downloading correctly in Chrome. Ticket #412 is open.",
+        text: "Found a bug in the export feature: files aren't downloading correctly in Chrome. Ticket #412 is open.",
         time: "2:30 PM",
       },
       {
@@ -276,7 +276,7 @@ function FeedbackPanel({ items, onReset }: { items: FeedbackItem[]; onReset: () 
           <span className={`text-sm font-bold ${allGood ? "text-green-700" : "text-amber-700"}`}>
             {allGood
               ? "Great response! All criteria met."
-              : `${passed} of ${total} criteria met — see suggestions below`}
+              : `${passed} of ${total} criteria met. See the suggestions below.`}
           </span>
         </div>
         <button

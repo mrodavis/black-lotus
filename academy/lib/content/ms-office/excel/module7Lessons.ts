@@ -41,7 +41,7 @@ LESSON 1 – DOING MORE WITH PIVOTTABLES
            },
            {
              type: "paragraph",
-             text: "A slicer is a filter with buttons. It does exactly what the Filters area does, but visibly — and crucially, it shows the current filter state, so nobody misreads a filtered table as the full picture. That failure mode is common enough with the Filters dropdown to justify slicers on its own.",
+             text: "A slicer is a filter with buttons. It does exactly what the Filters area does, but visibly, and crucially, it shows the current filter state, so nobody misreads a filtered table as the full picture. That failure mode is common enough with the Filters dropdown to justify slicers on its own.",
            },
            {
              type: "paragraph",
@@ -288,7 +288,7 @@ LESSON 2 – WHAT-IF ANALYSIS
            {
              type: "scenario",
              role: "You plan next year's supply budget at Harborline Builders.",
-             text: "The budget must come in at $85,000. Current projections say $92,400. The question is not what the total is — it is how much the per-visit supply cost would have to fall to reach the target. Guessing and re-checking is slow and imprecise.",
+             text: "The budget must come in at $85,000. Current projections say $92,400. The question is not what the total is: it is how much the per-visit supply cost would have to fall to reach the target. Guessing and re-checking is slow and imprecise.",
              task: "Let Excel solve for the input value that produces the result you need.",
            },
            {
@@ -706,16 +706,16 @@ LESSON 3 – REFERENCE STYLES
            {
              type: "scenario",
              role: "You audit an inherited workbook at Harborline Builders.",
-             text: "You open a colleague's file and the column headers are numbers instead of letters. Formulas read =RC[-1]*R1C6. Nothing is broken — the workbook is simply using the other reference style, and R1C1 is not something most people ever see.",
+             text: "You open a colleague's file and the column headers are numbers instead of letters. Formulas read =RC[-1]*R1C6. Nothing is broken: the workbook is simply using the other reference style, and R1C1 is not something most people ever see.",
              task: "Recognize R1C1 notation, know how to switch it off, and understand why it exists.",
            },
            {
              type: "paragraph",
-             text: "A1 style names a cell by column letter and row number. R1C1 style names it by row and column number, so row 3 column 2 is R3C2 — the same cell A1 style calls B3. Both describe an identical grid; only the notation differs.",
+             text: "A1 style names a cell by column letter and row number. R1C1 style names it by row and column number, so row 3 column 2 is R3C2: the same cell A1 style calls B3. Both describe an identical grid; only the notation differs.",
            },
            {
              type: "paragraph",
-             text: "R1C1's real utility is that it makes relative references explicit. In R1C1, brackets mean an offset from the current cell: RC[-1] is 'the cell one column to my left,' whatever row it is in. Copy that formula anywhere and it still reads RC[-1] — which makes it obvious that every cell in a column holds the same logic, something A1 style hides behind changing addresses.",
+             text: "R1C1's real utility is that it makes relative references explicit. In R1C1, brackets mean an offset from the current cell: RC[-1] is 'the cell one column to my left,' whatever row it is in. Copy that formula anywhere and it still reads RC[-1], which makes it obvious that every cell in a column holds the same logic, something A1 style hides behind changing addresses.",
            },
            {
              type: "tip",
@@ -871,7 +871,7 @@ LESSON 3 – REFERENCE STYLES
         "3B",
       ],
       correctIndex: 2,
-      explanation: "R1C1 style names the row first and the column second, so row 3 column 2 is R3C2 — the cell that A1 style calls B3.",
+      explanation: "R1C1 style names the row first and the column second, so row 3 column 2 is R3C2: the cell that A1 style calls B3.",
       optionRationales: [
         "B3 is the A1-style name for the same cell. The question asks for the R1C1 form.",
         "This reverses the order. R1C1 style always puts the row before the column, which is what the name itself indicates.",

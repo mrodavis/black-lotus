@@ -41,12 +41,12 @@ export const excelModule3Lessons: Lesson[] = [
         },
         {
           type: "paragraph",
-          text: "Cross-sheet references use the sheet name and an exclamation mark: =Data!C7, or ='Q3 Orders'!C7 when the name contains a space. Rather than typing them, start the formula, then click the other sheet's tab and the cell — Excel writes the reference correctly, including quoting names that need it.",
+          text: "Cross-sheet references use the sheet name and an exclamation mark: =Data!C7, or ='Q3 Orders'!C7 when the name contains a space. Rather than typing them, start the formula, then click the other sheet's tab and the cell: Excel writes the reference correctly, including quoting names that need it.",
         },
         {
           type: "callout",
           variant: "warning",
-          text: "Grouping sheets — clicking one tab, then Ctrl+clicking others — applies every edit to all of them at once. It is efficient for building twelve identical monthly sheets and dangerous afterwards, because it is easy to forget the group is active and overwrite eleven sheets with one change. Right-click and Ungroup Sheets the moment you are finished, and check the title bar, which says [Group] while grouping is on.",
+          text: "Grouping sheets (clicking one tab, then Ctrl+clicking others) applies every edit to all of them at once. It is efficient for building twelve identical monthly sheets and dangerous afterwards, because it is easy to forget the group is active and overwrite eleven sheets with one change. Right-click and Ungroup Sheets the moment you are finished, and check the title bar, which says [Group] while grouping is on.",
         },
         {
           type: "tip",
@@ -377,7 +377,7 @@ export const excelModule3Lessons: Lesson[] = [
          },
          {
            type: "paragraph",
-           text: "The Options button also exposes 'Look in,' which decides whether Excel searches Values, Formulas, or Comments. Searching Formulas is how you find every cell referencing a particular sheet or hard-coded number — genuinely useful when auditing an inherited workbook. It is also how a careless replacement damages formulas rather than data.",
+           text: "The Options button also exposes 'Look in,' which decides whether Excel searches Values, Formulas, or Comments. Searching Formulas is how you find every cell referencing a particular sheet or hard-coded number: genuinely useful when auditing an inherited workbook. It is also how a careless replacement damages formulas rather than data.",
          },
          {
            type: "callout",
@@ -530,7 +530,7 @@ export const excelModule3Lessons: Lesson[] = [
             "Ctrl+F opens Find, which locates values but does not replace them.",
             "Ctrl+G opens Go To, which jumps to a specified reference or named range.",
             "Correct. Ctrl+H opens the Replace tab, ready to substitute one value for another.",
-            "Ctrl+R fills right, copying the leftmost cell of a selection across it — a fill command, not a search.",
+            "Ctrl+R fills right, copying the leftmost cell of a selection across it: a fill command, not a search.",
           ],
         },
       ],
@@ -610,7 +610,7 @@ export const excelModule3Lessons: Lesson[] = [
            },
            {
              type: "tip",
-             text: "Add to Dictionary is right for terms that are genuinely correct and recur — product names, vendor names, trade abbreviations. Adding a word you are not certain about teaches Excel to stop flagging a real mistake, so verify the spelling before adding it.",
+             text: "Add to Dictionary is right for terms that are genuinely correct and recur: product names, vendor names, trade abbreviations. Adding a word you are not certain about teaches Excel to stop flagging a real mistake, so verify the spelling before adding it.",
            },
          ],
        },
@@ -733,7 +733,7 @@ export const excelModule3Lessons: Lesson[] = [
               "All instances of the word are replaced with the first suggestion",
             ],
             correctIndex: 2,
-            explanation: "Add to Dictionary stores the word in your custom dictionary so Excel accepts it from then on, in this and every future workbook. Use it for correct terms that recur — and verify the spelling first, because you are switching off future warnings.",
+            explanation: "Add to Dictionary stores the word in your custom dictionary so Excel accepts it from then on, in this and every future workbook. Use it for correct terms that recur, and verify the spelling first, because you are switching off future warnings.",
             optionRationales: [
               "Nothing is deleted. The word stays exactly as you typed it.",
               "That describes Change, which applies the selected suggestion. Add to Dictionary accepts your spelling as correct.",
@@ -842,12 +842,12 @@ export const excelModule3Lessons: Lesson[] = [
            },
            {
              type: "tip",
-             text: "Page Break Preview (View tab) shows blue lines marking where pages will break, and you can drag them. It is far more direct than adjusting scaling percentages and guessing — you see the pagination and set it explicitly.",
+             text: "Page Break Preview (View tab) shows blue lines marking where pages will break, and you can drag them. It is far more direct than adjusting scaling percentages and guessing: you see the pagination and set it explicitly.",
            },
            {
              type: "callout",
              variant: "warning",
-             text: "'Fit Sheet on One Page' will shrink a large worksheet until it is genuinely unreadable — six-point type is common. If a sheet will not fit legibly, print it in sections with repeated headers, or reconsider whether the recipient needs all the columns.",
+             text: "'Fit Sheet on One Page' will shrink a large worksheet until it is genuinely unreadable: six-point type is common. If a sheet will not fit legibly, print it in sections with repeated headers, or reconsider whether the recipient needs all the columns.",
            },
          ],
        },
@@ -1124,12 +1124,12 @@ export const excelModule3Lessons: Lesson[] = [
          {
            type: "scenario",
            role: "You forecast supply needs at Harborline Builders.",
-           text: "One line in the budget is 40% above last year. You know why — a vendor contract ended and the replacement costs more. Six months later, nobody remembers, and the figure looks like an error to everyone reviewing it.",
+           text: "One line in the budget is 40% above last year. You know why: a vendor contract ended and the replacement costs more. Six months later, nobody remembers, and the figure looks like an error to everyone reviewing it.",
            task: "Record the reasoning where the number lives, so the workbook explains itself.",
          },
          {
            type: "paragraph",
-           text: "A spreadsheet shows what, rarely why. Comments attach the reasoning to the exact cell, so the explanation is found by whoever questions the number — including you, later. This is one of the highest-value habits in spreadsheet work and one of the least practiced.",
+           text: "A spreadsheet shows what, rarely why. Comments attach the reasoning to the exact cell, so the explanation is found by whoever questions the number, including you, later. This is one of the highest-value habits in spreadsheet work and one of the least practiced.",
          },
          {
            type: "paragraph",
@@ -1411,12 +1411,12 @@ export const excelModule3Lessons: Lesson[] = [
          {
            type: "scenario",
            role: "You built the supply tracker three staff members use daily at Harborline Builders.",
-           text: "Within a fortnight, two formula cells have been overwritten with typed numbers. Nobody did it deliberately — they tabbed into the wrong cell and typed. The tracker now reports figures that are simply wrong, and nothing on screen indicates it.",
+           text: "Within a fortnight, two formula cells have been overwritten with typed numbers. Nobody did it deliberately: they tabbed into the wrong cell and typed. The tracker now reports figures that are simply wrong, and nothing on screen indicates it.",
            task: "Lock the calculated cells and leave the data entry cells open, so the tool survives daily use.",
          },
          {
            type: "paragraph",
-           text: "Sheet protection works in two stages, and the order surprises people. Every cell is marked Locked by default, but locking has no effect until the sheet is protected. So you first unlock the cells people should edit, then protect the sheet — which activates the lock on everything you did not unlock.",
+           text: "Sheet protection works in two stages, and the order surprises people. Every cell is marked Locked by default, but locking has no effect until the sheet is protected. So you first unlock the cells people should edit, then protect the sheet, which activates the lock on everything you did not unlock.",
          },
          {
            type: "worked-example",
@@ -1433,11 +1433,11 @@ export const excelModule3Lessons: Lesson[] = [
              },
              {
                move: "Review > Protect Sheet, and leave 'Select unlocked cells' checked.",
-               why: "This activates the locks. Leaving selection of unlocked cells enabled means staff can still tab through the sheet normally — protection should stop mistakes without making the tool awkward.",
+               why: "This activates the locks. Leaving selection of unlocked cells enabled means staff can still tab through the sheet normally: protection should stop mistakes without making the tool awkward.",
              },
              {
                move: "Set a password only if you will still have it in a year, and record it somewhere durable.",
-               why: "Sheet protection is designed to prevent accidents, not to resist attack — the passwords are trivially removable with freely available tools. Its real value is stopping honest mistakes, and a lost password locks you out of your own workbook for no security benefit.",
+               why: "Sheet protection is designed to prevent accidents, not to resist attack: the passwords are trivially removable with freely available tools. Its real value is stopping honest mistakes, and a lost password locks you out of your own workbook for no security benefit.",
              },
            ],
            result: "A tracker three people use daily where the formulas cannot be overwritten by a stray keystroke.",
@@ -1446,7 +1446,7 @@ export const excelModule3Lessons: Lesson[] = [
          {
            type: "callout",
            variant: "warning",
-           text: "Excel's worksheet and workbook passwords are not real security. They stop accidents and casual curiosity. If a workbook genuinely must be confidential, use File > Info > Protect Workbook > Encrypt with Password, which encrypts the file contents — and rely primarily on where the file is stored and who has access to it.",
+           text: "Excel's worksheet and workbook passwords are not real security. They stop accidents and casual curiosity. If a workbook genuinely must be confidential, use File > Info > Protect Workbook > Encrypt with Password, which encrypts the file contents, and rely primarily on where the file is stored and who has access to it.",
          },
        ],
      },

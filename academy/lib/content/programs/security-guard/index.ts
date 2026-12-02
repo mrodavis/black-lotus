@@ -36,12 +36,12 @@ const m1: Lesson[] = [
           {
             type: "scenario",
             role: "You are working overnight at a commercial property.",
-            text: "You see someone taking items from a vehicle in the lot. Every instinct says confront them. You have no arrest powers beyond those of any private citizen, no legal protection an officer has, and no backup — and a confrontation that goes wrong makes you both a victim and a defendant.",
+            text: "You see someone taking items from a vehicle in the lot. Every instinct says confront them. You have no arrest powers beyond those of any private citizen, no legal protection an officer has, and no backup, and a confrontation that goes wrong makes you both a victim and a defendant.",
             task: "Understand what you are there to do, because the instinct and the job are different things.",
           },
           {
             type: "paragraph",
-            text: "A security guard's core function is deterrence, observation, and reporting. Presence prevents a great deal on its own. Beyond that, the job is to see accurately, record precisely, and get the right people involved — not to enforce law, which you have no special authority to do.",
+            text: "A security guard's core function is deterrence, observation, and reporting. Presence prevents a great deal on its own. Beyond that, the job is to see accurately, record precisely, and get the right people involved, not to enforce law, which you have no special authority to do.",
           },
           {
             type: "table",
@@ -84,7 +84,7 @@ const m1: Lesson[] = [
               },
               {
                 move: "Write the report while it is fresh, and stick to what you saw.",
-                why: "Your report may become evidence. Record observations, not conclusions — 'a man in a gray jacket removed a bag from the vehicle', not 'a thief broke into the car'.",
+                why: "Your report may become evidence. Record observations, not conclusions: 'a man in a gray jacket removed a bag from the vehicle', not 'a thief broke into the car'.",
               },
             ],
             result: "Police are en route with a usable description, and you are safe and still a credible witness.",
@@ -114,7 +114,7 @@ const m1: Lesson[] = [
       },
     ],
     challenge: [
-      { type: "paragraph", text: "Find what applies in your state — authority is defined by state law." },
+      { type: "paragraph", text: "Find what applies in your state: authority is defined by state law." },
       {
         type: "list",
         ordered: true,
@@ -146,7 +146,7 @@ const m1: Lesson[] = [
           {
             type: "scenario",
             role: "You are writing up an incident at the end of a shift.",
-            text: "You write that a man was acting suspiciously and appeared intoxicated. Eighteen months later, in a deposition, you are asked what suspiciously means and how you established intoxication. Neither is a fact you observed — they are conclusions you drew, and you cannot support either.",
+            text: "You write that a man was acting suspiciously and appeared intoxicated. Eighteen months later, in a deposition, you are asked what suspiciously means and how you established intoxication. Neither is a fact you observed: they are conclusions you drew, and you cannot support either.",
             task: "Learn to write reports that survive being read years later by someone looking for weaknesses.",
           },
           {
@@ -188,7 +188,7 @@ const m1: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "Guards are subject to civil rights law. Stopping, following, or scrutinizing someone on the basis of race, ethnicity, religion, or national origin is unlawful discrimination and exposes both you and your employer. Suspicion must be based on observed behavior that you can describe in a report — and if you cannot write down what the person did, you do not have grounds.",
+            text: "Guards are subject to civil rights law. Stopping, following, or scrutinizing someone on the basis of race, ethnicity, religion, or national origin is unlawful discrimination and exposes both you and your employer. Suspicion must be based on observed behavior that you can describe in a report, and if you cannot write down what the person did, you do not have grounds.",
           },
           {
             type: "knowledge-check",
@@ -202,7 +202,7 @@ const m1: Lesson[] = [
             ],
             correctIndex: 1,
             explanation:
-              "It records observable behavior and quotes what was said, so anyone reading it later can evaluate the same evidence you did. The others state conclusions you cannot support — intoxication, intent, belonging, and suspicion are all judgments rather than observations.",
+              "It records observable behavior and quotes what was said, so anyone reading it later can evaluate the same evidence you did. The others state conclusions you cannot support: intoxication, intent, belonging, and suspicion are all judgments rather than observations.",
             optionRationales: [
               "Both halves are conclusions, and neither can be defended under questioning.",
               "Correct. Observed behavior plus a direct quotation.",
@@ -244,7 +244,7 @@ export const securityGuard: Program = {
   description:
     "Concept preparation for security guard work: the limits of a guard's authority, observe-and-report, writing reports that hold up, and verbal de-escalation.",
   overview:
-    "The central lesson of this coursework is the gap between instinct and authority. A guard's powers are generally those of a private citizen, so the response that feels right during an incident is frequently the one that creates legal exposure and personal risk. The job is deterrence, accurate observation, and reporting — and a report written in conclusions rather than observations is worth very little when it is read eighteen months later by someone looking for weaknesses.",
+    "The central lesson of this coursework is the gap between instinct and authority. A guard's powers are generally those of a private citizen, so the response that feels right during an incident is frequently the one that creates legal exposure and personal risk. The job is deterrence, accurate observation, and reporting, and a report written in conclusions rather than observations is worth very little when it is read eighteen months later by someone looking for weaknesses.",
   outcomes: [
     "Describe the guard's role and how their authority differs from a police officer's",
     "Explain the personal legal exposure created by exceeding that authority",
@@ -262,7 +262,7 @@ export const securityGuard: Program = {
     "Event security",
   ],
   credentialNote:
-    "IMPORTANT — this coursework is not a license and does not satisfy any state training requirement. In New York, a security guard completes an 8-hour pre-assignment course at a school approved by the Division of Criminal Justice Services (DCJS) before applying, registers with the NYS Department of State, Division of Licensing Services, completes 16 hours of on-the-job training within 90 days of starting work, and takes an 8-hour in-service course every year. Armed guard work also requires a New York pistol license, a 47-hour firearms course, and annual firearms training. Other states have their own requirements. No online course from a non-approved provider satisfies these, and this one does not claim to. Use it to arrive at approved training already understanding the material. Nothing here is legal advice — authority, use of force, and citizen's arrest are defined by state law and vary considerably.",
+    "IMPORTANT: this coursework is not a license and does not satisfy any state training requirement. In New York, a security guard completes an 8-hour pre-assignment course at a school approved by the Division of Criminal Justice Services (DCJS) before applying, registers with the NYS Department of State, Division of Licensing Services, completes 16 hours of on-the-job training within 90 days of starting work, and takes an 8-hour in-service course every year. Armed guard work also requires a New York pistol license, a 47-hour firearms course, and annual firearms training. Other states have their own requirements. No online course from a non-approved provider satisfies these, and this one does not claim to. Use it to arrive at approved training already understanding the material. Nothing here is legal advice: authority, use of force, and citizen's arrest are defined by state law and vary considerably.",
   relatedCertifications: [
     { name: "NYS Security Guard Registration", body: "NYS Department of State, Division of Licensing Services (training schools approved by DCJS)", note: "8-hour pre-assignment course before applying, 16-hour on-the-job training within 90 days, and an 8-hour in-service course every year. Registration lasts two years." },
     { name: "State licensure elsewhere", body: "Individual state licensing authorities", note: "Requirements vary widely; check the state you will work in." },
@@ -286,7 +286,7 @@ export const securityGuard: Program = {
         "Verbal de-escalation, and the civil rights limits on who you may scrutinize",
       ],
       scenario:
-        "You see someone taking items from a vehicle at 3am. Every instinct says confront them — and you have no more authority than any private citizen, no legal protection, and no backup. Later, in a deposition, you are asked what you meant by writing that someone was 'acting suspiciously'.",
+        "You see someone taking items from a vehicle at 3am. Every instinct says confront them, and you have no more authority than any private citizen, no legal protection, and no backup. Later, in a deposition, you are asked what you meant by writing that someone was 'acting suspiciously'.",
     },
   ],
 };

@@ -45,7 +45,7 @@ export const module8Lessons: Lesson[] = [
               ["OpenForm", "Opens a form, optionally filtered to specific records"],
               ["OpenReport", "Opens or prints a report"],
               ["ApplyFilter", "Filters the records shown"],
-              ["GoToRecord", "Moves to a specific record — new, next, last"],
+              ["GoToRecord", "Moves to a specific record: new, next, last"],
               ["SetValue", "Sets a control or field to a value"],
               ["MessageBox", "Displays a message to the user"],
               ["OpenQuery", "Opens a saved query (and runs it, if it is an action query)"],
@@ -57,7 +57,7 @@ export const module8Lessons: Lesson[] = [
             caption: "Macros or VBA?",
             columns: ["Consideration", "Macros", "VBA"],
             rows: [
-              ["Learning curve", "Low — pick actions from a list", "Higher — a real programming language"],
+              ["Learning curve", "Low: pick actions from a list", "Higher: a real programming language"],
               ["Conditional logic", "Basic If conditions", "Full control flow"],
               ["Error handling", "Very limited", "Proper error handling"],
               ["Looping through records", "Not practical", "Straightforward"],
@@ -133,7 +133,7 @@ export const module8Lessons: Lesson[] = [
           },
           {
             type: "paragraph",
-            text: "VBA — Visual Basic for Applications — is the programming language built into Access, Excel, Word, and the rest of Office. It lives in the Visual Basic Editor, opened with Alt+F11, and it can do things the macro action list cannot: loop through records, handle errors properly, and express arbitrary logic.",
+            text: "VBA, Visual Basic for Applications, is the programming language built into Access, Excel, Word, and the rest of Office. It lives in the Visual Basic Editor, opened with Alt+F11, and it can do things the macro action list cannot: loop through records, handle errors properly, and express arbitrary logic.",
           },
           {
             type: "code",
@@ -186,7 +186,7 @@ End Sub`,
               {
                 term: "Recordset",
                 definition:
-                  "A set of records your code can move through one at a time — the object that makes looping possible.",
+                  "A set of records your code can move through one at a time: the object that makes looping possible.",
               },
               {
                 term: "EOF",
@@ -196,7 +196,7 @@ End Sub`,
               {
                 term: "Event procedure",
                 definition:
-                  "Code that runs in response to something happening — a button click, a form opening, a value changing.",
+                  "Code that runs in response to something happening: a button click, a form opening, a value changing.",
               },
             ],
           },
@@ -211,19 +211,19 @@ End Sub`,
             task: "Decide the right tool for four tasks in the practice database.",
             steps: [
               {
-                move: "'Show all items below reorder level' — use a query.",
+                move: "'Show all items below reorder level': use a query.",
                 why: "This is a question about data with no action attached. A query answers it, is easier to maintain than code, and anyone can open it. Reaching for VBA here would be building a program to do a query's job.",
               },
               {
-                move: "'Open the appointments form filtered to today' — use a macro.",
+                move: "'Open the appointments form filtered to today': use a macro.",
                 why: "A fixed sequence of standard actions with no logic. The macro action list covers it, and a macro is far easier for the next person to read and modify than equivalent code.",
               },
               {
-                move: "'Check every item, group by vendor, and email the order list' — use VBA.",
+                move: "'Check every item, group by vendor, and email the order list', use VBA.",
                 why: "This requires looping through records, making a decision per record, building output, and calling another application. Macros cannot loop, so this is genuinely past what they can express.",
               },
               {
-                move: "'Prevent saving a record with a quantity below zero' — use table validation first.",
+                move: "'Prevent saving a record with a quantity below zero': use table validation first.",
                 why: "The cheapest correct answer is often not code at all. A validation rule on the field enforces this everywhere the data is touched, including direct table entry, where form-level VBA would be bypassed entirely.",
               },
             ],

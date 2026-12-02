@@ -36,16 +36,16 @@ export const wordModule4Lessons: Lesson[] = [
          },
          {
            type: "paragraph",
-           text: "A header or footer is defined once and repeats on every page — the company name, the document title, and 'Page X of Y' so a reader can tell at a glance that page 7 of 12 is missing. Typing that on each page by hand is not just slow; it breaks the moment the document repaginates.",
+           text: "A header or footer is defined once and repeats on every page: the company name, the document title, and 'Page X of Y' so a reader can tell at a glance that page 7 of 12 is missing. Typing that on each page by hand is not just slow; it breaks the moment the document repaginates.",
          },
          {
            type: "paragraph",
-           text: "The date field has a subtlety worth getting right. Insert > Date & Time offers an 'Update automatically' checkbox. Checked, the date rewrites itself to today every time the document opens — correct for a template, and actively wrong for a letter, because reopening a letter from March in September silently changes its date. For anything with a fixed issuance date, leave that box unchecked.",
+           text: "The date field has a subtlety worth getting right. Insert > Date & Time offers an 'Update automatically' checkbox. Checked, the date rewrites itself to today every time the document opens: correct for a template, and actively wrong for a letter, because reopening a letter from March in September silently changes its date. For anything with a fixed issuance date, leave that box unchecked.",
          },
          {
            type: "callout",
            variant: "warning",
-           text: "Different First Page (on the Header & Footer contextual tab) stops the header appearing on page one, which is what you want when page one carries a full letterhead. For headers that differ between parts of a longer document, you need section breaks — and you must also turn off 'Link to Previous' in the new section, or Word keeps inheriting the previous section's header and the change appears to do nothing.",
+           text: "Different First Page (on the Header & Footer contextual tab) stops the header appearing on page one, which is what you want when page one carries a full letterhead. For headers that differ between parts of a longer document, you need section breaks, and you must also turn off 'Link to Previous' in the new section, or Word keeps inheriting the previous section's header and the change appears to do nothing.",
          },
        ],
      },
@@ -231,7 +231,7 @@ export const wordModule4Lessons: Lesson[] = [
             "To insert a table of contents automatically",
           ],
           correctIndex: 2,
-          explanation: "A header is content defined once in the top margin that Word repeats on every page — practice name, document title, page numbers. That repetition is the point: it identifies a page that has been separated from the rest of its document.",
+          explanation: "A header is content defined once in the top margin that Word repeats on every page: practice name, document title, page numbers. That repetition is the point: it identifies a page that has been separated from the rest of its document.",
           optionRationales: [
             "Page borders are set under Design > Page Borders. That is decoration around the page edge, unrelated to headers.",
             "Fonts and colors come from the document theme under the Design tab. A header holds content, not theme settings.",
@@ -298,7 +298,7 @@ LESSON 2 – TRACK CHANGES
            type: "scenario",
            role: "You are finalizing a policy document at Harborline Builders.",
            text: "The draft went through three reviewers. You switch the display to 'No Markup,' the document looks clean, and you email it to the customer. The customer opens it, switches to All Markup, and reads every deleted sentence, including a reviewer's comment questioning whether a colleague is competent to sign off on the policy.",
-           task: "Understand that display mode hides markup from you, not from anyone else — and learn the step that actually removes it.",
+           task: "Understand that display mode hides markup from you, not from anyone else, and learn the step that actually removes it.",
          },
          {
            type: "paragraph",
@@ -330,7 +330,7 @@ LESSON 2 – TRACK CHANGES
              [
                "No Markup",
                "The document as if all changes were accepted",
-               "All tracked changes — nothing has been removed",
+               "All tracked changes: nothing has been removed",
              ],
              [
                "Original",
@@ -362,11 +362,11 @@ LESSON 2 – TRACK CHANGES
              },
              {
                move: "Turn Track Changes off before saving.",
-               why: "If it is still on, your own final cleanup edits become a new round of tracked changes — and you ship the problem you just spent five minutes fixing.",
+               why: "If it is still on, your own final cleanup edits become a new round of tracked changes, and you ship the problem you just spent five minutes fixing.",
              },
            ],
-           result: "A file that contains no revisions, no comments, and no reviewer metadata — verified, not assumed.",
-           takeaway: "Changing the view hides markup from you alone. Accept, delete comments, inspect, and turn tracking off — anything less ships the edit history with the document.",
+           result: "A file that contains no revisions, no comments, and no reviewer metadata, verified, not assumed.",
+           takeaway: "Changing the view hides markup from you alone. Accept, delete comments, inspect, and turn tracking off: anything less ships the edit history with the document.",
          },
        ],
      },
@@ -377,7 +377,7 @@ LESSON 2 – TRACK CHANGES
         {
           type: "paragraph",
           text:
-            "Track Changes is a feature in Word that records every edit made to a document — insertions, deletions, and formatting changes — so reviewers can see exactly what was modified and by whom.",
+            "Track Changes is a feature in Word that records every edit made to a document (insertions, deletions, and formatting changes) so reviewers can see exactly what was modified and by whom.",
         },
       ],
     },
@@ -511,7 +511,7 @@ LESSON 2 – TRACK CHANGES
             "That describes AutoCorrect, which fixes typing as you go. Track Changes records edits; it does not make them for you.",
             "Correct. Word marks each insertion, deletion, and formatting change and attributes it to its author, so every edit can be reviewed individually.",
             "That describes version history, which OneDrive and SharePoint provide separately. Track Changes marks up edits within a single file.",
-            "That describes Restrict Editing under the Review tab. Track Changes records edits rather than preventing them — though you can lock tracking on so reviewers cannot turn it off.",
+            "That describes Restrict Editing under the Review tab. Track Changes records edits rather than preventing them: though you can lock tracking on so reviewers cannot turn it off.",
           ],
         },
       ],
@@ -528,7 +528,7 @@ LESSON 2 – TRACK CHANGES
       ordered: true,
       items: [
         "Open the practice document and turn on Track Changes.",
-        "Delete a sentence and type a replacement — notice how both the deletion and insertion are marked.",
+        "Delete a sentence and type a replacement: notice how both the deletion and insertion are marked.",
         "Switch the display to Simple Markup, then back to All Markup.",
         "Accept one tracked change individually.",
         "Use Accept All to accept all remaining changes.",
@@ -576,7 +576,7 @@ LESSON 3 – COMMENTS
          },
          {
            type: "paragraph",
-           text: "A comment attaches a note to a specific selection without altering the text. That specificity is its value — select the exact phrase you mean, not the whole paragraph, so the reader knows precisely what you are pointing at.",
+           text: "A comment attaches a note to a specific selection without altering the text. That specificity is its value: select the exact phrase you mean, not the whole paragraph, so the reader knows precisely what you are pointing at.",
          },
          {
            type: "paragraph",
@@ -585,11 +585,11 @@ LESSON 3 – COMMENTS
          {
            type: "callout",
            variant: "info",
-           text: "Resolving and deleting are different. A resolved thread is marked Resolved and stays in the document, preserving the record of what was raised and that it was addressed. A deleted thread is gone. During an active review, resolve rather than delete — the thread is the evidence of why the document says what it says. Delete everything only in the final cleanup before the document leaves the company.",
+           text: "Resolving and deleting are different. A resolved thread is marked Resolved and stays in the document, preserving the record of what was raised and that it was addressed. A deleted thread is gone. During an active review, resolve rather than delete: the thread is the evidence of why the document says what it says. Delete everything only in the final cleanup before the document leaves the company.",
          },
          {
            type: "tip",
-           text: "Ctrl+Alt+M inserts a comment on the current selection. Review > Previous and Next step through comments in order, which is the reliable way to make sure none is missed in a long document — scrolling and looking is not.",
+           text: "Ctrl+Alt+M inserts a comment on the current selection. Review > Previous and Next step through comments in order, which is the reliable way to make sure none is missed in a long document: scrolling and looking is not.",
          },
        ],
      },

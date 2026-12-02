@@ -40,12 +40,12 @@ sections: [
        },
        {
          type: "paragraph",
-         text: "Projection loses contrast, and ambient light loses more. Strong contrast — genuinely dark text on a genuinely light background, or the reverse — is the single most important property of a presentation theme. Mid-gray on white, or any two mid-tones together, will fail in the room.",
+         text: "Projection loses contrast, and ambient light loses more. Strong contrast (genuinely dark text on a genuinely light background, or the reverse) is the single most important property of a presentation theme. Mid-gray on white, or any two mid-tones together, will fail in the room.",
        },
        {
          type: "callout",
          variant: "warning",
-         text: "Test on the actual equipment when the presentation matters. Colors shift on projectors, thin fonts lose their strokes, and a subtle background gradient can turn into visible banding. Ten minutes in the room beforehand catches all of it — and is also when you discover the resolution is different from your laptop's.",
+         text: "Test on the actual equipment when the presentation matters. Colors shift on projectors, thin fonts lose their strokes, and a subtle background gradient can turn into visible banding. Ten minutes in the room beforehand catches all of it, and is also when you discover the resolution is different from your laptop's.",
        },
      ],
    },
@@ -232,7 +232,7 @@ explanation: "A theme applies a coordinated set of colors, fonts, backgrounds, a
 optionRationales: [
   "Fonts are one part of a theme. It also changes colors, backgrounds, and effects.",
   "Themes are static design. Animation is applied separately from the Animations tab.",
-  "Correct. A theme changes the overall visual design — colors, fonts, and backgrounds — across the deck.",
+  "Correct. A theme changes the overall visual design (colors, fonts, and backgrounds) across the deck.",
   "Themes never alter content. Only the design changes.",
 ],
 },
@@ -555,7 +555,7 @@ options: [
 "Theme colors",
 ],
 correctIndex: 3,
-explanation: "Theme colors define the palette applied across the presentation — backgrounds, text, accents, chart series, and shape fills all draw from it.",
+explanation: "Theme colors define the palette applied across the presentation: backgrounds, text, accents, chart series, and shape fills all draw from it.",
 optionRationales: [
   "Theme effects control shadows, reflections, and 3-D treatments on shapes.",
   "Theme fonts set the heading and body typefaces.",
@@ -666,7 +666,7 @@ alt: "Final result after modifying a theme",
            task: "Add the logo to a forty-slide deck so it sits identically on every slide and stays there as slides are added.",
            steps: [
              {
-               move: "View > Slide Master, and select the top thumbnail — the master itself.",
+               move: "View > Slide Master, and select the top thumbnail, the master itself.",
                why: "The top thumbnail is larger and sits above the indented layouts. Selecting a layout instead is the usual mistake, and it puts the logo on only the slides using that one layout.",
              },
              {
@@ -997,7 +997,7 @@ alt: "Final result after modifying a theme",
             "A font style",
           ],
           correctIndex: 1,
-          explanation: "A layout is a slide structure template — a named arrangement of placeholders that inherits its design from the master. Choosing a layout decides where content sits on that slide.",
+          explanation: "A layout is a slide structure template: a named arrangement of placeholders that inherits its design from the master. Choosing a layout decides where content sits on that slide.",
           optionRationales: [
             "A color theme is part of the theme, set from the Design tab.",
             "Correct. A layout is a slide structure template defining the placeholder arrangement.",

@@ -41,7 +41,7 @@ export const excelModule6Lessons: Lesson[] = [
          },
          {
            type: "paragraph",
-           text: "Insert > Table converts a range into a named object that tracks its own extent. Type into the row below and the Table absorbs it — and so does every chart, PivotTable, and formula referencing the Table. This is the single feature that prevents the silent staleness above.",
+           text: "Insert > Table converts a range into a named object that tracks its own extent. Type into the row below and the Table absorbs it, and so does every chart, PivotTable, and formula referencing the Table. This is the single feature that prevents the silent staleness above.",
          },
          {
            type: "paragraph",
@@ -83,7 +83,7 @@ export const excelModule6Lessons: Lesson[] = [
          },
          {
            type: "tip",
-           text: "Name the Table as soon as you create it — Table Design > Table Name. 'Orders' reads far better in formulas than 'Table1', and in a workbook with several tables the default names become impossible to keep straight.",
+           text: "Name the Table as soon as you create it: Table Design > Table Name. 'Orders' reads far better in formulas than 'Table1', and in a workbook with several tables the default names become impossible to keep straight.",
          },
        ],
      },
@@ -331,7 +331,7 @@ export const excelModule6Lessons: Lesson[] = [
             "The table removes duplicate values automatically",
           ],
           correctIndex: 1,
-          explanation: "A Table tracks its own extent, so rows added at the bottom are absorbed automatically — and every chart, PivotTable, and formula referencing the Table picks them up without being updated.",
+          explanation: "A Table tracks its own extent, so rows added at the bottom are absorbed automatically, and every chart, PivotTable, and formula referencing the Table picks them up without being updated.",
           optionRationales: [
             "Tables do not lock cells. Protection is a separate feature on the Review tab.",
             "Correct. The Table expands to include new rows, and everything referencing it follows.",
@@ -417,7 +417,7 @@ export const excelModule6Lessons: Lesson[] = [
          },
          {
            type: "paragraph",
-           text: "Human perception judges length far more accurately than angle or area. That single fact explains most chart guidance: bar and column charts are read accurately, pie charts poorly. A pie chart works only for parts of one whole, with few enough slices that the comparison is obvious — five or fewer is the usual advice.",
+           text: "Human perception judges length far more accurately than angle or area. That single fact explains most chart guidance: bar and column charts are read accurately, pie charts poorly. A pie chart works only for parts of one whole, with few enough slices that the comparison is obvious: five or fewer is the usual advice.",
          },
          {
            type: "table",
@@ -463,7 +463,7 @@ export const excelModule6Lessons: Lesson[] = [
          {
            type: "callout",
            variant: "warning",
-           text: "On a column or bar chart, always start the value axis at zero. Readers compare bar lengths, so truncating the axis makes a 3% difference look like a doubling. Excel sometimes chooses a non-zero start automatically, which means a misleading chart can be produced entirely by accident — check the axis before you present it.",
+           text: "On a column or bar chart, always start the value axis at zero. Readers compare bar lengths, so truncating the axis makes a 3% difference look like a doubling. Excel sometimes chooses a non-zero start automatically, which means a misleading chart can be produced entirely by accident: check the axis before you present it.",
          },
          {
            type: "tip",
@@ -727,9 +727,9 @@ export const excelModule6Lessons: Lesson[] = [
             "Area chart",
           ],
           correctIndex: 2,
-          explanation: "A pie chart shows parts of a single whole. Keep it to five or fewer slices — beyond that, differences in angle become hard to judge and a bar chart communicates far better.",
+          explanation: "A pie chart shows parts of a single whole. Keep it to five or fewer slices: beyond that, differences in angle become hard to judge and a bar chart communicates far better.",
           optionRationales: [
-            "Bar charts compare values across categories, which readers judge accurately — but the bars do not inherently represent shares of a whole.",
+            "Bar charts compare values across categories, which readers judge accurately, but the bars do not inherently represent shares of a whole.",
             "Line charts show change over a continuous variable, usually time.",
             "Correct. Pie charts show each category's share of a single total.",
             "Area charts show change over time with the area filled beneath. They emphasize magnitude over time rather than composition at a moment.",
@@ -828,7 +828,7 @@ export const excelModule6Lessons: Lesson[] = [
              ],
              [
                "Values",
-               "Be summarized — summed, counted, averaged",
+               "Be summarized: summed, counted, averaged",
                "Amount, summed",
              ],
              [
@@ -845,7 +845,7 @@ export const excelModule6Lessons: Lesson[] = [
          },
          {
            type: "tip",
-           text: "If Excel summarizes a numeric column with Count instead of Sum, that column contains text or blank cells somewhere — often a stray note or a number stored as text. The PivotTable is telling you about a data quality problem worth fixing at the source.",
+           text: "If Excel summarizes a numeric column with Count instead of Sum, that column contains text or blank cells somewhere, often a stray note or a number stored as text. The PivotTable is telling you about a data quality problem worth fixing at the source.",
          },
        ],
      },
@@ -1040,7 +1040,7 @@ export const excelModule6Lessons: Lesson[] = [
             "Automatically correct formulas that return errors",
           ],
           correctIndex: 2,
-          explanation: "A PivotTable summarizes and reorganizes a large data set — totalling, counting, and cross-tabulating by whatever fields you choose — without altering the source data at all. Rearranging fields answers a new question in seconds.",
+          explanation: "A PivotTable summarizes and reorganizes a large data set (totalling, counting, and cross-tabulating by whatever fields you choose) without altering the source data at all. Rearranging fields answers a new question in seconds.",
           optionRationales: [
             "Charts are created from Insert > Chart. A PivotChart can be built on a PivotTable, but summarizing is what the PivotTable itself does.",
             "Conditional Formatting is a separate feature and works on ranges rather than being a PivotTable function.",

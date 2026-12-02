@@ -35,11 +35,11 @@ export const wordModule3Lessons: Lesson[] = [
          },
          {
            type: "paragraph",
-           text: "There are really only two behaviors, and everything else is a variation. In Line with Text treats the image as an enormous character — it sits in the line, moves when text moves, and cannot have text beside it. Every other mode makes the image floating: it sits in its own layer, text flows around it according to the mode you choose, and it is tied to a paragraph by an anchor.",
+           text: "There are really only two behaviors, and everything else is a variation. In Line with Text treats the image as an enormous character: it sits in the line, moves when text moves, and cannot have text beside it. Every other mode makes the image floating: it sits in its own layer, text flows around it according to the mode you choose, and it is tied to a paragraph by an anchor.",
          },
          {
            type: "paragraph",
-           text: "The anchor is the part almost nobody is taught, and it explains the jumping. A floating image is attached to a specific paragraph; when that paragraph moves to another page, the image follows. Turn on the anchor symbol display and you can see which paragraph owns the image — and drag the anchor to a different paragraph if it is attached to the wrong one.",
+           text: "The anchor is the part almost nobody is taught, and it explains the jumping. A floating image is attached to a specific paragraph; when that paragraph moves to another page, the image follows. Turn on the anchor symbol display and you can see which paragraph owns the image, and drag the anchor to a different paragraph if it is attached to the wrong one.",
          },
          {
            type: "table",
@@ -58,7 +58,7 @@ export const wordModule3Lessons: Lesson[] = [
              [
                "Square",
                "Text flows around the bounding box",
-               "A photo beside a paragraph — the common newsletter case",
+               "A photo beside a paragraph: the common newsletter case",
              ],
              [
                "Tight",
@@ -84,7 +84,7 @@ export const wordModule3Lessons: Lesson[] = [
          },
          {
            type: "tip",
-           text: "If an image will not stop moving, select it, open Layout Options, and choose 'Fix position on page.' The image stays put on that page regardless of text edits. Use it sparingly — it is right for a masthead and wrong for a figure that must stay next to its caption.",
+           text: "If an image will not stop moving, select it, open Layout Options, and choose 'Fix position on page.' The image stays put on that page regardless of text edits. Use it sparingly: it is right for a masthead and wrong for a figure that must stay next to its caption.",
          },
        ],
      },
@@ -303,7 +303,7 @@ export const wordModule3Lessons: Lesson[] = [
             "Behind Text",
           ],
           correctIndex: 0,
-          explanation: "In Line with Text places the image inside the text flow itself, as though it were a very large character. This is why text cannot appear beside it — the image occupies the whole line. Every other mode makes the image float in its own layer.",
+          explanation: "In Line with Text places the image inside the text flow itself, as though it were a very large character. This is why text cannot appear beside it: the image occupies the whole line. Every other mode makes the image float in its own layer.",
           optionRationales: [
             "Correct. The image sits in the line like a character, moving with the text and preventing text from appearing beside it.",
             "Square floats the image and flows text around its rectangular bounding box, which places text beside it rather than on the same line.",
@@ -370,7 +370,7 @@ export const wordModule3Lessons: Lesson[] = [
          },
          {
            type: "paragraph",
-           text: "Cropping serves composition, not just size. Cropping every headshot to the same aspect ratio and framing each face in roughly the same position makes eleven unrelated photos read as one deliberate set. Resizing alone cannot do that — a wide photo scaled down is still a wide photo of a showroom.",
+           text: "Cropping serves composition, not just size. Cropping every headshot to the same aspect ratio and framing each face in roughly the same position makes eleven unrelated photos read as one deliberate set. Resizing alone cannot do that: a wide photo scaled down is still a wide photo of a showroom.",
          },
          {
            type: "paragraph",
@@ -379,7 +379,7 @@ export const wordModule3Lessons: Lesson[] = [
          {
            type: "callout",
            variant: "warning",
-           text: "Cropping hides the cropped-away area; it does not delete it by default. Anyone who receives the file can drag the crop handles back out and reveal what you removed. If you cropped to hide something — a customer's house number in the background, a name badge, a screen with data on it — you must also run Compress Pictures with 'Delete cropped areas of pictures' checked. Otherwise you have concealed it visually while still shipping the pixels.",
+           text: "Cropping hides the cropped-away area; it does not delete it by default. Anyone who receives the file can drag the crop handles back out and reveal what you removed. If you cropped to hide something (a customer's house number in the background, a name badge, a screen with data on it) you must also run Compress Pictures with 'Delete cropped areas of pictures' checked. Otherwise you have concealed it visually while still shipping the pixels.",
          },
          {
            type: "tip",
@@ -590,7 +590,7 @@ export const wordModule3Lessons: Lesson[] = [
             "Picture Styles",
           ],
           correctIndex: 2,
-          explanation: "Crop trims away the outer parts of an image so you keep only the region you want. Note that by default Word hides rather than discards the cropped area — use Compress Pictures with 'Delete cropped areas' to remove it for good.",
+          explanation: "Crop trims away the outer parts of an image so you keep only the region you want. Note that by default Word hides rather than discards the cropped area: use Compress Pictures with 'Delete cropped areas' to remove it for good.",
           optionRationales: [
             "Corrections adjusts sharpness, brightness, and contrast. It changes how the existing image looks, not how much of it is visible.",
             "Artistic Effects applies stylized filters such as pencil sketch or blur. It restyles the whole image rather than trimming it.",
@@ -650,12 +650,12 @@ export const wordModule3Lessons: Lesson[] = [
          {
            type: "scenario",
            role: "You are documenting the new-job intake process at Harborline Builders.",
-           text: "The intake workflow has six steps and two decision points. Written as a paragraph, it takes four readings to follow. Drawn as six boxes with arrows and two diamonds, it takes about eight seconds — and new staff stop asking which form goes where.",
+           text: "The intake workflow has six steps and two decision points. Written as a paragraph, it takes four readings to follow. Drawn as six boxes with arrows and two diamonds, it takes about eight seconds, and new staff stop asking which form goes where.",
            task: "Use shapes to make a process visible instead of describing it.",
          },
          {
            type: "paragraph",
-           text: "A diagram earns its place when the relationship between things is the point. A sequence, a hierarchy, a decision with branches — these are genuinely hard to hold in your head from prose and immediately obvious as a drawing. A shape added because the page looked plain earns nothing and costs the reader attention.",
+           text: "A diagram earns its place when the relationship between things is the point. A sequence, a hierarchy, a decision with branches: these are genuinely hard to hold in your head from prose and immediately obvious as a drawing. A shape added because the page looked plain earns nothing and costs the reader attention.",
          },
          {
            type: "paragraph",
@@ -692,14 +692,14 @@ export const wordModule3Lessons: Lesson[] = [
              ],
              [
                "Parallelogram",
-               "Input or output — a document or form",
+               "Input or output: a document or form",
                "Signed estimate",
              ],
            ],
          },
          {
            type: "tip",
-           text: "Hold Shift while drawing to constrain proportions — a perfect circle from the oval tool, a true square from the rectangle, or a straight line locked to 15-degree increments. Hold Ctrl while dragging an existing shape to duplicate it, which is the fastest way to build six identical process boxes.",
+           text: "Hold Shift while drawing to constrain proportions: a perfect circle from the oval tool, a true square from the rectangle, or a straight line locked to 15-degree increments. Hold Ctrl while dragging an existing shape to duplicate it, which is the fastest way to build six identical process boxes.",
          },
        ],
      },
@@ -971,12 +971,12 @@ export const wordModule3Lessons: Lesson[] = [
             "Right-click the shape and select Add Text from a dialog box",
           ],
           correctIndex: 1,
-          explanation: "Shapes accept text directly — select the shape and type. The text becomes part of the shape, so it moves, resizes, and rotates with it. Overlaying a separate text box creates two objects that will eventually separate.",
+          explanation: "Shapes accept text directly: select the shape and type. The text becomes part of the shape, so it moves, resizes, and rotates with it. Overlaying a separate text box creates two objects that will eventually separate.",
           optionRationales: [
             "This works visually but creates two independent objects. Move the shape and the text box stays behind, which is why the approach falls apart in any document that gets edited.",
-            "Correct. Click the shape and type — the text belongs to the shape and travels with it.",
+            "Correct. Click the shape and type: the text belongs to the shape and travels with it.",
             "That command inserts a standalone text box, which is a different object. It is the right tool for free-floating text, not for labeling a shape.",
-            "Right-clicking a shape does offer Add Text on the context menu, but it opens no dialog — and simply clicking and typing achieves the same thing in one step.",
+            "Right-clicking a shape does offer Add Text on the context menu, but it opens no dialog, and simply clicking and typing achieves the same thing in one step.",
           ],
         },
       ],
@@ -1038,17 +1038,17 @@ export const wordModule3Lessons: Lesson[] = [
          {
            type: "scenario",
            role: "You are designing a customer information sheet at Harborline Builders.",
-           text: "The sheet needs a bordered box in the margin holding the after-hours number, visible no matter which paragraph a customer is reading. Ordinary paragraphs cannot do that — they sit in the flow and move as text is added above them.",
+           text: "The sheet needs a bordered box in the margin holding the after-hours number, visible no matter which paragraph a customer is reading. Ordinary paragraphs cannot do that: they sit in the flow and move as text is added above them.",
            task: "Use a text box to place content precisely, and know when not to reach for one.",
          },
          {
            type: "paragraph",
-           text: "A text box is a container that floats independently of the main text flow, so you can put words anywhere on the page — in a margin, over an image, in a sidebar. That independence is the whole point, and also the reason to be careful with it.",
+           text: "A text box is a container that floats independently of the main text flow, so you can put words anywhere on the page: in a margin, over an image, in a sidebar. That independence is the whole point, and also the reason to be careful with it.",
          },
          {
            type: "callout",
            variant: "warning",
-           text: "Screen readers may read text boxes out of order, or skip them entirely, because they sit outside the main document flow. Never put essential information only in a text box. If the after-hours number matters, it also belongs in the body text — the box is emphasis, not the sole delivery mechanism. Run Review > Check Accessibility before distributing any document that uses text boxes heavily.",
+           text: "Screen readers may read text boxes out of order, or skip them entirely, because they sit outside the main document flow. Never put essential information only in a text box. If the after-hours number matters, it also belongs in the body text: the box is emphasis, not the sole delivery mechanism. Run Review > Check Accessibility before distributing any document that uses text boxes heavily.",
          },
          {
            type: "table",
@@ -1082,7 +1082,7 @@ export const wordModule3Lessons: Lesson[] = [
          },
          {
            type: "tip",
-           text: "Right-click a text box and choose Format Shape > Text Options > Text Box to set internal margins. The default padding is often too tight when you add a border — a little breathing room between the border and the text is most of what makes a box look professional rather than cramped.",
+           text: "Right-click a text box and choose Format Shape > Text Options > Text Box to set internal margins. The default padding is often too tight when you add a border: a little breathing room between the border and the text is most of what makes a box look professional rather than cramped.",
          },
        ],
      },
@@ -1253,7 +1253,7 @@ export const wordModule3Lessons: Lesson[] = [
             "To create a hyperlink around a block of text",
           ],
           correctIndex: 2,
-          explanation: "A text box floats independently of the main text flow, so you can position words anywhere on the page — a margin, a sidebar, or on top of an image. That independence is exactly why screen readers may miss it, so never let a text box be the only place important information appears.",
+          explanation: "A text box floats independently of the main text flow, so you can position words anywhere on the page: a margin, a sidebar, or on top of an image. That independence is exactly why screen readers may miss it, so never let a text box be the only place important information appears.",
           optionRationales: [
             "Tables organize content into rows and columns within the text flow. That is a different tool with different behavior.",
             "Paragraph borders (Home > Borders) put a box around a paragraph while it stays in the flow. Useful, but it cannot be positioned freely.",
@@ -1313,7 +1313,7 @@ export const wordModule3Lessons: Lesson[] = [
          {
            type: "scenario",
            role: "You are finishing the intake workflow diagram at Harborline Builders.",
-           text: "Six process boxes, positioned by dragging. On screen at 100% they look fine. Printed and pinned up in the office, three of them are visibly two millimetres out of line, and the diagram reads as sloppy — which is what people then assume about the process it describes.",
+           text: "Six process boxes, positioned by dragging. On screen at 100% they look fine. Printed and pinned up in the office, three of them are visibly two millimetres out of line, and the diagram reads as sloppy, which is what people then assume about the process it describes.",
            task: "Use the alignment tools so the layout is actually correct rather than approximately correct.",
          },
          {
@@ -1326,7 +1326,7 @@ export const wordModule3Lessons: Lesson[] = [
          },
          {
            type: "tip",
-           text: "The Selection pane (Home > Select > Selection Pane, or Alt+F10) lists every object on the page. It is the only practical way to select something completely hidden behind another object, and you can rename entries — 'Step 3 box' rather than 'Rectangle 47' — which makes a complex diagram far easier to maintain.",
+           text: "The Selection pane (Home > Select > Selection Pane, or Alt+F10) lists every object on the page. It is the only practical way to select something completely hidden behind another object, and you can rename entries, 'Step 3 box' rather than 'Rectangle 47', which makes a complex diagram far easier to maintain.",
          },
          {
            type: "worked-example",
@@ -1534,7 +1534,7 @@ export const wordModule3Lessons: Lesson[] = [
           correctIndex: 3,
           explanation: "Grouping combines several objects into one, so moving, resizing, or rotating the group applies to everything inside it and preserves the relationships between the pieces. Group > Ungroup separates them again.",
           optionRationales: [
-            "Grouping does not lock anything — the group moves freely. You are thinking of 'Fix position on page,' which is a layout option rather than grouping.",
+            "Grouping does not lock anything: the group moves freely. You are thinking of 'Fix position on page,' which is a layout option rather than grouping.",
             "Grouping leaves every object's fill exactly as it was. It changes how they are selected and moved, not how they look.",
             "Grouping applies no formatting at all. To style several objects identically, select them all and apply the style, which is a separate operation.",
             "Correct. The objects behave as a single unit, so the diagram keeps its internal alignment wherever you move it.",

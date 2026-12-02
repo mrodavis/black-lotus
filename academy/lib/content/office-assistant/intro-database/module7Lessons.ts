@@ -23,7 +23,7 @@ export const module7Lessons: Lesson[] = [
           {
             type: "scenario",
             role: "You produce management reports at Harborline Builders.",
-            text: "The office manager wants supply spending shown as departments down the side and months across the top — the shape of a spreadsheet cross-tab. She also wants last year's records moved out of the active table into an archive, because the active table has grown slow.",
+            text: "The office manager wants supply spending shown as departments down the side and months across the top: the shape of a spreadsheet cross-tab. She also wants last year's records moved out of the active table into an archive, because the active table has grown slow.",
             task: "Learn the query types that summarize across two dimensions, and the ones that modify data.",
           },
           {
@@ -86,7 +86,7 @@ export const module7Lessons: Lesson[] = [
               },
               {
                 move: "Convert it to an Append query and target SuppliesArchive.",
-                why: "Access converts the query type while keeping your verified criteria, so the records that are appended are precisely the ones you just inspected. Check that the source and destination field names line up — mismatches silently drop data into the wrong column.",
+                why: "Access converts the query type while keeping your verified criteria, so the records that are appended are precisely the ones you just inspected. Check that the source and destination field names line up: mismatches silently drop data into the wrong column.",
               },
               {
                 move: "Run the append, then verify the archive table before deleting anything.",
@@ -94,13 +94,13 @@ export const module7Lessons: Lesson[] = [
               },
               {
                 move: "Only then convert a copy of the same query to a Delete query and run it.",
-                why: "Using the same criteria guarantees you delete exactly what you archived. Writing fresh criteria for the delete step risks a subtle difference between the two sets — and the difference would be records deleted but never archived.",
+                why: "Using the same criteria guarantees you delete exactly what you archived. Writing fresh criteria for the delete step risks a subtle difference between the two sets, and the difference would be records deleted but never archived.",
               },
             ],
             result:
               "Last year's records safely in the archive table and removed from the active one, with a backup if anything went wrong.",
             takeaway:
-              "Back up, build as SELECT, verify, then convert. Every action query gets this treatment — there is no undo.",
+              "Back up, build as SELECT, verify, then convert. Every action query gets this treatment: there is no undo.",
           },
           {
             type: "callout",
@@ -122,7 +122,7 @@ export const module7Lessons: Lesson[] = [
               "Action queries cannot be undone. Running the same criteria as a SELECT shows precisely which records will be removed, and a backup means a mistake is recoverable. Both take seconds; recovering deleted records without them is impossible.",
             optionRationales: [
               "Compacting is routine maintenance and offers no protection against deleting the wrong records.",
-              "Correct. Verify with a SELECT and back up the file — an action query is irreversible.",
+              "Correct. Verify with a SELECT and back up the file: an action query is irreversible.",
               "Reasonable housekeeping, but it does nothing to protect against faulty criteria.",
               "Indexing affects speed, not safety.",
             ],

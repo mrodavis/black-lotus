@@ -36,7 +36,7 @@ export const powerpointModule7Lessons: Lesson[] = [
          },
          {
            type: "paragraph",
-           text: "A slide is glanced at from a distance. A table with more than about five columns and six rows exceeds what that allows. If the audience needs the full data set, it belongs in a handout or an appendix — and the slide should carry the three numbers your point actually rests on.",
+           text: "A slide is glanced at from a distance. A table with more than about five columns and six rows exceeds what that allows. If the audience needs the full data set, it belongs in a handout or an appendix, and the slide should carry the three numbers your point actually rests on.",
          },
          {
            type: "tip",
@@ -51,7 +51,7 @@ export const powerpointModule7Lessons: Lesson[] = [
         {
           type: "paragraph",
           text:
-            "Tables are useful whenever you need to present structured data in rows and columns — schedules, comparison charts, pricing tiers, contact lists, and similar content.",
+            "Tables are useful whenever you need to present structured data in rows and columns: schedules, comparison charts, pricing tiers, contact lists, and similar content.",
         },
         {
           type: "paragraph",
@@ -223,7 +223,7 @@ export const powerpointModule7Lessons: Lesson[] = [
         {
           type: "paragraph",
           text:
-            "Use the Table Style Options checkboxes — such as Header Row, Banded Rows, and Total Row — to emphasize specific parts of the table.",
+            "Use the Table Style Options checkboxes (such as Header Row, Banded Rows, and Total Row) to emphasize specific parts of the table.",
         },
         {
           type: "image",
@@ -301,7 +301,7 @@ export const powerpointModule7Lessons: Lesson[] = [
             "First Column",
           ],
           correctIndex: 2,
-          explanation: "Banded Rows applies alternating shading to rows, which helps the eye track across a row — particularly valuable when the table is being read from a distance.",
+          explanation: "Banded Rows applies alternating shading to rows, which helps the eye track across a row, particularly valuable when the table is being read from a distance.",
           optionRationales: [
             "Header Row formats the first row distinctly as column labels.",
             "Total Row emphasizes a summary row at the bottom.",
@@ -377,7 +377,7 @@ export const powerpointModule7Lessons: Lesson[] = [
          },
          {
            type: "paragraph",
-           text: "A report chart is read; a presentation chart is glanced at. That difference means fewer series — two or three, not eight — larger type, no gridlines, and direct labels on the lines rather than a legend the eye has to travel to and match by color.",
+           text: "A report chart is read; a presentation chart is glanced at. That difference means fewer series (two or three, not eight) larger type, no gridlines, and direct labels on the lines rather than a legend the eye has to travel to and match by color.",
          },
          {
            type: "table",
@@ -408,7 +408,7 @@ export const powerpointModule7Lessons: Lesson[] = [
          {
            type: "callout",
            variant: "warning",
-           text: "Start a column chart's value axis at zero. Readers judge bar length, so a truncated axis makes a small difference look dramatic. Presenting a misleading chart damages your credibility even when the distortion was accidental — and it usually is.",
+           text: "Start a column chart's value axis at zero. Readers judge bar length, so a truncated axis makes a small difference look dramatic. Presenting a misleading chart damages your credibility even when the distortion was accidental, and it usually is.",
          },
        ],
      },
@@ -447,10 +447,10 @@ export const powerpointModule7Lessons: Lesson[] = [
           type: "list",
           ordered: false,
           items: [
-            "Column and Bar — compare values across categories. Column charts are vertical; bar charts are horizontal.",
-            "Line — show trends over time. Best when data has a clear sequence like months or years.",
-            "Pie — show proportions of a whole. Use only when you have a small number of categories.",
-            "Area — similar to line charts but filled with color, emphasizing volume.",
+            "Column and Bar: compare values across categories. Column charts are vertical; bar charts are horizontal.",
+            "Line: show trends over time. Best when data has a clear sequence like months or years.",
+            "Pie: show proportions of a whole. Use only when you have a small number of categories.",
+            "Area: similar to line charts but filled with color, emphasizing volume.",
           ],
         },
         {
@@ -576,7 +576,7 @@ export const powerpointModule7Lessons: Lesson[] = [
         {
           type: "paragraph",
           text:
-            "Quick Layouts on the Chart Design tab let you change what elements appear on the chart — such as the title, legend, gridlines, and data labels.",
+            "Quick Layouts on the Chart Design tab let you change what elements appear on the chart, such as the title, legend, gridlines, and data labels.",
         },
         {
           type: "image",
@@ -687,7 +687,7 @@ export const powerpointModule7Lessons: Lesson[] = [
       ordered: true,
       items: [
         "Insert a new slide with a Title and Content layout.",
-        "Add the title: Regional Sales — Q1.",
+        "Add the title: Regional Sales, Q1.",
         "Insert a Clustered Column chart.",
         "Replace the placeholder data with four regions (North, South, East, West) and their sales figures.",
         "Close the data spreadsheet.",
@@ -735,12 +735,12 @@ export const powerpointModule7Lessons: Lesson[] = [
          {
            type: "scenario",
            role: "You present the new job process at Harborline Builders.",
-           text: "Six sequential steps as bullets read as six equal items. The same six in a Process graphic show direction, order, and where the flow branches — the structure becomes visible rather than merely stated.",
+           text: "Six sequential steps as bullets read as six equal items. The same six in a Process graphic show direction, order, and where the flow branches: the structure becomes visible rather than merely stated.",
            task: "Choose the SmartArt category that matches the actual relationship in your content.",
          },
          {
            type: "paragraph",
-           text: "SmartArt builds a diagram from text you type, keeping every element aligned and consistently styled. Its value is that the layout carries meaning — but only if you choose the category that matches your content's real structure. A Cycle graphic applied to a linear process tells the audience something untrue.",
+           text: "SmartArt builds a diagram from text you type, keeping every element aligned and consistently styled. Its value is that the layout carries meaning, but only if you choose the category that matches your content's real structure. A Cycle graphic applied to a linear process tells the audience something untrue.",
          },
          {
            type: "table",
@@ -785,7 +785,7 @@ export const powerpointModule7Lessons: Lesson[] = [
          },
          {
            type: "tip",
-           text: "Type in the Text Pane rather than clicking each shape. Enter adds an item, Tab demotes it, Shift+Tab promotes it — and SmartArt re-lays out and resizes everything automatically. Building a diagram this way takes a fraction of the time of positioning shapes by hand.",
+           text: "Type in the Text Pane rather than clicking each shape. Enter adds an item, Tab demotes it, Shift+Tab promotes it, and SmartArt re-lays out and resizes everything automatically. Building a diagram this way takes a fraction of the time of positioning shapes by hand.",
          },
        ],
      },
@@ -807,7 +807,7 @@ export const powerpointModule7Lessons: Lesson[] = [
           type: "callout",
           variant: "info",
           text:
-            "SmartArt works best when your content has a clear relationship — a sequence of steps, a hierarchy, a cycle, or a set of interconnected ideas.",
+            "SmartArt works best when your content has a clear relationship: a sequence of steps, a hierarchy, a cycle, or a set of interconnected ideas.",
         },
       ],
     },
@@ -824,13 +824,13 @@ export const powerpointModule7Lessons: Lesson[] = [
           type: "list",
           ordered: false,
           items: [
-            "List — unordered or grouped items without a directional flow.",
-            "Process — steps in a sequence or workflow.",
-            "Cycle — a repeating process with no defined start or end.",
-            "Hierarchy — org charts and tree structures.",
-            "Relationship — connections and overlapping concepts, including Venn diagrams.",
-            "Matrix — how parts relate to a whole across two axes.",
-            "Pyramid — proportional or foundational relationships.",
+            "List: unordered or grouped items without a directional flow.",
+            "Process: steps in a sequence or workflow.",
+            "Cycle: a repeating process with no defined start or end.",
+            "Hierarchy: org charts and tree structures.",
+            "Relationship: connections and overlapping concepts, including Venn diagrams.",
+            "Matrix: how parts relate to a whole across two axes.",
+            "Pyramid: proportional or foundational relationships.",
           ],
         },
         {
@@ -1031,7 +1031,7 @@ export const powerpointModule7Lessons: Lesson[] = [
             "Matrix",
           ],
           correctIndex: 2,
-          explanation: "Process graphics show a sequence with direction, which is exactly what a workflow is. The arrows communicate order — something a bulleted list cannot do.",
+          explanation: "Process graphics show a sequence with direction, which is exactly what a workflow is. The arrows communicate order: something a bulleted list cannot do.",
           optionRationales: [
             "Cycle shows a repeating loop returning to its start, which misrepresents a linear workflow.",
             "Hierarchy shows levels of reporting or containment, as in an org chart.",

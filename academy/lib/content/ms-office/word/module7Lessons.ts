@@ -40,11 +40,11 @@ LESSON 1 – WORKING WITH STYLES
          },
          {
            type: "paragraph",
-           text: "Direct formatting applies appearance to the specific text you selected — Word remembers 'this text is bold' and nothing more. A style is a named, saved package of formatting applied by reference: the text is marked as Heading 1, and Heading 1 is defined once. Redefine the style and every paragraph carrying it updates instantly.",
+           text: "Direct formatting applies appearance to the specific text you selected: Word remembers 'this text is bold' and nothing more. A style is a named, saved package of formatting applied by reference: the text is marked as Heading 1, and Heading 1 is defined once. Redefine the style and every paragraph carrying it updates instantly.",
          },
          {
            type: "paragraph",
-           text: "The larger point is that heading styles carry meaning, not just looks. Three important features depend on them and work only when they are used properly. An automatic table of contents is built from heading styles. The Navigation pane's document outline comes from heading styles. And screen readers announce heading levels so a blind reader can jump between sections — text that merely looks like a heading provides none of this.",
+           text: "The larger point is that heading styles carry meaning, not just looks. Three important features depend on them and work only when they are used properly. An automatic table of contents is built from heading styles. The Navigation pane's document outline comes from heading styles. And screen readers announce heading levels so a blind reader can jump between sections: text that merely looks like a heading provides none of this.",
          },
          {
            type: "table",
@@ -85,7 +85,7 @@ LESSON 1 – WORKING WITH STYLES
          {
            type: "callout",
            variant: "warning",
-           text: "Formatting a paragraph to look like a heading — bigger, bold, blue — produces something that only looks structural. It will not appear in a table of contents, will not show in the Navigation pane, and will not be announced as a heading by a screen reader. Use the real Heading styles and change how they look, rather than making body text look like headings.",
+           text: "Formatting a paragraph to look like a heading (bigger, bold, blue) produces something that only looks structural. It will not appear in a table of contents, will not show in the Navigation pane, and will not be announced as a heading by a screen reader. Use the real Heading styles and change how they look, rather than making body text look like headings.",
          },
          {
            type: "tip",
@@ -100,7 +100,7 @@ LESSON 1 – WORKING WITH STYLES
         {
           type: "paragraph",
           text:
-            "A style is a saved collection of formatting settings — font, size, color, spacing, and more — that can be applied to text in a single click. Using styles ensures consistent formatting throughout your document and makes updates fast and easy.",
+            "A style is a saved collection of formatting settings (font, size, color, spacing, and more) that can be applied to text in a single click. Using styles ensures consistent formatting throughout your document and makes updates fast and easy.",
         },
       ],
     },
@@ -213,7 +213,7 @@ LESSON 1 – WORKING WITH STYLES
             "They convert a Word document into a PDF automatically",
           ],
           correctIndex: 1,
-          explanation: "A style is a named, saved set of formatting applied by reference. Redefining the style updates every paragraph using it at once — and heading styles additionally drive the table of contents, the Navigation pane, and screen reader navigation.",
+          explanation: "A style is a named, saved set of formatting applied by reference. Redefining the style updates every paragraph using it at once, and heading styles additionally drive the table of contents, the Navigation pane, and screen reader navigation.",
           optionRationales: [
             "Translation is under Review > Translate and is unrelated to styles.",
             "Correct. Styles apply saved formatting combinations in one click, and redefining a style updates every paragraph that uses it.",
@@ -282,12 +282,12 @@ LESSON 2 – MODIFYING STYLES
          },
          {
            type: "paragraph",
-           text: "There are two routes and they suit different moments. Right-click the style in the gallery and choose Modify to open a dialog where you set the formatting explicitly — best when you know exactly what you want. Or format one paragraph until it looks right, then right-click the style and choose 'Update Heading 1 to Match Selection' — best when you are designing visually and want to lock in what you have arrived at.",
+           text: "There are two routes and they suit different moments. Right-click the style in the gallery and choose Modify to open a dialog where you set the formatting explicitly: best when you know exactly what you want. Or format one paragraph until it looks right, then right-click the style and choose 'Update Heading 1 to Match Selection': best when you are designing visually and want to lock in what you have arrived at.",
          },
          {
            type: "callout",
            variant: "info",
-           text: "The Modify dialog offers 'Only in this document' and 'New documents based on this template.' The first changes this file alone. The second writes the change into the underlying template, so every future document inherits it. Choose the template option deliberately — it is how you make company-wide standards stick, and also how you accidentally change the look of everything you create from then on.",
+           text: "The Modify dialog offers 'Only in this document' and 'New documents based on this template.' The first changes this file alone. The second writes the change into the underlying template, so every future document inherits it. Choose the template option deliberately: it is how you make company-wide standards stick, and also how you accidentally change the look of everything you create from then on.",
          },
          {
            type: "tip",
@@ -302,7 +302,7 @@ LESSON 2 – MODIFYING STYLES
         {
           type: "paragraph",
           text:
-            "Instead of manually reformatting every heading or paragraph, you can modify the underlying style. Every paragraph using that style updates automatically — saving time and ensuring consistency throughout the document.",
+            "Instead of manually reformatting every heading or paragraph, you can modify the underlying style. Every paragraph using that style updates automatically: saving time and ensuring consistency throughout the document.",
         },
       ],
     },
@@ -474,12 +474,12 @@ LESSON 3 – STYLE SETS
          {
            type: "scenario",
            role: "You are preparing a report for the board at Harborline Builders.",
-           text: "The content is finished but the document looks like a first draft. You could adjust each style by hand, or you could apply a style set and see the whole document restyled coherently in one click — then fine-tune from there.",
+           text: "The content is finished but the document looks like a first draft. You could adjust each style by hand, or you could apply a style set and see the whole document restyled coherently in one click: then fine-tune from there.",
            task: "Use style sets to reach a professional baseline quickly, instead of designing every style from scratch.",
          },
          {
            type: "paragraph",
-           text: "A style set is a coordinated collection of definitions for the built-in styles — Heading 1 through 3, Normal, Quote, and the rest — designed to look right together. Applying one from Design > Document Formatting changes fonts, sizes, and spacing across the whole document simultaneously.",
+           text: "A style set is a coordinated collection of definitions for the built-in styles (Heading 1 through 3, Normal, Quote, and the rest) designed to look right together. Applying one from Design > Document Formatting changes fonts, sizes, and spacing across the whole document simultaneously.",
          },
          {
            type: "paragraph",
@@ -488,7 +488,7 @@ LESSON 3 – STYLE SETS
          {
            type: "callout",
            variant: "info",
-           text: "Style sets and themes overlap but are distinct. A theme (Design > Themes) sets the colors, fonts, and effects available document-wide, including in charts and shapes. A style set decides how the paragraph styles use them — sizes, spacing, and which theme font each style takes. Change the theme for palette; change the style set for typographic treatment.",
+           text: "Style sets and themes overlap but are distinct. A theme (Design > Themes) sets the colors, fonts, and effects available document-wide, including in charts and shapes. A style set decides how the paragraph styles use them: sizes, spacing, and which theme font each style takes. Change the theme for palette; change the style set for typographic treatment.",
          },
        ],
      },
@@ -499,7 +499,7 @@ LESSON 3 – STYLE SETS
         {
           type: "paragraph",
           text:
-            "A Style Set is a coordinated collection of heading, body, and paragraph style definitions. Switching Style Sets changes the fonts, sizes, and spacing used by all built-in styles at once — without removing the styles themselves.",
+            "A Style Set is a coordinated collection of heading, body, and paragraph style definitions. Switching Style Sets changes the fonts, sizes, and spacing used by all built-in styles at once: without removing the styles themselves.",
         },
       ],
     },
@@ -586,7 +586,7 @@ LESSON 3 – STYLE SETS
             "It locks the document formatting so no more changes can be made",
           ],
           correctIndex: 1,
-          explanation: "A style set redefines the built-in styles together — fonts, sizes, and spacing for headings, body text, and quotes — so the whole document is restyled coherently in one action. It changes formatting only; content is untouched.",
+          explanation: "A style set redefines the built-in styles together (fonts, sizes, and spacing for headings, body text, and quotes) so the whole document is restyled coherently in one action. It changes formatting only; content is untouched.",
           optionRationales: [
             "Style sets never alter content. Only the formatting definitions change.",
             "Correct. The built-in styles are redefined as a coordinated set, restyling the document in one click.",
@@ -656,7 +656,7 @@ LESSON 4 – USING THEMES
          },
          {
            type: "paragraph",
-           text: "A theme controls three things: a palette of colors, a pair of fonts for headings and body text, and a set of graphic effects for shapes and charts. Together they keep every element in a document visually consistent — and consistent across Word, Excel, and PowerPoint, since all three share the same theme system.",
+           text: "A theme controls three things: a palette of colors, a pair of fonts for headings and body text, and a set of graphic effects for shapes and charts. Together they keep every element in a document visually consistent, and consistent across Word, Excel, and PowerPoint, since all three share the same theme system.",
          },
          {
            type: "paragraph",
@@ -675,7 +675,7 @@ LESSON 4 – USING THEMES
         {
           type: "paragraph",
           text:
-            "A theme is a coordinated set of colors, fonts, and graphic effects applied to a document. Themes are different from Style Sets — a theme defines the color palette and typefaces available, while a Style Set defines how those elements are used in headings and body text.",
+            "A theme is a coordinated set of colors, fonts, and graphic effects applied to a document. Themes are different from Style Sets: a theme defines the color palette and typefaces available, while a Style Set defines how those elements are used in headings and body text.",
         },
       ],
     },
@@ -796,7 +796,7 @@ LESSON 4 – USING THEMES
           explanation: "A theme bundles a color palette, a heading and body font pair, and a set of graphic effects for shapes and charts. The same theme applies across Word, Excel, and PowerPoint, which is how a report, its spreadsheet, and its presentation stay visually consistent.",
           optionRationales: [
             "Margins, line spacing, and tab stops are layout and paragraph settings, controlled independently of the theme.",
-            "Correct. A theme controls colors, fonts, and effects — and applies the same three across the Office applications.",
+            "Correct. A theme controls colors, fonts, and effects, and applies the same three across the Office applications.",
             "Header and footer content is document content. Themes affect how it looks, not what it says.",
             "Language and regional formats are set under File > Options and the Review tab, unrelated to themes.",
           ],
@@ -857,12 +857,12 @@ LESSON 5 – TABLE OF CONTENTS
          {
            type: "scenario",
            role: "You are finishing the staff handbook at Harborline Builders.",
-           text: "The handbook runs to eighty pages with forty sections, and it is revised every quarter. A hand-typed contents list would be wrong within a week of every revision — each edit shifts the page numbers below it.",
+           text: "The handbook runs to eighty pages with forty sections, and it is revised every quarter. A hand-typed contents list would be wrong within a week of every revision: each edit shifts the page numbers below it.",
            task: "Generate a contents list that rebuilds itself from the document's own headings.",
          },
          {
            type: "paragraph",
-           text: "An automatic table of contents scans the document for paragraphs styled Heading 1, 2, and 3, and builds an entry for each with its current page number. Nothing is typed manually, so nothing can drift out of date — you click Update Table and it is correct again.",
+           text: "An automatic table of contents scans the document for paragraphs styled Heading 1, 2, and 3, and builds an entry for each with its current page number. Nothing is typed manually, so nothing can drift out of date: you click Update Table and it is correct again.",
          },
          {
            type: "paragraph",
@@ -875,11 +875,11 @@ LESSON 5 – TABLE OF CONTENTS
            steps: [
              {
                move: "Apply Heading 1 to each main section and Heading 2 to subsections throughout.",
-               why: "This is the actual work, and everything else is one click. Use the Navigation pane as you go — it shows the outline Word can see, so a section missing from the pane is a section that will be missing from the contents.",
+               why: "This is the actual work, and everything else is one click. Use the Navigation pane as you go: it shows the outline Word can see, so a section missing from the pane is a section that will be missing from the contents.",
              },
              {
                move: "Place the cursor where the contents belongs, then References > Table of Contents > Automatic Table 1.",
-               why: "Word inserts every heading with its page number. Choosing an automatic table rather than the manual one is what makes it updatable — the manual option inserts placeholder text you would have to maintain yourself.",
+               why: "Word inserts every heading with its page number. Choosing an automatic table rather than the manual one is what makes it updatable: the manual option inserts placeholder text you would have to maintain yourself.",
              },
              {
                move: "After any revision, click in the table and press Update Table > Update entire table.",
@@ -887,7 +887,7 @@ LESSON 5 – TABLE OF CONTENTS
              },
              {
                move: "Update once more immediately before printing or exporting to PDF.",
-               why: "The table does not refresh on its own. A document edited and sent without a final update ships a contents list pointing at the wrong pages, which is worse than having none — readers trust it and are sent to the wrong place.",
+               why: "The table does not refresh on its own. A document edited and sent without a final update ships a contents list pointing at the wrong pages, which is worse than having none: readers trust it and are sent to the wrong place.",
              },
            ],
            result: "A contents list that is correct after every revision, at the cost of one click.",

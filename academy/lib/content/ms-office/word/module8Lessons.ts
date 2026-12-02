@@ -255,7 +255,7 @@ LESSON 2 – CO-AUTHORING IN WORD
          },
          {
            type: "paragraph",
-           text: "Co-authoring lets several people edit the same document simultaneously. Each person's cursor is visible with their name, edits appear within seconds, and there is exactly one file — so the question of which version is current stops existing.",
+           text: "Co-authoring lets several people edit the same document simultaneously. Each person's cursor is visible with their name, edits appear within seconds, and there is exactly one file, so the question of which version is current stops existing.",
          },
          {
            type: "paragraph",
@@ -268,7 +268,7 @@ LESSON 2 – CO-AUTHORING IN WORD
          },
          {
            type: "tip",
-           text: "AutoSave must be on for co-authoring to feel real-time. If it is off, or greyed out, the file is not in OneDrive or SharePoint — which is also the first thing to check when a colleague reports they cannot see your edits.",
+           text: "AutoSave must be on for co-authoring to feel real-time. If it is off, or greyed out, the file is not in OneDrive or SharePoint, which is also the first thing to check when a colleague reports they cannot see your edits.",
          },
        ],
      },
@@ -387,7 +387,7 @@ LESSON 2 – CO-AUTHORING IN WORD
             "A USB drive offers no synchronization. Two people editing copies from it would simply create two divergent files.",
             "A local folder is not synced, so there is no mechanism for anyone else's changes to reach you.",
             "Correct. OneDrive or SharePoint provides the sync that co-authoring depends on.",
-            "Emailing attachments creates separate copies for each recipient — exactly the version-conflict problem co-authoring solves.",
+            "Emailing attachments creates separate copies for each recipient: exactly the version-conflict problem co-authoring solves.",
           ],
         },
       ],
@@ -405,7 +405,7 @@ LESSON 2 – CO-AUTHORING IN WORD
       items: [
         "Save a document to OneDrive and confirm AutoSave is on.",
         "Click Share and invite a classmate or colleague with Edit permissions.",
-        "Ask them to open the document and make a change — observe their cursor flag.",
+        "Ask them to open the document and make a change: observe their cursor flag.",
         "Locate their author icon in the top-right corner and click it to jump to their position.",
         "Open Manage Access and change their permission to Can view.",
       ],
@@ -727,11 +727,11 @@ LESSON 4 – DICTATION & VOICE FEATURES
          },
          {
            type: "paragraph",
-           text: "Dictation (Home > Dictate) converts speech to text using cloud speech recognition, which means it requires an internet connection. Most people speak far faster than they type, so for long-form drafting it is a substantial gain — and for anyone for whom typing is painful or difficult, it is an accessibility tool rather than a convenience.",
+           text: "Dictation (Home > Dictate) converts speech to text using cloud speech recognition, which means it requires an internet connection. Most people speak far faster than they type, so for long-form drafting it is a substantial gain, and for anyone for whom typing is painful or difficult, it is an accessibility tool rather than a convenience.",
          },
          {
            type: "paragraph",
-           text: "Punctuation is spoken: say 'period,' 'comma,' 'question mark,' 'new line,' 'new paragraph.' Speak at a natural pace in complete phrases — recognition accuracy is better on flowing speech than on isolated, over-enunciated words.",
+           text: "Punctuation is spoken: say 'period,' 'comma,' 'question mark,' 'new line,' 'new paragraph.' Speak at a natural pace in complete phrases, recognition accuracy is better on flowing speech than on isolated, over-enunciated words.",
          },
          {
            type: "callout",
@@ -850,7 +850,7 @@ LESSON 4 – DICTATION & VOICE FEATURES
             "Click the Punctuation button in the Dictation toolbar",
           ],
           correctIndex: 2,
-          explanation: "Punctuation is dictated as spoken commands — say 'period,' 'comma,' 'question mark,' 'new paragraph.' Word converts the spoken command into the mark rather than typing the word.",
+          explanation: "Punctuation is dictated as spoken commands: say 'period,' 'comma,' 'question mark,' 'new paragraph.' Word converts the spoken command into the mark rather than typing the word.",
           optionRationales: [
             "This works, but it defeats the purpose of dictating hands-free and is not how the feature is designed to be used.",
             "Pausing is not a reliable way to punctuate. Speaking the mark is the dependable way to insert it.",
@@ -970,11 +970,11 @@ LESSON 5 – ACCESSIBILITY FEATURES
              },
              {
                move: "For a complex figure, put the full data in a table nearby and keep the alt text short.",
-               why: "Alt text is announced as one unbroken run of speech, so it becomes unusable past a sentence or two. A real table beside the figure is navigable cell by cell — genuinely better than a long description.",
+               why: "Alt text is announced as one unbroken run of speech, so it becomes unusable past a sentence or two. A real table beside the figure is navigable cell by cell: genuinely better than a long description.",
              },
              {
                move: "Mark purely decorative images as decorative.",
-               why: "A border flourish with alt text interrupts reading for no benefit. The Alt Text pane has a 'Mark as decorative' checkbox that tells screen readers to skip it — which is the accessible choice, not a shortcut.",
+               why: "A border flourish with alt text interrupts reading for no benefit. The Alt Text pane has a 'Mark as decorative' checkbox that tells screen readers to skip it, which is the accessible choice, not a shortcut.",
              },
            ],
            result: "Images that convey the same information to every reader, without padding the document with noise.",
@@ -1042,7 +1042,7 @@ LESSON 5 – ACCESSIBILITY FEATURES
         {
           type: "paragraph",
           text:
-            "Screen readers use heading styles to help users navigate long documents. Use Heading 1 for main sections, Heading 2 for subsections, and so on — never skip levels (e.g., going from Heading 1 directly to Heading 3).",
+            "Screen readers use heading styles to help users navigate long documents. Use Heading 1 for main sections, Heading 2 for subsections, and so on, never skip levels (e.g., going from Heading 1 directly to Heading 3).",
         },
         {
           type: "image",

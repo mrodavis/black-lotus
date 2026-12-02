@@ -26,7 +26,7 @@ export const cloudModule7Lessons: Lesson[] = [
           },
           {
             type: "paragraph",
-            text: "A model cannot infer your situation. It does not know your organization, your audience, your tone, or what a good answer looks like to you. Everything it does not know, it fills in with the most statistically average option — which is exactly why unspecified prompts produce bland output.",
+            text: "A model cannot infer your situation. It does not know your organization, your audience, your tone, or what a good answer looks like to you. Everything it does not know, it fills in with the most statistically average option, which is exactly why unspecified prompts produce bland output.",
           },
           {
             type: "table",
@@ -84,7 +84,7 @@ export const cloudModule7Lessons: Lesson[] = [
               },
               {
                 move: "Iterate on what is still wrong, specifically.",
-                why: "'The second paragraph sounds like a warning — rewrite it to emphasize that we want to help' is actionable. 'Make it better' is not. Treat it as a conversation with a competent drafter who cannot see your reaction.",
+                why: "'The second paragraph sounds like a warning: rewrite it to emphasize that we want to help' is actionable. 'Make it better' is not. Treat it as a conversation with a competent drafter who cannot see your reaction.",
               },
             ],
             result:
@@ -95,7 +95,7 @@ export const cloudModule7Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "Prompting is not a mystical skill and does not need a course of its own. It is mostly the ordinary discipline of stating what you want clearly — the same thing that makes a good email to a colleague. If you would have to explain something to a new temp before they could do the task, it belongs in the prompt.",
+            text: "Prompting is not a mystical skill and does not need a course of its own. It is mostly the ordinary discipline of stating what you want clearly: the same thing that makes a good email to a colleague. If you would have to explain something to a new temp before they could do the task, it belongs in the prompt.",
           },
           {
             type: "knowledge-check",
@@ -109,7 +109,7 @@ export const cloudModule7Lessons: Lesson[] = [
             ],
             correctIndex: 1,
             explanation:
-              "Generic output is the signature of an underspecified prompt. The model fills every unstated dimension with the most average option, and the result reads like it could belong to anyone — because it was written for no one in particular.",
+              "Generic output is the signature of an underspecified prompt. The model fills every unstated dimension with the most average option, and the result reads like it could belong to anyone: because it was written for no one in particular.",
             optionRationales: [
               "Current models handle this task well when given adequate context. The limiting factor here is the input.",
               "Correct. Unstated context is filled in with averages, which is exactly what generic output is.",
@@ -161,7 +161,7 @@ export const cloudModule7Lessons: Lesson[] = [
           },
           {
             type: "paragraph",
-            text: "A hallucination is output that is fluent, confident, and false. It happens because the model generates plausible continuations rather than retrieving verified facts — and a fabricated regulation citation is just as plausible-looking, statistically, as a real one. The model has no mechanism to tell the difference, which is why it presents both identically.",
+            text: "A hallucination is output that is fluent, confident, and false. It happens because the model generates plausible continuations rather than retrieving verified facts, and a fabricated regulation citation is just as plausible-looking, statistically, as a real one. The model has no mechanism to tell the difference, which is why it presents both identically.",
           },
           {
             type: "table",
@@ -206,26 +206,26 @@ export const cloudModule7Lessons: Lesson[] = [
             task: "Decide how much checking four different AI-assisted tasks need.",
             steps: [
               {
-                move: "Rephrasing a paragraph you wrote — read it once.",
+                move: "Rephrasing a paragraph you wrote: read it once.",
                 why: "You already know the content, so you can spot a change in meaning immediately. The risk is low and the check is nearly free. This is the category where AI is most straightforwardly useful.",
               },
               {
-                move: "Drafting a routine internal email — read it properly before sending.",
-                why: "Low stakes, but it goes to colleagues under your name. An ordinary proofread is proportionate — the same attention you would give anything you wrote yourself.",
+                move: "Drafting a routine internal email: read it properly before sending.",
+                why: "Low stakes, but it goes to colleagues under your name. An ordinary proofread is proportionate: the same attention you would give anything you wrote yourself.",
               },
               {
-                move: "Summarizing a policy for staff — verify every specific against the source.",
+                move: "Summarizing a policy for staff: verify every specific against the source.",
                 why: "Staff will act on this. Every number, deadline, and requirement must be checked against the actual policy document, because a confident wrong retention period becomes practice behavior.",
               },
               {
-                move: "Anything about safety, codes, or regulations — do not use AI output as the source at all.",
+                move: "Anything about safety, codes, or regulations: do not use AI output as the source at all.",
                 why: "The consequences of a confident error are serious enough that AI-generated content should not be the basis of the answer. Use it to help you phrase what an authoritative source already told you, never to establish the fact.",
               },
             ],
             result:
               "Verification effort proportionate to consequence, rather than uniform or absent.",
             takeaway:
-              "Ask what happens if this is wrong. The answer sets how hard you check — and sometimes says not to use the tool for it.",
+              "Ask what happens if this is wrong. The answer sets how hard you check, and sometimes says not to use the tool for it.",
           },
           {
             type: "callout",
@@ -237,7 +237,7 @@ export const cloudModule7Lessons: Lesson[] = [
             question:
               "An AI summary of a regulation cites a specific section number and retention period. What should you do before circulating it to staff?",
             options: [
-              "Circulate it — the citation shows it came from the actual regulation",
+              "Circulate it: the citation shows it came from the actual regulation",
               "Locate the cited section in the real regulation and confirm both the section and the period exist as stated",
               "Ask the AI whether it is certain",
               "Circulate it with a note that it was AI-generated",

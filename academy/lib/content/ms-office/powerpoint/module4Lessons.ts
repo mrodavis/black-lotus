@@ -35,7 +35,7 @@ export const powerpointModule4Lessons: Lesson[] = [
          },
          {
            type: "paragraph",
-           text: "Slide Sorter view shows every slide as a thumbnail on one screen, which is the right place to reorder, delete, and check visual consistency. Seeing all forty-five at once also reveals patterns you cannot notice one slide at a time — six consecutive bullet slides, or a title that jumps position.",
+           text: "Slide Sorter view shows every slide as a thumbnail on one screen, which is the right place to reorder, delete, and check visual consistency. Seeing all forty-five at once also reveals patterns you cannot notice one slide at a time: six consecutive bullet slides, or a title that jumps position.",
          },
          {
            type: "paragraph",
@@ -43,7 +43,7 @@ export const powerpointModule4Lessons: Lesson[] = [
          },
          {
            type: "tip",
-           text: "Hiding a slide (right-click > Hide Slide) keeps it in the file but skips it during the show. It is the right way to hold backup detail for a question you might be asked — the slide is there if you need it and never appears if you do not.",
+           text: "Hiding a slide (right-click > Hide Slide) keeps it in the file but skips it during the show. It is the right way to hold backup detail for a question you might be asked: the slide is there if you need it and never appears if you do not.",
          },
        ],
      },
@@ -445,7 +445,7 @@ export const powerpointModule4Lessons: Lesson[] = [
             "Sections have no effect on animation.",
             "Sections are an organizational tool and do not affect printing speed.",
             "Correct. Sections organize a large presentation into named groups.",
-            "Layouts and sections do different jobs — a layout arranges one slide's content, a section groups many slides.",
+            "Layouts and sections do different jobs: a layout arranges one slide's content, a section groups many slides.",
           ],
         },
       ],
@@ -524,7 +524,7 @@ export const powerpointModule4Lessons: Lesson[] = [
              [
                "Full Page Slides",
                "One slide per sheet",
-               "Rarely — only when detail genuinely needs the size",
+               "Rarely: only when detail genuinely needs the size",
              ],
              [
                "Notes Pages",
@@ -534,7 +534,7 @@ export const powerpointModule4Lessons: Lesson[] = [
              [
                "Handouts, 3 per page",
                "Slides with ruled lines beside them",
-               "Audience handouts — the lines invite notes",
+               "Audience handouts: the lines invite notes",
              ],
              [
                "Handouts, 6 per page",
@@ -817,7 +817,7 @@ export const powerpointModule4Lessons: Lesson[] = [
              ],
              [
                "Shift + F5",
-               "Starts from the current slide — what you want when rehearsing",
+               "Starts from the current slide: what you want when rehearsing",
              ],
              [
                "B or W",
@@ -1010,7 +1010,7 @@ export const powerpointModule4Lessons: Lesson[] = [
         {
           type: "tip",
           text:
-            "Use drawing tools to emphasize key data points while speaking—it keeps your audience engaged and focused.",
+            "Use drawing tools to emphasize key data points while speaking: it keeps your audience engaged and focused.",
         },
       ],
     },
@@ -1062,7 +1062,7 @@ export const powerpointModule4Lessons: Lesson[] = [
         {
           type: "tip",
           text:
-            "Always use Presenter View when available—it allows you to stay organized and deliver a more professional presentation.",
+            "Always use Presenter View when available: it allows you to stay organized and deliver a more professional presentation.",
         },
       ],
     },
@@ -1128,7 +1128,7 @@ export const powerpointModule4Lessons: Lesson[] = [
             "Outline View",
           ],
           correctIndex: 1,
-          explanation: "Presenter View shows your notes, a timer, and the upcoming slide on your screen while the audience sees only the current slide — which is what lets you speak to the room rather than read the projection.",
+          explanation: "Presenter View shows your notes, a timer, and the upcoming slide on your screen while the audience sees only the current slide, which is what lets you speak to the room rather than read the projection.",
           optionRationales: [
             "Slide Sorter is an editing view showing thumbnails. It is not used while presenting.",
             "Correct. Presenter View gives you notes, timing, and the next slide privately.",

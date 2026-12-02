@@ -73,7 +73,7 @@ export default function MicroExercise({
             }`}
           >
             <p className="font-semibold text-gray-800 mb-1">
-              {isCorrect ? "✓ Correct!" : "Not quite — here's why:"}
+              {isCorrect ? "✓ Correct!" : "Not quite: here's why:"}
             </p>
             <p className="text-gray-700 text-sm">{explanation}</p>
           </div>

@@ -22,7 +22,7 @@ const SCENARIOS: {
     ],
     correctIndex: 1,
     explanation:
-      "Freezing the header row locks Row 1 permanently in place no matter how far you scroll. Bold text alone doesn't stop it from scrolling away — only View > Freeze > 1 Row (Google Sheets) or View > Freeze Panes > Freeze Top Row (Excel) does.",
+      "Freezing the header row locks Row 1 permanently in place no matter how far you scroll. Bold text alone doesn't stop it from scrolling away, only View > Freeze > 1 Row (Google Sheets) or View > Freeze Panes > Freeze Top Row (Excel) does.",
   },
   {
     id: "static-total",
@@ -37,7 +37,7 @@ const SCENARIOS: {
     ],
     correctIndex: 2,
     explanation:
-      "A typed total is a static value — it never updates on its own. Replace it with =SUM(C2:C9) and the total recalculates automatically every time any value in the range changes. No manual update required, ever.",
+      "A typed total is a static value: it never updates on its own. Replace it with =SUM(C2:C9) and the total recalculates automatically every time any value in the range changes. No manual update required, ever.",
   },
   {
     id: "typo",
@@ -52,7 +52,7 @@ const SCENARIOS: {
     ],
     correctIndex: 2,
     explanation:
-      "Data Validation with a dropdown list makes typos impossible — the column only accepts 'Ordered', 'Received', or 'Out of Stock'. If anyone tries to type something else, the spreadsheet rejects it. No more misspellings, no more broken filters.",
+      "Data Validation with a dropdown list makes typos impossible: the column only accepts 'Ordered', 'Received', or 'Out of Stock'. If anyone tries to type something else, the spreadsheet rejects it. No more misspellings, no more broken filters.",
   },
   {
     id: "status-scan",
@@ -67,7 +67,7 @@ const SCENARIOS: {
     ],
     correctIndex: 1,
     explanation:
-      "Conditional formatting automatically colors cells based on their value. Set 'Out of Stock' to a red background and you can spot every urgent item in a 60-row tracker at a single glance — no reading required, no items missed.",
+      "Conditional formatting automatically colors cells based on their value. Set 'Out of Stock' to a red background and you can spot every urgent item in a 60-row tracker at a single glance: no reading required, no items missed.",
   },
 ];
 
@@ -99,7 +99,7 @@ export default function TrackerBuilderExercise() {
             Tracker Troubleshooter
           </h2>
           <p className="text-gray-500 text-sm">
-            Real problems, real fixes — pick the right spreadsheet feature for
+            Real problems, real fixes: pick the right spreadsheet feature for
             each situation
           </p>
         </div>
@@ -177,7 +177,7 @@ export default function TrackerBuilderExercise() {
                   }`}
                 >
                   <span className="font-semibold">
-                    {isCorrect ? "Correct. " : `Incorrect — the right fix is: ${s.options[s.correctIndex]}. `}
+                    {isCorrect ? "Correct. " : `Incorrect. The right fix is: ${s.options[s.correctIndex]}. `}
                   </span>
                   {s.explanation}
                 </div>
@@ -198,7 +198,7 @@ export default function TrackerBuilderExercise() {
       {allDone && (
         <div className="mt-6 bg-gray-50 border border-gray-200 rounded-2xl p-5 text-center">
           <p className="text-gray-800 font-semibold">
-            All done —{" "}
+            All done:{" "}
             {
               SCENARIOS.filter((s) => answers[s.id] === s.correctIndex).length
             }{" "}

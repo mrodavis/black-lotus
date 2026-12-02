@@ -26,7 +26,7 @@ export const wordModule1Lessons: Lesson[] = [
           },
           {
             type: "paragraph",
-            text: "Almost every Word command is organized by a single principle: the Ribbon groups commands by the kind of work you are doing, not by the menu someone filed them under. Home holds the things you change constantly — font, alignment, lists, styles. Insert holds things you add to a page — pictures, tables, page numbers. Layout holds things that affect the page itself — margins, orientation, columns. Once you know that logic, you can usually predict which tab a command is on before you look.",
+            text: "Almost every Word command is organized by a single principle: the Ribbon groups commands by the kind of work you are doing, not by the menu someone filed them under. Home holds the things you change constantly: font, alignment, lists, styles. Insert holds things you add to a page: pictures, tables, page numbers. Layout holds things that affect the page itself, margins, orientation, columns. Once you know that logic, you can usually predict which tab a command is on before you look.",
           },
           {
             type: "paragraph",
@@ -41,7 +41,7 @@ export const wordModule1Lessons: Lesson[] = [
               },
               {
                 term: "Contextual tab",
-                definition: "A tab that appears only when it is relevant — click a picture and a Picture Format tab appears. If a command seems missing, you often just need to select the object it applies to.",
+                definition: "A tab that appears only when it is relevant: click a picture and a Picture Format tab appears. If a command seems missing, you often just need to select the object it applies to.",
               },
               {
                 term: "Quick Access Toolbar",
@@ -49,7 +49,7 @@ export const wordModule1Lessons: Lesson[] = [
               },
               {
                 term: "Backstage view",
-                definition: "Everything behind the File tab. This is where you act on the file as a whole — open, save, print, share, inspect — rather than on the text inside it.",
+                definition: "Everything behind the File tab. This is where you act on the file as a whole (open, save, print, share, inspect) rather than on the text inside it.",
               },
               {
                 term: "Search box",
@@ -276,7 +276,7 @@ export const wordModule1Lessons: Lesson[] = [
             steps: [
               {
                 move: "Predict the tab before searching.",
-                why: "A non-breaking space is a character you are adding to the page, so Insert is a reasonable first guess — it lives under Insert > Symbol > More Symbols > Special Characters. Making the prediction first is what builds the mental map, even when the guess is wrong.",
+                why: "A non-breaking space is a character you are adding to the page, so Insert is a reasonable first guess: it lives under Insert > Symbol > More Symbols > Special Characters. Making the prediction first is what builds the mental map, even when the guess is wrong.",
               },
               {
                 move: "Use the Search box rather than opening every tab.",
@@ -288,7 +288,7 @@ export const wordModule1Lessons: Lesson[] = [
               },
               {
                 move: "Put it on the Quick Access Toolbar if you will repeat it.",
-                why: "Right-click any Ribbon command and choose Add to Quick Access Toolbar. For a task you do twenty times a day — like Save As or Print Preview — this removes two clicks each time. For something you do twice a year, leave it where it is; a cluttered toolbar is its own kind of slow.",
+                why: "Right-click any Ribbon command and choose Add to Quick Access Toolbar. For a task you do twenty times a day, like Save As or Print Preview, this removes two clicks each time. For something you do twice a year, leave it where it is; a cluttered toolbar is its own kind of slow.",
               },
             ],
             result: "The title and surname stay together on one line, and you now know both the shortcut for finding commands and the actual home of special characters.",
@@ -309,10 +309,10 @@ export const wordModule1Lessons: Lesson[] = [
               "The Quick Access Toolbar",
             ],
             correctIndex: 2,
-            explanation: "The Ribbon is Word's primary command surface, organized into tabs by the kind of work you are doing. The File tab is the exception — it opens Backstage view, which acts on the file as a whole rather than on the text inside it.",
+            explanation: "The Ribbon is Word's primary command surface, organized into tabs by the kind of work you are doing. The File tab is the exception: it opens Backstage view, which acts on the file as a whole rather than on the text inside it.",
             optionRationales: [
-              "The File tab opens Backstage view, which handles the document as a file — opening, saving, printing, sharing. It is not where you find formatting commands.",
-              "The status bar along the bottom reports information — page count, word count, zoom level. It displays state; it does not format text.",
+              "The File tab opens Backstage view, which handles the document as a file: opening, saving, printing, sharing. It is not where you find formatting commands.",
+              "The status bar along the bottom reports information: page count, word count, zoom level. It displays state; it does not format text.",
               "Correct. The Ribbon's tabs group formatting and editing commands by task: Home for text, Insert for objects, Layout for the page.",
               "The Quick Access Toolbar holds a handful of shortcuts you choose yourself. It is a convenience layer on top of the Ribbon, not the source of the commands.",
             ],
@@ -373,7 +373,7 @@ export const wordModule1Lessons: Lesson[] = [
          },
          {
            type: "paragraph",
-           text: "The single most useful idea here is the difference between local and cloud storage. A file saved to This PC lives on the physical drive inside that one computer. A file saved to OneDrive is uploaded to Microsoft's servers and synchronized back down to any device you sign in on. The document looks identical either way — the difference only becomes visible when the machine fails, when you need the file from home, or when a colleague needs to work on it with you.",
+           text: "The single most useful idea here is the difference between local and cloud storage. A file saved to This PC lives on the physical drive inside that one computer. A file saved to OneDrive is uploaded to Microsoft's servers and synchronized back down to any device you sign in on. The document looks identical either way: the difference only becomes visible when the machine fails, when you need the file from home, or when a colleague needs to work on it with you.",
          },
          {
            type: "paragraph",
@@ -413,7 +413,7 @@ export const wordModule1Lessons: Lesson[] = [
          {
            type: "callout",
            variant: "warning",
-           text: "A personal OneDrive account is not an approved place for customer information. At a real company, customer addresses, phone numbers and payment details belong only in systems your employer has approved. When you are unsure whether a document counts, ask your supervisor before saving it anywhere — that question is never the wrong thing to ask.",
+           text: "A personal OneDrive account is not an approved place for customer information. At a real company, customer addresses, phone numbers and payment details belong only in systems your employer has approved. When you are unsure whether a document counts, ask your supervisor before saving it anywhere: that question is never the wrong thing to ask.",
          },
        ],
      },
@@ -494,7 +494,7 @@ export const wordModule1Lessons: Lesson[] = [
             "It increases your document storage limit",
           ],
           correctIndex: 1,
-          explanation: "OneDrive stores the file on Microsoft's servers rather than one physical machine, so you can sign in from any device and pick up where you left off. It is also what makes AutoSave and real-time co-authoring possible — both are unavailable for files saved locally.",
+          explanation: "OneDrive stores the file on Microsoft's servers rather than one physical machine, so you can sign in from any device and pick up where you left off. It is also what makes AutoSave and real-time co-authoring possible: both are unavailable for files saved locally.",
           optionRationales: [
             "OneDrive is storage. It moves and syncs your file; it never changes the formatting inside it.",
             "Correct. The file lives on Microsoft's servers and syncs to any device you sign in on, which also survives a failed hard drive.",
@@ -552,11 +552,11 @@ export const wordModule1Lessons: Lesson[] = [
         },
         {
           type: "paragraph",
-          text: "A blank document is the right choice when the format is genuinely new or so simple that setup costs nothing. A template is the right choice the second time you produce the same kind of document. Templates carry margins, fonts, styles, and boilerplate, which means every letter that leaves the company looks like it came from the same organization — and consistency is most of what 'professional' means in document design.",
+          text: "A blank document is the right choice when the format is genuinely new or so simple that setup costs nothing. A template is the right choice the second time you produce the same kind of document. Templates carry margins, fonts, styles, and boilerplate, which means every letter that leaves the company looks like it came from the same organization, and consistency is most of what 'professional' means in document design.",
         },
         {
           type: "paragraph",
-          text: "Compatibility Mode is the other thing to understand here. When you open a .doc file created in Word 2003 or earlier, Word disables features that old format cannot store, and the title bar says Compatibility Mode. Your document is not broken; Word is protecting the file so it still opens correctly for whoever sent it. Converting unlocks modern features but produces a file that older Word versions may render differently — so convert when the file is yours going forward, and leave it alone when you are editing something you must hand back.",
+          text: "Compatibility Mode is the other thing to understand here. When you open a .doc file created in Word 2003 or earlier, Word disables features that old format cannot store, and the title bar says Compatibility Mode. Your document is not broken; Word is protecting the file so it still opens correctly for whoever sent it. Converting unlocks modern features but produces a file that older Word versions may render differently, so convert when the file is yours going forward, and leave it alone when you are editing something you must hand back.",
         },
         {
           type: "key-terms",
@@ -785,12 +785,12 @@ export const wordModule1Lessons: Lesson[] = [
            {
              type: "scenario",
              role: "You handle outgoing correspondence at Harborline Builders.",
-             text: "Your supervisor asks you to adapt last month's payment reminder letter for a new customer. You open it, replace the names and dates, and press Ctrl+S. You have just destroyed the original letter — the one the company may need if the first reminder is questioned. The keystroke was automatic. The decision behind it was never made.",
+             text: "Your supervisor asks you to adapt last month's payment reminder letter for a new customer. You open it, replace the names and dates, and press Ctrl+S. You have just destroyed the original letter: the one the company may need if the first reminder is questioned. The keystroke was automatic. The decision behind it was never made.",
              task: "Build the habit of asking one question before saving: am I updating this file, or creating a new one from it?",
            },
            {
              type: "paragraph",
-             text: "Save writes your changes back into the file you opened, replacing what was there. Save As creates a new file and leaves the original as it was. Whenever you open an existing document as the starting point for a new one, Save As is the first thing you do — before you type a single change, not after. Doing it first means a reflexive Ctrl+S later lands on the new file instead of the old one.",
+             text: "Save writes your changes back into the file you opened, replacing what was there. Save As creates a new file and leaves the original as it was. Whenever you open an existing document as the starting point for a new one, Save As is the first thing you do: before you type a single change, not after. Doing it first means a reflexive Ctrl+S later lands on the new file instead of the old one.",
            },
            {
              type: "callout",
@@ -823,7 +823,7 @@ export const wordModule1Lessons: Lesson[] = [
                [
                  ".dotx",
                  "You will produce this same kind of document repeatedly",
-                 "Opening it creates a copy — edit the template itself through File > Open",
+                 "Opening it creates a copy: edit the template itself through File > Open",
                ],
                [
                  ".txt",
@@ -835,7 +835,7 @@ export const wordModule1Lessons: Lesson[] = [
            {
              type: "callout",
              variant: "warning",
-             text: "Sharing a document by link is faster than emailing an attachment, but a link carries permissions. 'Anyone with the link' means exactly that — forwarded, it works for whoever receives it. For anything sensitive, restrict the link to specific people, and choose Can view rather than Can edit unless the recipient genuinely needs to make changes.",
+             text: "Sharing a document by link is faster than emailing an attachment, but a link carries permissions. 'Anyone with the link' means exactly that: forwarded, it works for whoever receives it. For anything sensitive, restrict the link to specific people, and choose Can view rather than Can edit unless the recipient genuinely needs to make changes.",
            },
          ],
        },
@@ -989,7 +989,7 @@ export const wordModule1Lessons: Lesson[] = [
             steps: [
               {
                 move: "Open the original, then immediately File > Save As with a new name (File > Save a Copy if the letter is in OneDrive with AutoSave on).",
-                why: "Before editing, not after. Once the new file is the active document, every later Ctrl+S — including the automatic one you press without thinking — writes to the copy. Editing first and renaming afterwards leaves a window where one reflex, or AutoSave, overwrites the original.",
+                why: "Before editing, not after. Once the new file is the active document, every later Ctrl+S, including the automatic one you press without thinking, writes to the copy. Editing first and renaming afterwards leaves a window where one reflex, or AutoSave, overwrites the original.",
               },
               {
                 move: "Name it so a stranger could identify it: 'Appeal Letter - Ramirez - 2026-09.docx'.",
@@ -997,7 +997,7 @@ export const wordModule1Lessons: Lesson[] = [
               },
               {
                 move: "Edit the content, then check for anything left from the source document.",
-                why: "Reused letters are where the wrong customer name reaches the wrong house. Read the whole letter, not just the parts you changed — Ctrl+F for last month's surname is a fast way to catch a reference you missed in a paragraph you did not touch.",
+                why: "Reused letters are where the wrong customer name reaches the wrong house. Read the whole letter, not just the parts you changed: Ctrl+F for last month's surname is a fast way to catch a reference you missed in a paragraph you did not touch.",
               },
               {
                 move: "File > Export > Create PDF/XPS to produce the version you send.",
@@ -1025,7 +1025,7 @@ export const wordModule1Lessons: Lesson[] = [
             explanation: "PDF preserves layout and fonts exactly as you designed them and is not casually editable, which is why it is the standard for final documents sent outside an organization. Keep the .docx for yourself so you can revise and re-export later.",
             optionRationales: [
               "The legacy .doc format is editable and drops features Word has added since 2003. It solves a compatibility problem, not an editing-control one.",
-              "Plain text discards all formatting — fonts, spacing, images, letterhead. The recipient would receive unformatted characters.",
+              "Plain text discards all formatting: fonts, spacing, images, letterhead. The recipient would receive unformatted characters.",
               "Correct. PDF locks the layout so it renders identically everywhere, and signals the document is final rather than a working draft.",
               "RTF preserves basic formatting but remains fully editable, so it does not address the concern about others changing the document.",
             ],

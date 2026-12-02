@@ -34,7 +34,7 @@ export const accessModule4Lessons: Lesson[] = [
             columns: ["Control", "Does", "Use for"],
             rows: [
               ["Text box", "Displays and edits a field", "Most fields"],
-              ["Combo box", "Dropdown, optionally from another table", "Category, estimator — anything with a fixed set of values"],
+              ["Combo box", "Dropdown, optionally from another table", "Category, estimator: anything with a fixed set of values"],
               ["List box", "Shows several options at once", "Short lists where seeing all options helps"],
               ["Check box", "A Yes/No field", "Flags and toggles"],
               ["Command button", "Runs a macro or VBA", "Save, find, open a related form"],
@@ -53,11 +53,11 @@ export const accessModule4Lessons: Lesson[] = [
             steps: [
               {
                 move: "Select the table, then Create > Form to generate a starting point.",
-                why: "The generated form is complete but laid out in table field order, which is rarely entry order. It is a scaffold to modify, not a finished product — and starting from it is far faster than building from blank.",
+                why: "The generated form is complete but laid out in table field order, which is rarely entry order. It is a scaffold to modify, not a finished product, and starting from it is far faster than building from blank.",
               },
               {
                 move: "In Layout view, reorder fields to match the delivery note staff read from.",
-                why: "Entry speed comes from not having to hunt. If the paper document lists item, quantity, then cost, the form should too — every mismatch between the document and the form is a place someone loses their position.",
+                why: "Entry speed comes from not having to hunt. If the paper document lists item, quantity, then cost, the form should too: every mismatch between the document and the form is a place someone loses their position.",
               },
               {
                 move: "Replace the Category text box with a combo box bound to a Categories table.",
@@ -153,7 +153,7 @@ export const accessModule4Lessons: Lesson[] = [
               },
               {
                 move: "Add =Sum([TotalCost]) to the Group Footer, and the same expression to the Report Footer.",
-                why: "The identical expression means different things depending on which section it sits in — the Group Footer totals that group, the Report Footer totals everything. Nothing about the expression tells you which; only its position does.",
+                why: "The identical expression means different things depending on which section it sits in: the Group Footer totals that group, the Report Footer totals everything. Nothing about the expression tells you which; only its position does.",
               },
               {
                 move: "Set Force New Page on the Group Header if each category should start its own page.",

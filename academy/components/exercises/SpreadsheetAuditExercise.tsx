@@ -64,7 +64,7 @@ const CHALLENGES: Challenge[] = [
     ],
     correctIndex: 1,
     explanation:
-      "=COUNTA counts all non-empty cells — including text like names. =COUNT only counts cells with numbers, so it returns 0 here. Always use =COUNTA when counting names, labels, or any text column.",
+      "=COUNTA counts all non-empty cells: including text like names. =COUNT only counts cells with numbers, so it returns 0 here. Always use =COUNTA when counting names, labels, or any text column.",
   },
   {
     id: "average",
@@ -108,14 +108,14 @@ const CHALLENGES: Challenge[] = [
       [{ value: "Total:" }, { value: "7500", highlight: true }],
     ],
     options: [
-      "8,050 — it recalculates automatically",
-      "7,500 — the typed number never changes",
+      "8,050: it recalculates automatically",
+      "7,500: the typed number never changes",
       "An error message",
       "It clears and shows 0",
     ],
     correctIndex: 1,
     explanation:
-      "A typed number is completely disconnected from the cells above it. The total stays at 7500 no matter what changes — a silent error that looks correct at a glance. This is why you always use =SUM(): so totals update automatically when data changes.",
+      "A typed number is completely disconnected from the cells above it. The total stays at 7500 no matter what changes: a silent error that looks correct at a glance. This is why you always use =SUM(): so totals update automatically when data changes.",
   },
 ];
 
@@ -179,10 +179,10 @@ export default function SpreadsheetAuditExercise() {
           </p>
           <p className="text-gray-600">
             {finalScore === CHALLENGES.length
-              ? "Perfect. You know your formulas — and you know why static values are dangerous."
+              ? "Perfect. You know your formulas, and you know why static values are dangerous."
               : finalScore >= 3
               ? "Good work. Review any explanations you missed before moving on."
-              : "Revisit the lesson and try again — formula selection is a core skill."}
+              : "Revisit the lesson and try again: formula selection is a core skill."}
           </p>
           <button
             onClick={handleReset}
@@ -330,7 +330,7 @@ export default function SpreadsheetAuditExercise() {
             <span className="font-semibold">
               {isCorrect
                 ? "Correct. "
-                : `Incorrect — the answer is ${challenge.options[challenge.correctIndex]}. `}
+                : `Incorrect. The answer is ${challenge.options[challenge.correctIndex]}. `}
             </span>
             {challenge.explanation}
           </div>
