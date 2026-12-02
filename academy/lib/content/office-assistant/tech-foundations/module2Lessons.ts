@@ -352,7 +352,7 @@ export const module2Lessons: Lesson[] = [
               "Include a date in YYYY-MM-DD or YYYY-MM format at the end — dates in this format sort chronologically when files are sorted alphabetically, because year comes before month and month before day. A file named 'Rodriguez_Maria_Intake_2025-05' will automatically appear above 'Rodriguez_Maria_Intake_2025-06' in alphabetical sort, giving you natural chronological order without extra effort.",
               "Include the document type — what kind of document is it? Intake, Estimate, Permit, Invoice, Contract, Policy. Adding the document type in the middle of the name makes file lists scannable at a glance. 'Smith_James_Permit_2025-03' is immediately recognizable without opening it.",
               "Avoid vague names — 'Final,' 'Updated,' 'New,' 'Revised,' and 'v2' are temporary labels that become meaningless over time. If a document goes through multiple revisions, use dates to distinguish versions: 'PolicyHandbook_2025-01' is clearer than 'PolicyHandbook_Final_v2.' When a final approved version replaces a draft, delete or archive the draft rather than keeping both with confusing names.",
-              "Keep names reasonable in length — file names longer than 60 characters become difficult to read in file lists. Abbreviate when necessary (e.g., LMA for Harborline Builders) as long as the abbreviation is documented and consistently used by all staff.",
+              "Keep names reasonable in length — file names longer than 60 characters become difficult to read in file lists. Abbreviate when necessary (e.g., HB for Harborline Builders) as long as the abbreviation is documented and consistently used by all staff.",
             ],
           },
         ],
@@ -575,7 +575,7 @@ export const module2Lessons: Lesson[] = [
         items: [
           "In a new Word document, write a File Management Guide for Harborline Builders. Include five sections: Where to Save Files, File Naming Convention, Archiving Policy (when and how to archive), Duplicate File Handling, and What to Never Do (local storage, personal cloud, private details in file names).",
           "Format the guide using Heading styles (Heading 1 for each section title) and bulleted lists for each section's content. The guide should be printable on one page (use narrow margins if needed).",
-          "Save the document as 'LMA_FileManagementGuide_YYYY-MM.docx' (use the current year and month) in your practice folder, then export it as a PDF (File › Export › Create PDF/XPS, or File › Save As and choose PDF).",
+          "Save the document as 'HB_FileManagementGuide_YYYY-MM.docx' (use the current year and month) in your practice folder, then export it as a PDF (File › Export › Create PDF/XPS, or File › Save As and choose PDF).",
           "Ask a classmate or family member to read your guide and tell you whether they could follow it on their first day. Make any revisions based on their feedback and save the updated version with the same name.",
         ],
       },

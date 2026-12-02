@@ -149,7 +149,7 @@ export const module8Lessons: Lesson[] = [
           "Create a 'Threat Recognition Guide' with two columns: Attack Type and Warning Signs. Fill in rows for: Phishing Email, Vishing Call, Unknown USB Device, Malware Symptoms (strange pop-ups, slow computer, unexpected file changes). Each cell should have 2–3 specific warning signs. The 'Spot the warning signs' game in the lesson is a good warm-up.",
           "Check the defenses on your own Windows computer. Open Windows Security (Start › type Windows Security, or Settings › Privacy & security › Windows Security). Make sure real-time protection is on, run a Quick scan, confirm the firewall is on for every network type, confirm SmartScreen for Microsoft Edge is on under App & browser control, look at Protection history, and check for Windows updates. Take a screenshot of Security at a glance. On a work computer, report anything that is turned off to IT instead of changing it yourself. On a school computer, do this in the Challenge Lab below.",
           "Write a 4-step Security Incident Response Procedure for Harborline Builders: what to do in the first 5 minutes after suspecting a security incident, formatted as a numbered list clear enough for any staff member to follow.",
-          "Combine the summary, threat guide, and incident procedure into a single Word document called 'LMA_CybersecurityAwareness.docx'. Format professionally with Heading styles. Export as PDF.",
+          "Combine the summary, threat guide, and incident procedure into a single Word document called 'HB_CybersecurityAwareness.docx'. Format professionally with Heading styles. Export as PDF.",
         ],
       },
       {
@@ -438,7 +438,7 @@ export const module8Lessons: Lesson[] = [
         items: [
           "Analyze the following email excerpt and identify at least 5 phishing indicators: 'From: security@microsoft-365-account.net | Subject: URGENT: Your Account Will Be Suspended | Dear Microsoft User, We detected suspicious activity on your account. You must verify your identity by clicking the button below within 24 hours. Failure to do so will result in permanent account closure. [VERIFY NOW] This message was sent to ensure account security.' Write each indicator as a one-sentence explanation. To see this message the way it would arrive, open it in the Outlook Challenge Lab below, check the sender's real address and where the button really goes, then forward it to IT and report it.",
           "Play the 'Phishing or legitimate?' game below: sort all eight messages, then select Check. Write down your first score and which messages fooled you, and why.",
-          "Write a one-page Phishing Recognition Guide for Harborline Builders new staff covering: 5 warning signs of a phishing email, 3 social engineering techniques to watch for, and a 3-step response procedure. Save it as 'LMA_PhishingGuide.docx' and export it as a PDF.",
+          "Write a one-page Phishing Recognition Guide for Harborline Builders new staff covering: 5 warning signs of a phishing email, 3 social engineering techniques to watch for, and a 3-step response procedure. Save it as 'HB_PhishingGuide.docx' and export it as a PDF.",
           "Role-play with a classmate or supervisor: one person calls the other pretending to be IT and asks for a password, verification code, or remote access. The receiver should practice recognizing the social engineering attempt and responding correctly (refuse and verify through official channels). No partner? Do the role-play in the Teams Challenge Lab below, where someone posing as IT messages you. Write a 2-sentence reflection on what felt difficult about resisting the request.",
         ],
       },
@@ -467,7 +467,7 @@ export const module8Lessons: Lesson[] = [
       {
         type: "callout",
         variant: "success",
-        text: "Deliverable: Submit your 5-indicator analysis, your sorting-game score with the messages that fooled you, your LMA Phishing Guide PDF, and your reflection to your instructor or course folder. If you used the Challenge Labs, add their results pages (select Print or save results on each lab's finish screen). The game shows your recognition ability today; the guide shows your ability to train others — both are valuable skills in any office.",
+        text: "Deliverable: Submit your 5-indicator analysis, your sorting-game score with the messages that fooled you, your HB Phishing Guide PDF, and your reflection to your instructor or course folder. If you used the Challenge Labs, add their results pages (select Print or save results on each lab's finish screen). The game shows your recognition ability today; the guide shows your ability to train others — both are valuable skills in any office.",
       },
     ],
   },
@@ -634,7 +634,7 @@ export const module8Lessons: Lesson[] = [
           "Identify three potential privacy risk scenarios in your own front desk workflow (or in the scenarios described in this module). For each scenario, describe: the risk, what rule it relates to (the SHIELD Act, PCI DSS for cards, or company policy), and the correct prevention step. Format as a 3-row table.",
           "Write a Customer Privacy Checklist for Front Desk Staff with 10 specific daily habits (one sentence each) that prevent the most common ways customer information gets exposed. This should be actionable and specific — not just 'protect customer information' but 'shred all printed customer documents rather than placing them in the recycling bin.'",
           "Draft a Breach Response Quick Reference for Harborline Builders: a 5-step numbered procedure for what to do in the first 30 minutes after discovering a possible breach of customer information. Write it clearly enough for a first-day employee to follow under stress.",
-          "Combine all three deliverables into a single Word document called 'LMA_PrivacyTraining_FrontDesk.docx'. Apply Heading styles for each section, use consistent formatting, and export as PDF.",
+          "Combine all three deliverables into a single Word document called 'HB_PrivacyTraining_FrontDesk.docx'. Apply Heading styles for each section, use consistent formatting, and export as PDF.",
         ],
       },
       {

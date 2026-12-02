@@ -32,16 +32,16 @@ const appointmentList = (): AccTable =>
     "AppointmentList",
     [fld.auto("ApptID"), fld.text("CustomerName", 60), fld.text("Address", 120), fld.text("Phone", 14), fld.date("ApptDate"), fld.text("Estimator", 30), fld.text("Reason", 60)],
     [
-      [1, "Jane Okafor", "45 Lincoln Pl, Freeport NY 11217", "(516) 555-0116", "2026-03-02", "Karen Walsh", "Yearly checkup"],
-      [2, "Marcus Bell", "310 Fulton St, Freeport NY 11201", "(516) 555-0128", "2026-03-04", "Daniel Rivera", "Follow-up"],
-      [3, "Jane Okafor", "45 Lincoln Pl, Freeport NY 11217", "(516) 555-0116", "2026-04-15", "Karen Walsh", "Repair call"],
-      [4, "Ana Lima", "88 Court St, Freeport NY 11201", "(516) 555-0171", "2026-04-20", "Sarah Chen", "Design Consult"],
-      [5, "Jane Okafor", "45 Lincoln Pl, Freeport NY 11217", "(516) 555-0116", "2026-05-27", "Karen Walsh", "Follow-up"],
-      [6, "Marcus Bell", "310 Fulton St, Freeport NY 11201", "(516) 555-0128", "2026-06-10", "Daniel Rivera", "Follow-up"],
-      [7, "Jane Okafor", "1200 Ocean Ave, Freeport NY 11230", "(516) 555-0116", "2026-07-08", "Karen Walsh", "Follow-up"],
-      [8, "Ana Lima", "88 Court St, Freeport NY 11201", "(516) 555-0171", "2026-08-19", "Sarah Chen", "Follow-up"],
-      [9, "Jane Okafor", "45 Lincoln Pl, Freeport NY 11217", "(516) 555-0116", "2026-09-23", "Karen Walsh", "Repair call"],
-      [10, "Marcus Bell", "310 Fulton St, Freeport NY 11201", "(516) 555-0128", "2026-10-05", "Daniel Rivera", "Yearly checkup"],
+      [1, "Jane Okafor", "45 Lincoln Pl, Freeport NY 11520", "(516) 555-0116", "2026-03-02", "Karen Walsh", "Gutter cleaning"],
+      [2, "Marcus Bell", "310 Fulton St, Freeport NY 11520", "(516) 555-0128", "2026-03-04", "Daniel Rivera", "Follow-up"],
+      [3, "Jane Okafor", "45 Lincoln Pl, Freeport NY 11520", "(516) 555-0116", "2026-04-15", "Karen Walsh", "Repair call"],
+      [4, "Ana Lima", "88 Court St, Freeport NY 11520", "(516) 555-0171", "2026-04-20", "Sarah Chen", "Design Consult"],
+      [5, "Jane Okafor", "45 Lincoln Pl, Freeport NY 11520", "(516) 555-0116", "2026-05-27", "Karen Walsh", "Follow-up"],
+      [6, "Marcus Bell", "310 Fulton St, Freeport NY 11520", "(516) 555-0128", "2026-06-10", "Daniel Rivera", "Follow-up"],
+      [7, "Jane Okafor", "1200 Ocean Ave, Freeport NY 11520", "(516) 555-0116", "2026-07-08", "Karen Walsh", "Follow-up"],
+      [8, "Ana Lima", "88 Court St, Freeport NY 11520", "(516) 555-0171", "2026-08-19", "Sarah Chen", "Follow-up"],
+      [9, "Jane Okafor", "45 Lincoln Pl, Freeport NY 11520", "(516) 555-0116", "2026-09-23", "Karen Walsh", "Repair call"],
+      [10, "Marcus Bell", "310 Fulton St, Freeport NY 11520", "(516) 555-0128", "2026-10-05", "Daniel Rivera", "Gutter cleaning"],
     ],
   );
 
@@ -51,9 +51,9 @@ const draftCustomers = (): AccTable =>
     "Customers",
     [fld.num("CustomerID"), fld.text("LastName", 50), fld.text("FirstName", 50), fld.text("Address", 120), fld.text("Phone", 14)],
     [
-      [1, "Okafor", "Jane", "1200 Ocean Ave, Freeport NY 11230", "(516) 555-0116"],
-      [2, "Bell", "Marcus", "310 Fulton St, Freeport NY 11201", "(516) 555-0128"],
-      [3, "Lima", "Ana", "88 Court St, Freeport NY 11201", "(516) 555-0171"],
+      [1, "Okafor", "Jane", "1200 Ocean Ave, Freeport NY 11520", "(516) 555-0116"],
+      [2, "Bell", "Marcus", "310 Fulton St, Freeport NY 11520", "(516) 555-0128"],
+      [3, "Lima", "Ana", "88 Court St, Freeport NY 11520", "(516) 555-0171"],
     ],
     { pk: [] },
   );
@@ -63,7 +63,7 @@ const splitAppointments = (): AccTable =>
     "Appointments",
     [fld.auto("ApptID"), fld.num("CustomerID"), fld.date("ApptDate"), fld.text("Estimator", 30), fld.text("Reason", 60)],
     [
-      [1, 1, "2026-03-02", "Karen Walsh", "Yearly checkup"],
+      [1, 1, "2026-03-02", "Karen Walsh", "Gutter cleaning"],
       [2, 2, "2026-03-04", "Daniel Rivera", "Follow-up"],
       [3, 1, "2026-04-15", "Karen Walsh", "Repair call"],
       [4, 3, "2026-04-20", "Sarah Chen", "Design Consult"],
@@ -244,8 +244,8 @@ export const accessSims: Record<string, SimDefinition[]> = {
           steps: [typed("fname:Table1.new", "ItemName"), prop("Required", "Yes", designField("Table1", "ItemName"), "Click the ItemName row first.")],
         },
         {
-          instruction: "Add a Category field (Short Text) with the default value Medical.",
-          hint: "Type Category in the next empty Field Name cell. In Field Properties, type Medical in Default Value.",
+          instruction: "Add a Category field (Short Text) with the default value Jobsite.",
+          hint: "Type Category in the next empty Field Name cell. In Field Properties, type Jobsite in Default Value.",
           steps: [typed("fname:Table1.new", "Category"), prop("Default Value", ['"Jobsite"', "Jobsite"], designField("Table1", "Category"), "Click the Category row first.")],
         },
         {

@@ -42,12 +42,12 @@ const statusOf = (qty: number, reorder: number) => (qty === 0 ? "OUT" : qty <= r
 const SUPPLIES: [string, string, number, number, number][] = [
   ["Cut-resistant gloves, nitrile, medium", "Jobsite", 18, 9.6, 12],
   ["Cut-resistant gloves, nitrile, large", "Jobsite", 6, 9.6, 10],
-  ["Gauze sponges 2x2", "Jobsite", 0, 5.45, 8],
-  ["Adhesive bandages, box", "Jobsite", 24, 3.2, 10],
-  ["Thermometer probe covers", "Jobsite", 9, 4.85, 10],
-  ["Blood pressure cuff, adult", "Jobsite", 3, 38.5, 2],
-  ["Cotton-tipped applicators", "Jobsite", 14, 2.75, 6],
-  ["Paper exam gowns", "Jobsite", 0, 21, 5],
+  ["Drywall screws, 1 lb box", "Jobsite", 0, 5.45, 8],
+  ["First aid kit refills", "Jobsite", 24, 3.2, 10],
+  ["Earplugs, box of 200", "Jobsite", 9, 4.85, 10],
+  ["Laser tape measure", "Jobsite", 3, 38.5, 2],
+  ["Carpenter pencils, dozen", "Jobsite", 14, 2.75, 6],
+  ["Disposable coveralls, pack", "Jobsite", 0, 21, 5],
   ["Printer paper, 10 reams", "Office", 4, 44.99, 3],
   ["Black ink pens, dozen", "Office", 2, 6.5, 4],
   ["Sticky notes, 12 pack", "Office", 7, 8.25, 3],
@@ -64,33 +64,33 @@ const SUPPLIES: [string, string, number, number, number][] = [
 
 /** Supply room inventory for the navigation sim: 20 items stocked in two places. */
 const ROOM_ITEMS: [string, string, string, number][] = [
-  ["Adhesive bandages, assorted", "Wound Care", "Box", 10],
-  ["Wood shims", "Wound Care", "Box", 12],
-  ["Gauze sponges 2x2", "Wound Care", "Pack", 8],
-  ["Gauze rolls, 3 inch", "Wound Care", "Pack", 6],
-  ["Paper medical tape", "Wound Care", "Box", 4],
+  ["First aid kit refills", "First Aid", "Box", 10],
+  ["Wood shims", "Carpentry", "Box", 12],
+  ["Drywall screws, 1 lb box", "Carpentry", "Pack", 8],
+  ["Construction adhesive tubes", "Carpentry", "Pack", 6],
+  ["Painter's tape, 2 inch", "Carpentry", "Box", 4],
   ["Cut-resistant gloves, nitrile, medium", "PPE", "Box", 12],
   ["Cut-resistant gloves, nitrile, large", "PPE", "Box", 10],
-  ["Procedure face masks", "PPE", "Box", 8],
-  ["Isolation gowns", "PPE", "Pack", 4],
+  ["N95 dust masks", "PPE", "Box", 8],
+  ["Disposable coveralls", "PPE", "Pack", 4],
   ["Face shields", "PPE", "Box", 2],
-  ["Table paper, smooth", "Conference Room", "Case", 3],
-  ["Paper exam gowns", "Conference Room", "Pack", 5],
-  ["Disposable speculums", "Conference Room", "Box", 4],
-  ["Tongue blades, wood", "Conference Room", "Box", 6],
-  ["Otoscope tips", "Conference Room", "Box", 5],
-  ["Urine wire nuts", "Electrical", "Case", 4],
-  ["Safety lancets", "Electrical", "Box", 6],
-  ["Pregnancy test kits", "Electrical", "Box", 3],
-  ["Swab transport tubes", "Electrical", "Box", 4],
-  ["Utility bladess, 2 gal", "Electrical", "Each", 3],
+  ["Canvas drop cloths", "Painting", "Case", 3],
+  ["Roller covers, 9 inch", "Painting", "Pack", 5],
+  ["Paint stir sticks", "Painting", "Box", 4],
+  ["Sanding sponges", "Painting", "Box", 6],
+  ["Caulk tubes, white", "Painting", "Box", 5],
+  ["Wire nuts, assorted", "Electrical", "Case", 4],
+  ["Electrical tape", "Electrical", "Box", 6],
+  ["Cable staples", "Electrical", "Box", 3],
+  ["Outlet covers", "Electrical", "Box", 4],
+  ["Utility blades, 100 pack", "Electrical", "Each", 3],
 ];
 
 function supplyRoomCells(): Record<string, ExcelCell> {
   const rows: (string | number)[][] = [["Item", "Category", "Storage Location", "On Hand", "Unit", "Reorder Level", "Last Counted"]];
   for (let i = 0; i < 40; i++) {
     const [item, cat, unit, reorder] = ROOM_ITEMS[i % 20];
-    rows.push([item, cat, i < 20 ? "Main Supply Closet" : "Conference Room Cabinets", ((i * 7 + 5) % 23) + 1, unit, reorder, serial(10, 1 + (i % 15))]);
+    rows.push([item, cat, i < 20 ? "Main Supply Closet" : "Truck Bay Cabinets", ((i * 7 + 5) % 23) + 1, unit, reorder, serial(10, 1 + (i % 15))]);
   }
   return grid("A1", rows, { header: true, colFmt: { G: DATE } });
 }
@@ -98,35 +98,35 @@ function supplyRoomCells(): Record<string, ExcelCell> {
 /* Module 4 pivot data: April and May operating expenses. */
 const EXPENSES: [string, string, string, string, number][] = [
   ["Apr", "Jobsite", "Supplies", "Harbor Building Supply", 1240],
-  ["Apr", "Nursing", "Supplies", "Harbor Building Supply", 865],
+  ["Apr", "Estimating", "Supplies", "Harbor Building Supply", 865],
   ["Apr", "Administration", "Supplies", "Northgate Office Products", 412],
   ["Apr", "Facilities", "Utilities", "Metro Power and Light", 1980],
   ["Apr", "Jobsite", "Equipment", "Pinecrest Equipment Co.", 2350],
-  ["Apr", "Nursing", "Staff Training", "Summit Learning Group", 600],
+  ["Apr", "Estimating", "Staff Training", "Summit Learning Group", 600],
   ["Apr", "Administration", "Services", "Crestview IT Solutions", 1150],
   ["Apr", "Facilities", "Services", "Clearwater Facility Services", 1425],
   ["Apr", "Jobsite", "Services", "Bayside Linen Service", 540],
-  ["Apr", "Nursing", "Equipment", "Pinecrest Equipment Co.", 780],
+  ["Apr", "Estimating", "Equipment", "Pinecrest Equipment Co.", 780],
   ["Apr", "Administration", "Staff Training", "Summit Learning Group", 450],
   ["Apr", "Facilities", "Supplies", "Clearwater Facility Services", 315],
   ["Apr", "Jobsite", "Supplies", "Harbor Building Supply", 960],
   ["Apr", "Administration", "Utilities", "Metro Power and Light", 220],
-  ["Apr", "Nursing", "Services", "Bayside Linen Service", 380],
+  ["Apr", "Estimating", "Services", "Bayside Linen Service", 380],
   ["May", "Jobsite", "Supplies", "Harbor Building Supply", 1385],
-  ["May", "Nursing", "Supplies", "Harbor Building Supply", 910],
+  ["May", "Estimating", "Supplies", "Harbor Building Supply", 910],
   ["May", "Administration", "Supplies", "Northgate Office Products", 365],
   ["May", "Facilities", "Utilities", "Metro Power and Light", 2110],
   ["May", "Jobsite", "Equipment", "Pinecrest Equipment Co.", 1675],
-  ["May", "Nursing", "Staff Training", "Summit Learning Group", 600],
+  ["May", "Estimating", "Staff Training", "Summit Learning Group", 600],
   ["May", "Administration", "Services", "Crestview IT Solutions", 1150],
   ["May", "Facilities", "Services", "Clearwater Facility Services", 1390],
   ["May", "Jobsite", "Services", "Bayside Linen Service", 565],
-  ["May", "Nursing", "Equipment", "Pinecrest Equipment Co.", 420],
+  ["May", "Estimating", "Equipment", "Pinecrest Equipment Co.", 420],
   ["May", "Administration", "Staff Training", "Summit Learning Group", 300],
   ["May", "Facilities", "Equipment", "Pinecrest Equipment Co.", 2480],
   ["May", "Jobsite", "Staff Training", "Summit Learning Group", 750],
   ["May", "Administration", "Utilities", "Metro Power and Light", 235],
-  ["May", "Nursing", "Services", "Bayside Linen Service", 395],
+  ["May", "Estimating", "Services", "Bayside Linen Service", 395],
 ];
 
 const EXPENSE_WIDTHS = { A: 56, B: 112, C: 104, D: 190, E: 84 };
@@ -138,11 +138,11 @@ function expenseCells(): Record<string, ExcelCell> {
 /** June bills, so the PivotTable practice spans three months. */
 const JUNE_EXPENSES: [string, string, string, string, number][] = [
   ["Jun", "Jobsite", "Supplies", "Harbor Building Supply", 1310],
-  ["Jun", "Nursing", "Supplies", "Harbor Building Supply", 885],
+  ["Jun", "Estimating", "Supplies", "Harbor Building Supply", 885],
   ["Jun", "Administration", "Services", "Crestview IT Solutions", 1150],
   ["Jun", "Facilities", "Utilities", "Metro Power and Light", 2240],
   ["Jun", "Jobsite", "Equipment", "Pinecrest Equipment Co.", 980],
-  ["Jun", "Nursing", "Staff Training", "Summit Learning Group", 450],
+  ["Jun", "Estimating", "Staff Training", "Summit Learning Group", 450],
   ["Jun", "Facilities", "Services", "Clearwater Facility Services", 1405],
   ["Jun", "Administration", "Supplies", "Northgate Office Products", 390],
 ];
@@ -171,33 +171,33 @@ function datedExpenseSheet(): ExcelSheet {
 /* Module 4 capstone: the May expense log. */
 const DASH_EXPENSES: [string, string, string, string, number][] = [
   ["Apr", "Jobsite", "Supplies", "Lakeshore Hardware Supply", 1320],
-  ["Apr", "Nursing", "Supplies", "Lakeshore Hardware Supply", 740],
+  ["Apr", "Estimating", "Supplies", "Lakeshore Hardware Supply", 740],
   ["Apr", "Administration", "Services", "Brightway Office Supply", 285],
   ["Apr", "Facilities", "Utilities", "Northshore Electric Co-op", 1860],
-  ["Apr", "Jobsite", "Equipment", "Lumen Diagnostics", 2240],
-  ["Apr", "Nursing", "Staff Training", "Keystone Training Partners", 550],
-  ["Apr", "Administration", "Equipment", "Lumen Diagnostics", 690],
+  ["Apr", "Jobsite", "Equipment", "Lumen Tool Rental", 2240],
+  ["Apr", "Estimating", "Staff Training", "Keystone Training Partners", 550],
+  ["Apr", "Administration", "Equipment", "Lumen Tool Rental", 690],
   ["Apr", "Facilities", "Services", "Evergreen Building Services", 1275],
   ["Apr", "Jobsite", "Services", "Riverbend Laundry Service", 610],
   ["Apr", "Facilities", "Supplies", "Evergreen Building Services", 340],
-  ["Apr", "Nursing", "Services", "Riverbend Laundry Service", 415],
+  ["Apr", "Estimating", "Services", "Riverbend Laundry Service", 415],
   ["Apr", "Administration", "Staff Training", "Keystone Training Partners", 375],
   ["May", "Jobsite", "Supplies", "Lakeshore Hardware Supply", 1455],
-  ["May", "Nursing", "Supplies", "Lakeshore Hardware Supply", 805],
+  ["May", "Estimating", "Supplies", "Lakeshore Hardware Supply", 805],
   ["May", "Administration", "Supplies", "Brightway Office Supply", 310],
   ["May", "Facilities", "Utilities", "Northshore Electric Co-op", 1990],
-  ["May", "Jobsite", "Equipment", "Lumen Diagnostics", 1180],
-  ["May", "Nursing", "Equipment", "Lumen Diagnostics", 460],
+  ["May", "Jobsite", "Equipment", "Lumen Tool Rental", 1180],
+  ["May", "Estimating", "Equipment", "Lumen Tool Rental", 460],
   ["May", "Administration", "Services", "Brightway Office Supply", 295],
   ["May", "Facilities", "Services", "Evergreen Building Services", 1310],
   ["May", "Jobsite", "Services", "Riverbend Laundry Service", 640],
-  ["May", "Nursing", "Staff Training", "Keystone Training Partners", 550],
-  ["May", "Facilities", "Equipment", "Lumen Diagnostics", 2075],
+  ["May", "Estimating", "Staff Training", "Keystone Training Partners", 550],
+  ["May", "Facilities", "Equipment", "Lumen Tool Rental", 2075],
   ["May", "Jobsite", "Staff Training", "Keystone Training Partners", 800],
   ["May", "Administration", "Utilities", "Northshore Electric Co-op", 245],
 ];
 
-const DEPARTMENTS = ["Administration", "Facilities", "Jobsite", "Nursing"];
+const DEPARTMENTS = ["Administration", "Facilities", "Jobsite", "Estimating"];
 
 function dashExpenseSheet(): ExcelSheet {
   return {
@@ -396,12 +396,12 @@ const m3Sims: Record<string, SimDefinition[]> = {
                   [serial(10, 1), "Cut-resistant gloves, nitrile, medium", "Jobsite", "20", 9.6, "Keisha Morgan"],
                   [serial(10, 2), "Printer paper, 10 reams", "Office", "3", 44.99, "Daniel Okoro"],
                   [serial(10, 5), "Surface disinfectant spray", "Cleaning", "12", 6.9, "Priya Raman"],
-                  [serial(10, 7), "Gauze sponges 2x2", "Jobsite", "15", 5.45, "Keisha Morgan"],
+                  [serial(10, 7), "Drywall screws, 1 lb box", "Jobsite", "15", 5.45, "Keisha Morgan"],
                   [serial(10, 9), "Coffee pods, 48 count", "Break Room", "4", 24.99, "Marcus Webb"],
-                  ["Oct 14th", "Paper exam gowns", "Jobsite", "6", 21, "Daniel Okoro"],
+                  ["Oct 14th", "Disposable coveralls, pack", "Jobsite", "6", 21, "Daniel Okoro"],
                   [serial(10, 16), "Black ink pens, dozen", "Office", "5", 6.5, "Lucia Ferrante"],
                   [serial(10, 20), "Paper towels, case", "Cleaning", "4", 29.95, "Priya Raman"],
-                  [serial(10, 22), "Adhesive bandages, box", "Jobsite", "10", 3.2, "Marcus Webb"],
+                  [serial(10, 22), "First aid kit refills", "Jobsite", "10", 3.2, "Marcus Webb"],
                   [serial(10, 23), "Sticky notes, 12 pack", "Office", "2", 8.25, "Lucia Ferrante"],
                 ],
                 { header: true, colFmt: { A: DATE, E: MONEY } },
@@ -438,11 +438,11 @@ const m3Sims: Record<string, SimDefinition[]> = {
           steps: [{ action: { kind: "type", target: "A7", value: ["10/14/2026", "10/14/26"] } }],
         },
         {
-          instruction: "Enter a new order in row 12, pressing Tab between cells: 10/28/2026 in A12, \"Blood pressure cuff, adult\" in B12, \"Medical\" in C12, and 4 in D12.",
-          hint: "Click A12 and type 10/28/2026, press Tab, type the item, press Tab, type Medical, press Tab, type 4 and press Enter.",
+          instruction: "Enter a new order in row 12, pressing Tab between cells: 10/28/2026 in A12, \"Laser tape measure\" in B12, \"Jobsite\" in C12, and 4 in D12.",
+          hint: "Click A12 and type 10/28/2026, press Tab, type the item, press Tab, type Jobsite, press Tab, type 4 and press Enter.",
           steps: [
             { action: { kind: "type", target: "A12", value: ["10/28/2026", "10/28/26"] } },
-            { action: { kind: "type", target: "B12", value: "Blood pressure cuff, adult" } },
+            { action: { kind: "type", target: "B12", value: "Laser tape measure" } },
             { action: { kind: "type", target: "C12", value: "Jobsite" } },
             { action: { kind: "type", target: "D12", value: "4" } },
           ],
@@ -1303,7 +1303,7 @@ const m4Sims: Record<string, SimDefinition[]> = {
               ...grid(
                 "A1",
                 [
-                  ["Month", "Jobsite", "Nursing", "Administration", "Facilities"],
+                  ["Month", "Jobsite", "Estimating", "Administration", "Facilities"],
                   ["Jan", 4250, 2180, 1640, 2950],
                   ["Feb", 3980, 2240, 1580, 3120],
                   ["Mar", 4620, 2310, 1710, 2870],
@@ -1352,13 +1352,13 @@ const m4Sims: Record<string, SimDefinition[]> = {
           steps: [{ action: { kind: "command", id: "chart.style", value: "Style 2" } }],
         },
         {
-          instruction: "Show data labels on the Medical columns only, so the largest department's exact amounts are visible.",
-          hint: "Click the chart, then click one of the blue Medical columns: all six Medical columns are selected and nothing else. Chart Design tab › Add Chart Element › Data Labels. (Or right-click a Medical column › Add Data Labels.)",
+          instruction: "Show data labels on the Jobsite columns only, so the largest department's exact amounts are visible.",
+          hint: "Click the chart, then click one of the blue Jobsite columns: all six Jobsite columns are selected and nothing else. Chart Design tab › Add Chart Element › Data Labels. (Or right-click a Jobsite column › Add Data Labels.)",
           steps: [
             {
               action: { kind: "command", id: "chart.addElement", value: "Data Labels" },
               requires: { selection: "chart:c1.s1" },
-              selectHint: "Click the chart, then click a Medical (blue) column so only that series is selected.",
+              selectHint: "Click the chart, then click a Jobsite (blue) column so only that series is selected.",
             },
           ],
         },
@@ -1598,9 +1598,9 @@ const m4Sims: Record<string, SimDefinition[]> = {
           steps: [{ action: { kind: "dialog", id: "insertSlicer", values: { field: "Department" } }, requires: { sheet: "PT Analysis" } }],
         },
         {
-          instruction: "Use the slicer to show only the Medical department.",
-          hint: "Click Medical in the Department slicer.",
-          steps: [{ action: { kind: "command", id: "pivot.filter", value: "Department=Medical" }, requires: { sheet: "PT Analysis" } }],
+          instruction: "Use the slicer to show only the Jobsite department.",
+          hint: "Click Jobsite in the Department slicer.",
+          steps: [{ action: { kind: "command", id: "pivot.filter", value: "Department=Jobsite" }, requires: { sheet: "PT Analysis" } }],
         },
         {
           instruction: "Clear the Department slicer so every department shows again.",
@@ -1652,13 +1652,13 @@ const m4Sims: Record<string, SimDefinition[]> = {
       app: "excel",
       title: "Look up rates and label each appointment",
       scenario:
-        "The May appointment log needs three new columns before billing reviews it: each estimator's billing rate from the Rates sheet, a High, Medium or Low revenue label, and a flag for visit types that need an insurance check.",
+        "The May appointment log needs three new columns before billing reviews it: each estimator's billing rate from the Rates sheet, a High, Medium or Low revenue label, and a flag for visit types that need a deposit check.",
       fileName: "May Appointment Log.xlsx",
       minutes: 6,
       initial: {
         active: "Appointments",
         sheets: [
-          { name: "Appointments", colWidths: APPT_WIDTHS, rows: 20, cells: apptCells(["Lookup Rate", "Revenue Category", "Insurance Check"]) },
+          { name: "Appointments", colWidths: APPT_WIDTHS, rows: 20, cells: apptCells(["Lookup Rate", "Revenue Category", "Deposit Check"]) },
           {
             name: "Rates",
             colWidths: { A: 140, B: 90 },
@@ -1707,7 +1707,7 @@ const m4Sims: Record<string, SimDefinition[]> = {
           steps: [fill("G2", "G2:G16")],
         },
         {
-          instruction: "In H2, flag the visit for an insurance check when the type in D2 is \"New Customer\" or \"Subcontractor Visit\": =IF(OR(D2=\"New Customer\",D2=\"Subcontractor Visit\"),\"Verify\",\"OK\").",
+          instruction: "In H2, flag the visit for a deposit check when the type in D2 is \"New Customer\" or \"Subcontractor Visit\": =IF(OR(D2=\"New Customer\",D2=\"Subcontractor Visit\"),\"Verify\",\"OK\").",
           hint: "Click H2, type =IF(OR(D2=\"New Customer\",D2=\"Subcontractor Visit\"),\"Verify\",\"OK\") and press Enter. OR is true when either test is true.",
           steps: [
             {
@@ -1850,11 +1850,11 @@ const m4Sims: Record<string, SimDefinition[]> = {
       },
       tasks: [
         {
-          instruction: "Limit the Category cells B2:B16 to a drop-down list of Medical, Office, Cleaning, Break Room.",
-          hint: "Select B2:B16. Data tab › Data Tools group › Data Validation. Allow: List. Source: Medical,Office,Cleaning,Break Room. OK.",
+          instruction: "Limit the Category cells B2:B16 to a drop-down list of Jobsite, Office, Cleaning, Break Room.",
+          hint: "Select B2:B16. Data tab › Data Tools group › Data Validation. Allow: List. Source: Jobsite,Office,Cleaning,Break Room. OK.",
           steps: [
             {
-              action: { kind: "dialog", id: "dataValidation", values: { allow: "List", source: ["Medical,Office,Cleaning,Break Room", "Medical, Office, Cleaning, Break Room"] } },
+              action: { kind: "dialog", id: "dataValidation", values: { allow: "List", source: ["Jobsite,Office,Cleaning,Break Room", "Jobsite, Office, Cleaning, Break Room"] } },
               requires: { selection: "B2:B16" },
               selectHint: "Select the Category cells, B2:B16, first.",
             },
@@ -1971,14 +1971,14 @@ const m4Sims: Record<string, SimDefinition[]> = {
           steps: [{ action: { kind: "command", id: "table.name", value: "ExpenseData" }, requires: { selection: cells("A1:E26") }, selectHint: "Click a cell inside the table so the Table Design tab appears." }],
         },
         {
-          instruction: "Limit the Department cells B2:B26 to a drop-down list of Medical, Nursing, Administration, Facilities.",
-          hint: "Select B2:B26. Data tab › Data Validation. Allow: List. Source: Medical,Nursing,Administration,Facilities. OK.",
+          instruction: "Limit the Department cells B2:B26 to a drop-down list of Jobsite, Estimating, Administration, Facilities.",
+          hint: "Select B2:B26. Data tab › Data Validation. Allow: List. Source: Jobsite,Estimating,Administration,Facilities. OK.",
           steps: [
             {
               action: {
                 kind: "dialog",
                 id: "dataValidation",
-                values: { allow: "List", source: ["Medical,Nursing,Administration,Facilities", "Medical, Nursing, Administration, Facilities"] },
+                values: { allow: "List", source: ["Jobsite,Estimating,Administration,Facilities", "Jobsite, Estimating, Administration, Facilities"] },
               },
               requires: { selection: "B2:B26" },
               selectHint: "Select the Department cells, B2:B26, first.",
@@ -2087,7 +2087,7 @@ const m4Sims: Record<string, SimDefinition[]> = {
             table: { range: "A1:E26", style: "Table Style Medium 2", name: "ExpenseData" },
             filter: "A1:E26",
             validation: {
-              "B2:B26": { type: "List", list: ["Jobsite", "Nursing", "Administration", "Facilities"] },
+              "B2:B26": { type: "List", list: ["Jobsite", "Estimating", "Administration", "Facilities"] },
               "C2:C26": { type: "List", list: ["Supplies", "Equipment", "Services", "Utilities", "Staff Training"] },
               "E2:E26": { type: "Whole number", min: 1 },
             },
@@ -2145,11 +2145,11 @@ const m4Sims: Record<string, SimDefinition[]> = {
           ],
         },
         {
-          instruction: "Test the dashboard: on the Expense Data sheet, add a new record directly below the table in row 27: May, Nursing, Supplies, Lakeshore Hardware Supply, 425.",
-          hint: "Click the Expense Data tab and click A27. Type May, Tab, Nursing, Tab, Supplies, Tab, Lakeshore Hardware Supply, Tab, 425, Enter. The table grows to include the row.",
+          instruction: "Test the dashboard: on the Expense Data sheet, add a new record directly below the table in row 27: May, Estimating, Supplies, Lakeshore Hardware Supply, 425.",
+          hint: "Click the Expense Data tab and click A27. Type May, Tab, Estimating, Tab, Supplies, Tab, Lakeshore Hardware Supply, Tab, 425, Enter. The table grows to include the row.",
           steps: [
             { action: { kind: "type", target: "A27", value: "May" }, requires: { sheet: "Expense Data" }, selectHint: "Switch to the Expense Data sheet first." },
-            { action: { kind: "type", target: "B27", value: "Nursing" }, requires: { sheet: "Expense Data" } },
+            { action: { kind: "type", target: "B27", value: "Estimating" }, requires: { sheet: "Expense Data" } },
             { action: { kind: "type", target: "C27", value: "Supplies" }, requires: { sheet: "Expense Data" } },
             { action: { kind: "type", target: "D27", value: "Lakeshore Hardware Supply" }, requires: { sheet: "Expense Data" } },
             { action: { kind: "type", target: "E27", value: "425" }, requires: { sheet: "Expense Data" } },

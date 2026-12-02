@@ -6,7 +6,7 @@ import type { XDoc, XRun } from "@/components/sim/apps/word/model";
  *
  * Module 1 (Word Essentials) and Module 2 (Word Advanced) of the Office
  * Assistant Program. The course is set at Harborline Builders
- * (123 Lakeview Drive, Harborline, CA), with Renee Alvarez as the practice
+ * (418 Harbor Street, Freeport, NY), with Renee Alvarez as the office
  * manager. The documents here are deliberately different from the ms-office
  * Word sims. All people are fictional.
  */
@@ -29,13 +29,13 @@ function rowCells(id: string, row: number, cols: number): string[] {
 
 const LETTERHEAD: WordPara[] = [
   { id: "p1", bold: true, size: 16, color: "#1F4E79", spaceAfter: 0, text: "Harborline Builders" },
-  { id: "p2", size: 9, color: "#595959", text: "123 Lakeview Drive, Suite 200, Harborline, CA 90210 · Phone: (555) 234-5678 · Fax: (555) 234-5679" },
+  { id: "p2", size: 9, color: "#595959", text: "418 Harbor Street, Suite 200, Freeport, NY 11520 · Phone: (555) 234-5678 · Fax: (555) 234-5679" },
 ];
 
 /* ---------- Module 1 capstone: the records request letter ---------- */
 
 const RECORDS_BODY_1 =
-  "I am the office assistant at Harborline Builders. Our mutual customer, Mr. James Whitfield (DOB: March 12, 1965), is scheduled for a procedure at our office on November 19, 2026.";
+  "I am the office assistant at Harborline Builders. Our mutual customer, Mr. James Whitfield of 14 Bayview Avenue, Freeport, is scheduled to begin a kitchen renovation with us on November 19, 2026.";
 const RECORDS_BODY_3 =
   "Please send the records by November 6, 2026. You can fax them to (555) 234-5679 or mail them to the address above. Thank you for your help.";
 
@@ -61,16 +61,16 @@ const FAX_TEMPLATE: WordPara[] = [
 ];
 
 const FAX_NOTICE =
-  "CONFIDENTIAL: This fax may contain protected health information. If you received it in error, call (555) 234-5678 and destroy all copies.";
+  "CONFIDENTIAL: This fax may contain private customer information. If you received it in error, call (555) 234-5678 and destroy all copies.";
 
 /* ---------- Module 2 capstone: the fall newsletter ---------- */
 
-const NEWSLETTER_FLU =
-  "Free estimates are available now for everyone 6 months and older. Walk in Monday through Friday, 9:00 AM to 4:00 PM, or book a time through the customer portal. Most insurance plans cover the shot at no cost to you.";
+const NEWSLETTER_STORM =
+  "Storm season is here. Clear gutters and downspouts, trim branches that hang over the roof, and test your sump pump before the first big rain. Free storm-readiness checks are available Monday through Friday, 9:00 AM to 4:00 PM; book a time through the customer portal.";
 const NEWSLETTER_HOURS =
   "Starting November 2, we are open Monday through Friday, 8:00 AM to 6:00 PM, and Saturday, 9:00 AM to 1:00 PM. We will close at 2:00 PM on December 24 and December 31.";
-const NEWSLETTER_WELLNESS =
-  "Dress in layers, wash your hands often for at least 20 seconds, and stay home when you are sick. Call us before you visit if you have a fever.";
+const NEWSLETTER_WINTER =
+  "Keep the heat at 55°F or higher when you travel, open the cabinet doors under sinks on outside walls during a hard freeze, and learn where your main water shut-off valve is. Call us before a small leak becomes a big one.";
 
 export const wordSims: Record<string, SimDefinition[]> = {
   /* ================================================================ */
@@ -188,14 +188,14 @@ export const wordSims: Record<string, SimDefinition[]> = {
           ...LETTERHEAD,
           { id: "p3", text: "October 20, 2026" },
           { id: "p4", spaceAfter: 0, text: "Ms. Denise Carter" },
-          { id: "p5", text: "88 Willow Lane, Harborline, CA 90211" },
+          { id: "p5", text: "88 Willow Lane, Freeport, NY 11520" },
           { id: "p6", text: "Re: Welcome to Harborline Builders" },
           { id: "p7", text: "Dear Ms. Carter:" },
           {
             id: "p8",
             lineSpacing: 1,
             spaceAfter: 0,
-            text: "Thank you for choosing Harborline Builders for your care. Your first appointment is with Sarah Chen on Tuesday, November 3, at 10:00 AM. Please arrive 15 minutes early so we can complete your registration.",
+            text: "Thank you for choosing Harborline Builders for your project. Your design consultation is with Sarah Chen on Tuesday, November 3, at 10:00 AM. Please arrive 15 minutes early so we can set up your customer account.",
           },
           {
             id: "p9",
@@ -204,7 +204,7 @@ export const wordSims: Record<string, SimDefinition[]> = {
             color: "#7030A0",
             lineSpacing: 1,
             spaceAfter: 0,
-            text: "Bring your signed contract, a photo ID, and a list of the medications you take, including vitamins and supplements. If you have records from another estimator, bring those as well.",
+            text: "Bring your signed contract, a photo ID, and any photos or measurements of the space. If you have plans or permits from earlier work on the house, bring those as well.",
           },
           {
             id: "p10",
@@ -537,7 +537,7 @@ export const wordSims: Record<string, SimDefinition[]> = {
           { id: "p11", text: "Mail or hand the copies to the requester within 15 business days." },
           { id: "p12", style: "Heading 1", text: "What the Requester Must Provide" },
           { id: "p13", text: "Signed authorization form" },
-          { id: "p14", text: "Signature of the customer or legal guardian" },
+          { id: "p14", text: "Signature of the homeowner named on the contract" },
           { id: "p15", text: "Date the form was signed" },
           { id: "p16", text: "Valid photo ID" },
           { id: "p17", text: "Payment for copies, if the request is more than 50 pages" },
@@ -628,7 +628,7 @@ export const wordSims: Record<string, SimDefinition[]> = {
       app: "word",
       title: "Format the records request to Patricia Yuen",
       scenario:
-        "Your supervisor asked you to request James Whitfield's records from Patricia Yuen at Riverside Family Practice before his procedure. The draft has every part of a block-format letter, but it fails the company's formatting checklist. Fix each item so the letter can go out on letterhead today.",
+        "Your supervisor asked you to request the electrical records for James Whitfield's home from Patricia Yuen at Riverside Electric before his kitchen job starts. The draft has every part of a block-format letter, but it fails the company's formatting checklist. Fix each item so the letter can go out on letterhead today.",
       fileName: "Records Request - Whitfield (draft).docx",
       minutes: 6,
       initial: {
@@ -637,11 +637,11 @@ export const wordSims: Record<string, SimDefinition[]> = {
           { ...LETTERHEAD[0], font: "Cambria" },
           { ...LETTERHEAD[1], font: "Cambria" },
           { id: "p3", text: "10/20/26" },
-          { id: "p4", font: "Cambria", spaceAfter: 0, text: "Patricia Yuen, MD" },
-          { id: "p5", font: "Cambria", spaceAfter: 0, text: "Riverside Family Practice" },
+          { id: "p4", font: "Cambria", spaceAfter: 0, text: "Patricia Yuen, Office Manager" },
+          { id: "p5", font: "Cambria", spaceAfter: 0, text: "Riverside Electric" },
           { id: "p6", font: "Cambria", spaceAfter: 0, text: "445 Riverside Ave, Suite 100" },
-          { id: "p7", font: "Cambria", text: "Riverside, CA 91501" },
-          { id: "p8", text: "Re: Customer James Whitfield - Job Files Request" },
+          { id: "p7", font: "Cambria", text: "Oceanside, NY 11572" },
+          { id: "p8", text: "Re: Customer James Whitfield - Electrical Records Request" },
           { id: "p9", text: "Dear Patricia Yuen:" },
           { id: "p10", font: "Cambria", lineSpacing: 1.5, spaceAfter: 0, text: RECORDS_BODY_1 },
           {
@@ -649,7 +649,7 @@ export const wordSims: Record<string, SimDefinition[]> = {
             font: "Cambria",
             lineSpacing: 1.5,
             spaceAfter: 0,
-            text: "To prepare for his procedure, please send his complete job files from the past 24 months, including inspection results, imaging reports, and a current medication list.",
+            text: "To plan the new circuits, please send the electrical records for his home from the past 24 months, including the panel upgrade permit, the final inspection report, and your load calculation.",
           },
           { id: "p12", font: "Cambria", lineSpacing: 1.5, spaceAfter: 0, text: RECORDS_BODY_3 },
           { id: "p13", text: "Sincerely," },
@@ -727,7 +727,7 @@ export const wordSims: Record<string, SimDefinition[]> = {
           ],
         },
         {
-          instruction: "Bold the subject line, “Re: Customer James Whitfield - Job Files Request”.",
+          instruction: "Bold the subject line, “Re: Customer James Whitfield - Electrical Records Request”.",
           hint: "Click the subject line. Home tab › Font group › Bold (or Ctrl+B).",
           steps: [
             {
@@ -753,11 +753,11 @@ export const wordSims: Record<string, SimDefinition[]> = {
           { ...LETTERHEAD[0], align: "center" },
           { ...LETTERHEAD[1], align: "center" },
           { id: "p3", text: "October 20, 2026" },
-          { id: "p4", spaceAfter: 0, text: "Patricia Yeun, MD" },
-          { id: "p5", spaceAfter: 0, text: "Riverside Family Practice" },
+          { id: "p4", spaceAfter: 0, text: "Patricia Yeun, Office Manager" },
+          { id: "p5", spaceAfter: 0, text: "Riverside Electric" },
           { id: "p6", spaceAfter: 0, text: "445 Riverside Ave, Suite 100" },
-          { id: "p7", text: "Riverside, CA 91501" },
-          { id: "p8", bold: true, text: "Re: Customer James Whitfield - Job Files Request" },
+          { id: "p7", text: "Oceanside, NY 11572" },
+          { id: "p8", bold: true, text: "Re: Customer James Whitfield - Electrical Records Request" },
           { id: "p9", text: "Dear Patricia Yeun:" },
           { id: "p10", lineSpacing: 1, spaceAfter: 12, text: RECORDS_BODY_1 },
           {
@@ -765,9 +765,9 @@ export const wordSims: Record<string, SimDefinition[]> = {
             lineSpacing: 1,
             spaceAfter: 12,
             runs: [
-              { text: "To prepare for his procedure, please send his complete medical " },
+              { text: "To plan the new circuits, please send the electrical " },
               { id: "r1", text: "reccords", misspelled: true, suggestions: ["records", "recorders", "recodes"] },
-              { text: " from the past 24 months, including inspection results, imaging reports, and a current medication list." },
+              { text: " for his home from the past 24 months, including the panel upgrade permit, the final inspection report, and your load calculation." },
             ],
           },
           { id: "p12", lineSpacing: 1, spaceAfter: 12, text: RECORDS_BODY_3 },
@@ -798,7 +798,7 @@ export const wordSims: Record<string, SimDefinition[]> = {
           ],
         },
         {
-          instruction: "The estimator's last name is misspelled “Yeun” in the inside address and in the greeting. Replace every “Yeun” in the letter with “Yuen”.",
+          instruction: "The office manager's last name is misspelled “Yeun” in the inside address and in the greeting. Replace every “Yeun” in the letter with “Yuen”.",
           hint: "Home tab › Editing group › Replace (or Ctrl+H). Find what: Yeun. Replace with: Yuen. Replace All. Word should report 2 replacements.",
           steps: [{ action: { kind: "dialog", id: "replace", values: { find: "Yeun", replace: "Yuen" } } }],
         },
@@ -862,16 +862,16 @@ export const wordSims: Record<string, SimDefinition[]> = {
       initial: {
         merge: {
           recipients: [
-            { First_Name: "Angela", Last_Name: "Brooks", Address: "14 Maple Court", City: "Harborline", State: "CA", ZIP: "90211", Visit_Date: "November 2, 2026", Visit_Time: "9:30 AM", Estimator: "Ravi Patel" },
-            { First_Name: "Luis", Last_Name: "Ortega", Address: "302 Cedar Street", City: "Harborline", State: "CA", ZIP: "90210", Visit_Date: "November 2, 2026", Visit_Time: "11:00 AM", Estimator: "Sarah Chen" },
-            { First_Name: "Mei", Last_Name: "Tanaka", Address: "57 Harbor View Road", City: "Harborline", State: "CA", ZIP: "90212", Visit_Date: "November 3, 2026", Visit_Time: "2:15 PM", Estimator: "Femi Okafor" },
-            { First_Name: "Robert", Last_Name: "Haynes", Address: "9 Orchard Lane", City: "Harborline", State: "CA", ZIP: "90211", Visit_Date: "November 4, 2026", Visit_Time: "10:45 AM", Estimator: "Sarah Chen" },
-            { First_Name: "Nadia", Last_Name: "Nwosu", Address: "1200 Lakeview Drive, Apt 3", City: "Harborline", State: "CA", ZIP: "90210", Visit_Date: "November 5, 2026", Visit_Time: "3:30 PM", Estimator: "Ravi Patel" },
+            { First_Name: "Angela", Last_Name: "Brooks", Address: "14 Maple Court", City: "Freeport", State: "NY", ZIP: "11520", Visit_Date: "November 2, 2026", Visit_Time: "9:30 AM", Estimator: "Ravi Patel" },
+            { First_Name: "Luis", Last_Name: "Ortega", Address: "302 Cedar Street", City: "Freeport", State: "NY", ZIP: "11520", Visit_Date: "November 2, 2026", Visit_Time: "11:00 AM", Estimator: "Sarah Chen" },
+            { First_Name: "Mei", Last_Name: "Tanaka", Address: "57 Harbor View Road", City: "Freeport", State: "NY", ZIP: "11520", Visit_Date: "November 3, 2026", Visit_Time: "2:15 PM", Estimator: "Femi Okafor" },
+            { First_Name: "Robert", Last_Name: "Haynes", Address: "9 Orchard Lane", City: "Freeport", State: "NY", ZIP: "11520", Visit_Date: "November 4, 2026", Visit_Time: "10:45 AM", Estimator: "Sarah Chen" },
+            { First_Name: "Nadia", Last_Name: "Nwosu", Address: "1200 Lakeview Drive, Apt 3", City: "Freeport", State: "NY", ZIP: "11520", Visit_Date: "November 5, 2026", Visit_Time: "3:30 PM", Estimator: "Ravi Patel" },
           ],
         },
         paragraphs: [
           { id: "p1", bold: true, size: 14, color: "#1F4E79", spaceAfter: 0, text: "Harborline Builders" },
-          { id: "p2", size: 9, color: "#595959", text: "123 Lakeview Drive, Suite 200 · Harborline, CA 90210 · (555) 234-5678" },
+          { id: "p2", size: 9, color: "#595959", text: "418 Harbor Street, Suite 200 · Freeport, NY 11520 · (555) 234-5678" },
           { id: "p3", text: "October 20, 2026" },
           { id: "p4", runs: [{ text: "Dear " }, { id: "r1", text: "[First name]" }, { text: "," }] },
           {
@@ -975,7 +975,7 @@ export const wordSims: Record<string, SimDefinition[]> = {
       app: "word",
       title: "Finish the front desk operations manual",
       scenario:
-        "The front desk operations manual is written. Before Renee Alvarez gives it to new staff, it needs the company name on every page except the cover, page numbers, an automatic table of contents that stays current, and a footnote that cites the privacy rule behind one of the procedures.",
+        "The front desk operations manual is written. Before Renee Alvarez gives it to new staff, it needs the company name on every page except the cover, page numbers, an automatic table of contents that stays current, and a footnote that cites the New York law behind one of the procedures.",
       fileName: "Front Desk Operations Manual.docx",
       minutes: 6,
       initial: {
@@ -986,18 +986,18 @@ export const wordSims: Record<string, SimDefinition[]> = {
           { id: "p4", text: "" },
           { id: "p5", kind: "pageBreak" },
           { id: "p6", style: "Heading 1", text: "Customer Showroom Procedures" },
-          { id: "p7", text: "Greet each customer within 30 seconds of arrival, confirm their name and date of birth, and check that their address and insurance are current." },
-          { id: "p8", style: "Heading 2", text: "Verifying Insurance" },
-          { id: "p9", text: "Verify coverage in the job management system before the customer is roomed. If coverage is inactive, ask the customer to speak with billing." },
+          { id: "p7", text: "Greet each customer within 30 seconds of arrival, confirm their name and the job address, and check that their phone number and email are current." },
+          { id: "p8", style: "Heading 2", text: "Checking the Job Status" },
+          { id: "p9", text: "Check the job's status in JobTrack before the customer meets the estimator. If a payment is overdue, ask the customer to speak with billing." },
           { id: "p10", style: "Heading 1", text: "Phone Calls" },
-          { id: "p11", text: "Answer by the third ring with the company name and your first name. Never leave test results or a diagnosis in a voicemail." },
+          { id: "p11", text: "Answer by the third ring with the company name and your first name. Never leave a gate code, an alarm code, or a balance due in a voicemail." },
           { id: "p12", style: "Heading 1", text: "Records Management" },
           {
             id: "p13",
-            runs: [{ text: "Log every records request on the day it arrives. " }, { id: "r1", text: "Release only the minimum information needed for the purpose of the request." }],
+            runs: [{ text: "Log every records request on the day it arrives. " }, { id: "r1", text: "Shred or erase customer records once they are no longer needed, so no one can read or reconstruct them." }],
           },
           { id: "p14", style: "Heading 2", text: "Storing Paper Records" },
-          { id: "p15", text: "Paper records stay in the locked records room. Return any chart you take out before the end of your shift." },
+          { id: "p15", text: "Paper records stay in the locked records room. Return any job folder you take out before the end of your shift." },
           { id: "p16", style: "Heading 1", text: "Appointment Scheduling" },
           { id: "p17", text: "Book new customers for 40 minutes and returning customers for 20 minutes. Leave two open slots each afternoon for same-day repair calls." },
         ],
@@ -1039,23 +1039,23 @@ export const wordSims: Record<string, SimDefinition[]> = {
           ],
         },
         {
-          instruction: "Insert a footnote at the end of the sentence “Release only the minimum information needed for the purpose of the request.” In the footnote, type “45 CFR 164.502(b), the HIPAA minimum necessary standard.”",
+          instruction: "Insert a footnote at the end of the sentence “Shred or erase customer records once they are no longer needed, so no one can read or reconstruct them.” In the footnote, type “N.Y. Gen. Bus. Law § 899-bb, the SHIELD Act data security rule.”",
           hint: "Click the sentence. References tab › Footnotes group › Insert Footnote (or press Alt+Ctrl+F). Word puts the cursor in the new footnote at the bottom of the page: type the citation and press Enter.",
           steps: [
             {
               action: { kind: "command", id: "references.footnote" },
               requires: { selection: ["p13.r1", "p13"] },
-              selectHint: "Click the sentence that begins “Release only the minimum information” first.",
+              selectHint: "Click the sentence that begins “Shred or erase customer records” first.",
             },
             {
               action: {
                 kind: "type",
                 target: "footnote:1",
                 value: [
-                  "45 CFR 164.502(b), the HIPAA minimum necessary standard.",
-                  "45 CFR 164.502(b), the HIPAA minimum necessary standard",
-                  "45 CFR § 164.502(b), the HIPAA minimum necessary standard.",
-                  "45 CFR § 164.502(b), the HIPAA minimum necessary standard",
+                  "N.Y. Gen. Bus. Law § 899-bb, the SHIELD Act data security rule.",
+                  "N.Y. Gen. Bus. Law § 899-bb, the SHIELD Act data security rule",
+                  "N.Y. Gen. Bus. Law 899-bb, the SHIELD Act data security rule.",
+                  "N.Y. Gen. Bus. Law 899-bb, the SHIELD Act data security rule",
                 ],
               },
             },
@@ -1203,24 +1203,24 @@ export const wordSims: Record<string, SimDefinition[]> = {
       app: "word",
       title: "Comment on and finalize the privacy notice",
       scenario:
-        "Renee Alvarez and Victor Osei, the compliance officer, left comments on the draft Notice of Privacy Practices. Add your own question, answer and close out theirs, compare the notice with a copy someone edited without tracking, and then prepare the clean version that will be posted for customers.",
-      fileName: "Notice of Privacy Practices - Draft 3.docx",
+        "Renee Alvarez and Victor Osei, the compliance officer, left comments on the draft Customer Privacy Notice. Add your own question, answer and close out theirs, compare the notice with a copy someone edited without tracking, and then prepare the clean version that will be posted for customers.",
+      fileName: "Customer Privacy Notice - Draft 3.docx",
       minutes: 5,
       initial: {
         paragraphs: [
-          { id: "p1", style: "Title", text: "Notice of Privacy Practices" },
+          { id: "p1", style: "Title", text: "Customer Privacy Notice" },
           { id: "p2", style: "Subtitle", text: "Harborline Builders · Draft 3" },
           { id: "p3", style: "Heading 1", text: "How We Use Your Information" },
           {
             id: "p4",
-            text: "We use your health information to treat you, to bill for your care, and to run our practice.",
-            comment: { author: "Renee Alvarez", text: "Should we give customers an example of what “run our practice” means?" },
+            text: "We use your contact and payment information to schedule and complete your project, to bill you, and to run our business.",
+            comment: { author: "Renee Alvarez", text: "Should we give customers an example of what “run our business” means?" },
           },
           { id: "p5", style: "Heading 1", text: "Your Rights" },
           {
             id: "p6",
-            text: "You may ask for a copy of your records, ask us to correct them, and ask for a list of the people and organizations we have shared them with.",
-            comment: { author: "Victor Osei", text: "Added the right to a list of disclosures, as we discussed. Done." },
+            text: "You may ask what information we keep about you, ask us to correct it, and ask which subcontractors and suppliers we have shared it with.",
+            comment: { author: "Victor Osei", text: "Added the right to know who we shared it with, as we discussed. Done." },
           },
           { id: "p7", style: "Heading 1", text: "Contact Us" },
           { id: "p8", runs: [{ text: "Questions about this notice go to our privacy officer at " }, { id: "r1", text: "(555) 234-5678" }, { text: "." }] },
@@ -1294,9 +1294,9 @@ export const wordSims: Record<string, SimDefinition[]> = {
     {
       id: "oa-word-m2-templates-1",
       app: "word",
-      title: "Build the practice fax cover sheet template",
+      title: "Build the company fax cover sheet template",
       scenario:
-        "The front desk faxes insurers and subcontractors every day, and each person builds the cover sheet differently. Start from Word's fax cover sheet, fill in what is the same on every fax, add the company's saved confidentiality notice, turn the recipient lines into form fields, and protect and save it as a template so no one can overwrite it by accident.",
+        "The front desk faxes building departments and subcontractors every day, and each person builds the cover sheet differently. Start from Word's fax cover sheet, fill in what is the same on every fax, add the company's saved confidentiality notice, turn the recipient lines into form fields, and protect and save it as a template so no one can overwrite it by accident.",
       fileName: "Document1.docx",
       minutes: 7,
       initial: {
@@ -1308,7 +1308,7 @@ export const wordSims: Record<string, SimDefinition[]> = {
             gallery: "AutoText",
             paras: [{ id: "at1", italic: true, size: 9, text: FAX_NOTICE }],
           },
-          { name: "Harborline Address", gallery: "AutoText", text: "123 Lakeview Drive, Suite 200, Harborline, CA 90210" },
+          { name: "Harborline Address", gallery: "AutoText", text: "418 Harbor Street, Suite 200, Freeport, NY 11520" },
         ],
       } as XDoc,
       tasks: [
@@ -1388,7 +1388,7 @@ export const wordSims: Record<string, SimDefinition[]> = {
           steps: [{ action: { kind: "dialog", id: "file.saveAs", values: { name: "Harborline Fax Cover Sheet", format: "Word Template (*.dotx)" } } }],
         },
         {
-          instruction: "Open the Proofing settings in Word Options, where you set up AutoCorrect shortcuts such as “lma” for Harborline Builders.",
+          instruction: "Open the Proofing settings in Word Options, where you set up AutoCorrect shortcuts such as “hbx” for Harborline Builders.",
           hint: "File tab › Options › Proofing. (In Word, click AutoCorrect Options… on that page to add an entry.)",
           steps: [{ action: { kind: "command", id: "file.options", value: "Proofing" } }],
         },
@@ -1402,8 +1402,8 @@ export const wordSims: Record<string, SimDefinition[]> = {
       app: "word",
       title: "Review the fall newsletter draft",
       scenario:
-        "The fall issue of Customer Health Quarterly came back from Renee Alvarez with tracked changes and a comment. Set up the headings and the contents list, act on each of her changes, answer her question, and make sure the contents list matches the final headings.",
-      fileName: "Customer Health Quarterly - Fall 2026 (draft).docx",
+        "The fall issue of Home Care Quarterly came back from Renee Alvarez with tracked changes and a comment. Set up the headings and the contents list, act on each of her changes, answer her question, and make sure the contents list matches the final headings.",
+      fileName: "Home Care Quarterly - Fall 2026 (draft).docx",
       minutes: 7,
       initial: {
         paragraphs: [
@@ -1413,16 +1413,16 @@ export const wordSims: Record<string, SimDefinition[]> = {
             size: 24,
             color: "#1F4E79",
             spaceAfter: 0,
-            runs: [{ text: "Customer Health Quarterly" }, { text: " · Fall 2026 · Volume 3", ins: true }],
+            runs: [{ text: "Home Care Quarterly" }, { text: " · Fall 2026 · Volume 3", ins: true }],
           },
-          { id: "p2", size: 10, color: "#595959", text: "Harborline Builders · 123 Lakeview Drive, Harborline, CA 90210 · (555) 234-5678" },
+          { id: "p2", size: 10, color: "#595959", text: "Harborline Builders · 418 Harbor Street, Freeport, NY 11520 · (555) 234-5678" },
           { id: "p3", runs: [{ text: "Dear " }, { id: "r1", text: "[First name]" }, { text: "," }] },
           { id: "p4", text: "" },
           { id: "p5", bold: true, size: 14, text: "Storm Season Reminders" },
           {
             id: "p6",
-            text: NEWSLETTER_FLU,
-            comment: { author: "Renee Alvarez", text: "Has an estimator approved this clinical content? We can't send health advice without that." },
+            text: NEWSLETTER_STORM,
+            comment: { author: "Renee Alvarez", text: "Has a project manager approved this advice? We can't send repair advice to customers without that." },
           },
           {
             id: "p7",
@@ -1437,7 +1437,7 @@ export const wordSims: Record<string, SimDefinition[]> = {
               { text: " We will close at 2:00 PM on December 24 and December 31.", ins: true },
             ],
           },
-          { id: "p9", bold: true, size: 14, text: "Winter Wellness Tip" },
+          { id: "p9", bold: true, size: 14, text: "Winter Home Tip" },
           {
             id: "p10",
             runs: [
@@ -1451,13 +1451,13 @@ export const wordSims: Record<string, SimDefinition[]> = {
       },
       tasks: [
         {
-          instruction: "Apply the Heading 1 style to the three article titles: “Storm Season Reminders”, the office hours title, and “Winter Wellness Tip”.",
+          instruction: "Apply the Heading 1 style to the three article titles: “Storm Season Reminders”, the office hours title, and “Winter Home Tip”.",
           hint: "Click each article title, then Home tab › Styles gallery › Heading 1 (or press Ctrl+Alt+1).",
           anyOrder: true,
           steps: [
             { action: { kind: "command", id: "home.style", value: "Heading 1" }, requires: { selection: "p5" }, selectHint: "Click “Storm Season Reminders”, then apply Heading 1." },
             { action: { kind: "command", id: "home.style", value: "Heading 1" }, requires: { selection: "p7" }, selectHint: "Click the office hours title, then apply Heading 1." },
-            { action: { kind: "command", id: "home.style", value: "Heading 1" }, requires: { selection: "p9" }, selectHint: "Click “Winter Wellness Tip”, then apply Heading 1." },
+            { action: { kind: "command", id: "home.style", value: "Heading 1" }, requires: { selection: "p9" }, selectHint: "Click “Winter Home Tip”, then apply Heading 1." },
           ],
         },
         {
@@ -1473,7 +1473,7 @@ export const wordSims: Record<string, SimDefinition[]> = {
         },
         {
           instruction: "Accept Renee's change to the newsletter title at the top of the page.",
-          hint: "Click the title “Customer Health Quarterly”. Review tab › Changes group › Accept arrow › Accept This Change.",
+          hint: "Click the title “Home Care Quarterly”. Review tab › Changes group › Accept arrow › Accept This Change.",
           steps: [
             {
               action: { kind: "command", id: "review.accept", value: ["Accept This Change", "Accept and Move to Next"] },
@@ -1494,7 +1494,7 @@ export const wordSims: Record<string, SimDefinition[]> = {
           ],
         },
         {
-          instruction: "Reply to Renee's comment on the flu article with “Yes. Sarah Chen approved this article on October 19.”",
+          instruction: "Reply to Renee's comment on the storm article with “Yes. Sarah Chen approved this article on October 19.”",
           hint: "Click Renee's comment card in the margin, type the reply in its Reply box, and press Enter.",
           steps: [
             {
@@ -1527,21 +1527,21 @@ export const wordSims: Record<string, SimDefinition[]> = {
       title: "Merge and deliver the fall newsletter",
       scenario:
         "The fall newsletter is approved. Lay the articles out in newsletter columns, personalize the greeting for each customer with mail merge, check the results, and deliver a PDF. Then save the layout as a template for the winter issue.",
-      fileName: "Customer Health Quarterly - Fall 2026.docx",
+      fileName: "Home Care Quarterly - Fall 2026.docx",
       minutes: 7,
       initial: {
         merge: {
           recipients: [
-            { First_Name: "Carmen", Last_Name: "Delgado", Address: "41 Birch Street", City: "Harborline", State: "CA", ZIP: "90210" },
-            { First_Name: "Samuel", Last_Name: "Price", Address: "780 Shoreline Drive", City: "Harborline", State: "CA", ZIP: "90211" },
-            { First_Name: "Hana", Last_Name: "Kim", Address: "16 Juniper Way", City: "Harborline", State: "CA", ZIP: "90212" },
-            { First_Name: "Oscar", Last_Name: "Bennett", Address: "233 Pine Avenue, Apt 2B", City: "Harborline", State: "CA", ZIP: "90210" },
-            { First_Name: "Tamara", Last_Name: "Wells", Address: "5 Lighthouse Road", City: "Harborline", State: "CA", ZIP: "90211" },
+            { First_Name: "Carmen", Last_Name: "Delgado", Address: "41 Birch Street", City: "Freeport", State: "NY", ZIP: "11520" },
+            { First_Name: "Samuel", Last_Name: "Price", Address: "780 Shoreline Drive", City: "Freeport", State: "NY", ZIP: "11520" },
+            { First_Name: "Hana", Last_Name: "Kim", Address: "16 Juniper Way", City: "Freeport", State: "NY", ZIP: "11520" },
+            { First_Name: "Oscar", Last_Name: "Bennett", Address: "233 Pine Avenue, Apt 2B", City: "Freeport", State: "NY", ZIP: "11520" },
+            { First_Name: "Tamara", Last_Name: "Wells", Address: "5 Lighthouse Road", City: "Freeport", State: "NY", ZIP: "11520" },
           ],
         },
         paragraphs: [
-          { id: "p1", bold: true, size: 24, color: "#1F4E79", spaceAfter: 0, text: "Customer Health Quarterly · Fall 2026 · Volume 3" },
-          { id: "p2", size: 10, color: "#595959", text: "Harborline Builders · 123 Lakeview Drive, Harborline, CA 90210 · (555) 234-5678" },
+          { id: "p1", bold: true, size: 24, color: "#1F4E79", spaceAfter: 0, text: "Home Care Quarterly · Fall 2026 · Volume 3" },
+          { id: "p2", size: 10, color: "#595959", text: "Harborline Builders · 418 Harbor Street, Freeport, NY 11520 · (555) 234-5678" },
           { id: "p3", runs: [{ text: "Dear " }, { id: "r1", text: "[First name]" }, { text: "," }] },
           {
             id: "toc1",
@@ -1550,15 +1550,15 @@ export const wordSims: Record<string, SimDefinition[]> = {
             entries: [
               { id: "p5", text: "Storm Season Reminders", level: 1 },
               { id: "p7", text: "Winter Office Hours", level: 1 },
-              { id: "p9", text: "Winter Wellness Tip", level: 1 },
+              { id: "p9", text: "Winter Home Tip", level: 1 },
             ],
           } as WordPara,
           { id: "p5", style: "Heading 1", text: "Storm Season Reminders" },
-          { id: "p6", text: NEWSLETTER_FLU },
+          { id: "p6", text: NEWSLETTER_STORM },
           { id: "p7", style: "Heading 1", text: "Winter Office Hours" },
           { id: "p8", text: NEWSLETTER_HOURS },
-          { id: "p9", style: "Heading 1", text: "Winter Wellness Tip" },
-          { id: "p10", text: NEWSLETTER_WELLNESS },
+          { id: "p9", style: "Heading 1", text: "Winter Home Tip" },
+          { id: "p10", text: NEWSLETTER_WINTER },
           { id: "p11", italic: true, text: "Questions? Call the front desk at (555) 234-5678." },
         ],
       },
@@ -1616,9 +1616,9 @@ export const wordSims: Record<string, SimDefinition[]> = {
           ],
         },
         {
-          instruction: "Save the newsletter as a Word Template named “Customer Health Quarterly Template” for next quarter.",
-          hint: "File tab › Save As › This PC › File name: Customer Health Quarterly Template › File type: Word Template (*.dotx) › Save.",
-          steps: [{ action: { kind: "dialog", id: "file.saveAs", values: { name: "Customer Health Quarterly Template", format: "Word Template (*.dotx)" } } }],
+          instruction: "Save the newsletter as a Word Template named “Home Care Quarterly Template” for next quarter.",
+          hint: "File tab › Save As › This PC › File name: Home Care Quarterly Template › File type: Word Template (*.dotx) › Save.",
+          steps: [{ action: { kind: "dialog", id: "file.saveAs", values: { name: "Home Care Quarterly Template", format: "Word Template (*.dotx)" } } }],
         },
       ],
     },

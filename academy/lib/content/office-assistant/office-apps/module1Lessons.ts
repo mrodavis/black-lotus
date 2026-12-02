@@ -127,7 +127,7 @@ export const module1Lessons: Lesson[] = [
               "Creating a new document: Click File > New, then choose 'Blank Document' to start from scratch, or browse the template gallery to start with a pre-built layout. The keyboard shortcut Ctrl+N opens a new blank document instantly without navigating the Ribbon, which is the fastest method when you need a clean page quickly.",
               "Saving for the first time: Press Ctrl+S or click File > Save As to choose a file name and location. Always give your document a clear, descriptive name — not 'Document1' or 'Untitled.' A file named 'Customer Welcome Letter – Harborline Builders – May 2025' is findable, professional, and self-explanatory to anyone who opens the shared drive.",
               "The .docx format is Word's default and keeps all formatting, styles, and editing features intact. Use .docx when you need to share a document with someone who will edit it, or when you are saving a working draft. This is the format to use for internal files like templates, drafts, and staff documents.",
-              "PDF format locks the document's appearance so it looks identical on any device regardless of what software the recipient has. Use File > Export > Create PDF/XPS to save as PDF. Always save customer-facing letters, signed forms, and external communications as PDFs to ensure professional consistency — a letter that reflows or loses formatting because the recipient has a different version of Word reflects poorly on the practice.",
+              "PDF format locks the document's appearance so it looks identical on any device regardless of what software the recipient has. Use File > Export > Create PDF/XPS to save as PDF. Always save customer-facing letters, signed forms, and external communications as PDFs to ensure professional consistency — a letter that reflows or loses formatting because the recipient has a different version of Word reflects poorly on the company.",
               "AutoSave and AutoRecover: Word automatically saves a recovery version of your document every 10 minutes by default (adjustable in File > Options > Save). If Word crashes or your computer loses power, AutoRecover will offer to restore your last auto-saved version when you reopen Word. You should still save manually with Ctrl+S frequently — AutoRecover is a backup, not a substitute for saving.",
             ],
           },
@@ -150,7 +150,7 @@ export const module1Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "In a construction office, every document you create may contain protected health information (PHI) subject to HIPAA regulations. Never save customer documents to a personal USB drive, email them from a personal account, or store them in a personal cloud folder. Always use the company's designated network drives or approved cloud storage. When in doubt about where a file should be saved, ask your supervisor before creating or saving it — the consequence of a HIPAA breach is severe for both the practice and the customers it serves.",
+            text: "In a construction office, many documents you create contain private customer information: home addresses, access codes, and payment details. Never save customer documents to a personal USB drive, email them from a personal account, or store them in a personal cloud folder. Always use the company's designated network drives or approved cloud storage. When in doubt about where a file should be saved, ask your supervisor before creating or saving it because a leak of customer information is costly for both the company and the customers it serves.",
           },
         ],
       },
@@ -263,7 +263,7 @@ export const module1Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "Your supervisor at Harborline Builders has asked you to reformat a customer welcome letter that was typed in a hurry — the font is inconsistent, the spacing looks cramped, and the margins are too narrow to look professional. Before you can print and mail 50 copies, the letter needs to look polished. In this lesson, you will learn every formatting tool you need to transform a sloppy draft into a document that represents the practice with professionalism.",
+            text: "Your supervisor at Harborline Builders has asked you to reformat a customer welcome letter that was typed in a hurry — the font is inconsistent, the spacing looks cramped, and the margins are too narrow to look professional. Before you can print and mail 50 copies, the letter needs to look polished. In this lesson, you will learn every formatting tool you need to transform a sloppy draft into a document that represents the company with professionalism.",
           },
         ],
       },
@@ -272,7 +272,7 @@ export const module1Lessons: Lesson[] = [
         blocks: [
           {
             type: "paragraph",
-            text: "Typography is the art and science of arranging text so it is readable, appropriate for its purpose, and visually professional. In a construction office, every document you produce — letters, memos, forms, reports — reflects the credibility of the practice. Here is what you need to know to make every document look its best:",
+            text: "Typography is the art and science of arranging text so it is readable, appropriate for its purpose, and visually professional. In a construction office, every document you produce — letters, memos, forms, reports — reflects the credibility of the company. Here is what you need to know to make every document look its best:",
           },
           {
             type: "list",
@@ -739,7 +739,7 @@ export const module1Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "Tables containing customer information — such as appointment lists, billing summaries, or intake data — must be handled with the same care as any other document containing PHI. Do not share a table with customer names and appointment dates in an email unless the email is sent through HIPAA-compliant channels approved by Harborline Builders. When printing tables with customer data, use the company's secured printer and shred any misprints immediately rather than leaving them in the trash. Data organization tools like tables make information more accessible — which means they also make data breaches more impactful if documents are mishandled.",
+            text: "Tables containing customer information — such as appointment lists, billing summaries, or intake data — must be handled with the same care as any other document containing private customer information. Do not email a table with customer names, addresses, and appointment dates outside the company unless your supervisor has approved the recipient and the method. When printing tables with customer data, use the company's secured printer and shred any misprints immediately rather than leaving them in the trash. Data organization tools like tables make information more accessible — which means they also make data breaches more impactful if documents are mishandled.",
           },
         ],
       },
@@ -748,7 +748,7 @@ export const module1Lessons: Lesson[] = [
         blocks: [
           {
             type: "tip",
-            text: "AI Task: Ask an AI assistant: 'Create a formatted supply request table for a small construction office with columns for Item Name, Category (office/medical/cleaning), Quantity Needed, Unit Cost, and Total Cost. Include 10 realistic rows of sample data.' Use the response as a starting point for building an actual supply table in Word — practice inserting the data into a properly formatted Word table with a professional table style applied.",
+            text: "AI Task: Ask an AI assistant: 'Create a formatted supply request table for a small construction office with columns for Item Name, Category (office/jobsite/cleaning), Quantity Needed, Unit Cost, and Total Cost. Include 10 realistic rows of sample data.' Use the response as a starting point for building an actual supply table in Word — practice inserting the data into a properly formatted Word table with a professional table style applied.",
           },
         ],
       },
@@ -848,7 +848,7 @@ export const module1Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "Your supervisor at Harborline Builders has given you your most important task of the week: draft an official letter to a referring estimator informing them about a mutual customer's upcoming procedure and requesting their job files. This letter will leave the office on Harborline Builders letterhead and represent the practice to a professional colleague. It must be perfectly formatted, professionally written, and saved as a PDF before 4:00 PM. Everything you have learned in this module comes together right now.",
+            text: "Your supervisor at Harborline Builders has given you your most important task of the week: draft an official letter to a subcontractor about a mutual customer's upcoming kitchen renovation, requesting the electrical records for the home. This letter will leave the office on Harborline Builders letterhead and represent the company to a business partner. It must be perfectly formatted, professionally written, and saved as a PDF before 4:00 PM. Everything you have learned in this module comes together right now.",
           },
         ],
       },
@@ -857,14 +857,14 @@ export const module1Lessons: Lesson[] = [
         blocks: [
           {
             type: "paragraph",
-            text: "The block format business letter is the standard in medical and professional offices — all text is left-aligned, there are no indentations, and paragraphs are separated by a blank line rather than a first-line indent. Learning this format thoroughly means you can produce a professional letter without hesitation in any workplace:",
+            text: "The block format business letter is the standard in business and professional offices — all text is left-aligned, there are no indentations, and paragraphs are separated by a blank line rather than a first-line indent. Learning this format thoroughly means you can produce a professional letter without hesitation in any workplace:",
           },
           {
             type: "list",
             items: [
               "The letterhead is the first element — it appears at the very top of the page and contains the organization's name, address, phone number, fax number if applicable, and website. In a professionally designed letter, the letterhead may include a logo image. At Harborline Builders, the letterhead is centered at the top and uses the company's brand font. For a Word document, create the letterhead by typing the organization information and formatting it consistently — larger, bold text for the name, smaller normal text for the contact details.",
               "The date line appears two to four lines below the letterhead and uses the full written date format: May 5, 2025 (not 5/5/25). The full written format is more formal and unambiguous — it cannot be misread across date format conventions. The date line is left-aligned in block format.",
-              "The inside address appears two to four lines below the date — it contains the full name, title, organization, and mailing address of the recipient, formatted exactly as it will appear on the envelope. This is left-aligned and uses the same font and size as the body text. In a letter to a referring estimator, the inside address would include: Dr. [Full Name], [Specialty], [Practice Name], [Street Address], [City, State ZIP].",
+              "The inside address appears two to four lines below the date — it contains the full name, title, organization, and mailing address of the recipient, formatted exactly as it will appear on the envelope. This is left-aligned and uses the same font and size as the body text. In a letter to a subcontractor, the inside address would include: [Full Name], [Title], [Company Name], [Street Address], [City, State ZIP].",
               "The subject line (optional but professional) appears two lines below the inside address as 'Re:' followed by the letter's topic — for example, 'Re: Customer Maria Rodriguez — Work Order Records Request.' The subject line makes it immediately clear what the letter is about before the recipient reads the body.",
               "The body of the letter begins two lines after the salutation and consists of clearly written paragraphs explaining your purpose, your request or information, and any next steps. In block format, paragraphs are separated by a blank line and begin at the left margin with no first-line indent. Each paragraph should address one main idea — the first paragraph states your purpose, the middle paragraphs provide details, and the final paragraph states the next step or call to action.",
               "The closing and signature block end the letter — use a professional closing phrase ('Sincerely,' 'Respectfully,' 'Best regards,') followed by four blank lines for a handwritten signature, then your typed name, title, organization, and contact information. In a block letter, the closing is left-aligned like everything else.",
@@ -930,7 +930,7 @@ export const module1Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "A business letter sent on Harborline Builders letterhead is a legal document that represents the practice. Never send a letter on official letterhead without supervisor approval, even if the content seems routine. In a construction office, letters to referring estimators, insurance companies, and regulatory agencies carry legal and clinical implications that go beyond ordinary correspondence. Always have your supervisor review and approve any outgoing letter before it is printed, signed, or emailed. If you send a letter in error — wrong recipient, wrong content — notify your supervisor immediately so corrective action can be taken.",
+            text: "A business letter sent on Harborline Builders letterhead is a legal document that represents the company. Never send a letter on official letterhead without supervisor approval, even if the content seems routine. In a construction office, letters to subcontractors, insurance companies, and building departments carry legal and financial implications that go beyond ordinary correspondence. Always have your supervisor review and approve any outgoing letter before it is printed, signed, or emailed. If you send a letter in error — wrong recipient, wrong content — notify your supervisor immediately so corrective action can be taken.",
           },
         ],
       },
@@ -939,7 +939,7 @@ export const module1Lessons: Lesson[] = [
         blocks: [
           {
             type: "tip",
-            text: "AI Task: Ask an AI assistant: 'Write a professional block-format business letter from a construction office assistant at Harborline Builders to a referring estimator at Riverside Family Practice requesting job files for a shared customer, [Customer Name], who is scheduled for a procedure on [Procedure Date]. The letter should be polite, formal, and include a specific records request with a response deadline of [Deadline Date].' Use bracketed placeholders like these instead of real names or dates of birth: never paste real customer details into an AI tool unless your practice has approved that tool for customer information. Review the generated letter carefully, correct any content that does not match professional medical correspondence standards, and use it as the starting point for your capstone challenge below.",
+            text: "AI Task: Ask an AI assistant: 'Write a professional block-format business letter from a construction office assistant at Harborline Builders to the office manager at Riverside Electric requesting the electrical records for a shared customer's home, [Customer Name] at [Job Address], whose kitchen renovation starts on [Start Date]. The letter should be polite, formal, and include a specific records request with a response deadline of [Deadline Date].' Use bracketed placeholders like these instead of real names or addresses: never paste real customer details into an AI tool unless the company has approved that tool for customer information. Review the generated letter carefully, correct any content that does not match professional business correspondence standards, and use it as the starting point for your capstone challenge below.",
           },
         ],
       },
@@ -970,9 +970,9 @@ export const module1Lessons: Lesson[] = [
         type: "list",
         ordered: true,
         items: [
-          "Create a block-format letter from Harborline Builders (123 Lakeview Drive, Suite 200, Harborline, CA 90210 | Phone: (555) 234-5678) to Patricia Yuen, MD, Riverside Family Practice, 445 Riverside Ave, Suite 100, Riverside, CA 91501, dated today. The subject line should read 'Re: Customer James Whitfield — Job Files Request.'",
-          "Write a three-paragraph body: (1) Introduce yourself as the office assistant at Harborline Builders and state that Mr. James Whitfield (DOB: March 12, 1965) is scheduled for a procedure four weeks from the date of the letter (write out the actual date). (2) Request complete job files from the past 24 months, specifically including inspection results, imaging reports, and current medication list. (3) State a response deadline two weeks from the date of the letter (write out the actual date) and provide a fax number (555-234-5679) and mailing address for sending records.",
-          "Format the letter using Calibri 11pt body text, 1-inch margins, left alignment throughout, and 1.0 line spacing with 12pt After paragraph spacing. Use a signature block that includes your name, 'Office Assistant,' 'Harborline Builders,' and the practice phone number.",
+          "Create a block-format letter from Harborline Builders (418 Harbor Street, Suite 200, Freeport, NY 11520 | Phone: (555) 234-5678) to Patricia Yuen, Office Manager, Riverside Electric, 445 Riverside Ave, Suite 100, Oceanside, NY 11572, dated today. The subject line should read 'Re: Customer James Whitfield — Electrical Records Request.'",
+          "Write a three-paragraph body: (1) Introduce yourself as the office assistant at Harborline Builders and state that Mr. James Whitfield of 14 Bayview Avenue, Freeport, is scheduled to begin a kitchen renovation four weeks from the date of the letter (write out the actual date). (2) Request the electrical records for his home from the past 24 months, specifically the panel upgrade permit, the final inspection report, and the load calculation. (3) State a response deadline two weeks from the date of the letter (write out the actual date) and provide a fax number (555-234-5679) and mailing address for sending records.",
+          "Format the letter using Calibri 11pt body text, 1-inch margins, left alignment throughout, and 1.0 line spacing with 12pt After paragraph spacing. Use a signature block that includes your name, 'Office Assistant,' 'Harborline Builders,' and the company phone number.",
           "Apply the 10-point professional formatting checklist from this lesson — review every item and confirm it is correct before moving to the next step.",
           "Save the final letter as both 'Records Request – Whitfield – Harborline Builders.docx' and as a PDF. Open the PDF to confirm it displays correctly, then submit both files.",
         ],

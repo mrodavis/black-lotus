@@ -15,7 +15,7 @@ const lastYear: PptSlide[] = [
   { id: "s3", layout: "Title and Content", title: "Office Layout and Access", body: ["Staff entrance on Elm Street", "Badge access starts at 7:00 AM", "Break room on the second floor"] },
   { id: "s4", layout: "Title and Content", title: "Key Systems and Tools", body: ["Job management system (JobTrack)", "Phone system and voicemail", "Scheduling software"] },
   { id: "s5", layout: "Title and Content", title: "Customer Communication Standards", body: ["Greet customers by name", "Use plain language", "Walk customers to the conference room"] },
-  { id: "s6", layout: "Title and Content", title: "HIPAA Basics", body: ["Share only what is needed", "Log out of JobTrack every time", "Report concerns right away"] },
+  { id: "s6", layout: "Title and Content", title: "Privacy Basics", body: ["Share only what is needed", "Log out of JobTrack every time", "Report concerns right away"] },
   { id: "s7", layout: "Title and Content", title: "Emergency Procedures", body: ["Know your nearest exit", "Extinguishers by every stairwell", "Meet in the north parking lot"] },
   { id: "s8", layout: "Title and Content", title: "Scheduling and Time-Off", body: ["Request time off two weeks ahead", "Shift swaps need approval", "New schedule posts every Friday"] },
   { id: "s9", layout: "Title Only", title: "2025 Holiday Party Photos", objects: [{ id: "o1", kind: "image", label: "holiday-party-2025.jpg", glyph: "🎉", x: 20, y: 26, w: 60, h: 66 }] },
@@ -26,7 +26,7 @@ const lastYear: PptSlide[] = [
 const monday: PptSlide[] = [
   { id: "s1", layout: "Title Slide", title: "New Staff Orientation", subtitle: "Monday, November 2, 2026 · Conference Room B", notes: "Welcome the four new hires and introduce yourself. Explain that the session runs about 45 minutes." },
   { id: "s2", layout: "Title and Content", title: "Agenda", body: ["About us", "Meet the team", "Office policies", "Key systems", "Customer communication", "Your first day"], notes: "Keep the agenda to one minute." },
-  { id: "s3", layout: "Title and Content", title: "About Harborline Builders", body: ["Founded in 2004", "Family and internal medicine", "About 180 customer visits a day"] },
+  { id: "s3", layout: "Title and Content", title: "About Harborline Builders", body: ["Founded in 2004", "Kitchens, baths, decks and roofs", "About 250 jobs a year"] },
   { id: "s4", layout: "Title and Content", title: "Meet the Team", body: ["Rachel Kim, Operations Director", "Monica Reyes, Office Manager", "Andre Wallace, Crew Lead Manager"], notes: "Point out that Monica approves time off and schedules." },
   { id: "s5", layout: "Title and Content", title: "Office Policies", body: ["Business casual dress code", "Phones away at the front desk", "Arrive 10 minutes early"] },
   { id: "s6", layout: "Title and Content", title: "Key Systems Overview", body: ["JobTrack for charts and visits", "Phone system and voicemail", "Scheduling software"] },
@@ -39,8 +39,8 @@ const monday: PptSlide[] = [
 /** The capstone deck before branding (lesson: powerpoint-capstone). */
 const capstoneSlides: PptSlide[] = [
   { id: "s1", layout: "Title Slide", title: "Welcome to Harborline Builders", subtitle: "New Staff Orientation · November 2, 2026" },
-  { id: "s2", layout: "Title and Content", title: "Agenda", body: ["About us", "Meet the team", "Office policies", "Key systems", "Customer communication", "HIPAA and privacy", "Contacts", "Your first day"] },
-  { id: "s3", layout: "Title and Content", title: "About Harborline Builders", body: ["Founded in 2004", "Family and internal medicine", "About 180 customer visits a day", "42 estimators and staff"] },
+  { id: "s2", layout: "Title and Content", title: "Agenda", body: ["About us", "Meet the team", "Office policies", "Key systems", "Customer communication", "Customer privacy", "Contacts", "Your first day"] },
+  { id: "s3", layout: "Title and Content", title: "About Harborline Builders", body: ["Founded in 2004", "Kitchens, baths, decks and roofs", "About 250 jobs a year", "42 estimators and staff"] },
   { id: "s4", layout: "Title and Content", title: "Meet the Team", body: ["Rachel Kim, Operations Director", "Monica Reyes, Office Manager", "Andre Wallace, Crew Lead Manager", "Tasha Greene, Billing Coordinator"] },
   { id: "s5", layout: "Title and Content", title: "Office Policies", body: ["Business casual dress code", "30-minute lunch, two short breaks", "Personal phones away at the desk", "Park in the staff lot", "Arrive 10 minutes early"] },
   {
@@ -48,13 +48,13 @@ const capstoneSlides: PptSlide[] = [
     layout: "Title Only",
     title: "Key Systems Overview",
     objects: [
-      { id: "o1", kind: "icon", label: "Hospital", glyph: "🏥", x: 8, y: 38, w: 12, h: 20, color: "#4472C4" },
+      { id: "o1", kind: "icon", label: "House", glyph: "🏠", x: 8, y: 38, w: 12, h: 20, color: "#4472C4" },
       { id: "o2", kind: "icon", label: "Calendar", glyph: "📅", x: 28, y: 38, w: 12, h: 20, color: "#4472C4" },
       { id: "o3", kind: "icon", label: "Clock", glyph: "🕒", x: 80, y: 38, w: 12, h: 20, color: "#4472C4" },
     ],
   },
   { id: "s7", layout: "Title and Content", title: "Customer Communication Standards", body: ["Greet every customer by name", "Escort customers, don't just point", "Use plain language", "Listen before you answer"] },
-  { id: "s8", layout: "Title and Content", title: "HIPAA and Privacy Basics", body: ["Never discuss customers in public areas", "Log out of JobTrack every time", "Report a possible breach right away"] },
+  { id: "s8", layout: "Title and Content", title: "Customer Privacy Basics", body: ["Never discuss customers in public areas", "Log out of JobTrack every time", "Report a possible breach right away"] },
   { id: "s9", layout: "Title and Content", title: "Contact Information", body: ["Monica Reyes, Office Manager: ext. 4110", "Andre Wallace, Crew Lead Manager: ext. 4120", "Scheduling desk: ext. 4130"] },
   { id: "s10", layout: "Title and Content", title: "Welcome to the Team" },
 ];
@@ -84,7 +84,7 @@ const excelChart = {
   h: 66,
   series: [
     { label: "Jobsite", value: 18400 },
-    { label: "Nursing", value: 12650 },
+    { label: "Estimating", value: 12650 },
     { label: "Administration", value: 9800 },
     { label: "Facilities", value: 6150 },
   ],
@@ -108,13 +108,13 @@ const deptIcons = ["s3.o1,s3.o2,s3.o3,s3.o4", "s3.o1.o2.o3.o4"];
 const iconAndName = ["s4.o1,s4.o2", "s4.o1.o2"];
 const systemIcons = ["s6.o1,s6.o2,s6.o3,s6.o4", "s6.o1.o2.o3.o4"];
 
-const fluWaysToStop = [
-  "Get your free estimate every fall",
-  "Wash your hands often with soap and warm water for at least 20 seconds",
-  "Cover coughs and sneezes",
-  "Stay home when you are sick",
-  "Keep hands away from your face",
-  "Clean phones and doorknobs daily",
+const stormPrep = [
+  "Get your free roof check every fall",
+  "Clean your gutters and downspouts so rain flows away from the house",
+  "Trim branches that hang over the roof",
+  "Test your sump pump",
+  "Tie down patio furniture",
+  "Know where your main water shut-off is",
   "Ask about our Tuesday walk-in estimate day",
 ];
 
@@ -139,8 +139,8 @@ export const powerpointSims: Record<string, SimDefinition[]> = {
           steps: [{ action: { kind: "command", id: "view.mode", value: "Outline View" } }],
         },
         {
-          instruction: "Switch to Slide Sorter view, then move “HIPAA Basics” so it becomes slide 4.",
-          hint: "View tab › Presentation Views › Slide Sorter (or the Slide Sorter button on the status bar). Drag “HIPAA Basics” and drop it on slide 4, “Key Systems and Tools”. The other slides shift to make room.",
+          instruction: "Switch to Slide Sorter view, then move “Privacy Basics” so it becomes slide 4.",
+          hint: "View tab › Presentation Views › Slide Sorter (or the Slide Sorter button on the status bar). Drag “Privacy Basics” and drop it on slide 4, “Key Systems and Tools”. The other slides shift to make room.",
           steps: [
             { action: { kind: "command", id: "view.mode", value: "Slide Sorter" } },
             { action: { kind: "command", id: "slides.move", value: "s6@4" } },
@@ -199,10 +199,10 @@ export const powerpointSims: Record<string, SimDefinition[]> = {
         theme: "Organic",
         slides: [
           { id: "s1", layout: "Title Slide", title: "New Staff Orientation", subtitle: "Harborline Builders" },
-          { id: "s2", layout: "Title and Content", title: "What We'll Cover", body: ["Our culture", "Office layout", "Key systems", "HIPAA basics"] },
+          { id: "s2", layout: "Title and Content", title: "What We'll Cover", body: ["Our culture", "Office layout", "Key systems", "Privacy basics"] },
           { id: "s3", layout: "Title and Content", title: "Welcome and Our Culture", body: ["Customers come first", "Every role matters", "Ask questions early"] },
           { id: "s4", layout: "Title and Content", title: "Office Layout and Access", titleProps: { color: "#FFFF00", size: 54, font: "Times New Roman" }, body: ["Staff entrance on Elm Street", "Badge access starts at 7:00 AM"] },
-          { id: "s5", layout: "Title and Content", title: "HIPAA Basics", body: ["Share only what is needed", "Log out of JobTrack every time"] },
+          { id: "s5", layout: "Title and Content", title: "Privacy Basics", body: ["Share only what is needed", "Log out of JobTrack every time"] },
           { id: "s6", layout: "Title Only", title: "Questions? Ask Your Supervisor" },
         ],
       },
@@ -282,11 +282,11 @@ export const powerpointSims: Record<string, SimDefinition[]> = {
         active: "s1",
         theme: "Slice",
         slides: [
-          { id: "s1", layout: "Title Slide", title: "Storm Season: Protect Your Family", subtitle: "Customer Education · Harborline Builders" },
-          { id: "s2", layout: "Title and Content", title: "What We'll Cover", body: ["What the flu is", "Who should get a free estimate", "How to stop the spread", "When to call us"] },
-          { id: "s3", layout: "Title and Content", title: "Who Should Get a Free Estimate", bodyProps: { color: "#FFFF00" }, body: ["Everyone 6 months and older", "Adults 65 and older", "Pregnant customers", "People with asthma or diabetes"] },
-          { id: "s4", layout: "Title and Content", title: "How to Stop the Spread", titleProps: { font: "Times New Roman" }, body: fluWaysToStop },
-          { id: "s5", layout: "Title and Content", title: "When to Call Us", bodyProps: { size: 14 }, body: ["Trouble breathing", "Chest pain or pressure", "Fever or cough that returns or worsens", "Call (516) 555-0142 any time"] },
+          { id: "s1", layout: "Title Slide", title: "Storm Season: Protect Your Home", subtitle: "Customer Education · Harborline Builders" },
+          { id: "s2", layout: "Title and Content", title: "What We'll Cover", body: ["What a nor'easter can do", "Who should get a free estimate", "How to prepare your home", "When to call us"] },
+          { id: "s3", layout: "Title and Content", title: "Who Should Get a Free Estimate", bodyProps: { color: "#FFFF00" }, body: ["Roofs more than 20 years old", "Homes with past water leaks", "Homes near large trees", "Basements with a sump pump"] },
+          { id: "s4", layout: "Title and Content", title: "How to Prepare Your Home", titleProps: { font: "Times New Roman" }, body: stormPrep },
+          { id: "s5", layout: "Title and Content", title: "When to Call Us", bodyProps: { size: 14 }, body: ["Water coming through a ceiling", "Shingles or siding torn off", "A tree or limb on the roof", "Call (516) 555-0142 any time"] },
           { id: "s6", layout: "Title Only", title: "Get Your Free Estimate Today" },
         ],
       },
@@ -317,13 +317,13 @@ export const powerpointSims: Record<string, SimDefinition[]> = {
             action: { kind: "command", id: "home.fontName", value: "Century Gothic" },
             alt: [{ kind: "dialog", id: "font", values: { font: "Century Gothic" } }, { kind: "command", id: "home.clearFormatting" }],
             requires: { slide: "s4", selection: "s4.title" },
-            selectHint: "Click the title “How to Stop the Spread” on slide 4 first.",
+            selectHint: "Click the title “How to Prepare Your Home” on slide 4 first.",
           }],
         },
         {
-          instruction: "On slide 4, shorten the second bullet to “Wash hands often for 20 seconds” so it follows the 6×6 rule.",
+          instruction: "On slide 4, shorten the second bullet to “Clean gutters and downspouts” so it follows the 6×6 rule.",
           hint: "Double-click the slide 4 list, select the text of the second bullet, type the shorter version, then click outside the placeholder.",
-          steps: [typeIn("s4.body", fluWaysToStop.map((b, i) => (i === 1 ? "Wash hands often for 20 seconds" : b)).join("\n"))],
+          steps: [typeIn("s4.body", stormPrep.map((b, i) => (i === 1 ? "Clean gutters and downspouts" : b)).join("\n"))],
         },
         {
           instruction: "Slide 4 still has seven bullets. Delete the last one, then type “Ask about our Tuesday walk-in estimate day.” in the slide's speaker notes instead.",
@@ -379,10 +379,10 @@ export const powerpointSims: Record<string, SimDefinition[]> = {
             layout: "Title Only",
             title: "Departments at a Glance",
             objects: [
-              { id: "o1", kind: "icon", label: "Stethoscope", glyph: "🩺", x: 8, y: 40, w: 12, h: 20, color: "#90C226" },
-              { id: "o2", kind: "icon", label: "Syringe", glyph: "💉", x: 30, y: 33, w: 12, h: 20, color: "#90C226" },
+              { id: "o1", kind: "icon", label: "Hammer", glyph: "🔨", x: 8, y: 40, w: 12, h: 20, color: "#90C226" },
+              { id: "o2", kind: "icon", label: "Wrench", glyph: "🔧", x: 30, y: 33, w: 12, h: 20, color: "#90C226" },
               { id: "o3", kind: "icon", label: "Calendar", glyph: "📅", x: 55, y: 47, w: 12, h: 20, color: "#90C226" },
-              { id: "o4", kind: "icon", label: "Hospital", glyph: "🏥", x: 79, y: 37, w: 12, h: 20, color: "#90C226" },
+              { id: "o4", kind: "icon", label: "House", glyph: "🏠", x: 79, y: 37, w: 12, h: 20, color: "#90C226" },
             ],
           },
           { id: "s4", layout: "Title Only", title: "Estimator Directory", objects: [{ id: "o1", kind: "textbox", label: "Text Box", text: "Ana Torres\nKitchens & Baths", x: 38, y: 62, w: 26, h: 14 }] },
@@ -391,9 +391,9 @@ export const powerpointSims: Record<string, SimDefinition[]> = {
       },
       tasks: [
         {
-          instruction: "On slide 2, insert the picture care-team.jpg from your computer.",
-          hint: "Go to slide 2 and click the Pictures icon in the empty right placeholder (or Insert tab › Images group › Pictures › This Device…). Choose care-team.jpg, then click Insert.",
-          steps: [{ action: { kind: "dialog", id: "insertPicture", values: { file: "care-team.jpg" } }, requires: { slide: "s2" }, selectHint: "Go to slide 2, “Meet the Team”, first." }],
+          instruction: "On slide 2, insert the picture crew-photo.jpg from your computer.",
+          hint: "Go to slide 2 and click the Pictures icon in the empty right placeholder (or Insert tab › Images group › Pictures › This Device…). Choose crew-photo.jpg, then click Insert.",
+          steps: [{ action: { kind: "dialog", id: "insertPicture", values: { file: "crew-photo.jpg" } }, requires: { slide: "s2" }, selectHint: "Go to slide 2, “Meet the Team”, first." }],
         },
         {
           instruction: "Resize the team photo to 5\" wide without distorting it.",
@@ -420,9 +420,9 @@ export const powerpointSims: Record<string, SimDefinition[]> = {
           ],
         },
         {
-          instruction: "On slide 4, insert the Stethoscope icon to go with Ana Torres's name.",
-          hint: "Go to slide 4. Insert tab › Illustrations group › Icons. Choose Stethoscope, then click Insert.",
-          steps: [{ action: { kind: "dialog", id: "insertIcons", values: { icon: "Stethoscope" } }, requires: { slide: "s4" }, selectHint: "Go to slide 4, “Estimator Directory”, first." }],
+          instruction: "On slide 4, insert the Hammer icon to go with Ana Torres's name.",
+          hint: "Go to slide 4. Insert tab › Illustrations group › Icons. Choose Hammer, then click Insert.",
+          steps: [{ action: { kind: "dialog", id: "insertIcons", values: { icon: "Hammer" } }, requires: { slide: "s4" }, selectHint: "Go to slide 4, “Estimator Directory”, first." }],
         },
         {
           instruction: "Group the stethoscope icon with the name text box so they move together.",
@@ -454,7 +454,7 @@ export const powerpointSims: Record<string, SimDefinition[]> = {
           { id: "s1", layout: "Title Slide", title: "Welcome to Harborline Builders", subtitle: "New Staff Orientation" },
           { id: "s2", layout: "Title and Content", title: "A Welcome from Rachel Kim", transition: "Vortex" },
           { id: "s3", layout: "Title and Content", title: "Customer Communication Standards", titleAnimation: "Bounce", transition: "Honeycomb", body: ["Greet every customer by name", "Make eye contact and listen", "Use plain language", "Walk customers to the conference room"] },
-          { id: "s4", layout: "Title and Content", title: "HIPAA Basics", transition: "Cube", body: ["Share only what is needed", "Log out of JobTrack every time", "Report concerns right away"] },
+          { id: "s4", layout: "Title and Content", title: "Privacy Basics", transition: "Cube", body: ["Share only what is needed", "Log out of JobTrack every time", "Report concerns right away"] },
           { id: "s5", layout: "Title Only", title: "Questions?", transition: "Ripple" },
         ],
       },
@@ -819,9 +819,9 @@ export const powerpointSims: Record<string, SimDefinition[]> = {
           }],
         },
         {
-          instruction: "On slide 3, type these observations as three bullets: “Medical is our largest expense”, “Facilities rose after the HVAC repair”, and “Every department stayed within budget”.",
+          instruction: "On slide 3, type these observations as three bullets: “Jobsite is our largest expense”, “Facilities rose after the HVAC repair”, and “Every department stayed within budget”.",
           hint: "Click “Click to add text” on slide 3, type the first observation, press Enter, and type the next. Click outside the placeholder when you finish.",
-          steps: [typeIn("s3.body", "Medical is our largest expense\nFacilities rose after the HVAC repair\nEvery department stayed within budget")],
+          steps: [typeIn("s3.body", "Jobsite is our largest expense\nFacilities rose after the HVAC repair\nEvery department stayed within budget")],
         },
         {
           instruction: `You copied the Word report's summary sentence earlier. Open the Office Clipboard and paste “${reportSummary}” into the slide 3 speaker notes.`,

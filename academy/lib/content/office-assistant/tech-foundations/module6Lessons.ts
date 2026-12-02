@@ -140,7 +140,7 @@ export const module6Lessons: Lesson[] = [
           "Open Settings › Bluetooth & devices › Printers & scanners and list the printers and scanners installed. Identify the default printer (it says Default under its name). In the Challenge Lab, the default is the wrong printer: turn off Let Windows manage my default printer and set Front Desk Printer as the default.",
           "Open a one-page Word document and print it with Ctrl+P. Then open the print queue (select the printer › Open print queue) and find your job while it is waiting or printing.",
           "Scan one sample document and check where it saved and its file size. With the Windows Scan app, choose the scanner, the Source (Flatbed or Feeder), and the File type; scans save to Pictures › Scans. If your scanner's own software offers PDF at 300 DPI, use that. Note the file size.",
-          "Write a 5-step Paper Jam Resolution Procedure for Harborline Builders, formatted as a numbered list that could be laminated and attached to the printer. Save it as 'LMA_PaperJamProcedure_YYYY-MM.docx' (use the current year and month).",
+          "Write a 5-step Paper Jam Resolution Procedure for Harborline Builders, formatted as a numbered list that could be laminated and attached to the printer. Save it as 'HB_PaperJamProcedure_YYYY-MM.docx' (use the current year and month).",
         ],
       },
       {
@@ -291,7 +291,7 @@ export const module6Lessons: Lesson[] = [
           "Based on the measurements, identify the adjustments needed. Make at least two ergonomic adjustments (chair height, monitor height or tilt, keyboard position), then measure again.",
           "Sit at the adjusted workstation for 10 minutes and type a paragraph. Write 2 to 3 sentences describing how the adjusted position feels compared with the previous setup.",
           "Adjust the display so you can read from 20 to 40 inches away instead of leaning in: in Settings › System › Display, use the recommended Display resolution and set Scale (for example, 125%); if a second monitor is connected but dark, select Detect and choose Extend these displays; if text is still small, raise Settings › Accessibility › Text size.",
-          "Create a 10-item Workstation Ergonomics Checklist for Harborline Builders new hires, formatted for printing. Save it as 'LMA_ErgonomicsChecklist_YYYY-MM.docx' (use the current year and month).",
+          "Create a 10-item Workstation Ergonomics Checklist for Harborline Builders new hires, formatted for printing. Save it as 'HB_ErgonomicsChecklist_YYYY-MM.docx' (use the current year and month).",
         ],
       },
       {
@@ -442,7 +442,7 @@ export const module6Lessons: Lesson[] = [
           "Scenario 1, keyboard. Own computer: unplug the keyboard's USB cable, note what happens, reconnect it to a different USB port, and confirm it types again. Challenge Lab: check the keyboard's status in Settings › Bluetooth & devices, open Device Manager, read the keyboard's error code, uninstall the device, restart, and confirm it shows as connected. Document each step and what happened.",
           "Scenario 2, monitor. Own computer: turn the monitor off with its power button, note what the screen shows, and turn it back on; then disconnect the video cable briefly at the monitor end, note what the computer shows, and reconnect. Challenge Lab: detect the dark second monitor in Settings › System › Display and set Extend these displays. Document each step and observation.",
           "Based on your two scenarios, write a Hardware Incident Report as if you were reporting to IT: device, symptom, steps taken, result, and recommendation (resolved or needs IT follow-up).",
-          "Create a one-page Hardware Troubleshooting Quick Reference Card for Harborline Builders covering the 4 device types from this lesson (monitor, wired keyboard/mouse, wireless keyboard/mouse, USB device). Format it for printing and save it as 'LMA_HardwareTroubleshooting_YYYY-MM.docx' (use the current year and month).",
+          "Create a one-page Hardware Troubleshooting Quick Reference Card for Harborline Builders covering the 4 device types from this lesson (monitor, wired keyboard/mouse, wireless keyboard/mouse, USB device). Format it for printing and save it as 'HB_HardwareTroubleshooting_YYYY-MM.docx' (use the current year and month).",
         ],
       },
       {
@@ -577,7 +577,7 @@ export const module6Lessons: Lesson[] = [
           "In Teams, select Settings and more (…) › Settings › Devices. Choose your speaker and microphone (a headset if you have one) and select Make a test call. Note the result.",
           "Schedule a practice meeting with only yourself (in the Teams calendar, select New event, add a title, keep Teams meeting turned on, and select Save). Open it, select Join, and on the pre-join screen check your video preview: camera at eye level, facing a light source, nothing confidential in the frame. Blur your background.",
           "Join the meeting and practice screen sharing by sharing a single Word document window, not your entire screen. Then stop sharing and leave.",
-          "Write a 5-item Video Meeting Conduct Guide for Harborline Builders staff covering the five most important professional behaviors before and during video calls. Save it as 'LMA_VideoMeetingGuide_YYYY-MM.docx' (use the current year and month).",
+          "Write a 5-item Video Meeting Conduct Guide for Harborline Builders staff covering the five most important professional behaviors before and during video calls. Save it as 'HB_VideoMeetingGuide_YYYY-MM.docx' (use the current year and month).",
         ],
       },
       {

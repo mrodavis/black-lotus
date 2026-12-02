@@ -16,12 +16,12 @@ const OKAFOR = person("Emeka Okafor", "emeka.okafor@harborline.example.com");
 const MONICA = person("Monica Reyes", "monica.reyes@harborline.example.com");
 const DEREK = person("Derek Simmons", "derek.simmons@harborline.example.com");
 const PAULA = person("Paula Grant", "paula.grant@harborline.example.com");
-const NGUYEN = person("Sarah Nguyen", "sarah.nguyen@riversidefp.example.org");
+const NGUYEN = person("Sarah Nguyen", "sarah.nguyen@riversideelectric.example.com");
 const BLUE = person("Riverside Permits", "permits@riverside.example.com");
 const MARSH = person("Kevin Marsh", "kevin.marsh@auditservices.example.com");
 const VENDOR = person("Jen Alvarez", "jen.alvarez@scanpro.example.com");
-const SUPPLY = person("MedLine Supply", "billing@medlinesupply.example.com");
-const MAILER = person("Building Supply Monthly", "news@medsupplymonthly.example.com");
+const SUPPLY = person("Coastal Building Supply", "billing@coastalbuildingsupply.example.com");
+const MAILER = person("Building Supply Monthly", "news@buildingsupplymonthly.example.com");
 const CARLOS = person("Carlos Reyes", "carlos.reyes@example.net");
 const MARIA = person("Maria Rodriguez", "maria.rodriguez@example.net");
 
@@ -48,7 +48,7 @@ const CLINIC_EVENTS: OlEvent[] = [
   { id: "e1", title: "Customer appointments (Raj Patel)", start: "2026-10-22T13:00", end: "2026-10-22T15:00", showAs: "Busy" },
   { id: "e2", title: "Front desk opening", start: "2026-10-20T08:00", end: "2026-10-20T08:30", recurrence: { freq: "daily", weekdays: true } },
   { id: "e3", title: "Estimator Huddle", start: "2026-10-19T12:00", end: "2026-10-19T12:30", meeting: true, organizer: MONICA, required: [ME, PATEL, CHEN, OKAFOR], recurrence: { freq: "weekly", days: [1] }, location: "Break Room", response: "Accepted" },
-  { id: "e4", title: "Lunch and Learn: HIPAA refresher", start: "2026-10-22T12:00", end: "2026-10-22T13:00", location: "Conference Room B" },
+  { id: "e4", title: "Lunch and Learn: Customer privacy refresher", start: "2026-10-22T12:00", end: "2026-10-22T13:00", location: "Conference Room B" },
 ];
 
 export const outlookSims: Record<string, SimDefinition[]> = {
@@ -64,7 +64,7 @@ export const outlookSims: Record<string, SimDefinition[]> = {
       minutes: 7,
       initial: base(
         [
-          msg("m1", MONICA, "Welcome aboard", "Hi Casey,\n\nWelcome to Harborline! Please set up your External and Internal signatures this morning. The practice address is 123 Lakeview Drive, Suite 200.\n\nMonica", "2026-10-20T08:02", { to: [ME] }),
+          msg("m1", MONICA, "Welcome aboard", "Hi Casey,\n\nWelcome to Harborline! Please set up your External and Internal signatures this morning. The practice address is 418 Harbor Street, Suite 200.\n\nMonica", "2026-10-20T08:02", { to: [ME] }),
           msg("m2", DEREK, "Billing calendar for November", "Casey, the November billing calendar is posted in the shared drive.", "2026-10-20T07:41", { to: [ME], read: true }),
           msg("m3", person("Harborline IT", "it@harborline.example.com"), "Harborline staff portal password reset", "Your staff portal password reset link is ready. It expires at 5:00 PM today.", "2026-10-20T07:30", { to: [ME], other: true }),
           msg("m4", MAILER, "Building Supply Monthly: October deals", "Save on rosin paper and gloves this month.", "2026-10-19T06:00", { to: [ME], other: true }),
@@ -84,11 +84,11 @@ export const outlookSims: Record<string, SimDefinition[]> = {
         },
         {
           instruction:
-            'Create a signature named "Harborline Builders - External" that reads "Casey Jordan, Office Assistant, Harborline Builders, 123 Lakeview Drive, Suite 200, (555) 234-5678", and make it the default for new messages.',
+            'Create a signature named "Harborline Builders - External" that reads "Casey Jordan, Office Assistant, Harborline Builders, 418 Harbor Street, Suite 200, (555) 234-5678", and make it the default for new messages.',
           hint: "File tab › Options › Mail › Signatures... › New › type the name › OK › type the signature › New messages: Harborline Builders - External › OK.",
           steps: [
             signaturesStep(
-              { sigs: [{ name: "Harborline Builders - External", text: "Casey Jordan, Office Assistant, Harborline Builders, 123 Lakeview Drive, Suite 200, (555) 234-5678" }], defNew: "Harborline Builders - External" },
+              { sigs: [{ name: "Harborline Builders - External", text: "Casey Jordan, Office Assistant, Harborline Builders, 418 Harbor Street, Suite 200, (555) 234-5678" }], defNew: "Harborline Builders - External" },
               ["[Harborline Builders - External]", "Casey Jordan", "Office Assistant", "Harborline Builders", "New messages: Harborline Builders - External"],
             ),
           ],
@@ -100,7 +100,7 @@ export const outlookSims: Record<string, SimDefinition[]> = {
             signaturesStep(
               {
                 sigs: [
-                  { name: "Harborline Builders - External", text: "Casey Jordan, Office Assistant, Harborline Builders, 123 Lakeview Drive, Suite 200, (555) 234-5678" },
+                  { name: "Harborline Builders - External", text: "Casey Jordan, Office Assistant, Harborline Builders, 418 Harbor Street, Suite 200, (555) 234-5678" },
                   { name: "Harborline Builders - Internal", text: "Casey Jordan, Office Assistant, ext. 214" },
                 ],
                 defNew: "Harborline Builders - External",
@@ -140,13 +140,13 @@ export const outlookSims: Record<string, SimDefinition[]> = {
       app: "outlook",
       title: "Compose with the right fields: To, Cc, Bcc, and attachments",
       scenario:
-        "It is 9:00 AM at Harborline Builders. A referring estimator is waiting on a records request, the estimate day reminder has to go to fifty customers without exposing their addresses, and two messages need the right people in the loop.",
+        "It is 9:00 AM at Harborline Builders. A subcontractor is waiting on a records request, the estimate day reminder has to go to fifty customers without exposing their addresses, and two messages need the right people in the loop.",
       fileName: "Inbox",
       minutes: 7,
       initial: base(
         [
           msg("m1", BLUE, "Permit approval approved: Rodriguez", "Permit approval #PA-77120 for Maria Rodriguez is approved through 01/31/2027.", "2026-10-20T08:44", { to: [ME], external: true }),
-          msg("m2", PATEL, "Inspection results needed today", "Casey, are the Henderson inspection results in the chart yet? I need them before my 11:00 AM.\n\nRaj Patel", "2026-10-20T09:05", { to: [ME] }),
+          msg("m2", PATEL, "Inspection results needed today", "Casey, are the Henderson inspection results in JobTrack yet? I need them before my 11:00 AM.\n\nRaj Patel", "2026-10-20T09:05", { to: [ME] }),
           msg("m3", MONICA, "Estimate day reminder", "Please send the estimate day reminder to the Estimate Day Customers group today. Do not let customers see each other's addresses.", "2026-10-20T08:15", { to: [ME], read: true }),
         ],
         {
@@ -157,14 +157,14 @@ export const outlookSims: Record<string, SimDefinition[]> = {
       tasks: [
         {
           instruction:
-            'Create a new message to Sarah Nguyen. Attach "Work Order Request Form.docx", use the subject "Work Order Follow-Up: Records Request for James Whitfield", and begin with "Dear Sarah Nguyen, I am writing to request the job files for James Whitfield before his November 12 procedure." Then send it.',
+            'Create a new message to Sarah Nguyen. Attach "Work Order Request Form.docx", use the subject "Work Order Follow-Up: Records Request for James Whitfield", and begin with "Dear Sarah Nguyen, I am writing to request the electrical records for James Whitfield\'s home before his November 12 start date." Then send it.',
           hint: "Home tab › New Email (Ctrl+N) › Message tab › Attach File › Browse This PC... › Work Order Request Form.docx › Insert. Fill in To, Subject, and the text, then click Send.",
           steps: [
             OPEN.email,
             { action: { kind: "dialog", id: "attachFile", values: { file: "Work Order Request Form.docx" } } },
             { action: { kind: "type", target: "compose.to", value: recipients(NGUYEN.email) } },
             { action: { kind: "type", target: "compose.subject", value: "Work Order Follow-Up: Records Request for James Whitfield" } },
-            mentions("compose.body", "Dear Sarah Nguyen, I am writing to request the job files for James Whitfield before his November 12 procedure.", ["Dear Sarah Nguyen", "job files", "November 12"]),
+            mentions("compose.body", "Dear Sarah Nguyen, I am writing to request the electrical records for James Whitfield's home before his November 12 start date.", ["Dear Sarah Nguyen", "electrical records", "November 12"]),
             { action: { kind: "command", id: "compose.send" } },
           ],
         },
@@ -182,22 +182,22 @@ export const outlookSims: Record<string, SimDefinition[]> = {
           ],
         },
         {
-          instruction: 'Forward "Permit approval approved: Rodriguez" to Derek Simmons, the billing coordinator, with the note "Derek, please file this approval with the claim."',
+          instruction: 'Forward "Permit approval approved: Rodriguez" to Derek Simmons, the billing coordinator, with the note "Derek, please file this approval with the job."',
           hint: "Select the message › Home tab › Respond group › Forward (Ctrl+F) › type Derek in To › type the note › Send.",
           steps: [
-            { action: { kind: "command", id: "mail.forward" }, requires: { selection: "msg:m1" }, selectHint: "Select the Neighbor message \"Permit approval approved: Rodriguez\" first." },
+            { action: { kind: "command", id: "mail.forward" }, requires: { selection: "msg:m1" }, selectHint: "Select the Riverside Permits message \"Permit approval approved: Rodriguez\" first." },
             { action: { kind: "type", target: "compose.to", value: recipients(DEREK.email) } },
-            mentions("compose.body", "Derek, please file this approval with the claim.", ["file this approval"]),
+            mentions("compose.body", "Derek, please file this approval with the job.", ["file this approval"]),
             { action: { kind: "command", id: "compose.send" } },
           ],
         },
         {
-          instruction: 'Raj Patel needs an answer before his 11:00 AM. Reply to "Inspection results needed today" with "The Henderson inspection results are in the chart now.", and mark your reply High Importance.',
+          instruction: 'Raj Patel needs an answer before his 11:00 AM. Reply to "Inspection results needed today" with "The Henderson inspection results are in JobTrack now.", and mark your reply High Importance.',
           hint: "Select the message › Reply (Ctrl+R) › Message tab › Tags group › High Importance › type the text › Send. Save High Importance for messages that really are urgent.",
           steps: [
             { action: { kind: "command", id: "mail.reply" }, requires: { selection: "msg:m2" }, selectHint: "Select Raj Patel's message \"Inspection results needed today\" first." },
             { action: { kind: "command", id: "message.importanceHigh" } },
-            mentions("compose.body", "The Henderson inspection results are in the chart now.", ["inspection results are in the chart"]),
+            mentions("compose.body", "The Henderson inspection results are in JobTrack now.", ["inspection results are in JobTrack"]),
             { action: { kind: "command", id: "compose.send" } },
           ],
         },
@@ -208,23 +208,23 @@ export const outlookSims: Record<string, SimDefinition[]> = {
       app: "outlook",
       title: "Process the morning inbox with folders, Quick Steps, and rules",
       scenario:
-        "Twenty-three messages arrived overnight. Appointment requests, insurance authorizations, invoices, and newsletters are all mixed together. Build the tools that sort them: a subfolder, a Quick Step, and a rule, then clear what is left.",
+        "Twenty-three messages arrived overnight. Appointment requests, permit approvals, invoices, and newsletters are all mixed together. Build the tools that sort them: a subfolder, a Quick Step, and a rule, then clear what is left.",
       fileName: "Inbox",
       minutes: 8,
       initial: base(
         [
-          msg("m1", CARLOS, "Appointment request: Carlos Reyes", "I would like to schedule a follow-up visit next week, any morning.", "2026-10-20T08:51", { to: [ME], external: true }),
-          msg("m2", BLUE, "Authorization request received: Silva", "We received your authorization request for Ana Silva. A decision is due in 3 business days.", "2026-10-20T08:20", { to: [ME], external: true }),
-          msg("m3", BLUE, "Auth Request update: Whitfield", "The authorization for James Whitfield needs additional documentation.", "2026-10-20T07:45", { to: [ME], external: true }),
+          msg("m1", CARLOS, "Appointment request: Carlos Reyes", "I would like to schedule a follow-up visit for my deck next week, any morning.", "2026-10-20T08:51", { to: [ME], external: true }),
+          msg("m2", BLUE, "Approval request received: Silva", "We received the permit application for Ana Silva's deck. A decision is due in 3 business days.", "2026-10-20T08:20", { to: [ME], external: true }),
+          msg("m3", BLUE, "Approval update: Whitfield", "The permit application for James Whitfield's kitchen needs additional drawings.", "2026-10-20T07:45", { to: [ME], external: true }),
           msg("m4", SUPPLY, "Supply invoice due Friday", "Invoice #2231 for $1,284.50 is due Friday, October 23.", "2026-10-20T07:10", { to: [ME], external: true, attachments: [{ name: "Invoice_2231.pdf", size: "96 KB" }] }),
           msg("m5", MAILER, "Building Supply Monthly: October deals", "Save on rosin paper and gloves this month.", "2026-10-20T06:00", { to: [ME] }),
           msg("m6", MARIA, "RE: Appointment request for next week", "Thursday at 10:00 AM works for me. Thank you!", "2026-10-19T17:30", { to: [ME], conversation: "maria-appt", external: true }),
-          msg("m7", MARIA, "Appointment request for next week", "Can I come in next week for my blood pressure check?", "2026-10-19T10:02", { to: [ME], conversation: "maria-appt", external: true, read: true }),
+          msg("m7", MARIA, "Appointment request for next week", "Can someone come out next week to look at my leaking skylight?", "2026-10-19T10:02", { to: [ME], conversation: "maria-appt", external: true, read: true }),
         ],
         {
           folders: [
             { id: "f-appointments", name: "Appointments", parent: "inbox" },
-            { id: "f-insurance", name: "Insurance", parent: "inbox" },
+            { id: "f-permits", name: "Permits", parent: "inbox" },
             { id: "f-billing", name: "Billing", parent: "inbox" },
             { id: "f-vendors", name: "Vendors", parent: "inbox" },
           ],
@@ -232,9 +232,9 @@ export const outlookSims: Record<string, SimDefinition[]> = {
       ),
       tasks: [
         {
-          instruction: 'Create a folder named "Pending Authorization" inside the Insurance folder.',
-          hint: "Right-click Insurance in the Folder Pane › New Folder... and type the name. Or Folder tab › New Folder › Name: Pending Authorization › select Insurance › OK.",
-          steps: [{ action: { kind: "dialog", id: "newFolder", values: { name: "Pending Authorization", parent: "Insurance" } } }],
+          instruction: 'Create a folder named "Pending Approval" inside the Permits folder.',
+          hint: "Right-click Permits in the Folder Pane › New Folder... and type the name. Or Folder tab › New Folder › Name: Pending Approval › select Permits › OK.",
+          steps: [{ action: { kind: "dialog", id: "newFolder", values: { name: "Pending Approval", parent: "Permits" } } }],
         },
         {
           instruction: 'Create a Quick Step named "File as Appointment" that marks a message as read and then moves it to the Appointments folder.',
@@ -252,14 +252,14 @@ export const outlookSims: Record<string, SimDefinition[]> = {
           steps: [{ action: { kind: "command", id: "home.quickStep", value: "File as Appointment" }, requires: { selection: "msg:m1" }, selectHint: "Select Carlos Reyes's appointment request first." }],
         },
         {
-          instruction: 'Create a rule that moves any message whose subject contains "Auth" to the Pending Authorization folder, and run it now on the Inbox.',
-          hint: "Home tab › Move group › Rules › Create Rule... › check Subject contains and type Auth › check Move the item to folder › Pending Authorization › check Run this rule now › OK.",
-          steps: [{ action: { kind: "dialog", id: "createRule", values: { subjectOn: true, subject: "Auth", moveOn: true, folder: "Pending Authorization", runNow: true } } }],
+          instruction: 'Create a rule that moves any message whose subject contains "Approval" to the Pending Approval folder, and run it now on the Inbox.',
+          hint: "Home tab › Move group › Rules › Create Rule... › check Subject contains and type Approval › check Move the item to folder › Pending Approval › check Run this rule now › OK.",
+          steps: [{ action: { kind: "dialog", id: "createRule", values: { subjectOn: true, subject: "Approval", moveOn: true, folder: "Pending Approval", runNow: true } } }],
         },
         {
           instruction: 'Flag "Supply invoice due Friday" for follow-up this week so Monica sees it before Friday.',
           hint: "Select the message › Home tab › Tags group › Follow Up › This Week.",
-          steps: [{ action: { kind: "command", id: "item.followUp", value: "This Week" }, requires: { selection: "msg:m4" }, selectHint: "Select the MedLine Supply invoice message first." }],
+          steps: [{ action: { kind: "command", id: "item.followUp", value: "This Week" }, requires: { selection: "msg:m4" }, selectHint: "Select the Coastal Building Supply invoice message first." }],
         },
         {
           instruction: "Group related messages together by showing the Inbox as conversations.",
@@ -304,7 +304,7 @@ export const outlookSims: Record<string, SimDefinition[]> = {
           calDate: "2026-10-20",
           events: CLINIC_EVENTS,
           freeBusy: {
-            [PATEL.email]: [{ start: "2026-10-27T08:00", end: "2026-10-27T09:00", title: "Hospital rounds" }, { start: "2026-10-27T11:00", end: "2026-10-27T12:00" }],
+            [PATEL.email]: [{ start: "2026-10-27T08:00", end: "2026-10-27T09:00", title: "Site walkthrough" }, { start: "2026-10-27T11:00", end: "2026-10-27T12:00" }],
             [CHEN.email]: [{ start: "2026-10-27T09:00", end: "2026-10-27T10:00" }, { start: "2026-10-27T13:00", end: "2026-10-27T15:00" }],
             [OKAFOR.email]: [{ start: "2026-10-27T08:30", end: "2026-10-27T09:30" }, { start: "2026-10-27T10:30", end: "2026-10-27T11:00", status: "Tentative" }],
             [MONICA.email]: [{ start: "2026-10-27T14:00", end: "2026-10-27T15:00", status: "Out of Office" }],
@@ -365,7 +365,7 @@ export const outlookSims: Record<string, SimDefinition[]> = {
         "Next you set up the billing review and a weekly supply check-in, adjust two items on the calendar, and turn on an automatic reply for the two days you will be at a training.",
       fileName: "Calendar",
       minutes: 8,
-      initial: base([msg("m1", MONICA, "Calendar to-dos", "Billing review with Derek and me, Friday supply check-in with Paula, and please move the HIPAA lunch and learn to Friday.", "2026-10-20T08:30", { to: [ME] })], {
+      initial: base([msg("m1", MONICA, "Calendar to-dos", "Billing review with Derek and me, Friday supply check-in with Paula, and please move the privacy lunch and learn to Friday.", "2026-10-20T08:30", { to: [ME] })], {
         module: "calendar",
         calView: "Work Week",
         calDate: "2026-10-26",
@@ -374,12 +374,12 @@ export const outlookSims: Record<string, SimDefinition[]> = {
       tasks: [
         {
           instruction:
-            'Schedule a 60-minute meeting titled "Quarterly Billing Review" on Wednesday, November 4 at 9:00 AM with Monica Reyes and Derek Simmons as required attendees and the agenda "Review denied claims and payer trends." Then send it.',
+            'Schedule a 60-minute meeting titled "Quarterly Billing Review" on Wednesday, November 4 at 9:00 AM with Monica Reyes and Derek Simmons as required attendees and the agenda "Review overdue invoices and payment trends." Then send it.',
           hint: "Home tab › New Meeting › Required: Monica Reyes; Derek Simmons › type the title › Start 11/4/2026 9:00 AM, End 10:00 AM › type the agenda › Send.",
           steps: [
             OPEN.meeting,
             { action: { kind: "type", target: "event.required", value: recipients(MONICA.email, DEREK.email) } },
-            mentions("event.body", "Review denied claims and payer trends.", ["denied claims"]),
+            mentions("event.body", "Review overdue invoices and payment trends.", ["overdue invoices"]),
             { action: { kind: "dialog", id: "event.save", values: { title: "Quarterly Billing Review", startDate: "11/4/2026", startTime: "9:00 AM", endTime: "10:00 AM" } } },
           ],
         },
@@ -393,14 +393,14 @@ export const outlookSims: Record<string, SimDefinition[]> = {
           ],
         },
         {
-          instruction: 'Move the appointment "Lunch and Learn: HIPAA refresher" from Thursday to Friday, October 23 at 12:00 PM.',
+          instruction: 'Move the appointment "Lunch and Learn: Customer privacy refresher" from Thursday to Friday, October 23 at 12:00 PM.',
           hint: "Go back one week (the arrow next to the dates) › drag the appointment to Friday at 12:00 PM. Or double-click it, change the start date to 10/23/2026, and click Save & Close.",
           steps: [
             {
               action: { kind: "command", id: "event.move", value: "10/23/2026 12:00 PM" },
               alt: [{ kind: "dialog", id: "event.save", values: { startDate: "10/23/2026", startTime: "12:00 PM" } }],
               requires: { selection: "evt:e4" },
-              selectHint: "Click the appointment \"Lunch and Learn: HIPAA refresher\" on Thursday, October 22 first.",
+              selectHint: "Click the appointment \"Lunch and Learn: Customer privacy refresher\" on Thursday, October 22 first.",
             },
           ],
         },

@@ -699,9 +699,9 @@ export const labsWindowsSims: Record<string, SimDefinition[]> = {
           ],
         },
         {
-          instruction: "Export your favorites to Documents as a file named \"LMA_Favorites\".",
-          hint: "Favorites › More options (…) › Export favorites. In the Save As box, keep Documents, type LMA_Favorites as the file name, then Save.",
-          steps: [cmd("edge.favExport", "Documents/LMA_Favorites.html")],
+          instruction: "Export your favorites to Documents as a file named \"HB_Favorites\".",
+          hint: "Favorites › More options (…) › Export favorites. In the Save As box, keep Documents, type HB_Favorites as the file name, then Save.",
+          steps: [cmd("edge.favExport", "Documents/HB_Favorites.html")],
         },
       ],
     },

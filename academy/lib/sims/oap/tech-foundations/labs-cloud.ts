@@ -100,7 +100,7 @@ function harborlineTeams(extra: Partial<TeamsDoc>): TeamsDoc {
     ],
     files: [{ id: "f-roster", name: "Check-In Roster.xlsx", folder: "ch:ch-fd", modified: "Today", modifiedBy: "Maria Santos" }],
     localFiles: [
-      { name: "LMA_FileManagementGuide.docx", size: "64 KB" },
+      { name: "HB_FileManagementGuide.docx", size: "64 KB" },
       { name: "Lunch Order.docx", size: "12 KB" },
     ],
     events: [
@@ -231,28 +231,28 @@ export const labsCloudSims: Record<string, SimDefinition[]> = {
           steps: [{ action: { kind: "command", id: "od.exp.nav", value: "onedrive" } }],
         },
         {
-          instruction: "Create a folder named “LMA Cloud Practice” in your OneDrive.",
-          hint: "Select New › Folder, type LMA Cloud Practice, and press Enter.",
-          steps: [dlg("od.newFolder", { parent: "root", name: "LMA Cloud Practice" })],
+          instruction: "Create a folder named “HB Cloud Practice” in your OneDrive.",
+          hint: "Select New › Folder, type HB Cloud Practice, and press Enter.",
+          steps: [dlg("od.newFolder", { parent: "root", name: "HB Cloud Practice" })],
         },
         {
-          instruction: "Open LMA Cloud Practice and create a Word document named “CloudTest.docx” in it.",
-          hint: "Double-click LMA Cloud Practice. Select New › Microsoft Word Document, type CloudTest, and press Enter.",
+          instruction: "Open HB Cloud Practice and create a Word document named “CloudTest.docx” in it.",
+          hint: "Double-click HB Cloud Practice. Select New › Microsoft Word Document, type CloudTest, and press Enter.",
           steps: [{ action: { kind: "command", id: "od.exp.nav", value: "new1" } }, dlg("od.newFile", { folder: "new1", name: "CloudTest.docx" })],
         },
         {
-          instruction: "Go back to your OneDrive folder and make LMA Cloud Practice always available on this device.",
-          hint: "Select OneDrive - Harborline Builders, right-click LMA Cloud Practice › Always keep on this device.",
-          steps: [onItem("new1", "od.keep", {}, "Right-click the LMA Cloud Practice folder.")],
+          instruction: "Go back to your OneDrive folder and make HB Cloud Practice always available on this device.",
+          hint: "Select OneDrive - Harborline Builders, right-click HB Cloud Practice › Always keep on this device.",
+          steps: [onItem("new1", "od.keep", {}, "Right-click the HB Cloud Practice folder.")],
         },
         {
-          instruction: "Now free up the space LMA Cloud Practice uses.",
-          hint: "Right-click LMA Cloud Practice › Free up space.",
-          steps: [onItem("new1", "od.free", {}, "Right-click the LMA Cloud Practice folder.")],
+          instruction: "Now free up the space HB Cloud Practice uses.",
+          hint: "Right-click HB Cloud Practice › Free up space.",
+          steps: [onItem("new1", "od.free", {}, "Right-click the HB Cloud Practice folder.")],
         },
         {
-          instruction: "Open LMA Cloud Practice in OneDrive on the web.",
-          hint: "Right-click LMA Cloud Practice › View online.",
+          instruction: "Open HB Cloud Practice in OneDrive on the web.",
+          hint: "Right-click HB Cloud Practice › View online.",
           steps: [{ action: { kind: "command", id: "od.go", value: "new1" } }],
         },
       ],
@@ -272,7 +272,7 @@ export const labsCloudSims: Record<string, SimDefinition[]> = {
       initial: od({
         items: [
           ...odItems(),
-          folder("f-practice", "LMA Cloud Practice", "root", { modified: "Today" }),
+          folder("f-practice", "HB Cloud Practice", "root", { modified: "Today" }),
           file("cloudtest", "CloudTest.docx", "f-practice", {
             modified: "A few minutes ago",
             text: ["Cloud Test", "This document practices sharing in OneDrive.", "Tasha, please fix any typos you see."],
@@ -330,9 +330,9 @@ export const labsCloudSims: Record<string, SimDefinition[]> = {
           steps: [typeAll("chat:c-tasha", "@Tasha Greene can you confirm the 2:30 appointment for the customer in Room 3?", ["@Tasha Greene", "appointment"])],
         },
         {
-          instruction: "Upload “LMA_FileManagementGuide.docx” to the Check-In channel's Shared tab.",
-          hint: "In Chat, under Teams and channels, select Harborline Front Desk › Check-In. Select the Shared tab › Upload › Files, choose LMA_FileManagementGuide.docx, and select Open.",
-          steps: [{ action: { kind: "command", id: "files.upload", value: "LMA_FileManagementGuide.docx" }, requires: { selection: "files:ch-fd" }, selectHint: "Upload it on the Check-In channel's Shared tab." }],
+          instruction: "Upload “HB_FileManagementGuide.docx” to the Check-In channel's Shared tab.",
+          hint: "In Chat, under Teams and channels, select Harborline Front Desk › Check-In. Select the Shared tab › Upload › Files, choose HB_FileManagementGuide.docx, and select Open.",
+          steps: [{ action: { kind: "command", id: "files.upload", value: "HB_FileManagementGuide.docx" }, requires: { selection: "files:ch-fd" }, selectHint: "Upload it on the Check-In channel's Shared tab." }],
         },
         {
           instruction: "Schedule a test Teams meeting titled “Teams Test Meeting” with Tasha Greene.",

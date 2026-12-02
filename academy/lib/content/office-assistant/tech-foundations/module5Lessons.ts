@@ -555,7 +555,7 @@ export const module5Lessons: Lesson[] = [
             items: [
               "Common trade terms to practice: reciprocating saw, oriented strand board, pressure-treated, galvanized, load-bearing, joist hanger, ground-fault circuit interrupter, polyvinyl chloride, certificate of occupancy, and polyurethane. These words appear constantly in estimates, material orders, and work orders.",
               "Some abbreviations and symbols are too easy to misread. A foot mark (') and an inch mark (\") look almost alike, so 10' and 10\" can be confused, and that is a difference of twelve times. When in doubt, write 'ft' and 'in'. Use only the abbreviations your office has approved, and read abbreviations back the way you read back numbers.",
-              "Let Word's AutoCorrect type long names for you. In Word for Microsoft 365, AutoCorrect can expand a short code into a full phrase, such as 'lma' into 'Harborline Builders'. Select File > Options > Proofing > AutoCorrect Options, type the code in the Replace box and the full text in the With box, then select Add. Choose codes that are not real words, so they never expand by accident.",
+              "Let Word's AutoCorrect type long names for you. In Word for Microsoft 365, AutoCorrect can expand a short code into a full phrase, such as 'hbx' into 'Harborline Builders'. Select File > Options > Proofing > AutoCorrect Options, type the code in the Replace box and the full text in the With box, then select Add. Choose codes that are not real words, so they never expand by accident.",
             ],
           },
           {
@@ -626,7 +626,7 @@ export const module5Lessons: Lesson[] = [
         items: [
           "Take a 3-minute timed test in the Typing Lab. Enter your name and print or save the results page. (For extra practice, also try a 5-minute test, the length federal job postings use.)",
           "In the Typing Lab's trade terms drill, type all 14 terms three times each. Print or save the results page, which shows your time and the terms where you made errors.",
-          "Configure three AutoCorrect entries in Word for phrases you will type often (for example, 'lma' for 'Harborline Builders'). Take a screenshot of the AutoCorrect dialog box showing your entries.",
+          "Configure three AutoCorrect entries in Word for phrases you will type often (for example, 'hbx' for 'Harborline Builders'). Take a screenshot of the AutoCorrect dialog box showing your entries.",
           "Write a personal 30-Day Typing Practice Plan: your daily practice time, which Typing Lab lessons, tests, and drills you will use, and your weekly net WPM and accuracy goals. Save it as 'MyTypingPracticePlan.docx'.",
         ],
       },

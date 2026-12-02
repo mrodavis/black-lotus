@@ -69,7 +69,7 @@ export const module2Lessons: Lesson[] = [
           {
             type: "list",
             items: [
-              "Use mail merge when you have 10 or more recipients — for fewer than 10 recipients, manual editing may be faster. But for any bulk communication — appointment reminders, annual wellness check notices, billing statements, staff announcements, or holiday closures — mail merge saves enormous time and eliminates transcription errors.",
+              "Use mail merge when you have 10 or more recipients — for fewer than 10 recipients, manual editing may be faster. But for any bulk communication — appointment reminders, annual furnace and roof check reminders, billing statements, staff announcements, or holiday closures — mail merge saves enormous time and eliminates transcription errors.",
               "Mail merge works for letters, envelopes, labels, and email — while letters are the most common use in a construction office, the same mail merge workflow can automatically print addressed envelopes for a mailing campaign, generate a sheet of address labels from a contact list, or send personalized bulk emails through Outlook if you have Outlook configured as your email client (email merges work fully with classic Outlook; the new Outlook for Windows supports mail merge only partly).",
               "The two required components are a main document (the template with static content and merge field placeholders) and a data source (a list of records with the variable information — customer names, addresses, appointment dates, estimator names) — Word merges these two files together at the moment you complete the merge, producing one output document per data record.",
             ],
@@ -131,7 +131,7 @@ export const module2Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "Customer data used in a mail merge — names, addresses, appointment dates, estimator names — is protected health information under HIPAA. The Excel spreadsheet containing this data must be stored in Harborline Builders' secured network drive, not on a personal computer, USB drive, or personal cloud storage. After completing a mail merge, do not leave the recipient data file open on your screen or printed as a reference sheet. If you make an error and merge letters with the wrong data (wrong names, wrong dates), report the error to your supervisor immediately before any letters are mailed — sending incorrect appointment information to customers can cause missed appointments, customer frustration, and potential liability.",
+            text: "Customer data used in a mail merge, such as names, addresses, appointment dates, and estimator names, is private customer information. The Excel spreadsheet containing this data must be stored in Harborline Builders' secured network drive, not on a personal computer, USB drive, or personal cloud storage. After completing a mail merge, do not leave the recipient data file open on your screen or printed as a reference sheet. If you make an error and merge letters with the wrong data (wrong names, wrong dates), report the error to your supervisor immediately before any letters are mailed — sending incorrect appointment information to customers can cause missed appointments, customer frustration, and potential liability.",
           },
         ],
       },
@@ -306,7 +306,7 @@ export const module2Lessons: Lesson[] = [
           {
             type: "list",
             items: [
-              "Footnotes appear at the bottom of the same page as the reference — ideal for brief explanatory notes or citations that the reader may want to consult without turning to the back of the document. In Harborline Builders policy documents, footnotes are appropriate for regulatory citations (e.g., HIPAA §164.502) or procedure references. Insert a footnote with References > Insert Footnote (Ctrl+Alt+F). Word places a superscript number at the cursor position and automatically numbers all footnotes sequentially.",
+              "Footnotes appear at the bottom of the same page as the reference — ideal for brief explanatory notes or citations that the reader may want to consult without turning to the back of the document. In Harborline Builders policy documents, footnotes are appropriate for regulatory citations (e.g., N.Y. Gen. Bus. Law § 899-bb) or procedure references. Insert a footnote with References > Insert Footnote (Ctrl+Alt+F). Word places a superscript number at the cursor position and automatically numbers all footnotes sequentially.",
               "Endnotes function identically to footnotes but appear at the very end of the document rather than at the bottom of each page — appropriate for lengthy reference lists in long formal reports. Insert with References > Insert Endnote (Ctrl+Alt+D). You can convert all footnotes to endnotes (or vice versa) in the Footnote and Endnote dialog box: on the References tab, click the dialog box launcher in the Footnotes group, then click Convert.",
               "Cross-references create clickable links within the same document — 'see Table 3 on page 8' becomes a live link that jumps to that table. Insert with References > Cross-reference. Choose the reference type (heading, figure, table, bookmark, or footnote) and the specific item to reference. When the document content shifts and page numbers change, update all cross-references by pressing Ctrl+A to select all, then F9 to update all fields.",
               "Bookmarks mark a specific location in the document that you can jump to or reference — like a named anchor. Insert a bookmark at any cursor position with Insert > Bookmark, give it a descriptive name (no spaces), and click Add. Bookmarks are used as targets for cross-references and hyperlinks, and as navigation aids in long documents reviewed on screen.",
@@ -331,7 +331,7 @@ export const module2Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "Regulatory citations in construction office policy documents carry legal weight — a footnote citing the wrong HIPAA section number, or a Table of Contents that points to the wrong page because it was not updated before printing, can create compliance problems. Never distribute a final policy document without updating all reference fields (Ctrl+A, then F9) and reviewing the TOC for accuracy. When citing regulatory or legal references in any Harborline Builders document, verify the citation from the original regulatory source — do not cite from memory or from a previous document that may be outdated.",
+            text: "Regulatory citations in construction office policy documents carry legal weight — a footnote citing the wrong section of a law, or a Table of Contents that points to the wrong page because it was not updated before printing, can create compliance problems. Never distribute a final policy document without updating all reference fields (Ctrl+A, then F9) and reviewing the TOC for accuracy. When citing regulatory or legal references in any Harborline Builders document, verify the citation from the original regulatory source — do not cite from memory or from a previous document that may be outdated.",
           },
         ],
       },
@@ -340,7 +340,7 @@ export const module2Lessons: Lesson[] = [
         blocks: [
           {
             type: "tip",
-            text: "AI Task: Ask an AI assistant: 'Write the first 3 sections of a customer privacy policy document for a small construction office, structured with clear section headings (Heading 1 level) and subsection headings (Heading 2 level). Include a footnote at the end of the first section citing HIPAA's privacy rule (45 CFR Part 164). Format the content so I can paste it into Microsoft Word and immediately generate an automatic Table of Contents.' Use the generated content to practice building a real TOC in Word — paste the text, apply Heading styles, insert the TOC, and confirm it generates correctly.",
+            text: "AI Task: Ask an AI assistant: 'Write the first 3 sections of a customer privacy policy document for a small construction office, structured with clear section headings (Heading 1 level) and subsection headings (Heading 2 level). Include a footnote at the end of the first section citing New York's SHIELD Act (N.Y. Gen. Bus. Law §§ 899-aa and 899-bb). Format the content so I can paste it into Microsoft Word and immediately generate an automatic Table of Contents.' Use the generated content to practice building a real TOC in Word — paste the text, apply Heading styles, insert the TOC, and confirm it generates correctly.",
           },
         ],
       },
@@ -375,7 +375,7 @@ export const module2Lessons: Lesson[] = [
           "On pages 2 onward, insert a header with 'Harborline Builders — Confidential' left-aligned and the document title right-aligned. Insert a footer with 'Page X of Y' centered. Confirm the header and footer do not appear on page 1.",
           "Build at least 4 sections with Heading 1 titles and at least 2 subsections each with Heading 2 titles. Sections should cover: Customer Showroom Procedures, Telephone Communication Standards, Records Management, and Appointment Scheduling. Write 2–3 sentences of body text under each subsection (content can be realistic but brief).",
           "Insert an automatic Table of Contents on page 2 (after the title page) showing 2 levels of headings. After inserting the TOC, add a sentence to one section, then update the TOC to confirm it reflects the change.",
-          "Add at least two footnotes in the Records Management section citing HIPAA regulations (e.g., 45 CFR §164.502 for customer privacy and 45 CFR §164.530 for administrative requirements). Save as 'Front Desk Operations Manual – Harborline Builders.docx.'",
+          "Add at least two footnotes in the Records Management section citing New York law (e.g., N.Y. Gen. Bus. Law § 899-bb for data security safeguards and § 899-aa for breach notification). Save as 'Front Desk Operations Manual – Harborline Builders.docx.'",
         ],
       },
       {
@@ -514,7 +514,7 @@ export const module2Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "Tracked changes and comments in a document contain metadata — reviewer names, edit timestamps, and the original text before each change. Before sharing a document externally (to a customer, a referring estimator, or a regulatory body), use File > Info > Check for Issues > Inspect Document to detect and remove all tracked changes, comments, and hidden metadata. Sending a policy document to an external party with visible reviewer disagreements in the tracked changes is unprofessional and potentially revealing of internal conflicts. Always accept or reject all changes and delete all comments before any document leaves Harborline Builders.",
+            text: "Tracked changes and comments in a document contain metadata — reviewer names, edit timestamps, and the original text before each change. Before sharing a document externally (to a customer, a subcontractor, or a building department), use File > Info > Check for Issues > Inspect Document to detect and remove all tracked changes, comments, and hidden metadata. Sending a policy document to an external party with visible reviewer disagreements in the tracked changes is unprofessional and potentially revealing of internal conflicts. Always accept or reject all changes and delete all comments before any document leaves Harborline Builders.",
           },
         ],
       },
@@ -619,7 +619,7 @@ export const module2Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "Harborline Builders sends the same types of letters week after week: appointment confirmations, work order requests, insurance permit letters, customer welcome letters. Your supervisor wants you to set up templates for each of these so any staff member can open a template, fill in the customer-specific details, and have a properly formatted, professional letter in under 2 minutes — without any risk of accidentally overwriting the template itself. This lesson shows you how to build that system.",
+            text: "Harborline Builders sends the same types of letters week after week: appointment confirmations, work order requests, permit application letters, customer welcome letters. Your supervisor wants you to set up templates for each of these so any staff member can open a template, fill in the customer-specific details, and have a properly formatted, professional letter in under 2 minutes — without any risk of accidentally overwriting the template itself. This lesson shows you how to build that system.",
           },
         ],
       },
@@ -651,9 +651,9 @@ export const module2Lessons: Lesson[] = [
           {
             type: "list",
             items: [
-              "Quick Parts are reusable content blocks — paragraphs, formatted tables, letterhead elements, or any multi-line content — that you save once and insert anywhere with two clicks. To create a Quick Part: select the formatted content you want to save, click Insert > Quick Parts > Save Selection to Quick Part Gallery. Give it a descriptive name and category. To insert it later: click Insert > Quick Parts and choose your saved entry from the gallery. This is ideal for saving Harborline Builders' standard closing paragraph, privacy disclaimers, or HIPAA notice language that appears in multiple document types.",
+              "Quick Parts are reusable content blocks — paragraphs, formatted tables, letterhead elements, or any multi-line content — that you save once and insert anywhere with two clicks. To create a Quick Part: select the formatted content you want to save, click Insert > Quick Parts > Save Selection to Quick Part Gallery. Give it a descriptive name and category. To insert it later: click Insert > Quick Parts and choose your saved entry from the gallery. This is ideal for saving Harborline Builders' standard closing paragraph, privacy disclaimers, or warranty language that appears in multiple document types.",
               "AutoText is a subset of Quick Parts specifically designed for text content — it works the same way but is optimized for paragraph-length text entries. The practical difference is minimal; both live in the Building Blocks Organizer (Insert > Quick Parts > Building Blocks Organizer) and can be managed, renamed, or deleted from there.",
-              "AutoCorrect goes one step further by automatically replacing a short code with a longer text whenever you type it and press Space or Enter — no menu navigation required. To set up an AutoCorrect entry: go to File > Options > Proofing > AutoCorrect Options. In the 'Replace' field, type a short code (e.g., 'lmadd'), and in the 'With' field, type the full expansion (e.g., '123 Lakeview Drive, Suite 200, Harborline, CA 90210'). Press Add, then OK. Now whenever you type 'lmadd' and press Space, Word automatically expands it to the full address. Set up AutoCorrect entries for your most frequently typed phrases: the practice address, the practice phone number, common construction office terms, and standard closing phrases.",
+              "AutoCorrect goes one step further by automatically replacing a short code with a longer text whenever you type it and press Space or Enter — no menu navigation required. To set up an AutoCorrect entry: go to File > Options > Proofing > AutoCorrect Options. In the 'Replace' field, type a short code (e.g., 'hbadd'), and in the 'With' field, type the full expansion (e.g., '418 Harbor Street, Suite 200, Freeport, NY 11520'). Press Add, then OK. Now whenever you type 'hbadd' and press Space, Word automatically expands it to the full address. Set up AutoCorrect entries for your most frequently typed phrases: the company address, the company phone number, common construction office terms, and standard closing phrases.",
             ],
           },
         ],
@@ -671,7 +671,7 @@ export const module2Lessons: Lesson[] = [
               "Enable the Developer tab first: click File > Options > Customize Ribbon, check the 'Developer' checkbox in the right column, and click OK. The Developer tab now appears in the Ribbon and contains all content control tools.",
               "Types of content controls available: Rich Text Content Control (for multi-line formatted text), Plain Text Content Control (for single-line entries), Date Picker (for dates — displays a calendar popup when the user clicks the field), Combo Box or Drop-Down List (for selecting from a predefined list of options), and Check Box Content Control (for yes/no or multiple-choice fields). Insert any control by clicking in the document where you want it, then clicking the desired control type in the Developer tab.",
               "Protecting the form: after inserting all content controls, use Developer > Restrict Editing, set editing restrictions to 'Filling in forms,' and click 'Yes, Start Enforcing Protection' (with an optional password). Now users can only type in the content control fields — they cannot accidentally edit or delete the form's structure, labels, or standard text.",
-              "Practical application: a customer intake form for Harborline Builders might include a Plain Text Content Control for customer name, a Date Picker for date of birth, a Drop-Down List for lead source (Neighbor, Website, Home Show, Yard Sign, Walk-in), and Check Box controls for a list of current medications. When protected, the receptionist fills in only the designated fields — the form structure is preserved every time.",
+              "Practical application: a customer intake form for Harborline Builders might include a Plain Text Content Control for customer name, a Date Picker for the preferred start date, a Drop-Down List for lead source (Neighbor, Website, Home Show, Yard Sign, Walk-in), and Check Box controls for the type of work (kitchen, bath, deck, roof). When protected, the receptionist fills in only the designated fields — the form structure is preserved every time.",
             ],
           },
         ],
@@ -693,7 +693,7 @@ export const module2Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "Templates containing customer intake forms or standard letters on practice letterhead must be stored in Harborline Builders' secured network drive, not on individual staff members' personal computers. If a template is edited and saved incorrectly (overwriting the .dotx), it may corrupt the standard document format for everyone who uses it. Assign one person (your supervisor or office manager) as the template administrator responsible for maintaining and updating all official templates. Document automation tools like AutoCorrect entries and Quick Parts that contain customer information or standard clinical language should be reviewed annually for accuracy and compliance with current regulations.",
+            text: "Templates containing customer intake forms or standard letters on practice letterhead must be stored in Harborline Builders' secured network drive, not on individual staff members' personal computers. If a template is edited and saved incorrectly (overwriting the .dotx), it may corrupt the standard document format for everyone who uses it. Assign one person (your supervisor or office manager) as the template administrator responsible for maintaining and updating all official templates. Document automation tools like AutoCorrect entries and Quick Parts that contain customer information or standard contract language should be reviewed annually for accuracy and compliance with current regulations.",
           },
         ],
       },
@@ -702,7 +702,7 @@ export const module2Lessons: Lesson[] = [
         blocks: [
           {
             type: "tip",
-            text: "AI Task: Ask an AI assistant: 'I work as an office assistant at a medical office. Give me 10 specific AutoCorrect shortcut codes and their full expansions that would save me the most time in my daily Word document work. Include shortcuts for common construction office phrases, the types of form labels I would type repeatedly, and professional closing paragraphs for customer letters.' Use the response to set up all 10 AutoCorrect entries in your Word application and test each one by typing the shortcut code followed by Space.",
+            text: "AI Task: Ask an AI assistant: 'I work as an office assistant at a construction company. Give me 10 specific AutoCorrect shortcut codes and their full expansions that would save me the most time in my daily Word document work. Include shortcuts for common construction office phrases, the types of form labels I would type repeatedly, and professional closing paragraphs for customer letters.' Use the response to set up all 10 AutoCorrect entries in your Word application and test each one by typing the shortcut code followed by Space.",
           },
         ],
       },
@@ -734,9 +734,9 @@ export const module2Lessons: Lesson[] = [
         ordered: true,
         items: [
           "Create a professional letter template for Harborline Builders in block format including: a text-based letterhead (practice name, address, phone, fax), date line with an auto-updating date field, inside address placeholder text, subject line, salutation, three body paragraph placeholders, and a closing and signature block. Apply Calibri 11pt body text and proper 1-inch margins. Save as 'Harborline Builders Letter Template.dotx.'",
-          "Create at least 4 Quick Parts entries for frequently used content: (1) the full practice address block, (2) a standard HIPAA privacy footer sentence, (3) a work order request opening paragraph, and (4) a professional closing paragraph. Test each Quick Part by inserting it into a blank document to confirm it inserts correctly.",
-          "Set up 5 AutoCorrect entries for common construction office abbreviations and phrases (e.g., 'lma' → 'Harborline Builders,' 'hb' → 'HIPAA Business Associate,' and 3 others of your choice). Test each one in a blank Word document.",
-          "Using the Developer tab, build a one-page customer intake form template with at least 6 content controls: Plain Text for customer name and phone number, Date Picker for date of birth, Drop-Down List for insurance type (with at least 4 options), Check Boxes for primary care vs subcontractor visit, and a Rich Text Content Control for 'Reason for visit.' Label each control clearly.",
+          "Create at least 4 Quick Parts entries for frequently used content: (1) the full company address block, (2) a standard privacy footer sentence, (3) a work order request opening paragraph, and (4) a professional closing paragraph. Test each Quick Part by inserting it into a blank document to confirm it inserts correctly.",
+          "Set up 5 AutoCorrect entries for common construction office abbreviations and phrases (e.g., 'hbx' → 'Harborline Builders,' 'ww' → 'one-year workmanship warranty,' and 3 others of your choice). Test each one in a blank Word document.",
+          "Using the Developer tab, build a one-page customer intake form template with at least 6 content controls: Plain Text for customer name and phone number, Date Picker for preferred start date, Drop-Down List for lead source (with at least 4 options), Check Boxes for the type of work (kitchen, bath, deck, roof), and a Rich Text Content Control for 'Project description.' Label each control clearly.",
           "Protect the intake form for 'Filling in forms only' without a password (so it can be updated later if needed). Test it by tabbing through each field and entering sample data to confirm it works correctly. Save as 'Customer Intake Form – Harborline Builders.dotx.'",
         ],
       },
@@ -812,7 +812,7 @@ export const module2Lessons: Lesson[] = [
           {
             type: "list",
             items: [
-              "A newsletter header spans the full width of the top of the first page — type 'Harborline Builders — Customer Health Quarterly' in large, bold text (24pt, dark blue or black) and below it the issue date and volume number in smaller text (12pt). This is the identity banner that makes the document recognizable as a newsletter, not a letter.",
+              "A newsletter header spans the full width of the top of the first page — type 'Harborline Builders — Home Care Quarterly' in large, bold text (24pt, dark blue or black) and below it the issue date and volume number in smaller text (12pt). This is the identity banner that makes the document recognizable as a newsletter, not a letter.",
               "For multi-column body layout, use Layout > Columns > Two to format the newsletter body in two columns — this creates the classic newsletter visual structure that is more scannable than a single full-width column. You can apply two-column layout to a section only (use a section break before and after the two-column area) while keeping the header at full width.",
               "Each newsletter section gets a Heading 1 style for its section title — 'Storm Season Reminders,' 'New Estimator Spotlight,' 'Office Hours Update,' 'Wellness Tips' — these will populate the automatic Table of Contents. Body text within each section uses the Normal style. This consistent style usage is what makes the advanced features work correctly.",
               "A personalized greeting at the top of each newsletter — 'Dear [FirstName],' — is a merge field that mail merge will replace with each customer's actual first name. Place this merge field immediately below the newsletter header, before the first article section. This small personalization has a significant impact on customer engagement.",
@@ -850,7 +850,7 @@ export const module2Lessons: Lesson[] = [
           {
             type: "list",
             items: [
-              "All medical information in the newsletter must be accurate, current, and approved by a licensed field staff member — office assistants should not independently write or approve clinical health advice. If your supervisor provides content, incorporate it exactly as approved. Flag any clinical content you wrote yourself and ask for estimator review before the newsletter is distributed.",
+              "All repair and safety advice in the newsletter must be accurate, current, and approved by a project manager; office assistants should not independently write or approve repair advice. If your supervisor provides content, incorporate it exactly as approved. Flag any advice you wrote yourself and ask for a project manager's review before the newsletter is distributed.",
               "All customer names in the merge must be correctly spelled and formatted — preview at least 20% of the merged letters before distributing, and check that first names appear in title case (Maria, not MARIA or maria). A newsletter that addresses a customer incorrectly by name is worse than an impersonal one.",
               "The newsletter must be free of spelling errors, grammar errors, and formatting inconsistencies — run Spelling & Grammar (F7) on the final document, visually review the two-column layout for any orphaned lines or awkward column breaks, and confirm all heading styles are consistent throughout.",
             ],
@@ -874,7 +874,7 @@ export const module2Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "A customer newsletter distributed by email must comply with HIPAA's communication requirements — you may not email a document that contains one customer's information to another customer. In a mail merge to email, each customer receives only their own personalized copy. Verify your merge output carefully to ensure that each merged document contains only the personalized salutation for one customer — no other customer's name or information should appear anywhere in the body of any individual's newsletter. If distributing by postal mail, apply the same verification to ensure envelopes and letters are matched correctly before sealing and mailing.",
+            text: "A customer newsletter distributed by email must protect customer privacy: never email a document that contains one customer's information to another customer. In a mail merge to email, each customer receives only their own personalized copy. Verify your merge output carefully to ensure that each merged document contains only the personalized salutation for one customer — no other customer's name or information should appear anywhere in the body of any individual's newsletter. If distributing by postal mail, apply the same verification to ensure envelopes and letters are matched correctly before sealing and mailing.",
           },
         ],
       },
@@ -883,7 +883,7 @@ export const module2Lessons: Lesson[] = [
         blocks: [
           {
             type: "tip",
-            text: "AI Task: Ask an AI assistant: 'Write three 150-word customer newsletter articles for a small family contracting company's fall newsletter. The topics are: (1) flu vaccination reminders, (2) a brief introduction to a new estimator Sarah Chen who is joining the practice in November, and (3) updated office hours for the holiday season. Write in a warm, professional tone appropriate for customers of all ages.' Use the generated articles as the body content for your newsletter template — review and lightly edit each article for accuracy and practice voice before inserting them into your Word newsletter layout.",
+            text: "AI Task: Ask an AI assistant: 'Write three 150-word customer newsletter articles for a small family contracting company's fall newsletter. The topics are: (1) storm season reminders, (2) a brief introduction to a new estimator, Sarah Chen, who is joining the company in November, and (3) updated office hours for the holiday season. Write in a warm, professional tone appropriate for customers of all ages.' Use the generated articles as the body content for your newsletter template — review and lightly edit each article for accuracy and company voice before inserting them into your Word newsletter layout.",
           },
         ],
       },
@@ -914,9 +914,9 @@ export const module2Lessons: Lesson[] = [
         type: "list",
         ordered: true,
         items: [
-          "Build a two-page Word newsletter with a full-width header ('Harborline Builders — Customer Health Quarterly | Fall 2025 | Volume 3'), a Table of Contents on page 1, and three content sections on pages 1–2 formatted in two columns with Heading 1 style section titles and Normal style body text. Content topics: flu vaccine reminders, winter office hours update, and a customer wellness tip. Write or generate content for each section (minimum 100 words per section).",
+          "Build a two-page Word newsletter with a full-width header ('Harborline Builders — Home Care Quarterly | Fall 2025 | Volume 3'), a Table of Contents on page 1, and three content sections on pages 1–2 formatted in two columns with Heading 1 style section titles and Normal style body text. Content topics: storm season reminders, winter office hours update, and a winter home tip. Write or generate content for each section (minimum 100 words per section).",
           "Create an Excel data source with 10 fictional customer records (FirstName, LastName, Email). Connect it to your Word newsletter and insert a «FirstName» merge field in the salutation 'Dear «FirstName»,' above the first article. Preview all 10 records and confirm the salutation populates correctly.",
-          "After completing the newsletter, simulate a supervisor review: turn on Track Changes, make 4 specific edits (change a word in the headline, add a sentence in one section, delete a sentence in another, and add a comment asking for estimator approval of the clinical content). Save the tracked-changes version.",
+          "After completing the newsletter, simulate a supervisor review: turn on Track Changes, make 4 specific edits (change a word in the headline, add a sentence in one section, delete a sentence in another, and add a comment asking for a project manager's approval of the repair advice). Save the tracked-changes version.",
           "Acting as the document owner, review and act on all tracked changes (accept 3, reject 1) and respond to the comment. Confirm no tracked changes or unresolved comments remain. Update the Table of Contents to reflect final page numbers.",
           "Merge the newsletter for all 10 customers into a new document. Spot-check 3 letters (first, fifth, and tenth). Export the merged newsletter as 'Customer Newsletter – Fall 2025 – Harborline Builders.pdf.' Also save the newsletter template (.dotx) for future quarterly use.",
         ],

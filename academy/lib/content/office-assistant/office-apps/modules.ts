@@ -59,7 +59,7 @@ export const officeAppsModules: OfficeAppsModule[] = [
       "How to build reusable templates for consistent office communications",
     ],
     scenario:
-      "Harborline Builders needs you to send appointment reminder letters to 200 customers, build a reusable template for staff reports, and use Track Changes to collaborate on a new office policy document.",
+      "Harborline Builders needs you to send storm season reminder letters to 200 customers, build a reusable template for staff reports, and use Track Changes to collaborate on a new office policy document.",
   },
 
   {
@@ -179,6 +179,6 @@ export const officeAppsModules: OfficeAppsModule[] = [
       "Create basic database objects: tables, forms, and reports",
     ],
     scenario:
-      "The customer contact list at Harborline Builders is a spreadsheet with one row per appointment, so a customer who has visited eleven times has her address stored eleven times. She moves, four rows get updated, and the practice now holds two addresses with no way to tell which is current. Your supervisor asks you to rebuild it properly — which means understanding why a database stores each fact exactly once.",
+      "The customer contact list at Harborline Builders is a spreadsheet with one row per appointment, so a customer who has booked eleven jobs has her address stored eleven times. She moves, four rows get updated, and the company now holds two addresses with no way to tell which is current. Your supervisor asks you to rebuild it properly — which means understanding why a database stores each fact exactly once.",
   },
 ];

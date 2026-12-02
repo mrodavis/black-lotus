@@ -364,15 +364,15 @@ export const STOCK_IMAGES = ["Electrician testing an outlet", "Showroom", "Finis
 export const ONLINE_PICTURES = ["home-insulation.jpg (Creative Commons)", "gutter-cleaning.jpg (Creative Commons)", "deck-boards.jpg (Creative Commons)", "roof-shingles.jpg (Creative Commons)"];
 export const SCREEN_WINDOWS = ["Harborline Customer Portal - Microsoft Edge", "Energy.gov - Microsoft Edge", "Estimate Day Schedule.xlsx - Excel"];
 export const ICONS: { name: string; glyph: string }[] = [
-  { name: "Stethoscope", glyph: "🩺" },
+  { name: "Hammer", glyph: "🔨" },
   { name: "Heart", glyph: "❤️" },
   { name: "Calendar", glyph: "📅" },
   { name: "Telephone", glyph: "📞" },
-  { name: "Soap", glyph: "🧼" },
-  { name: "Syringe", glyph: "💉" },
+  { name: "Toolbox", glyph: "🧰" },
+  { name: "Wrench", glyph: "🔧" },
   { name: "Clock", glyph: "🕒" },
   { name: "Checkmark", glyph: "✔️" },
-  { name: "Hospital", glyph: "🏥" },
+  { name: "House", glyph: "🏠" },
   { name: "Group", glyph: "👥" },
   { name: "Warning", glyph: "⚠️" },
   { name: "Lock", glyph: "🔒" },

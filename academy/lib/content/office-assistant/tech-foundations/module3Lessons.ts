@@ -139,7 +139,7 @@ export const module3Lessons: Lesson[] = [
           "Check the computer's IP address: search for cmd, open Command Prompt, type ipconfig, and press Enter. Record the IPv4 Address and note whether it starts with 192.168 (a common private, local-network address) or something else.",
           "Test the connection in a web browser by going to three different websites, including a government site such as osha.gov or epa.gov. Note which ones load and which do not.",
           "In a Word document, write a 5-step Internet Connectivity Troubleshooting Checklist for Harborline Builders, one sentence per step, written clearly enough for a non-technical new hire to follow.",
-          "Save the checklist as 'LMA_InternetTroubleshooting_YYYY-MM.docx' (use the current year and month) and export it as a PDF.",
+          "Save the checklist as 'HB_InternetTroubleshooting_YYYY-MM.docx' (use the current year and month) and export it as a PDF.",
         ],
       },
       {
@@ -274,7 +274,7 @@ export const module3Lessons: Lesson[] = [
           "Create four favorites folders: Government & Regulatory, Supplier Portals, Trade References, and Office Tools. (On your own computer you can put all four inside one folder named Harborline Builders References.)",
           "Save authoritative websites into the folders, for example osha.gov in Government & Regulatory and energy.gov in Trade References. On your own computer, save at least two sites in each folder.",
           "Search for 'lead renovation rule site:epa.gov', open the EPA's official rules page, and save it in Government & Regulatory. Write one sentence on why this is a more reliable source than a general search result.",
-          "Export your favorites to an HTML file you could share with a colleague: in Edge, Favorites › More options (…) › Export favorites. Give the file a professional name, such as LMA_Favorites.",
+          "Export your favorites to an HTML file you could share with a colleague: in Edge, Favorites › More options (…) › Export favorites. Give the file a professional name, such as HB_Favorites.",
         ],
       },
       {
@@ -403,7 +403,7 @@ export const module3Lessons: Lesson[] = [
           "Analyze these five web addresses and decide which are legitimate and which are suspicious. Write one sentence explaining your reasoning for each: (1) https://www.epa.gov/ (2) https://epa-leadsafe-renewal.net/login (3) https://vendors.contoso.com/login (4) https://contoso-vendor-portal.com/update-credentials (5) https://www.osha.gov/. Check your answers with the sorting activity below.",
           "Inspect the two suspicious links in the Challenge Lab below (on any computer, because you should never open suspicious links on a real computer to test them): view the site information, report the fake page to Microsoft, heed the Microsoft Defender SmartScreen warning, and reach the real sites by typing their addresses.",
           "In a Word document, write a 5-point Safe Browsing Checklist for Harborline Builders front desk staff. Each point should be one actionable sentence.",
-          "Save the checklist as 'LMA_SafeBrowsing_YYYY-MM.docx' (use the current year and month) and export it as a PDF.",
+          "Save the checklist as 'HB_SafeBrowsing_YYYY-MM.docx' (use the current year and month) and export it as a PDF.",
         ],
       },
       {

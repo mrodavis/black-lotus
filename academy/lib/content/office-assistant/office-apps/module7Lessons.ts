@@ -21,7 +21,7 @@ export const module7Lessons: Lesson[] = [
     ],
     sections: [
       {
-        heading: "Why the practice uses both",
+        heading: "Why the company uses both",
         blocks: [
           {
             type: "scenario",
@@ -127,7 +127,7 @@ export const module7Lessons: Lesson[] = [
             steps: [
               {
                 move: "Create the document in a shared Drive folder rather than your own My Drive.",
-                why: "A file in your personal Drive belongs to you, and if you leave the practice it can become inaccessible. A shared folder means the practice owns it and the right people already have access without anyone requesting it.",
+                why: "A file in your personal Drive belongs to you, and if you leave the company it can become inaccessible. A shared folder means the company owns it and the right people already have access without anyone requesting it.",
               },
               {
                 move: "Structure it with real heading styles before writing the body.",
@@ -154,7 +154,7 @@ export const module7Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "A personal Google account is not an approved place for protected health information. Customer names, dates of birth, and visit details belong only in systems your employer has assessed and covered by a business associate agreement. Google Workspace can be configured to meet those requirements, but a personal gmail.com account is not — and 'anyone with the link can edit' on a document containing customer data is a reportable breach, not a convenience.",
+            text: "A personal Google account is not an approved place for private customer information. Customer names, addresses, access codes, and payment details belong only in systems your employer has approved and set up to protect them. A company Google Workspace account can be configured that way, but a personal gmail.com account is not, and 'anyone with the link can edit' on a document containing customer data is a privacy incident to report, not a convenience.",
           },
           {
             type: "knowledge-check",
@@ -295,7 +295,7 @@ export const module7Lessons: Lesson[] = [
               [
                 "GOOGLETRANSLATE",
                 "Translates text in a cell",
-                "Rough first-pass translation — never for clinical content",
+                "Rough first-pass translation — never for contracts or safety instructions",
               ],
               [
                 "SPARKLINE",

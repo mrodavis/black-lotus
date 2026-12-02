@@ -129,7 +129,7 @@ export const module8Lessons: Lesson[] = [
               },
               {
                 move: "Check that every field holds exactly one fact.",
-                why: "A field holding 'Jane Okafor' should be two fields, and one holding '123 Main St, Freeport NY 11201' should be several. Combined fields cannot be sorted or filtered reliably — you cannot sort by surname if the surname is buried in a full-name field.",
+                why: "A field holding 'Jane Okafor' should be two fields, and one holding '123 Main St, Freeport NY 11520' should be several. Combined fields cannot be sorted or filtered reliably — you cannot sort by surname if the surname is buried in a full-name field.",
               },
             ],
             result:
@@ -169,7 +169,7 @@ export const module8Lessons: Lesson[] = [
         type: "list",
         ordered: true,
         items: [
-          "An office tracks: customer name, customer address, insurance carrier, policy number, appointment date, estimator name, estimator specialty, visit reason, and trip fee collected. List the distinct kinds of thing this describes.",
+          "An office tracks: customer name, customer address, lead source, account number, appointment date, estimator name, estimator specialty, visit reason, and trip fee collected. List the distinct kinds of thing this describes.",
           "Design a table for each, naming its fields and choosing a primary key. Mark which fields are foreign keys.",
           "Identify every field in the original flat list that would have been typed repeatedly, and say which table now stores it once.",
           "Find two fields in the original list that hold more than one fact, and split them.",
@@ -195,7 +195,7 @@ export const module8Lessons: Lesson[] = [
         blocks: [
           {
             type: "scenario",
-            role: "You open the practice database for the first time at Harborline Builders.",
+            role: "You open the company database for the first time at Harborline Builders.",
             text: "The Navigation Pane lists about twenty items with different icons. Some open as grids, some as forms, some produce printable pages. Until you know what each type is for, the database is an undifferentiated list of things you are afraid to click.",
             task: "Learn the four object types so the Navigation Pane becomes a map.",
           },
@@ -294,7 +294,7 @@ export const module8Lessons: Lesson[] = [
         items: [
           "Open Access and create a database from any built-in template. In the Navigation Pane, list every object and label each as a table, query, form, or report.",
           "Open one table in Datasheet view and then in Design view. Write two sentences describing what each view lets you change.",
-          "Open a form and a report built on the same table. Describe what each is optimized for and why the practice would use both.",
+          "Open a form and a report built on the same table. Describe what each is optimized for and why the company would use both.",
           "Without changing anything, explain in writing what would happen if you deleted the form, and what would happen if you deleted the table.",
         ],
       },

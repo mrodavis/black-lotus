@@ -539,9 +539,9 @@ export const windowsSims: Record<string, SimDefinition[]> = {
             nav: [{ text: "Virtual machines", href: "portal.contoso-cloud.com/vms" }, { text: "App services", href: "portal.contoso-cloud.com/apps" }],
             blocks: [
               { t: "h1", text: "Virtual machines (IaaS)" },
-              { t: "table", head: ["Name", "Operating system", "Status"], rows: [["lma-files-01", "Windows Server 2022", "Running"]] },
-              { t: "alert", tone: "warn", text: "lma-files-01: 3 operating system updates are available. With IaaS, patching the OS is the customer's job." },
-              { t: "button", id: "vm-patch", text: "Install OS updates on lma-files-01", toast: "Updates installed on lma-files-01. The server will restart at 2:00 AM." },
+              { t: "table", head: ["Name", "Operating system", "Status"], rows: [["hb-files-01", "Windows Server 2022", "Running"]] },
+              { t: "alert", tone: "warn", text: "hb-files-01: 3 operating system updates are available. With IaaS, patching the OS is the customer's job." },
+              { t: "button", id: "vm-patch", text: "Install OS updates on hb-files-01", toast: "Updates installed on hb-files-01. The server will restart at 2:00 AM." },
             ],
           },
           "portal.contoso-cloud.com/apps": {
@@ -580,8 +580,8 @@ export const windowsSims: Record<string, SimDefinition[]> = {
           steps: [form("models", "Google Docs: SaaS | Amazon EC2: IaaS | Azure App Service: PaaS | Microsoft 365: SaaS")],
         },
         {
-          instruction: "Go to \"portal.contoso-cloud.com/vms\" and install the OS updates on the lma-files-01 server.",
-          hint: "Type the address, press Enter, then select Install OS updates on lma-files-01.",
+          instruction: "Go to \"portal.contoso-cloud.com/vms\" and install the OS updates on the hb-files-01 server.",
+          hint: "Type the address, press Enter, then select Install OS updates on hb-files-01.",
           steps: [cmd("edge.nav", "portal.contoso-cloud.com/vms"), click("vm-patch")],
         },
         {

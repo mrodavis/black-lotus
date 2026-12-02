@@ -26,7 +26,7 @@ const TEAM_EDITORS = [
 
 const LETTER_INTRO = "Thank you for choosing Harborline Builders for your care. This letter explains what to expect at your first visit and how billing works.";
 const LETTER_VISIT_REST = " Bring a photo ID, your signed contract, and a list of the medicines you take.";
-const LETTER_BILLING = "We bill your insurance plan for you. Any trip fee is due at check-in. ";
+const LETTER_BILLING = "We send an invoice as each stage of the job is finished. A deposit is due when you sign the contract. ";
 const LETTER_PHONE = "If you have questions about a bill, call our billing office at (555) 234-5678.";
 
 const DRAFT_LETTER: WordPara[] = [
@@ -34,8 +34,8 @@ const DRAFT_LETTER: WordPara[] = [
   { id: "p2", text: LETTER_INTRO },
   { id: "p3", text: "Your First Visit" },
   { id: "p4", runs: [{ text: "Your first appointment takes about an hour. " }, { id: "r2", text: "Please arrive 15 minutes early." }, { text: LETTER_VISIT_REST }] },
-  { id: "p5", text: "Our office is at 123 Lakeview Drive, Suite 200." },
-  { id: "p6", text: "Billing and Insurance" },
+  { id: "p5", text: "Our office is at 418 Harbor Street, Suite 200." },
+  { id: "p6", text: "Billing and Payments" },
   { id: "p7", text: LETTER_BILLING + LETTER_PHONE },
   { id: "p8", text: "We look forward to meeting you." },
   { id: "p9", text: "The Front Desk Team, Harborline Builders" },
@@ -49,11 +49,11 @@ const REVIEW_LETTER: WordPara[] = [
   {
     id: "p5",
     runs: [
-      { text: "Our office is at 123 Lakeview Drive, Suite 200. " },
+      { text: "Our office is at 418 Harbor Street, Suite 200. " },
       { text: "Free parking is available in the garage behind the building.", ins: true, author: "Renee Alvarez" } as GRun,
     ],
   },
-  { id: "p6", style: "Heading 1", text: "Billing and Insurance" },
+  { id: "p6", style: "Heading 1", text: "Billing and Payments" },
   {
     id: "p7",
     runs: [
@@ -108,7 +108,7 @@ export const googleSims: Record<string, SimDefinition[]> = {
       app: "google",
       title: "Set up the welcome letter in a shared Drive folder",
       scenario:
-        "Renee Alvarez, the office manager, asked you to draft the new customer welcome letter in the team's shared Front Desk folder so the practice owns it. Organize the folder, open the draft, name it clearly, and give it real heading styles before anyone reviews it.",
+        "Renee Alvarez, the office manager, asked you to draft the new customer welcome letter in the team's shared Front Desk folder so the company owns it. Organize the folder, open the draft, name it clearly, and give it real heading styles before anyone reviews it.",
       fileName: "My Drive - Google Drive",
       minutes: 6,
       initial: googleDoc({
@@ -159,12 +159,12 @@ export const googleSims: Record<string, SimDefinition[]> = {
           ],
         },
         {
-          instruction: "Apply Heading 1 to the headings “Your First Visit” and “Billing and Insurance”.",
+          instruction: "Apply Heading 1 to the headings “Your First Visit” and “Billing and Payments”.",
           hint: "Click each heading, then pick Heading 1 in the styles box, use Format › Paragraph styles › Heading 1 › Apply 'Heading 1', or press Ctrl+Alt+1.",
           anyOrder: true,
           steps: [
             { action: { kind: "command", id: "home.style", value: "Heading 1" }, requires: { selection: "p3" }, selectHint: "Click the heading “Your First Visit” first." },
-            { action: { kind: "command", id: "home.style", value: "Heading 1" }, requires: { selection: "p6" }, selectHint: "Click the heading “Billing and Insurance” first." },
+            { action: { kind: "command", id: "home.style", value: "Heading 1" }, requires: { selection: "p6" }, selectHint: "Click the heading “Billing and Payments” first." },
           ],
         },
         {
