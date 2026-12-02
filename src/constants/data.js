@@ -145,9 +145,9 @@ export const impactRates = {
 
 // Black Lotus Academy lives at academy.theblacklotusfoundation.org.
 export const ACADEMY_URL = "https://academy.theblacklotusfoundation.org";
-// Flip to true once the Academy domain is attached and public. Until then the
-// section keeps its "in development" state and links nowhere.
-export const ACADEMY_LIVE = false;
+// The Academy is live. Set to false to put the section back in its
+// "in development" state, with no links to the Academy.
+export const ACADEMY_LIVE = true;
 
 // Launch tracks. A track is "open" only when its lessons are written and live on the Academy.
 export const academyTracks = [
