@@ -41,7 +41,7 @@ export const tradeTracks: CatalogItem[] = [
     esDescription:
       "Los oficios mecánicos con licencia: fundamentos de electricidad y código, plomería residencial, HVAC y preparación para EPA 608, y llamadas de servicio.",
     href: "/learning-paths/programs/electrical-plumbing-hvac",
-    status: "coming-soon",
+    status: "open",
   },
   {
     code: "CDL",
