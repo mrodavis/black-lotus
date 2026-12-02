@@ -14,7 +14,7 @@ export const module5Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "Six months after going live, the Access database at Harborline Builders has developed three recurring problems: the Date of Birth field contains entries like '01-15-1990', '1/15/90', and 'January 15 1990' — all meaning the same date but stored inconsistently. The LeadSource field has 'Neighbor', 'Neighbour', 'Nbr', and 'nbr ref' all referring to the same plan. And several appointment records have a blank CustomerID field, making them impossible to link to a customer. This lesson shows you how to lock down the database so these errors cannot happen in the first place.",
+            text: "Six months after going live, the Access database at Harborline Builders has developed three recurring problems: the Job Start field contains entries like '01-15-2026', '1/15/26', and 'January 15 2026', all meaning the same date but stored inconsistently. The LeadSource field has 'Neighbor', 'Neighbour', 'Nbr', and 'nbr ref' all meaning the same source. And several appointment records have a blank CustomerID field, making them impossible to link to a customer. This lesson shows you how to lock down the database so these errors cannot happen in the first place.",
           },
         ],
       },
@@ -137,7 +137,7 @@ export const module5Lessons: Lesson[] = [
               "Hardware failure is common and unpredictable — hard drives fail, power surges corrupt files, computers overheat. Any workstation or server can fail without warning. Data stored only on one machine has no redundancy.",
               "Accidental deletion happens: A staff member working in Design View can accidentally delete a table or relationship. A wrong update query can overwrite hundreds of records. Without a recent backup, these mistakes are permanent.",
               "File corruption can occur without obvious warning: An Access database that is not properly closed (e.g., power cut while the file is open) can become partially corrupted. The file may open but produce errors, or simply stop opening at all.",
-              "In a construction office, HIPAA requires you to protect customer data from loss: The Security Rule under HIPAA mandates that covered entities implement policies to protect against 'reasonably anticipated threats to the security or integrity of the information.' Regular backups are a compliance requirement, not just best practice.",
+              "In a construction office, losing the database means losing contracts, schedules, and payment history: New York's SHIELD Act expects reasonable safeguards for private information, and a business that cannot restore its records cannot bill, schedule, or answer a customer. Regular backups are a basic safeguard, not an extra.",
             ],
           },
         ],
@@ -216,7 +216,7 @@ export const module5Lessons: Lesson[] = [
     slug: "records-retention",
     title: "Records Retention in a Construction Office",
     description:
-      "Understand how long to keep different types of records, what HIPAA and state law require, and how to build an organized archiving and deletion process.",
+      "Understand how long to keep different types of records, what federal and New York law require, and how to build an organized archiving and deletion process.",
     duration: "18 min",
     sections: [
       {
@@ -234,38 +234,39 @@ export const module5Lessons: Lesson[] = [
         blocks: [
           {
             type: "paragraph",
-            text: "Records retention refers to the policies and legal requirements governing how long different types of records must be kept, in what form, and under what access conditions before they can be archived or destroyed:",
+            text: "Records retention refers to the policies and legal requirements that govern how long different types of records must be kept, in what form, and under what access conditions before they can be archived or destroyed:",
           },
           {
             type: "list",
             items: [
-              "Retention requirements vary by record type: A customer's medical chart has different requirements than a billing statement, an employment record, or a vendor invoice. Every type of document has its own retention period, often set by a combination of federal law, state law, and professional standards.",
-              "Retention is a legal requirement, not a storage preference: Destroying records before their required retention period expires can expose a contracting company to liability in malpractice litigation (the chart no longer exists to prove what care was given), insurance audits (billing records cannot be produced), and HIPAA investigations.",
-              "Retention does not mean keeping everything forever: Holding records longer than required creates its own risks — unnecessary data increases breach exposure under HIPAA. A security incident that exposes records you were legally required to have already destroyed is still a breach, and the unnecessary retention may increase regulatory penalties.",
+              "Retention requirements vary by record type: A job file has different requirements than a payroll record, an injury log, or a vendor invoice. Each type of document has its own retention period, set by a mix of federal law, state law, insurance requirements, and company policy.",
+              "Retention is a legal requirement, not a storage preference: Destroying records too early can leave a contractor unable to defend itself in a dispute over the work (the contract and photos no longer exist to show what was agreed and done), in a tax audit (receipts cannot be produced), or in a labor department wage claim (payroll records are gone).",
+              "Retention does not mean keeping everything forever: Holding records longer than needed creates its own risk. New York's SHIELD Act expects businesses to dispose of private information within a reasonable time after it is no longer needed for business purposes, and old files full of customer and employee details make any data breach worse.",
             ],
           },
         ],
       },
       {
-        heading: "HIPAA and Federal Requirements",
+        heading: "Federal and New York Requirements",
         blocks: [
           {
             type: "paragraph",
-            text: "HIPAA establishes federal minimums for certain record types. State law often sets longer periods, and state law prevails when it is more protective of customers:",
+            text: "Several laws set minimum periods for the records a New York contractor keeps. These are some of the most common:",
           },
           {
             type: "list",
             items: [
-              "HIPAA Privacy Rule — policies and records of compliance: HIPAA requires covered entities to retain documentation of their privacy policies and procedures, training records, and authorization records for at least 6 years from the date of creation or the date it was last in effect, whichever is later.",
-              "Job files — not set by HIPAA directly: Despite common belief, HIPAA does not specify how long job files must be kept. The obligation comes from state contracting company acts and Medicare/Medicaid participation agreements. Most states require 7–10 years for adult customers; most require longer periods for minor customers.",
-              "Medicare billing records: Estimators participating in Medicare must retain records supporting claims for a minimum of 7 years from the date of service.",
-              "Minor customers: Many states require records for minor customers to be retained until the customer reaches adulthood plus an additional period (often 3–7 years). This can mean records must be kept 25+ years for a customer seen in childhood.",
+              "Payroll records (New York Labor Law § 195): New York employers must keep true and accurate payroll records for at least six years.",
+              "Employment tax records (IRS): Keep them for at least 4 years after the tax is due or paid, whichever is later. Other business tax records are generally kept for 3 years after filing, and longer in some situations.",
+              "Injury and illness records (OSHA, 29 CFR 1904.33): Employers who must keep the OSHA 300 Log keep it, the annual summary, and the 301 incident reports for five years after the end of the year they cover.",
+              "Form I-9: Keep each employee's I-9 for 3 years after the hire date or 1 year after employment ends, whichever is later.",
+              "Contracts and job files: No single law sets a period, but in New York a lawsuit over a contract can generally be brought for six years (CPLR 213), so many contractors keep the contract, change orders, photos, and invoices for at least six years after the job is finished.",
             ],
           },
           {
             type: "callout",
             variant: "warning",
-            text: "Records retention law varies significantly by state. The minimums listed here are federal starting points. Always consult state contracting company guidelines and legal counsel to confirm the specific retention requirements for your state and practice type. As an office assistant, your role is to implement the policy set by management and compliance staff — not to set it yourself.",
+            text: "Retention rules change and depend on the business. The periods listed here are starting points, not legal advice. Your company's accountant, insurer, and lawyer set the actual policy. As an office assistant, your role is to follow the policy management sets, not to set it yourself.",
           },
         ],
       },
@@ -274,18 +275,17 @@ export const module5Lessons: Lesson[] = [
         blocks: [
           {
             type: "paragraph",
-            text: "While specific periods vary by state, the following framework reflects common professional standards for construction office records:",
+            text: "A retention schedule for a small New York contractor often looks something like this:",
           },
           {
             type: "list",
             items: [
-              "Customer job files (adult): 7–10 years from last date of service, or longer if state law requires.",
-              "Customer job files (minor): Until the customer's 18th birthday plus the adult retention period — effectively may require retention until the customer's mid-20s.",
-              "Billing and claims records: 7 years from date of service (Medicare minimum; state law may require longer).",
-              "Appointment records: Typically considered part of the job file and retained on the same schedule — 7–10 years.",
-              "Employee records: Retained according to employment law, typically 7 years after termination.",
-              "Vendor contracts and invoices: 7 years is a common standard, aligned with tax audit exposure periods.",
-              "HIPAA compliance documentation: 6 years from creation date or last effective date.",
+              "Job files (contract, change orders, permits, inspection results, photos): at least 6 years after the job is finished, longer if a warranty runs longer.",
+              "Invoices and payment records: at least 6 years, matching the job files and the tax rules.",
+              "Appointment and estimate records: kept with the job file if the customer hired the company; a shorter period, such as 3 years, for estimates that never became jobs.",
+              "Payroll records: at least 6 years (New York Labor Law § 195).",
+              "OSHA injury logs and incident reports: 5 years after the end of the year they cover.",
+              "Vendor contracts and invoices: 6 to 7 years is a common standard, covering tax audit periods.",
             ],
           },
         ],
@@ -295,24 +295,24 @@ export const module5Lessons: Lesson[] = [
         blocks: [
           {
             type: "paragraph",
-            text: "When records have reached the end of their required retention period, the practice has two options — archive or destroy. These are not interchangeable:",
+            text: "When records reach the end of their retention period, the company has two options: archive or destroy. These are not interchangeable:",
           },
           {
             type: "list",
             items: [
-              "Archiving means moving records to secure, lower-cost storage where they are retained but not actively used: Archived customer records might be moved from the active Access database to a separate archive database, a secure off-site storage facility, or a HIPAA-compliant long-term cloud storage service. Archived records must still be accessible for legal or compliance purposes — they are not deleted.",
-              "Destruction means permanently and irreversibly removing records: For physical paper records, destruction means cross-cut shredding using a HIPAA-compliant shredding service. For digital records (database entries, scanned files), destruction means permanent deletion and confirmation that no backup copies remain — including cloud sync copies and email attachments.",
-              "Document every destruction: HIPAA requires policies and safeguards for disposing of protected health information. Keep a destruction log (standard practice, and it shows your disposal policy was followed) that records: what was destroyed, when, by what method, and who authorized it.",
+              "Archiving means moving records to secure, lower-cost storage where they are kept but not used day to day: Old job records might move from the active Access database to a separate archive database, a locked off-site storage unit, or secure long-term cloud storage. Archived records must still be retrievable for legal or tax purposes. They are not deleted.",
+              "Destruction means permanently and irreversibly removing records: For paper, that means cross-cut shredding or a professional shredding service. For digital records (database entries, scanned files), it means permanent deletion and confirming that no copies remain, including cloud sync copies and email attachments.",
+              "Document every destruction: Keep a destruction log that records what was destroyed, when, by what method, and who authorized it. The log shows that the company followed its own disposal policy.",
             ],
           },
           {
             type: "knowledge-check",
-            question: "An adult customer was last seen at Harborline Builders ten years ago. The practice uses a 7-year retention policy for adult customer records. What is the correct action regarding this customer's records?",
+            question: "A customer's last job with Harborline Builders was finished ten years ago. The company keeps job files for 7 years after a job is finished. What is the correct action regarding this customer's records?",
             options: [
-              "Delete the records immediately — they are past the 7-year minimum",
-              "The records may be eligible for destruction, but the practice should verify state law, confirm no active legal holds, document the destruction, and ensure all backup copies are also removed",
+              "Delete the records immediately because they are past 7 years",
+              "The records may be eligible for destruction, but the office should confirm the policy, check for any open warranty or legal hold, document the destruction, and make sure all backup copies are also removed",
               "Archive the records to an external drive and delete the archive password",
-              "Keep the records indefinitely — there is no maximum retention period",
+              "Keep the records forever, because there is no limit on how long records can be kept",
             ],
             correctIndex: 1,
           },
@@ -342,12 +342,12 @@ export const module5Lessons: Lesson[] = [
         blocks: [
           {
             type: "paragraph",
-            text: "Before designing any data management system, catalog what data the practice actually has, where it currently lives, and what problems each location creates:",
+            text: "Before designing any data management system, catalog what data the company actually has, where it currently lives, and what problems each location creates:",
           },
           {
             type: "list",
             items: [
-              "List every type of data the practice manages: Customer demographics, insurance information, appointment scheduling, clinical notes, billing and claims, estimator schedules, payroll, vendor invoices, equipment logs, compliance records. Each type has different access requirements, retention rules, and volume characteristics.",
+              "List every type of data the company manages: Customer contact details, estimates and contracts, appointment scheduling, field notes and photos, billing and payments, estimator schedules, payroll, vendor invoices, equipment logs, safety records. Each type has different access requirements, retention rules, and volume characteristics.",
               "Identify where each type currently lives: Is it in a spreadsheet? A dedicated JobTrack system? Paper files? Email? Sticky notes? Many construction offices have data scattered across all of these. The inventory reveals the gaps and redundancies.",
               "Note who accesses each type and how often: Front desk staff access appointment scheduling dozens of times per day. The office manager looks at financial summaries monthly. The billing coordinator runs reports weekly. Access frequency informs tool choice — heavily accessed data needs a more efficient tool than data reviewed once a year.",
             ],
@@ -367,7 +367,7 @@ export const module5Lessons: Lesson[] = [
               "Access for multi-user, relational, operational data: Customer registration, appointment scheduling, and billing entries belong in Access because they are updated by multiple staff members simultaneously, they are related to each other (appointments link to customers, billing links to appointments), and they need query and reporting capabilities. Access handles concurrent access with record locking; Excel does not.",
               "Excel for analysis, reporting, and standalone reference data: Monthly summary analysis, year-over-year comparisons, charts for presentations, and reference tables like estimator fee schedules belong in Excel. These are typically used by one or two people, are not updated concurrently, and benefit from Excel's charting and formula capabilities.",
               "SharePoint or network drives for document storage: Signed consent forms, signed contracts, work order letters, and compliance policies are documents — not database records. Store them in organized SharePoint folders or network drive directories, not embedded in the database.",
-              "JobTrack systems for job records: Clinical documentation — encounter notes, diagnoses, prescriptions, inspection results — belongs in the company's JobTrack system (if one exists), not in a general-purpose Access database. The Access database handles the administrative layer; JobTrack handles the clinical layer.",
+              "JobTrack for job records: Field documentation (daily logs, photos, change orders, inspection results) belongs in the company's job management system, JobTrack, not in a general-purpose Access database. The Access database handles the office layer; JobTrack handles the field layer.",
             ],
           },
         ],
@@ -383,9 +383,9 @@ export const module5Lessons: Lesson[] = [
             type: "list",
             items: [
               "Field naming conventions for tables: Use consistent, descriptive names without spaces — CustomerFirstName, DateOfBirth, LeadSourceID. Avoid abbreviations that staff may interpret differently (DOB is fine; AcctTyp is not). Use CamelCase or underscores consistently across all tables.",
-              "Controlled vocabulary for categorical fields: Where a field has a limited set of valid values — LeadSource, AppointmentType, EstimatorSpecialty — define the exact list of valid values and enforce them with combo boxes on forms. Document the list. When a new insurance plan is added, update the list in the source table and the combo box simultaneously.",
+              "Controlled vocabulary for categorical fields: Where a field has a limited set of valid values — LeadSource, AppointmentType, EstimatorSpecialty — define the exact list of valid values and enforce them with combo boxes on forms. Document the list. When a new lead source is added, update the list in the source table and the combo box simultaneously.",
               "Date format standards: Access stores dates consistently regardless of input format, but outputs may vary. In reports and forms, set date format properties explicitly (mm/dd/yyyy) so all outputs are consistent. Train staff to enter dates consistently even though Access normalizes them.",
-              "Customer name entry standard: Decide whether names are stored as 'DAVIS' or 'Davis' — all caps or title case. All caps is traditional in many medical systems; title case is more readable. Pick one and document it. Mixed-case variation within the same database makes sorting and searching unreliable.",
+              "Customer name entry standard: Decide whether names are stored as 'DAVIS' or 'Davis' — all caps or title case. All caps is traditional in some older systems; title case is more readable. Pick one and document it. Mixed-case variation within the same database makes sorting and searching unreliable.",
             ],
           },
         ],
@@ -402,8 +402,8 @@ export const module5Lessons: Lesson[] = [
             items: [
               "Data entry staff: Front desk personnel who enter customer registrations, schedule appointments, and update records through forms. They should access the database only through the forms designed for their tasks — not directly through Datasheet View.",
               "Report consumers: Office managers and billing coordinators who run saved queries and open saved reports. They need read access to the database but should not have the ability to modify table design.",
-              "Database administrator: One designated person (or a small team) who manages the database structure — creating new tables, modifying field definitions, building new queries, and performing backups. In a small practice, this may be the office manager with additional training.",
-              "Compliance officer: The person responsible for ensuring the retention schedule is followed, destruction is documented, and the system meets HIPAA requirements. In a small practice, this is often the office manager.",
+              "Database administrator: One designated person (or a small team) who manages the database structure — creating new tables, modifying field definitions, building new queries, and performing backups. In a small company, this may be the office manager with additional training.",
+              "Records lead: The person responsible for making sure the retention schedule is followed, destruction is documented, and customer data is protected. In a small company, this is often the office manager.",
             ],
           },
         ],
@@ -427,16 +427,16 @@ export const module5Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "success",
-            text: "A well-designed data management system becomes invisible over time — staff enter data quickly through clean forms, managers get their reports in seconds, and the practice operates efficiently without anyone thinking about the underlying database. Reaching that state requires the investment of thoughtful design, consistent standards, and regular maintenance. Everything in this course has been preparation for building exactly that system.",
+            text: "A well-designed data management system becomes invisible over time — staff enter data quickly through clean forms, managers get their reports in seconds, and the company runs efficiently without anyone thinking about the underlying database. Reaching that state requires the investment of thoughtful design, consistent standards, and regular maintenance. Everything in this course has been preparation for building exactly that system.",
           },
           {
             type: "knowledge-check",
-            question: "The practice is adding a new insurance plan to their accepted payers. Which parts of the Access system need to be updated?",
+            question: "The company is adding a new lead source: a home improvement show it will attend every spring. Which parts of the Access system need to be updated?",
             options: [
-              "Nothing — staff can just start typing the new plan name in the LeadSource field",
+              "Nothing. Staff can just start typing the new name in the LeadSource field",
               "Only the data entry form needs updating",
               "The reference table (or list) of valid LeadSource values, the combo box on the customer registration form, and any related reports that filter or group by lead source",
-              "The entire database should be rebuilt to accommodate the new plan",
+              "The entire database should be rebuilt to accommodate the new source",
             ],
             correctIndex: 2,
           },

@@ -123,7 +123,7 @@ export const module1Lessons: Lesson[] = [
         blocks: [
           {
             type: "tip",
-            text: "AI Task: Ask an AI assistant: 'I work as an office assistant in a medical office. What are the 5 most important things I should know about my work computer to be able to describe problems accurately to IT support?' Review the response and identify which items you already know and which you need to learn about your specific workstation.",
+            text: "AI Task: Ask an AI assistant: 'I work as an office assistant in a construction office. What are the 5 most important things I should know about my work computer to be able to describe problems accurately to IT support?' Review the response and identify which items you already know and which you need to learn about your specific workstation.",
           },
         ],
       },

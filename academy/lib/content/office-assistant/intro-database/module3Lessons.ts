@@ -77,7 +77,7 @@ export const module3Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "An Access database containing customer information is a covered system under HIPAA. It must be saved in an access-controlled location (the appropriate network drive, not your personal desktop or USB drive), backed up on the same schedule as other practice data, and accessible only to staff whose role requires it. In addition, Access does not encrypt its database file by default — for databases containing PHI, encrypt the database with a password (File > Info > Encrypt with Password) and store the password securely with IT. An unencrypted .accdb file containing customer data on an unprotected network share is a compliance risk.",
+            text: "An Access database with customer information must be protected like any other customer record. Save it in an access-controlled location (the right network drive, not your personal desktop or a USB drive), back it up on the same schedule as other company data, and let only staff whose job requires it open it. Access does not encrypt its file by default, so for a database with private customer details, encrypt it with a password (File > Info > Encrypt with Password) and store the password securely with IT. An unencrypted .accdb file of customer data on an open network share is a real risk.",
           },
         ],
       },
@@ -157,13 +157,13 @@ export const module3Lessons: Lesson[] = [
           {
             type: "list",
             items: [
-              "Short Text (formerly 'Text') — for names, addresses, codes, and other text data that is 255 characters or fewer. Use Short Text for: customer names, lead source names, estimator names, procedure codes. Always set the Field Size property to the maximum expected length to prevent oversized entries: 50 characters for a full name, 15 for an insurance ID.",
-              "Long Text (formerly 'Memo') — for large amounts of text with no practical length limit, such as clinical notes or detailed customer comments. Use sparingly in a data table — Long Text fields are slower and cannot be indexed for fast searching.",
+              "Short Text (formerly 'Text') — for names, addresses, codes, and other text data that is 255 characters or fewer. Use Short Text for: customer names, lead source names, estimator names, cost codes. Always set the Field Size property to the maximum expected length to prevent oversized entries: 50 characters for a full name, 15 for an account number.",
+              "Long Text (formerly 'Memo') — for large amounts of text with no practical length limit, such as field notes or detailed customer comments. Use sparingly in a data table — Long Text fields are slower and cannot be indexed for fast searching.",
               "Number — for numeric data used in calculations. Sub-types matter: Integer for whole numbers (appointment count), Long Integer for larger whole numbers (job file numbers), Single or Double for decimal numbers. Use Number for quantities and IDs that will be used in arithmetic, but not for phone numbers or ZIP codes (those are Short Text, because you never add or divide them).",
               "Date/Time — for any date or time value. Access validates that entered data is a real date — it is impossible to type '13/45/2025' into a Date/Time field and have it accepted. Use Date/Time for: date of birth, appointment date, date of service. Never store dates as Short Text — you lose the ability to sort chronologically or calculate date differences.",
               "Currency — for monetary values requiring precise decimal representation. Use Currency for billed amounts, trip fee amounts, and payment values. Currency prevents floating-point rounding errors that occur with Double fields.",
               "AutoNumber — automatically assigns a unique sequential integer to each new record. Use as the primary key for every table. Never delete or modify AutoNumber values — they are the identity of the record.",
-              "Yes/No — for true/false, yes/no, active/inactive fields. Use Yes/No for: Is Active Customer (Yes/No), Has Insurance (Yes/No). Displays as a checkbox in forms.",
+              "Yes/No — for true/false, yes/no, active/inactive fields. Use Yes/No for: Is Active Customer (Yes/No), Permit Required (Yes/No). Displays as a checkbox in forms.",
             ],
           },
         ],
@@ -181,7 +181,7 @@ export const module3Lessons: Lesson[] = [
               "Field Size limits the maximum length of Short Text fields — set it to the expected maximum length, not the Access default of 255. A LastName field set to 50 characters prevents accidental entry of an entire paragraph. A ZIPCode field set to 10 characters enforces the 5-digit or 9-digit ZIP format.",
               "Required: Yes forces users to fill in the field — they cannot save a record with this field blank. Set Required: Yes for fields that are truly mandatory: CustomerID (auto), LastName, DateOfBirth, and AccountNo at minimum. Be conservative — making every field required frustrates staff and leads to placeholder values ('UNKNOWN') that pollute the data.",
               "Default Value provides a pre-filled value when a new record is created — useful for fields that are almost always the same. A State field in a construction office in California might have Default Value = 'CA' to save staff from typing it every time.",
-              "Validation Rule prevents specific invalid values — for example, a validation rule of '>=Date()' on an AppointmentDate field prevents appointments from being scheduled in the past. A validation rule of 'Len([AccountNo])=12' ensures insurance IDs are always exactly 12 characters. Validation Text provides the error message shown when the rule is violated.",
+              "Validation Rule prevents specific invalid values — for example, a validation rule of '>=Date()' on an AppointmentDate field prevents appointments from being scheduled in the past. A validation rule of 'Len([AccountNo])=12' ensures account numbers are always exactly 12 characters. Validation Text provides the error message shown when the rule is violated.",
               "Input Mask enforces a specific entry format — a phone number Input Mask '(999) 000-0000;0;_' forces users to enter a phone number in the correct format. Access fills in the parentheses, space, and dash automatically, so users only type the 10 digits. Use Input Mask for phone numbers, SSNs, and ZIP codes.",
             ],
           },
@@ -327,7 +327,7 @@ export const module3Lessons: Lesson[] = [
             items: [
               "To delete a record: click the gray row selector on the far left of the record to select the entire row (it highlights blue), then press the Delete key. Access asks you to confirm the deletion and warns that you won't be able to undo it. Click Yes only when you are certain.",
               "Referential integrity prevents deleting records with dependencies — if you try to delete a Customer record that has related Appointments records (and referential integrity is enforced), Access will refuse the deletion with an error message: 'The record cannot be deleted or changed because table Appointments includes related records.' This is the correct behavior — you cannot delete a customer who has appointment records without first deleting or reassigning those appointments.",
-              "In a construction office, deleting customer records may be a HIPAA violation — customer records have legal retention requirements. Do not delete customer records simply because a customer has not returned. Mark them as inactive (IsActiveCustomer = No) rather than deleting. Deletion should only occur under an authorized records purge process that complies with your state's retention requirements.",
+              "In a construction office, deleting customer records can destroy files the company is required to keep, such as contracts and warranties. Do not delete customer records simply because a customer has not called back. Mark them as inactive (IsActiveCustomer = No) rather than deleting. Deletion should only occur under an authorized records purge process that complies with your state's retention requirements.",
             ],
           },
         ],
@@ -338,7 +338,7 @@ export const module3Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "Access does not have an 'Undo' function for saved records — once you navigate away from a record, all changes to it are permanent. This is why data entry accuracy and verification are even more critical in Access than in Excel. Before moving away from any record you have just entered or edited, re-read every field against the source document. A wrong digit in an insurance ID or a transposed date of birth that gets saved to an Access record may affect billing and customer care before the error is discovered and corrected.",
+            text: "Access does not have an 'Undo' function for saved records — once you navigate away from a record, all changes to it are permanent. This is why data entry accuracy and verification are even more critical in Access than in Excel. Before moving away from any record you have just entered or edited, re-read every field against the source document. A wrong digit in an account number or a transposed house number that gets saved to an Access record may affect billing and send a crew to the wrong address before the error is caught.",
           },
         ],
       },
@@ -379,7 +379,7 @@ export const module3Lessons: Lesson[] = [
         items: [
           "Enter 10 fictional customer records into your Customers table using Tab navigation only (no mouse after the first click). Time yourself. Note any fields where Tab navigation felt awkward.",
           "Use Ctrl+F to find a specific customer by last name. Screenshot the Find dialog and the highlighted record.",
-          "Use Filter By Selection to show only customers with a specific insurance plan. Screenshot the filtered view showing the filter indicator in the toolbar.",
+          "Use Filter By Selection to show only customers with a specific lead source. Screenshot the filtered view showing the filter indicator in the toolbar.",
           "Attempt to delete one customer record that has related appointment records (if referential integrity is set up — if not, just attempt deletion and screenshot the confirmation dialog). Write one sentence explaining what happened and why.",
         ],
       },
@@ -437,7 +437,7 @@ export const module3Lessons: Lesson[] = [
             items: [
               "Enabling referential integrity: when you create a relationship line in the Relationships view, Access shows a dialog. Check the 'Enforce Referential Integrity' checkbox. With this checked, Access will: (1) prevent creating an appointment record with a CustomerID that does not exist in the Customers table, and (2) prevent deleting a customer record that still has related appointment records.",
               "Cascade Update Related Fields: if enabled, changing a customer's CustomerID in the Customers table automatically updates all matching CustomerID values in the Appointments table. For AutoNumber primary keys, IDs never change, so this option is rarely needed — but useful for natural keys that might change.",
-              "Cascade Delete Related Records: if enabled, deleting a customer record automatically deletes all related appointment records. This is powerful but dangerous in a medical context — enabling cascade delete means one accidental customer deletion removes all their appointment history. Leave this unchecked in a healthcare database and instead manage deletions manually with appropriate authorization.",
+              "Cascade Delete Related Records: if enabled, deleting a customer record automatically deletes all related appointment records. This is powerful but dangerous: with cascade delete on, one accidental customer deletion removes their whole appointment and job history. Leave it unchecked in a customer database and manage deletions by hand, with authorization.",
             ],
           },
         ],

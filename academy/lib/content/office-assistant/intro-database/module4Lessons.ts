@@ -194,7 +194,7 @@ export const module4Lessons: Lesson[] = [
             items: [
               "Switch to Design View: Right-click the form tab or use the View button. Design View shows the form as a canvas with a grid. Fields appear as text boxes with associated labels. Click any control to select it, then drag to move or resize.",
               "Improve labels: The label to the left of each field defaults to the field name (CustomerFirstName). Double-click the label box and change it to something staff will recognize: 'First Name'. Use sentence case, not camelCase or underscores.",
-              "Set the tab order: When staff press Tab to move between fields, Access should move in a logical order — not the order fields were added. On the Form Design tab, click Tab Order and drag field names into the correct sequence: First Name → Last Name → Date of Birth → Phone Number → Email → Insurance Plan.",
+              "Set the tab order: When staff press Tab to move between fields, Access should move in a logical order — not the order fields were added. On the Form Design tab, click Tab Order and drag field names into the correct sequence: First Name → Last Name → Phone Number → Email → Address → Lead Source.",
               "Add combo boxes for controlled data entry: Instead of a plain text box for LeadSource (where someone might type 'Neighbour' vs 'Neighbor' vs 'neighbor'), convert it to a Combo Box. In Design View, right-click the LeadSource text box and choose Change To > Combo Box. Set the Row Source to the list of valid lead source names. Now staff pick from a dropdown instead of typing freehand.",
               "Mark required fields visually: Add an asterisk (*) to the labels of required fields, or use the form's header section to add a note: '* Required fields'. This is a visual convention that staff will recognize immediately.",
             ],
@@ -240,9 +240,9 @@ export const module4Lessons: Lesson[] = [
           },
           {
             type: "knowledge-check",
-            question: "A staff member reports that when she presses Tab to move between fields on the customer registration form, it jumps from First Name to Insurance Plan instead of going to Last Name next. What should you fix?",
+            question: "A staff member reports that when she presses Tab to move between fields on the customer registration form, it jumps from First Name to Lead Source instead of going to Last Name next. What should you fix?",
             options: [
-              "Delete the Insurance Plan field and re-add it",
+              "Delete the Lead Source field and re-add it",
               "Change the Tab Order in Form Design View to sequence fields correctly",
               "Turn off the Tab key in Access settings",
               "Rename the fields so they sort alphabetically in the correct order",
@@ -455,7 +455,7 @@ export const module4Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "Never export customer data to CSV and email it as an attachment without encryption. CSV files are plain text — anyone who intercepts the email can read every customer name, date of birth, and insurance number. For transmitting customer data to the billing contractor, use an encrypted file transfer method or a secure portal, not regular email.",
+            text: "Never export customer data to CSV and email it as an attachment without encryption. CSV files are plain text — anyone who intercepts the email can read every customer name, address, and account number. For transmitting customer data to the billing contractor, use an encrypted file transfer method or a secure portal, not regular email.",
           },
         ],
       },
