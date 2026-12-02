@@ -5,12 +5,21 @@ import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 import { LangToggle, T } from "@/lib/i18n";
 import { FOUNDATION_URL } from "@/lib/site";
+import { tradeTracks, foundations } from "@/lib/content/catalog";
+
+// Which nav item lights up comes from the catalog, so a foundation course
+// that uses the shared program pages (like Career Readiness) highlights
+// Foundations rather than Trade tracks.
+const foundationPaths = [
+  ...foundations.map((c) => c.href).filter((h) => h !== "/typing-lab"),
+  "/learning-paths/certification",
+];
 
 const links = [
-  { href: "/#tracks", en: "Trade tracks", es: "Oficios", match: "/learning-paths/programs" },
-  { href: "/#foundations", en: "Foundations", es: "Fundamentos", match: "/learning-paths/google" },
-  { href: "/typing-lab", en: "Typing Lab", es: "Mecanografía", match: "/typing-lab" },
-  { href: "/progress", en: "My progress", es: "Mi progreso", match: "/progress" },
+  { href: "/#tracks", en: "Trade tracks", es: "Oficios", match: tradeTracks.map((c) => c.href) },
+  { href: "/#foundations", en: "Foundations", es: "Fundamentos", match: foundationPaths },
+  { href: "/typing-lab", en: "Typing Lab", es: "Mecanografía", match: ["/typing-lab"] },
+  { href: "/progress", en: "My progress", es: "Mi progreso", match: ["/progress"] },
 ];
 
 export default function Navbar() {
@@ -35,7 +44,7 @@ export default function Navbar() {
 
           <div className="hidden items-center gap-1 lg:flex">
             {links.map((l) => {
-              const active = pathname.startsWith(l.match);
+              const active = l.match.some((m) => pathname.startsWith(m));
               return (
                 <Link
                   key={l.href}

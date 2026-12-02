@@ -1,11 +1,11 @@
 import { useRef } from "react";
 import { motion, useInView } from "framer-motion";
 import { copy } from "../constants/copy";
-import { programs } from "../constants/data";
+import { programs, ACADEMY_URL, ACADEMY_LIVE } from "../constants/data";
 import GradientOrb from "./shared/GradientOrb";
 import SectionLabel from "./shared/SectionLabel";
 
-function ProgramCard({ program, index, lang }) {
+function ProgramCard({ program, index, lang, linkLabel }) {
   const ref = useRef(null);
   const inView = useInView(ref, { once: true, margin: "-60px" });
   const title = lang === "en" ? program.title : program.esTitle;
@@ -31,6 +31,14 @@ function ProgramCard({ program, index, lang }) {
         </span>
         <h3 className="mt-2 text-xl font-black">{title}</h3>
         <p className="mt-3 text-sm leading-7 text-stone-400">{text}</p>
+        {ACADEMY_LIVE && program.academyPath && (
+          <a
+            href={`${ACADEMY_URL}${program.academyPath}`}
+            className="mt-5 inline-block text-sm font-bold text-amber-300 underline-offset-4 hover:text-amber-200 hover:underline"
+          >
+            {linkLabel}
+          </a>
+        )}
       </div>
     </motion.div>
   );
@@ -48,7 +56,7 @@ export default function ProgramsSection({ lang }) {
         <p className="mt-3 text-xl text-stone-500">{t.programsSubtitle}</p>
         <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
           {programs.map((program, i) => (
-            <ProgramCard key={program.title} program={program} index={i} lang={lang} />
+            <ProgramCard key={program.title} program={program} index={i} lang={lang} linkLabel={t.programCourseLink} />
           ))}
         </div>
       </div>

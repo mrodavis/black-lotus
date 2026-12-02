@@ -6,6 +6,7 @@ import { weldingSolar } from "./welding-solar";
 import { osha30 } from "./osha-30";
 import { securityGuard } from "./security-guard";
 import { careerReadiness } from "./career-readiness";
+import { entrepreneurshipLab } from "./entrepreneurship-lab";
 
 /**
  * Every program-style course in the Academy: the four trade tracks and the
@@ -20,6 +21,7 @@ export const programList: Program[] = [
   osha30,
   securityGuard,
   careerReadiness,
+  entrepreneurshipLab,
 ];
 
 export const programs: Record<string, Program> = Object.fromEntries(
