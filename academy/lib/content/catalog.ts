@@ -117,9 +117,9 @@ export const foundations: CatalogItem[] = [
     title: "Workspace Simulator",
     es: "Simulador de Oficina",
     description:
-      "Run Harborline's front office in real working software: a job board, a CRM and an inbox, with six graded scenarios and feedback on every step.",
+      "Run Harborline's front office in real working software: a job board, a CRM, an inbox and a calendar, with eight graded scenarios and feedback on every step.",
     esDescription:
-      "Maneja la oficina de Harborline en software de trabajo real: un tablero de trabajos, un CRM y una bandeja de entrada, con seis escenarios calificados y comentarios en cada paso.",
+      "Maneja la oficina de Harborline en software de trabajo real: un tablero de trabajos, un CRM, una bandeja de entrada y un calendario, con ocho escenarios calificados y comentarios en cada paso.",
     href: "/workspace-simulator",
     status: "open",
   },

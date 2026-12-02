@@ -1,11 +1,12 @@
 import Link from "next/link";
 import { T } from "@/lib/i18n";
-import { CONTACT_EMAIL, WORKSPACE_SIMULATOR_URL, WORKSPACE_CLASS_CODE, workspaceSignUpUrl } from "@/lib/site";
+import { WORKSPACE_SIMULATOR_URL, WORKSPACE_CLASS_CODE, workspaceSignUpUrl } from "@/lib/site";
+import SimulatorLink from "@/components/SimulatorLink";
 
 export const metadata = {
   title: "Workspace Simulator",
   description:
-    "Practice the task boards, CRM and inbox that offices run on at Harborline Builders, with graded scenarios. Free with the Black Lotus Academy class code.",
+    "Practice the task boards, CRM, inbox and calendar that offices run on at Harborline Builders, with graded scenarios. Free with the Black Lotus Academy class code.",
 };
 
 const TOOLS = [
@@ -33,15 +34,25 @@ const TOOLS = [
       es: "Clientes, proveedores y compañeros te escriben mientras trabajas. Llegan mensajes nuevos según lo que hagas.",
     },
   },
+  {
+    en: "Calendar",
+    es: "Calendario",
+    body: {
+      en: "A shared calendar with week and month views. Schedule and move appointments, invite coworkers and check someone's day before you offer a time.",
+      es: "Un calendario compartido con vistas por semana y por mes. Programa y cambia citas, invita a compañeros y revisa el día de alguien antes de ofrecer una hora.",
+    },
+  },
 ];
 
 const SCENARIOS = [
   { en: "New lead: kitchen estimate request", es: "Nuevo prospecto: solicitud de presupuesto de cocina", co: "Harborline Builders" },
   { en: "Job board: materials delay", es: "Tablero de trabajos: retraso de materiales", co: "Harborline Builders" },
   { en: "Warranty callback ticket", es: "Ticket de garantía", co: "Harborline Builders" },
+  { en: "Calendar: reschedule a site visit", es: "Calendario: cambiar la fecha de una visita a la obra", co: "Harborline Builders" },
   { en: "New hire onboarding card", es: "Tarjeta de incorporación de un empleado nuevo", co: "Brightwater Family Medicine" },
   { en: "Employer flu clinic inquiry", es: "Consulta de un empleador sobre vacunación contra la gripe", co: "Brightwater Family Medicine" },
   { en: "Short supply shipment", es: "Envío de suministros incompleto", co: "Brightwater Family Medicine" },
+  { en: "Calendar: book a lunch and learn", es: "Calendario: programar un almuerzo de capacitación", co: "Brightwater Family Medicine" },
 ];
 
 const STEPS = [
@@ -74,37 +85,36 @@ export default function WorkspaceSimulatorPage() {
         <h1 className="mt-3 font-display text-4xl font-bold leading-[1.05] tracking-[-0.03em] sm:text-[52px]">Workspace Simulator</h1>
         <p className="mt-4 max-w-3xl text-[17px] leading-relaxed text-[#B9C3D6]">
           <T
-            en="Run the front office at Harborline Builders, the same contractor from the office lessons, in real working software: a job board, a customer database and an inbox. Six graded scenarios show exactly what you did well and what to fix."
-            es="Maneja la oficina de Harborline Builders, el mismo contratista de las lecciones de oficina, en software de trabajo real: un tablero de trabajos, una base de datos de clientes y una bandeja de entrada. Seis escenarios calificados te muestran qué hiciste bien y qué corregir."
+            en="Run the front office at Harborline Builders, the same contractor from the office lessons, in real working software: a job board, a customer database, an inbox and a calendar. Eight graded scenarios show exactly what you did well and what to fix."
+            es="Maneja la oficina de Harborline Builders, el mismo contratista de las lecciones de oficina, en software de trabajo real: un tablero de trabajos, una base de datos de clientes, una bandeja de entrada y un calendario. Ocho escenarios calificados te muestran qué hiciste bien y qué corregir."
           />
         </p>
         <div className="mt-8 flex flex-wrap items-center gap-3">
-          <a
+          <SimulatorLink
             href={workspaceSignUpUrl()}
-            target="_blank"
-            rel="noopener noreferrer"
             className="rounded-xl bg-white px-6 py-3 font-semibold text-ink transition-colors hover:bg-[#F0F2F5]"
           >
             <T en="Join free with the Black Lotus code" es="Únete gratis con el código de Black Lotus" />
-          </a>
-          <a
+          </SimulatorLink>
+          <SimulatorLink
             href={`${WORKSPACE_SIMULATOR_URL}/login`}
-            target="_blank"
-            rel="noopener noreferrer"
             className="rounded-xl border border-white/30 px-6 py-3 font-semibold text-white transition-colors hover:bg-white/10"
           >
             <T en="Sign in" es="Iniciar sesión" />
-          </a>
+          </SimulatorLink>
         </div>
         <p className="mt-4 text-sm text-[#B9C3D6]">
           <T en="Class code" es="Código de la clase" />: <span className="font-mono font-semibold text-white">{WORKSPACE_CLASS_CODE}</span>.{" "}
-          <T en={`Opens at ${host} in a new tab. The simulator is in English.`} es={`Se abre en ${host} en una pestaña nueva. El simulador está en inglés.`} />
+          <T
+            en={`Opens at ${host} in a new tab. The simulator's screens are in English or Spanish; the emails and records inside each scenario are in English.`}
+            es={`Se abre en ${host} en una pestaña nueva, con las pantallas en español. Los correos y registros de cada escenario están en inglés, como en una oficina de habla inglesa.`}
+          />
         </p>
       </div>
 
       <section className="mb-12" aria-labelledby="ws-tools">
         <h2 id="ws-tools" className="mb-6 text-3xl font-bold text-ink"><T en="What you practice" es="Lo que practicas" /></h2>
-        <div className="grid gap-5 md:grid-cols-3">
+        <div className="grid gap-5 md:grid-cols-2 lg:grid-cols-4">
           {TOOLS.map((t) => (
             <div key={t.en} className="rounded-2xl border border-ink-line bg-white p-6">
               <h3 className="text-lg font-bold text-ink"><T en={t.en} es={t.es} /></h3>
@@ -130,8 +140,8 @@ export default function WorkspaceSimulatorPage() {
         <h2 id="ws-scenarios" className="mb-2 text-3xl font-bold text-ink"><T en="The scenarios" es="Los escenarios" /></h2>
         <p className="mb-6 max-w-3xl text-ink-soft">
           <T
-            en="Three at Harborline Builders and three at Brightwater Family Medicine, the business office of a doctor's practice. Every one is assigned to the Black Lotus class, with up to 10 attempts each. You also get a practice copy of each company that is never graded."
-            es="Tres en Harborline Builders y tres en Brightwater Family Medicine, la oficina administrativa de un consultorio médico. Todos están asignados a la clase de Black Lotus, con hasta 10 intentos cada uno. También tienes una copia de práctica de cada empresa que nunca se califica."
+            en="Four at Harborline Builders and four at Brightwater Family Medicine, the business office of a doctor's practice. Every one is assigned to the Black Lotus class, with up to 10 attempts each. You also get a practice copy of each company that is never graded."
+            es="Cuatro en Harborline Builders y cuatro en Brightwater Family Medicine, la oficina administrativa de un consultorio médico. Todos están asignados a la clase de Black Lotus, con hasta 10 intentos cada uno. También tienes una copia de práctica de cada empresa que nunca se califica."
           />
         </p>
         <ul className="overflow-hidden rounded-2xl border border-ink-line bg-white">
@@ -148,7 +158,7 @@ export default function WorkspaceSimulatorPage() {
         <h2 id="ws-rules" className="text-xl font-bold text-ink"><T en="Good to know" es="Bueno saber" /></h2>
         <ul className="mt-3 list-disc space-y-2 pl-5 text-ink-soft">
           <li><T en="Both companies are fictional. Never type information about a real person into the simulator." es="Las dos empresas son ficticias. Nunca escribas información de una persona real en el simulador." /></li>
-          <li><T en={`There is no email password reset yet. If you get locked out, email ${CONTACT_EMAIL} and we will set a temporary password.`} es={`Todavía no hay recuperación de contraseña por correo. Si no puedes entrar, escribe a ${CONTACT_EMAIL} y te daremos una contraseña temporal.`} /></li>
+          <li><T en="Forgot your password? Choose Forgot password? on the sign-in page and we will email you a link to set a new one." es="¿Olvidaste tu contraseña? Elige ¿Olvidaste tu contraseña? en la página de inicio de sesión y te enviaremos por correo un enlace para crear una nueva." /></li>
           <li><T en="A laptop or desktop works best. It also works on a tablet." es="Funciona mejor en una laptop o computadora de escritorio. También funciona en una tableta." /></li>
         </ul>
         <p className="mt-4 text-sm">

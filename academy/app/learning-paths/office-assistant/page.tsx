@@ -89,8 +89,8 @@ export default function OfficeAssistantPage() {
           <h2 className="mt-1 text-2xl font-bold text-ink">Workspace Simulator</h2>
           <p className="mt-2 max-w-2xl leading-relaxed text-ink-soft">
             <T
-              en="Put the lessons to work at Harborline Builders in real office software: a job board, a CRM and an inbox, with graded scenarios."
-              es="Pon en práctica las lecciones en Harborline Builders con software de oficina real: un tablero de trabajos, un CRM y una bandeja de entrada, con escenarios calificados."
+              en="Put the lessons to work at Harborline Builders in real office software: a job board, a CRM, an inbox and a calendar, with graded scenarios."
+              es="Pon en práctica las lecciones en Harborline Builders con software de oficina real: un tablero de trabajos, un CRM, una bandeja de entrada y un calendario, con escenarios calificados."
             />
           </p>
         </div>
