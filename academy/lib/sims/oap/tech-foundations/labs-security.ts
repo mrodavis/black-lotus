@@ -70,7 +70,7 @@ const PASSWORD_WEB: Record<string, WebPage> = {
       { t: "h1", text: "Has your email address been in a data breach?" },
       { t: "p", text: "Enter an email address to search the records of known data breaches. We never ask for your password." },
       { t: "form", id: "breach-check", title: "Check an email address", fields: [{ name: "email", label: "Email address", type: "email", placeholder: "name@example.com" }], submit: "Check", goto: "breachcheck.contoso.com/results" },
-      { t: "small", text: "Practice site for the BEOC Digital Challenge Lab. On your own device, use haveibeenpwned.com." },
+      { t: "small", text: "Practice site for the Black Lotus Academy Challenge Lab. On your own device, use haveibeenpwned.com." },
     ],
   },
   "breachcheck.contoso.com/results": {
@@ -107,7 +107,7 @@ const PASSWORD_WEB: Record<string, WebPage> = {
       { t: "select", id: "gen-words", label: "Number of words (passphrase)", options: ["3", "4", "5", "6"], value: "3" },
       { t: "select", id: "gen-length", label: "Length (password)", options: ["14", "16", "20", "24"], value: "14" },
       { t: "button", id: "gen-go", text: "Generate", goto: "vault.contoso.com/generated" },
-      { t: "small", text: "Practice password manager for the BEOC Digital Challenge Lab. On your own device, Bitwarden's free web vault has the same kind of generator." },
+      { t: "small", text: "Practice password manager for the Black Lotus Academy Challenge Lab. On your own device, Bitwarden's free web vault has the same kind of generator." },
     ],
   },
   "vault.contoso.com/generated": {
@@ -690,9 +690,9 @@ export const labsSecuritySims: Record<string, SimDefinition[]> = {
           steps: [nav(IOT_ROUTER)],
         },
         {
-          instruction: "In IoT inventory.txt, after \"Connected devices that aren't computers:\" list the four smart devices the router shows (the TV, the fridge monitor, the door controller, and the thermostat), then save.",
+          instruction: "In IoT inventory.txt, after \"Connected devices that aren't computers:\" list the four smart devices the router shows (the TV, the paint room monitor, the door controller, and the thermostat), then save.",
           hint: "Switch to Notepad, click at the end of that line, type \"Lobby TV, Paint Room Monitor, Front Door Controller, Smart Thermostat\" and press Ctrl+S.",
-          steps: [{ action: { kind: "type", target: "notepad:Documents/IoT inventory.txt", value: ["tv", "fridge", "door", "thermostat"], match: "all" } }],
+          steps: [{ action: { kind: "type", target: "notepad:Documents/IoT inventory.txt", value: ["tv", "paint room", "door", "thermostat"], match: "all" } }],
         },
         {
           instruction: "Open the support pages for the Lobby TV, the Paint Room Monitor, and the Front Door Controller to see whether each maker still issues security updates.",
@@ -701,9 +701,9 @@ export const labsSecuritySims: Record<string, SimDefinition[]> = {
           steps: [nav("support.fabrikam.com/tv/fx-55"), nav("support.contoso.com/sensors/tm-200"), nav("support.proseware.com/doorhub")],
         },
         {
-          instruction: "After \"Updates still issued?:\" type \"TV: No, Fridge monitor: Yes, Door controller: Yes\" and after \"Where I looked:\" type \"maker support pages\", then save.",
+          instruction: "After \"Updates still issued?:\" type \"TV: No, Paint room monitor: Yes, Door controller: Yes\" and after \"Where I looked:\" type \"maker support pages\", then save.",
           hint: "Switch to Notepad, type each answer at the end of its line, then press Ctrl+S.",
-          steps: [{ action: { kind: "type", target: "notepad:Documents/IoT inventory.txt", value: ["tv: no", "fridge monitor: yes", "door controller: yes", "maker support page"], match: "all" } }],
+          steps: [{ action: { kind: "type", target: "notepad:Documents/IoT inventory.txt", value: ["tv: no", "paint room monitor: yes", "door controller: yes", "maker support page"], match: "all" } }],
         },
         {
           instruction: "The Lobby TV no longer gets security updates. Until it is replaced, move it to the Guest network (internet only) so it cannot reach anything else.",

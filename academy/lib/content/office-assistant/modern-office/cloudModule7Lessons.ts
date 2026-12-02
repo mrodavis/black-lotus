@@ -56,7 +56,7 @@ export const cloudModule7Lessons: Lesson[] = [
               [
                 "Constraints",
                 "Rules it must respect",
-                "Plain language at a sixth-grade reading level; warm, never accusatory; no medical advice",
+                "Plain language at a sixth-grade reading level; warm, never accusatory; no repair advice",
               ],
               [
                 "Examples",
@@ -76,7 +76,7 @@ export const cloudModule7Lessons: Lesson[] = [
               },
               {
                 move: "Add the constraints that matter most to you.",
-                why: "'Sixth-grade reading level, warm and non-accusatory, no medical advice, under 200 words.' Each constraint eliminates a failure mode you would otherwise have to fix by hand. The reading level constraint alone usually transforms the output.",
+                why: "'Sixth-grade reading level, warm and non-accusatory, no repair advice, under 200 words.' Each constraint eliminates a failure mode you would otherwise have to fix by hand. The reading level constraint alone usually transforms the output.",
               },
               {
                 move: "Add an example of the tone you want.",
@@ -156,7 +156,7 @@ export const cloudModule7Lessons: Lesson[] = [
           {
             type: "scenario",
             role: "You prepare a policy summary at Harborline Builders.",
-            text: "You ask an AI tool to summarize the HIPAA requirements for records retention. The answer is well organized, appropriately hedged, and cites a specific section of the regulation with a specific retention period. The section number does not exist. Nothing in the response looked wrong.",
+            text: "You ask an AI tool to summarize New York's requirements for keeping payroll records. The answer is well organized, appropriately hedged, and cites a specific section of the regulation with a specific retention period. The section number does not exist. Nothing in the response looked wrong.",
             task: "Build a verification habit strong enough that plausible errors do not reach anyone.",
           },
           {
@@ -184,9 +184,9 @@ export const cloudModule7Lessons: Lesson[] = [
                 "Check the actual regulation, or ask compliance",
               ],
               [
-                "Clinical information",
+                "Safety and code information",
                 "Potentially harmful",
-                "Never rely on it. Use authoritative clinical references",
+                "Never rely on it. Use the code book or the manufacturer's instructions",
               ],
               [
                 "Arithmetic",
@@ -218,7 +218,7 @@ export const cloudModule7Lessons: Lesson[] = [
                 why: "Staff will act on this. Every number, deadline, and requirement must be checked against the actual policy document, because a confident wrong retention period becomes practice behavior.",
               },
               {
-                move: "Anything clinical or regulatory — do not use AI output as the source at all.",
+                move: "Anything about safety, codes, or regulations — do not use AI output as the source at all.",
                 why: "The consequences of a confident error are serious enough that AI-generated content should not be the basis of the answer. Use it to help you phrase what an authoritative source already told you, never to establish the fact.",
               },
             ],

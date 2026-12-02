@@ -65,7 +65,7 @@ export const modernOfficeModules: ModernOfficeModule[] = [
       "The shared responsibility model, and why data is always the customer's responsibility",
     ],
     scenario:
-      "Harborline owns a server in a closet. It needs replacing, its backups have not been tested in a year, and its failure stops the practice working. A vendor proposes moving everything to the cloud, and three other vendors all describe their products as 'cloud-based' while meaning three quite different things.",
+      "Harborline owns a server in a closet. It needs replacing, its backups have not been tested in a year, and its failure stops the company working. A vendor proposes moving everything to the cloud, and three other vendors all describe their products as 'cloud-based' while meaning three quite different things.",
   },
   {
     moduleNumber: 3,
@@ -160,7 +160,7 @@ export const modernOfficeModules: ModernOfficeModule[] = [
       "How to match verification effort to the consequences of being wrong",
     ],
     scenario:
-      "You ask an AI tool to summarize HIPAA records retention requirements. The answer is well organized, appropriately hedged, and cites a specific section of the regulation with a specific retention period. The section number does not exist — and nothing about the response looked wrong.",
+      "You ask an AI tool to summarize New York's payroll record retention requirements. The answer is well organized, appropriately hedged, and cites a specific section of the regulation with a specific retention period. The section number does not exist — and nothing about the response looked wrong.",
   },
 
   {

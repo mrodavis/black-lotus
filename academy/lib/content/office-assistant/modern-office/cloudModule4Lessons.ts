@@ -48,7 +48,7 @@ export const cloudModule4Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "A personal Google account is not an approved location for protected health information. Google Workspace can be configured to meet healthcare requirements under a business associate agreement, but a personal gmail.com account cannot, whatever its settings. This distinction matters more than any feature covered in this lesson.",
+            text: "A personal Google account is not an approved location for private customer information. A company Google Workspace account can be set up with the controls customer data needs, but a personal gmail.com account cannot, whatever its settings. This distinction matters more than any feature covered in this lesson.",
           },
           {
             type: "knowledge-check",

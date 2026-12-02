@@ -46,7 +46,7 @@ export const cloudModule3Lessons: Lesson[] = [
           },
           {
             type: "paragraph",
-            text: "Window snapping is the other high-value habit. Windows + Left and Windows + Right place two windows side by side instantly, which is how you compare JobTrack against a spreadsheet without switching between them. Virtual desktops go further, letting you keep clinical applications on one desktop and administrative work on another.",
+            text: "Window snapping is the other high-value habit. Windows + Left and Windows + Right place two windows side by side instantly, which is how you compare JobTrack against a spreadsheet without switching between them. Virtual desktops go further, letting you keep job management applications on one desktop and administrative work on another.",
           },
           {
             type: "callout",
@@ -121,20 +121,20 @@ export const cloudModule3Lessons: Lesson[] = [
           },
           {
             type: "code",
-            code: `Practice Documents/
+            code: `Company Documents/
   Administration/
     2026/
       Policies/
       Meeting Minutes/
       Staff Communications/
-  Clinical Forms/
+  Job Forms/
     Intake/
-    Consent/
-    Discharge/
+    Contracts/
+    Closeout/
   Billing/
     2026/
-      Insurance Correspondence/
-      Denials and Appeals/
+      Invoices/
+      Disputes and Change Orders/
   Templates/`,
           },
           {
@@ -148,7 +148,7 @@ export const cloudModule3Lessons: Lesson[] = [
             rows: [
               [
                 "letter final v2.docx",
-                "2026-09-01_Insurance-Appeal_Ramirez_v2.docx",
+                "2026-09-01_Change-Order_Ramirez_v2.docx",
                 "Sorts by date, says what it is, versions unambiguous",
               ],
               [
@@ -205,7 +205,7 @@ export const cloudModule3Lessons: Lesson[] = [
         type: "list",
         ordered: true,
         items: [
-          "Design a folder structure for a small construction office covering administration, clinical forms, billing, and templates. Go no deeper than four levels.",
+          "Design a folder structure for a small construction office covering administration, job forms, billing, and templates. Go no deeper than four levels.",
           "Write a one-page naming convention someone could follow without asking questions. Include at least three worked examples.",
           "Take a real folder on your own computer holding at least twenty files and reorganize it to your structure, renaming every file to your convention.",
           "Write three sentences on what made the reorganization hardest, and what rule would have prevented it.",

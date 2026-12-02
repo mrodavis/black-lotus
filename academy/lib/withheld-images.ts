@@ -8,7 +8,9 @@
  * 1,496 images) and a text scan of every practice file, both for medical terms
  * and BEOC branding.
  */
-const WITHHELD_PREFIXES = ["/images/ms-office/"];
+// Office Admin course slides came from BEOC with healthcare content and branding;
+// none have been cleared for the trades version yet.
+const WITHHELD_PREFIXES = ["/images/ms-office/", "/images/office-assistant/"];
 
 const WITHHELD_FILES = new Set<string>([
   "/images/excel/module-1/getting-started/getting_started_views_normal.png",

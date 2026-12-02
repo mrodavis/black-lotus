@@ -189,7 +189,7 @@ export const cloudModule5Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "The two offices are connected across the internet using a VPN, which encrypts traffic so it crosses public infrastructure safely. This gives the practice a private link at a fraction of the cost of a dedicated line — and for traffic that may include customer information, the encryption is a requirement rather than an optimization.",
+            text: "The two offices are connected across the internet using a VPN, which encrypts traffic so it crosses public infrastructure safely. This gives the company a private link at a fraction of the cost of a dedicated line — and for traffic that may include customer information, the encryption is a requirement rather than an optimization.",
           },
           {
             type: "knowledge-check",

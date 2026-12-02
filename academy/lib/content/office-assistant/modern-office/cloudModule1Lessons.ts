@@ -23,7 +23,7 @@ export const cloudModule1Lessons: Lesson[] = [
         blocks: [
           {
             type: "scenario",
-            role: "You are starting the Cloud Technology with AI course at BEOC.",
+            role: "You are starting the Cloud Technology with AI course at Black Lotus Academy.",
             text: "Before you can reason about where computing happens in the cloud, you need a clear picture of where it happens on a machine in front of you. The cloud is not magic — it is somebody else's computers, in a building, running the same components sitting on your desk.",
             task: "Build a precise mental model of a computer, so 'the cloud' becomes a location rather than a mystery.",
           },

@@ -515,7 +515,7 @@ export const assistantSims: Record<string, SimDefinition[]> = {
             {
               id: "r-vendor",
               match: [["vendor"], ["ai-powered", "ai powered"]],
-              response: "\"AI-powered\" can mean very different things. Ask the vendor:\n\n1. **What kind of AI is it?** A large language model, a machine learning model that predicts something (like no-shows), or a set of rules someone wrote?\n2. **What does it do with our data?** Where is it processed and stored, and is it used to train their models?\n3. **Will you sign a business associate agreement (BAA)?** Required if the product handles customer information.\n4. **How accurate is it, and how do you know?** Ask for test results, not marketing claims.\n5. **What happens when it's wrong?** Who reviews its output, and can staff override it?",
+              response: "\"AI-powered\" can mean very different things. Ask the vendor:\n\n1. **What kind of AI is it?** A large language model, a machine learning model that predicts something (like no-shows), or a set of rules someone wrote?\n2. **What does it do with our data?** Where is it processed and stored, and is it used to train their models?\n3. **Will you sign a data protection agreement?** Needed if the product handles customer information.\n4. **How accurate is it, and how do you know?** Ask for test results, not marketing claims.\n5. **What happens when it's wrong?** Who reviews its output, and can staff override it?",
             },
           ],
         }),

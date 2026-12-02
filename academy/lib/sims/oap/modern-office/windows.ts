@@ -504,7 +504,7 @@ export const windowsSims: Record<string, SimDefinition[]> = {
       app: "windows",
       title: "Who manages what: IaaS, PaaS, and SaaS",
       scenario:
-        "You review cloud proposals at Harborline Builders. Classify each product by service model, then do the jobs that stay with the practice: patching the operating system on a rented IaaS server, and controlling who has access in a SaaS app.",
+        "You review cloud proposals at Harborline Builders. Classify each product by service model, then do the jobs that stay with the company: patching the operating system on a rented IaaS server, and controlling who has access in a SaaS app.",
       fileName: "Windows",
       minutes: 6,
       initial: winDoc({
@@ -709,9 +709,9 @@ export const windowsSims: Record<string, SimDefinition[]> = {
           steps: [ren("Shared Drive (S:)/Front Desk/notes 9-1-26.docx", "2026-09-01_Staff-Meeting-Notes.docx")],
         },
         {
-          instruction: "Rename \"letter final v2\" to \"2026-09-01_Insurance-Claim_Ramirez_v2\".",
+          instruction: "Rename \"letter final v2\" to \"2026-09-01_Change-Order_Ramirez_v2\".",
           hint: "Select the file › Rename (F2), type the name, press Enter.",
-          steps: [ren("Shared Drive (S:)/Front Desk/letter final v2.docx", "2026-09-01_Insurance-Claim_Ramirez_v2.docx")],
+          steps: [ren("Shared Drive (S:)/Front Desk/letter final v2.docx", "2026-09-01_Change-Order_Ramirez_v2.docx")],
         },
         {
           instruction: "Delete the duplicate \"letter FINAL USE THIS\".",

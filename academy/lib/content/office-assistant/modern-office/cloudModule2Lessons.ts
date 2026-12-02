@@ -21,7 +21,7 @@ export const cloudModule2Lessons: Lesson[] = [
           {
             type: "scenario",
             role: "Harborline Builders is deciding where its systems should run.",
-            text: "The practice currently owns a server in a closet. It needs replacing, needs backups nobody has tested in a year, and stops the practice working entirely when it fails. A vendor proposes moving everything to the cloud. The manager wants to know what that actually means and what it would cost.",
+            text: "The company currently owns a server in a closet. It needs replacing, needs backups nobody has tested in a year, and stops the company working entirely when it fails. A vendor proposes moving everything to the cloud. The manager wants to know what that actually means and what it would cost.",
             task: "Understand cloud computing precisely enough to explain the trade-off, not just the sales pitch.",
           },
           {
@@ -127,7 +127,7 @@ export const cloudModule2Lessons: Lesson[] = [
           {
             type: "scenario",
             role: "You review vendor proposals at Harborline Builders.",
-            text: "Three vendors all describe their product as 'cloud-based.' One provides virtual servers the practice must configure and patch. One provides a platform for building an application. One provides a finished scheduling application accessed in a browser. Calling all three 'the cloud' obscures the only thing that matters: who is responsible for what.",
+            text: "Three vendors all describe their product as 'cloud-based.' One provides virtual servers the company must configure and patch. One provides a platform for building an application. One provides a finished scheduling application accessed in a browser. Calling all three 'the cloud' obscures the only thing that matters: who is responsible for what.",
             task: "Distinguish the three service models by what the customer is left managing.",
           },
           {
@@ -189,7 +189,7 @@ export const cloudModule2Lessons: Lesson[] = [
             ],
             correctIndex: 1,
             explanation:
-              "Under the shared responsibility model, data and access control always remain the customer's, in every service model. The vendor secures the infrastructure and the application; the practice decides who has accounts, what they can see, and whether departing staff are removed.",
+              "Under the shared responsibility model, data and access control always remain the customer's, in every service model. The vendor secures the infrastructure and the application; the company decides who has accounts, what they can see, and whether departing staff are removed.",
             optionRationales: [
               "Data and access governance never transfer to the estimator, whatever the model.",
               "Correct. Data and access control remain the customer's responsibility in every cloud model.",

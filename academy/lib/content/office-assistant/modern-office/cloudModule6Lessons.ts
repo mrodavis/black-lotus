@@ -104,18 +104,18 @@ export const cloudModule6Lessons: Lesson[] = [
           {
             type: "knowledge-check",
             question:
-              "An AI assistant states a specific drug interaction with complete confidence. What does that confidence tell you about the accuracy of the claim?",
+              "An AI assistant states the load a specific beam size can carry with complete confidence. What does that confidence tell you about the accuracy of the claim?",
             options: [
-              "It indicates high accuracy, since the model was trained on medical literature",
+              "It indicates high accuracy, since the model was trained on engineering texts",
               "Nothing — the model generates fluent text regardless of whether the content is correct",
-              "It means the claim came from a verified medical source",
+              "It means the claim came from a verified building code source",
               "It indicates the model checked the claim before answering",
             ],
             correctIndex: 1,
             explanation:
-              "Confidence in an LLM's output is a property of its language generation, not of its factual grounding. The model produces plausible-sounding text whether or not the underlying claim is true, and it has no internal step that verifies anything. Clinical information must always be confirmed against an authoritative source.",
+              "Confidence in an LLM's output is a property of its language generation, not of its factual grounding. The model produces plausible-sounding text whether or not the underlying claim is true, and it has no internal step that verifies anything. Safety and code information must always be confirmed against an authoritative source.",
             optionRationales: [
-              "Training on medical text improves fluency about medicine. It does not make individual generated claims reliable.",
+              "Training on engineering text improves fluency about building. It does not make individual generated claims reliable.",
               "Correct. Fluency and confidence are independent of accuracy in these systems.",
               "The model does not retrieve from or cite a verified source unless it is specifically built to, and even then citations can be fabricated.",
               "There is no verification step. The model predicts text; it does not check it.",
@@ -160,7 +160,7 @@ export const cloudModule6Lessons: Lesson[] = [
           {
             type: "scenario",
             role: "You draft a difficult letter at Harborline Builders.",
-            text: "To get help with the wording, you paste the draft into a free AI assistant. The draft contains a customer's name, date of birth, and diagnosis. That content has now left the practice, been transmitted to a third party, and may be retained — and under the free tier's terms, may be used to improve the service.",
+            text: "To get help with the wording, you paste the draft into a free AI assistant. The draft contains a customer's name, home address, and alarm code. That content has now left the company, been transmitted to a third party, and may be retained — and under the free tier's terms, may be used to improve the service.",
             task: "Understand where your input actually goes, before you decide what may be put into these tools.",
           },
           {
@@ -201,15 +201,15 @@ export const cloudModule6Lessons: Lesson[] = [
             rows: [
               ["Data used for training", "Often yes by default", "Contractually excluded"],
               ["Retention", "Varies; often indefinite", "Defined and limited by contract"],
-              ["Business associate agreement", "Not available", "Available from some vendors"],
+              ["Data protection agreement", "Not available", "Available from some vendors"],
               ["Administrative control", "None", "Central policy and audit"],
-              ["Appropriate for PHI", "Never", "Only under a signed BAA and an approved configuration"],
+              ["Appropriate for customer data", "Never", "Only under a signed agreement and an approved configuration"],
             ],
           },
           {
             type: "callout",
             variant: "warning",
-            text: "Never enter protected health information into a consumer AI tool. Not a customer name, not a date of birth, not a diagnosis attached to any identifiable person — and not a document you have skimmed rather than read. Doing so is a disclosure of PHI to a third party without authorization, and it is reportable. If a task genuinely needs AI applied to customer data, that requires an enterprise agreement, a business associate agreement, and your employer's explicit approval. When in doubt, de-identify completely or do not use the tool.",
+            text: "Never enter private customer information into a consumer AI tool. Not a customer's name with their address, not an alarm or gate code, not a card or account number, and not a document you have skimmed rather than read. Doing so hands customer information to a third party without permission and breaks company policy. If a task genuinely needs AI applied to customer data, that requires an enterprise agreement that protects the data and your employer's explicit approval. When in doubt, de-identify completely or do not use the tool.",
           },
           {
             type: "worked-example",
@@ -222,7 +222,7 @@ export const cloudModule6Lessons: Lesson[] = [
               },
               {
                 move: "Write the request generically, with no identifiers.",
-                why: "'Help me phrase a letter to a customer who missed a follow-up appointment, warm but clear about the importance of rescheduling' contains no PHI whatsoever and gets you the same quality of help.",
+                why: "'Help me phrase a letter to a customer who missed a follow-up appointment, warm but clear about the importance of rescheduling' contains no customer information whatsoever and gets you the same quality of help.",
               },
               {
                 move: "If you need structural feedback on your own draft, replace every identifier with a placeholder first.",
@@ -250,9 +250,9 @@ export const cloudModule6Lessons: Lesson[] = [
             ],
             correctIndex: 1,
             explanation:
-              "The tool can help with tone and structure without knowing anything about the specific customer. Requesting general guidance and applying it yourself keeps every identifier inside the practice, which is both the safe and the equally effective route.",
+              "The tool can help with tone and structure without knowing anything about the specific customer. Requesting general guidance and applying it yourself keeps every identifier inside the company, which is both the safe and the equally effective route.",
             optionRationales: [
-              "Estimator security is not the issue. The disclosure occurs the moment PHI is transmitted to a third party without authorization.",
+              "The vendor's security is not the issue. The disclosure happens the moment customer information is sent to a third party without permission.",
               "Correct. Get generic help and merge the specifics yourself, inside your own systems.",
               "Deleting a conversation does not undo the transmission, and does not guarantee deletion from the provider's systems or logs.",
               "Changing a surname leaves date of birth, dates of service, condition, and other identifiers. Partial redaction is not de-identification.",
@@ -271,7 +271,7 @@ export const cloudModule6Lessons: Lesson[] = [
         ordered: true,
         items: [
           "Find the data usage policy for an AI tool you use. Determine whether your input is retained and whether it may be used for training. Note how hard it was to find.",
-          "Check whether that vendor offers a business associate agreement, and on which tier.",
+          "Check whether that vendor offers a data protection agreement, and on which tier.",
           "Take a realistic workplace request containing sensitive details and rewrite it as a generic prompt that gets the same help with nothing identifiable.",
           "Draft a three-rule policy for your practice on AI use, covering what may never be entered, what requires approval, and who to ask.",
         ],
