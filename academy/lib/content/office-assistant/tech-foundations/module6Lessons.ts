@@ -102,7 +102,7 @@ export const module6Lessons: Lesson[] = [
         blocks: [
           {
             type: "tip",
-            text: "AI Task: Ask ChatGPT — 'Create a one-page Printer and Scanner Troubleshooting Guide for construction office front desk staff. Include sections for: print queue jams (computer-side), paper jams (printer-side), scanner not connecting, and scan-to-email failures. Each section should have 3–4 clear steps a non-technical staff member can follow before calling IT.' Customize the guide for your specific printer model if known.",
+            text: "AI Task: Ask an AI assistant: 'Create a one-page Printer and Scanner Troubleshooting Guide for construction office front desk staff. Include sections for: print queue jams (computer-side), paper jams (printer-side), scanner not connecting, and scan-to-email failures. Each section should have 3–4 clear steps a non-technical staff member can follow before calling IT.' Customize the guide for your specific printer model if known.",
           },
         ],
       },
@@ -252,7 +252,7 @@ export const module6Lessons: Lesson[] = [
         blocks: [
           {
             type: "tip",
-            text: "AI Task: Ask ChatGPT — 'I am an office assistant who sits at a computer for 7–8 hours a day. Design a complete ergonomic workstation setup checklist that I can use to evaluate and adjust my current setup, including: monitor height and distance, keyboard and mouse position, chair height and lumbar support, and lighting conditions. Format it as a checklist I can print and use for self-assessment.' Use the checklist to evaluate your current workstation.",
+            text: "AI Task: Ask an AI assistant: 'I am an office assistant who sits at a computer for 7–8 hours a day. Design a complete ergonomic workstation setup checklist that I can use to evaluate and adjust my current setup, including: monitor height and distance, keyboard and mouse position, chair height and lumbar support, and lighting conditions. Format it as a checklist I can print and use for self-assessment.' Use the checklist to evaluate your current workstation.",
           },
         ],
       },
@@ -404,7 +404,7 @@ export const module6Lessons: Lesson[] = [
         blocks: [
           {
             type: "tip",
-            text: "AI Task: Ask ChatGPT — 'Create a Hardware Troubleshooting Decision Tree for a construction office front desk assistant. It should cover: monitor issues, keyboard/mouse issues (both wired and wireless), printer connectivity issues, and USB device problems. Each branch should lead to a clear action or an IT escalation point.' Use the decision tree as the basis for a laminated reference card for your workstation.",
+            text: "AI Task: Ask an AI assistant: 'Create a Hardware Troubleshooting Decision Tree for a construction office front desk assistant. It should cover: monitor issues, keyboard/mouse issues (both wired and wireless), printer connectivity issues, and USB device problems. Each branch should lead to a clear action or an IT escalation point.' Use the decision tree as the basis for a laminated reference card for your workstation.",
           },
         ],
       },
@@ -539,7 +539,7 @@ export const module6Lessons: Lesson[] = [
         blocks: [
           {
             type: "tip",
-            text: "AI Task: Ask ChatGPT — 'Create a Video Meeting Preparation Checklist for construction office staff. Include sections for: hardware check (camera, microphone, speakers), environment check (background, lighting, noise), platform check (software updated, settings configured), and conduct reminders (mute, camera position, screen sharing safety). Format it as a printable checklist.' Customize and print the checklist for use before every video meeting.",
+            text: "AI Task: Ask an AI assistant: 'Create a Video Meeting Preparation Checklist for construction office staff. Include sections for: hardware check (camera, microphone, speakers), environment check (background, lighting, noise), platform check (software updated, settings configured), and conduct reminders (mute, camera position, screen sharing safety). Format it as a printable checklist.' Customize and print the checklist for use before every video meeting.",
           },
         ],
       },

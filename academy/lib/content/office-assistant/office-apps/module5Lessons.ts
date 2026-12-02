@@ -140,7 +140,7 @@ export const module5Lessons: Lesson[] = [
         blocks: [
           {
             type: "tip",
-            text: "AI Task: Ask ChatGPT — 'I am creating a staff orientation presentation for new employees at a small construction office. Suggest a 10-slide deck structure with a title for each slide and 3 key talking points per slide. The orientation covers: welcome and culture, office layout and access, key systems and tools, customer communication standards, HIPAA basics, emergency procedures, scheduling and time-off policies, estimator introductions, support staff directory, and next steps for day 1.' Use the generated slide outline as the starting point for your orientation deck in the capstone challenge.",
+            text: "AI Task: Ask an AI assistant: 'I am creating a staff orientation presentation for new employees at a small construction office. Suggest a 10-slide deck structure with a title for each slide and 3 key talking points per slide. The orientation covers: welcome and culture, office layout and access, key systems and tools, customer communication standards, HIPAA basics, emergency procedures, scheduling and time-off policies, estimator introductions, support staff directory, and next steps for day 1.' Use the generated slide outline as the starting point for your orientation deck in the capstone challenge.",
           },
         ],
       },
@@ -322,7 +322,7 @@ export const module5Lessons: Lesson[] = [
         blocks: [
           {
             type: "tip",
-            text: "AI Task: Ask ChatGPT — 'Review this slide content and rewrite it following the 6×6 rule for a professional construction office presentation. Original slide: \"Customer Communication Standards — As staff members at Harborline Builders we are expected to greet every customer by name within 30 seconds of their arrival, maintain direct eye contact during conversations while demonstrating active listening skills, use plain language avoiding trade terminology when speaking with customers, and always escort customers to examination rooms rather than giving verbal directions.\" Rewrite this as a maximum 6-bullet, 6-word-per-bullet slide with the full detail moved to speaker notes.' Apply the same 6×6 revision process to 3 slides from your orientation deck.",
+            text: "AI Task: Ask an AI assistant: 'Review this slide content and rewrite it following the 6×6 rule for a professional construction office presentation. Original slide: \"Customer Communication Standards — As staff members at Harborline Builders we are expected to greet every customer by name within 30 seconds of their arrival, maintain direct eye contact during conversations while demonstrating active listening skills, use plain language avoiding trade terminology when speaking with customers, and always escort customers to examination rooms rather than giving verbal directions.\" Rewrite this as a maximum 6-bullet, 6-word-per-bullet slide with the full detail moved to speaker notes.' Apply the same 6×6 revision process to 3 slides from your orientation deck.",
           },
         ],
       },
@@ -521,7 +521,7 @@ export const module5Lessons: Lesson[] = [
         blocks: [
           {
             type: "tip",
-            text: "AI Task: Ask ChatGPT — 'I am adding visual elements to a staff orientation presentation for a construction office. Describe a professional, clean slide design for a \"Departments at a Glance\" slide that introduces 4 departments (Medical, Nursing, Administration, Facilities). How should the icons, labels, and brief descriptions be arranged on the slide? What animation should be applied and why? What transition should I use coming into this slide from the previous one?' Use the response to design and build the slide in your orientation deck.",
+            text: "AI Task: Ask an AI assistant: 'I am adding visual elements to a staff orientation presentation for a construction office. Describe a professional, clean slide design for a \"Departments at a Glance\" slide that introduces 4 departments (Medical, Nursing, Administration, Facilities). How should the icons, labels, and brief descriptions be arranged on the slide? What animation should be applied and why? What transition should I use coming into this slide from the previous one?' Use the response to design and build the slide in your orientation deck.",
           },
         ],
       },
@@ -704,7 +704,7 @@ export const module5Lessons: Lesson[] = [
         blocks: [
           {
             type: "tip",
-            text: "AI Task: Ask ChatGPT — 'Write detailed speaker notes for the first 5 slides of a new staff orientation presentation at a construction office. The slide titles are: (1) Welcome to Harborline Builders, (2) Our Culture and Mission, (3) Office Layout and Access, (4) HIPAA Basics for New Staff, (5) Your First Day — What to Expect. For each slide, write 3–5 sentences of natural, conversational presenter script that I can read comfortably during the presentation.' Add the generated speaker notes to your orientation deck, then rehearse the presentation using Slide Show > Rehearse Timings and note how long it takes.",
+            text: "AI Task: Ask an AI assistant: 'Write detailed speaker notes for the first 5 slides of a new staff orientation presentation at a construction office. The slide titles are: (1) Welcome to Harborline Builders, (2) Our Culture and Mission, (3) Office Layout and Access, (4) HIPAA Basics for New Staff, (5) Your First Day — What to Expect. For each slide, write 3–5 sentences of natural, conversational presenter script that I can read comfortably during the presentation.' Add the generated speaker notes to your orientation deck, then rehearse the presentation using Slide Show > Rehearse Timings and note how long it takes.",
           },
         ],
       },
@@ -896,7 +896,7 @@ export const module5Lessons: Lesson[] = [
         blocks: [
           {
             type: "tip",
-            text: "AI Task: Ask ChatGPT — 'Write the complete content for a 10-slide staff orientation presentation for Harborline Builders following this structure: [paste your slide titles]. For each slide, provide: the main title, 4–6 bullet points following the 6×6 rule (maximum 6 words each), and 3–4 sentences of presenter speaker notes. Keep all content professional, warm, and appropriate for a healthcare workplace orientation.' Use the complete output to finalize all text content in your capstone presentation — then apply the design, themes, SmartArt, animations, and formatting on top of the AI-generated content structure.",
+            text: "AI Task: Ask an AI assistant: 'Write the complete content for a 10-slide staff orientation presentation for Harborline Builders following this structure: [paste your slide titles]. For each slide, provide: the main title, 4–6 bullet points following the 6×6 rule (maximum 6 words each), and 3–4 sentences of presenter speaker notes. Keep all content professional, warm, and appropriate for a healthcare workplace orientation.' Use the complete output to finalize all text content in your capstone presentation — then apply the design, themes, SmartArt, animations, and formatting on top of the AI-generated content structure.",
           },
         ],
       },

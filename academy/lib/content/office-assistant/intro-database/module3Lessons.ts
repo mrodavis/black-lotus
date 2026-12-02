@@ -47,7 +47,7 @@ export const module3Lessons: Lesson[] = [
             type: "list",
             items: [
               "Tables are where data is stored — every fact in your database lives in a table. A well-designed database has a table for each distinct entity: Customers, Appointments, Estimators, LeadSources. Tables enforce data types, store records, and hold the primary keys. Everything else (Queries, Forms, Reports) depends on Tables as its data source.",
-              "Queries retrieve, filter, and calculate data from one or more tables — a Query is like an advanced filter or a saved question. 'Show me all appointments for Karen Walsh in May 2025' is a Query. 'Calculate total billed amount by insurance plan' is a Query. Queries can combine data from multiple related tables and can calculate new values. They are the analytical engine of an Access database.",
+              "Queries retrieve, filter, and calculate data from one or more tables — a Query is like an advanced filter or a saved question. 'Show me all appointments for Karen Walsh in May 2025' is a Query. 'Calculate total billed amount by lead source' is a Query. Queries can combine data from multiple related tables and can calculate new values. They are the analytical engine of an Access database.",
               "Forms are user interfaces for entering and viewing data — instead of typing directly into a table's datasheet grid (which is error-prone and confusing), Forms provide a user-friendly data entry screen. A customer registration form might show fields one at a time with labels, dropdown menus for common values, and validation that prevents incorrect entries.",
               "Reports are formatted outputs for printing or PDF export — a Report takes data from a Table or Query and presents it in a professionally formatted layout for printing. Monthly appointment summaries, billing reports by payer, and customer lists for a specific estimator are all appropriate Report use cases.",
             ],
@@ -86,7 +86,7 @@ export const module3Lessons: Lesson[] = [
         blocks: [
           {
             type: "tip",
-            text: "AI Task: Ask ChatGPT — 'Compare Microsoft Excel and Microsoft Access for a small construction office that needs to manage customer appointments and billing records. Create a comparison table with rows for: multi-user access, data validation enforcement, relationships between data sets, form design, report generation, file size limits, ease of use, and learning curve. In your final recommendation, which tool should they use for a growing practice with 2,000+ customers?' Use the comparison to brief your supervisor on the benefits of the Access transition.",
+            text: "AI Task: Ask an AI assistant: 'Compare Microsoft Excel and Microsoft Access for a small construction office that needs to manage customer appointments and billing records. Create a comparison table with rows for: multi-user access, data validation enforcement, relationships between data sets, form design, report generation, file size limits, ease of use, and learning curve. In your final recommendation, which tool should they use for a growing practice with 2,000+ customers?' Use the comparison to brief your supervisor on the benefits of the Access transition.",
           },
         ],
       },
@@ -157,7 +157,7 @@ export const module3Lessons: Lesson[] = [
           {
             type: "list",
             items: [
-              "Short Text (formerly 'Text') — for names, addresses, codes, and other text data that is 255 characters or fewer. Use Short Text for: customer names, insurance plan names, estimator names, procedure codes. Always set the Field Size property to the maximum expected length to prevent oversized entries: 50 characters for a full name, 15 for an insurance ID.",
+              "Short Text (formerly 'Text') — for names, addresses, codes, and other text data that is 255 characters or fewer. Use Short Text for: customer names, lead source names, estimator names, procedure codes. Always set the Field Size property to the maximum expected length to prevent oversized entries: 50 characters for a full name, 15 for an insurance ID.",
               "Long Text (formerly 'Memo') — for large amounts of text with no practical length limit, such as clinical notes or detailed customer comments. Use sparingly in a data table — Long Text fields are slower and cannot be indexed for fast searching.",
               "Number — for numeric data used in calculations. Sub-types matter: Integer for whole numbers (appointment count), Long Integer for larger whole numbers (job file numbers), Single or Double for decimal numbers. Use Number for quantities and IDs that will be used in arithmetic, but not for phone numbers or ZIP codes (those are Short Text, because you never add or divide them).",
               "Date/Time — for any date or time value. Access validates that entered data is a real date — it is impossible to type '13/45/2025' into a Date/Time field and have it accepted. Use Date/Time for: date of birth, appointment date, date of service. Never store dates as Short Text — you lose the ability to sort chronologically or calculate date differences.",
@@ -219,7 +219,7 @@ export const module3Lessons: Lesson[] = [
         blocks: [
           {
             type: "tip",
-            text: "AI Task: Ask ChatGPT — 'Design a Microsoft Access table for customer registration at a small construction office. List every field with: Field Name, Data Type, Field Size (if applicable), Required (Yes/No), Default Value (if applicable), and Validation Rule (if applicable). Explain why you chose each data type for at least three fields.' Use the design as the basis for building your Customers table in Access.",
+            text: "AI Task: Ask an AI assistant: 'Design a Microsoft Access table for customer registration at a small construction office. List every field with: Field Name, Data Type, Field Size (if applicable), Required (Yes/No), Default Value (if applicable), and Validation Rule (if applicable). Explain why you chose each data type for at least three fields.' Use the design as the basis for building your Customers table in Access.",
           },
         ],
       },
@@ -309,7 +309,7 @@ export const module3Lessons: Lesson[] = [
             type: "list",
             items: [
               "Find (Ctrl+F): opens the Find and Replace dialog. Type the value you are looking for and click Find Next. Access jumps to the first record where that value appears in the current field. Use 'Any Part of Field' in the Match dropdown to find a partial string (searching 'Whitfield' will find 'James Whitfield'). This is the fastest way to locate a specific customer without building a query.",
-              "Filter by Selection: right-click any cell and choose 'Filter By Selection' to temporarily show only records where that field has the same value. For example, right-click a cell containing 'BlueCross' in the LeadSource field and select Filter By Selection — the table immediately shows only BlueCross customers. Click the Toggle Filter button in the Home tab to switch the filter on and off.",
+              "Filter by Selection: right-click any cell and choose 'Filter By Selection' to temporarily show only records where that field has the same value. For example, right-click a cell containing 'Neighbor' in the LeadSource field and select Filter By Selection — the table immediately shows only Neighbor customers. Click the Toggle Filter button in the Home tab to switch the filter on and off.",
               "Editing an existing record: click the cell you want to change, type the new value, and move to another row to save. In a Date field, Access displays a calendar picker — click a date on the calendar or type the date in the format the field expects. If the Validation Rule rejects your entry (e.g., a past date in AppointmentDate), Access shows the Validation Text message and keeps the cursor in the field until a valid value is entered.",
             ],
           },
@@ -347,7 +347,7 @@ export const module3Lessons: Lesson[] = [
         blocks: [
           {
             type: "tip",
-            text: "AI Task: Ask ChatGPT — 'Create a data entry training guide for front desk staff using Microsoft Access to enter customer registrations. Cover: keyboard navigation with Tab, how to undo a mistake before saving, how to find a specific customer record with Ctrl+F, when to use Filter By Selection, and the correct procedure for canceling an appointment (without deleting the record). Keep it practical and brief — one page maximum.' Customize the guide for your specific database field names.",
+            text: "AI Task: Ask an AI assistant: 'Create a data entry training guide for front desk staff using Microsoft Access to enter customer registrations. Cover: keyboard navigation with Tab, how to undo a mistake before saving, how to find a specific customer record with Ctrl+F, when to use Filter By Selection, and the correct procedure for canceling an appointment (without deleting the record). Keep it practical and brief — one page maximum.' Customize the guide for your specific database field names.",
           },
         ],
       },
@@ -474,7 +474,7 @@ export const module3Lessons: Lesson[] = [
         blocks: [
           {
             type: "tip",
-            text: "AI Task: Ask ChatGPT — 'Explain Microsoft Access relationships and referential integrity to someone who has just started learning databases. Use an analogy from a physical job files room (filing cabinet, customer folders, appointment slips) to explain tables, primary keys, foreign keys, and what happens when referential integrity is enforced. Then explain the difference between cascade delete and NOT enabling cascade delete in a construction office context.' Use this explanation to help a colleague understand the database concepts.",
+            text: "AI Task: Ask an AI assistant: 'Explain Microsoft Access relationships and referential integrity to someone who has just started learning databases. Use an analogy from a physical job files room (filing cabinet, customer folders, appointment slips) to explain tables, primary keys, foreign keys, and what happens when referential integrity is enforced. Then explain the difference between cascade delete and NOT enabling cascade delete in a construction office context.' Use this explanation to help a colleague understand the database concepts.",
           },
         ],
       },

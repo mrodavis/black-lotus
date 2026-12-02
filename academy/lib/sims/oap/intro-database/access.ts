@@ -377,7 +377,7 @@ const module3: Record<string, SimDefinition[]> = {
       app: "access",
       title: "Front desk data entry",
       scenario:
-        "The new database is live and the front desk is busy. You register a walk-in customer, update a phone number, pull up one insurance plan's customers, and remove a canceled appointment.",
+        "The new database is live and the front desk is busy. You register a walk-in customer, update a phone number, pull up one lead source's customers, and remove a canceled appointment.",
       fileName: "Harborline_Practice.accdb",
       minutes: 8,
       initial: accessDoc({
@@ -388,7 +388,7 @@ const module3: Record<string, SimDefinition[]> = {
       }),
       tasks: [
         {
-          instruction: "Add a new customer: LastName Whitfield, FirstName James, DateOfBirth 6/2/1979, Phone (516) 555-0190, City Freeport, LeadSource Aetna.",
+          instruction: "Add a new customer: LastName Whitfield, FirstName James, DateOfBirth 6/2/1979, Phone (516) 555-0190, City Freeport, LeadSource Website.",
           hint: "Click the LastName cell in the (New) row at the bottom of the datasheet. Type each value and press Tab to move to the next field. For Phone, type just the digits.",
           anyOrder: true,
           steps: [
@@ -411,14 +411,14 @@ const module3: Record<string, SimDefinition[]> = {
           steps: [cell("Customers", rowOf(entryCustomers, "LastName", "Delgado"), "Phone", "(516) 555-0123")],
         },
         {
-          instruction: "Show only the customers whose LeadSource is BlueCross by filtering on a BlueCross cell.",
-          hint: "Click any LeadSource cell that says BlueCross, then Home › Sort & Filter › Selection › Equals Selection. You can also right-click the cell and choose Filter By Selection.",
+          instruction: "Show only the customers whose LeadSource is Neighbor by filtering on a Neighbor cell.",
+          hint: "Click any LeadSource cell that says Neighbor, then Home › Sort & Filter › Selection › Equals Selection. You can also right-click the cell and choose Filter By Selection.",
           steps: [
             cmd("home.selection", "Equals Selection", {
               requires: { selection: cellsWith(entryCustomers, "LeadSource", "Neighbor") },
-              selectHint: "Click an LeadSource cell that contains BlueCross first.",
+              selectHint: "Click an LeadSource cell that contains Neighbor first.",
               alt: [
-                { kind: "command", id: "datasheet.filter", value: ["LeadSource=BlueCross", "LeadSource:Equals:BlueCross"], requires: { selection: colSel(entryCustomers, "LeadSource") } },
+                { kind: "command", id: "datasheet.filter", value: ["LeadSource=Neighbor", "LeadSource:Equals:Neighbor"], requires: { selection: colSel(entryCustomers, "LeadSource") } },
               ],
             }),
           ],
@@ -563,9 +563,9 @@ const REG_FIELDS: [string, string][] = [
   ["DateOfBirth", "Date of Birth"],
   ["PhoneNumber", "Phone Number"],
   ["Email", "Email"],
-  ["LeadSource", "Insurance Plan"],
+  ["LeadSource", "Lead Source"],
 ];
-/** The registration form after the wizard, with a tab order that jumps from First Name to Insurance Plan. */
+/** The registration form after the wizard, with a tab order that jumps from First Name to Lead Source. */
 const registrationForm = (): AccForm => ({
   name: "CustomerRegistrationForm",
   recordSource: "Customers",
@@ -693,7 +693,7 @@ const module4: Record<string, SimDefinition[]> = {
       app: "access",
       title: "Build the customer registration form",
       scenario:
-        "Three staff members type new customers straight into the table, and dates and insurance names come out five different ways. You build a registration form with plain labels and a drop-down list for insurance plans.",
+        "Three staff members type new customers straight into the table, and dates and lead source names come out five different ways. You build a registration form with plain labels and a drop-down list for lead sources.",
       fileName: "Harborline_Practice.accdb",
       minutes: 9,
       initial: accessDoc({ tables: m4Tables() }),
@@ -741,8 +741,8 @@ const module4: Record<string, SimDefinition[]> = {
           ],
         },
         {
-          instruction: "Make the combo box list the values BlueCross, Aetna and Medicare.",
-          hint: "With the combo box selected, open the Property Sheet (F4). On the Data tab, set Row Source Type to Value List, then type \"BlueCross\";\"Aetna\";\"Medicare\" in Row Source.",
+          instruction: "Make the combo box list the values Neighbor, Website and Home Show.",
+          hint: "With the combo box selected, open the Property Sheet (F4). On the Data tab, set Row Source Type to Value List, then type \"Neighbor\";\"Website\";\"Home Show\" in Row Source.",
           anyOrder: true,
           steps: [
             prop("Row Source Type", "Value List", "ctl:CustomerRegistrationForm.LeadSource", "Click the LeadSource combo box first."),
@@ -772,7 +772,7 @@ const module4: Record<string, SimDefinition[]> = {
       app: "access",
       title: "Fix the registration form",
       scenario:
-        "The front desk supervisor reports that pressing Tab on the registration form jumps from First Name straight to Insurance Plan. You fix the tab order, mark the required fields, and add a button for starting a new registration.",
+        "The front desk supervisor reports that pressing Tab on the registration form jumps from First Name straight to Lead Source. You fix the tab order, mark the required fields, and add a button for starting a new registration.",
       fileName: "Harborline_Practice.accdb",
       minutes: 7,
       initial: accessDoc({ tables: m4Tables(), forms: [registrationForm()], open: [tab("form", "CustomerRegistrationForm", "Form View")], active: "form:CustomerRegistrationForm" }),
@@ -957,7 +957,7 @@ function apptsWithGaps(): AccTable {
   return a;
 }
 
-const insurancePlans = (): AccTable => table("LeadSources", [fld.auto("PlanID"), fld.text("PlanName", 50, { required: true })], [[1, "Neighbor"], [2, "Website"], [3, "Home Show"], [4, "Medicaid"]]);
+const insurancePlans = (): AccTable => table("LeadSources", [fld.auto("PlanID"), fld.text("PlanName", 50, { required: true })], [[1, "Neighbor"], [2, "Website"], [3, "Home Show"], [4, "Yard Sign"]]);
 
 const outstandingBilling = (): AccQuery => ({
   name: "qry1",
@@ -1007,7 +1007,7 @@ const module5: Record<string, SimDefinition[]> = {
       app: "access",
       title: "Lock down customer data entry",
       scenario:
-        "Six months in, the database holds birth dates in the future, four spellings of BlueCross, phone numbers in every format, and appointments with no customer. You add rules so these errors cannot get in at all.",
+        "Six months in, the database holds birth dates in the future, four spellings of Neighbor, phone numbers in every format, and appointments with no customer. You add rules so these errors cannot get in at all.",
       fileName: "Harborline_Practice.accdb",
       minutes: 8,
       initial: accessDoc({ tables: [customers(), apptsOptionalCustomer(), estimators()] }),
@@ -1155,7 +1155,7 @@ const module5: Record<string, SimDefinition[]> = {
       app: "access",
       title: "Run the weekly data-quality routine",
       scenario:
-        "The new data management plan gives you a weekly checklist: find appointments missing a customer, keep object names readable, make insurance plans a controlled list, and back up the file.",
+        "The new data management plan gives you a weekly checklist: find appointments missing a customer, keep object names readable, make lead sources a controlled list, and back up the file.",
       fileName: "Harborline_Practice.accdb",
       minutes: 9,
       initial: accessDoc({ tables: [customers(), apptsWithGaps(), estimators(), insurancePlans()], queries: [outstandingBilling()] }),
@@ -1455,7 +1455,7 @@ const module7: Record<string, SimDefinition[]> = {
       app: "access",
       title: "Summarize spending and update prices",
       scenario:
-        "The office manager wants supply spending laid out with departments down the side and months across the top. Then the medical supplier announces a 5 percent price increase that has to go into the price list.",
+        "The office manager wants supply spending laid out with departments down the side and months across the top. Then the jobsite supplier announces a 5 percent price increase that has to go into the price list.",
       fileName: "Harborline_Supplies.accdb",
       minutes: 8,
       initial: accessDoc({ tables: [deptOrders(), supplies()] }),
@@ -1474,8 +1474,8 @@ const module7: Record<string, SimDefinition[]> = {
           steps: [cmd("create.queryDesign"), cmd("query.addTable", "Supplies"), cmd("query.type", "Update")],
         },
         {
-          instruction: "For items in the Medical category only, update UnitCost to [UnitCost]*1.05",
-          hint: "Add Category and UnitCost to the grid. Type Medical in the Criteria row under Category, and [UnitCost]*1.05 in the Update To row under UnitCost.",
+          instruction: "For items in the Jobsite category only, update UnitCost to [UnitCost]*1.05",
+          hint: "Add Category and UnitCost to the grid. Type Jobsite in the Criteria row under Category, and [UnitCost]*1.05 in the Update To row under UnitCost.",
           anyOrder: true,
           steps: [
             addQField("Query1", "Supplies", "Category"),
@@ -1490,9 +1490,9 @@ const module7: Record<string, SimDefinition[]> = {
           steps: [cmd("query.run"), cmd("query.execute")],
         },
         {
-          instruction: "Save the query as Medical Price Increase.",
+          instruction: "Save the query as Jobsite Price Increase.",
           hint: SAVE_HINT,
-          steps: [saveAs("Medical Price Increase")],
+          steps: [saveAs("Jobsite Price Increase")],
         },
       ],
     },

@@ -68,7 +68,7 @@ export const module2Lessons: Lesson[] = [
               "Merged cells — merged cells are the enemy of data analysis. They prevent sorting, filtering, and formula referencing from working correctly. In a data table, never use merged cells. Unmerge all cells in the data area: select the data, Home > Alignment > Merge & Center dropdown > Unmerge Cells.",
               "Mixed data types in date columns — a Date of Birth column with some entries as real dates (right-aligned by default, like 1/22/1978) and others as text (left-aligned, sometimes with a small green triangle in the corner, like '01/22/1978' or 'January 22, 1978') will not sort correctly and cannot be used in date calculations. Changing the format alone does not turn text into dates: convert the text entries with the DATEVALUE function, then apply a consistent date format: Home > Number > Short Date.",
               "Subtotals or summary rows mixed into the data — some spreadsheets have monthly subtotals inserted within the data range (a row saying 'January Total: $12,450' between January and February data). These rows break every analysis tool. Move summary rows below the main data table, or better, generate them with a PivotTable.",
-              "Invisible leading or trailing spaces — text cells that look identical ('BlueCross' and 'BlueCross ' with a trailing space) are treated as different values by filtering, VLOOKUP, and sorting. Use the TRIM function to remove extra spaces: create a helper column with =TRIM(A2) and paste values over the original column.",
+              "Invisible leading or trailing spaces — text cells that look identical ('Neighbor' and 'Neighbor ' with a trailing space) are treated as different values by filtering, VLOOKUP, and sorting. Use the TRIM function to remove extra spaces: create a helper column with =TRIM(A2) and paste values over the original column.",
             ],
           },
         ],
@@ -88,7 +88,7 @@ export const module2Lessons: Lesson[] = [
         blocks: [
           {
             type: "tip",
-            text: "AI Task: Ask ChatGPT — 'Design a properly structured Excel data table for tracking customer appointments at a small construction office. Include: all necessary column headers, recommended data types for each column, and a list of data entry rules that all staff contributing to this spreadsheet must follow. Format the column list as a table with three columns: Column Name, Data Type, and Entry Rule.' Use the design as the starting point for building a real appointment tracking spreadsheet.",
+            text: "AI Task: Ask an AI assistant: 'Design a properly structured Excel data table for tracking customer appointments at a small construction office. Include: all necessary column headers, recommended data types for each column, and a list of data entry rules that all staff contributing to this spreadsheet must follow. Format the column list as a table with three columns: Column Name, Data Type, and Entry Rule.' Use the design as the starting point for building a real appointment tracking spreadsheet.",
           },
         ],
       },
@@ -145,7 +145,7 @@ export const module2Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "The office manager at Harborline Builders needs three things from the appointment spreadsheet before her 2 PM meeting: all appointments for Karen Walsh this month sorted by date, all customers with a BlueCross insurance plan, and the number of new customer appointments in April. Without knowing how to sort, filter, and use basic Excel functions, each of these takes 10 minutes of manual scanning. With the right skills, all three take under 60 seconds.",
+            text: "The office manager at Harborline Builders needs three things from the appointment spreadsheet before her 2 PM meeting: all appointments for Karen Walsh this month sorted by date, all customers with the Neighbor lead source, and the number of new customer appointments in April. Without knowing how to sort, filter, and use basic Excel functions, each of these takes 10 minutes of manual scanning. With the right skills, all three take under 60 seconds.",
           },
         ],
       },
@@ -179,7 +179,7 @@ export const module2Lessons: Lesson[] = [
             items: [
               "Basic filter — with an Excel Table, click the dropdown arrow in any column header to see the filter options for that column. Uncheck 'Select All' and check only the values you want to see (e.g., 'Karen Walsh' in the EstimatorID column). All rows with other estimator names are hidden; only Karen Walsh's appointments are visible. A funnel icon appears in the header to indicate an active filter.",
               "Date filters — click the dropdown on a date column to see date-specific filter options: 'This Month,' 'Next Week,' 'Before [date],' 'After [date],' and custom date ranges. These are far faster than scrolling or manually specifying date values.",
-              "Text filters — use 'Text Filters > Contains' to filter for any cell that contains a specific word or phrase. 'Text Filters > Begins With' finds entries starting with a specific string. These are useful for finding all records where the LeadSource field contains 'BlueCross' even if some are 'BlueCross PPO' and others are 'BlueCross HMO.'",
+              "Text filters — use 'Text Filters > Contains' to filter for any cell that contains a specific word or phrase. 'Text Filters > Begins With' finds entries starting with a specific string. These are useful for finding all records where the LeadSource field contains 'Neighbor' even if some are 'Neighbor Referral' and others are 'Neighbor Flyer.'",
               "Clearing filters — to show all rows again, click the filter dropdown and choose 'Clear Filter from [column name],' or click the Clear button in the Data tab to clear all filters at once. Forgetting to clear filters before printing or sharing a spreadsheet is a common mistake — always check whether filters are active before finalizing a report.",
               "Multiple filters — you can apply filters on multiple columns simultaneously. For example, filter by EstimatorID = 'Karen Walsh' AND VisitType = 'New Customer' to see only Karen Walsh's new customer appointments. Both filters are active at the same time.",
             ],
@@ -197,7 +197,7 @@ export const module2Lessons: Lesson[] = [
             type: "list",
             items: [
               "Ctrl+F opens the Find dialog — type a value and press Enter to jump to the first cell containing that value. Press Find Next to move to the next occurrence. Use 'Find All' to see a list of all cells containing the search term at once.",
-              "Ctrl+H opens Find & Replace — type the old value in 'Find what' and the new value in 'Replace with,' then click Replace All to update every instance in the spreadsheet simultaneously. This is how you fix a systemic data entry error: if 'BlueCross BlueShield' was consistently misspelled as 'BleuCross BlueShield' across 200 rows, Fix it in one Replace All action instead of 200 individual corrections.",
+              "Ctrl+H opens Find & Replace — type the old value in 'Find what' and the new value in 'Replace with,' then click Replace All to update every instance in the spreadsheet simultaneously. This is how you fix a systemic data entry error: if 'Home Show' was consistently misspelled as 'BleuCross BlueShield' across 200 rows, Fix it in one Replace All action instead of 200 individual corrections.",
               "Use Find & Replace carefully with Replace All — always click 'Find All' first to review how many cells will be affected and confirm they are all the intended targets. A hasty Replace All on partial text can change values you did not intend to change.",
             ],
           },
@@ -218,7 +218,7 @@ export const module2Lessons: Lesson[] = [
         blocks: [
           {
             type: "tip",
-            text: "AI Task: Ask ChatGPT — 'Create a step-by-step guide for a construction office assistant on how to use Excel's sort and filter features to answer these specific questions from a office manager: (1) How many new customer appointments did each estimator have this month? (2) Which customers have a BlueCross insurance plan and an appointment next week? (3) What is the chronological order of all appointments on May 20? Provide exact steps for each question.' Follow each set of steps on your practice spreadsheet.",
+            text: "AI Task: Ask an AI assistant: 'Create a step-by-step guide for a construction office assistant on how to use Excel's sort and filter features to answer these specific questions from an office manager: (1) How many new customer appointments did each estimator have this month? (2) Which customers have the Neighbor lead source and an appointment next week? (3) What is the chronological order of all appointments on May 20? Provide exact steps for each question.' Follow each set of steps on your practice spreadsheet.",
           },
         ],
       },
@@ -250,7 +250,7 @@ export const module2Lessons: Lesson[] = [
         items: [
           "Sort your appointment table by AppointmentDate ascending, then by CustomerLastName within the same date. Screenshot the sorted result.",
           "Filter the table to show only appointments for one specific estimator and one specific visit type (New Customer). Screenshot the filtered result showing the funnel icons in the header.",
-          "Use Find & Replace to change one insurance plan name across all records (e.g., change 'BlueCross' to 'BCBS'). Confirm the change applied to all relevant rows. Screenshot before and after.",
+          "Use Find & Replace to change one lead source name across all records (e.g., change 'Neighbor' to 'Neighbor Referral'). Confirm the change applied to all relevant rows. Screenshot before and after.",
           "Clear all filters and sort. Use Find (Ctrl+F) to locate one specific customer by last name. Screenshot the Find dialog and the highlighted result.",
         ],
       },
@@ -275,7 +275,7 @@ export const module2Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "Your supervisor at Harborline Builders asks for a quick analysis before the monthly meeting: how many appointments did each estimator have in May, what is the total billed amount for BlueCross customers, and which customer IDs appear in the billing sheet but not in the customer registration sheet. Three questions, three functions — COUNTIF, SUMIF, and VLOOKUP. This lesson teaches you all three and adds IFERROR to handle the inevitable mismatches gracefully.",
+            text: "Your supervisor at Harborline Builders asks for a quick analysis before the monthly meeting: how many appointments did each estimator have in May, what is the total billed amount for Neighbor customers, and which customer IDs appear in the billing sheet but not in the customer registration sheet. Three questions, three functions — COUNTIF, SUMIF, and VLOOKUP. This lesson teaches you all three and adds IFERROR to handle the inevitable mismatches gracefully.",
           },
         ],
       },
@@ -306,9 +306,9 @@ export const module2Lessons: Lesson[] = [
           {
             type: "list",
             items: [
-              "Syntax: =SUMIF(range, criteria, sum_range) — range is the column to check against the condition, criteria is the condition, and sum_range is the column whose values you want to add. To find the total billed amount for BlueCross customers: =SUMIF(Appointments[LeadSource],\"BlueCross\",Appointments[BilledAmount]).",
-              "SUMIFS extends to multiple conditions — =SUMIFS(Appointments[BilledAmount],Appointments[LeadSource],\"BlueCross\",Appointments[EstimatorID],\"Karen Walsh\") sums only BlueCross billings for Karen Walsh specifically. Note the argument order changes: the sum range comes first in SUMIFS.",
-              "Use SUMIF for monthly financial summaries — pair it with a list of insurance plans on the left and SUMIF formulas on the right to build an automatic monthly revenue summary by payer. Every time new appointment rows are added to the Table, the summary formulas update instantly.",
+              "Syntax: =SUMIF(range, criteria, sum_range) — range is the column to check against the condition, criteria is the condition, and sum_range is the column whose values you want to add. To find the total billed amount for Neighbor customers: =SUMIF(Appointments[LeadSource],\"Neighbor\",Appointments[BilledAmount]).",
+              "SUMIFS extends to multiple conditions — =SUMIFS(Appointments[BilledAmount],Appointments[LeadSource],\"Neighbor\",Appointments[EstimatorID],\"Karen Walsh\") sums only Neighbor billings for Karen Walsh specifically. Note the argument order changes: the sum range comes first in SUMIFS.",
+              "Use SUMIF for monthly financial summaries — pair it with a list of lead sources on the left and SUMIF formulas on the right to build an automatic monthly revenue summary by lead source. Every time new appointment rows are added to the Table, the summary formulas update instantly.",
             ],
           },
         ],
@@ -363,7 +363,7 @@ export const module2Lessons: Lesson[] = [
         blocks: [
           {
             type: "tip",
-            text: "AI Task: Ask ChatGPT — 'Write Excel formulas for these specific tasks in a construction office appointment tracking spreadsheet with a Table named Appointments containing columns: CustomerID, LastName, EstimatorID, AppointmentDate, VisitType, LeadSource, BilledAmount: (1) Count appointments for Karen Walsh in May. (2) Sum total BilledAmount for all BlueCross customers. (3) Look up a customer's LastName from a Customers table using their CustomerID, showing \"Not Found\" if no match. (4) Count all New Customer appointments across all estimators.' Test each formula in your spreadsheet.",
+            text: "AI Task: Ask an AI assistant: 'Write Excel formulas for these specific tasks in a construction office appointment tracking spreadsheet with a Table named Appointments containing columns: CustomerID, LastName, EstimatorID, AppointmentDate, VisitType, LeadSource, BilledAmount: (1) Count appointments for Karen Walsh in May. (2) Sum total BilledAmount for all Neighbor customers. (3) Look up a customer's LastName from a Customers table using their CustomerID, showing \"Not Found\" if no match. (4) Count all New Customer appointments across all estimators.' Test each formula in your spreadsheet.",
           },
         ],
       },
@@ -420,7 +420,7 @@ export const module2Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "The office manager at Harborline Builders needs a monthly appointment report every first Monday. It should show: total appointments by estimator, total appointments by visit type, a breakdown by insurance plan, and a line chart of daily appointment volume for the month. She does not want to see raw data — she wants a clean, readable one-page summary she can bring to the estimators' meeting. This lesson teaches you to build exactly that.",
+            text: "The office manager at Harborline Builders needs a monthly appointment report every first Monday. It should show: total appointments by estimator, total appointments by visit type, a breakdown by lead source, and a line chart of daily appointment volume for the month. She does not want to see raw data — she wants a clean, readable one-page summary she can bring to the estimators' meeting. This lesson teaches you to build exactly that.",
           },
         ],
       },
@@ -435,7 +435,7 @@ export const module2Lessons: Lesson[] = [
             type: "list",
             items: [
               "Creating a PivotTable: click any cell in your data Table, then go to Insert > PivotTable. Excel suggests a new sheet. Click OK. The PivotTable Fields pane appears on the right — drag fields from the field list into the Rows, Columns, Values, and Filters areas to build your summary.",
-              "Example: drag EstimatorID to Rows and AppointmentID to Values (Excel will count the appointments). The result is a table showing total appointments per estimator. Drag LeadSource to Columns to cross-tabulate by both estimator and insurance plan in a single step.",
+              "Example: drag EstimatorID to Rows and AppointmentID to Values (Excel will count the appointments). The result is a table showing total appointments per estimator. Drag LeadSource to Columns to cross-tabulate by both estimator and lead source in a single step.",
               "Change the value summary type — by default, PivotTable counts for text fields and sums for numeric fields. To change from Sum to Count, right-click any value cell in the PivotTable and choose Value Field Settings > Summarize Values By > Count. For a BilledAmount sum, choose Sum.",
               "Refresh the PivotTable when new data is added — PivotTables do not update automatically when new rows are added to the source table. Right-click anywhere in the PivotTable and choose Refresh, or go to PivotTable Analyze > Refresh. Set a habit of refreshing before presenting any PivotTable-based report.",
               "PivotTable slicers are visual filters — click PivotTable Analyze > Insert Slicer to add a visual filter button panel. Click an estimator button to filter the PivotTable to that estimator instantly. Slicers make PivotTables interactive for presentations.",
@@ -454,7 +454,7 @@ export const module2Lessons: Lesson[] = [
             type: "list",
             items: [
               "Select the data to chart: click any cell in a summary table, select the entire table (Ctrl+A), then go to Insert > Charts and choose the chart type. Excel recommends appropriate chart types based on your data selection.",
-              "Chart types for construction office reports: Bar/Column charts compare values across categories (appointments per estimator, revenue by insurance plan). Line charts show trends over time (daily or weekly appointment volume). Pie charts show proportions (percentage of appointments per visit type) — use these sparingly as they become hard to read with more than 5 slices.",
+              "Chart types for construction office reports: Bar/Column charts compare values across categories (appointments per estimator, revenue by lead source). Line charts show trends over time (daily or weekly appointment volume). Pie charts show proportions (percentage of appointments per visit type) — use these sparingly as they become hard to read with more than 5 slices.",
               "Format charts for professional presentation: add a descriptive title (click the chart title and type), label the axes (Chart Design > Add Chart Element > Axis Titles), and remove unnecessary gridlines and legends when the chart is self-explanatory. A chart for a manager's report should tell its story immediately without the reader needing to study it.",
             ],
           },
@@ -484,7 +484,7 @@ export const module2Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "Reports derived from customer data — even aggregate reports that do not show individual customer names — may still constitute a use of PHI that requires authorization under HIPAA. A report showing 'number of customers with diagnosis X by estimator' is potentially PHI if the numbers are small enough to identify individuals. Before distributing any report containing counts or aggregates from customer data, confirm with your supervisor that the report is approved for that distribution list and does not require de-identification under HIPAA Safe Harbor rules.",
+            text: "Reports built from customer data can still expose customers, even when they show no names. A report showing 'jobs on Elm Street by estimator' can point straight to one household if the numbers are small. Before sending any report with counts or totals from customer data, confirm with your supervisor that it is approved for that distribution list.",
           },
         ],
       },
@@ -493,7 +493,7 @@ export const module2Lessons: Lesson[] = [
         blocks: [
           {
             type: "tip",
-            text: "AI Task: Ask ChatGPT — 'I need to build a monthly appointment summary report for a contracting company manager using Excel PivotTables. The report should show: (1) Total appointments by estimator, (2) Total appointments by visit type, (3) Total billed amount by insurance plan, and (4) A column chart of appointments by estimator. Walk me through the exact steps to build each component starting from a raw appointment Table.' Follow the steps on your practice spreadsheet.",
+            text: "AI Task: Ask an AI assistant: 'I need to build a monthly appointment summary report for a contracting company manager using Excel PivotTables. The report should show: (1) Total appointments by estimator, (2) Total appointments by visit type, (3) Total billed amount by lead source, and (4) A column chart of appointments by estimator. Walk me through the exact steps to build each component starting from a raw appointment Table.' Follow the steps on your practice spreadsheet.",
           },
         ],
       },
@@ -532,7 +532,7 @@ export const module2Lessons: Lesson[] = [
       {
         type: "callout",
         variant: "success",
-        text: "Deliverable: Submit your Excel workbook (all sheets), your four screenshots, and your print preview screenshot to your instructor. The monthly report will be evaluated for correct PivotTable data, a professional chart with title, and a print-ready layout. This is the exact deliverable a office manager would expect on the first Monday of every month.",
+        text: "Deliverable: Submit your Excel workbook (all sheets), your four screenshots, and your print preview screenshot to your instructor. The monthly report will be evaluated for correct PivotTable data, a professional chart with title, and a print-ready layout. This is the exact deliverable an office manager would expect on the first Monday of every month.",
       },
     ],
   },

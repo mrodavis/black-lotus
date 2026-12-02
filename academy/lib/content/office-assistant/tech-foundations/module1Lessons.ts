@@ -123,7 +123,7 @@ export const module1Lessons: Lesson[] = [
         blocks: [
           {
             type: "tip",
-            text: "AI Task: Ask ChatGPT — 'I work as an office assistant in a medical office. What are the 5 most important things I should know about my work computer to be able to describe problems accurately to IT support?' Review the response and identify which items you already know and which you need to learn about your specific workstation.",
+            text: "AI Task: Ask an AI assistant: 'I work as an office assistant in a medical office. What are the 5 most important things I should know about my work computer to be able to describe problems accurately to IT support?' Review the response and identify which items you already know and which you need to learn about your specific workstation.",
           },
         ],
       },
@@ -274,7 +274,7 @@ export const module1Lessons: Lesson[] = [
         blocks: [
           {
             type: "tip",
-            text: "AI Task: Ask ChatGPT — 'What are the 10 most useful Windows keyboard shortcuts for an office assistant who works with multiple programs open at the same time? List each shortcut and explain specifically when it is most useful.' Print or save the list and practice each shortcut while working through the challenge below.",
+            text: "AI Task: Ask an AI assistant: 'What are the 10 most useful Windows keyboard shortcuts for an office assistant who works with multiple programs open at the same time? List each shortcut and explain specifically when it is most useful.' Print or save the list and practice each shortcut while working through the challenge below.",
           },
         ],
       },
@@ -422,7 +422,7 @@ export const module1Lessons: Lesson[] = [
         blocks: [
           {
             type: "tip",
-            text: "AI Task: Ask ChatGPT — 'A program on my work computer keeps freezing every afternoon when I have multiple applications open. What are the most common causes of this, and what information should I gather before reporting it to IT support?' Use the response to build a simple troubleshooting checklist you can keep at your workstation.",
+            text: "AI Task: Ask an AI assistant: 'A program on my work computer keeps freezing every afternoon when I have multiple applications open. What are the most common causes of this, and what information should I gather before reporting it to IT support?' Use the response to build a simple troubleshooting checklist you can keep at your workstation.",
           },
         ],
       },
@@ -572,7 +572,7 @@ export const module1Lessons: Lesson[] = [
         blocks: [
           {
             type: "tip",
-            text: "AI Task: Ask ChatGPT — 'I work at a construction office and want to set up my Windows workstation ergonomically. What display, text size, and mouse settings should I adjust for comfortable 8-hour work days? Give me specific settings and where to find them in Windows 11.' Apply the recommendations to your own workstation and note which ones made the biggest difference.",
+            text: "AI Task: Ask an AI assistant: 'I work at a construction office and want to set up my Windows workstation ergonomically. What display, text size, and mouse settings should I adjust for comfortable 8-hour work days? Give me specific settings and where to find them in Windows 11.' Apply the recommendations to your own workstation and note which ones made the biggest difference.",
           },
         ],
       },

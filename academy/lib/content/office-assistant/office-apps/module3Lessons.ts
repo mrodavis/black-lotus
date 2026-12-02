@@ -140,7 +140,7 @@ export const module3Lessons: Lesson[] = [
         blocks: [
           {
             type: "tip",
-            text: "AI Task: Ask ChatGPT — 'I am new to Microsoft Excel and work in a construction office. What are the 12 most important keyboard shortcuts I should learn in my first week, covering navigation, data entry, and file saving? Give me a table with the shortcut, what it does, and a brief example of when I would use it in a construction office setting.' Save the response as a reference document and practice each shortcut in Excel while reviewing this lesson.",
+            text: "AI Task: Ask an AI assistant: 'I am new to Microsoft Excel and work in a construction office. What are the 12 most important keyboard shortcuts I should learn in my first week, covering navigation, data entry, and file saving? Give me a table with the shortcut, what it does, and a brief example of when I would use it in a construction office setting.' Save the response as a reference document and practice each shortcut in Excel while reviewing this lesson.",
           },
         ],
       },
@@ -325,7 +325,7 @@ export const module3Lessons: Lesson[] = [
         blocks: [
           {
             type: "tip",
-            text: "AI Task: Ask ChatGPT — 'I need to set up conditional formatting rules in Excel for a construction office supply tracker. The tracker has a Quantity column and a Reorder Level column. What conditional formatting rules should I create to automatically highlight: (1) items at or below the reorder level in red, (2) items between 1–5 units above the reorder level in yellow, and (3) items well-stocked (more than 5 units above reorder level) in green? Give me the exact steps for creating each rule in Excel.' Follow the steps to apply all three conditional formatting rules to your supply tracker.",
+            text: "AI Task: Ask an AI assistant: 'I need to set up conditional formatting rules in Excel for a construction office supply tracker. The tracker has a Quantity column and a Reorder Level column. What conditional formatting rules should I create to automatically highlight: (1) items at or below the reorder level in red, (2) items between 1–5 units above the reorder level in yellow, and (3) items well-stocked (more than 5 units above reorder level) in green? Give me the exact steps for creating each rule in Excel.' Follow the steps to apply all three conditional formatting rules to your supply tracker.",
           },
         ],
       },
@@ -511,7 +511,7 @@ export const module3Lessons: Lesson[] = [
         blocks: [
           {
             type: "tip",
-            text: "AI Task: Ask ChatGPT — 'I am building a supply tracker in Excel for a construction office. I have these columns: A=Item Name, B=Category, C=Quantity, D=Unit Cost, E=Total Cost, F=Reorder Level, G=Status. Write the exact Excel formulas for: (1) Total Cost (E column), (2) Status column showing OUT/LOW/OK based on quantity vs reorder level, (3) a grand total SUM of all Total Costs, (4) the average unit cost across all items, and (5) a count of how many items are currently LOW or OUT.' Test each formula in your supply tracker and verify the results are correct.",
+            text: "AI Task: Ask an AI assistant: 'I am building a supply tracker in Excel for a construction office. I have these columns: A=Item Name, B=Category, C=Quantity, D=Unit Cost, E=Total Cost, F=Reorder Level, G=Status. Write the exact Excel formulas for: (1) Total Cost (E column), (2) Status column showing OUT/LOW/OK based on quantity vs reorder level, (3) a grand total SUM of all Total Costs, (4) the average unit cost across all items, and (5) a count of how many items are currently LOW or OUT.' Test each formula in your supply tracker and verify the results are correct.",
           },
         ],
       },
@@ -713,7 +713,7 @@ export const module3Lessons: Lesson[] = [
         blocks: [
           {
             type: "tip",
-            text: "AI Task: Ask ChatGPT — 'What is the best way to set up an Excel workbook for a construction office supply tracker that will be maintained by multiple staff members? Include recommendations for table structure, sorting defaults, filter views, print settings, and data validation to prevent entry errors. Also explain how Excel Tables with structured references make the tracker easier to maintain long-term.' Use the response to refine your supply tracker structure before presenting it to your supervisor.",
+            text: "AI Task: Ask an AI assistant: 'What is the best way to set up an Excel workbook for a construction office supply tracker that will be maintained by multiple staff members? Include recommendations for table structure, sorting defaults, filter views, print settings, and data validation to prevent entry errors. Also explain how Excel Tables with structured references make the tracker easier to maintain long-term.' Use the response to refine your supply tracker structure before presenting it to your supervisor.",
           },
         ],
       },
@@ -896,7 +896,7 @@ export const module3Lessons: Lesson[] = [
         blocks: [
           {
             type: "tip",
-            text: "AI Task: Ask ChatGPT — 'Generate a realistic list of 20 office supply items for a small contracting company, organized into 4 categories: Job Supplies, Office Supplies, Cleaning Supplies, and Break Room Supplies. For each item, provide a realistic quantity on hand (some should be at zero for out of stock), a realistic unit cost in dollars, and a recommended reorder level. Format the response as a table I can copy directly into Excel.' Use the response to populate your supply tracker rather than inventing data, then make any adjustments to create the right mix of OUT, LOW, and OK items for testing your formulas.",
+            text: "AI Task: Ask an AI assistant: 'Generate a realistic list of 20 office supply items for a small contracting company, organized into 4 categories: Job Supplies, Office Supplies, Cleaning Supplies, and Break Room Supplies. For each item, provide a realistic quantity on hand (some should be at zero for out of stock), a realistic unit cost in dollars, and a recommended reorder level. Format the response as a table I can copy directly into Excel.' Use the response to populate your supply tracker rather than inventing data, then make any adjustments to create the right mix of OUT, LOW, and OK items for testing your formulas.",
           },
         ],
       },

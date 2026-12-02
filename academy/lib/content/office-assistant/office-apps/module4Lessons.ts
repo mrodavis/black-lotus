@@ -138,7 +138,7 @@ export const module4Lessons: Lesson[] = [
         blocks: [
           {
             type: "tip",
-            text: "AI Task: Ask ChatGPT — 'I am creating a quarterly expense dashboard for a small construction office. I have monthly expense data by department (Medical, Nursing, Administration, Facilities) for January through June. What combination of charts should I include in the dashboard, what chart type should each be, and why? Also describe what chart elements (title, axis labels, data labels, legend) should be included in each chart for maximum clarity in a meeting presentation.' Use the response to plan the chart layout for your Module 4 capstone dashboard.",
+            text: "AI Task: Ask an AI assistant: 'I am creating a quarterly expense dashboard for a small construction office. I have monthly expense data by department (Medical, Nursing, Administration, Facilities) for January through June. What combination of charts should I include in the dashboard, what chart type should each be, and why? Also describe what chart elements (title, axis labels, data labels, legend) should be included in each chart for maximum clarity in a meeting presentation.' Use the response to plan the chart layout for your Module 4 capstone dashboard.",
           },
         ],
       },
@@ -322,7 +322,7 @@ export const module4Lessons: Lesson[] = [
         blocks: [
           {
             type: "tip",
-            text: "AI Task: Ask ChatGPT — 'Generate 30 rows of realistic expense data for a small construction office with the following columns: Date (between January 1 and June 30, 2025), Department (Medical, Nursing, Administration, Facilities), Category (Supplies, Equipment, Services, Utilities, Staff Training), Vendor (use 8 realistic vendor names), and Amount (realistic dollar amounts from $25 to $2,500). Format as a table I can paste directly into Excel.' Use this data to build your Module 4 PivotTable capstone and practice all the PivotTable skills from this lesson.",
+            text: "AI Task: Ask an AI assistant: 'Generate 30 rows of realistic expense data for a small construction office with the following columns: Date (between January 1 and June 30, 2025), Department (Medical, Nursing, Administration, Facilities), Category (Supplies, Equipment, Services, Utilities, Staff Training), Vendor (use 8 realistic vendor names), and Amount (realistic dollar amounts from $25 to $2,500). Format as a table I can paste directly into Excel.' Use this data to build your Module 4 PivotTable capstone and practice all the PivotTable skills from this lesson.",
           },
         ],
       },
@@ -511,7 +511,7 @@ export const module4Lessons: Lesson[] = [
         blocks: [
           {
             type: "tip",
-            text: "AI Task: Ask ChatGPT — 'I have an Excel appointment log for a construction office with columns: A=AppointmentID, B=EstimatorName, C=AppointmentDate, D=AppointmentType (New Customer/Follow-Up/Subcontractor), E=Revenue. Write the following formulas for me: (1) VLOOKUP to get the estimator billing rate from a separate rate table (columns: EstimatorName, BillingRate), (2) A nested IF formula to categorize revenue as High (>$300), Medium ($100-$300), or Low (<$100), (3) SUMIFS for total revenue by estimator AND appointment type, (4) COUNTIFS for count of appointments by estimator AND month.' Test each formula in your own appointment log spreadsheet.",
+            text: "AI Task: Ask an AI assistant: 'I have an Excel appointment log for a construction office with columns: A=AppointmentID, B=EstimatorName, C=AppointmentDate, D=AppointmentType (New Customer/Follow-Up/Subcontractor), E=Revenue. Write the following formulas for me: (1) VLOOKUP to get the estimator billing rate from a separate rate table (columns: EstimatorName, BillingRate), (2) A nested IF formula to categorize revenue as High (>$300), Medium ($100-$300), or Low (<$100), (3) SUMIFS for total revenue by estimator AND appointment type, (4) COUNTIFS for count of appointments by estimator AND month.' Test each formula in your own appointment log spreadsheet.",
           },
         ],
       },
@@ -690,7 +690,7 @@ export const module4Lessons: Lesson[] = [
         blocks: [
           {
             type: "tip",
-            text: "AI Task: Ask ChatGPT — 'I manage an Excel supply tracker used by 3 staff members at a construction office. The tracker has formula columns (Total Cost, Status) that should never be edited, and data entry columns (Item, Category, Quantity, Unit Cost, Reorder Level, Date) that staff must be able to update. Walk me through exactly how to: (1) unlock only the data entry columns, (2) protect the sheet so formulas are locked, (3) add a dropdown validation list for the Category column with 4 options, and (4) add a whole-number validation to the Quantity column that prevents negative values. Give me step-by-step instructions for Excel for Microsoft 365.' Follow the steps on your supply tracker.",
+            text: "AI Task: Ask an AI assistant: 'I manage an Excel supply tracker used by 3 staff members at a construction office. The tracker has formula columns (Total Cost, Status) that should never be edited, and data entry columns (Item, Category, Quantity, Unit Cost, Reorder Level, Date) that staff must be able to update. Walk me through exactly how to: (1) unlock only the data entry columns, (2) protect the sheet so formulas are locked, (3) add a dropdown validation list for the Category column with 4 options, and (4) add a whole-number validation to the Quantity column that prevents negative values. Give me step-by-step instructions for Excel for Microsoft 365.' Follow the steps on your supply tracker.",
           },
         ],
       },
@@ -872,7 +872,7 @@ export const module4Lessons: Lesson[] = [
         blocks: [
           {
             type: "tip",
-            text: "AI Task: Ask ChatGPT — 'Generate 25 realistic expense records for a small contracting company for May 2025. Use these columns: Date (within May 1–31, 2025), Department (Medical, Nursing, Administration, Facilities), Category (Supplies, Equipment, Services, Utilities, Staff Training), Vendor (use 8 realistic vendor names), Amount (between $50 and $2,500). Include a realistic mix of departments and categories, and make some departments spend significantly more than others to create an interesting analysis. Format as a table I can paste into Excel.' Use this data to populate your Expense Data sheet for the capstone project.",
+            text: "AI Task: Ask an AI assistant: 'Generate 25 realistic expense records for a small contracting company for May 2025. Use these columns: Date (within May 1–31, 2025), Department (Medical, Nursing, Administration, Facilities), Category (Supplies, Equipment, Services, Utilities, Staff Training), Vendor (use 8 realistic vendor names), Amount (between $50 and $2,500). Include a realistic mix of departments and categories, and make some departments spend significantly more than others to create an interesting analysis. Format as a table I can paste into Excel.' Use this data to populate your Expense Data sheet for the capstone project.",
           },
         ],
       },

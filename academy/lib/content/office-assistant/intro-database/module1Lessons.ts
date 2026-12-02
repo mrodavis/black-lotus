@@ -14,7 +14,7 @@ export const module1Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "Harborline Builders has 1,200 active customers. Their appointment histories, insurance information, billing records, and contact details exist in some combination of paper forms, sticky notes, a spreadsheet, two email inboxes, and a third-party scheduling app. When a customer calls to ask about a past charge, finding the answer takes 15 minutes of searching. When the billing team needs to identify which insurance plans require permit approval, there is no reliable list. This is what unstructured data looks like in practice — and this module explains why it matters and what to do about it.",
+            text: "Harborline Builders has 1,200 active customers. Their job histories, estimates, billing records, and contact details exist in some combination of paper forms, sticky notes, a spreadsheet, two email inboxes, and a third-party scheduling app. When a customer calls to ask about a past charge, finding the answer takes 15 minutes of searching. When the office needs to know which open jobs are still waiting on a permit, there is no reliable list. This is what unstructured data looks like in practice, and this module explains why it matters and what to do about it.",
           },
         ],
       },
@@ -28,10 +28,10 @@ export const module1Lessons: Lesson[] = [
           {
             type: "list",
             items: [
-              "Data is raw facts or observations — numbers, names, dates, codes, and values that have not yet been processed or organized into a meaningful context. '07/22/1978,' 'Rodriguez,' 'BlueCross,' '90210' are data points. Individually, they do not tell you much without context.",
-              "Information is data that has been organized, processed, and given context — it answers a question or supports a decision. 'Customer Maria Rodriguez, born July 22, 1978, covered by BlueCross, resides in ZIP 90210, has an appointment on May 20' is information. The same underlying data points now form a complete, actionable picture.",
+              "Data is raw facts or observations — numbers, names, dates, codes, and values that have not yet been processed or organized into a meaningful context. '07/22/1978,' 'Rodriguez,' 'Neighbor,' '90210' are data points. Individually, they do not tell you much without context.",
+              "Information is data that has been organized, processed, and given context — it answers a question or supports a decision. 'Customer Maria Rodriguez, born July 22, 1978, covered by Neighbor, resides in ZIP 90210, has an appointment on May 20' is information. The same underlying data points now form a complete, actionable picture.",
               "In a construction office, the transformation from raw data to useful information requires structure — a consistent format, a defined place for each piece of information, and a system for retrieving it reliably. Without structure, data becomes noise. With structure, it becomes a powerful operational tool.",
-              "Data quality directly affects practice performance — inaccurate data (wrong insurance ID) causes claim rejections. Missing data (no phone number) prevents customer contact. Duplicate data (the same customer entered twice) creates confusion in records and double-billing. Every professional who enters, maintains, or retrieves data contributes to or degrades the quality of the company's information system.",
+              "Data quality directly affects how the company runs. Inaccurate data (a wrong job address) sends a crew to the wrong house. Missing data (no phone number) prevents customer contact. Duplicate data (the same customer entered twice) creates confusion in records and double-billing. Every professional who enters, maintains, or retrieves data contributes to or degrades the quality of the company's information system.",
             ],
           },
         ],
@@ -47,8 +47,8 @@ export const module1Lessons: Lesson[] = [
             type: "list",
             items: [
               "Customer demographic data — name, date of birth, address, phone number, email, emergency contact, and Social Security number. This data changes (people move, change phone numbers) and must be verified at regular intervals. It is the foundation for everything else: billing cannot work without accurate customer identification data.",
-              "Clinical data — diagnoses (ICD-10 codes), procedures performed (CPT codes), medications, allergies, inspection results, and clinical notes. This data is entered primarily by field staff and estimators, but front desk staff often help with intake data that feeds into job records (reason for visit, previous estimator, referring estimator).",
-              "Billing and financial data — insurance plan and member ID, claims submitted and their status, payments received and outstanding balances, remittance explanations from insurers. This data must reconcile accurately or the practice cannot operate financially.",
+              "Job data: the scope of work, cost codes, materials used, inspection results, change orders, and field notes. Estimators and crew leads enter most of it, but office staff often handle the intake data that starts each job record (what the customer needs, who referred them, which estimator visited).",
+              "Billing and financial data: estimates and contracts, deposits, invoices and their status, payments received and outstanding balances, and lien waivers from suppliers. This data must reconcile accurately or the company cannot operate financially.",
               "Scheduling and operational data — appointment dates and times, estimator assignments, visit types (new customer vs. follow-up), cancellations, and no-shows. Scheduling data supports customer flow management and estimator productivity analysis.",
               "Administrative data — staff information, vendor contracts, policy documents, and compliance records. This data supports office operations and is subject to its own retention requirements.",
             ],
@@ -66,9 +66,9 @@ export const module1Lessons: Lesson[] = [
             type: "list",
             items: [
               "Operational efficiency — when data is organized and accessible, staff spend less time searching and more time serving customers. A well-managed customer database means any staff member can answer a customer question in seconds rather than minutes.",
-              "Revenue cycle impact — accurate billing data directly affects payment. A claim submitted with a wrong insurance ID, incorrect date of birth, or outdated group number will be rejected. Each rejection requires staff time to investigate, correct, and resubmit — and some rejections result in permanent non-payment. Clean data is the foundation of a healthy revenue cycle.",
-              "Compliance and audit readiness — HIPAA, Medicare, Medicaid, and private insurers all have record-keeping requirements. A practice with organized, complete, retrievable records is audit-ready at any time. A practice with scattered, incomplete records faces significant risk in a regulatory audit.",
-              "Customer safety — accurate medication lists, allergy records, and medical histories prevent clinical errors. Data management is not just an administrative function — it is a customer safety issue.",
+              "Cash flow: accurate billing data directly affects payment. An invoice sent with the wrong amount, the wrong customer, or a missing change order gets disputed. Each dispute takes staff time to investigate and correct, and some end in money the company never collects. Clean data is the foundation of steady cash flow.",
+              "Compliance and audit readiness: tax authorities, the state labor department, insurers, and building departments all expect records to be kept. A company with organized, complete, retrievable records is ready for an audit at any time. A company with scattered, incomplete records faces real risk when one comes.",
+              "Crew safety: accurate notes about a house (asbestos in an older home, a dog in the yard, a gas line by the work area) keep people from getting hurt. Data management is not just an office function. It is a safety issue.",
             ],
           },
         ],
@@ -79,7 +79,7 @@ export const module1Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "Every piece of data you handle in a construction office — entering, modifying, retrieving, or deleting — becomes part of an official record. Careless data entry creates errors that affect customers and the practice. Unauthorized data access violates HIPAA. Accidental deletion of records without authorization can constitute destruction of job files, which is a serious legal violation. Treat every data entry as if you are building the foundation of a customer's permanent health record — because you are.",
+            text: "Every piece of data you handle in a construction office — entering, modifying, retrieving, or deleting — becomes part of an official record. Careless data entry creates errors that affect customers and the company. Looking at records you have no reason to see breaks company policy and can expose private customer information. Deleting records without authorization can destroy files the company is required to keep. Treat every entry as part of the customer's permanent job file, because it is.",
           },
         ],
       },
@@ -88,7 +88,7 @@ export const module1Lessons: Lesson[] = [
         blocks: [
           {
             type: "tip",
-            text: "AI Task: Ask ChatGPT — 'Explain the concept of data quality in a construction office and describe the four dimensions of data quality (accuracy, completeness, consistency, and timeliness) with a specific example of how each dimension affects customer care or billing in a small contracting company.' Use the response to evaluate the data quality in one specific data set you work with regularly.",
+            text: "AI Task: Ask an AI assistant: 'Explain the concept of data quality in a construction office and describe the four dimensions of data quality (accuracy, completeness, consistency, and timeliness) with a specific example of how each dimension affects customer care or billing in a small contracting company.' Use the response to evaluate the data quality in one specific data set you work with regularly.",
           },
         ],
       },
@@ -119,7 +119,7 @@ export const module1Lessons: Lesson[] = [
         ordered: true,
         items: [
           "Create a Word table with 5 columns: Data Type, Example Value, Accuracy Issue?, Completeness Issue?, Consistency Issue?. Fill in 8 rows using fictional customer data you create — deliberately include at least 3 rows with data quality problems.",
-          "For each problem row, write a one-sentence description of the problem and its potential consequence (claim rejection, customer contact failure, duplicate record, etc.).",
+          "For each problem row, write a one-sentence description of the problem and its potential consequence (disputed invoice, customer contact failure, duplicate record, etc.).",
           "Write a 2-paragraph Data Quality Summary as if reporting to your supervisor: describe what you found in the data and recommend two specific process improvements that would prevent the most common errors going forward.",
           "Save as 'DataQualityAssessment_[YourName].docx' and export as PDF.",
         ],
@@ -127,7 +127,7 @@ export const module1Lessons: Lesson[] = [
       {
         type: "callout",
         variant: "success",
-        text: "Deliverable: Submit your Data Quality Assessment PDF to your instructor. It will be evaluated on whether your identified problems are realistic, whether your consequences are accurate, and whether your recommendations are specific and actionable. This is the kind of analysis a office manager would ask a trusted office assistant to perform.",
+        text: "Deliverable: Submit your Data Quality Assessment PDF to your instructor. It will be evaluated on whether your identified problems are realistic, whether your consequences are accurate, and whether your recommendations are specific and actionable. This is the kind of analysis an office manager would ask a trusted office assistant to perform.",
       },
     ],
   },
@@ -145,7 +145,7 @@ export const module1Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "A new customer, James Whitfield, calls to schedule his first appointment at Harborline Builders. From that single phone call, data flows through scheduling, customer registration, permit verification, clinical intake, the estimator's notes, billing, and follow-up communications. Each step creates a new record — and each record depends on data from the previous one. Understanding this flow is essential for understanding why accurate data entry at the front desk affects every other department.",
+            text: "A new customer, James Whitfield, calls to schedule his first appointment at Harborline Builders. From that single phone call, data flows through scheduling, customer registration, the estimate visit, the estimator's notes, the contract, permits, billing, and follow-up communications. Each step creates a new record, and each record depends on data from the previous one. Understanding this flow is essential for understanding why accurate data entry at the front desk affects every other department.",
           },
         ],
       },
@@ -159,9 +159,9 @@ export const module1Lessons: Lesson[] = [
           {
             type: "list",
             items: [
-              "The customer master record (or customer demographic record) captures identifying information that persists across all visits: full legal name, date of birth, address, phone, email, Social Security number, emergency contact, and insurance information. This record is created once during a customer's first registration and updated whenever information changes. It serves as the anchor to which all clinical, billing, and scheduling records are linked.",
-              "The job file (or chart) accumulates over time — it includes all clinical encounters, notes, diagnoses, procedures, inspection results, medications, and allergies. The job file is the legal document of a customer's care history and must be accurate, complete, and retrievable for the lifetime of the customer relationship plus the required retention period.",
-              "Encounter records document each visit — what happened on a specific date, with which estimator, what was assessed and what was done. Each encounter record links to the customer master record (who) and generates a billing claim (what services, at what cost, to which insurer).",
+              "The customer master record captures the details that stay the same across every job: full name, property address, phone, email, a second contact, and how the customer found the company. This record is created once, the first time the customer calls, and updated whenever information changes. It is the anchor that every job, billing, and scheduling record links to.",
+              "The job file accumulates over time. It holds the estimate, the signed contract, change orders, permits, inspection results, photos, and field notes. The job file is the record of exactly what work was promised and done, and it must be accurate, complete, and retrievable for as long as the company is required to keep it.",
+              "Visit records document each trip to the house: what happened on a specific date, who went, what was measured and what was done. Each visit record links to the customer master record (who) and can generate an invoice line (what work, at what cost).",
             ],
           },
         ],
@@ -171,13 +171,13 @@ export const module1Lessons: Lesson[] = [
         blocks: [
           {
             type: "paragraph",
-            text: "Billing records document the financial transaction between the practice, the customer, and the insurance company for each service provided:",
+            text: "Billing records document the money that moves between the company, the customer, and sometimes the customer's insurance company for each job:",
           },
           {
             type: "list",
             items: [
-              "Claims are billing documents submitted to insurance companies — they include customer identifying information, the insurance policy details, the date of service, the diagnosis codes (ICD-10), and the procedure codes (CPT) for services provided. A claim creates a record of what was billed, to whom, when, and for how much. Claims management is one of the most data-intensive functions in a construction office.",
-              "Remittance advice (EOB — Explanation of Benefits) is the insurer's response to a claim — it shows what was billed, what was approved for payment, what the customer owes, and any adjustments. Posting remittance data to the company's billing system accurately is essential — a missed payment or incorrect adjustment compounds over time into significant revenue discrepancies.",
+              "Invoices are billing documents sent to the customer. They include the customer's name and job address, the dates of work, the cost codes for each part of the job, and any change orders. When storm damage is covered by the homeowner's insurance, the invoice may also carry the insurance claim number. An invoice is the record of what was billed, to whom, when, and for how much, and keeping invoices straight is one of the most data-heavy jobs in a construction office.",
+              "Payment records show what was paid against each invoice, by whom, and when, along with deposits and any adjustments. Posting payments to the billing system accurately is essential. A missed payment or a wrong adjustment compounds over time into large gaps in the books.",
               "Customer financial records track amounts owed and paid by the customer — trip fees collected at the time of service, outstanding balances, payment plans, and write-offs. Keeping these records current is both a financial and customer relations function.",
             ],
           },
@@ -188,14 +188,14 @@ export const module1Lessons: Lesson[] = [
         blocks: [
           {
             type: "paragraph",
-            text: "Scheduling data is one of the highest-volume data categories in a front desk role — and it feeds directly into clinical and billing records:",
+            text: "Scheduling data is one of the highest-volume data categories in a front desk role, and it feeds directly into job and billing records:",
           },
           {
             type: "list",
             items: [
               "Appointment records link a customer, an estimator, a date and time, and a visit type — each appointment record should capture enough information to prepare for the visit (reason for visit, whether the customer is new or established, permit verification status). When appointments are rescheduled or canceled, those changes should be recorded with reasons — this data helps the practice analyze no-show rates and optimize scheduling.",
               "Estimator schedules define when each estimator is available, how long each appointment type should be, and which appointment types each estimator sees. When scheduling conflicts arise, it is usually because estimator schedule data is not being respected or is outdated. Keeping schedule templates accurate prevents double-booking and customer wait-time problems.",
-              "Work order records track when a customer is sent to another estimator — work order data must be documented for clinical continuity (the requesting estimator needs to know the outcome) and for billing purposes (some insurers require work order authorization before covering subcontractor visits).",
+              "Work order records track work handed to a subcontractor, such as an electrician or plumber. Work orders must be documented so the project manager knows the outcome and so the subcontractor's bill can be checked against what was ordered.",
             ],
           },
         ],
@@ -206,7 +206,7 @@ export const module1Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "Understanding which records you are authorized to access, create, modify, and delete is as important as understanding the records themselves. Your role at Harborline Builders defines your data access scope. Accessing billing records if you are a scheduling coordinator, or accessing clinical notes if you are a billing clerk, may be outside your authorized scope even if the systems technically allow it. Always stay within your authorized data scope — and if you are ever uncertain whether you are authorized to access a particular record, ask your supervisor before accessing it.",
+            text: "Understanding which records you are authorized to access, create, modify, and delete is as important as understanding the records themselves. Your role at Harborline Builders defines your data access scope. Opening billing records if you are a scheduling coordinator, or payroll records if you are a billing clerk, may be outside your authorized scope even if the systems technically allow it. Always stay within your authorized data scope — and if you are ever uncertain whether you are authorized to access a particular record, ask your supervisor before accessing it.",
           },
         ],
       },
@@ -215,7 +215,7 @@ export const module1Lessons: Lesson[] = [
         blocks: [
           {
             type: "tip",
-            text: "AI Task: Ask ChatGPT — 'Create a data flow diagram description for a new customer visit at a small construction office. Starting from the phone call to schedule the appointment, trace exactly what data is created at each step, what system it is entered into, and how it connects to the previous and next step. Cover scheduling, registration, permit verification, clinical intake, clinical documentation, billing, and payment posting.' Draw a simple flowchart based on the response.",
+            text: "AI Task: Ask an AI assistant: 'Create a data flow diagram description for a new customer at a small construction company. Starting from the phone call to schedule an estimate, trace exactly what data is created at each step, what system it is entered into, and how it connects to the previous and next step. Cover scheduling, registration, the estimate visit, the contract, permits, billing, and payment posting.' Draw a simple flowchart based on the response.",
           },
         ],
       },
@@ -224,10 +224,10 @@ export const module1Lessons: Lesson[] = [
         blocks: [
           {
             type: "knowledge-check",
-            question: "A billing staff member cannot reconcile a customer's payment because the insurance ID in the billing system does not match the ID on the claim. Which record category most likely contains the source of the error?",
+            question: "A billing clerk cannot match a customer's payment because the job address in the billing system does not match the address on the invoice. Which record category most likely contains the source of the error?",
             options: [
-              "The job file — the clinical notes have the wrong ID",
-              "The customer master record — the registration data with the insurance ID was entered incorrectly",
+              "The job file, because the field notes have the wrong address",
+              "The customer master record, because the address was entered incorrectly when the customer first called",
               "The scheduling record — the appointment type is wrong",
               "The work order record — the requesting estimator entered the wrong customer",
             ],
@@ -245,8 +245,8 @@ export const module1Lessons: Lesson[] = [
         type: "list",
         ordered: true,
         items: [
-          "Create a table in Word with 4 columns: Step in Customer Visit, Record Type Created, Key Data Entered, Who Enters It. Fill in rows for: Phone scheduling, Customer check-in, Permit verification, Clinical intake, Estimator visit, Billing claim submission, Payment posting.",
-          "For each row, identify one specific data field that, if entered incorrectly, would cause a problem downstream (e.g., wrong date of birth at check-in causes insurance claim rejection).",
+          "Create a table in Word with 4 columns: Step in Customer Visit, Record Type Created, Key Data Entered, Who Enters It. Fill in rows for: Phone scheduling, Estimate visit, Signed contract, Permit application, Job completion, Invoice, Payment posting.",
+          "For each row, identify one specific data field that, if entered incorrectly, would cause a problem downstream (e.g., a wrong job address on the contract puts the wrong address on the permit application).",
           "Write a paragraph describing which record type you consider most critical to get right and why — use a specific example from the table to support your reasoning.",
           "Save the completed document as 'CustomerDataFlow_[YourName].docx'.",
         ],
@@ -287,7 +287,7 @@ export const module1Lessons: Lesson[] = [
             type: "list",
             items: [
               "A table is a collection of related data organized in rows and columns — like a spreadsheet, but with strict rules about what data goes in each column. A 'Customers' table contains one entry per customer. An 'Appointments' table contains one entry per appointment. Each table stores one type of entity consistently, and all rows in the table have the same structure.",
-              "A record is one complete entry in a table — one row. In the Customers table, a record is all the information for one customer: their ID, name, date of birth, phone number, and insurance information. In the Appointments table, a record is one appointment: the appointment ID, the customer it belongs to, the estimator, the date, and the visit type.",
+              "A record is one complete entry in a table — one row. In the Customers table, a record is all the information for one customer: their ID, name, phone number, address, and lead source. In the Appointments table, a record is one appointment: the appointment ID, the customer it belongs to, the estimator, the date, and the visit type.",
               "A field is one piece of information in a record — one column. In the Customers table, fields include: CustomerID, FirstName, LastName, DateOfBirth, Phone, AccountNo. Each field has a name (which tells you what information it holds) and a data type (which tells the database what kind of data is allowed in that field).",
               "Data types define what kind of data can go in a field — Text (for names and addresses), Number (for IDs and quantities), Date/Time (for dates of birth and appointment dates), Currency (for payment amounts), and Yes/No (for true/false values like 'Is active customer?'). Using the correct data type is critical: storing dates as text makes date calculations impossible. Storing numbers as text prevents arithmetic. Data type decisions made at the table design stage affect everything the database can do.",
             ],
@@ -306,7 +306,7 @@ export const module1Lessons: Lesson[] = [
             items: [
               "A primary key is a field (or combination of fields) whose value is unique for every record in the table — no two records can have the same primary key value, and the primary key field cannot be empty (null). In the Customers table, the CustomerID field serves as the primary key. Even if two customers are named Maria Rodriguez with the same date of birth, their CustomerIDs are different.",
               "Auto-number (AutoNumber) primary keys are generated automatically by the database — each new record gets the next sequential number (1, 2, 3...) without any user input. This is the most common and reliable approach for primary keys in construction office databases because it completely removes the risk of duplicate or missing key values.",
-              "Natural keys vs. surrogate keys — a natural key uses a real-world identifier that is naturally unique (like a Social Security Number or an insurance member ID). A surrogate key is a system-generated identifier with no real-world meaning (like an auto-number CustomerID). In job files, auto-number surrogate keys are preferred for primary keys — SSNs can be incorrect or change in rare cases, and insurance IDs change when a customer switches plans. The surrogate key is stable.",
+              "Natural keys vs. surrogate keys — a natural key uses a real-world identifier that is naturally unique (like a phone number or an email address). A surrogate key is a system-generated identifier with no real-world meaning (like an auto-number CustomerID). In customer databases, auto-number surrogate keys are preferred for primary keys. Phone numbers and emails change, and two people can share them. The surrogate key is stable.",
             ],
           },
         ],
@@ -343,7 +343,7 @@ export const module1Lessons: Lesson[] = [
         blocks: [
           {
             type: "tip",
-            text: "AI Task: Ask ChatGPT — 'Design the table structure for a simple customer management database for a small construction office. For each table, list: table name, fields, data type for each field, and the primary key. Then describe the relationships between the tables. Include at minimum: Customers, Appointments, Estimators, and Insurance Plans tables.' Review the design and identify how it would prevent the data quality problems you analyzed in the first lesson.",
+            text: "AI Task: Ask an AI assistant: 'Design the table structure for a simple customer management database for a small construction company. For each table, list: table name, fields, data type for each field, and the primary key. Then describe the relationships between the tables. Include at minimum: Customers, Appointments, Estimators, and Lead Sources tables.' Review the design and identify how it would prevent the data quality problems you analyzed in the first lesson.",
           },
         ],
       },
@@ -432,7 +432,7 @@ export const module1Lessons: Lesson[] = [
           {
             type: "list",
             items: [
-              "Multiple related data categories — Excel handles one flat table well but creating relationships between multiple tables is clunky and error-prone. When your data has customers, appointments, estimators, and insurance plans that all need to connect, Access (or another relational database) is the right tool.",
+              "Multiple related data categories — Excel handles one flat table well but creating relationships between multiple tables is clunky and error-prone. When your data has customers, appointments, estimators, and jobs that all need to connect, Access (or another relational database) is the right tool.",
               "Multi-user access — multiple people trying to edit the same Excel file simultaneously creates version conflicts and file corruption risk. Access databases support multi-user access with record-level locking, allowing multiple staff members to enter data simultaneously without conflict.",
               "Data validation and enforcement — Excel can apply data validation rules, but they are easily overridden and do not enforce referential integrity. Access enforces data type rules, referential integrity, and input masks at the database level, preventing a wide category of data entry errors that Excel cannot stop.",
               "Large data volumes — Excel has a hard row limit of 1,048,576 rows, and performance degrades significantly well before that limit for complex files. For a practice with hundreds of thousands of billing records over several years, Excel is not viable. Access handles millions of records efficiently, and enterprise-level databases (SQL Server, Oracle) handle billions.",
@@ -453,7 +453,7 @@ export const module1Lessons: Lesson[] = [
             items: [
               "How many records will this grow to? Under 5,000: Excel may work. Over 5,000 or growing continuously: Access or a purpose-built system.",
               "Will multiple people enter data simultaneously? If yes: Access. If one person maintains the data: Excel may work.",
-              "Does the data involve multiple related entities (customers + appointments + estimators + insurance)? If yes: Access. If one flat table: Excel.",
+              "Does the data involve multiple related entities (customers + appointments + estimators + jobs)? If yes: Access. If one flat table: Excel.",
               "Do you need custom forms to guide data entry? If yes: Access. If the raw grid is acceptable: Excel.",
               "Is this for analysis and reporting on existing data, or for ongoing data collection? Analysis and reporting: Excel. Ongoing data collection: Access (or an integrated system).",
               "Do you need to enforce data quality rules that cannot be bypassed? If yes: Access. If basic validation is enough: Excel.",
@@ -467,7 +467,7 @@ export const module1Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "Never store customer PHI in a personal Excel file on your local C: drive or personal cloud storage — regardless of whether you think Excel or Access is the right tool. Any tool used to store PHI must be on the company's secure, backed-up, access-controlled systems. The question of Excel vs. Access is separate from the question of where files are stored and how they are secured. PHI storage location and access control must always comply with HIPAA requirements regardless of the tool.",
+            text: "Never store private customer information in a personal Excel file on your own C: drive or personal cloud storage, whichever tool you think is right. Any file that holds customer details must live on the company's secure, backed-up, access-controlled systems. Excel vs. Access is a separate question from where files are stored and how they are secured. New York's SHIELD Act expects businesses to use reasonable safeguards for customer data, whatever the tool.",
           },
         ],
       },
@@ -476,7 +476,7 @@ export const module1Lessons: Lesson[] = [
         blocks: [
           {
             type: "tip",
-            text: "AI Task: Ask ChatGPT — 'For each of the following scenarios in a construction office, recommend Excel or Microsoft Access and explain why in 2–3 sentences: (1) A monthly expense report for the office manager. (2) A database tracking 2,000 customers, their appointments, and insurance information. (3) A one-time analysis of which estimators saw the most customers last quarter. (4) A system where three front desk staff simultaneously enter customer registrations. (5) A simple list of vendor phone numbers for reference.' Review the recommendations and compare them to your own intuition.",
+            text: "AI Task: Ask an AI assistant: 'For each of the following scenarios in a construction office, recommend Excel or Microsoft Access and explain why in 2–3 sentences: (1) A monthly expense report for the office manager. (2) A database tracking 2,000 customers, their appointments, and their jobs. (3) A one-time analysis of which estimators visited the most customers last quarter. (4) A system where three front desk staff simultaneously enter customer registrations. (5) A simple list of vendor phone numbers for reference.' Review the recommendations and compare them to your own intuition.",
           },
         ],
       },
@@ -506,9 +506,9 @@ export const module1Lessons: Lesson[] = [
         type: "list",
         ordered: true,
         items: [
-          "For each of the following scenarios, write a recommendation (Excel or Access) and a 3-sentence justification: (A) A list of 50 vendor phone numbers and contact names for the front desk reference binder. (B) A customer appointment database that tracks 1,500 customers across 4 estimators with 80 appointments per day. (C) A one-time quarterly billing summary showing total revenue by insurance payer.",
+          "For each of the following scenarios, write a recommendation (Excel or Access) and a 3-sentence justification: (A) A list of 50 vendor phone numbers and contact names for the front desk reference binder. (B) A customer appointment database that tracks 1,500 customers across 4 estimators with 80 appointments per day. (C) A one-time quarterly billing summary showing total revenue by type of job.",
           "For scenario B, sketch the table structure you would recommend (on paper or in Word): which tables, what fields, and how they relate.",
-          "Write a one-paragraph recommendation memo to your supervisor explaining which scenarios require Access and which can stay in Excel — with clear, non-technical reasoning a office manager would find persuasive.",
+          "Write a one-paragraph recommendation memo to your supervisor explaining which scenarios require Access and which can stay in Excel — with clear, non-technical reasoning an office manager would find persuasive.",
           "Save as 'ToolSelectionAnalysis_[YourName].docx'.",
         ],
       },

@@ -140,7 +140,7 @@ export const module2Lessons: Lesson[] = [
         blocks: [
           {
             type: "tip",
-            text: "AI Task: Ask ChatGPT — 'Write a professional customer appointment reminder letter template for a construction office that uses mail merge fields for customer first name, appointment date, appointment time, and estimator name. The letter should be in block format, about 3 paragraphs, and include directions for confirming or rescheduling the appointment by phone.' Use the generated template as your main merge document — paste it into Word, then replace the variable text with actual Word merge fields from your Mailings tab.",
+            text: "AI Task: Ask an AI assistant: 'Write a professional customer appointment reminder letter template for a construction office that uses mail merge fields for customer first name, appointment date, appointment time, and estimator name. The letter should be in block format, about 3 paragraphs, and include directions for confirming or rescheduling the appointment by phone.' Use the generated template as your main merge document — paste it into Word, then replace the variable text with actual Word merge fields from your Mailings tab.",
           },
         ],
       },
@@ -340,7 +340,7 @@ export const module2Lessons: Lesson[] = [
         blocks: [
           {
             type: "tip",
-            text: "AI Task: Ask ChatGPT — 'Write the first 3 sections of a customer privacy policy document for a small construction office, structured with clear section headings (Heading 1 level) and subsection headings (Heading 2 level). Include a footnote at the end of the first section citing HIPAA's privacy rule (45 CFR Part 164). Format the content so I can paste it into Microsoft Word and immediately generate an automatic Table of Contents.' Use the generated content to practice building a real TOC in Word — paste the text, apply Heading styles, insert the TOC, and confirm it generates correctly.",
+            text: "AI Task: Ask an AI assistant: 'Write the first 3 sections of a customer privacy policy document for a small construction office, structured with clear section headings (Heading 1 level) and subsection headings (Heading 2 level). Include a footnote at the end of the first section citing HIPAA's privacy rule (45 CFR Part 164). Format the content so I can paste it into Microsoft Word and immediately generate an automatic Table of Contents.' Use the generated content to practice building a real TOC in Word — paste the text, apply Heading styles, insert the TOC, and confirm it generates correctly.",
           },
         ],
       },
@@ -523,7 +523,7 @@ export const module2Lessons: Lesson[] = [
         blocks: [
           {
             type: "tip",
-            text: "AI Task: Ask ChatGPT — 'I work in a construction office and need to set up a professional document review workflow. What are the best practices for using Track Changes when multiple people review the same policy document? Describe the step-by-step process from the first draft through final approval, including who reviews, in what order, and how the final decision-maker should manage conflicting suggestions.' Use the response to design a formal document review SOP (Standard Operating Procedure) for Harborline Builders.",
+            text: "AI Task: Ask an AI assistant: 'I work in a construction office and need to set up a professional document review workflow. What are the best practices for using Track Changes when multiple people review the same policy document? Describe the step-by-step process from the first draft through final approval, including who reviews, in what order, and how the final decision-maker should manage conflicting suggestions.' Use the response to design a formal document review SOP (Standard Operating Procedure) for Harborline Builders.",
           },
         ],
       },
@@ -671,7 +671,7 @@ export const module2Lessons: Lesson[] = [
               "Enable the Developer tab first: click File > Options > Customize Ribbon, check the 'Developer' checkbox in the right column, and click OK. The Developer tab now appears in the Ribbon and contains all content control tools.",
               "Types of content controls available: Rich Text Content Control (for multi-line formatted text), Plain Text Content Control (for single-line entries), Date Picker (for dates — displays a calendar popup when the user clicks the field), Combo Box or Drop-Down List (for selecting from a predefined list of options), and Check Box Content Control (for yes/no or multiple-choice fields). Insert any control by clicking in the document where you want it, then clicking the desired control type in the Developer tab.",
               "Protecting the form: after inserting all content controls, use Developer > Restrict Editing, set editing restrictions to 'Filling in forms,' and click 'Yes, Start Enforcing Protection' (with an optional password). Now users can only type in the content control fields — they cannot accidentally edit or delete the form's structure, labels, or standard text.",
-              "Practical application: a customer intake form for Harborline Builders might include a Plain Text Content Control for customer name, a Date Picker for date of birth, a Drop-Down List for insurance type (Medicare, Medicaid, Blue Cross, Aetna, Self-Pay), and Check Box controls for a list of current medications. When protected, the receptionist fills in only the designated fields — the form structure is preserved every time.",
+              "Practical application: a customer intake form for Harborline Builders might include a Plain Text Content Control for customer name, a Date Picker for date of birth, a Drop-Down List for lead source (Neighbor, Website, Home Show, Yard Sign, Walk-in), and Check Box controls for a list of current medications. When protected, the receptionist fills in only the designated fields — the form structure is preserved every time.",
             ],
           },
         ],
@@ -702,7 +702,7 @@ export const module2Lessons: Lesson[] = [
         blocks: [
           {
             type: "tip",
-            text: "AI Task: Ask ChatGPT — 'I work as an office assistant at a medical office. Give me 10 specific AutoCorrect shortcut codes and their full expansions that would save me the most time in my daily Word document work. Include shortcuts for common construction office phrases, the types of form labels I would type repeatedly, and professional closing paragraphs for customer letters.' Use the response to set up all 10 AutoCorrect entries in your Word application and test each one by typing the shortcut code followed by Space.",
+            text: "AI Task: Ask an AI assistant: 'I work as an office assistant at a medical office. Give me 10 specific AutoCorrect shortcut codes and their full expansions that would save me the most time in my daily Word document work. Include shortcuts for common construction office phrases, the types of form labels I would type repeatedly, and professional closing paragraphs for customer letters.' Use the response to set up all 10 AutoCorrect entries in your Word application and test each one by typing the shortcut code followed by Space.",
           },
         ],
       },
@@ -883,7 +883,7 @@ export const module2Lessons: Lesson[] = [
         blocks: [
           {
             type: "tip",
-            text: "AI Task: Ask ChatGPT — 'Write three 150-word customer newsletter articles for a small family contracting company's fall newsletter. The topics are: (1) flu vaccination reminders, (2) a brief introduction to a new estimator Sarah Chen who is joining the practice in November, and (3) updated office hours for the holiday season. Write in a warm, professional tone appropriate for customers of all ages.' Use the generated articles as the body content for your newsletter template — review and lightly edit each article for accuracy and practice voice before inserting them into your Word newsletter layout.",
+            text: "AI Task: Ask an AI assistant: 'Write three 150-word customer newsletter articles for a small family contracting company's fall newsletter. The topics are: (1) flu vaccination reminders, (2) a brief introduction to a new estimator Sarah Chen who is joining the practice in November, and (3) updated office hours for the holiday season. Write in a warm, professional tone appropriate for customers of all ages.' Use the generated articles as the body content for your newsletter template — review and lightly edit each article for accuracy and practice voice before inserting them into your Word newsletter layout.",
           },
         ],
       },

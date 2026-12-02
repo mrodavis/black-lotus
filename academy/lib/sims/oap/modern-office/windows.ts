@@ -299,7 +299,7 @@ export const windowsSims: Record<string, SimDefinition[]> = {
       app: "windows",
       title: "Find input, processing, output, and storage on this PC",
       scenario:
-        "In the Cloud Technology with AI course at BEOC, you start with the machine in front of you. The cloud is somebody else's computers, built from the same parts. Find this PC's processor, memory, storage, and connected devices, and record them in your spec worksheet.",
+        "In this course, you start with the machine in front of you. The cloud is somebody else's computers, built from the same parts. Find this PC's processor, memory, storage, and connected devices, and record them in your spec worksheet.",
       fileName: "Windows",
       minutes: 5,
       initial: winDoc({
@@ -709,9 +709,9 @@ export const windowsSims: Record<string, SimDefinition[]> = {
           steps: [ren("Shared Drive (S:)/Front Desk/notes 9-1-26.docx", "2026-09-01_Staff-Meeting-Notes.docx")],
         },
         {
-          instruction: "Rename \"letter final v2\" to \"2026-09-01_Insurance-Appeal_Ramirez_v2\".",
+          instruction: "Rename \"letter final v2\" to \"2026-09-01_Insurance-Claim_Ramirez_v2\".",
           hint: "Select the file › Rename (F2), type the name, press Enter.",
-          steps: [ren("Shared Drive (S:)/Front Desk/letter final v2.docx", "2026-09-01_Insurance-Appeal_Ramirez_v2.docx")],
+          steps: [ren("Shared Drive (S:)/Front Desk/letter final v2.docx", "2026-09-01_Insurance-Claim_Ramirez_v2.docx")],
         },
         {
           instruction: "Delete the duplicate \"letter FINAL USE THIS\".",
@@ -877,7 +877,7 @@ export const windowsSims: Record<string, SimDefinition[]> = {
       minutes: 6,
       initial: winDoc({
         user: LMA,
-        net: { type: "ethernet", ip: "192.168.1.42", gateway: "192.168.1.1", dns: "192.168.1.1", nxdomain: ["jobtrack.harborline.example"], hosts: { "status.contosohealth.com": "198.51.100.77" } },
+        net: { type: "ethernet", ip: "192.168.1.42", gateway: "192.168.1.1", dns: "192.168.1.1", nxdomain: ["jobtrack.harborline.example"], hosts: { "status.contosojobs.com": "198.51.100.77" } },
         web: {
           "203.0.113.50": {
             title: "Harborline JobTrack | Sign in",
@@ -885,13 +885,13 @@ export const windowsSims: Record<string, SimDefinition[]> = {
             color: "#0f766e",
             blocks: [{ t: "h1", text: "Sign in" }, { t: "p", text: "JobTrack server is up. Reaching it by IP address works, so the problem is the name lookup (DNS)." }],
           },
-          "status.contosohealth.com": {
-            title: "Contoso Health Status",
-            site: "Contoso Health",
+          "status.contosojobs.com": {
+            title: "Contoso Jobs Status",
+            site: "Contoso Jobs",
             color: "#334155",
             blocks: [
               { t: "h1", text: "System status" },
-              { t: "table", head: ["Service", "Status"], rows: [["JobTrack application servers", "Operational"], ["DNS for customer domains", "Degraded: some names not resolving"], ["E-prescribing", "Operational"]] },
+              { t: "table", head: ["Service", "Status"], rows: [["JobTrack application servers", "Operational"], ["DNS for customer domains", "Degraded: some names not resolving"], ["Online payments", "Operational"]] },
               { t: "alert", tone: "warn", text: "We are investigating DNS issues affecting customer domains. Workaround: use the IP address your IT team provided." },
             ],
           },
@@ -927,9 +927,9 @@ export const windowsSims: Record<string, SimDefinition[]> = {
           steps: [cmd("edge.nav", "203.0.113.50")],
         },
         {
-          instruction: "Check the vendor's status page at \"status.contosohealth.com\".",
-          hint: "Type status.contosohealth.com in the address bar and press Enter.",
-          steps: [cmd("edge.nav", "status.contosohealth.com")],
+          instruction: "Check the vendor's status page at \"status.contosojobs.com\".",
+          hint: "Type status.contosojobs.com in the address bar and press Enter.",
+          steps: [cmd("edge.nav", "status.contosojobs.com")],
         },
       ],
     },

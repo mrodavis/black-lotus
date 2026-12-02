@@ -105,7 +105,7 @@ export const module2Lessons: Lesson[] = [
         blocks: [
           {
             type: "tip",
-            text: "AI Task: Ask ChatGPT — 'Design a professional folder structure for a small construction office's shared network drive. The practice has 3 estimators, handles billing, employs front desk and field staff, and stores customer documents, scanned intake forms, and billing records. Create a folder tree with up to 4 levels deep and suggest a file naming convention for customer documents.' Compare the suggested structure to the one your office uses and identify any improvements.",
+            text: "AI Task: Ask an AI assistant: 'Design a professional folder structure for a small construction office's shared network drive. The practice has 3 estimators, handles billing, employs front desk and field staff, and stores customer documents, scanned intake forms, and billing records. Create a folder tree with up to 4 levels deep and suggest a file naming convention for customer documents.' Compare the suggested structure to the one your office uses and identify any improvements.",
           },
         ],
       },
@@ -254,7 +254,7 @@ export const module2Lessons: Lesson[] = [
         blocks: [
           {
             type: "tip",
-            text: "AI Task: Ask ChatGPT — 'I need to archive all files from January–March 2024 on a shared construction office network drive without disrupting current access. What is the safest step-by-step process, and what should I communicate to my colleagues before and after?' Use the response to plan a real archiving task you need to do at your office.",
+            text: "AI Task: Ask an AI assistant: 'I need to archive all files from January–March 2024 on a shared construction office network drive without disrupting current access. What is the safest step-by-step process, and what should I communicate to my colleagues before and after?' Use the response to plan a real archiving task you need to do at your office.",
           },
         ],
       },
@@ -409,7 +409,7 @@ export const module2Lessons: Lesson[] = [
         blocks: [
           {
             type: "tip",
-            text: "AI Task: Ask ChatGPT — 'Create a comprehensive file naming convention guide for a small construction office's shared network drive. Include separate conventions for customer documents, billing records, staff files, and vendor contracts. Each convention should be clear enough that any new employee could follow it on their first day.' Bring the guide to your supervisor and discuss whether it matches your current office convention or could be adopted as an improvement.",
+            text: "AI Task: Ask an AI assistant: 'Create a comprehensive file naming convention guide for a small construction office's shared network drive. Include separate conventions for customer documents, billing records, staff files, and vendor contracts. Each convention should be clear enough that any new employee could follow it on their first day.' Bring the guide to your supervisor and discuss whether it matches your current office convention or could be adopted as an improvement.",
           },
         ],
       },
@@ -543,7 +543,7 @@ export const module2Lessons: Lesson[] = [
         blocks: [
           {
             type: "tip",
-            text: "AI Task: Ask ChatGPT — 'Write a one-page File Management Guide for new front desk staff at a small construction office. It should cover: where to save files (network drive vs. local), our file naming convention (LastName_FirstName_DocumentType_YYYY-MM), when to archive old files, how to handle duplicates, and a reminder about not saving customer files to personal storage. Format it as a simple numbered list that can be printed and kept at the desk.' Review and customize the output to match your actual office's systems.",
+            text: "AI Task: Ask an AI assistant: 'Write a one-page File Management Guide for new front desk staff at a small construction office. It should cover: where to save files (network drive vs. local), our file naming convention (LastName_FirstName_DocumentType_YYYY-MM), when to archive old files, how to handle duplicates, and a reminder about not saving customer files to personal storage. Format it as a simple numbered list that can be printed and kept at the desk.' Review and customize the output to match your actual office's systems.",
           },
         ],
       },

@@ -14,7 +14,7 @@ export const module5Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "Six months after going live, the Access database at Harborline Builders has developed three recurring problems: the Date of Birth field contains entries like '01-15-1990', '1/15/90', and 'January 15 1990' — all meaning the same date but stored inconsistently. The LeadSource field has 'BlueCross', 'Blue Cross', 'BCBS', and 'BC/BS' all referring to the same plan. And several appointment records have a blank CustomerID field, making them impossible to link to a customer. This lesson shows you how to lock down the database so these errors cannot happen in the first place.",
+            text: "Six months after going live, the Access database at Harborline Builders has developed three recurring problems: the Date of Birth field contains entries like '01-15-1990', '1/15/90', and 'January 15 1990' — all meaning the same date but stored inconsistently. The LeadSource field has 'Neighbor', 'Neighbour', 'Nbr', and 'nbr ref' all referring to the same plan. And several appointment records have a blank CustomerID field, making them impossible to link to a customer. This lesson shows you how to lock down the database so these errors cannot happen in the first place.",
           },
         ],
       },
@@ -31,7 +31,7 @@ export const module5Lessons: Lesson[] = [
               "Field-level data type enforcement: When you set a field's data type (Date/Time, Number, Currency, Yes/No), Access automatically rejects values that do not match. A Date/Time field will not accept 'N/A' or 'next Tuesday' — Access accepts only entries it recognizes as dates and stores every date internally in one consistent way, regardless of how it was typed.",
               "Field-level Validation Rule: A rule you write in Table Design View that restricts what values are acceptable. For example, a Validation Rule of >=Date() on an AppointmentDate field prevents staff from entering past dates when scheduling future appointments. A rule of Between 1 And 120 on an Age field prevents impossible age values.",
               "Required fields: Setting a field's Required property to Yes in Table Design View means Access will refuse to save the record until that field has a value. CustomerID on the Appointments table should be Required — no appointment should exist without a customer linked to it.",
-              "Lookup / Combo Box in forms: Replacing a free-text field with a combo box (dropdown) in a Form is the most effective way to enforce consistency — staff pick from a list of valid values instead of typing. This eliminates the BlueCross vs. Blue Cross vs. BCBS problem entirely.",
+              "Lookup / Combo Box in forms: Replacing a free-text field with a combo box (dropdown) in a Form is the most effective way to enforce consistency — staff pick from a list of valid values instead of typing. This eliminates the Neighbor vs. Neighbour vs. Nbr problem entirely.",
             ],
           },
         ],
@@ -48,7 +48,7 @@ export const module5Lessons: Lesson[] = [
             items: [
               "Open the table in Design View: Right-click the table in the Navigation Pane and choose Design View. You see the list of fields with their data types.",
               "Select the field you want to validate: Click on the row for the field — for example, DateOfBirth.",
-              "In the Field Properties panel at the bottom, find the Validation Rule row: Type the rule. For DateOfBirth, a reasonable rule is <=Date() (date of birth must be today or in the past — a customer cannot be born in the future). For an LeadSource field that must be one of three values: 'BlueCross' Or 'Aetna' Or 'Medicare'.",
+              "In the Field Properties panel at the bottom, find the Validation Rule row: Type the rule. For DateOfBirth, a reasonable rule is <=Date() (date of birth must be today or in the past — a customer cannot be born in the future). For an LeadSource field that must be one of three values: 'Neighbor' Or 'Website' Or 'Home Show'.",
               "Set the Validation Text: In the Validation Text row below Validation Rule, type the message Access should show when the rule is violated. Make it clear and helpful: 'Date of birth must be a past date. Please check the entry.' Staff will see this message in a popup dialog if they enter an invalid value.",
               "Save and test: Press Ctrl+S to save the table design. Access warns that the new rule will be checked against all existing records — click Yes. Then open the table in Datasheet View and try to enter an invalid value to confirm the rule and message work correctly.",
             ],
@@ -435,7 +435,7 @@ export const module5Lessons: Lesson[] = [
             options: [
               "Nothing — staff can just start typing the new plan name in the LeadSource field",
               "Only the data entry form needs updating",
-              "The reference table (or list) of valid LeadSource values, the combo box on the customer registration form, and any related reports that filter or group by insurance plan",
+              "The reference table (or list) of valid LeadSource values, the combo box on the customer registration form, and any related reports that filter or group by lead source",
               "The entire database should be rebuilt to accommodate the new plan",
             ],
             correctIndex: 2,

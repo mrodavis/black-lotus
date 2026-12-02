@@ -159,7 +159,7 @@ export const module1Lessons: Lesson[] = [
         blocks: [
           {
             type: "tip",
-            text: "AI Task: Ask ChatGPT — 'I am new to Microsoft Word and work in a construction office. What are the 10 most important keyboard shortcuts I should memorize in my first week, and what does each one do?' Review the list and practice each shortcut while your Word document is open. Knowing shortcuts by muscle memory will make you noticeably faster within days.",
+            text: "AI Task: Ask an AI assistant: 'I am new to Microsoft Word and work in a construction office. What are the 10 most important keyboard shortcuts I should memorize in my first week, and what does each one do?' Review the list and practice each shortcut while your Word document is open. Knowing shortcuts by muscle memory will make you noticeably faster within days.",
           },
         ],
       },
@@ -363,7 +363,7 @@ export const module1Lessons: Lesson[] = [
         blocks: [
           {
             type: "tip",
-            text: "AI Task: Ask ChatGPT — 'What are the professional formatting standards for a business letter in a construction office? Give me specific settings for font, font size, margins, line spacing, and paragraph spacing.' Use the response to create a formatting checklist you can pin next to your workstation and refer to every time you produce a new customer letter or staff memo at Harborline Builders.",
+            text: "AI Task: Ask an AI assistant: 'What are the professional formatting standards for a business letter in a construction office? Give me specific settings for font, font size, margins, line spacing, and paragraph spacing.' Use the response to create a formatting checklist you can pin next to your workstation and refer to every time you produce a new customer letter or staff memo at Harborline Builders.",
           },
         ],
       },
@@ -564,7 +564,7 @@ export const module1Lessons: Lesson[] = [
         blocks: [
           {
             type: "tip",
-            text: "AI Task: Ask ChatGPT — 'Design a professional style guide for a small construction office's Word documents. What styles should they define (heading levels, body text, captions, etc.), what fonts should they use, and what colors would look professional for customer-facing communications?' Use the response to plan a style system for Harborline Builders documents that you could propose to your supervisor.",
+            text: "AI Task: Ask an AI assistant: 'Design a professional style guide for a small construction office's Word documents. What styles should they define (heading levels, body text, captions, etc.), what fonts should they use, and what colors would look professional for customer-facing communications?' Use the response to plan a style system for Harborline Builders documents that you could propose to your supervisor.",
           },
         ],
       },
@@ -748,7 +748,7 @@ export const module1Lessons: Lesson[] = [
         blocks: [
           {
             type: "tip",
-            text: "AI Task: Ask ChatGPT — 'Create a formatted supply request table for a small construction office with columns for Item Name, Category (office/medical/cleaning), Quantity Needed, Unit Cost, and Total Cost. Include 10 realistic rows of sample data.' Use the response as a starting point for building an actual supply table in Word — practice inserting the data into a properly formatted Word table with a professional table style applied.",
+            text: "AI Task: Ask an AI assistant: 'Create a formatted supply request table for a small construction office with columns for Item Name, Category (office/medical/cleaning), Quantity Needed, Unit Cost, and Total Cost. Include 10 realistic rows of sample data.' Use the response as a starting point for building an actual supply table in Word — practice inserting the data into a properly formatted Word table with a professional table style applied.",
           },
         ],
       },
@@ -939,7 +939,7 @@ export const module1Lessons: Lesson[] = [
         blocks: [
           {
             type: "tip",
-            text: "AI Task: Ask ChatGPT — 'Write a professional block-format business letter from a construction office assistant at Harborline Builders to a referring estimator at Riverside Family Practice requesting job files for a shared customer, [Customer Name], who is scheduled for a procedure on [Procedure Date]. The letter should be polite, formal, and include a specific records request with a response deadline of [Deadline Date].' Use bracketed placeholders like these instead of real names or dates of birth: never paste real customer details into an AI tool unless your practice has approved that tool for customer information. Review the generated letter carefully, correct any content that does not match professional medical correspondence standards, and use it as the starting point for your capstone challenge below.",
+            text: "AI Task: Ask an AI assistant: 'Write a professional block-format business letter from a construction office assistant at Harborline Builders to a referring estimator at Riverside Family Practice requesting job files for a shared customer, [Customer Name], who is scheduled for a procedure on [Procedure Date]. The letter should be polite, formal, and include a specific records request with a response deadline of [Deadline Date].' Use bracketed placeholders like these instead of real names or dates of birth: never paste real customer details into an AI tool unless your practice has approved that tool for customer information. Review the generated letter carefully, correct any content that does not match professional medical correspondence standards, and use it as the starting point for your capstone challenge below.",
           },
         ],
       },

@@ -102,7 +102,7 @@ export const module7Lessons: Lesson[] = [
         blocks: [
           {
             type: "tip",
-            text: "AI Task: Ask ChatGPT — 'Explain the difference between OneDrive Personal, OneDrive for Business, and SharePoint in Microsoft 365, in plain language for a construction office front desk assistant who is new to cloud storage. Include: what each is used for, who can see each type of storage, and when to use each in a typical construction office workflow.' Use this explanation to confirm your understanding before the next lesson.",
+            text: "AI Task: Ask an AI assistant: 'Explain the difference between OneDrive Personal, OneDrive for Business, and SharePoint in Microsoft 365, in plain language for a construction office front desk assistant who is new to cloud storage. Include: what each is used for, who can see each type of storage, and when to use each in a typical construction office workflow.' Use this explanation to confirm your understanding before the next lesson.",
           },
         ],
       },
@@ -250,7 +250,7 @@ export const module7Lessons: Lesson[] = [
         blocks: [
           {
             type: "tip",
-            text: "AI Task: Ask ChatGPT — 'Explain Microsoft 365 file sharing best practices for a construction office. Include: when to share via link vs. email attachment, how to set appropriate permissions for different recipients (internal staff vs. external estimators vs. vendors), when to set link expiration dates, and how to revoke access. Make the guidance practical and specific to healthcare.' Compare the response to your office's current sharing practices and identify any gaps.",
+            text: "AI Task: Ask an AI assistant: 'Explain Microsoft 365 file sharing best practices for a construction office. Include: when to share via link vs. email attachment, how to set appropriate permissions for different recipients (internal staff vs. external estimators vs. vendors), when to set link expiration dates, and how to revoke access. Make the guidance practical and specific to healthcare.' Compare the response to your office's current sharing practices and identify any gaps.",
           },
         ],
       },
@@ -398,7 +398,7 @@ export const module7Lessons: Lesson[] = [
         blocks: [
           {
             type: "tip",
-            text: "AI Task: Ask ChatGPT — 'Create a Microsoft Teams Quick Start Guide for a new construction office front desk assistant who has never used Teams before. Include: how to send a chat message, how to join a scheduled meeting, how to share a file in a channel, how to use @mentions correctly, and 3 important etiquette rules for a professional healthcare environment.' Customize the guide with your team name and channel names from your actual Teams workspace.",
+            text: "AI Task: Ask an AI assistant: 'Create a Microsoft Teams Quick Start Guide for a new construction office front desk assistant who has never used Teams before. Include: how to send a chat message, how to join a scheduled meeting, how to share a file in a channel, how to use @mentions correctly, and 3 important etiquette rules for a professional healthcare environment.' Customize the guide with your team name and channel names from your actual Teams workspace.",
           },
         ],
       },
@@ -546,7 +546,7 @@ export const module7Lessons: Lesson[] = [
         blocks: [
           {
             type: "tip",
-            text: "AI Task: Ask ChatGPT — 'What are the top 10 cloud security habits that a construction office assistant should practice every day to protect customer data and work files stored in Microsoft 365? Include habits for account security, network safety, file sharing, and responding to security incidents. Make each habit one actionable sentence.' Review the list and identify which habits you are already following and which you need to start doing.",
+            text: "AI Task: Ask an AI assistant: 'What are the top 10 cloud security habits that a construction office assistant should practice every day to protect customer data and work files stored in Microsoft 365? Include habits for account security, network safety, file sharing, and responding to security incidents. Make each habit one actionable sentence.' Review the list and identify which habits you are already following and which you need to start doing.",
           },
         ],
       },

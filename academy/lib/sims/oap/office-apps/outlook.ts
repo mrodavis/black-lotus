@@ -17,7 +17,7 @@ const MONICA = person("Monica Reyes", "monica.reyes@harborline.example.com");
 const DEREK = person("Derek Simmons", "derek.simmons@harborline.example.com");
 const PAULA = person("Paula Grant", "paula.grant@harborline.example.com");
 const NGUYEN = person("Sarah Nguyen", "sarah.nguyen@riversidefp.example.org");
-const BLUE = person("BlueCross Authorizations", "auth@bluecross.example.com");
+const BLUE = person("Riverside Permits", "permits@riverside.example.com");
 const MARSH = person("Kevin Marsh", "kevin.marsh@auditservices.example.com");
 const VENDOR = person("Jen Alvarez", "jen.alvarez@scanpro.example.com");
 const SUPPLY = person("MedLine Supply", "billing@medlinesupply.example.com");
@@ -185,7 +185,7 @@ export const outlookSims: Record<string, SimDefinition[]> = {
           instruction: 'Forward "Permit approval approved: Rodriguez" to Derek Simmons, the billing coordinator, with the note "Derek, please file this approval with the claim."',
           hint: "Select the message › Home tab › Respond group › Forward (Ctrl+F) › type Derek in To › type the note › Send.",
           steps: [
-            { action: { kind: "command", id: "mail.forward" }, requires: { selection: "msg:m1" }, selectHint: "Select the BlueCross message \"Permit approval approved: Rodriguez\" first." },
+            { action: { kind: "command", id: "mail.forward" }, requires: { selection: "msg:m1" }, selectHint: "Select the Neighbor message \"Permit approval approved: Rodriguez\" first." },
             { action: { kind: "type", target: "compose.to", value: recipients(DEREK.email) } },
             mentions("compose.body", "Derek, please file this approval with the claim.", ["file this approval"]),
             { action: { kind: "command", id: "compose.send" } },

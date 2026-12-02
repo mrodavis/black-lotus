@@ -142,7 +142,7 @@ export const module6Lessons: Lesson[] = [
         blocks: [
           {
             type: "tip",
-            text: "AI Task: Ask ChatGPT — 'Design a professional email signature for a construction office assistant at Harborline Builders. Include: name placeholder, title (Office Assistant), practice name, address (123 Lakeview Drive, Suite 200, Harborline, CA 90210), phone (555-234-5678), fax (555-234-5679), and a HIPAA confidentiality notice of 2 sentences maximum. Also create a shorter version for internal emails with just name, title, and direct phone. Format both in plain text so I can paste them into Outlook's signature editor.' Set up both signatures in Outlook immediately after completing this lesson.",
+            text: "AI Task: Ask an AI assistant: 'Design a professional email signature for a construction office assistant at Harborline Builders. Include: name placeholder, title (Office Assistant), practice name, address (123 Lakeview Drive, Suite 200, Harborline, CA 90210), phone (555-234-5678), fax (555-234-5679), and a HIPAA confidentiality notice of 2 sentences maximum. Also create a shorter version for internal emails with just name, title, and direct phone. Format both in plain text so I can paste them into Outlook's signature editor.' Set up both signatures in Outlook immediately after completing this lesson.",
           },
         ],
       },
@@ -327,7 +327,7 @@ export const module6Lessons: Lesson[] = [
         blocks: [
           {
             type: "tip",
-            text: "AI Task: Ask ChatGPT — 'I manage the main email inbox for a small construction office (Harborline Builders) that receives 40–60 emails per day from customers, insurance companies, referring estimators, and vendors. Design a folder structure, list 5 Quick Steps I should create, and describe 4 automatic Rules I should set up to manage this inbox professionally. Also suggest how I should process the inbox at the start and end of each workday.' Use the response to set up your Outlook folder structure, Quick Steps, and Rules before your next work session.",
+            text: "AI Task: Ask an AI assistant: 'I manage the main email inbox for a small construction office (Harborline Builders) that receives 40–60 emails per day from customers, insurance companies, referring estimators, and vendors. Design a folder structure, list 5 Quick Steps I should create, and describe 4 automatic Rules I should set up to manage this inbox professionally. Also suggest how I should process the inbox at the start and end of each workday.' Use the response to set up your Outlook folder structure, Quick Steps, and Rules before your next work session.",
           },
         ],
       },
@@ -511,7 +511,7 @@ export const module6Lessons: Lesson[] = [
         blocks: [
           {
             type: "tip",
-            text: "AI Task: Ask ChatGPT — 'Write the meeting agenda body text for an Outlook meeting invitation for the following three meetings at a small construction office: (1) a monthly estimator staff meeting (30 minutes, first Tuesday of the month, all 3 estimators required, 2 admin staff optional), (2) a quarterly billing review (60 minutes, office manager and billing coordinator required), and (3) a weekly supply order check-in (15 minutes, office assistant and crew lead manager, recurring every Friday). For each meeting, include a subject line, 4–5 agenda bullets, and a brief preparation instruction for attendees.' Use the generated agendas as the body text for your meeting requests in the challenge below.",
+            text: "AI Task: Ask an AI assistant: 'Write the meeting agenda body text for an Outlook meeting invitation for the following three meetings at a small construction office: (1) a monthly estimator staff meeting (30 minutes, first Tuesday of the month, all 3 estimators required, 2 admin staff optional), (2) a quarterly billing review (60 minutes, office manager and billing coordinator required), and (3) a weekly supply order check-in (15 minutes, office assistant and crew lead manager, recurring every Friday). For each meeting, include a subject line, 4–5 agenda bullets, and a brief preparation instruction for attendees.' Use the generated agendas as the body text for your meeting requests in the challenge below.",
           },
         ],
       },
@@ -692,7 +692,7 @@ export const module6Lessons: Lesson[] = [
         blocks: [
           {
             type: "tip",
-            text: "AI Task: Ask ChatGPT — 'I need to create a monthly operations report package for a small construction office practice. Describe the complete integrated workflow: (1) which data goes in Excel and how it should be structured, (2) how to bring Excel data into a Word report using Paste Special, (3) how to link the Excel chart into a PowerPoint summary slide, (4) how to set up the Outlook email to the estimator owner with the correct attachments and a OneDrive link, and (5) what permissions to set on the OneDrive link for the estimator. Give step-by-step instructions for each stage.' Follow the workflow to build your capstone operations package.",
+            text: "AI Task: Ask an AI assistant: 'I need to create a monthly operations report package for a small construction office practice. Describe the complete integrated workflow: (1) which data goes in Excel and how it should be structured, (2) how to bring Excel data into a Word report using Paste Special, (3) how to link the Excel chart into a PowerPoint summary slide, (4) how to set up the Outlook email to the estimator owner with the correct attachments and a OneDrive link, and (5) what permissions to set on the OneDrive link for the estimator. Give step-by-step instructions for each stage.' Follow the workflow to build your capstone operations package.",
           },
         ],
       },
@@ -861,7 +861,7 @@ export const module6Lessons: Lesson[] = [
         blocks: [
           {
             type: "tip",
-            text: "AI Task: Ask ChatGPT — 'Write the complete content for a formal monthly appointment activity report for a small contracting company (Harborline Builders). The report covers May 2025 and includes: (1) a 3-sentence executive summary noting overall volume, top-performing estimator, and revenue total, (2) a Estimator Activity section with analysis text for 3 estimators (Raj Patel: 42 appointments, $18,500 revenue; Sarah Chen: 38 appointments, $16,200 revenue; Denise Okafor: 29 appointments, $13,800 revenue), and (3) a Key Findings section with 3 bullet observations and 2 recommendations for June. Format appropriately for insertion into a professional Word document with Heading styles.' Use the generated content as the narrative body of your Word report for this capstone.",
+            text: "AI Task: Ask an AI assistant: 'Write the complete content for a formal monthly appointment activity report for a small contracting company (Harborline Builders). The report covers May 2025 and includes: (1) a 3-sentence executive summary noting overall volume, top-performing estimator, and revenue total, (2) a Estimator Activity section with analysis text for 3 estimators (Raj Patel: 42 appointments, $18,500 revenue; Sarah Chen: 38 appointments, $16,200 revenue; Denise Okafor: 29 appointments, $13,800 revenue), and (3) a Key Findings section with 3 bullet observations and 2 recommendations for June. Format appropriately for insertion into a professional Word document with Heading styles.' Use the generated content as the narrative body of your Word report for this capstone.",
           },
         ],
       },

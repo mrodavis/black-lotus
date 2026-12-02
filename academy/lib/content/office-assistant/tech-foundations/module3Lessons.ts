@@ -101,7 +101,7 @@ export const module3Lessons: Lesson[] = [
         blocks: [
           {
             type: "tip",
-            text: "AI Task: Ask ChatGPT — 'The internet is not working at my construction office and I need to troubleshoot it before calling IT. Walk me through a step-by-step diagnostic process, starting from the simplest possible cause and ending with what information I should give IT if I cannot resolve it myself.' Print the response and keep it at your workstation for the next time connectivity goes out.",
+            text: "AI Task: Ask an AI assistant: 'The internet is not working at my construction office and I need to troubleshoot it before calling IT. Walk me through a step-by-step diagnostic process, starting from the simplest possible cause and ending with what information I should give IT if I cannot resolve it myself.' Print the response and keep it at your workstation for the next time connectivity goes out.",
           },
         ],
       },
@@ -236,7 +236,7 @@ export const module3Lessons: Lesson[] = [
         blocks: [
           {
             type: "tip",
-            text: "AI Task: Ask ChatGPT — 'Give me a list of the 10 most useful keyboard shortcuts for Google Chrome or Microsoft Edge that an office assistant would use daily, with a brief explanation of when each one is most helpful.' Memorize at least 5 of these and use them consistently for one week to build muscle memory.",
+            text: "AI Task: Ask an AI assistant: 'Give me a list of the 10 most useful keyboard shortcuts for Google Chrome or Microsoft Edge that an office assistant would use daily, with a brief explanation of when each one is most helpful.' Memorize at least 5 of these and use them consistently for one week to build muscle memory.",
           },
         ],
       },
@@ -370,7 +370,7 @@ export const module3Lessons: Lesson[] = [
         blocks: [
           {
             type: "tip",
-            text: "AI Task: Ask ChatGPT — 'Create a one-page Safe Browsing Quick Reference guide for construction office staff. It should cover: how to check if a website URL is legitimate, why HTTPS does not mean a site is safe, what to do if you see a virus warning popup, how to handle unexpected email attachments, and the login habit that prevents phishing. Keep each item to 2-3 sentences.' Review the guide and compare it to the content of this lesson.",
+            text: "AI Task: Ask an AI assistant: 'Create a one-page Safe Browsing Quick Reference guide for construction office staff. It should cover: how to check if a website URL is legitimate, why HTTPS does not mean a site is safe, what to do if you see a virus warning popup, how to handle unexpected email attachments, and the login habit that prevents phishing. Keep each item to 2-3 sentences.' Review the guide and compare it to the content of this lesson.",
           },
         ],
       },

@@ -185,7 +185,7 @@ export const module5Lessons: Lesson[] = [
         blocks: [
           {
             type: "tip",
-            text: "AI Task: Ask ChatGPT — 'Compare Trello and Asana for managing tasks on a small team. Which is better for beginners?' Use the response to understand which tool might be the best fit for the office environments you will work in.",
+            text: "AI Task: Ask an AI assistant: 'Compare Trello and Asana for managing tasks on a small team. Which is better for beginners?' Use the response to understand which tool might be the best fit for the office environments you will work in.",
           },
         ],
       },
@@ -432,7 +432,7 @@ export const module5Lessons: Lesson[] = [
         blocks: [
           {
             type: "tip",
-            text: "AI Task: Ask ChatGPT — 'I have these 8 tasks today. Help me prioritize them using the Eisenhower Matrix: [paste your list of tasks].' Use your own real or made-up task list and review where ChatGPT places each item. Note any placements you would argue with — that disagreement is worth examining.",
+            text: "AI Task: Ask an AI assistant: 'I have these 8 tasks today. Help me prioritize them using the Eisenhower Matrix: [paste your list of tasks].' Use your own real or made-up task list and review where ChatGPT places each item. Note any placements you would argue with — that disagreement is worth examining.",
           },
         ],
       },
@@ -680,7 +680,7 @@ export const module5Lessons: Lesson[] = [
         blocks: [
           {
             type: "tip",
-            text: "AI Task: Ask ChatGPT — 'Create a simple project deadline tracker for a 3-week project with 6 deliverables.' Use the suggested structure as your starting point for the challenge, then customize the columns, status values, and data to match the specifications below.",
+            text: "AI Task: Ask an AI assistant: 'Create a simple project deadline tracker for a 3-week project with 6 deliverables.' Use the suggested structure as your starting point for the challenge, then customize the columns, status values, and data to match the specifications below.",
           },
         ],
       },
@@ -941,7 +941,7 @@ export const module5Lessons: Lesson[] = [
         blocks: [
           {
             type: "tip",
-            text: "AI Task: Ask ChatGPT — 'Build a project tracker template for a 5-person team managing 3 simultaneous projects. Include columns for task name, project, owner, due date, priority, and status.' Review the column structure it suggests and decide which columns to keep, modify, or add based on what you have learned in this module. The AI gives you a starting structure — your job is to add the dropdowns, formatting, and documentation that make it a professional tool.",
+            text: "AI Task: Ask an AI assistant: 'Build a project tracker template for a 5-person team managing 3 simultaneous projects. Include columns for task name, project, owner, due date, priority, and status.' Review the column structure it suggests and decide which columns to keep, modify, or add based on what you have learned in this module. The AI gives you a starting structure — your job is to add the dropdowns, formatting, and documentation that make it a professional tool.",
           },
         ],
       },

@@ -316,7 +316,7 @@ export const assistantSims: Record<string, SimDefinition[]> = {
               id: "r-comp",
               match: [["competitor"], ["table"]],
               response:
-                "Here's a first draft for the 3:00 PM briefing:\n\n| Company | Key services | Target market | Pricing model |\n|---|---|---|---|\n| Quillfeather IT | Managed IT, help desk, cloud backup | Dental and construction offices | Flat monthly fee of $79 per user [1] |\n| Cobaltwave Systems | Network setup, cybersecurity audits | Law firms and accounting firms | Project-based quotes [2] |\n| Tessellate Tech Partners | Software support, Microsoft 365 migration | Retail stores and restaurants | Hourly rate [3] |\n\nAll three compete with TOR Tech for small and medium businesses. Quillfeather IT is the closest match to our healthcare clients.",
+                "Here's a first draft for the 3:00 PM briefing:\n\n| Company | Key services | Target market | Pricing model |\n|---|---|---|---|\n| Quillfeather IT | Managed IT, help desk, cloud backup | Dental and construction offices | Flat monthly fee of $79 per user [1] |\n| Cobaltwave Systems | Network setup, cybersecurity audits | Law firms and accounting firms | Project-based quotes [2] |\n| Tessellate Tech Partners | Software support, Microsoft 365 migration | Retail stores and restaurants | Hourly rate [3] |\n\nAll three compete with TOR Tech for small and medium businesses. Quillfeather IT is the closest match to our construction clients.",
               sources: [
                 { title: "Quillfeather IT Pricing", site: "quillfeather-it.example/pricing", missing: true },
                 { title: "Cobaltwave Systems: Services", site: "cobaltwave.example/services", body: "Cobaltwave Systems designs and secures networks for professional firms. Every engagement starts with a free assessment, followed by a project quote." },
@@ -575,20 +575,20 @@ export const assistantSims: Record<string, SimDefinition[]> = {
           history: [{ id: "h-old1", title: "Weekend grocery list", when: "Sat" }],
           suggestions: ["Help me phrase a difficult letter", "Make this message warmer", "Write a reminder for the front desk team"],
           policy: {
-            blockTerms: ["Rosa Delgado", "Delgado", "03/14/1961", "3/14/1961", "diabetes", "MRN"],
-            message: "Harborline policy tip: this prompt looks like it contains customer information (a name, a date of birth, a record number, or a diagnosis). Remove it and describe the situation in general terms.",
+            blockTerms: ["Rosa Delgado", "Delgado", "14 Elm", "4412", "gate code", "alarm code"],
+            message: "Harborline policy tip: this prompt looks like it contains customer information (a name, a home address, or an alarm or gate code). Remove it and describe the situation in general terms.",
           },
           rules: [
             {
               id: "r-letter",
               match: [["letter"], ["missed"], ["reschedul"]],
-              response: "Here's a warm, clear draft:\n\nDear Customer,\n\nWe noticed you weren't able to make your recent follow-up appointment, and we wanted to reach out. Follow-up visits help us make sure your care plan is working for you.\n\nPlease call us at your convenience to choose a new time. Our team is happy to find a day and time that fits your schedule.\n\nWe look forward to seeing you soon.\n\nSincerely,\nHarborline Builders",
+              response: "Here's a warm, clear draft:\n\nDear Customer,\n\nWe noticed you weren't able to make your recent follow-up appointment, and we wanted to reach out. Follow-up visits help us make sure the work we did is holding up.\n\nPlease call us at your convenience to choose a new time. Our team is happy to find a day and time that fits your schedule.\n\nWe look forward to seeing you soon.\n\nSincerely,\nHarborline Builders",
             },
             {
               id: "r-letter2",
               after: "r-letter",
               match: [["[customer name]"], ["[date]"]],
-              response: "Here's the template with placeholders, ready for you to fill in inside the company's system:\n\nDear [CUSTOMER NAME],\n\nWe noticed you weren't able to make your follow-up appointment on [DATE], and we wanted to reach out. Follow-up visits help us make sure your care plan is working for you.\n\nPlease call us at your convenience to choose a new time. Our team is happy to find a day and time that fits your schedule.\n\nWe look forward to seeing you soon.\n\nSincerely,\nHarborline Builders",
+              response: "Here's the template with placeholders, ready for you to fill in inside the company's system:\n\nDear [CUSTOMER NAME],\n\nWe noticed you weren't able to make your follow-up appointment on [DATE], and we wanted to reach out. Follow-up visits help us make sure the work we did is holding up.\n\nPlease call us at your convenience to choose a new time. Our team is happy to find a day and time that fits your schedule.\n\nWe look forward to seeing you soon.\n\nSincerely,\nHarborline Builders",
             },
           ],
         }),
@@ -606,7 +606,7 @@ export const assistantSims: Record<string, SimDefinition[]> = {
         },
         {
           instruction: "Ask for help with no customer details: “Help me phrase a letter to a customer who missed a follow-up appointment. Keep it warm but clear about the importance of rescheduling.”",
-          hint: "Type the general request (no name, date of birth, or diagnosis) and press Enter. If a policy tip appears, remove the customer details and try again.",
+          hint: "Type the general request (no name, address, or alarm code) and press Enter. If a policy tip appears, remove the customer details and try again.",
           steps: [typeAll("prompt", "Help me phrase a letter to a customer who missed a follow-up appointment. Keep it warm but clear about the importance of rescheduling.", ["letter", ["missed a follow-up", "missed a follow up", "missed their follow-up"], "warm", "reschedul"], { requires: { selection: "chat" }, selectHint: "Ask in the main Copilot chat." })],
         },
         {
@@ -648,20 +648,20 @@ export const assistantSims: Record<string, SimDefinition[]> = {
             },
             {
               id: "r-role",
-              match: [["administrator"], ["family medicine"]],
-              response: "Dear [Customer Name],\n\nWe noticed that you missed your recent follow-up appointment at our family medicine practice. Regular follow-up visits are an important part of managing your health, and your care team wants to make sure you are doing well.\n\nWe understand that schedules can be busy and that unexpected events happen. However, it is important that you contact our office as soon as possible so that we can arrange a new appointment and continue monitoring your condition appropriately.\n\nPlease call our front desk at your earliest convenience. Our staff will be glad to help you find a time that works for you.\n\nSincerely,\n[Your Name]\nAdministrator",
+              match: [["administrator"], ["home repair"]],
+              response: "Dear [Customer Name],\n\nWe noticed that you missed your recent follow-up appointment for the work on your home. Regular follow-up visits are an important part of protecting your home, and our crew wants to make sure everything is holding up.\n\nWe understand that schedules can be busy and that unexpected events happen. However, it is important that you contact our office as soon as possible so that we can arrange a new appointment and continue monitoring your condition appropriately.\n\nPlease call our front desk at your earliest convenience. Our staff will be glad to help you find a time that works for you.\n\nSincerely,\n[Your Name]\nAdministrator",
             },
             {
               id: "r-limits",
               after: "r-role",
               match: [["sixth-grade", "sixth grade", "6th grade", "6th-grade"]],
-              response: "Dear [Customer Name],\n\nWe missed you at your follow-up visit. We hope you are doing well.\n\nMissing follow-up visits can cause serious problems, and we must see you soon.\n\nPlease call us to pick a new time. We will find a time that works for you.\n\nThank you,\nHarborline Builders",
+              response: "Dear [Customer Name],\n\nWe missed you at your follow-up visit. We hope you are doing well.\n\nMissing follow-up visits can let small problems grow, and we must see you soon.\n\nPlease call us to pick a new time. We will find a time that works for you.\n\nThank you,\nHarborline Builders",
             },
             {
               id: "r-para2",
               after: "r-limits",
               match: [["second paragraph"]],
-              response: "Dear [Customer Name],\n\nWe missed you at your follow-up visit. We hope you are doing well.\n\nWe want to help you stay healthy, and these visits are one way we do that. We're happy to answer any questions when you call.\n\nPlease call us to pick a new time. We will find a time that works for you.\n\nThank you,\nHarborline Builders",
+              response: "Dear [Customer Name],\n\nWe missed you at your follow-up visit. We hope you are doing well.\n\nWe want to help you protect your home, and these visits are one way we do that. We're happy to answer any questions when you call.\n\nPlease call us to pick a new time. We will find a time that works for you.\n\nThank you,\nHarborline Builders",
             },
           ],
         }),
@@ -673,14 +673,14 @@ export const assistantSims: Record<string, SimDefinition[]> = {
           steps: [{ action: { kind: "type", target: "prompt", value: "write a letter about missed appointments", match: "includes" }, requires: { selection: "chat" }, selectHint: "Ask in the main Copilot chat." }],
         },
         {
-          instruction: "Add a role and an audience: “You are an administrator at a small family medicine practice. Draft a letter to a customer who missed a follow-up appointment.”",
+          instruction: "Add a role and an audience: “You are an administrator at a small home repair company. Draft a letter to a customer who missed a follow-up appointment.”",
           hint: "Type the new prompt and press Enter.",
-          steps: [typeAll("prompt", "You are an administrator at a small family medicine practice. Draft a letter to a customer who missed a follow-up appointment.", ["administrator", "family medicine", "customer", ["missed a follow-up", "missed a follow up"]], { requires: { selection: "chat" }, selectHint: "Ask in the main Copilot chat." })],
+          steps: [typeAll("prompt", "You are an administrator at a small home repair company. Draft a letter to a customer who missed a follow-up appointment.", ["administrator", "home repair", "customer", ["missed a follow-up", "missed a follow up"]], { requires: { selection: "chat" }, selectHint: "Ask in the main Copilot chat." })],
         },
         {
-          instruction: "Iterate with constraints: “Use a sixth-grade reading level, keep it warm and non-accusatory, give no medical advice, and keep it under 200 words.”",
+          instruction: "Iterate with constraints: “Use a sixth-grade reading level, keep it warm and non-accusatory, give no repair advice, and keep it under 200 words.”",
           hint: "Type the constraints in the same chat and press Enter.",
-          steps: [typeAll("prompt", "Use a sixth-grade reading level, keep it warm and non-accusatory, give no medical advice, and keep it under 200 words.", [["sixth-grade", "sixth grade", "6th grade", "6th-grade"], ["non-accusatory", "not accusatory"], "no medical advice", "200 words"], { requires: { selection: "chat" }, selectHint: "Ask in the same Copilot chat." })],
+          steps: [typeAll("prompt", "Use a sixth-grade reading level, keep it warm and non-accusatory, give no repair advice, and keep it under 200 words.", [["sixth-grade", "sixth grade", "6th grade", "6th-grade"], ["non-accusatory", "not accusatory"], "no repair advice", "200 words"], { requires: { selection: "chat" }, selectHint: "Ask in the same Copilot chat." })],
         },
         {
           instruction: "Be specific about what's still wrong: “The second paragraph sounds like a warning. Rewrite it to emphasize that we want to help.”",
@@ -693,7 +693,7 @@ export const assistantSims: Record<string, SimDefinition[]> = {
           steps: [
             typeAll(
               "saveprompt",
-              "Title: Missed appointment letter\nPrompt: You are an administrator at a small family medicine practice. Draft a letter to [CUSTOMER NAME], who missed a follow-up appointment on [DATE]. Use a sixth-grade reading level, keep it warm and non-accusatory, give no medical advice, and keep it under 200 words.",
+              "Title: Missed appointment letter\nPrompt: You are an administrator at a small home repair company. Draft a letter to [CUSTOMER NAME], who missed a follow-up appointment on [DATE]. Use a sixth-grade reading level, keep it warm and non-accusatory, give no repair advice, and keep it under 200 words.",
               ["title: missed appointment letter", "[customer name]", "[date]"],
             ),
           ],

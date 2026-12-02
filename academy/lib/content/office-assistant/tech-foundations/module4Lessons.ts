@@ -87,7 +87,7 @@ export const module4Lessons: Lesson[] = [
         blocks: [
           {
             type: "tip",
-            text: "AI Task: Ask ChatGPT — 'Write a professional email signature for a construction office front desk assistant named [your name] at Harborline Builders. Include all standard elements including a HIPAA confidentiality notice. Format it cleanly without excessive design.' Review the output, customize it with your actual information, and use it as the starting point for your Outlook signature.",
+            text: "AI Task: Ask an AI assistant: 'Write a professional email signature for a construction office front desk assistant named [your name] at Harborline Builders. Include all standard elements including a HIPAA confidentiality notice. Format it cleanly without excessive design.' Review the output, customize it with your actual information, and use it as the starting point for your Outlook signature.",
           },
         ],
       },
@@ -350,7 +350,7 @@ export const module4Lessons: Lesson[] = [
         blocks: [
           {
             type: "tip",
-            text: "AI Task: Ask ChatGPT — 'Design a complete email organization system for a construction office front desk assistant who receives 80+ emails per day from customers, insurance companies, referring estimators, vendors, and internal staff. Include: folder structure, Outlook rule suggestions, a system for flagging follow-ups, and a daily inbox processing routine that takes no more than 30 minutes total.' Implement as much of the system as your Outlook account allows.",
+            text: "AI Task: Ask an AI assistant: 'Design a complete email organization system for a construction office front desk assistant who receives 80+ emails per day from customers, insurance companies, referring estimators, vendors, and internal staff. Include: folder structure, Outlook rule suggestions, a system for flagging follow-ups, and a daily inbox processing routine that takes no more than 30 minutes total.' Implement as much of the system as your Outlook account allows.",
           },
         ],
       },
@@ -482,7 +482,7 @@ export const module4Lessons: Lesson[] = [
         blocks: [
           {
             type: "tip",
-            text: "AI Task: Ask ChatGPT — 'Give me 10 email etiquette rules for construction office professionals that I should follow every single day, with a one-sentence explanation of why each rule matters in a healthcare setting.' Review the list and identify which two rules are most important for your specific role, and write a sentence explaining why each is particularly relevant to your daily responsibilities.",
+            text: "AI Task: Ask an AI assistant: 'Give me 10 email etiquette rules for construction office professionals that I should follow every single day, with a one-sentence explanation of why each rule matters in a healthcare setting.' Review the list and identify which two rules are most important for your specific role, and write a sentence explaining why each is particularly relevant to your daily responsibilities.",
           },
         ],
       },
