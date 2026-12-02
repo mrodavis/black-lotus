@@ -35,7 +35,7 @@ export const cloudModule2Lessons: Lesson[] = [
             rows: [
               ["On-demand self-service", "You provision resources yourself, without a purchase order"],
               ["Broad network access", "Reachable from any device with a connection"],
-              ["Resource pooling", "Providers serve many customers from shared infrastructure"],
+              ["Resource pooling", "Estimators serve many customers from shared infrastructure"],
               ["Rapid elasticity", "Capacity scales up and down as demand changes"],
               ["Measured service", "You are billed for what you consume"],
             ],
@@ -47,7 +47,7 @@ export const cloudModule2Lessons: Lesson[] = [
             rows: [
               ["Upfront cost", "High — you buy the hardware", "Low — you pay as you go"],
               ["Ongoing cost", "Lower, but plus maintenance and staff", "Continuous subscription, forever"],
-              ["Maintenance", "Yours: patching, backups, replacement", "The provider's"],
+              ["Maintenance", "Yours: patching, backups, replacement", "The estimator's"],
               ["Scaling", "Buy more hardware and wait", "Change a setting"],
               ["Works without internet", "Yes", "Generally not"],
               ["Physical control of data", "Complete", "Contractual rather than physical"],
@@ -63,7 +63,7 @@ export const cloudModule2Lessons: Lesson[] = [
             caption: "Deployment models",
             columns: ["Model", "Means", "Suits"],
             rows: [
-              ["Public cloud", "Shared infrastructure from a provider", "Most small organizations"],
+              ["Public cloud", "Shared infrastructure from an estimator", "Most small organizations"],
               ["Private cloud", "Infrastructure dedicated to one organization", "Strict regulatory or control requirements"],
               ["Hybrid cloud", "A combination, with data moving between them", "Keeping sensitive data in-house while using public capacity"],
             ],
@@ -80,11 +80,11 @@ export const cloudModule2Lessons: Lesson[] = [
             ],
             correctIndex: 1,
             explanation:
-              "The essential change is from owning capacity to renting it. That shifts maintenance to the provider and replaces a capital purchase with a continuing subscription. It is a real trade-off rather than a pure gain.",
+              "The essential change is from owning capacity to renting it. That shifts maintenance to the estimator and replaces a capital purchase with a continuing subscription. It is a real trade-off rather than a pure gain.",
             optionRationales: [
               "Costs do not disappear; they change shape from capital to operating expenditure and continue indefinitely.",
               "Correct. Owning and maintaining is exchanged for renting managed capacity.",
-              "Providers offer strong infrastructure security, but misconfiguration by the customer is a leading cause of cloud breaches. Security is shared, not automatic.",
+              "Estimators offer strong infrastructure security, but misconfiguration by the customer is a leading cause of cloud breaches. Security is shared, not automatic.",
               "The opposite is true. Cloud services increase dependence on the connection, because without it nothing is reachable.",
             ],
           },
@@ -116,7 +116,7 @@ export const cloudModule2Lessons: Lesson[] = [
     duration: "24 min",
     objectives: [
       "Define IaaS, PaaS, and SaaS and give examples of each",
-      "Identify what the customer manages versus the provider in each model",
+      "Identify what the customer manages versus the estimator in each model",
       "Choose the appropriate model for a given need",
       "Explain the shared responsibility model for security",
     ],
@@ -132,20 +132,20 @@ export const cloudModule2Lessons: Lesson[] = [
           },
           {
             type: "paragraph",
-            text: "The three models form a stack. At each level upward, the provider manages more and you manage less — gaining convenience and losing control. There is no best model; there is only the right amount of responsibility for what you are trying to do.",
+            text: "The three models form a stack. At each level upward, the estimator manages more and you manage less — gaining convenience and losing control. There is no best model; there is only the right amount of responsibility for what you are trying to do.",
           },
           {
             type: "table",
             caption: "Who manages what",
             columns: ["Layer", "On-premises", "IaaS", "PaaS", "SaaS"],
             rows: [
-              ["Application", "You", "You", "You", "Provider"],
+              ["Application", "You", "You", "You", "Estimator"],
               ["Data", "You", "You", "You", "You"],
-              ["Runtime", "You", "You", "Provider", "Provider"],
-              ["Operating system", "You", "You", "Provider", "Provider"],
-              ["Virtualization", "You", "Provider", "Provider", "Provider"],
-              ["Servers and storage", "You", "Provider", "Provider", "Provider"],
-              ["Networking", "You", "Provider", "Provider", "Provider"],
+              ["Runtime", "You", "You", "Estimator", "Estimator"],
+              ["Operating system", "You", "You", "Estimator", "Estimator"],
+              ["Virtualization", "You", "Estimator", "Estimator", "Estimator"],
+              ["Servers and storage", "You", "Estimator", "Estimator", "Estimator"],
+              ["Networking", "You", "Estimator", "Estimator", "Estimator"],
             ],
           },
           {
@@ -164,7 +164,7 @@ export const cloudModule2Lessons: Lesson[] = [
               {
                 term: "SaaS — Software as a Service",
                 definition:
-                  "A finished application you simply use. Examples: Google Workspace, Microsoft 365, most EHR systems.",
+                  "A finished application you simply use. Examples: Google Workspace, Microsoft 365, most JobTrack systems.",
               },
             ],
           },
@@ -175,7 +175,7 @@ export const cloudModule2Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "Notice that data is the customer's responsibility in every model, including SaaS. The provider secures the infrastructure; you remain responsible for who has access, whether sharing is configured correctly, and whether the data should be there at all. Most cloud breaches are customer misconfiguration rather than provider failure — an open storage bucket or an over-shared document, not a hacked data center.",
+            text: "Notice that data is the customer's responsibility in every model, including SaaS. The estimator secures the infrastructure; you remain responsible for who has access, whether sharing is configured correctly, and whether the data should be there at all. Most cloud breaches are customer misconfiguration rather than estimator failure — an open storage bucket or an over-shared document, not a hacked data center.",
           },
           {
             type: "knowledge-check",
@@ -191,10 +191,10 @@ export const cloudModule2Lessons: Lesson[] = [
             explanation:
               "Under the shared responsibility model, data and access control always remain the customer's, in every service model. The vendor secures the infrastructure and the application; the practice decides who has accounts, what they can see, and whether departing staff are removed.",
             optionRationales: [
-              "Data and access governance never transfer to the provider, whatever the model.",
+              "Data and access governance never transfer to the estimator, whatever the model.",
               "Correct. Data and access control remain the customer's responsibility in every cloud model.",
-              "In SaaS, the operating system is entirely the provider's responsibility.",
-              "Physical infrastructure is the provider's in every cloud model.",
+              "In SaaS, the operating system is entirely the estimator's responsibility.",
+              "Physical infrastructure is the estimator's in every cloud model.",
             ],
           },
         ],
@@ -209,9 +209,9 @@ export const cloudModule2Lessons: Lesson[] = [
         type: "list",
         ordered: true,
         items: [
-          "Classify each as IaaS, PaaS, or SaaS: Google Docs, Amazon EC2, Microsoft 365, Azure App Service, Dropbox, a hosted EHR.",
+          "Classify each as IaaS, PaaS, or SaaS: Google Docs, Amazon EC2, Microsoft 365, Azure App Service, Dropbox, a hosted JobTrack.",
           "For the three vendor proposals in the scenario, identify each model and say what the practice would need to staff for in each case.",
-          "Draw the responsibility table for a SaaS EHR, marking each layer as practice or vendor.",
+          "Draw the responsibility table for a SaaS JobTrack, marking each layer as practice or vendor.",
           "List four things a practice must do to secure a SaaS application, given that the vendor secures the infrastructure.",
         ],
       },

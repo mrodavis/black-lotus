@@ -359,10 +359,10 @@ export function numberMarker(format: string | undefined, n: number): string {
 /* Insert sources                                                       */
 /* ------------------------------------------------------------------ */
 
-export const PICTURE_FILES = ["clinic-lobby.jpg", "handwashing.png", "care-team.jpg", "flu-shot.jpg", "harborline-logo.png", "map-to-clinic.png", "front-desk.jpg", "treadmill-room.jpg", "healthy-plate.jpg", "parking-garage.jpg"];
-export const STOCK_IMAGES = ["Nurse taking blood pressure", "Clinic waiting room", "Healthy food plate", "Person jogging in a park", "Hands washing at a sink", "Doctor with a tablet", "Group yoga class", "Person riding a bicycle"];
-export const ONLINE_PICTURES = ["walking-for-health.jpg (Creative Commons)", "stretching-routine.jpg (Creative Commons)", "fresh-vegetables.jpg (Creative Commons)", "swimming-laps.jpg (Creative Commons)"];
-export const SCREEN_WINDOWS = ["Harborline Patient Portal - Microsoft Edge", "Fitness.gov - Microsoft Edge", "Clinic Schedule.xlsx - Excel"];
+export const PICTURE_FILES = ["office-lobby.jpg", "ladder-safety.png", "crew-photo.jpg", "estimate-day.jpg", "harborline-logo.png", "map-to-office.png", "front-desk.jpg", "kitchen-showroom.jpg", "weatherstripping.jpg", "parking-garage.jpg"];
+export const STOCK_IMAGES = ["Electrician testing an outlet", "Showroom", "Finished kitchen", "Worker installing insulation", "Carpenter framing a wall", "Estimator with a tablet", "Crew on a roof", "Person painting a wall"];
+export const ONLINE_PICTURES = ["home-insulation.jpg (Creative Commons)", "gutter-cleaning.jpg (Creative Commons)", "deck-boards.jpg (Creative Commons)", "roof-shingles.jpg (Creative Commons)"];
+export const SCREEN_WINDOWS = ["Harborline Customer Portal - Microsoft Edge", "Energy.gov - Microsoft Edge", "Estimate Day Schedule.xlsx - Excel"];
 export const ICONS: { name: string; glyph: string }[] = [
   { name: "Stethoscope", glyph: "🩺" },
   { name: "Heart", glyph: "❤️" },
@@ -422,15 +422,15 @@ export function splitMasterKey(key: string): [string, string, string | undefined
   return [key.slice(0, dot), part, sub];
 }
 export const isMasterKey = (key: string) => key === "master" || key.startsWith("master.") || key.startsWith("layout:");
-export const VIDEO_FILES = ["handwashing-steps.mp4", "welcome-message.mp4", "check-in-kiosk.mp4", "flu-shot-what-to-expect.mp4"];
+export const VIDEO_FILES = ["ladder-setup-steps.mp4", "welcome-message.mp4", "showroom-kiosk.mp4", "free-estimate-what-to-expect.mp4"];
 export const AUDIO_FILES = ["showroom-music.mp3", "intro-music.mp3", "narration-slide1.m4a", "chime.wav"];
 
 /** Clip lengths in seconds, for Trim and the playback bar. */
 export const MEDIA_SECONDS: Record<string, number> = {
-  "handwashing-steps.mp4": 45,
+  "ladder-setup-steps.mp4": 45,
   "welcome-message.mp4": 75,
-  "check-in-kiosk.mp4": 30,
-  "flu-shot-what-to-expect.mp4": 60,
+  "showroom-kiosk.mp4": 30,
+  "free-estimate-what-to-expect.mp4": 60,
   "showroom-music.mp3": 150,
   "intro-music.mp3": 95,
   "narration-slide1.m4a": 40,

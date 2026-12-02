@@ -33,7 +33,7 @@ export const teamsModule3Lessons: Lesson[] = [
           {
             type: "scenario",
             role: "You are the front office assistant at Harborline Builders.",
-            text: "Maria asks you to join the Patient Experience Committee, a team of nine people from the front desk, clinical staff, and billing who meet monthly to make visits smoother. Between meetings, all of their ideas, decisions, and files live in the team's channels. If you post your ideas in a private chat with Maria, the rest of the committee never sees them.",
+            text: "Maria asks you to join the Customer Experience Committee, a team of nine people from the front desk, field staff, and billing who meet monthly to make visits smoother. Between meetings, all of their ideas, decisions, and files live in the team's channels. If you post your ideas in a private chat with Maria, the rest of the committee never sees them.",
             task: "Join the team, find your way around its channels, and put each message where the team can use it.",
           },
           {
@@ -92,7 +92,7 @@ export const teamsModule3Lessons: Lesson[] = [
             type: "drag-drop",
             mode: "sort",
             title: "Channel or chat?",
-            prompt: "Sort each message for the Patient Experience Committee.",
+            prompt: "Sort each message for the Customer Experience Committee.",
             buckets: [
               { id: "channel", label: "Channel post" },
               { id: "chat", label: "Chat" },
@@ -109,9 +109,9 @@ export const teamsModule3Lessons: Lesson[] = [
           {
             type: "worked-example",
             title: "First day on the committee",
-            task: "Join the Patient Experience Committee and contribute without cluttering it.",
+            task: "Join the Customer Experience Committee and contribute without cluttering it.",
             steps: [
-              { move: "New items › Join team › Patient Experience Committee › Join team.", why: "Joining gives you every channel's history, so you can read what the committee already decided." },
+              { move: "New items › Join team › Customer Experience Committee › Join team.", why: "Joining gives you every channel's history, so you can read what the committee already decided." },
               { move: "Reply to Maria's welcome post in General instead of starting a new post.", why: "She asked new members to introduce themselves under her post. Replies keep every introduction in one place." },
               { move: "Start a post in Ideas with the subject “Wait-time sign.”", why: "Each idea gets its own post and subject, so the committee can discuss it in the replies and find it later." },
               { move: "Ask your work-hours question in a chat with Maria.", why: "It is about your own schedule. The other eight members do not need it." },
@@ -152,7 +152,7 @@ export const teamsModule3Lessons: Lesson[] = [
         type: "list",
         ordered: true,
         items: [
-          "Join the team “Patient Experience Committee.”",
+          "Join the team “Customer Experience Committee.”",
           "Reply to Maria's welcome post in the team's General channel: “Hi all, Alex here from the front desk.”",
           "In the Ideas channel, start a post with the subject “Clipboard station” and the message “A self-serve clipboard station would shorten the check-in line.”",
           "Reply to Omar's idea in the Ideas channel: “Great idea. Reminder texts could include a running-late notice.”",
@@ -195,7 +195,7 @@ export const teamsModule3Lessons: Lesson[] = [
           {
             type: "scenario",
             role: "You are the front office assistant at Harborline Builders.",
-            text: "The Scheduling channel had 40 new posts last week. Five of them were answers to Maria's question about Priya Shah's Friday patients, posted as new posts instead of replies, so Maria could not tell which patients were already called. Two people called the same patient.",
+            text: "The Scheduling channel had 40 new posts last week. Five of them were answers to Maria's question about Priya Shah's Friday customers, posted as new posts instead of replies, so Maria could not tell which customers were already called. Two people called the same customer.",
             task: "Post and reply so the team can see at a glance what is new, what is answered, and who is doing what.",
           },
           {
@@ -222,8 +222,8 @@ export const teamsModule3Lessons: Lesson[] = [
               { id: "reply", label: "Reply to an existing post" },
             ],
             items: [
-              { id: "a", text: "“I'll call the 2:30 and 3:00 patients” (answering Maria's Priya Shah post)", bucket: "reply" },
-              { id: "b", text: "The provider schedule for December is ready", bucket: "post" },
+              { id: "a", text: "“I'll call the 2:30 and 3:00 customers” (answering Maria's Priya Shah post)", bucket: "reply" },
+              { id: "b", text: "The estimator schedule for December is ready", bucket: "post" },
               { id: "c", text: "“The packet looks complete” (about Omar's intake packet post)", bucket: "reply" },
               { id: "d", text: "The phone system will be down for an update tonight", bucket: "post" },
             ],
@@ -244,12 +244,12 @@ export const teamsModule3Lessons: Lesson[] = [
           },
           {
             type: "worked-example",
-            title: "Announcing the staff flu shot clinic",
-            task: "Make sure the whole front office knows about Saturday's flu shot clinic.",
+            title: "Announcing the staff estimate day",
+            task: "Make sure the whole front office knows about Saturday's estimate day.",
             steps: [
-              { move: "Go to Front Office › General and start a post.", why: "General reaches everyone on the team, and the clinic is not about any one topic channel." },
-              { move: "Change the Post type to Announcement and type the headline “Flu Shot Clinic Saturday.”", why: "A large headline is easy to spot when people scroll the channel." },
-              { move: "Type “Staff flu shots are 9:00 AM to noon in Room 5.” and post it.", why: "The details people need, the time and place, are in the first line." },
+              { move: "Go to Front Office › General and start a post.", why: "General reaches everyone on the team, and the office is not about any one topic channel." },
+              { move: "Change the Post type to Announcement and type the headline “Estimate Day Saturday.”", why: "A large headline is easy to spot when people scroll the channel." },
+              { move: "Type “Staff free estimates are 9:00 AM to noon in Room 5.” and post it.", why: "The details people need, the time and place, are in the first line." },
             ],
             result: "An eye-catching post the whole team can find later.",
             takeaway: "Use an announcement for team-wide news; keep everyday updates as normal posts.",
@@ -271,13 +271,13 @@ export const teamsModule3Lessons: Lesson[] = [
               ["Give new posts a clear subject", "Post “Question” or “Help” as a subject"],
               ["Reply under the post you are answering", "Start a new post to answer an old one"],
               ["@mention the person who must act", "@mention everyone on every post"],
-              ["Keep patient details in the EHR", "Post patient names with health information"],
+              ["Keep customer details in JobTrack", "Post customer names with health information"],
             ],
           },
           {
             type: "callout",
             variant: "warning",
-            text: "Everyone on the team can read a standard channel, and some teams include guests from outside Harborline. Never post patient names with health details, dates of birth, or insurance numbers in a channel.",
+            text: "Everyone on the team can read a standard channel, and some teams include guests from outside Harborline. Never post customer names with health details, dates of birth, or insurance numbers in a channel.",
           },
         ],
       },
@@ -286,12 +286,12 @@ export const teamsModule3Lessons: Lesson[] = [
         blocks: [
           {
             type: "knowledge-check",
-            question: "Maria posted asking who can call Priya Shah's Friday patients. You can take two of the calls. What should you do?",
+            question: "Maria posted asking who can call Priya Shah's Friday customers. You can take two of the calls. What should you do?",
             options: ["Start a new post saying you'll take two calls", "Reply under Maria's post and @mention her or the person coordinating", "Send a private chat to every front desk worker", "Edit Maria's post"],
             correctIndex: 1,
             explanation: "A reply keeps the answer with the question, so everyone can see which calls are taken.",
             optionRationales: [
-              "A separate post splits the conversation; this is how two people ended up calling the same patient.",
+              "A separate post splits the conversation; this is how two people ended up calling the same customer.",
               "Correct.",
               "Private chats hide the answer from the rest of the team.",
               "You cannot edit someone else's post.",
@@ -317,7 +317,7 @@ export const teamsModule3Lessons: Lesson[] = [
         type: "list",
         ordered: true,
         items: [
-          "In the Billing Questions channel, start a post with the subject “Card reader” and the message “The card reader at window 2 is offline. Use window 1 for copays today.”",
+          "In the Billing Questions channel, start a post with the subject “Card reader” and the message “The card reader at window 2 is offline. Use window 1 for trip fees today.”",
           "In the Scheduling channel, reply to Omar's post about the intake packet and @mention him: “@Omar Haddad The packet looks complete. Thanks!”",
           "In the Front Office General channel, post an announcement with the headline “New Check-In Hours” and the message “Check-in opens at 7:30 AM starting Monday.”",
           "Turn off notifications for the Staff Events channel.",
@@ -360,7 +360,7 @@ export const teamsModule3Lessons: Lesson[] = [
           {
             type: "scenario",
             role: "You are the front office assistant at Harborline Builders.",
-            text: "Omar asks for the provider schedule for the third time this week. It is in the Scheduling channel, but it was shared in a post two weeks ago and has scrolled out of sight. New hires keep using an old copy of the intake packet they saved to their desktops.",
+            text: "Omar asks for the estimator schedule for the third time this week. It is in the Scheduling channel, but it was shared in a post two weeks ago and has scrolled out of sight. New hires keep using an old copy of the intake packet they saved to their desktops.",
             task: "Use the Shared tab so the team's files are easy to find, and keep the most-used ones at the top.",
           },
           {
@@ -398,8 +398,8 @@ export const teamsModule3Lessons: Lesson[] = [
             task: "Make the schedule and intake packet easy to find, and give the team one place for scheduling tasks.",
             steps: [
               { move: "Open Scheduling › Shared and upload Holiday Coverage Schedule.xlsx.", why: "Uploading to the channel stores the file in the team's SharePoint site, where everyone works on the same copy." },
-              { move: "Point to New Patient Intake Packet.pdf › More options › Pin to top.", why: "The most-used file is first in the list for everyone." },
-              { move: "Point to Provider Schedule - November.xlsx › More options › Copy link, and paste it in your reply to Omar.", why: "A link opens the one real file. Nobody saves another copy to their desktop." },
+              { move: "Point to New Customer Intake Packet.pdf › More options › Pin to top.", why: "The most-used file is first in the list for everyone." },
+              { move: "Point to Estimator Schedule - November.xlsx › More options › Copy link, and paste it in your reply to Omar.", why: "A link opens the one real file. Nobody saves another copy to their desktop." },
               { move: "Select Add a tab (+) › Planner › Add.", why: "Reschedule calls and coverage tasks get a shared plan at the top of the channel instead of getting lost in posts." },
             ],
             result: "The channel's key files are pinned and linkable, and the team has a shared task plan.",
@@ -415,9 +415,9 @@ export const teamsModule3Lessons: Lesson[] = [
               { id: "mine", label: "Your OneDrive or a chat" },
             ],
             items: [
-              { id: "a", text: "The final provider schedule the whole front office uses", bucket: "channel" },
+              { id: "a", text: "The final estimator schedule the whole front office uses", bucket: "channel" },
               { id: "b", text: "Your rough notes from a training session", bucket: "mine" },
-              { id: "c", text: "The approved copay quick reference", bucket: "channel" },
+              { id: "c", text: "The approved trip fee quick reference", bucket: "channel" },
               { id: "d", text: "A draft letter you want Maria to look at before anyone else sees it", bucket: "mine" },
             ],
             explanation: "Files the team relies on belong in the channel. Drafts and personal notes stay in your OneDrive or a small chat until they are ready.",
@@ -455,10 +455,10 @@ export const teamsModule3Lessons: Lesson[] = [
         type: "list",
         ordered: true,
         items: [
-          "Upload “Flu Clinic Flyer.pdf” to the Shared tab of the Front Office General channel.",
-          "Pin “Flu Clinic Flyer.pdf” to the top.",
-          "Copy a link to “Flu Clinic Flyer.pdf.”",
-          "Open “Copay Quick Reference.pdf” on the Billing Questions channel's Shared tab.",
+          "Upload “Estimate Day Flyer.pdf” to the Shared tab of the Front Office General channel.",
+          "Pin “Estimate Day Flyer.pdf” to the top.",
+          "Copy a link to “Estimate Day Flyer.pdf.”",
+          "Open “TripFee Quick Reference.pdf” on the Billing Questions channel's Shared tab.",
           "Close the file and add a Lists tab to the Billing Questions channel.",
         ],
       },

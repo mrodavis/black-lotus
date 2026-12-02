@@ -124,11 +124,11 @@ export default function TechFoundationsPage() {
           { num: 1, slug: "module-1", emoji: "💻", title: "Computers & Operating Systems", description: "Understand hardware, navigate Windows confidently, manage programs, and configure system settings for a professional workstation." },
           { num: 2, slug: "module-2", emoji: "🗂️", title: "File Management & Organization", description: "Create, name, copy, move, and search files and folders with the professional habits that keep an office organized and efficient." },
           { num: 3, slug: "module-3", emoji: "🌐", title: "The Internet & Web Browsing", description: "Navigate the web effectively, research reliably, use browser tools professionally, and browse safely on a work network." },
-          { num: 4, slug: "module-4", emoji: "📧", title: "Professional Email Communication", description: "Write, organize, and manage professional email with the clarity, tone, and efficiency expected in a modern medical office." },
-          { num: 5, slug: "module-5", emoji: "⌨️", title: "Keyboard Skills & Typing Efficiency", description: "Build touch typing habits, master essential Windows shortcuts, and develop the data-entry accuracy that clinical systems demand." },
+          { num: 4, slug: "module-4", emoji: "📧", title: "Professional Email Communication", description: "Write, organize, and manage professional email with the clarity, tone, and efficiency expected in a modern construction office." },
+          { num: 5, slug: "module-5", emoji: "⌨️", title: "Keyboard Skills & Typing Efficiency", description: "Build touch typing habits, master essential Windows shortcuts, and develop the data-entry accuracy that job systems demand." },
           { num: 6, slug: "module-6", emoji: "🖨️", title: "Workplace Hardware & Equipment", description: "Operate, troubleshoot, and maintain the printers, scanners, monitors, and video conferencing hardware of a modern office." },
           { num: 7, slug: "module-7", emoji: "☁️", title: "Cloud Storage & Collaboration", description: "Use OneDrive, SharePoint, and Microsoft Teams to store, share, and collaborate on documents the way modern offices actually work." },
-          { num: 8, slug: "module-8", emoji: "🔐", title: "Cybersecurity Fundamentals", description: "Recognize digital threats, protect accounts with strong passwords and MFA, identify phishing attacks, and handle patient data securely under HIPAA." },
+          { num: 8, slug: "module-8", emoji: "🔐", title: "Cybersecurity Fundamentals", description: "Recognize digital threats, protect accounts with strong passwords and MFA, identify phishing attacks, and handle customer data securely under HIPAA." },
         ].map(({ num, slug, emoji, title, description }) => (
           <ModuleCard
             key={num}

@@ -49,7 +49,7 @@ LESSON 1 – DOING MORE WITH PIVOTTABLES
            },
            {
              type: "tip",
-             text: "Show Values As (right-click a value > Show Values As) reframes numbers without any formula work: % of Grand Total, % of Parent Row, Running Total, or Difference From the previous period. 'Medical supplies are 46% of spending' often lands better than the raw dollar figure.",
+             text: "Show Values As (right-click a value > Show Values As) reframes numbers without any formula work: % of Grand Total, % of Parent Row, Running Total, or Difference From the previous period. 'Job supplies are 46% of spending' often lands better than the raw dollar figure.",
            },
            {
              type: "callout",

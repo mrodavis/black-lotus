@@ -13,67 +13,67 @@ export const outlookModule2Sims: Record<string, SimDefinition[]> = {
       app: "outlook-new",
       title: "Write four clear messages",
       scenario:
-        "Billing needs to know the insurance cards are scanned, Omar needs a high-importance heads-up about Saturday, Priya and Luis need to coordinate the fridge log, and three flu clinic volunteers need a reminder without seeing each other's addresses.",
+        "Billing needs to know the signed contracts are scanned, Omar needs a high-importance heads-up about Saturday, Priya and Luis need to coordinate the fridge log, and three estimate day volunteers need a reminder without seeing each other's addresses.",
       fileName: "Inbox",
       minutes: 8,
       initial: harborline(
         [
-          msg("m1", KEISHA, "Insurance card copies", "Hi Taylor, can you scan the insurance cards for this afternoon's new patients and let me know when they are done? Thanks, Keisha", "2026-10-20T08:20", { to: [ME] }),
-          msg("m2", DENISE, "Flu clinic Saturday", "Taylor, please remind Omar that the flu clinic handouts must be at the front desk by 7:45 AM Saturday. Denise", "2026-10-20T08:05", { to: [ME] }),
+          msg("m1", KEISHA, "Signed contract copies", "Hi Taylor, can you scan the signed contracts for this afternoon's new customers and let me know when they are done? Thanks, Keisha", "2026-10-20T08:20", { to: [ME] }),
+          msg("m2", DENISE, "Estimate day Saturday", "Taylor, please remind Omar that the estimate day handouts must be at the front desk by 7:45 AM Saturday. Denise", "2026-10-20T08:05", { to: [ME] }),
         ],
         {
-          groups: [{ id: "g1", name: "Flu Clinic Volunteers", members: ["sam.lee@example.net", "rosa.diaz@example.net", "kai.nguyen@example.net"] }],
+          groups: [{ id: "g1", name: "Estimate Day Volunteers", members: ["sam.lee@example.net", "rosa.diaz@example.net", "kai.nguyen@example.net"] }],
         },
       ),
       tasks: [
         {
           instruction:
-            'Send a new message to Keisha Grant with a copy (Cc) to Denise Carter. Use the subject "Insurance cards scanned: 3 new patients" and the text "Hi Keisha, I scanned the insurance cards for this afternoon\'s three new patients."',
+            'Send a new message to Keisha Grant with a copy (Cc) to Denise Carter. Use the subject "Contracts scanned: 3 new customers" and the text "Hi Keisha, I scanned the signed contracts for this afternoon\'s three new customers."',
           hint: "Home tab › New mail. Type Keisha in To and pick her. Select Cc and type Denise. Type the subject in Add a subject, type the text, and select Send.",
           steps: [
             OPEN.email,
             { action: { kind: "type", target: "compose.to", value: recipients(KEISHA.email) } },
             { action: { kind: "type", target: "compose.cc", value: recipients(DENISE.email) } },
-            { action: { kind: "type", target: "compose.subject", value: "Insurance cards scanned: 3 new patients" } },
-            mentions("compose.body", "Hi Keisha, I scanned the insurance cards for this afternoon's three new patients.", ["scanned the insurance cards", "three new patients"]),
+            { action: { kind: "type", target: "compose.subject", value: "Contracts scanned: 3 new customers" } },
+            mentions("compose.body", "Hi Keisha, I scanned the signed contracts for this afternoon's three new customers.", ["scanned the signed contracts", "three new customers"]),
             sendStep,
           ],
         },
         {
           instruction:
-            'Send Omar Haddad a message marked High importance, with the subject "Flu clinic Saturday: handouts by 7:45 AM" and the text "Omar, please have the flu clinic handouts at the front desk by 7:45 AM on Saturday."',
+            'Send Omar Haddad a message marked High importance, with the subject "Estimate day Saturday: handouts by 7:45 AM" and the text "Omar, please have the estimate day handouts at the front desk by 7:45 AM on Saturday."',
           hint: "New mail, then Options tab › High importance. Fill in To, the subject and the text, and select Send.",
           steps: [
             OPEN.email,
             { action: { kind: "command", id: "message.importanceHigh" } },
             { action: { kind: "type", target: "compose.to", value: recipients(OMAR.email) } },
-            { action: { kind: "type", target: "compose.subject", value: "Flu clinic Saturday: handouts by 7:45 AM" } },
-            mentions("compose.body", "Omar, please have the flu clinic handouts at the front desk by 7:45 AM on Saturday.", ["7:45 AM", "Saturday"]),
+            { action: { kind: "type", target: "compose.subject", value: "Estimate day Saturday: handouts by 7:45 AM" } },
+            mentions("compose.body", "Omar, please have the estimate day handouts at the front desk by 7:45 AM on Saturday.", ["7:45 AM", "Saturday"]),
             sendStep,
           ],
         },
         {
           instruction:
-            'Send a message to Priya Nair with the subject "Vaccine fridge log binder". In the text, @mention Luis Ortega so he is added to the message: "@Luis Ortega can you bring the fridge log binder to Priya before noon?"',
+            'Send a message to Priya Nair with the subject "Paint room log binder". In the text, @mention Luis Ortega so he is added to the message: "@Luis Ortega can you bring the fridge log binder to Priya before noon?"',
           hint: "New mail, type Priya in To and the subject. In the message text, type @Lu and pick Luis Ortega from the list. Outlook adds him to the To line. Finish the sentence and select Send.",
           steps: [
             OPEN.email,
             { action: { kind: "type", target: "compose.to", value: recipients(PRIYA.email, LUIS.email) } },
-            { action: { kind: "type", target: "compose.subject", value: "Vaccine fridge log binder" } },
+            { action: { kind: "type", target: "compose.subject", value: "Paint room log binder" } },
             mentions("compose.body", "@Luis Ortega can you bring the fridge log binder to Priya before noon?", ["@Luis Ortega", "fridge log binder"]),
             sendStep,
           ],
         },
         {
           instruction:
-            'Remind the three flu clinic volunteers without showing their addresses to each other: send a message To yourself with the "Flu Clinic Volunteers" contact list in Bcc, the subject "Flu clinic reminder: Saturday 8:00 AM", and the text "Thank you for volunteering. Please arrive at 8:00 AM."',
+            'Remind the three estimate day volunteers without showing their addresses to each other: send a message To yourself with the "Estimate Day Volunteers" contact list in Bcc, the subject "Estimate day reminder: Saturday 8:00 AM", and the text "Thank you for volunteering. Please arrive at 8:00 AM."',
           hint: "New mail, then select Bcc at the right end of the To line (or Options tab › Show Bcc). Put your own address in To, type Flu in Bcc and pick the list, then add the subject and text and select Send.",
           steps: [
             OPEN.email,
             { action: { kind: "command", id: "compose.bcc" } },
             { action: { kind: "type", target: "compose.to", value: recipients(ME.email) } },
-            { action: { kind: "type", target: "compose.bcc", value: recipients("Flu Clinic Volunteers") } },
-            { action: { kind: "type", target: "compose.subject", value: "Flu clinic reminder: Saturday 8:00 AM" } },
+            { action: { kind: "type", target: "compose.bcc", value: recipients("Estimate Day Volunteers") } },
+            { action: { kind: "type", target: "compose.subject", value: "Estimate day reminder: Saturday 8:00 AM" } },
             mentions("compose.body", "Thank you for volunteering. Please arrive at 8:00 AM.", ["8:00 AM"]),
             sendStep,
           ],
@@ -92,47 +92,47 @@ export const outlookModule2Sims: Record<string, SimDefinition[]> = {
       fileName: "Inbox",
       minutes: 7,
       initial: harborline([
-        msg("m1", DENISE, "Who can cover Saturday's flu clinic?", "Hi everyone,\n\nWho can cover the flu clinic on Saturday morning? Please reply to me directly, not to the whole list.\n\nDenise", "2026-10-20T08:50", { to: [ME, OMAR, PRIYA, LUIS, KEISHA, HILL] }),
-        msg("m2", PRIYA, "Room 3 supply check", "Luis and Taylor,\n\nRoom 3 is low on gloves and exam table paper. Whoever restocks it, please reply all so we don't both do it.\n\nPriya", "2026-10-20T08:30", { to: [ME, LUIS] }),
-        msg("m3", IMAGING, "Appointment confirmation: MRI referral", "Hello,\n\nThe referred patient is scheduled for an MRI on Thursday at 10:30 AM at Riverside Imaging.\n\nRiverside Imaging Scheduling", "2026-10-20T08:12", { to: [ME], external: true, attachments: [{ name: "MRI Confirmation.pdf", size: "96 KB" }] }),
-        msg("m4", KEISHA, "Question", "Hi Taylor,\n\nDo you know where the copay amount is listed for Metro Property Management visits?\n\nKeisha", "2026-10-19T15:40", { to: [ME] }),
+        msg("m1", DENISE, "Who can cover Saturday's estimate day?", "Hi everyone,\n\nWho can cover the estimate day on Saturday morning? Please reply to me directly, not to the whole list.\n\nDenise", "2026-10-20T08:50", { to: [ME, OMAR, PRIYA, LUIS, KEISHA, HILL] }),
+        msg("m2", PRIYA, "Room 3 supply check", "Luis and Taylor,\n\nRoom 3 is low on gloves and rosin paper. Whoever restocks it, please reply all so we don't both do it.\n\nPriya", "2026-10-20T08:30", { to: [ME, LUIS] }),
+        msg("m3", IMAGING, "Appointment confirmation: panel upgrade", "Hello,\n\nThe referred customer is scheduled for a panel upgrade on Thursday at 10:30 AM at Riverside Electric.\n\nRiverside Electric Scheduling", "2026-10-20T08:12", { to: [ME], external: true, attachments: [{ name: "Panel Upgrade Confirmation.pdf", size: "96 KB" }] }),
+        msg("m4", KEISHA, "Question", "Hi Taylor,\n\nDo you know where the trip fee amount is listed for Metro Property Management visits?\n\nKeisha", "2026-10-19T15:40", { to: [ME] }),
       ]),
       tasks: [
         {
-          instruction: 'Denise sent "Who can cover Saturday\'s flu clinic?" to six people and asked for direct replies. Answer only Denise with "I can cover the flu clinic on Saturday from 8:00 AM to 12:00 PM."',
+          instruction: 'Denise sent "Who can cover Saturday\'s estimate day?" to six people and asked for direct replies. Answer only Denise with "I can cover the estimate day on Saturday from 8:00 AM to 12:00 PM."',
           hint: "Select the message, then Reply (Home tab, or the arrow at the top of the message). Not Reply all. Type the text and select Send.",
           steps: [
             { action: { kind: "command", id: "mail.reply" }, requires: { selection: "msg:m1" }, selectHint: "Select Denise Carter's message first." },
-            mentions("compose.body", "I can cover the flu clinic on Saturday from 8:00 AM to 12:00 PM.", ["Saturday", "8:00 AM"]),
+            mentions("compose.body", "I can cover the estimate day on Saturday from 8:00 AM to 12:00 PM.", ["Saturday", "8:00 AM"]),
             sendStep,
           ],
         },
         {
-          instruction: 'Priya asked for a reply to everyone on "Room 3 supply check". Answer so both Priya and Luis see it: "I restocked the gloves and exam table paper in Room 3."',
+          instruction: 'Priya asked for a reply to everyone on "Room 3 supply check". Answer so both Priya and Luis see it: "I restocked the gloves and rosin paper in Room 3."',
           hint: "Select the message, then Reply all. Type the text and select Send.",
           steps: [
             { action: { kind: "command", id: "mail.replyAll" }, requires: { selection: "msg:m2" }, selectHint: "Select Priya Nair's message first." },
-            mentions("compose.body", "I restocked the gloves and exam table paper in Room 3.", ["restocked", "Room 3"]),
+            mentions("compose.body", "I restocked the gloves and rosin paper in Room 3.", ["restocked", "Room 3"]),
             sendStep,
           ],
         },
         {
-          instruction: 'Forward Riverside Imaging\'s "Appointment confirmation: MRI referral" to Anita Patel with the note "Raj Patel, Riverside Imaging confirmed the MRI for Thursday at 10:30 AM. The confirmation is attached."',
+          instruction: 'Forward Riverside Electric\'s "Appointment confirmation: panel upgrade" to Anita Patel with the note "Raj Patel, Riverside Electric confirmed the panel upgrade for Thursday at 10:30 AM. The confirmation is attached."',
           hint: "Select the message, then Forward. Type Raj Patel in To, type the note above the original message, and select Send. The attachment goes with the forward.",
           steps: [
-            { action: { kind: "command", id: "mail.forward" }, requires: { selection: "msg:m3" }, selectHint: "Select the Riverside Imaging message first." },
+            { action: { kind: "command", id: "mail.forward" }, requires: { selection: "msg:m3" }, selectHint: "Select the Riverside Electric message first." },
             { action: { kind: "type", target: "compose.to", value: recipients(PATEL.email) } },
-            mentions("compose.body", "Raj Patel, Riverside Imaging confirmed the MRI for Thursday at 10:30 AM. The confirmation is attached.", ["Thursday", "10:30 AM"]),
+            mentions("compose.body", "Raj Patel, Riverside Electric confirmed the panel upgrade for Thursday at 10:30 AM. The confirmation is attached.", ["Thursday", "10:30 AM"]),
             sendStep,
           ],
         },
         {
-          instruction: 'Keisha\'s subject is just "Question". Reply to her, change the subject to "RE: Copay amount for Metro Property Management visits", and type "The copay is printed on the front of the insurance card."',
+          instruction: 'Keisha\'s subject is just "Question". Reply to her, change the subject to "RE: TripFee amount for Metro Property Management visits", and type "The trip fee is printed on the front of the signed contract."',
           hint: "Select the message › Reply. Click in the subject line, replace it, type the text, and select Send.",
           steps: [
             { action: { kind: "command", id: "mail.reply" }, requires: { selection: "msg:m4" }, selectHint: "Select Keisha Grant's message \"Question\" first." },
-            { action: { kind: "type", target: "compose.subject", value: "RE: Copay amount for Metro Property Management visits" } },
-            mentions("compose.body", "The copay is printed on the front of the insurance card.", ["copay", "insurance card"]),
+            { action: { kind: "type", target: "compose.subject", value: "RE: TripFee amount for Metro Property Management visits" } },
+            mentions("compose.body", "The trip fee is printed on the front of the signed contract.", ["trip fee", "signed contract"]),
             sendStep,
           ],
         },
@@ -151,12 +151,12 @@ export const outlookModule2Sims: Record<string, SimDefinition[]> = {
       minutes: 7,
       initial: harborline(
         [
-          msg("m1", BRIGHT, "Quote request", "Hello,\n\nPlease send us your request so we can prepare a price quote for exam table paper and gloves.\n\nBrightPath Building Supply", "2026-10-20T08:45", { to: [ME], external: true }),
-          msg("m2", ME, "Insurance card scans", "Keisha, here are the insurance card scans for today's new patients.", "2026-10-20T08:00", {
+          msg("m1", BRIGHT, "Quote request", "Hello,\n\nPlease send us your request so we can prepare a price quote for rosin paper and gloves.\n\nBrightPath Building Supply", "2026-10-20T08:45", { to: [ME], external: true }),
+          msg("m2", ME, "Signed contract scans", "Keisha, here are the signed contract scans for today's new customers.", "2026-10-20T08:00", {
             folder: "drafts",
             read: true,
             to: [KEISHA],
-            draft: { to: [KEISHA.email], cc: [], bcc: [], subject: "Insurance card scans", body: "Keisha, here are the insurance card scans for today's new patients." },
+            draft: { to: [KEISHA.email], cc: [], bcc: [], subject: "Signed contract scans", body: "Keisha, here are the signed contract scans for today's new customers." },
             attachments: [{ name: "Scan0042.pdf", size: "220 KB" }],
           }),
         ],
@@ -164,7 +164,7 @@ export const outlookModule2Sims: Record<string, SimDefinition[]> = {
           files: [
             { name: "Volunteer Schedule.xlsx", size: "24 KB", cloud: true, location: "OneDrive" },
             { name: "Supply Quote Request.docx", size: "41 KB" },
-            { name: "Insurance Card Scans.pdf", size: "310 KB" },
+            { name: "Signed Contract Scans.pdf", size: "310 KB" },
             { name: "Scan0042.pdf", size: "220 KB" },
           ],
         },
@@ -172,13 +172,13 @@ export const outlookModule2Sims: Record<string, SimDefinition[]> = {
       tasks: [
         {
           instruction:
-            'Send Omar Haddad a message with the subject "Flu clinic volunteer schedule" and the text "Please add your name to the volunteer schedule." Share "Volunteer Schedule.xlsx" as a link, not a copy, so you both edit the same file.',
+            'Send Omar Haddad a message with the subject "Estimate day volunteer schedule" and the text "Please add your name to the volunteer schedule." Share "Volunteer Schedule.xlsx" as a link, not a copy, so you both edit the same file.',
           hint: "New mail › Message tab › Attach file › Browse this computer (or OneDrive). Pick Volunteer Schedule.xlsx, choose Share link, and select Attach. Then fill in To, subject and text and select Send.",
           steps: [
             OPEN.email,
             { action: { kind: "dialog", id: "attachFile", values: { file: "Volunteer Schedule.xlsx", attachAs: "Share link" } } },
             { action: { kind: "type", target: "compose.to", value: recipients(OMAR.email) } },
-            { action: { kind: "type", target: "compose.subject", value: "Flu clinic volunteer schedule" } },
+            { action: { kind: "type", target: "compose.subject", value: "Estimate day volunteer schedule" } },
             mentions("compose.body", "Please add your name to the volunteer schedule.", ["volunteer schedule"]),
             sendStep,
           ],
@@ -196,12 +196,12 @@ export const outlookModule2Sims: Record<string, SimDefinition[]> = {
         },
         {
           instruction:
-            'Your draft "Insurance card scans" in Drafts has the wrong file attached. Open the draft, remove "Scan0042.pdf", attach "Insurance Card Scans.pdf" as a copy, and send it.',
-          hint: "Select Drafts in the folder pane and double-click the draft (or select it and choose Open). Select the X on the Scan0042.pdf tile, then Message tab › Attach file › Insurance Card Scans.pdf › Attach as copy › Attach, and select Send.",
+            'Your draft "Signed contract scans" in Drafts has the wrong file attached. Open the draft, remove "Scan0042.pdf", attach "Signed Contract Scans.pdf" as a copy, and send it.',
+          hint: "Select Drafts in the folder pane and double-click the draft (or select it and choose Open). Select the X on the Scan0042.pdf tile, then Message tab › Attach file › Signed Contract Scans.pdf › Attach as copy › Attach, and select Send.",
           steps: [
-            { action: { kind: "command", id: "item.open", value: "msg:m2" }, requires: { selection: "msg:m2" }, selectHint: "Open the Drafts folder and select the draft \"Insurance card scans\"." },
+            { action: { kind: "command", id: "item.open", value: "msg:m2" }, requires: { selection: "msg:m2" }, selectHint: "Open the Drafts folder and select the draft \"Signed contract scans\"." },
             { action: { kind: "command", id: "compose.removeAttachment", value: "Scan0042.pdf" } },
-            { action: { kind: "dialog", id: "attachFile", values: { file: "Insurance Card Scans.pdf", attachAs: "Attach as copy" } } },
+            { action: { kind: "dialog", id: "attachFile", values: { file: "Signed Contract Scans.pdf", attachAs: "Attach as copy" } } },
             sendStep,
           ],
         },
@@ -219,7 +219,7 @@ export const outlookModule2Sims: Record<string, SimDefinition[]> = {
       fileName: "Inbox",
       minutes: 7,
       initial: harborline([
-        msg("m1", IMAGING, "Fax number for referrals", "Hello,\n\nWhat fax number should we use to send referral paperwork to your office?\n\nRiverside Imaging Scheduling", "2026-10-20T08:12", { to: [ME], external: true }),
+        msg("m1", IMAGING, "Fax number for work orders", "Hello,\n\nWhat fax number should we use to send work order paperwork to your office?\n\nRiverside Electric Scheduling", "2026-10-20T08:12", { to: [ME], external: true }),
         msg("m2", DENISE, "Signatures", "Taylor, please set up your email signature today. Use your name, title, the company name and the front desk number. Denise", "2026-10-20T08:00", { to: [ME] }),
       ]),
       tasks: [
@@ -264,12 +264,12 @@ export const outlookModule2Sims: Record<string, SimDefinition[]> = {
         },
         {
           instruction:
-            'Reply to Riverside Imaging\'s "Fax number for referrals". This outside office needs your full contact details, so insert the "Front Desk" signature, type "Our referral fax number is (555) 010-2401.", and send.',
+            'Reply to Riverside Electric\'s "Fax number for work orders". This outside office needs your full contact details, so insert the "Front Desk" signature, type "Our work order fax number is (555) 010-2401.", and send.',
           hint: "Select the message › Reply. Message tab › Signature › Front Desk. Type the text above the signatures and select Send.",
           steps: [
-            { action: { kind: "command", id: "mail.reply" }, requires: { selection: "msg:m1" }, selectHint: "Select the Riverside Imaging message first." },
+            { action: { kind: "command", id: "mail.reply" }, requires: { selection: "msg:m1" }, selectHint: "Select the Riverside Electric message first." },
             { action: { kind: "command", id: "compose.insertSignature", value: "Front Desk" } },
-            mentions("compose.body", "Our referral fax number is (555) 010-2401.", ["(555) 010-2401"]),
+            mentions("compose.body", "Our work order fax number is (555) 010-2401.", ["(555) 010-2401"]),
             sendStep,
           ],
         },
@@ -378,7 +378,7 @@ export const outlookModule2Sims: Record<string, SimDefinition[]> = {
           ],
         },
         {
-          instruction: 'You sent "Lunch order for Friday" to Dr. Marcus Hill instead of Luis. Open it from Sent Items and recall it.',
+          instruction: 'You sent "Lunch order for Friday" to Marcus Hill instead of Luis. Open it from Sent Items and recall it.',
           hint: "Select Sent Items in the folder pane, double-click the message to open it, select Recall Message, and then OK. A Message Recall Report arrives in your Inbox.",
           steps: [
             { action: { kind: "command", id: "item.open", value: "msg:m2" }, requires: { selection: "msg:m2" }, selectHint: "Open Sent Items and select \"Lunch order for Friday\"." },

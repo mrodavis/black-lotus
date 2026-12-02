@@ -6,23 +6,23 @@ export const onedriveModule2Sims: Record<string, SimDefinition[]> = {
     {
       id: "onedrive-m2-uploading-1",
       app: "onedrive",
-      title: "Set up a Referrals folder",
+      title: "Set up a Work Orders folder",
       scenario:
-        "Referral paperwork at Harborline is scattered across email, a USB drive, and printouts. Maria asked you to give it one home in OneDrive and to bring in the Health Fair materials a volunteer handed you.",
+        "Work order paperwork at Harborline is scattered across email, a USB drive, and printouts. Maria asked you to give it one home in OneDrive and to bring in the Home Show materials a volunteer handed you.",
       fileName: "OneDrive",
       minutes: 6,
       initial: work({
         computer: [
-          { name: "Referral Tracking Log.xlsx", size: "38 KB", modified: "10/19/2026 4:02 PM" },
-          { name: "Referral Fax Cover Sheet.docx", size: "21 KB", modified: "10/16/2026 9:15 AM" },
+          { name: "Work Order Tracking Log.xlsx", size: "38 KB", modified: "10/19/2026 4:02 PM" },
+          { name: "Work order Fax Cover Sheet.docx", size: "21 KB", modified: "10/16/2026 9:15 AM" },
           { name: "Lunch Order.docx", size: "12 KB", modified: "10/20/2026 11:30 AM" },
-          { name: "Riverside Imaging Fax Numbers.pdf", size: "64 KB", modified: "10/2/2026 2:47 PM" },
+          { name: "Riverside Electric Fax Numbers.pdf", size: "64 KB", modified: "10/2/2026 2:47 PM" },
           {
-            name: "Health Fair Materials",
+            name: "Home Show Materials",
             folder: true,
             children: [
               { name: "Blood Pressure Handout.pdf", size: "210 KB" },
-              { name: "Health Fair Sign-In Sheet.docx", size: "18 KB" },
+              { name: "Home Show Sign-In Sheet.docx", size: "18 KB" },
               { name: "Table Banner.png", size: "1.4 MB" },
             ],
           },
@@ -31,34 +31,34 @@ export const onedriveModule2Sims: Record<string, SimDefinition[]> = {
       }),
       tasks: [
         {
-          instruction: "In My files, create a folder named “Referrals”.",
-          hint: "Select Create or upload › Folder, type Referrals, then select Create.",
-          steps: [dlg("od.newFolder", { parent: "root", name: "Referrals" })],
+          instruction: "In My files, create a folder named “Work Orders”.",
+          hint: "Select Create or upload › Folder, type Work Orders, then select Create.",
+          steps: [dlg("od.newFolder", { parent: "root", name: "Work Orders" })],
         },
         {
-          instruction: "Open the Referrals folder.",
-          hint: "Select Referrals in the file list.",
+          instruction: "Open the Work Orders folder.",
+          hint: "Select Work Orders in the file list.",
           steps: [go("new1")],
         },
         {
-          instruction: "Upload “Referral Tracking Log.xlsx” and “Referral Fax Cover Sheet.docx” into Referrals in one step.",
-          hint: "Create or upload › Files upload. Click Referral Tracking Log.xlsx, hold Ctrl and click Referral Fax Cover Sheet.docx, then select Open.",
-          steps: [dlg("od.upload", { folder: "new1", file: "Referral Fax Cover Sheet.docx; Referral Tracking Log.xlsx" })],
+          instruction: "Upload “Work Order Tracking Log.xlsx” and “Work order Fax Cover Sheet.docx” into Work Orders in one step.",
+          hint: "Create or upload › Files upload. Click Work Order Tracking Log.xlsx, hold Ctrl and click Work order Fax Cover Sheet.docx, then select Open.",
+          steps: [dlg("od.upload", { folder: "new1", file: "Work order Fax Cover Sheet.docx; Work Order Tracking Log.xlsx" })],
         },
         {
-          instruction: "In Referrals, create a new Word document.",
+          instruction: "In Work Orders, create a new Word document.",
           hint: "Create or upload › Word document.",
           steps: [dlg("od.newFile", { folder: "new1", kind: "Word document" })],
         },
         {
-          instruction: "Rename “Document.docx” to “Referral Phone Log.docx”.",
-          hint: "Select the Document.docx row, select Rename in the command bar, type Referral Phone Log, then select Rename.",
-          steps: [on("new4", "od.rename", { name: "Referral Phone Log.docx" }, "Rename the new Document.docx file.")],
+          instruction: "Rename “Document.docx” to “Work order Phone Log.docx”.",
+          hint: "Select the Document.docx row, select Rename in the command bar, type Work order Phone Log, then select Rename.",
+          steps: [on("new4", "od.rename", { name: "Work order Phone Log.docx" }, "Rename the new Document.docx file.")],
         },
         {
-          instruction: "Go back to My files and upload the whole “Health Fair Materials” folder there.",
-          hint: "Select My files in the left pane, then Create or upload › Folder upload. Select Health Fair Materials, then Upload.",
-          steps: [dlg("od.upload", { folder: "root", file: "Health Fair Materials" })],
+          instruction: "Go back to My files and upload the whole “Home Show Materials” folder there.",
+          hint: "Select My files in the left pane, then Create or upload › Folder upload. Select Home Show Materials, then Upload.",
+          steps: [dlg("od.upload", { folder: "root", file: "Home Show Materials" })],
         },
       ],
     },
@@ -77,10 +77,10 @@ export const onedriveModule2Sims: Record<string, SimDefinition[]> = {
         items: [
           ...baseItems(),
           F("root-scan", "scan0042.pdf", "root", { modified: "October 19", size: "412 KB" }),
-          F("root-release", "Medical Records Release Form.pdf", "root", { modified: "October 15", size: "92 KB" }),
+          F("root-release", "Job Files Release Form.pdf", "root", { modified: "October 15", size: "92 KB" }),
           F("root-financial", "Financial Policy Form.pdf", "root", { modified: "October 15", size: "88 KB" }),
           F("root-telehealth", "Telehealth Consent Form.pdf", "root", { modified: "October 15", size: "79 KB" }),
-          F("root-flyercopy", "Copy of Flu Clinic Flyer.docx", "root", { modified: "October 18", size: "220 KB" }),
+          F("root-flyercopy", "Copy of Estimate Day Flyer.docx", "root", { modified: "October 18", size: "220 KB" }),
         ],
       }),
       tasks: [
@@ -90,8 +90,8 @@ export const onedriveModule2Sims: Record<string, SimDefinition[]> = {
           steps: [on("root-scan", "od.rename", { name: "Northwind Supply Invoice - October.pdf" }, "Select scan0042.pdf first.")],
         },
         {
-          instruction: "Move “Medical Records Release Form”, “Financial Policy Form”, and “Telehealth Consent Form” into the Patient Forms folder in one step.",
-          hint: "Select the round check box on each of the three forms, select Move to, select Patient Forms, then Move here. (You can also drag the selected files onto Patient Forms.)",
+          instruction: "Move “Job Files Release Form”, “Financial Policy Form”, and “Telehealth Consent Form” into the Customer Forms folder in one step.",
+          hint: "Select the round check box on each of the three forms, select Move to, select Customer Forms, then Move here. (You can also drag the selected files onto Customer Forms.)",
           steps: [dlg("od.move", { file: "root-financial,root-release,root-telehealth", folder: "f-forms" })],
         },
         {
@@ -100,9 +100,9 @@ export const onedriveModule2Sims: Record<string, SimDefinition[]> = {
           steps: [dlg("od.copy", { file: "frontdesk-reminder", folder: "f-training" })],
         },
         {
-          instruction: "Back in My files, delete the duplicate “Copy of Flu Clinic Flyer.docx”.",
-          hint: "Select My files, select Copy of Flu Clinic Flyer.docx, select Delete, then confirm.",
-          steps: [on("root-flyercopy", "od.delete", {}, "Select Copy of Flu Clinic Flyer.docx first.")],
+          instruction: "Back in My files, delete the duplicate “Copy of Estimate Day Flyer.docx”.",
+          hint: "Select My files, select Copy of Estimate Day Flyer.docx, select Delete, then confirm.",
+          steps: [on("root-flyercopy", "od.delete", {}, "Select Copy of Estimate Day Flyer.docx first.")],
         },
         {
           instruction: "Create a folder named “Supplies” in My files.",
@@ -141,12 +141,12 @@ export const onedriveModule2Sims: Record<string, SimDefinition[]> = {
         {
           instruction: "Search for “intake”.",
           hint: "Type intake in the Search box at the top and press Enter.",
-          steps: [{ action: { kind: "command", id: "od.search", value: ["intake", "intake form", "new patient intake"] } }],
+          steps: [{ action: { kind: "command", id: "od.search", value: ["intake", "intake form", "new customer intake"] } }],
         },
         {
-          instruction: "Add “New Patient Intake Form.pdf” to your favorites.",
-          hint: "Right-click New Patient Intake Form.pdf (or select More actions …) and select Add to favorites.",
-          steps: [on("forms-intake", "od.favorite", { on: true }, "Add New Patient Intake Form.pdf to favorites.")],
+          instruction: "Add “New Customer Intake Form.pdf” to your favorites.",
+          hint: "Right-click New Customer Intake Form.pdf (or select More actions …) and select Add to favorites.",
+          steps: [on("forms-intake", "od.favorite", { on: true }, "Add New Customer Intake Form.pdf to favorites.")],
         },
         {
           instruction: "Add “Office Phone List.docx” to your favorites too.",

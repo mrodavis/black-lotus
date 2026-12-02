@@ -33,7 +33,7 @@ export default function IntroDatabasePage() {
               Managing Office Data
             </h1>
             <p className="text-xl text-gray-600 leading-relaxed max-w-3xl">
-              Learn to organize, manage, and protect the data that keeps a medical office running —
+              Learn to organize, manage, and protect the data that keeps a construction office running —
               from Excel data tables to Microsoft Access databases, queries, forms, and reports.
             </p>
           </div>
@@ -80,7 +80,7 @@ export default function IntroDatabasePage() {
 
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-12">
         {[
-          { num: 1, slug: "module-1", emoji: "🗃️", title: "Introduction to Data & Databases", description: "Understand what data is, why organized records matter in a medical office, and how the concept of a database solves the problems that paper records and scattered files create." },
+          { num: 1, slug: "module-1", emoji: "🗃️", title: "Introduction to Data & Databases", description: "Understand what data is, why organized records matter in a construction office, and how the concept of a database solves the problems that paper records and scattered files create." },
           { num: 2, slug: "module-2", emoji: "📊", title: "Excel as a Data Tool", description: "Use Microsoft Excel as a powerful data management tool — structure data tables correctly, sort and filter records, write lookup functions, and generate simple reports." },
           { num: 3, slug: "module-3", emoji: "🏛️", title: "Introduction to Microsoft Access", description: "Get started with Microsoft Access — understand what makes it different from Excel, build your first database tables, and enter and edit records in a structured environment." },
           { num: 4, slug: "module-4", emoji: "🔍", title: "Queries, Forms & Reports", description: "Build the three most powerful Access tools — queries that find and analyze data, forms that make data entry easy, and reports that present information professionally." },

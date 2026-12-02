@@ -22,11 +22,11 @@ const TEAM_EDITORS = [
   { email: "lortega@harborlinebuilders.example", role: "Editor" as const },
 ];
 
-/* ---------- Google Docs: the new patient welcome letter ---------- */
+/* ---------- Google Docs: the new customer welcome letter ---------- */
 
 const LETTER_INTRO = "Thank you for choosing Harborline Builders for your care. This letter explains what to expect at your first visit and how billing works.";
-const LETTER_VISIT_REST = " Bring a photo ID, your insurance card, and a list of the medicines you take.";
-const LETTER_BILLING = "We bill your insurance plan for you. Any copay is due at check-in. ";
+const LETTER_VISIT_REST = " Bring a photo ID, your signed contract, and a list of the medicines you take.";
+const LETTER_BILLING = "We bill your insurance plan for you. Any trip fee is due at check-in. ";
 const LETTER_PHONE = "If you have questions about a bill, call our billing office at (555) 234-5678.";
 
 const DRAFT_LETTER: WordPara[] = [
@@ -68,14 +68,14 @@ const REVIEW_LETTER: WordPara[] = [
 /* ---------- Google Sheets: the shared supply log ---------- */
 
 const SUPPLIES: [string, string, number, number][] = [
-  ["Nitrile gloves (box of 100)", "PPE", 12, 8.5],
+  ["Work gloves (box of 100)", "PPE", 12, 8.5],
   ["Surgical masks (box of 50)", "PPE", 10, 6.25],
   ["Copy paper (case)", "Office", 4, 38],
   ["Disinfectant wipes", "Cleaning", 15, 5.75],
-  ["Exam table paper (roll)", "Exam Room", 6, 22],
+  ["Rosin paper (roll)", "Conference Room", 6, 22],
   ["Hand sanitizer (12 oz)", "Cleaning", 20, 3.4],
   ["Printer toner", "Office", 2, 64],
-  ["Tongue depressors (box)", "Exam Room", 5, 4.5],
+  ["Paint stir sticks (box)", "Conference Room", 5, 4.5],
 ];
 
 function supplyCells() {
@@ -108,7 +108,7 @@ export const googleSims: Record<string, SimDefinition[]> = {
       app: "google",
       title: "Set up the welcome letter in a shared Drive folder",
       scenario:
-        "Renee Alvarez, the practice manager, asked you to draft the new patient welcome letter in the team's shared Front Desk folder so the practice owns it. Organize the folder, open the draft, name it clearly, and give it real heading styles before anyone reviews it.",
+        "Renee Alvarez, the practice manager, asked you to draft the new customer welcome letter in the team's shared Front Desk folder so the practice owns it. Organize the folder, open the draft, name it clearly, and give it real heading styles before anyone reviews it.",
       fileName: "My Drive - Google Drive",
       minutes: 6,
       initial: googleDoc({
@@ -119,33 +119,33 @@ export const googleSims: Record<string, SimDefinition[]> = {
         files: [
           { id: "fd1", name: "Front Desk - Shared", kind: "folder", parent: "root", modified: "Oct 14, 2026", sharing: { people: TEAM_EDITORS } },
           { id: "fd2", name: "Training Notes", kind: "folder", parent: "root", modified: "Oct 2, 2026" },
-          { id: "f1", name: "Clinic Hours - Both Sites", kind: "sheet", parent: "root", modified: "Oct 12, 2026" },
+          { id: "f1", name: "Office Hours - Both Sites", kind: "sheet", parent: "root", modified: "Oct 12, 2026" },
           { id: "f2", name: "Welcome Letter Draft", kind: "doc", parent: "fd1", modified: "Oct 19, 2026", modifiedBy: "ralvarez@harborlinebuilders.example", sharing: { people: TEAM_EDITORS }, content: { paragraphs: DRAFT_LETTER } },
           { id: "f3", name: "Staff Phone List", kind: "doc", parent: "fd1", modified: "Sep 30, 2026", owner: "ralvarez@harborlinebuilders.example", sharing: { people: TEAM_EDITORS } },
-          { id: "f4", name: "Flu Clinic Flyer", kind: "slides", parent: "fd1", modified: "Oct 8, 2026", sharing: { people: TEAM_EDITORS } },
-          { id: "f5", name: "Insurance Card Scanning Steps.pdf", kind: "pdf", parent: "fd1", modified: "Aug 21, 2026", size: "212 KB" },
+          { id: "f4", name: "Estimate Day Flyer", kind: "slides", parent: "fd1", modified: "Oct 8, 2026", sharing: { people: TEAM_EDITORS } },
+          { id: "f5", name: "Signed Contract Scanning Steps.pdf", kind: "pdf", parent: "fd1", modified: "Aug 21, 2026", size: "212 KB" },
         ],
       }),
       tasks: [
         {
-          instruction: "In the Front Desk - Shared folder, create a new folder named “Patient Letters”.",
-          hint: "Double-click Front Desk - Shared to open it. Then click New › New folder, type Patient Letters, and click Create.",
-          steps: [{ action: { kind: "type", target: "newfolder:fd1", value: "Patient Letters" } }],
+          instruction: "In the Front Desk - Shared folder, create a new folder named “Customer Letters”.",
+          hint: "Double-click Front Desk - Shared to open it. Then click New › New folder, type Customer Letters, and click Create.",
+          steps: [{ action: { kind: "type", target: "newfolder:fd1", value: "Customer Letters" } }],
         },
         {
-          instruction: "Move the document “Welcome Letter Draft” into the Patient Letters folder.",
-          hint: "Right-click Welcome Letter Draft › Organize › Move, double-click your way to Patient Letters (or click it), and click Move. You can also drag the file onto the folder.",
-          steps: [{ action: { kind: "dialog", id: "g.move", values: { file: "f2", folder: "Patient Letters" } } }],
+          instruction: "Move the document “Welcome Letter Draft” into the Customer Letters folder.",
+          hint: "Right-click Welcome Letter Draft › Organize › Move, double-click your way to Customer Letters (or click it), and click Move. You can also drag the file onto the folder.",
+          steps: [{ action: { kind: "dialog", id: "g.move", values: { file: "f2", folder: "Customer Letters" } } }],
         },
         {
           instruction: "Open “Welcome Letter Draft”.",
-          hint: "Double-click the Patient Letters folder, then double-click Welcome Letter Draft. Right-click › Open with › Open works too. The document opens in a new browser tab.",
+          hint: "Double-click the Customer Letters folder, then double-click Welcome Letter Draft. Right-click › Open with › Open works too. The document opens in a new browser tab.",
           steps: [{ action: { kind: "command", id: "g.open", value: "f2" } }],
         },
         {
-          instruction: "Rename the document “New Patient Welcome - Harborline Builders”.",
+          instruction: "Rename the document “New Customer Welcome - Harborline Builders”.",
           hint: "Click the file name at the top left of the document (or File › Rename), type the new name, and press Enter.",
-          steps: [{ action: { kind: "type", target: "rename:f2", value: "New Patient Welcome - Harborline Builders" } }],
+          steps: [{ action: { kind: "type", target: "rename:f2", value: "New Customer Welcome - Harborline Builders" } }],
         },
         {
           instruction: "Apply the Title style to the first line, “Welcome to Harborline Builders”.",
@@ -191,7 +191,7 @@ export const googleSims: Record<string, SimDefinition[]> = {
       title: "Run the review round on the welcome letter",
       scenario:
         "The welcome letter is drafted. Renee Alvarez needs to comment on it before Friday, and two colleagues have already left suggestions. Share it the right way, work through the feedback, mark the reviewed version, and download a Word copy for the final letterhead layout.",
-      fileName: "New Patient Welcome - Harborline Builders",
+      fileName: "New Customer Welcome - Harborline Builders",
       minutes: 6,
       initial: googleDoc({
         surface: "docs",
@@ -201,15 +201,15 @@ export const googleSims: Record<string, SimDefinition[]> = {
         people: PEOPLE,
         files: [
           { id: "fd1", name: "Front Desk - Shared", kind: "folder", parent: "root", sharing: { people: TEAM_EDITORS } },
-          { id: "fd2", name: "Patient Letters", kind: "folder", parent: "fd1" },
+          { id: "fd2", name: "Customer Letters", kind: "folder", parent: "fd1" },
           {
             id: "f1",
-            name: "New Patient Welcome - Harborline Builders",
+            name: "New Customer Welcome - Harborline Builders",
             kind: "doc",
             parent: "fd2",
             modified: "9:12 AM",
             content: { paragraphs: REVIEW_LETTER },
-            comments: [{ id: "c1", anchor: "p3", author: "Renee Alvarez", time: "9:30 AM Today", text: "Can we tell patients where to park? People ask about it every day." }],
+            comments: [{ id: "c1", anchor: "p3", author: "Renee Alvarez", time: "9:30 AM Today", text: "Can we tell customers where to park? People ask about it every day." }],
             current: { time: "October 20, 9:12 AM", author: "Academy Student" },
             versions: [{ id: "v1", time: "October 19, 4:05 PM", author: "Academy Student", name: "First draft", content: { paragraphs: DRAFT_LETTER } }],
           },
@@ -342,9 +342,9 @@ export const googleSims: Record<string, SimDefinition[]> = {
           steps: [{ action: { kind: "dialog", id: "g.protect", values: { range: "E2:E10", mode: "Restrict who can edit this range" } } }],
         },
         {
-          instruction: "Add a dropdown to B2:B9 with the options “PPE”, “Office”, “Cleaning”, and “Exam Room”, in that order.",
+          instruction: "Add a dropdown to B2:B9 with the options “PPE”, “Office”, “Cleaning”, and “Conference Room”, in that order.",
           hint: "Select B2:B9, then Data › Data validation. Keep Dropdown as the criteria, type each option in its own box (Add another item gives you a fourth box), and click Done.",
-          steps: [{ action: { kind: "dialog", id: "g.validation", values: { range: "B2:B9", criteria: "Dropdown", items: "PPE, Office, Cleaning, Exam Room" } } }],
+          steps: [{ action: { kind: "dialog", id: "g.validation", values: { range: "B2:B9", criteria: "Dropdown", items: "PPE, Office, Cleaning, Conference Room" } } }],
         },
         {
           instruction: "Sort the supply rows (A1:E9, which has a header row) by Total Cost from Z to A, so the most expensive items come first.",
@@ -404,7 +404,7 @@ export const googleSims: Record<string, SimDefinition[]> = {
               theme: "Simple Light",
               slides: [
                 { id: "s1", layout: "Title slide", title: "Hand Hygiene In-Service", subtitle: "Harborline Builders · Staff training, October 2026" },
-                { id: "s2", layout: "Title and body", title: "Why It Matters", body: ["Hands spread most clinic infections", "Clean hands protect patients and staff", "A good hand wash takes 20 seconds"] },
+                { id: "s2", layout: "Title and body", title: "Why It Matters", body: ["Hands spread most office infections", "Clean hands protect customers and staff", "A good hand wash takes 20 seconds"] },
                 { id: "s3", layout: "Title and body", title: "DRAFT - Ideas for later", body: ["Poster contest for the break room?", "Glow germ demonstration"] },
               ],
             },

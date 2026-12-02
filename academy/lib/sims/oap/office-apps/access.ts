@@ -17,7 +17,7 @@ import {
   typed,
   viewSwitch,
 } from "@/components/sim/apps/access/simkit";
-import { patients } from "@/lib/sims/access/harborline";
+import { customers } from "@/lib/sims/access/harborline";
 
 /*
  * Office Productivity Applications, Module 8: Database Applications with Access.
@@ -26,34 +26,34 @@ import { patients } from "@/lib/sims/access/harborline";
 
 const SAVE_HINT = "Press Ctrl+S (or File › Save), type the name in the Save As box, and click OK.";
 
-/** The old flat list: one row per appointment, patient details retyped on every row. */
+/** The old flat list: one row per appointment, customer details retyped on every row. */
 const appointmentList = (): AccTable =>
   table(
     "AppointmentList",
-    [fld.auto("ApptID"), fld.text("PatientName", 60), fld.text("Address", 120), fld.text("Phone", 14), fld.date("ApptDate"), fld.text("Provider", 30), fld.text("Reason", 60)],
+    [fld.auto("ApptID"), fld.text("CustomerName", 60), fld.text("Address", 120), fld.text("Phone", 14), fld.date("ApptDate"), fld.text("Estimator", 30), fld.text("Reason", 60)],
     [
-      [1, "Jane Okafor", "45 Lincoln Pl, Brooklyn NY 11217", "(718) 555-0116", "2026-03-02", "Dr. Walsh", "Annual physical"],
-      [2, "Marcus Bell", "310 Fulton St, Brooklyn NY 11201", "(347) 555-0128", "2026-03-04", "Dr. Rivera", "Follow-up"],
-      [3, "Jane Okafor", "45 Lincoln Pl, Brooklyn NY 11217", "(718) 555-0116", "2026-04-15", "Dr. Walsh", "Sick visit"],
-      [4, "Ana Lima", "88 Court St, Brooklyn NY 11201", "(917) 555-0171", "2026-04-20", "Dr. Chen", "Consultation"],
-      [5, "Jane Okafor", "45 Lincoln Pl, Brooklyn NY 11217", "(718) 555-0116", "2026-05-27", "Dr. Walsh", "Follow-up"],
-      [6, "Marcus Bell", "310 Fulton St, Brooklyn NY 11201", "(347) 555-0128", "2026-06-10", "Dr. Rivera", "Follow-up"],
-      [7, "Jane Okafor", "1200 Ocean Ave, Brooklyn NY 11230", "(718) 555-0116", "2026-07-08", "Dr. Walsh", "Follow-up"],
-      [8, "Ana Lima", "88 Court St, Brooklyn NY 11201", "(917) 555-0171", "2026-08-19", "Dr. Chen", "Follow-up"],
-      [9, "Jane Okafor", "45 Lincoln Pl, Brooklyn NY 11217", "(718) 555-0116", "2026-09-23", "Dr. Walsh", "Sick visit"],
-      [10, "Marcus Bell", "310 Fulton St, Brooklyn NY 11201", "(347) 555-0128", "2026-10-05", "Dr. Rivera", "Annual physical"],
+      [1, "Jane Okafor", "45 Lincoln Pl, Freeport NY 11217", "(516) 555-0116", "2026-03-02", "Karen Walsh", "Yearly checkup"],
+      [2, "Marcus Bell", "310 Fulton St, Freeport NY 11201", "(516) 555-0128", "2026-03-04", "Daniel Rivera", "Follow-up"],
+      [3, "Jane Okafor", "45 Lincoln Pl, Freeport NY 11217", "(516) 555-0116", "2026-04-15", "Karen Walsh", "Repair call"],
+      [4, "Ana Lima", "88 Court St, Freeport NY 11201", "(516) 555-0171", "2026-04-20", "Sarah Chen", "Design Consult"],
+      [5, "Jane Okafor", "45 Lincoln Pl, Freeport NY 11217", "(516) 555-0116", "2026-05-27", "Karen Walsh", "Follow-up"],
+      [6, "Marcus Bell", "310 Fulton St, Freeport NY 11201", "(516) 555-0128", "2026-06-10", "Daniel Rivera", "Follow-up"],
+      [7, "Jane Okafor", "1200 Ocean Ave, Freeport NY 11230", "(516) 555-0116", "2026-07-08", "Karen Walsh", "Follow-up"],
+      [8, "Ana Lima", "88 Court St, Freeport NY 11201", "(516) 555-0171", "2026-08-19", "Sarah Chen", "Follow-up"],
+      [9, "Jane Okafor", "45 Lincoln Pl, Freeport NY 11217", "(516) 555-0116", "2026-09-23", "Karen Walsh", "Repair call"],
+      [10, "Marcus Bell", "310 Fulton St, Freeport NY 11201", "(516) 555-0128", "2026-10-05", "Daniel Rivera", "Yearly checkup"],
     ],
   );
 
-/** A coworker's first attempt at a Patients table: no primary key yet, and Address holds four facts. */
-const draftPatients = (): AccTable =>
+/** A coworker's first attempt at a Customers table: no primary key yet, and Address holds four facts. */
+const draftCustomers = (): AccTable =>
   table(
-    "Patients",
-    [fld.num("PatientID"), fld.text("LastName", 50), fld.text("FirstName", 50), fld.text("Address", 120), fld.text("Phone", 14)],
+    "Customers",
+    [fld.num("CustomerID"), fld.text("LastName", 50), fld.text("FirstName", 50), fld.text("Address", 120), fld.text("Phone", 14)],
     [
-      [1, "Okafor", "Jane", "1200 Ocean Ave, Brooklyn NY 11230", "(718) 555-0116"],
-      [2, "Bell", "Marcus", "310 Fulton St, Brooklyn NY 11201", "(347) 555-0128"],
-      [3, "Lima", "Ana", "88 Court St, Brooklyn NY 11201", "(917) 555-0171"],
+      [1, "Okafor", "Jane", "1200 Ocean Ave, Freeport NY 11230", "(516) 555-0116"],
+      [2, "Bell", "Marcus", "310 Fulton St, Freeport NY 11201", "(516) 555-0128"],
+      [3, "Lima", "Ana", "88 Court St, Freeport NY 11201", "(516) 555-0171"],
     ],
     { pk: [] },
   );
@@ -61,41 +61,41 @@ const draftPatients = (): AccTable =>
 const splitAppointments = (): AccTable =>
   table(
     "Appointments",
-    [fld.auto("ApptID"), fld.num("PatientID"), fld.date("ApptDate"), fld.text("Provider", 30), fld.text("Reason", 60)],
+    [fld.auto("ApptID"), fld.num("CustomerID"), fld.date("ApptDate"), fld.text("Estimator", 30), fld.text("Reason", 60)],
     [
-      [1, 1, "2026-03-02", "Dr. Walsh", "Annual physical"],
-      [2, 2, "2026-03-04", "Dr. Rivera", "Follow-up"],
-      [3, 1, "2026-04-15", "Dr. Walsh", "Sick visit"],
-      [4, 3, "2026-04-20", "Dr. Chen", "Consultation"],
-      [5, 1, "2026-05-27", "Dr. Walsh", "Follow-up"],
+      [1, 1, "2026-03-02", "Karen Walsh", "Yearly checkup"],
+      [2, 2, "2026-03-04", "Daniel Rivera", "Follow-up"],
+      [3, 1, "2026-04-15", "Karen Walsh", "Repair call"],
+      [4, 3, "2026-04-20", "Sarah Chen", "Design Consult"],
+      [5, 1, "2026-05-27", "Karen Walsh", "Follow-up"],
     ],
   );
 
 const flatList = appointmentList();
 
-const windowPatients = patients();
-const patientEntry = (): AccForm => ({
-  name: "Patient Entry",
-  recordSource: "Patients",
+const windowCustomers = customers();
+const customerEntry = (): AccForm => ({
+  name: "Customer Entry",
+  recordSource: "Customers",
   layout: "Columnar",
   controls: [
-    { id: "Title", kind: "label", caption: "Patient Entry", section: "Form Header", order: 0, fontSize: 18 },
-    ...["PatientID", "LastName", "FirstName", "DateOfBirth", "Phone", "City", "InsurancePlan"].map((f, i) => ({ id: f, kind: "textbox" as const, source: f, label: f, section: "Detail", order: i + 1 })),
+    { id: "Title", kind: "label", caption: "Customer Entry", section: "Form Header", order: 0, fontSize: 18 },
+    ...["CustomerID", "LastName", "FirstName", "DateOfBirth", "Phone", "City", "LeadSource"].map((f, i) => ({ id: f, kind: "textbox" as const, source: f, label: f, section: "Detail", order: i + 1 })),
   ],
   saved: true,
   allowAdditions: true,
   navigationButtons: true,
 });
-const patientList = (): AccReport => ({
-  name: "Patient List",
-  recordSource: "Patients",
+const customerList = (): AccReport => ({
+  name: "Customer List",
+  recordSource: "Customers",
   fields: ["LastName", "FirstName", "Phone", "City"],
   sorts: [{ field: "LastName", dir: "asc" }],
   layout: "Tabular",
   orientation: "Portrait",
   pageSize: "Letter",
   margins: "Normal",
-  title: "Patient List",
+  title: "Customer List",
   pageNumbers: { format: "Page N of M", position: "Bottom of Page [Footer]", align: "Right" },
   dateTime: { date: "Long Date" },
   saved: true,
@@ -103,11 +103,11 @@ const patientList = (): AccReport => ({
 const brooklynQuery = (): AccQuery => ({
   name: "Query1",
   type: "Select",
-  tables: ["Patients"],
+  tables: ["Customers"],
   cols: [
-    { field: "LastName", table: "Patients", show: true, sort: "Ascending" },
-    { field: "FirstName", table: "Patients", show: true },
-    { field: "City", table: "Patients", show: true, criteria: '"Brooklyn"' },
+    { field: "LastName", table: "Customers", show: true, sort: "Ascending" },
+    { field: "FirstName", table: "Customers", show: true },
+    { field: "City", table: "Customers", show: true, criteria: '"Freeport"' },
   ],
   saved: true,
 });
@@ -125,15 +125,15 @@ export const accessSims: Record<string, SimDefinition[]> = {
       app: "access",
       title: "Store each fact once",
       scenario:
-        "The old appointment list repeats a patient's address on every visit, and Jane Okafor now has two different addresses on file. You look at the repetition, let Access suggest a split, and finish the Patients table a coworker started.",
-      fileName: "Harborline_Patients.accdb",
+        "The old appointment list repeats a customer's address on every visit, and Jane Okafor now has two different addresses on file. You look at the repetition, let Access suggest a split, and finish the Customers table a coworker started.",
+      fileName: "Harborline_Customers.accdb",
       minutes: 7,
-      initial: accessDoc({ tables: [flatList, draftPatients(), splitAppointments()], open: [{ id: "table:AppointmentList", kind: "table", name: "AppointmentList", view: "Datasheet View" }], active: "table:AppointmentList" }),
+      initial: accessDoc({ tables: [flatList, draftCustomers(), splitAppointments()], open: [{ id: "table:AppointmentList", kind: "table", name: "AppointmentList", view: "Datasheet View" }], active: "table:AppointmentList" }),
       tasks: [
         {
-          instruction: "Sort the AppointmentList table by PatientName from A to Z, so each patient's repeated rows sit together.",
-          hint: "Click any cell in the PatientName column, then Home › Sort & Filter › Ascending.",
-          steps: [cmd("home.sortAsc", undefined, { requires: { selection: colSel(flatList, "PatientName") }, selectHint: "Click a cell in the PatientName column first." })],
+          instruction: "Sort the AppointmentList table by CustomerName from A to Z, so each customer's repeated rows sit together.",
+          hint: "Click any cell in the CustomerName column, then Home › Sort & Filter › Ascending.",
+          steps: [cmd("home.sortAsc", undefined, { requires: { selection: colSel(flatList, "CustomerName") }, selectHint: "Click a cell in the CustomerName column first." })],
         },
         {
           instruction: "Run the Table Analyzer on the AppointmentList table and let the wizard decide which fields go in which tables.",
@@ -141,18 +141,18 @@ export const accessSims: Record<string, SimDefinition[]> = {
           steps: [dlg("backstage:analyzeTable", { table: "AppointmentList", decision: "Yes, let the wizard decide." })],
         },
         {
-          instruction: "Open the Patients table in Design View and set PatientID as the primary key.",
-          hint: "Right-click Patients in the Navigation Pane and choose Design View. Click the PatientID row, then Table Design › Tools › Primary Key.",
+          instruction: "Open the Customers table in Design View and set CustomerID as the primary key.",
+          hint: "Right-click Customers in the Navigation Pane and choose Design View. Click the CustomerID row, then Table Design › Tools › Primary Key.",
           steps: [
-            openIn("table", "Patients", "Design View"),
-            cmd("design.primaryKey", undefined, { requires: { selection: designField("Patients", "PatientID") }, selectHint: "Click the PatientID row first." }),
+            openIn("table", "Customers", "Design View"),
+            cmd("design.primaryKey", undefined, { requires: { selection: designField("Customers", "CustomerID") }, selectHint: "Click the CustomerID row first." }),
           ],
         },
         {
           instruction: "Address holds the street, city, state and ZIP code in one field. Add three new Short Text fields named City, State and ZIP so each fact can have its own field.",
           hint: "Click the first empty Field Name cell, type City, and press Enter. Do the same for State and ZIP. Short Text is the default data type.",
           anyOrder: true,
-          steps: [typed("fname:Patients.new", "City"), typed("fname:Patients.new", "State"), typed("fname:Patients.new", "ZIP")],
+          steps: [typed("fname:Customers.new", "City"), typed("fname:Customers.new", "State"), typed("fname:Customers.new", "ZIP")],
         },
         {
           instruction: "Save the table design.",
@@ -160,11 +160,11 @@ export const accessSims: Record<string, SimDefinition[]> = {
           steps: [saveObj()],
         },
         {
-          instruction: "Link the tables: relate PatientID in Patients to PatientID in Appointments with referential integrity enforced.",
-          hint: "Database Tools › Relationships › Relationships. Add Patients and Appointments, drag PatientID from Patients onto PatientID in Appointments, check Enforce Referential Integrity, and click Create.",
+          instruction: "Link the tables: relate CustomerID in Customers to CustomerID in Appointments with referential integrity enforced.",
+          hint: "Database Tools › Relationships › Relationships. Add Customers and Appointments, drag CustomerID from Customers onto CustomerID in Appointments, check Enforce Referential Integrity, and click Create.",
           steps: [
             cmd("dbtools.relationships"),
-            dlg("backstage:editRelationship", { table: "Patients", field: "PatientID", relatedTable: "Appointments", relatedField: "PatientID", enforce: true }),
+            dlg("backstage:editRelationship", { table: "Customers", field: "CustomerID", relatedTable: "Appointments", relatedField: "CustomerID", enforce: true }),
           ],
         },
       ],
@@ -180,38 +180,38 @@ export const accessSims: Record<string, SimDefinition[]> = {
         "You are opening the Harborline Builders database for the first time. You learn what each object in the Navigation Pane does by opening a table, a form and a report, and you tidy up one badly named query.",
       fileName: "Harborline_Practice.accdb",
       minutes: 6,
-      initial: accessDoc({ tables: [windowPatients], forms: [patientEntry()], reports: [patientList()], queries: [brooklynQuery()] }),
+      initial: accessDoc({ tables: [windowCustomers], forms: [customerEntry()], reports: [customerList()], queries: [brooklynQuery()] }),
       tasks: [
         {
-          instruction: "Open the Patients table in Datasheet View, then switch it to Design View to see its structure.",
-          hint: "Double-click Patients in the Navigation Pane. Then Home › Views › View › Design View.",
-          steps: [openObj("table", "Patients"), viewSwitch("Design View")],
+          instruction: "Open the Customers table in Datasheet View, then switch it to Design View to see its structure.",
+          hint: "Double-click Customers in the Navigation Pane. Then Home › Views › View › Design View.",
+          steps: [openObj("table", "Customers"), viewSwitch("Design View")],
         },
         {
-          instruction: "Close the Patients table.",
-          hint: "Click the X at the right end of the Patients tab, or press Ctrl+W.",
+          instruction: "Close the Customers table.",
+          hint: "Click the X at the right end of the Customers tab, or press Ctrl+W.",
           steps: [cmd("tab.close")],
         },
         {
-          instruction: "Open the Patient Entry form and go to the last record.",
-          hint: "Double-click Patient Entry in the Navigation Pane, then click Last record on the navigation bar at the bottom of the form.",
-          steps: [openObj("form", "Patient Entry"), cmd("record.nav", "Last")],
+          instruction: "Open the Customer Entry form and go to the last record.",
+          hint: "Double-click Customer Entry in the Navigation Pane, then click Last record on the navigation bar at the bottom of the form.",
+          steps: [openObj("form", "Customer Entry"), cmd("record.nav", "Last")],
         },
         {
-          instruction: "Use the form to add a new patient: LastName Banerjee, FirstName Asha, DateOfBirth 4/9/1991.",
+          instruction: "Use the form to add a new customer: LastName Banerjee, FirstName Asha, DateOfBirth 4/9/1991.",
           hint: "Click New (blank) record on the navigation bar, type each value, and press Tab to move to the next box.",
           anyOrder: true,
-          steps: [cell("Patients", "r13", "LastName", "Banerjee"), cell("Patients", "r13", "FirstName", "Asha"), cell("Patients", "r13", "DateOfBirth", "4/9/1991")],
+          steps: [cell("Customers", "r13", "LastName", "Banerjee"), cell("Customers", "r13", "FirstName", "Asha"), cell("Customers", "r13", "DateOfBirth", "4/9/1991")],
         },
         {
-          instruction: "Open the Patient List report in Print Preview.",
-          hint: "Right-click Patient List in the Navigation Pane and choose Print Preview.",
-          steps: [openIn("report", "Patient List", "Print Preview")],
+          instruction: "Open the Customer List report in Print Preview.",
+          hint: "Right-click Customer List in the Navigation Pane and choose Print Preview.",
+          steps: [openIn("report", "Customer List", "Print Preview")],
         },
         {
-          instruction: "Rename the query Query1 to Brooklyn Patients.",
-          hint: "Right-click Query1 in the Navigation Pane, choose Rename, type Brooklyn Patients, and press Enter.",
-          steps: [typed("nav:query:Query1", "Brooklyn Patients")],
+          instruction: "Rename the query Query1 to Freeport Customers.",
+          hint: "Right-click Query1 in the Navigation Pane, choose Rename, type Freeport Customers, and press Enter.",
+          steps: [typed("nav:query:Query1", "Freeport Customers")],
         },
       ],
     },
@@ -246,7 +246,7 @@ export const accessSims: Record<string, SimDefinition[]> = {
         {
           instruction: "Add a Category field (Short Text) with the default value Medical.",
           hint: "Type Category in the next empty Field Name cell. In Field Properties, type Medical in Default Value.",
-          steps: [typed("fname:Table1.new", "Category"), prop("Default Value", ['"Medical"', "Medical"], designField("Table1", "Category"), "Click the Category row first.")],
+          steps: [typed("fname:Table1.new", "Category"), prop("Default Value", ['"Jobsite"', "Jobsite"], designField("Table1", "Category"), "Click the Category row first.")],
         },
         {
           instruction: "Add Quantity (Number), UnitCost (Currency) and LastOrdered (Date/Time).",

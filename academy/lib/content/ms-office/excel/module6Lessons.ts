@@ -467,7 +467,7 @@ export const excelModule6Lessons: Lesson[] = [
          },
          {
            type: "tip",
-           text: "Title the chart with the finding, not the subject. 'Medical supply spending rose 18% in Q3' does the interpretive work for the reader. 'Supply Spending by Quarter' leaves them to work it out, and some will reach the wrong conclusion.",
+           text: "Title the chart with the finding, not the subject. 'Building supply spending rose 18% in Q3' does the interpretive work for the reader. 'Supply Spending by Quarter' leaves them to work it out, and some will reach the wrong conclusion.",
          },
        ],
      },

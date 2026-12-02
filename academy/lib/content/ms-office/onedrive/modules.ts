@@ -44,7 +44,7 @@ export const onedriveModules: OneDriveModule[] = [
     moduleSlug: "module-3",
     title: "Sharing and Collaboration",
     emoji: "🤝",
-    description: "Share with the right permission and the right kind of link, manage and remove access, and co-author with comments and @mentions. Patient information is never shared with an Anyone link.",
+    description: "Share with the right permission and the right kind of link, manage and remove access, and co-author with comments and @mentions. Customer information is never shared with an Anyone link.",
     lessons: onedriveModule3Lessons,
     level: "Beginner",
     estimatedMinutes: 50,

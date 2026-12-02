@@ -177,7 +177,7 @@ export const onedriveModule4Lessons: Lesson[] = [
           {
             type: "scenario",
             role: "You cleaned up My files at the end of a long day.",
-            text: "This morning the flu clinic team can't find the flyer. While tidying yesterday you selected one file too many and deleted it, along with the vendor contacts list and a folder of health fair photos.",
+            text: "This morning the estimate day team can't find the flyer. While tidying yesterday you selected one file too many and deleted it, along with the vendor contacts list and a folder of home show photos.",
             task: "Get back what you deleted by mistake, and permanently remove only what you are sure nobody needs.",
           },
           {
@@ -223,9 +223,9 @@ export const onedriveModule4Lessons: Lesson[] = [
               { id: "purge", label: "Delete permanently" },
             ],
             items: [
-              { id: "a", text: "The flu clinic flyer the team is looking for", bucket: "restore" },
+              { id: "a", text: "The estimate day flyer the team is looking for", bucket: "restore" },
               { id: "b", text: "A duplicate you made by accident: Old Fax Cover Sheet (copy)", bucket: "purge" },
-              { id: "c", text: "A folder of health fair photos you deleted by mistake", bucket: "restore" },
+              { id: "c", text: "A folder of home show photos you deleted by mistake", bucket: "restore" },
               { id: "d", text: "A work file you found and removed from your personal OneDrive", bucket: "purge" },
             ],
             explanation: "Restore anything someone might need. Permanently delete only when you are sure, for example an accidental duplicate, or a copy that should never have been in that account.",
@@ -467,7 +467,7 @@ export const onedriveModule4Lessons: Lesson[] = [
           {
             type: "scenario",
             role: "You use OneDrive at work and at home.",
-            text: "An email says Maria Santos shared Payroll Update.pdf with you and asks you to sign in to view it. The sender's address is maria.santos@harborline-files.example, not Harborline's real domain. At home, you also want somewhere safer than a regular folder for scans of your own ID and insurance card.",
+            text: "An email says Maria Santos shared Payroll Update.pdf with you and asks you to sign in to view it. The sender's address is maria.santos@harborline-files.example, not Harborline's real domain. At home, you also want somewhere safer than a regular folder for scans of your own ID and signed contract.",
             task: "Protect your accounts, check suspicious sharing emails safely, and use Personal Vault for your own sensitive documents.",
           },
           {
@@ -512,7 +512,7 @@ export const onedriveModule4Lessons: Lesson[] = [
         blocks: [
           {
             type: "paragraph",
-            text: "Personal Vault is a protected folder in a personal OneDrive (it isn't available in work or school accounts). To open it you verify your identity again, with a code sent by text or email or with the Microsoft Authenticator app. On the web it locks itself after 20 minutes of inactivity; in the mobile app it locks after 3 minutes by default. Without a Microsoft 365 subscription you can keep up to three files in it; with Microsoft 365 Basic, Personal, or Family you can keep as many as your storage allows. Use it for your own sensitive documents: a copy of your ID, insurance cards, tax forms. It is never a place for work files or patient information.",
+            text: "Personal Vault is a protected folder in a personal OneDrive (it isn't available in work or school accounts). To open it you verify your identity again, with a code sent by text or email or with the Microsoft Authenticator app. On the web it locks itself after 20 minutes of inactivity; in the mobile app it locks after 3 minutes by default. Without a Microsoft 365 subscription you can keep up to three files in it; with Microsoft 365 Basic, Personal, or Family you can keep as many as your storage allows. Use it for your own sensitive documents: a copy of your ID, signed contracts, tax forms. It is never a place for work files or customer information.",
           },
           {
             type: "worked-example",

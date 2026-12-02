@@ -4,16 +4,16 @@ import type { PptSlide, SimDefinition } from "@/types/sim";
 
 const briefing: PptSlide[] = [
   { id: "s1", layout: "Title Slide", title: "October All-Staff Briefing", subtitle: "Harborline Builders" },
-  { id: "s2", layout: "Title and Content", title: "What's New This Month", body: ["Patient portal goes live October 27", "Flu shot clinic every Tuesday", "Parking garage level 2 reopens"] },
-  { id: "s3", layout: "Title and Content", title: "Flu Shot Clinic", body: ["Tuesdays, 8:00 AM to 12:00 PM", "Walk-ins welcome", "Staff flu shots are free"] },
-  { id: "s4", layout: "Two Content", title: "Front Desk Reminders", body: ["Verify insurance at every visit", "Scan a photo ID"], body2: ["Confirm the phone number", "Offer portal sign-up"] },
+  { id: "s2", layout: "Title and Content", title: "What's New This Month", body: ["Customer portal goes live October 27", "Estimate day every Tuesday", "Parking garage level 2 reopens"] },
+  { id: "s3", layout: "Title and Content", title: "Estimate Day", body: ["Tuesdays, 8:00 AM to 12:00 PM", "Walk-ins welcome", "Bring photos or measurements"] },
+  { id: "s4", layout: "Two Content", title: "Front Desk Reminders", body: ["Confirm the job address", "Scan a photo ID"], body2: ["Confirm the phone number", "Offer portal sign-up"] },
   { id: "s5", layout: "Title Only", title: "Questions?" },
 ];
 
 const orientation: PptSlide[] = [
   { id: "s1", layout: "Title Slide", title: "New Staff Orientation", subtitle: "Harborline Builders" },
-  { id: "s2", layout: "Title and Content", title: "Your First Day", body: ["Badge photo at 8:30 AM", "Meet your supervisor", "Tour the clinic"] },
-  { id: "s3", layout: "Title and Content", title: "Our Clinic Hours", body: ["Monday to Friday: 8:00 AM to 6:00 PM", "Saturday: 9:00 AM to 1:00 PM", "Closed Sundays and holidays"] },
+  { id: "s2", layout: "Title and Content", title: "Your First Day", body: ["Badge photo at 8:30 AM", "Meet your supervisor", "Tour the office"] },
+  { id: "s3", layout: "Title and Content", title: "Our Office Hours", body: ["Monday to Friday: 8:00 AM to 6:00 PM", "Saturday: 9:00 AM to 1:00 PM", "Closed Sundays and holidays"] },
   { id: "s4", layout: "Title and Content", title: "Old Parking Rules", body: ["Park on Maple Street", "Get a permit from the front desk"] },
   { id: "s5", layout: "Title and Content", title: "Who to Call", body: ["IT Help Desk: ext. 4100", "Human Resources: ext. 4200", "Facilities: ext. 4300"] },
 ];
@@ -89,8 +89,8 @@ export const pptModule1Sims: Record<string, SimDefinition[]> = {
         active: "s1",
         slides: [
           { id: "s1", layout: "Title Slide", title: "Q3 Staff Meeting", subtitle: "Harborline Builders · October 2026" },
-          { id: "s2", layout: "Title and Content", title: "Quarter at a Glance", body: ["Patient visits up 9%", "Average wait time: 14 minutes", "Portal sign-ups: 1,240"] },
-          { id: "s3", layout: "Title and Content", title: "Coming in Q4", body: ["Flu season staffing plan", "New check-in kiosks", "Holiday schedule"] },
+          { id: "s2", layout: "Title and Content", title: "Quarter at a Glance", body: ["Completed jobs up 9%", "Average estimate turnaround: 3 days", "Portal sign-ups: 1,240"] },
+          { id: "s3", layout: "Title and Content", title: "Coming in Q4", body: ["Storm season staffing plan", "New online scheduling", "Holiday schedule"] },
           { id: "s4", layout: "Title Only", title: "Thank You" },
         ],
       },
@@ -170,7 +170,7 @@ export const pptModule1Sims: Record<string, SimDefinition[]> = {
             effects: [
               { op: "set", path: "slides", value: [
                 { id: "s1", layout: "Title Slide", title: "Front Desk Procedures", subtitle: "Updated 2019" },
-                { id: "s2", layout: "Title and Content", title: "Checking In a Patient", body: ["Greet the patient by name", "Verify date of birth", "Scan the insurance card"] },
+                { id: "s2", layout: "Title and Content", title: "Booking a New Customer", body: ["Greet the customer by name", "Confirm the job address", "Scan the signed contract"] },
                 { id: "s3", layout: "Title and Content", title: "End-of-Day Checklist", body: ["Balance the cash drawer", "Print tomorrow's schedule", "Lock the records room"] },
               ] },
               { op: "set", path: "active", value: "s1" },
@@ -201,7 +201,7 @@ export const pptModule1Sims: Record<string, SimDefinition[]> = {
         active: "s1",
         slides: [
           { id: "s1", layout: "Title Slide", title: "Welcome to Harborline Builders", subtitle: "New Hire Orientation" },
-          { id: "s2", layout: "Title and Content", title: "Your First Days", body: ["Pick up your badge at the front desk", "Complete HIPAA training", "Meet your team lead"] },
+          { id: "s2", layout: "Title and Content", title: "Your First Days", body: ["Pick up your badge at the front desk", "Complete OSHA 10 training", "Meet your team lead"] },
           { id: "s3", layout: "Title and Content", title: "Where to Find Help", body: ["Employee handbook on the intranet", "HR office, room 210", "IT Help Desk: ext. 4100"] },
           { id: "s4", layout: "Title Only", title: "We're Glad You're Here" },
         ],
@@ -260,7 +260,7 @@ export const pptModule1Sims: Record<string, SimDefinition[]> = {
         {
           instruction: "After slide 3, insert a new slide that uses the Two Content layout.",
           hint: "Click slide 3 in the thumbnails. Home tab › Slides group › New Slide arrow › Two Content.",
-          steps: [{ action: { kind: "command", id: "slides.new", value: "Two Content" }, requires: { slide: "s3" }, selectHint: "Click slide 3, “Our Clinic Hours”, in the thumbnails first." }],
+          steps: [{ action: { kind: "command", id: "slides.new", value: "Two Content" }, requires: { slide: "s3" }, selectHint: "Click slide 3, “Our Office Hours”, in the thumbnails first." }],
         },
         {
           instruction: "On the new slide, type the title “Paper Intake vs. Digital Intake”.",
@@ -288,8 +288,8 @@ export const pptModule1Sims: Record<string, SimDefinition[]> = {
           steps: [{ action: { kind: "command", id: "slides.delete" }, requires: { slide: "s4" }, selectHint: "Click the “Old Parking Rules” thumbnail first." }],
         },
         {
-          instruction: "Move the slide “Our Clinic Hours” so it comes right after the title slide.",
-          hint: "In the thumbnails, drag “Our Clinic Hours” up and drop it on slide 2 (or select it and press Ctrl+Up Arrow until it is slide 2).",
+          instruction: "Move the slide “Our Office Hours” so it comes right after the title slide.",
+          hint: "In the thumbnails, drag “Our Office Hours” up and drop it on slide 2 (or select it and press Ctrl+Up Arrow until it is slide 2).",
           steps: [{ action: { kind: "command", id: "slides.move", value: "s3@2" } }],
         },
       ],
@@ -306,8 +306,8 @@ export const pptModule1Sims: Record<string, SimDefinition[]> = {
         size: "4:3",
         slides: [
           { id: "s1", layout: "Title Slide", title: "New Staff Orientation", subtitle: "Harborline Builders" },
-          { id: "s2", layout: "Title and Content", title: "Your First Day", titleProps: { size: 54, color: "#C00000", font: "Georgia" }, body: ["Badge photo at 8:30 AM", "Meet your supervisor", "Tour the clinic"] },
-          { id: "s3", layout: "Title and Content", title: "Our Clinic Hours", body: ["Monday to Friday: 8:00 AM to 6:00 PM", "Saturday: 9:00 AM to 1:00 PM"] },
+          { id: "s2", layout: "Title and Content", title: "Your First Day", titleProps: { size: 54, color: "#C00000", font: "Georgia" }, body: ["Badge photo at 8:30 AM", "Meet your supervisor", "Tour the office"] },
+          { id: "s3", layout: "Title and Content", title: "Our Office Hours", body: ["Monday to Friday: 8:00 AM to 6:00 PM", "Saturday: 9:00 AM to 1:00 PM"] },
           { id: "s4", layout: "Title Only", title: "Who to Call" },
         ],
       },

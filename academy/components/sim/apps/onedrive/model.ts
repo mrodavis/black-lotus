@@ -88,7 +88,7 @@ export function inVault(doc: OneDriveDoc, it: OdItem): boolean {
   return it.kind === "vault" || ancestors(doc, it).some((a) => a.kind === "vault");
 }
 
-/** "My files > Patient Forms" */
+/** "My files > Customer Forms" */
 export function locationLabel(doc: OneDriveDoc, it: OdItem): string {
   if (it.parent === undefined) return `Shared with you by ${nameOf(doc, it.owner)}`;
   if (it.parent.startsWith("lib:")) return doc.libraries?.find((l) => `lib:${l.id}` === it.parent)?.name ?? "Library";

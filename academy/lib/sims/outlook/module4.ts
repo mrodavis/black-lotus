@@ -6,7 +6,7 @@ import { BRIGHT, DENISE, HILL, KEISHA, ME, OMAR, PATEL, PRIYA, harborline } from
 /* Module 4: Calendar and Meetings (new Outlook for Windows). "Today" is Tuesday, October 20, 2026. */
 
 const WEEK: OlEvent[] = [
-  { id: "e1", title: "Provider schedule review", start: "2026-10-20T12:00", end: "2026-10-20T12:30", meeting: true, organizer: DENISE, required: [ME, PATEL, HILL], location: "Conference room", response: "Accepted" },
+  { id: "e1", title: "Estimator schedule review", start: "2026-10-20T12:00", end: "2026-10-20T12:30", meeting: true, organizer: DENISE, required: [ME, PATEL, HILL], location: "Conference room", response: "Accepted" },
   { id: "e2", title: "Supply delivery window", start: "2026-10-22T10:00", end: "2026-10-22T11:00", location: "Back entrance" },
   { id: "e3", title: "Lunch and learn: phone etiquette", start: "2026-10-21T12:00", end: "2026-10-21T13:00", location: "Break room" },
   { id: "e4", title: "Front desk coverage", start: "2026-10-21T10:00", end: "2026-10-21T12:00", location: "Front desk" },
@@ -15,7 +15,7 @@ const WEEK: OlEvent[] = [
 const NEXT_WEEK: OlEvent[] = [
   { id: "e1", title: "Vendor demo: check-in kiosk", start: "2026-10-28T14:00", end: "2026-10-28T15:00", meeting: true, organizer: ME, required: [OMAR, DENISE], location: "Front desk" },
   { id: "e2", title: "Billing workflow check-in", start: "2026-10-27T09:00", end: "2026-10-27T09:30", meeting: true, organizer: ME, required: [KEISHA], location: "Billing office" },
-  { id: "e3", title: "Provider schedule review", start: "2026-10-27T12:00", end: "2026-10-27T12:30", meeting: true, organizer: DENISE, required: [ME, PATEL, HILL], location: "Conference room", response: "Accepted" },
+  { id: "e3", title: "Estimator schedule review", start: "2026-10-27T12:00", end: "2026-10-27T12:30", meeting: true, organizer: DENISE, required: [ME, PATEL, HILL], location: "Conference room", response: "Accepted" },
 ];
 
 const PACIFIC = "(UTC-08:00) Pacific Time (US & Canada)";
@@ -33,7 +33,7 @@ export const outlookModule4Sims: Record<string, SimDefinition[]> = {
       app: "outlook-new",
       title: "Set up the front desk week",
       scenario:
-        "Denise wants the front desk calendar to show what is really happening this week: the Saturday flu clinic setup, Tom Hill's day out, and a delivery that moved. Get the calendar right so anyone who checks it can trust it.",
+        "Denise wants the front desk calendar to show what is really happening this week: the Saturday estimate day setup, Tom Hill's day out, and a delivery that moved. Get the calendar right so anyone who checks it can trust it.",
       fileName: "Calendar",
       minutes: 7,
       initial: harborline([], { module: "calendar", calView: "Work Week", calDate: "2026-10-20", events: WEEK }),
@@ -44,11 +44,11 @@ export const outlookModule4Sims: Record<string, SimDefinition[]> = {
           steps: [{ action: { kind: "command", id: "cal.view", value: "Month" } }],
         },
         {
-          instruction: 'Create an event named "Flu clinic setup" on Saturday, October 24 from 7:00 AM to 8:00 AM in the "Front lobby", with a reminder 1 day before.',
+          instruction: 'Create an event named "Estimate day setup" on Saturday, October 24 from 7:00 AM to 8:00 AM in the "Front lobby", with a reminder 1 day before.',
           hint: "Home tab › New event. Type the title, set the date to 10/24/2026 and the times, type the location, then open Reminder on the Event tab and choose one day before, and select Save.",
           steps: [
             NEW_EVENT,
-            { action: { kind: "dialog", id: "event.save", values: { title: "Flu clinic setup", location: "Front lobby", startDate: "10/24/2026", startTime: "7:00 AM", endTime: "8:00 AM", reminder: "1 day" } } },
+            { action: { kind: "dialog", id: "event.save", values: { title: "Estimate day setup", location: "Front lobby", startDate: "10/24/2026", startTime: "7:00 AM", endTime: "8:00 AM", reminder: "1 day" } } },
           ],
         },
         {
@@ -90,11 +90,11 @@ export const outlookModule4Sims: Record<string, SimDefinition[]> = {
       initial: harborline([], { module: "calendar", calView: "Work Week", calDate: "2026-10-26", now: "2026-10-23T16:00", events: NEXT_WEEK.slice(1) }),
       tasks: [
         {
-          instruction: 'Create an event named "Insurance verification calls" on Monday, October 26 from 9:00 AM to 10:00 AM in the "Front desk" with a reminder 15 minutes before.',
+          instruction: 'Create an event named "Permit verification calls" on Monday, October 26 from 9:00 AM to 10:00 AM in the "Front desk" with a reminder 15 minutes before.',
           hint: "Home tab › New event › title, date, times, location › Event tab › Reminder, choose 15 minutes before › Save.",
           steps: [
             NEW_EVENT,
-            { action: { kind: "dialog", id: "event.save", values: { title: "Insurance verification calls", location: "Front desk", startDate: "10/26/2026", startTime: "9:00 AM", endTime: "10:00 AM", reminder: "15 minutes" } } },
+            { action: { kind: "dialog", id: "event.save", values: { title: "Permit verification calls", location: "Front desk", startDate: "10/26/2026", startTime: "9:00 AM", endTime: "10:00 AM", reminder: "15 minutes" } } },
           ],
         },
         {
@@ -106,11 +106,11 @@ export const outlookModule4Sims: Record<string, SimDefinition[]> = {
           ],
         },
         {
-          instruction: 'Create an event named "Order flu clinic supplies" on Wednesday, October 28 from 3:00 PM to 3:30 PM with no reminder.',
+          instruction: 'Create an event named "Order estimate day supplies" on Wednesday, October 28 from 3:00 PM to 3:30 PM with no reminder.',
           hint: "New event › title, date, times › Reminder › Don't remind me › Save.",
           steps: [
             NEW_EVENT,
-            { action: { kind: "dialog", id: "event.save", values: { title: "Order flu clinic supplies", startDate: "10/28/2026", startTime: "3:00 PM", endTime: "3:30 PM", reminder: "None" } } },
+            { action: { kind: "dialog", id: "event.save", values: { title: "Order estimate day supplies", startDate: "10/28/2026", startTime: "3:00 PM", endTime: "3:30 PM", reminder: "None" } } },
           ],
         },
         {
@@ -140,7 +140,7 @@ export const outlookModule4Sims: Record<string, SimDefinition[]> = {
       app: "outlook-new",
       title: "Answer invitations and book a meeting",
       scenario:
-        "Three meeting invitations are waiting, and Raj Patel asked you to set up a short flu clinic planning meeting with her and Denise on Thursday afternoon. Answer each invitation the right way, then use the Scheduling Assistant to find a time that works for everyone.",
+        "Three meeting invitations are waiting, and Raj Patel asked you to set up a short estimate day planning meeting with her and Denise on Thursday afternoon. Answer each invitation the right way, then use the Scheduling Assistant to find a time that works for everyone.",
       fileName: "Inbox",
       minutes: 8,
       initial: harborline(
@@ -162,7 +162,7 @@ export const outlookModule4Sims: Record<string, SimDefinition[]> = {
         {
           events: WEEK,
           freeBusy: {
-            [PATEL.email]: [{ start: "2026-10-22T13:00", end: "2026-10-22T15:00", title: "Patient appointments" }],
+            [PATEL.email]: [{ start: "2026-10-22T13:00", end: "2026-10-22T15:00", title: "Customer appointments" }],
             [DENISE.email]: [{ start: "2026-10-22T15:30", end: "2026-10-22T16:30", title: "Budget call" }],
           },
         },
@@ -189,12 +189,12 @@ export const outlookModule4Sims: Record<string, SimDefinition[]> = {
         },
         {
           instruction:
-            'Set up a 30-minute meeting named "Flu clinic planning" in the "Break room" with Raj Patel and Denise on Thursday, October 22. Use the Scheduling Assistant to find the first half hour after 1:00 PM when both of them are free, then send it.',
+            'Set up a 30-minute meeting named "Estimate day planning" in the "Break room" with Raj Patel and Denise on Thursday, October 22. Use the Scheduling Assistant to find the first half hour after 1:00 PM when both of them are free, then send it.',
           hint: "Calendar › New event. Add Anita Patel and Denise Carter under Invite attendees, set the date to 10/22/2026, then open Scheduling Assistant: Raj Patel is busy until 3:00 PM and Denise is busy from 3:30 PM, so choose 3:00 PM to 3:30 PM. Go back to the event, add the title and location, and select Send.",
           steps: [
             NEW_EVENT,
             { action: { kind: "type", target: "event.required", value: recipients(PATEL.email, DENISE.email) } },
-            { action: { kind: "dialog", id: "event.save", values: { title: "Flu clinic planning", location: "Break room", startDate: "10/22/2026", startTime: "3:00 PM", endTime: "3:30 PM" } } },
+            { action: { kind: "dialog", id: "event.save", values: { title: "Estimate day planning", location: "Break room", startDate: "10/22/2026", startTime: "3:00 PM", endTime: "3:30 PM" } } },
           ],
         },
       ],
@@ -210,13 +210,13 @@ export const outlookModule4Sims: Record<string, SimDefinition[]> = {
       minutes: 9,
       initial: harborline(
         [
-          msg("m1", PATEL, "Flu clinic volunteer briefing", "A short briefing for everyone working Saturday's flu clinic.", "2026-10-20T08:30", {
+          msg("m1", PATEL, "Estimate day volunteer briefing", "A short briefing for everyone working Saturday's estimate day.", "2026-10-20T08:30", {
             to: [ME],
-            invite: { title: "Flu clinic volunteer briefing", start: "2026-10-23T16:00", end: "2026-10-23T16:30", location: "Break room", organizer: PATEL, required: [ME, PRIYA, OMAR] },
+            invite: { title: "Estimate day volunteer briefing", start: "2026-10-23T16:00", end: "2026-10-23T16:30", location: "Break room", organizer: PATEL, required: [ME, PRIYA, OMAR] },
           }),
-          msg("m2", HILL, "Lunch talk: new referral portal", "Optional lunch talk about the new referral portal.", "2026-10-20T08:05", {
+          msg("m2", HILL, "Lunch talk: new work order portal", "Optional lunch talk about the new work order portal.", "2026-10-20T08:05", {
             to: [ME],
-            invite: { title: "Lunch talk: new referral portal", start: "2026-10-22T12:00", end: "2026-10-22T13:00", location: "Conference room", organizer: HILL, required: [ME] },
+            invite: { title: "Lunch talk: new work order portal", start: "2026-10-22T12:00", end: "2026-10-22T13:00", location: "Conference room", organizer: HILL, required: [ME] },
           }),
           msg("m3", DENISE, "Front desk scripts review", "Let's go over the new phone scripts.", "2026-10-20T07:50", {
             to: [ME],
@@ -227,20 +227,20 @@ export const outlookModule4Sims: Record<string, SimDefinition[]> = {
           events: WEEK,
           freeBusy: {
             [OMAR.email]: [{ start: "2026-10-23T08:00", end: "2026-10-23T10:00", title: "Front desk" }],
-            [PRIYA.email]: [{ start: "2026-10-23T10:00", end: "2026-10-23T11:00", title: "Patient intake" }],
+            [PRIYA.email]: [{ start: "2026-10-23T10:00", end: "2026-10-23T11:00", title: "Customer intake" }],
           },
         },
       ),
       tasks: [
         {
-          instruction: 'Accept Raj Patel\'s invitation "Flu clinic volunteer briefing".',
+          instruction: 'Accept Raj Patel\'s invitation "Estimate day volunteer briefing".',
           hint: "Select the invitation › Accept.",
-          steps: [{ action: { kind: "command", id: "invite.respond", value: ACCEPT }, requires: { selection: "msg:m1" }, selectHint: 'Select "Flu clinic volunteer briefing" first.' }],
+          steps: [{ action: { kind: "command", id: "invite.respond", value: ACCEPT }, requires: { selection: "msg:m1" }, selectHint: 'Select "Estimate day volunteer briefing" first.' }],
         },
         {
-          instruction: 'Respond Tentative to Tom Hill\'s "Lunch talk: new referral portal".',
+          instruction: 'Respond Tentative to Tom Hill\'s "Lunch talk: new work order portal".',
           hint: "Select the invitation › Tentative.",
-          steps: [{ action: { kind: "command", id: "invite.respond", value: TENTATIVE }, requires: { selection: "msg:m2" }, selectHint: 'Select "Lunch talk: new referral portal" first.' }],
+          steps: [{ action: { kind: "command", id: "invite.respond", value: TENTATIVE }, requires: { selection: "msg:m2" }, selectHint: 'Select "Lunch talk: new work order portal" first.' }],
         },
         {
           instruction: 'Denise\'s "Front desk scripts review" is during your front desk coverage. Propose 1:00 PM to 1:30 PM the same day instead and send it.',
@@ -440,9 +440,9 @@ export const outlookModule4Sims: Record<string, SimDefinition[]> = {
           steps: [{ action: { kind: "command", id: "share.accept" }, requires: { selection: "msg:m1" }, selectHint: "Go to Mail and select Denise's sharing invitation first." }],
         },
         {
-          instruction: 'Add Central Time as a second time zone labeled "Imaging center".',
-          hint: "View tab › Calendar settings › Add time zone › (UTC-06:00) Central Time (US & Canada) › label Imaging center › Save.",
-          steps: [{ action: { kind: "dialog", id: "settings.addTimeZone", values: { zone: "(UTC-06:00) Central Time (US & Canada)", label: "Imaging center" } } }],
+          instruction: 'Add Central Time as a second time zone labeled "Electrical subcontractor".',
+          hint: "View tab › Calendar settings › Add time zone › (UTC-06:00) Central Time (US & Canada) › label Electrical subcontractor › Save.",
+          steps: [{ action: { kind: "dialog", id: "settings.addTimeZone", values: { zone: "(UTC-06:00) Central Time (US & Canada)", label: "Electrical subcontractor" } } }],
         },
       ],
     },

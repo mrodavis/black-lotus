@@ -294,7 +294,7 @@ sections: [
        {
          type: "scenario",
          role: "You standardize presentations across Harborline Builders.",
-         text: "Five staff produce decks and all five look different. Patients and partners see materials that do not appear to come from the same organization. Everyone is choosing colors from scratch each time, because there is nothing to choose from.",
+         text: "Five staff produce decks and all five look different. Customers and partners see materials that do not appear to come from the same organization. Everyone is choosing colors from scratch each time, because there is nothing to choose from.",
          task: "Define the company's colors and fonts once as a saved theme, so consistency is the easy path.",
        },
        {

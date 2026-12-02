@@ -416,5 +416,5 @@ export const excelDialogs: Record<string, DialogDef> = {
     ],
   },
   insertSlicer: { id: "insertSlicer", title: "Insert Slicers", width: 300, fields: [{ type: "list", key: "field", label: "Choose a field:", options: [], height: 150 }] },
-  insertPicture: { id: "insertPicture", title: "Insert Picture", okLabel: "Insert", width: 400, fields: [{ type: "list", key: "file", label: "File name:", options: ["clinic-logo.png", "staff-photo.jpg", "chart-reference.png"], height: 100 }] },
+  insertPicture: { id: "insertPicture", title: "Insert Picture", okLabel: "Insert", width: 400, fields: [{ type: "list", key: "file", label: "File name:", options: ["office-logo.png", "staff-photo.jpg", "chart-reference.png"], height: 100 }] },
 };

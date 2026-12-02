@@ -3,11 +3,11 @@ import { baseItems, D, F, go, on, openFile, P, work } from "./harborline";
 
 const CHECKIN_TEXT = [
   "Check-In Procedures",
-  "Greet every patient within one minute of arrival.",
-  "Ask the patient to confirm their full name and date of birth.",
-  "Ask for the insurance card and a photo ID, and scan both sides of the card.",
-  "Confirm the patient's phone number and address.",
-  "Collect the copay before the visit.",
+  "Greet every customer within one minute of arrival.",
+  "Ask the customer to confirm their full name and date of birth.",
+  "Ask for the signed contract and a photo ID, and scan both sides of the card.",
+  "Confirm the customer's phone number and address.",
+  "Collect the trip fee before the visit.",
 ];
 
 export const onedriveModule6Sims: Record<string, SimDefinition[]> = {
@@ -72,14 +72,14 @@ export const onedriveModule6Sims: Record<string, SimDefinition[]> = {
       app: "onedrive",
       title: "Send links, not attachments",
       scenario:
-        "Last month the supply report turned into five emailed copies. This month, send everyone a link to the one real file, with the right permission, and share the health fair photos with the community center the safe way.",
+        "Last month the supply report turned into five emailed copies. This month, send everyone a link to the one real file, with the right permission, and share the home show photos with the community center the safe way.",
       fileName: "OneDrive",
       minutes: 5,
       initial: work({
         items: [
           ...baseItems(),
           F("root-report", "Monthly Supply Report.xlsx", "root", { modified: "October 20", size: "58 KB" }),
-          D("root-photos", "Health Fair Photos", "root", { modified: "October 12" }),
+          D("root-photos", "Home Show Photos", "root", { modified: "October 12" }),
           F("photo-1", "Blood Pressure Table.jpg", "root-photos", { size: "2.9 MB" }),
           F("photo-2", "Volunteer Team.jpg", "root-photos", { size: "3.4 MB" }),
         ],
@@ -96,14 +96,14 @@ export const onedriveModule6Sims: Record<string, SimDefinition[]> = {
           steps: [on("root-report", "od.share", { people: `${P.kevin.email}; ${P.maria.email}`, permission: "Can edit" }, "Share Monthly Supply Report.xlsx.")],
         },
         {
-          instruction: "Copy a link to “Flu Clinic Flyer.docx” that anyone at Harborline can view, to paste into a Teams post.",
+          instruction: "Copy a link to “Estimate Day Flyer.docx” that anyone at Harborline can view, to paste into a Teams post.",
           hint: "Select the flyer › Copy link › gear. Choose People in Harborline Builders and Can view, Apply, then Copy.",
-          steps: [on("root-flyer", "od.link", { scope: "Organization", permission: "Can view" }, "Copy a link to Flu Clinic Flyer.docx.")],
+          steps: [on("root-flyer", "od.link", { scope: "Organization", permission: "Can view" }, "Copy a link to Estimate Day Flyer.docx.")],
         },
         {
-          instruction: "Copy a view-only link to the “Health Fair Photos” folder that works only for events@harborcommunity.example.",
-          hint: "Select Health Fair Photos › Share. Type events@harborcommunity.example in the box and press Enter (don't select Send). Select the gear, choose People you choose and Can view, Apply, then Copy.",
-          steps: [on("root-photos", "od.link", { scope: "People you choose", permission: "Can view", people: P.harbor.email }, "Copy a link to the Health Fair Photos folder.")],
+          instruction: "Copy a view-only link to the “Home Show Photos” folder that works only for events@harborcommunity.example.",
+          hint: "Select Home Show Photos › Share. Type events@harborcommunity.example in the box and press Enter (don't select Send). Select the gear, choose People you choose and Can view, Apply, then Copy.",
+          steps: [on("root-photos", "od.link", { scope: "People you choose", permission: "Can view", people: P.harbor.email }, "Copy a link to the Home Show Photos folder.")],
         },
       ],
     },
@@ -151,7 +151,7 @@ export const onedriveModule6Sims: Record<string, SimDefinition[]> = {
           steps: [on("doc-checkin", "od.restoreVersion", { version: "ck2" }, "Open Version History for Check-In Procedures.")],
         },
         {
-          instruction: "Add a comment on “Collect the copay before the visit.” that @mentions Kevin Patel and asks if the card reader is fixed.",
+          instruction: "Add a comment on “Collect the trip fee before the visit.” that @mentions Kevin Patel and asks if the card reader is fixed.",
           hint: "Click that paragraph, then Review › New comment. Type @Kev, pick Kevin Patel, type your question, then Post.",
           steps: [{ action: { kind: "type", target: "comment:doc-checkin.p6", value: ["@Kevin Patel", "card reader"], match: "all" } }],
         },

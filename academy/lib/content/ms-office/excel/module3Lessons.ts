@@ -368,7 +368,7 @@ export const excelModule3Lessons: Lesson[] = [
          {
            type: "scenario",
            role: "You standardize vendor names in the supply tracker at Harborline Builders.",
-           text: "You replace 'Med' with 'Medical' across the sheet. 'MedSupply Co' becomes 'MedicalSupply Co', 'Medline' becomes 'Medicalline', and a formula referencing a defined name called MedRate breaks entirely. One click, several hundred cells.",
+           text: "You replace 'Coast' with 'Coastal' across the sheet. 'Coastline Tool Co' becomes 'Coastalline Tool Co', 'Coastal Building Supply' becomes 'Coastalal Building Supply', and a formula referencing a defined name called CoastRate breaks entirely. One click, several hundred cells.",
            task: "Constrain the search before running it, and know what Replace can reach.",
          },
          {
@@ -610,7 +610,7 @@ export const excelModule3Lessons: Lesson[] = [
            },
            {
              type: "tip",
-             text: "Add to Dictionary is right for terms that are genuinely correct and recur — drug names, vendor names, clinical abbreviations. Adding a word you are not certain about teaches Excel to stop flagging a real mistake, so verify the spelling before adding it.",
+             text: "Add to Dictionary is right for terms that are genuinely correct and recur — product names, vendor names, trade abbreviations. Adding a word you are not certain about teaches Excel to stop flagging a real mistake, so verify the spelling before adding it.",
            },
          ],
        },

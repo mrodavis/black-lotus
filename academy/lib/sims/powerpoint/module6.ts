@@ -15,8 +15,8 @@ export const pptModule6Sims: Record<string, SimDefinition[]> = {
         theme: "Madison",
         slides: [
           { id: "s1", layout: "Title Slide", title: "Board Update", subtitle: "Q3 2026 · Harborline Builders" },
-          { id: "s2", layout: "Title and Content", title: "Patient Volume", body: ["10,480 visits in Q3", "Up 9% from Q2"], transition: "Vortex" },
-          { id: "s3", layout: "Title and Content", title: "Patient Satisfaction", body: ["Overall rating: 4.6 out of 5", "Top concern: parking"], transition: "Checkerboard" },
+          { id: "s2", layout: "Title and Content", title: "Customer Volume", body: ["86 jobs in Q3", "Up 9% from Q2"], transition: "Vortex" },
+          { id: "s3", layout: "Title and Content", title: "Customer Satisfaction", body: ["Overall rating: 4.6 out of 5", "Top concern: parking"], transition: "Checkerboard" },
           { id: "s4", layout: "Section Header", title: "Budget", subtitle: "Where the money went", transition: "Flip" },
           { id: "s5", layout: "Title and Content", title: "Spending vs. Plan", body: ["Staffing: 3% over plan", "Supplies: on plan", "Equipment: deferred"] },
           { id: "s6", layout: "Title Only", title: "Questions" },
@@ -66,21 +66,21 @@ export const pptModule6Sims: Record<string, SimDefinition[]> = {
     {
       id: "ppt-m6-animations-1",
       app: "powerpoint",
-      title: "Reveal the check-in stages in order",
-      scenario: "You are explaining the four stages of patient check-in to new front desk staff. Animate the slide so the title arrives first and the stages follow, and draw the eye to one arrow on the next slide.",
-      fileName: "Patient Check-In Process.pptx",
+      title: "Reveal the estimate stages in order",
+      scenario: "You are explaining the four stages of a free estimate to new office staff. Animate the slide so the title arrives first and the stages follow, and draw the eye to one arrow on the next slide.",
+      fileName: "Free Estimate Process.pptx",
       minutes: 6,
       initial: {
         active: "s1",
         slides: [
-          { id: "s1", layout: "Title Slide", title: "Patient Check-In Process", subtitle: "Front Desk Training" },
-          { id: "s2", layout: "Title and Content", title: "Four Stages of Check-In", body: ["Greet the patient", "Verify identity and insurance", "Update the chart", "Direct the patient to the waiting area"] },
+          { id: "s1", layout: "Title Slide", title: "Free Estimate Process", subtitle: "Office Training" },
+          { id: "s2", layout: "Title and Content", title: "Four Stages of an Estimate", body: ["Book the visit", "Measure the job", "Write the estimate", "Follow up in two days"] },
           {
             id: "s3",
             layout: "Title Only",
-            title: "Where Patients Wait",
+            title: "Where Customers Wait",
             objects: [
-              { id: "o1", kind: "image", label: "clinic-lobby.jpg", glyph: "🛋️", x: 8, y: 26, w: 52, h: 66 },
+              { id: "o1", kind: "image", label: "office-lobby.jpg", glyph: "🛋️", x: 8, y: 26, w: 52, h: 66 },
               { id: "o2", kind: "shape", label: "Arrow: Right", shape: "arrow", fill: "#C00000", text: "Kiosks", x: 64, y: 48, w: 26, h: 18 },
             ],
           },
@@ -90,12 +90,12 @@ export const pptModule6Sims: Record<string, SimDefinition[]> = {
         {
           instruction: "On slide 2, apply the Fly In entrance animation to the title.",
           hint: "Click the title on slide 2. Animations tab › Animation gallery › Fly In.",
-          steps: [{ action: { kind: "command", id: "animation.apply", value: "Fly In" }, alt: [{ kind: "command", id: "animation.add", value: "Fly In" }], requires: { slide: "s2", selection: "s2.title" }, selectHint: "Click the title “Four Stages of Check-In” first." }],
+          steps: [{ action: { kind: "command", id: "animation.apply", value: "Fly In" }, alt: [{ kind: "command", id: "animation.add", value: "Fly In" }], requires: { slide: "s2", selection: "s2.title" }, selectHint: "Click the title “Four Stages of an Estimate” first." }],
         },
         {
           instruction: "Make the title fly in from the left.",
           hint: "With the title selected: Animations tab › Effect Options › From Left.",
-          steps: [{ action: { kind: "command", id: "animation.effect", value: "From Left" }, alt: [{ kind: "dialog", id: "animEffect", values: { direction: "From Left" } }], requires: { slide: "s2", selection: ["s2.title", "s2.title.anim"] }, selectHint: "Click the title “Four Stages of Check-In” first (or its effect in the Animation Pane)." }],
+          steps: [{ action: { kind: "command", id: "animation.effect", value: "From Left" }, alt: [{ kind: "dialog", id: "animEffect", values: { direction: "From Left" } }], requires: { slide: "s2", selection: ["s2.title", "s2.title.anim"] }, selectHint: "Click the title “Four Stages of an Estimate” first (or its effect in the Animation Pane)." }],
         },
         {
           instruction: "Apply the Fade entrance animation to the bulleted list on slide 2.",
@@ -135,18 +135,18 @@ export const pptModule6Sims: Record<string, SimDefinition[]> = {
     {
       id: "ppt-m6-audio-1",
       app: "powerpoint",
-      title: "Background music for the waiting room display",
-      scenario: "You are building a self-running display for the Harborline Builders waiting room. The licensed background track needs to start on its own, keep playing across slides, and stay out of sight.",
-      fileName: "Waiting Room Display.pptx",
+      title: "Background music for the showroom display",
+      scenario: "You are building a self-running display for the Harborline Builders showroom. The licensed background track needs to start on its own, keep playing across slides, and stay out of sight.",
+      fileName: "Showroom Display.pptx",
       minutes: 5,
       initial: {
         active: "s1",
         theme: "Ion",
         slides: [
           { id: "s1", layout: "Title Slide", title: "Welcome to Harborline Builders", subtitle: "Please check in at the kiosk or front desk" },
-          { id: "s2", layout: "Title and Content", title: "Flu Shots Are Here", body: ["Walk-ins every Tuesday", "Ask your provider today"] },
-          { id: "s3", layout: "Title and Content", title: "Sign Up for the Patient Portal", body: ["See test results", "Message your care team", "Request refills"] },
-          { id: "s4", layout: "Title and Content", title: "Wi-Fi for Patients", body: ["Network: Harborline-Guest", "No password needed"] },
+          { id: "s2", layout: "Title and Content", title: "Free Estimates Are Here", body: ["Walk-ins every Tuesday", "Ask your estimator today"] },
+          { id: "s3", layout: "Title and Content", title: "Sign Up for the Customer Portal", body: ["See job photos", "Message your project manager", "Approve change orders"] },
+          { id: "s4", layout: "Title and Content", title: "Wi-Fi for Customers", body: ["Network: Harborline-Guest", "No password needed"] },
           { id: "s5", layout: "Title Only", title: "Thank You for Your Patience" },
         ],
       },
@@ -199,24 +199,24 @@ export const pptModule6Sims: Record<string, SimDefinition[]> = {
     {
       id: "ppt-m6-video-1",
       app: "powerpoint",
-      title: "Make the hand washing video play anywhere",
-      scenario: "You are presenting infection control training from the conference room computer. Embed the hand washing video so it travels with the file, trim it, and set it up to play cleanly.",
-      fileName: "Infection Control Training.pptx",
+      title: "Make the ladder safety video play anywhere",
+      scenario: "You are presenting ladder safety training from the conference room computer. Embed the ladder setup video so it travels with the file, trim it, and set it up to play cleanly.",
+      fileName: "Ladder Safety Training.pptx",
       minutes: 6,
       initial: {
         active: "s1",
         slides: [
-          { id: "s1", layout: "Title Slide", title: "Infection Control Training", subtitle: "Annual Staff Requirement" },
-          { id: "s2", layout: "Title and Content", title: "Why Hand Hygiene Matters", body: ["Hands carry most germs between patients", "Clean hands cut infections sharply"] },
-          { id: "s3", layout: "Title and Content", title: "Watch: Proper Hand Washing" },
-          { id: "s4", layout: "Title and Content", title: "Your Turn", body: ["Practice at the demo sink", "Ask the infection control nurse for feedback"] },
+          { id: "s1", layout: "Title Slide", title: "Ladder Safety Training", subtitle: "Annual Staff Requirement" },
+          { id: "s2", layout: "Title and Content", title: "Why Ladder Safety Matters", body: ["Falls are the leading cause of death in construction", "Most ladder falls can be prevented"] },
+          { id: "s3", layout: "Title and Content", title: "Watch: Setting Up a Ladder" },
+          { id: "s4", layout: "Title and Content", title: "Your Turn", body: ["Practice on the training ladder", "Ask the safety lead for feedback"] },
         ],
       },
       tasks: [
         {
-          instruction: "On slide 3, insert the video handwashing-steps.mp4 from your computer.",
-          hint: "Go to slide 3 and click the Insert Video icon in the placeholder (or Insert tab › Video › This Device…). Choose handwashing-steps.mp4, then click Insert.",
-          steps: [{ action: { kind: "dialog", id: "insertVideo", values: { file: "handwashing-steps.mp4" } }, requires: { slide: "s3" }, selectHint: "Go to slide 3 first." }],
+          instruction: "On slide 3, insert the video ladder-setup-steps.mp4 from your computer.",
+          hint: "Go to slide 3 and click the Insert Video icon in the placeholder (or Insert tab › Video › This Device…). Choose ladder-setup-steps.mp4, then click Insert.",
+          steps: [{ action: { kind: "dialog", id: "insertVideo", values: { file: "ladder-setup-steps.mp4" } }, requires: { slide: "s3" }, selectHint: "Go to slide 3 first." }],
         },
         {
           instruction: "Set the video to start automatically.",
@@ -252,9 +252,9 @@ export const pptModule6Sims: Record<string, SimDefinition[]> = {
           steps: [{ action: { kind: "command", id: "media.fullScreen" }, requires: { slide: "s3", selection: "s3.o1" }, selectHint: "Click the video on slide 3 first." }],
         },
         {
-          instruction: "Add the alt text “Nurse demonstrating the steps of hand washing” to the video.",
+          instruction: "Add the alt text “Crew lead demonstrating how to set up an extension ladder” to the video.",
           hint: "Right-click the video › View Alt Text… (or Video Format tab › Alt Text). Type the description, then click OK.",
-          steps: [{ action: { kind: "dialog", id: "altText", values: { text: "Nurse demonstrating the steps of hand washing" } }, requires: { slide: "s3", selection: "s3.o1" }, selectHint: "Click the video on slide 3 first." }],
+          steps: [{ action: { kind: "dialog", id: "altText", values: { text: "Crew lead demonstrating how to set up an extension ladder" } }, requires: { slide: "s3", selection: "s3.o1" }, selectHint: "Click the video on slide 3 first." }],
         },
       ],
     },

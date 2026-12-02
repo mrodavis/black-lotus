@@ -18,7 +18,7 @@ export const accessModule3Sims: Record<string, SimDefinition[]> = {
       app: "access",
       title: "Answer the reorder question",
       scenario:
-        "The practice manager keeps asking which supplies are running low. Scrolling the table gives a different answer every time, so you build saved queries that answer it, and a second one that asks which category to show.",
+        "The office manager keeps asking which supplies are running low. Scrolling the table gives a different answer every time, so you build saved queries that answer it, and a second one that asks which category to show.",
       fileName: "Harborline Supplies.accdb",
       minutes: 9,
       initial: accessDoc({ tables: [supplies()] }),

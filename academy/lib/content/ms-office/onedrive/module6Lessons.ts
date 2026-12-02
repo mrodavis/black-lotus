@@ -203,7 +203,7 @@ export const onedriveModule6Lessons: Lesson[] = [
         blocks: [
           {
             type: "paragraph",
-            text: "Send a copy (often a PDF) when the other person needs a fixed record that shouldn't change, such as a signed form or a final invoice, or when they can't sign in to see a link. And for patient information, follow your office's approved secure method; sometimes that is a link shared with one named person, and sometimes it is a secure messaging or fax system. Never attach patient information to a regular email because it is faster.",
+            text: "Send a copy (often a PDF) when the other person needs a fixed record that shouldn't change, such as a signed form or a final invoice, or when they can't sign in to see a link. And for customer information, follow your office's approved secure method; sometimes that is a link shared with one named person, and sometimes it is a secure messaging or fax system. Never attach customer information to a regular email because it is faster.",
           },
           {
             type: "drag-drop",
@@ -218,11 +218,11 @@ export const onedriveModule6Lessons: Lesson[] = [
             items: [
               { id: "a", text: "Kevin and Maria both need to update the supply report", bucket: "link" },
               { id: "b", text: "A vendor needs the final signed W-9 form for their records", bucket: "copy" },
-              { id: "c", text: "A specialist's office asks for a patient's records", bucket: "secure" },
+              { id: "c", text: "A subcontractor's office asks for a customer's records", bucket: "secure" },
               { id: "d", text: "The office manager should review the draft flyer", bucket: "link" },
               { id: "e", text: "An outside partner who can't sign in needs the final event program", bucket: "copy" },
             ],
-            explanation: "Use links for files people work on together, copies for fixed records, and your office's approved process for anything with patient information.",
+            explanation: "Use links for files people work on together, copies for fixed records, and your office's approved process for anything with customer information.",
           },
         ],
       },

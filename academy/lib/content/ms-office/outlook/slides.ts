@@ -35,13 +35,13 @@ export const outlookSlides: Record<string, { src: string; alt: string }[]> = {
     { src: "/images/ms-office/outlook/module-2/compose-message/slide-04.jpg", alt: "Vague subject lines compared with specific, searchable subject lines" },
     { src: "/images/ms-office/outlook/module-2/compose-message/slide-05.jpg", alt: "Four steps to rewrite a vague message into a professional one" },
     { src: "/images/ms-office/outlook/module-2/compose-message/slide-06.jpg", alt: "Cards: @mentions add people to To, high importance on the Options tab, drafts save as you go" },
-    { src: "/images/ms-office/outlook/module-2/compose-message/slide-07.jpg", alt: "Knowledge check: Bcc for patients, @mentions, and where High importance is" },
+    { src: "/images/ms-office/outlook/module-2/compose-message/slide-07.jpg", alt: "Knowledge check: Bcc for customers, @mentions, and where High importance is" },
   ],
   "module-2/reply-forward": [
     { src: "/images/ms-office/outlook/module-2/reply-forward/slide-01.jpg", alt: "Title slide: Reply, reply all, and forward" },
     { src: "/images/ms-office/outlook/module-2/reply-forward/slide-02.jpg", alt: "Table comparing Reply, Reply all and Forward" },
     { src: "/images/ms-office/outlook/module-2/reply-forward/slide-03.jpg", alt: "Checklist before using Reply all" },
-    { src: "/images/ms-office/outlook/module-2/reply-forward/slide-04.jpg", alt: "Steps to forward an imaging confirmation to a physician" },
+    { src: "/images/ms-office/outlook/module-2/reply-forward/slide-04.jpg", alt: "Steps to forward a work order confirmation to an estimator" },
     { src: "/images/ms-office/outlook/module-2/reply-forward/slide-05.jpg", alt: "Cards: fix vague subjects, answer above the original, check threads before forwarding" },
     { src: "/images/ms-office/outlook/module-2/reply-forward/slide-06.jpg", alt: "Takeaway: Reply goes to one, Reply all to everyone, Forward to someone new" },
     { src: "/images/ms-office/outlook/module-2/reply-forward/slide-07.jpg", alt: "Knowledge check on reply choices and forwarding attachments" },
@@ -106,7 +106,7 @@ export const outlookSlides: Record<string, { src: string; alt: string }[]> = {
     { src: "/images/ms-office/outlook/module-3/search-filter/slide-03.jpg", alt: "Table of search operators" },
     { src: "/images/ms-office/outlook/module-3/search-filter/slide-04.jpg", alt: "How to filter the message list" },
     { src: "/images/ms-office/outlook/module-3/search-filter/slide-05.jpg", alt: "Examples of fast searches at the front desk" },
-    { src: "/images/ms-office/outlook/module-3/search-filter/slide-06.jpg", alt: "Takeaway: search by numbers, not patient names, on shared screens" },
+    { src: "/images/ms-office/outlook/module-3/search-filter/slide-06.jpg", alt: "Takeaway: search by numbers, not customer names, on shared screens" },
     { src: "/images/ms-office/outlook/module-3/search-filter/slide-07.jpg", alt: "Knowledge check on search operators and archived mail" },
   ],
   "module-3/quick-steps-focused": [
@@ -151,7 +151,7 @@ export const outlookSlides: Record<string, { src: string; alt: string }[]> = {
     { src: "/images/ms-office/outlook/module-4/sharing-time-zones/slide-03.jpg", alt: "Steps to share your calendar" },
     { src: "/images/ms-office/outlook/module-4/sharing-time-zones/slide-04.jpg", alt: "Can edit manages events; Delegate also handles invitations" },
     { src: "/images/ms-office/outlook/module-4/sharing-time-zones/slide-05.jpg", alt: "Steps to add a second time zone" },
-    { src: "/images/ms-office/outlook/module-4/sharing-time-zones/slide-06.jpg", alt: "Takeaway: keep patient names out of event titles" },
+    { src: "/images/ms-office/outlook/module-4/sharing-time-zones/slide-06.jpg", alt: "Takeaway: keep customer names out of event titles" },
     { src: "/images/ms-office/outlook/module-4/sharing-time-zones/slide-07.jpg", alt: "Knowledge check on permission levels and delegates" },
   ],
   "module-5/contacts": [
@@ -160,7 +160,7 @@ export const outlookSlides: Record<string, { src: string; alt: string }[]> = {
     { src: "/images/ms-office/outlook/module-5/contacts/slide-03.jpg", alt: "Steps to add a contact" },
     { src: "/images/ms-office/outlook/module-5/contacts/slide-04.jpg", alt: "Steps to add a message's sender to contacts" },
     { src: "/images/ms-office/outlook/module-5/contacts/slide-05.jpg", alt: "Find, edit and delete contacts" },
-    { src: "/images/ms-office/outlook/module-5/contacts/slide-06.jpg", alt: "Takeaway: keep patient information out of Outlook contacts" },
+    { src: "/images/ms-office/outlook/module-5/contacts/slide-06.jpg", alt: "Takeaway: keep customer information out of Outlook contacts" },
     { src: "/images/ms-office/outlook/module-5/contacts/slide-07.jpg", alt: "Knowledge check on adding and deleting contacts" },
   ],
   "module-5/contact-lists": [

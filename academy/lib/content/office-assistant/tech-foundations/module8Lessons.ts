@@ -15,7 +15,7 @@ export const module8Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "Healthcare organizations are a favorite target for cyberattacks: they hold valuable patient data, they cannot afford to be offline (which pressures them to pay ransoms quickly), and busy staff may not have had security training. The damage can reach far beyond one office. In 2024, a ransomware attack on Change Healthcare, part of UnitedHealth Group, had what the U.S. Department of Health and Human Services (HHS) called a widespread impact on patients and health care providers nationwide, and the company later reported to HHS that about 192.7 million people were affected. Harborline Builders had its own near-miss phishing attack last year. This module ensures you understand how to recognize and avoid the threats that are aimed at offices like yours.",
+            text: "Healthcare organizations are a favorite target for cyberattacks: they hold valuable customer data, they cannot afford to be offline (which pressures them to pay ransoms quickly), and busy staff may not have had security training. The damage can reach far beyond one office. In 2024, a ransomware attack on Change Healthcare, part of UnitedHealth Group, had what the U.S. Department of Health and Human Services (HHS) called a widespread impact on customers and health care estimators nationwide, and the company later reported to HHS that about 192.7 million people were affected. Harborline Builders had its own near-miss phishing attack last year. This module ensures you understand how to recognize and avoid the threats that are aimed at offices like yours.",
           },
         ],
       },
@@ -24,15 +24,15 @@ export const module8Lessons: Lesson[] = [
         blocks: [
           {
             type: "paragraph",
-            text: "Understanding the types of threats that target organizations helps you recognize warning signs and respond correctly. These are the most common threats affecting medical offices today:",
+            text: "Understanding the types of threats that target organizations helps you recognize warning signs and respond correctly. These are the most common threats affecting construction offices today:",
           },
           {
             type: "list",
             items: [
               "Malware is malicious software designed to damage, disrupt, or gain unauthorized access to computer systems — it includes viruses (self-replicating code that attaches to files), worms (self-propagating malware that spreads across networks without user action), trojans (malware disguised as legitimate software), spyware (software that monitors your activity and sends data to attackers), and adware (software that generates unwanted advertisements). Most malware enters through email attachments, unsafe downloads, or exploiting unpatched software vulnerabilities.",
-              "Ransomware is a particularly damaging form of malware — it encrypts the files on an infected computer and on any network drives it can reach, then demands payment (usually in cryptocurrency) for the decryption key. Many ransomware groups also copy the data before encrypting it and threaten to publish it if the victim does not pay. Healthcare ransomware attacks have shut down hospital systems for weeks and delayed patient care. Backups are the main way to recover: files kept in offline backups, or in cloud storage with version history, can be restored without paying. Backups cannot undo the theft of a copy, though, which is why stopping the attack in the first place still matters.",
-              "Data breaches occur when unauthorized parties gain access to protected information — in healthcare, this typically means patient PHI (names, diagnoses, insurance information, medical records). Breaches may result from malware, stolen credentials, lost devices, or unauthorized insider access. HIPAA's Breach Notification Rule requires the practice to notify affected patients without unreasonable delay and no later than 60 days after discovering a breach. A breach affecting 500 or more people must also be reported to HHS within those 60 days (and to prominent media outlets when it affects more than 500 residents of a state); smaller breaches are reported to HHS once a year.",
-              "Insider threats come from people with legitimate access who misuse it — either maliciously (intentionally stealing patient data to sell) or negligently (accidentally sharing information incorrectly). Insider threat mitigation includes access controls (only accessing what your role requires), activity monitoring (IT systems that log unusual access patterns), and training (ensuring staff know what authorized use looks like).",
+              "Ransomware is a particularly damaging form of malware — it encrypts the files on an infected computer and on any network drives it can reach, then demands payment (usually in cryptocurrency) for the decryption key. Many ransomware groups also copy the data before encrypting it and threaten to publish it if the victim does not pay. Healthcare ransomware attacks have shut down hospital systems for weeks and delayed customer care. Backups are the main way to recover: files kept in offline backups, or in cloud storage with version history, can be restored without paying. Backups cannot undo the theft of a copy, though, which is why stopping the attack in the first place still matters.",
+              "Data breaches occur when unauthorized parties gain access to protected information — in healthcare, this typically means customer PHI (names, diagnoses, insurance information, job files). Breaches may result from malware, stolen credentials, lost devices, or unauthorized insider access. HIPAA's Breach Notification Rule requires the practice to notify affected customers without unreasonable delay and no later than 60 days after discovering a breach. A breach affecting 500 or more people must also be reported to HHS within those 60 days (and to prominent media outlets when it affects more than 500 residents of a state); smaller breaches are reported to HHS once a year.",
+              "Insider threats come from people with legitimate access who misuse it — either maliciously (intentionally stealing customer data to sell) or negligently (accidentally sharing information incorrectly). Insider threat mitigation includes access controls (only accessing what your role requires), activity monitoring (IT systems that log unusual access patterns), and training (ensuring staff know what authorized use looks like).",
             ],
           },
         ],
@@ -47,10 +47,10 @@ export const module8Lessons: Lesson[] = [
           {
             type: "list",
             items: [
-              "Phishing is the most common attack method — attackers send deceptive emails designed to look like legitimate communications from trusted sources (Microsoft, your bank, the IRS, a vendor, a physician). The goal is to get you to click a malicious link or open an infected attachment. In a medical office, common phishing lures include fake HIPAA compliance notices, fake insurance portal login pages, and fake IT security alerts.",
-              "Spear phishing is a more targeted version of phishing — instead of sending a generic mass email, attackers research specific individuals and craft emails personalized to them. A spear phishing email to Harborline Builders might reference the company's address, the name of a real provider, or a recent event — making it appear far more legitimate than a generic phishing email.",
-              "Vishing (voice phishing) uses phone calls — attackers call claiming to be from IT support, the IRS, a vendor, or even your clinic's management, and attempt to obtain passwords, login credentials, or sensitive information verbally. Legitimate IT support will never call you and ask for your password over the phone. If you receive such a call, hang up and call IT directly using the number you already have on file.",
-              "USB drops — attackers leave USB drives in parking lots or waiting rooms, or mail them to offices, labeled 'Payroll Data' or 'Important Records.' Some hold files that install malware when someone opens them out of curiosity; others are disguised devices that act like a keyboard and type commands the moment they are plugged in. Never plug an unknown USB drive into a work computer. Turn any unexplained USB drive found in or near the office over to IT without plugging it in.",
+              "Phishing is the most common attack method — attackers send deceptive emails designed to look like legitimate communications from trusted sources (Microsoft, your bank, the IRS, a vendor, an estimator). The goal is to get you to click a malicious link or open an infected attachment. In a construction office, common phishing lures include fake HIPAA compliance notices, fake insurance portal login pages, and fake IT security alerts.",
+              "Spear phishing is a more targeted version of phishing — instead of sending a generic mass email, attackers research specific individuals and craft emails personalized to them. A spear phishing email to Harborline Builders might reference the company's address, the name of a real estimator, or a recent event — making it appear far more legitimate than a generic phishing email.",
+              "Vishing (voice phishing) uses phone calls — attackers call claiming to be from IT support, the IRS, a vendor, or even your office's management, and attempt to obtain passwords, login credentials, or sensitive information verbally. Legitimate IT support will never call you and ask for your password over the phone. If you receive such a call, hang up and call IT directly using the number you already have on file.",
+              "USB drops — attackers leave USB drives in parking lots or showrooms, or mail them to offices, labeled 'Payroll Data' or 'Important Records.' Some hold files that install malware when someone opens them out of curiosity; others are disguised devices that act like a keyboard and type commands the moment they are plugged in. Never plug an unknown USB drive into a work computer. Turn any unexplained USB drive found in or near the office over to IT without plugging it in.",
             ],
           },
           {
@@ -69,7 +69,7 @@ export const module8Lessons: Lesson[] = [
               { id: "w2", text: "Pointing to the link shows it really goes to a look-alike website", bucket: "phish" },
               { id: "w3", text: "The caller says they are from IT and asks for your password or a sign-in code", bucket: "vish" },
               { id: "w4", text: "The caller pressures you to act before you can hang up and check", bucket: "vish" },
-              { id: "w5", text: "A drive labeled 'Staff Payroll' left on a chair in the waiting room", bucket: "usb" },
+              { id: "w5", text: "A drive labeled 'Staff Payroll' left on a chair in the showroom", bucket: "usb" },
               { id: "w6", text: "A small device arrives in the mail from a sender you don't recognize", bucket: "usb" },
               { id: "w7", text: "Pop-ups and new toolbars you never installed", bucket: "mal" },
               { id: "w8", text: "Files suddenly renamed with strange extensions, or a note demanding payment", bucket: "mal" },
@@ -122,10 +122,10 @@ export const module8Lessons: Lesson[] = [
         blocks: [
           {
             type: "knowledge-check",
-            question: "You find a USB drive in the clinic parking lot labeled 'Staff Payroll - Confidential.' What should you do?",
+            question: "You find a USB drive in the office parking lot labeled 'Staff Payroll - Confidential.' What should you do?",
             options: [
               "Plug it in to your workstation to check if it contains real payroll data",
-              "Take it home to check on a personal computer so it cannot harm the clinic",
+              "Take it home to check on a personal computer so it cannot harm the office",
               "Report it to IT without plugging it in — it may be a USB drop attack",
               "Leave it where it is — it is not your responsibility",
             ],
@@ -174,7 +174,7 @@ export const module8Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "A front desk employee at a neighboring clinic used the same password — 'Clinic2023!' — for their work email, the EHR portal, and the insurance billing system. When the insurance company's portal was breached and their password was exposed in the breach data, attackers used it to log into the EHR system and access over 1,000 patient records. This lesson teaches you the specific habits that would have prevented that breach entirely.",
+            text: "A front desk employee at a neighboring office used the same password — 'Clinic2023!' — for their work email, JobTrack portal, and the insurance billing system. When the insurance company's portal was breached and their password was exposed in the breach data, attackers used it to log into JobTrack system and access over 1,000 customer records. This lesson teaches you the specific habits that would have prevented that breach entirely.",
           },
         ],
       },
@@ -249,7 +249,7 @@ export const module8Lessons: Lesson[] = [
               "What counts as MFA: something you know (password) + something you have (phone with an authentication app or SMS code) + something you are (fingerprint or face). Any combination of two or more of these factors is MFA. The most common combination for work accounts is a password plus an authentication app.",
               "Authentication apps (Microsoft Authenticator, Google Authenticator) either send a sign-in request to your phone or show a new 6-digit code every 30 seconds. Microsoft Authenticator uses number matching: when you sign in, the sign-in screen shows a number, and you type that number into the app to approve. Even if an attacker has your password, they cannot finish signing in without your phone. App-based MFA is significantly more secure than codes sent by text message (which can be intercepted through SIM swapping attacks), though SMS MFA is far better than no MFA.",
               "Passkeys are the strongest sign-in most people can use today. A passkey replaces the password with a secret key stored on your phone or computer and unlocked with your fingerprint, face, or PIN. Your browser or phone will only use a passkey on the real website it was created for, so a fake sign-in page cannot trick you into handing it over; that is what security experts mean by phishing-resistant. Many services now offer passkeys. A work or school Microsoft account can add one from the Security info page (+ Add sign-in method › Passkey in Microsoft Authenticator) when the organization allows it.",
-              "Enable MFA on every account that offers it — at minimum: your Microsoft 365 work account, any EHR or clinical system, any insurance portal, and any billing system. If a service does not offer MFA, be aware that it is more vulnerable and treat its password accordingly.",
+              "Enable MFA on every account that offers it — at minimum: your Microsoft 365 work account, any JobTrack or clinical system, any insurance portal, and any billing system. If a service does not offer MFA, be aware that it is more vulnerable and treat its password accordingly.",
               "MFA fatigue attacks are real — attackers who already have your password trigger sign-in request after sign-in request, hoping you approve one just to make them stop. Number matching makes this harder (you cannot type the right number for a sign-in screen you cannot see), but a sign-in request you did not start is always a warning sign. Deny it, notify IT immediately, and change your password: someone else has it.",
             ],
           },
@@ -302,7 +302,7 @@ export const module8Lessons: Lesson[] = [
         type: "list",
         ordered: true,
         items: [
-          "List 5 accounts you use regularly (work email, EHR, insurance portal, personal email, a social or professional account). For each, answer: Is the password unique? Is it at least 15 characters? Is MFA (or a passkey) turned on? Create a simple table. Do not record the actual passwords — just rate each one Strong/Weak based on these criteria.",
+          "List 5 accounts you use regularly (work email, JobTrack, insurance portal, personal email, a social or professional account). For each, answer: Is the password unique? Is it at least 15 characters? Is MFA (or a passkey) turned on? Create a simple table. Do not record the actual passwords — just rate each one Strong/Weak based on these criteria.",
           "On your own device, go to haveibeenpwned.com and check whether your personal email address appears in any known data breaches. Screenshot the results. If it appears in a breach, change that account's password right away (step 3 shows how to make a strong one).",
           "Use a password manager's generator (Bitwarden's free web vault works in any browser) to create a random password of at least 20 characters, or a passphrase of five or more random words. Screenshot the generator to show it works, and use the result for any account you need to change. Do not submit the password itself.",
           "Add Microsoft Authenticator to your Microsoft 365 work or school account: go to mysignins.microsoft.com/security-info, select + Add sign-in method, choose Microsoft Authenticator, and follow the steps on screen (your organization may also offer Passkey in Microsoft Authenticator). For a personal Microsoft account, go to account.microsoft.com/security › Manage how I sign in › Add a new way to sign in or verify. Screenshot the page that shows Authenticator listed as a method.",
@@ -321,7 +321,7 @@ export const module8Lessons: Lesson[] = [
     slug: "phishing-social-engineering",
     title: "Recognizing Phishing and Social Engineering",
     description:
-      "Identify phishing emails, suspicious links, and social engineering attempts before they succeed — the single most important skill for preventing security incidents in a medical office.",
+      "Identify phishing emails, suspicious links, and social engineering attempts before they succeed — the single most important skill for preventing security incidents in a construction office.",
     duration: "20 min",
     videoUrl: "https://www.youtube.com/embed/7B_mw5tShns",
     sections: [
@@ -365,10 +365,10 @@ export const module8Lessons: Lesson[] = [
           {
             type: "list",
             items: [
-              "Authority — attackers impersonate authority figures (your CEO, your IT manager, a government official, a physician) to create compliance. 'This is Dr. Walsh — I need you to transfer $500 in gift cards to cover an emergency expense and I'll reimburse you' is a common executive impersonation scam. Real authority figures follow established procedures for financial transactions — they do not ask you to break protocol in an urgent, unverifiable situation.",
-              "Scarcity and urgency — creating time pressure prevents you from thinking clearly or verifying the request. 'If you do not provide this information in the next 10 minutes, the account will be deleted permanently' is designed to make you act before you can think. Slow down. Legitimate urgency is almost always verifiable — a real emergency at the clinic does not require you to bypass security procedures.",
+              "Authority — attackers impersonate authority figures (your CEO, your IT manager, a government official, an estimator) to create compliance. 'This is Karen Walsh — I need you to transfer $500 in gift cards to cover an emergency expense and I'll reimburse you' is a common executive impersonation scam. Real authority figures follow established procedures for financial transactions — they do not ask you to break protocol in an urgent, unverifiable situation.",
+              "Scarcity and urgency — creating time pressure prevents you from thinking clearly or verifying the request. 'If you do not provide this information in the next 10 minutes, the account will be deleted permanently' is designed to make you act before you can think. Slow down. Legitimate urgency is almost always verifiable — a real emergency at the office does not require you to bypass security procedures.",
               "Reciprocity — attackers provide something (a 'free' software tool, a helpful piece of information, a favor) to create a feeling of obligation. This is less common in email phishing but frequent in phone and chat-based social engineering: 'I noticed a problem with your account and fixed it — I just need your verification code to confirm the fix.' Nothing they 'fixed' requires your password or verification code in return.",
-              "Liking and familiarity — attackers research their targets and reference familiar details (your name, your organization, a recent news event about your clinic) to seem trustworthy. A spear phishing email that references a specific provider's name, a recent procedure, or a current patient situation feels legitimate because the details are real. The attacker found this information through public sources, social media, or a prior breach. Familiarity is not verification.",
+              "Liking and familiarity — attackers research their targets and reference familiar details (your name, your organization, a recent news event about your office) to seem trustworthy. A spear phishing email that references a specific estimator's name, a recent procedure, or a current customer situation feels legitimate because the details are real. The attacker found this information through public sources, social media, or a prior breach. Familiarity is not verification.",
             ],
           },
         ],
@@ -397,7 +397,7 @@ export const module8Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "If you are ever asked to click a link, open an attachment, or provide credentials in an email and you feel uncertain — trust that uncertainty. The cost of pausing to verify is zero. The cost of a phishing click that leads to a ransomware infection at Harborline Builders could shut down the clinic for days and expose thousands of patient records. When you receive a suspicious email, you are literally the last line of defense between the attacker and the clinic's data. That responsibility matters — and so does your judgment.",
+            text: "If you are ever asked to click a link, open an attachment, or provide credentials in an email and you feel uncertain — trust that uncertainty. The cost of pausing to verify is zero. The cost of a phishing click that leads to a ransomware infection at Harborline Builders could shut down the office for days and expose thousands of customer records. When you receive a suspicious email, you are literally the last line of defense between the attacker and the office's data. That responsibility matters — and so does your judgment.",
           },
         ],
       },
@@ -406,7 +406,7 @@ export const module8Lessons: Lesson[] = [
         blocks: [
           {
             type: "tip",
-            text: "AI Task: In the AI assistant your school or workplace approves (for example, Microsoft 365 Copilot Chat signed in with your work or school account), ask: 'Write three realistic but clearly fictional phishing email examples targeting a medical office front desk assistant. Each should use a different social engineering technique (urgency, authority, and familiarity). After each email, explain exactly which elements identify it as phishing and what the staff member should do.' Use these examples to practice identifying phishing indicators before encountering real ones, and check the AI's explanations against this lesson.",
+            text: "AI Task: In the AI assistant your school or workplace approves (for example, Microsoft 365 Copilot Chat signed in with your work or school account), ask: 'Write three realistic but clearly fictional phishing email examples targeting a construction office front desk assistant. Each should use a different social engineering technique (urgency, authority, and familiarity). After each email, explain exactly which elements identify it as phishing and what the staff member should do.' Use these examples to practice identifying phishing indicators before encountering real ones, and check the AI's explanations against this lesson.",
           },
         ],
       },
@@ -455,7 +455,7 @@ export const module8Lessons: Lesson[] = [
           { id: "m1", text: "'Microsoft 365' <no-reply@microsoft365-mailbox-renewal.net>: 'Your mailbox is full. Sign in within 12 hours to keep receiving email.'", bucket: "phish" },
           { id: "m2", text: "Your practice manager, from her usual work address, to all staff: 'Reminder: staff meeting Thursday at 8:00 AM in the break room.' No links or attachments.", bucket: "legit" },
           { id: "m3", text: "A text claiming to be from a delivery company: 'Your package is on hold. Pay a $1.99 redelivery fee at the link below.'", bucket: "phish" },
-          { id: "m4", text: "'Dr. Walsh,' writing from a personal email address: 'I'm stuck in a meeting. Buy five gift cards for the staff and send me the codes. Don't call.'", bucket: "phish" },
+          { id: "m4", text: "'Karen Walsh,' writing from a personal email address: 'I'm stuck in a meeting. Buy five gift cards for the staff and send me the codes. Don't call.'", bucket: "phish" },
           { id: "m5", text: "A password reset email that arrives seconds after you selected Forgot password yourself on the vendor's real website.", bucket: "legit" },
           { id: "m6", text: "An email with a QR code: 'Scan to confirm your direct deposit details before payroll runs.'", bucket: "phish" },
           { id: "m7", text: "'Your HIPAA compliance certificate expires today. Open the attached HTML file to renew it.'", bucket: "phish" },
@@ -474,9 +474,9 @@ export const module8Lessons: Lesson[] = [
 
   {
     slug: "hipaa-data-security",
-    title: "Data Security in a Medical Office (HIPAA)",
+    title: "Data Security in a Construction Office (HIPAA)",
     description:
-      "Understand HIPAA's data security requirements as they apply to your daily work — and develop the habits that protect patient privacy and keep the practice compliant.",
+      "Understand HIPAA's data security requirements as they apply to your daily work — and develop the habits that protect customer privacy and keep the practice compliant.",
     duration: "20 min",
     videoUrl: "https://www.youtube.com/embed/Epteg96JgLw",
     sections: [
@@ -486,7 +486,7 @@ export const module8Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "During a busy Friday afternoon at Harborline Builders, a front desk employee helps a patient fill out intake paperwork at the counter. The patient's paper form with their name, date of birth, insurance number, and reason for visit is visible to other patients waiting nearby. Later, the same employee emails the patient's lab results to the wrong address because autocomplete suggested the wrong 'Smith.' Both incidents are potential HIPAA violations — and both are completely preventable with the habits you will learn in this lesson.",
+            text: "During a busy Friday afternoon at Harborline Builders, a front desk employee helps a customer fill out intake paperwork at the counter. The customer's paper form with their name, date of birth, insurance number, and reason for visit is visible to other customers waiting nearby. Later, the same employee emails the customer's inspection results to the wrong address because autocomplete suggested the wrong 'Smith.' Both incidents are potential HIPAA violations — and both are completely preventable with the habits you will learn in this lesson.",
           },
         ],
       },
@@ -495,38 +495,38 @@ export const module8Lessons: Lesson[] = [
         blocks: [
           {
             type: "paragraph",
-            text: "HIPAA (the Health Insurance Portability and Accountability Act) establishes federal standards for protecting patient health information. You do not need to be a compliance officer to understand the core obligations that apply to your role:",
+            text: "HIPAA (the Health Insurance Portability and Accountability Act) establishes federal standards for protecting customer health information. You do not need to be a compliance officer to understand the core obligations that apply to your role:",
           },
           {
             type: "list",
             items: [
-              "Protected Health Information (PHI) is any information that can identify a patient and relates to their health condition, treatment, or payment for treatment. PHI includes: names combined with health information, addresses, dates (including birth dates), phone and fax numbers, email addresses, Social Security numbers, medical record numbers, insurance ID numbers, photographs, and any other unique identifiers. The key test: could this information identify a specific patient? If yes, treat it as PHI.",
-              "The Minimum Necessary Standard requires that you access, use, and disclose only the minimum amount of PHI needed to accomplish the task — a billing staff member processing an insurance claim needs the diagnosis and insurance ID, not the patient's full medical history. If your job does not require access to certain patient information, do not access it out of curiosity, even if you technically have system access to do so. Accessing a patient record without a work reason — even a neighbor or celebrity — is a HIPAA violation.",
-              "Patients have the right to their records — HIPAA gives patients the right to access and receive copies of their own health records, and the practice must act on a request within 30 days (it may take one 30-day extension if it tells the patient in writing why and when). Your practice should have a defined Records Request procedure. If a patient asks for their records, follow that procedure rather than handling it informally — the timing, format, and verification requirements are part of compliance.",
-              "HIPAA violations have real consequences — civil penalties come in four tiers based on how culpable the organization was, and HHS adjusts them for inflation every year. After the January 2026 adjustment they range from $145 to $73,011 per violation, up to $2,190,294 per year for violations of the same requirement (HHS currently applies lower yearly caps to the less serious tiers). Criminal penalties apply to anyone, including an individual employee, who knowingly obtains or discloses patient information without authorization, and staff who break privacy policies face discipline up to and including termination.",
+              "Protected Health Information (PHI) is any information that can identify a customer and relates to their health condition, treatment, or payment for treatment. PHI includes: names combined with health information, addresses, dates (including birth dates), phone and fax numbers, email addresses, Social Security numbers, job file numbers, insurance ID numbers, photographs, and any other unique identifiers. The key test: could this information identify a specific customer? If yes, treat it as PHI.",
+              "The Minimum Necessary Standard requires that you access, use, and disclose only the minimum amount of PHI needed to accomplish the task — a billing staff member processing an insurance claim needs the diagnosis and insurance ID, not the customer's full medical history. If your job does not require access to certain customer information, do not access it out of curiosity, even if you technically have system access to do so. Accessing a customer record without a work reason — even a neighbor or celebrity — is a HIPAA violation.",
+              "Customers have the right to their records — HIPAA gives customers the right to access and receive copies of their own health records, and the practice must act on a request within 30 days (it may take one 30-day extension if it tells the customer in writing why and when). Your practice should have a defined Records Request procedure. If a customer asks for their records, follow that procedure rather than handling it informally — the timing, format, and verification requirements are part of compliance.",
+              "HIPAA violations have real consequences — civil penalties come in four tiers based on how culpable the organization was, and HHS adjusts them for inflation every year. After the January 2026 adjustment they range from $145 to $73,011 per violation, up to $2,190,294 per year for violations of the same requirement (HHS currently applies lower yearly caps to the less serious tiers). Criminal penalties apply to anyone, including an individual employee, who knowingly obtains or discloses customer information without authorization, and staff who break privacy policies face discipline up to and including termination.",
             ],
           },
           {
             type: "drag-drop",
             mode: "sort",
             title: "PHI or not?",
-            prompt: "Drag each item to the right group. Ask: could this identify a specific patient, and does it relate to their health, care, or payment?",
+            prompt: "Drag each item to the right group. Ask: could this identify a specific customer, and does it relate to their health, care, or payment?",
             buckets: [
               { id: "phi", label: "PHI: protect it" },
               { id: "not", label: "Not PHI" },
             ],
             items: [
-              { id: "h1", text: "A patient's name on today's appointment list", bucket: "phi" },
+              { id: "h1", text: "A customer's name on today's appointment list", bucket: "phi" },
               { id: "h2", text: "An insurance member ID number", bucket: "phi" },
-              { id: "h3", text: "A voicemail confirming Ms. Lee's MRI appointment", bucket: "phi" },
-              { id: "h4", text: "A photo of a patient taken at check-in", bucket: "phi" },
+              { id: "h3", text: "A voicemail confirming Ms. Lee's panel upgrade appointment", bucket: "phi" },
+              { id: "h4", text: "A photo of a customer taken at check-in", bucket: "phi" },
               { id: "h5", text: "A date of birth on a sticky note next to a chart number", bucket: "phi" },
               { id: "h6", text: "The company's public phone number and office hours", bucket: "not" },
-              { id: "h7", text: "A count of flu shots given this week, with no patient details", bucket: "not" },
+              { id: "h7", text: "A count of free estimates given this week, with no customer details", bucket: "not" },
               { id: "h8", text: "The front desk staff's work schedule", bucket: "not" },
             ],
             explanation:
-              "PHI is anything that ties an identifiable patient to their health, care, or payment, in any form: paper, screen, voice, or photo. Information about the practice itself, or totals with no patient details, is not PHI.",
+              "PHI is anything that ties an identifiable customer to their health, care, or payment, in any form: paper, screen, voice, or photo. Information about the practice itself, or totals with no customer details, is not PHI.",
           },
         ],
       },
@@ -540,11 +540,11 @@ export const module8Lessons: Lesson[] = [
           {
             type: "list",
             items: [
-              "Screen privacy — position your monitor so that patients in the waiting room or at the counter cannot read the screen. Use a privacy screen filter if your workstation faces a public area. Lock your screen (Windows+L) whenever you step away, even briefly. A patient's name and appointment information visible to other patients in the waiting room is a privacy violation.",
-              "Paper PHI — print only what is necessary and retrieve printed PHI from the printer promptly — a patient's intake form or lab result left in the printer tray can be seen by anyone who walks by. Shred all paper PHI rather than placing it in a recycling bin. Post-it notes with patient names or appointment details should be secured or shredded, not stuck to a monitor or left on a desk.",
-              "Verbal communication — be mindful of conversations about patients in areas where others can hear: the waiting room, hallways, and shared spaces. When calling a patient, use their name only in private or confirm their identity first without speaking their medical information publicly: 'Can you confirm your date of birth?' is better than loudly asking 'Are you the patient here about your [condition]?' in a crowded waiting room.",
-              "Email and electronic messaging — as covered in Module 4, standard email is not HIPAA-compliant for sending PHI without specific security measures. Use your practice's designated secure messaging system for electronic PHI transmission. Before clicking Send on any email with patient information, verify the recipient address character by character.",
-              "AI tools — never paste patient information into an AI chatbot or other online tool your practice has not approved for PHI. A vendor that handles PHI for the practice must sign a business associate agreement first, and a free consumer tool has not.",
+              "Screen privacy — position your monitor so that customers in the showroom or at the counter cannot read the screen. Use a privacy screen filter if your workstation faces a public area. Lock your screen (Windows+L) whenever you step away, even briefly. A customer's name and appointment information visible to other customers in the showroom is a privacy violation.",
+              "Paper PHI — print only what is necessary and retrieve printed PHI from the printer promptly — a customer's intake form or lab result left in the printer tray can be seen by anyone who walks by. Shred all paper PHI rather than placing it in a recycling bin. Post-it notes with customer names or appointment details should be secured or shredded, not stuck to a monitor or left on a desk.",
+              "Verbal communication — be mindful of conversations about customers in areas where others can hear: the showroom, hallways, and shared spaces. When calling a customer, use their name only in private or confirm their identity first without speaking their medical information publicly: 'Can you confirm your date of birth?' is better than loudly asking 'Are you the customer here about your [condition]?' in a crowded showroom.",
+              "Email and electronic messaging — as covered in Module 4, standard email is not HIPAA-compliant for sending PHI without specific security measures. Use your practice's designated secure messaging system for electronic PHI transmission. Before clicking Send on any email with customer information, verify the recipient address character by character.",
+              "AI tools — never paste customer information into an AI chatbot or other online tool your practice has not approved for PHI. A vendor that handles PHI for the practice must sign a business associate agreement first, and a free consumer tool has not.",
             ],
           },
           {
@@ -564,7 +564,7 @@ export const module8Lessons: Lesson[] = [
           {
             type: "list",
             items: [
-              "A breach is any use or disclosure of PHI that is not permitted under HIPAA — this includes sending a patient record to the wrong person, losing a device containing PHI, a ransomware attack that encrypts patient records, and even a staff member inappropriately viewing a patient record out of curiosity. Not every breach results in harm, but all must be assessed and documented.",
+              "A breach is any use or disclosure of PHI that is not permitted under HIPAA — this includes sending a customer record to the wrong person, losing a device containing PHI, a ransomware attack that encrypts customer records, and even a staff member inappropriately viewing a customer record out of curiosity. Not every breach results in harm, but all must be assessed and documented.",
               "Report suspected breaches immediately to your supervisor — HIPAA requires that covered entities have a breach notification procedure, and that procedure begins with internal reporting. Do not attempt to handle a suspected breach alone or without notifying supervisors. The risk of an unnoticed or unreported breach is greater than the discomfort of reporting one.",
               "Document what you know — time, date, what PHI was involved, who was affected, how the disclosure occurred, and what steps have been taken. Written documentation from the first moments of the incident provides the foundation for the required breach risk assessment that your practice's Privacy Officer must complete.",
               "Understand that your role is to report, not investigate — the breach response process is managed by the company's Privacy Officer and/or IT team. Your job is to identify the incident, stop any ongoing disclosure if possible (close the wrong email before sending, retrieve a document left in a public area), report immediately, and document accurately. Let the designated responders take it from there.",
@@ -574,13 +574,13 @@ export const module8Lessons: Lesson[] = [
             type: "drag-drop",
             mode: "order",
             title: "Put the breach response in order",
-            prompt: "You just realized a patient's lab results went to the wrong email address. Drag the steps into the order they should happen.",
+            prompt: "You just realized a customer's inspection results went to the wrong email address. Drag the steps into the order they should happen.",
             items: [
               { id: "b1", text: "Stop any further disclosure you can (for example, ask the wrong recipient to delete the message)" },
               { id: "b2", text: "Report it to your supervisor right away" },
               { id: "b3", text: "Write down what happened: the time, what PHI was involved, who received it, and how" },
               { id: "b4", text: "The Privacy Officer completes the breach risk assessment" },
-              { id: "b5", text: "If notification is required, the practice notifies the patient within 60 days of discovering the breach" },
+              { id: "b5", text: "If notification is required, the practice notifies the customer within 60 days of discovering the breach" },
             ],
             explanation:
               "Contain, report, document, then let the Privacy Officer lead. Your part is the first three steps, done quickly and honestly; the assessment and any required notices belong to the practice.",
@@ -593,7 +593,7 @@ export const module8Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "HIPAA compliance is not a bureaucratic requirement — it exists to protect real people's most sensitive information. Your patients trust Harborline Builders with the details of their health conditions, medications, mental health history, and financial information. That trust is what makes healthcare work. Every HIPAA protection you follow is a promise kept to the patients who depend on the practice for their care. When the rules feel burdensome, remember what they protect — and why it matters.",
+            text: "HIPAA compliance is not a bureaucratic requirement — it exists to protect real people's most sensitive information. Your customers trust Harborline Builders with the details of their health conditions, medications, mental health history, and financial information. That trust is what makes healthcare work. Every HIPAA protection you follow is a promise kept to the customers who depend on the practice for their care. When the rules feel burdensome, remember what they protect — and why it matters.",
           },
         ],
       },
@@ -602,7 +602,7 @@ export const module8Lessons: Lesson[] = [
         blocks: [
           {
             type: "tip",
-            text: "AI Task: In the AI assistant your school or workplace approves (for example, Microsoft 365 Copilot Chat signed in with your work or school account), ask: 'Create a HIPAA Privacy Quick Reference card for medical office front desk staff. Include: a simple definition of PHI with examples, the 5 most common front desk HIPAA mistakes and how to avoid them, what to do if you accidentally share patient information with the wrong person, and the internal reporting steps for a potential breach. Keep each item to 2–3 sentences and format for printing on one page.' Do not include any real patient details in your prompt. Check every rule in the output against this lesson (deadlines and penalty amounts are where AI answers most often go wrong), then customize it for your practice. No AI assistant on your school computer? Do this in the Copilot practice simulation below.",
+            text: "AI Task: In the AI assistant your school or workplace approves (for example, Microsoft 365 Copilot Chat signed in with your work or school account), ask: 'Create a HIPAA Privacy Quick Reference card for construction office front desk staff. Include: a simple definition of PHI with examples, the 5 most common front desk HIPAA mistakes and how to avoid them, what to do if you accidentally share customer information with the wrong person, and the internal reporting steps for a potential breach. Keep each item to 2–3 sentences and format for printing on one page.' Do not include any real customer details in your prompt. Check every rule in the output against this lesson (deadlines and penalty amounts are where AI answers most often go wrong), then customize it for your practice. No AI assistant on your school computer? Do this in the Copilot practice simulation below.",
           },
         ],
       },
@@ -611,12 +611,12 @@ export const module8Lessons: Lesson[] = [
         blocks: [
           {
             type: "knowledge-check",
-            question: "A patient asks you to email their lab results to them. The email they give you does not match what is in the system. What should you do?",
+            question: "A customer asks you to email their inspection results to them. The email they give you does not match what is in the system. What should you do?",
             options: [
               "Send to the email they provided — they know their own email address",
               "Verify their identity, confirm the correct email address through your system, and send through your organization's secure messaging channel (not standard email) — or offer another delivery method",
               "Print the results and give them at the counter instead without confirming anything",
-              "Tell them lab results cannot be shared by any method",
+              "Tell them inspection results cannot be shared by any method",
             ],
             correctIndex: 1,
           },
@@ -633,7 +633,7 @@ export const module8Lessons: Lesson[] = [
         ordered: true,
         items: [
           "Identify three potential HIPAA risk scenarios in your own front desk workflow (or in the scenarios described in this module). For each scenario, describe: the risk, what HIPAA rule it relates to, and the correct prevention step. Format as a 3-row table.",
-          "Write a HIPAA Privacy Checklist for Front Desk Staff with 10 specific daily habits (one sentence each) that prevent the most common PHI exposure scenarios. This should be actionable and specific — not just 'protect patient information' but 'shred all printed patient documents rather than placing them in the recycling bin.'",
+          "Write a HIPAA Privacy Checklist for Front Desk Staff with 10 specific daily habits (one sentence each) that prevent the most common PHI exposure scenarios. This should be actionable and specific — not just 'protect customer information' but 'shred all printed customer documents rather than placing them in the recycling bin.'",
           "Draft a Breach Response Quick Reference for Harborline Builders: a 5-step numbered procedure for what to do in the first 30 minutes after discovering a potential PHI breach. Write it clearly enough for a first-day employee to follow under stress.",
           "Combine all three deliverables into a single Word document called 'LMA_HIPAATraining_FrontDesk.docx'. Apply Heading styles for each section, use consistent formatting, and export as PDF.",
         ],
@@ -641,7 +641,7 @@ export const module8Lessons: Lesson[] = [
       {
         type: "callout",
         variant: "success",
-        text: "Deliverable: Submit your HIPAA Training PDF to your instructor or course folder. It will be evaluated on accuracy (correct HIPAA concepts), specificity (actionable enough for a new hire to follow), and completeness (all three components present). This document represents the kind of training resource that a medical practice's Privacy Officer would actually distribute to new staff — and completing it demonstrates that you have internalized HIPAA requirements at a professional level.",
+        text: "Deliverable: Submit your HIPAA Training PDF to your instructor or course folder. It will be evaluated on accuracy (correct HIPAA concepts), specificity (actionable enough for a new hire to follow), and completeness (all three components present). This document represents the kind of training resource that a contracting company's Privacy Officer would actually distribute to new staff — and completing it demonstrates that you have internalized HIPAA requirements at a professional level.",
       },
     ],
   },

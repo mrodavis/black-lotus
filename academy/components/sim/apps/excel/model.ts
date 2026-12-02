@@ -2236,7 +2236,7 @@ function pivotCommand(doc: ExcelBook, sheet: ExcelSheet, id: string, sv: string,
       break;
     }
     case "pivot.filter": {
-      // "Department=Pediatrics|Family Medicine" (report filter or slicer); "Department=*" clears it.
+      // "Department=Decks & Porches|Kitchens & Baths" (report filter or slicer); "Department=*" clears it.
       const eq = sv.indexOf("=");
       const f = sv.slice(0, eq), items = sv.slice(eq + 1);
       const flags = { ...(doc.flags ?? {}) };

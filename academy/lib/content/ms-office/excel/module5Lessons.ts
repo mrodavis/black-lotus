@@ -1076,8 +1076,8 @@ challenge: [
        blocks: [
          {
            type: "scenario",
-           role: "You report on medical supply spending at Harborline Builders.",
-           text: "You filter the sheet to Medical Supplies and read the total at the bottom: $18,400. That figure is the total of every row in the sheet, including the office and cleaning supplies currently hidden. You report it as the medical supply spend, and it is wrong by about two-thirds.",
+           role: "You report on building supply spending at Harborline Builders.",
+           text: "You filter the sheet to Job Supplies and read the total at the bottom: $18,400. That figure is the total of every row in the sheet, including the office and cleaning supplies currently hidden. You report it as the building supply spend, and it is wrong by about two-thirds.",
            task: "Understand that filtering changes what you see, not what formulas calculate.",
          },
          {

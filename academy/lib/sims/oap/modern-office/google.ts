@@ -23,11 +23,11 @@ const PEOPLE: GPerson[] = [
 const step = (id: string, text: string): WordPara => ({ id, list: "number", text });
 const CHECKLIST_FULL: WordPara[] = [
   { id: "p1", style: "Title", text: "Front Desk Opening Checklist" },
-  { id: "p2", text: "Complete these steps in order before the first patient arrives." },
+  { id: "p2", text: "Complete these steps in order before the first customer arrives." },
   step("p3", "Unlock the front door at 7:45 AM."),
   step("p4", "Turn on the check-in kiosk and the lobby TV."),
   step("p5", "Check the voicemail and the fax tray."),
-  step("p6", "Print the day's schedule for each provider."),
+  step("p6", "Print the day's schedule for each estimator."),
   step("p7", "Count the cash drawer with a second staff member."),
 ];
 const CHECKLIST_NOW: WordPara[] = CHECKLIST_FULL.filter((p) => p.id !== "p5");
@@ -35,13 +35,13 @@ const CHECKLIST_NOW: WordPara[] = CHECKLIST_FULL.filter((p) => p.id !== "p5");
 /* ---------- Sharing: the draft photo policy ---------- */
 
 const POLICY: WordPara[] = [
-  { id: "p1", style: "Title", text: "Patient Photo Policy (Draft)" },
-  { id: "p2", text: "This policy covers photos taken anywhere in the clinic, including the lobby, hallways, and exam rooms." },
-  { id: "p3", runs: [{ text: "Staff " }, { id: "r2", text: "may post" }, { text: " photos of patients on their personal social media accounts." }] },
+  { id: "p1", style: "Title", text: "Customer Photo Policy (Draft)" },
+  { id: "p2", text: "This policy covers photos taken anywhere in the office, including the lobby, hallways, and conference rooms." },
+  { id: "p3", runs: [{ text: "Staff " }, { id: "r2", text: "may post" }, { text: " photos of customers on their personal social media accounts." }] },
   { id: "p4", style: "Heading 1", text: "Who Can Approve Photos" },
-  { id: "p5", text: "The practice manager or the medical director must approve every photo before the practice uses it." },
+  { id: "p5", text: "The practice manager or the operations director must approve every photo before the practice uses it." },
   { id: "p6", style: "Heading 1", text: "Storing Photos" },
-  { id: "p7", text: "Store approved photos only in the Marketing shared folder. Never keep patient photos on a personal phone." },
+  { id: "p7", text: "Store approved photos only in the Marketing shared folder. Never keep customer photos on a personal phone." },
 ];
 
 export const googleSims: Record<string, SimDefinition[]> = {
@@ -53,7 +53,7 @@ export const googleSims: Record<string, SimDefinition[]> = {
     {
       id: "mo-google-cloud-1",
       app: "google",
-      title: "Keep one current copy for two clinic sites",
+      title: "Keep one current copy for two office sites",
       scenario:
         "You split your week between the main office and the new Riverside site. Instead of emailing files to yourself, everything lives in Google Drive. Organize Drive for the second site, recover a checklist step someone deleted, and make a separate copy to adapt for Riverside.",
       fileName: "My Drive - Google Drive",
@@ -80,9 +80,9 @@ export const googleSims: Record<string, SimDefinition[]> = {
               { id: "v1", time: "October 16, 5:30 PM", author: "Tasha Morales", name: "Before Monday edits", content: { paragraphs: CHECKLIST_FULL } },
             ],
           },
-          { id: "f3", name: "Clinic Hours - Both Sites", kind: "sheet", parent: "root", modified: "Oct 12, 2026" },
+          { id: "f3", name: "Office Hours - Both Sites", kind: "sheet", parent: "root", modified: "Oct 12, 2026" },
           { id: "f4", name: "Riverside Phone List", kind: "doc", parent: "root", modified: "Oct 15, 2026" },
-          { id: "f5", name: "Patient Portal Tips", kind: "slides", parent: "fd1", modified: "Sep 3, 2026" },
+          { id: "f5", name: "Customer Portal Tips", kind: "slides", parent: "fd1", modified: "Sep 3, 2026" },
           { id: "f6", name: "Staff Schedule - November", kind: "sheet", owner: "ralvarez@harborlinebuilders.example", modified: "Oct 18, 2026", modifiedBy: "ralvarez@harborlinebuilders.example", sharing: { people: [{ email: "bstudent@harborlinebuilders.example", role: "Viewer" }] } },
         ],
       }),
@@ -93,8 +93,8 @@ export const googleSims: Record<string, SimDefinition[]> = {
           steps: [{ action: { kind: "type", target: "newfolder:root", value: "Site 2 - Riverside" } }],
         },
         {
-          instruction: "Star the spreadsheet “Clinic Hours - Both Sites” so you can find it fast from either site.",
-          hint: "Right-click Clinic Hours - Both Sites › Organize › Add to starred. You can also click the file once and press Ctrl+Alt+S.",
+          instruction: "Star the spreadsheet “Office Hours - Both Sites” so you can find it fast from either site.",
+          hint: "Right-click Office Hours - Both Sites › Organize › Add to starred. You can also click the file once and press Ctrl+Alt+S.",
           steps: [{ action: { kind: "command", id: "g.star", value: "f3" } }],
         },
         {
@@ -142,7 +142,7 @@ export const googleSims: Record<string, SimDefinition[]> = {
       app: "google",
       title: "Share the draft photo policy safely",
       scenario:
-        "Renee Alvarez and an outside consultant, Jordan Kim, need to review the draft patient photo policy. While you are in Drive, you also notice that the Contractor Deliverables folder is still open to anyone with the link, a year after the contractor left. Share the policy with least privilege, close the old access, and start the review in Suggesting mode.",
+        "Renee Alvarez and an outside consultant, Jordan Kim, need to review the draft customer photo policy. While you are in Drive, you also notice that the Contractor Deliverables folder is still open to anyone with the link, a year after the contractor left. Share the policy with least privilege, close the old access, and start the review in Suggesting mode.",
       fileName: "My Drive - Google Drive",
       minutes: 7,
       initial: googleDoc({
@@ -151,7 +151,7 @@ export const googleSims: Record<string, SimDefinition[]> = {
         people: PEOPLE,
         drive: { location: "root", layout: "list" },
         files: [
-          { id: "f1", name: "Draft - Patient Photo Policy", kind: "doc", parent: "root", modified: "Oct 20, 2026", content: { paragraphs: POLICY } },
+          { id: "f1", name: "Draft - Customer Photo Policy", kind: "doc", parent: "root", modified: "Oct 20, 2026", content: { paragraphs: POLICY } },
           {
             id: "fd2",
             name: "Contractor Deliverables",
@@ -168,7 +168,7 @@ export const googleSims: Record<string, SimDefinition[]> = {
       }),
       tasks: [
         {
-          instruction: "Share “Draft - Patient Photo Policy” with Renee Alvarez as a Commenter.",
+          instruction: "Share “Draft - Customer Photo Policy” with Renee Alvarez as a Commenter.",
           hint: "Click the file once, then click Share (the person icon) in the bar above the list, or right-click › Share › Share. Add Renee, set the role to Commenter, and click Send.",
           steps: [{ action: { kind: "dialog", id: "g.share", values: { file: "f1", email: "ralvarez@harborlinebuilders.example", role: "Commenter" } } }],
         },
@@ -194,7 +194,7 @@ export const googleSims: Record<string, SimDefinition[]> = {
         },
         {
           instruction: "Open the policy document and switch to Suggesting mode.",
-          hint: "Double-click Draft - Patient Photo Policy. Then click the Editing button at the right end of the toolbar and choose Suggesting (or View › Mode › Suggesting).",
+          hint: "Double-click Draft - Customer Photo Policy. Then click the Editing button at the right end of the toolbar and choose Suggesting (or View › Mode › Suggesting).",
           steps: [
             { action: { kind: "command", id: "g.open", value: "f1" } },
             { action: { kind: "command", id: "g.mode", value: "Suggesting" } },

@@ -21,7 +21,7 @@ export const accessModule1Lessons: Lesson[] = [
           {
             type: "scenario",
             role: "You maintain records at Harborline Builders.",
-            text: "The patient contact list is a spreadsheet with one row per appointment. A patient who has visited eleven times appears in eleven rows, with her address typed eleven times. She moves. Someone updates four rows. The practice now holds two addresses for one patient and no way to tell which is current.",
+            text: "The customer contact list is a spreadsheet with one row per appointment. A customer who has visited eleven times appears in eleven rows, with her address typed eleven times. She moves. Someone updates four rows. The practice now holds two addresses for one customer and no way to tell which is current.",
             task: "Understand the problem Access solves, so you know when reaching for it is worth the extra effort.",
           },
           {
@@ -30,7 +30,7 @@ export const accessModule1Lessons: Lesson[] = [
           },
           {
             type: "paragraph",
-            text: "In the scenario above, Access would hold one Patients table with one row per patient and one Appointments table with one row per appointment, linked by a patient ID. The address exists in one place. Changing it changes it everywhere, because everywhere is one row.",
+            text: "In the scenario above, Access would hold one Customers table with one row per customer and one Appointments table with one row per appointment, linked by a customer ID. The address exists in one place. Changing it changes it everywhere, because everywhere is one row.",
           },
           {
             type: "table",
@@ -169,7 +169,7 @@ export const accessModule1Lessons: Lesson[] = [
           {
             type: "scenario",
             role: "You are rebuilding the appointment records at Harborline Builders.",
-            text: "The flat spreadsheet holds patient name, address, phone, appointment date, provider, and reason — one row per appointment. Rebuilt in Access as a single table it would have exactly the same problems it has now, just in a different application.",
+            text: "The flat spreadsheet holds customer name, address, phone, appointment date, estimator, and reason — one row per appointment. Rebuilt in Access as a single table it would have exactly the same problems it has now, just in a different application.",
             task: "Split the data into tables so each fact is stored once, before creating anything in Access.",
           },
           {
@@ -183,19 +183,19 @@ export const accessModule1Lessons: Lesson[] = [
             steps: [
               {
                 move: "List the distinct kinds of thing the data describes.",
-                why: "There are three: patients, providers, and appointments. Each becomes a table. Identifying the nouns is the whole of basic database design, and doing it before touching Access saves rebuilding later.",
+                why: "There are three: customers, estimators, and appointments. Each becomes a table. Identifying the nouns is the whole of basic database design, and doing it before touching Access saves rebuilding later.",
               },
               {
                 move: "Give each table a primary key that will never change.",
-                why: "PatientID, ProviderID, AppointmentID, usually AutoNumber. A name is a poor key because names repeat and people change them; a phone number is worse because it changes often. A key's only job is to identify, so it should carry no other meaning.",
+                why: "CustomerID, EstimatorID, AppointmentID, usually AutoNumber. A name is a poor key because names repeat and people change them; a phone number is worse because it changes often. A key's only job is to identify, so it should carry no other meaning.",
               },
               {
                 move: "Move each fact to the table it belongs to.",
-                why: "The address describes the patient, not the appointment, so it belongs in Patients. This is the step that eliminates the eleven copies. If a fact is about the patient, it goes in the patient's row — once.",
+                why: "The address describes the customer, not the appointment, so it belongs in Customers. This is the step that eliminates the eleven copies. If a fact is about the customer, it goes in the customer's row — once.",
               },
               {
                 move: "Link Appointments to the others with foreign keys.",
-                why: "Appointments holds PatientID and ProviderID rather than repeating names and addresses. One appointment row becomes a small row of dates and references.",
+                why: "Appointments holds CustomerID and EstimatorID rather than repeating names and addresses. One appointment row becomes a small row of dates and references.",
               },
               {
                 move: "Check that every field holds exactly one fact.",
@@ -213,7 +213,7 @@ export const accessModule1Lessons: Lesson[] = [
             columns: ["Requirement", "Means", "Why phone numbers fail"],
             rows: [
               ["Unique", "No two records share it", "Family members share a number"],
-              ["Never empty", "Every record has one", "Some patients have no number on file"],
+              ["Never empty", "Every record has one", "Some customers have no number on file"],
               ["Stable", "It does not change", "People change numbers constantly"],
               ["Meaningless", "It carries no other information", "A number that means something has a reason to change"],
             ],
@@ -221,7 +221,7 @@ export const accessModule1Lessons: Lesson[] = [
           {
             type: "knowledge-check",
             question:
-              "In a patient database, why is a phone number a poor choice for a primary key?",
+              "In a customer database, why is a phone number a poor choice for a primary key?",
             options: [
               "Phone numbers are too long to index efficiently",
               "Phone numbers change, may be shared, and may be missing — a key must be unique, stable, and always present",
@@ -250,7 +250,7 @@ export const accessModule1Lessons: Lesson[] = [
         type: "list",
         ordered: true,
         items: [
-          "A clinic tracks: patient name, address, insurance carrier, policy number, appointment date, provider name, provider specialty, visit reason, and copay collected. List the distinct kinds of thing this describes.",
+          "An office tracks: customer name, address, lead source, account number, appointment date, estimator name, estimator specialty, visit reason, and trip fee collected. List the distinct kinds of thing this describes.",
           "Design a table for each, naming its fields and choosing a primary key. Mark which fields are foreign keys.",
           "Identify every field that would have been typed repeatedly in the flat list, and say which table now stores it once.",
           "Find two fields holding more than one fact and split them.",

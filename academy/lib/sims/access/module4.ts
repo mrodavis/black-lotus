@@ -11,7 +11,7 @@ import { supplies } from "./harborline";
 
 const formSupplies = supplies();
 // One text column, so the combo box's bound column stores the name that Supplies.Category already holds.
-const categories = () => table("Categories", [fld.text("CategoryName", 20, { required: true })], [["Medical"], ["Office"], ["Cleaning"], ["Lab"]], { pk: ["CategoryName"] });
+const categories = () => table("Categories", [fld.text("CategoryName", 20, { required: true })], [["Jobsite"], ["Office"], ["Cleaning"], ["Electrical"]], { pk: ["CategoryName"] });
 
 const supplyCosts = (): AccQuery => ({
   name: "Supply Costs",

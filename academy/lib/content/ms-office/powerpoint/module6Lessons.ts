@@ -741,7 +741,7 @@ alt: "Final slideshow with transitions applied",
        blocks: [
          {
            type: "scenario",
-           role: "You build a self-running display for the waiting room at Harborline Builders.",
+           role: "You build a self-running display for the showroom at Harborline Builders.",
            text: "You add background music to the first slide. It stops the moment the deck advances, because by default audio belongs to the slide it was inserted on.",
            task: "Configure audio playback so it behaves the way the presentation requires.",
          },
@@ -752,7 +752,7 @@ alt: "Final slideshow with transitions applied",
          {
            type: "callout",
            variant: "warning",
-           text: "Never let audio be the only way information is conveyed. Deaf and hard-of-hearing viewers, and anyone watching with the sound off — which is most people in a waiting room — receive nothing. Any narration needs on-screen text carrying the same content. Music must be licensed for the use; commercial recordings are not free to play in a public waiting area.",
+           text: "Never let audio be the only way information is conveyed. Deaf and hard-of-hearing viewers, and anyone watching with the sound off — which is most people in a showroom — receive nothing. Any narration needs on-screen text carrying the same content. Music must be licensed for the use; commercial recordings are not free to play in a public waiting area.",
          },
        ],
      },
@@ -763,7 +763,7 @@ alt: "Final slideshow with transitions applied",
         {
           type: "paragraph",
           text:
-            "Audio is worth adding for narration on a self-running deck and rarely worth it in a live presentation, where you are the narration. Two constraints apply whatever the use: any information carried by audio must also appear on screen, because deaf and hard-of-hearing viewers and anyone with the sound off receive none of it; and music must be licensed for the setting, since commercial recordings are not free to play in a waiting room or a classroom.",
+            "Audio is worth adding for narration on a self-running deck and rarely worth it in a live presentation, where you are the narration. Two constraints apply whatever the use: any information carried by audio must also appear on screen, because deaf and hard-of-hearing viewers and anyone with the sound off receive none of it; and music must be licensed for the setting, since commercial recordings are not free to play in a showroom or a classroom.",
         },
         {
           type: "paragraph",

@@ -32,7 +32,7 @@ export default function OneDrivePage() {
             <p className="text-xl text-gray-600 leading-relaxed max-w-3xl">
               Store, organize, share, and protect work files in the cloud. Learn to share with the right
               permission, recover anything you delete or overwrite, keep files in sync with your PC, and use
-              OneDrive with Teams, Outlook, and Office, all in the setting of a busy medical office.
+              OneDrive with Teams, Outlook, and Office, all in the setting of a busy construction office.
             </p>
           </div>
         </div>
@@ -90,7 +90,7 @@ export default function OneDrivePage() {
         <ul className="space-y-2 text-gray-700">
           <li>• Basic computer and web browser skills</li>
           <li>• A school or work Microsoft 365 account for the real-OneDrive challenges (practice simulations work without one)</li>
-          <li>• Patient information in this course is always fictional. Never practice with real patient data.</li>
+          <li>• Customer information in this course is always fictional. Never practice with real customer data.</li>
         </ul>
       </div>
     </div>

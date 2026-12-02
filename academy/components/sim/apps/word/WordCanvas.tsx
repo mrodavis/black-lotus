@@ -1738,7 +1738,7 @@ function SidePane({ doc, ui, pane, onCommit, onSelect, openDialog }: { doc: Word
           <input
             aria-label="Say"
             value={said}
-            placeholder={target ? "e.g. patient checked in comma thank you period" : "Click in the document first"}
+            placeholder={target ? "e.g. customer checked in comma thank you period" : "Click in the document first"}
             onChange={(e) => setSaid(e.target.value)}
             onKeyDown={(e) => {
               e.stopPropagation();

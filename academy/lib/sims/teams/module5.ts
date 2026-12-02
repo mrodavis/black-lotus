@@ -12,15 +12,15 @@ const HOLIDAY: TeamsChat = {
   messages: [{ id: "m-ho1", from: "p-omar", time: "8:50 AM", text: "Should we meet to finish the holiday schedule?" }],
 };
 
-const DANA = { id: "p-dana", name: "Dana Brooks (Riverside Imaging)", title: "Scheduling, Riverside Imaging", presence: "Available" as const };
+const DANA = { id: "p-dana", name: "Dana Brooks (Riverside Electric)", title: "Scheduling, Riverside Electric", presence: "Available" as const };
 
 const SCHEDULING_EVENTS: TeamsEvent[] = [
   { id: "e-huddle", title: "Front Office Huddle", day: TODAY, start: "9:45 AM", end: "10:00 AM", organizer: "p-maria", attendees: ["me", "p-omar", "p-jen", "p-tasha"], response: "Accepted" },
-  { id: "e-priv", title: "Privacy Training Refresher", day: "2026-10-22", start: "1:00 PM", end: "1:45 PM", organizer: "p-renee", attendees: ["me", "p-omar", "p-jen"], details: "Annual refresher on protecting patient information." },
+  { id: "e-priv", title: "Privacy Training Refresher", day: "2026-10-22", start: "1:00 PM", end: "1:45 PM", organizer: "p-renee", attendees: ["me", "p-omar", "p-jen"], details: "Annual refresher on protecting customer information." },
   { id: "e-demo", title: "Vendor demo: Phone headsets", day: "2026-10-22", start: "1:00 PM", end: "1:30 PM", organizer: "p-luis", attendees: ["me"], details: "Optional demo of new headsets." },
   {
     id: "e-riverside",
-    title: "Riverside Imaging Referral Process",
+    title: "Riverside Electric Work order Process",
     day: TODAY,
     start: "11:00 AM",
     end: "11:30 AM",
@@ -32,7 +32,7 @@ const SCHEDULING_EVENTS: TeamsEvent[] = [
     passcode: "Lk7x2P",
     notInvited: true,
     live: true,
-    details: "How referrals to Riverside Imaging are scheduled.",
+    details: "How work orders to Riverside Electric are scheduled.",
   },
 ];
 
@@ -57,7 +57,7 @@ function privLive(d: TeamsDoc): TeamsDoc {
     av: { camera: true, mic: true },
     chats: [{ id: "c-mtg-priv", title: "Privacy Training Refresher", kind: "meeting", event: "e-priv", members: ["p-renee", "p-omar", "p-jen"], messages: [{ id: "m-mp1", from: "p-renee", time: "12:55 PM", text: "Welcome! Please hold questions until the end, or post them here." }] }, ...d.chats],
     events: [
-      { id: "e-priv", title: "Privacy Training Refresher", day: TODAY, start: "9:30 AM", end: "10:15 AM", organizer: "p-renee", attendees: ["me", "p-omar", "p-jen"], participants: ["p-renee", "p-omar", "p-jen"], unmuted: ["p-renee"], response: "Accepted", live: true, chat: "c-mtg-priv", details: "Annual refresher on protecting patient information." },
+      { id: "e-priv", title: "Privacy Training Refresher", day: TODAY, start: "9:30 AM", end: "10:15 AM", organizer: "p-renee", attendees: ["me", "p-omar", "p-jen"], participants: ["p-renee", "p-omar", "p-jen"], unmuted: ["p-renee"], response: "Accepted", live: true, chat: "c-mtg-priv", details: "Annual refresher on protecting customer information." },
     ],
   };
 }
@@ -82,7 +82,7 @@ function hosting(d: TeamsDoc): TeamsDoc {
         lobby: ["p-dana"],
         attendeesRole: ["p-omar", "p-jen", "p-tasha", "p-dana"],
         live: true,
-        details: "1. Riverside referral calls\n2. Friday coverage\n3. Questions",
+        details: "1. Riverside work order calls\n2. Friday coverage\n3. Questions",
       },
     ],
   };
@@ -95,7 +95,7 @@ function committee(d: TeamsDoc): TeamsDoc {
     events: [
       {
         id: "e-pec",
-        title: "Patient Experience Committee",
+        title: "Customer Experience Committee",
         day: TODAY,
         start: "9:30 AM",
         end: "10:15 AM",
@@ -106,7 +106,7 @@ function committee(d: TeamsDoc): TeamsDoc {
         unmuted: ["p-maria", "p-tasha"],
         lobby: ["p-jen"],
         live: true,
-        details: "1. Texting patients when running late\n2. Wait-time sign\n3. Next steps",
+        details: "1. Texting customers when running late\n2. Wait-time sign\n3. Next steps",
       },
     ],
   };
@@ -145,19 +145,19 @@ export const teamsModule5Sims: Record<string, SimDefinition[]> = {
       app: "teams",
       title: "Schedule and answer meetings",
       scenario:
-        "The flu clinic needs a planning meeting, the holiday coverage group wants to talk, the Scheduling channel needs a monthly review, and two invitations are waiting. Then a partner office sends you a meeting ID to join a call.",
+        "The estimate day needs a planning meeting, the holiday coverage group wants to talk, the Scheduling channel needs a monthly review, and two invitations are waiting. Then a partner office sends you a meeting ID to join a call.",
       fileName: "Microsoft Teams",
       minutes: 7,
       initial: doc(harborline({ start: { view: "calendar" }, events: SCHEDULING_EVENTS, chats: [...harborline().chats, HOLIDAY] })),
       tasks: [
         {
-          instruction: "Schedule a Teams meeting titled “Flu Clinic Planning” with Maria Santos and Tasha Greene as required attendees and Omar Haddad as optional, on Thursday, October 22, 2026, from 2:00 PM to 2:30 PM. In the details, type “1. Supplies 2. Volunteers 3. Signage.” Send it.",
+          instruction: "Schedule a Teams meeting titled “Estimate Day Planning” with Maria Santos and Tasha Greene as required attendees and Omar Haddad as optional, on Thursday, October 22, 2026, from 2:00 PM to 2:30 PM. In the details, type “1. Supplies 2. Volunteers 3. Signage.” Send it.",
           hint: "Calendar › New event. Type the title. Add Maria Santos and Tasha Greene in Invite required attendees. Select Response options and add Omar Haddad as optional. Choose Thu 10/22, 2:00 PM to 2:30 PM, type the details, and select Send.",
           steps: [
             typeAll(
               "schedule",
-              "Title: Flu Clinic Planning\nAttendees: Maria Santos; Tasha Greene\nDate: 10/22/2026\nStart: 2:00 PM\nEnd: 2:30 PM\nRepeat: Does not repeat\nChannel: None\nLocation: \nDetails: 1. Supplies 2. Volunteers 3. Signage\nOptional: Omar Haddad\nTeams meeting: On",
-              ["title: flu clinic planning", "attendees: maria santos; tasha greene", "optional: omar haddad", "date: 10/22/2026", "start: 2:00 pm", "end: 2:30 pm", "supplies", "teams meeting: on"],
+              "Title: Estimate Day Planning\nAttendees: Maria Santos; Tasha Greene\nDate: 10/22/2026\nStart: 2:00 PM\nEnd: 2:30 PM\nRepeat: Does not repeat\nChannel: None\nLocation: \nDetails: 1. Supplies 2. Volunteers 3. Signage\nOptional: Omar Haddad\nTeams meeting: On",
+              ["title: estimate day planning", "attendees: maria santos; tasha greene", "optional: omar haddad", "date: 10/22/2026", "start: 2:00 pm", "end: 2:30 pm", "supplies", "teams meeting: on"],
             ),
           ],
         },
@@ -194,7 +194,7 @@ export const teamsModule5Sims: Record<string, SimDefinition[]> = {
           steps: [cmd("event.rsvp", "Decline", "event:e-demo", "Respond to the Vendor demo invitation.")],
         },
         {
-          instruction: "Riverside Imaging sent you a meeting ID instead of an invitation. Join the meeting with ID 245 381 907 6 and passcode Lk7x2P.",
+          instruction: "Riverside Electric sent you a meeting ID instead of an invitation. Join the meeting with ID 245 381 907 6 and passcode Lk7x2P.",
           hint: "Calendar › the arrow next to Meet now › Join with an ID. Type the meeting ID and passcode and select Join meeting.",
           steps: [typeAll("joinid", "Meeting ID: 245 381 907 6\nPasscode: Lk7x2P", [["245 381 907 6", "2453819076"], "lk7x2p"])],
         },
@@ -217,13 +217,13 @@ export const teamsModule5Sims: Record<string, SimDefinition[]> = {
       initial: doc(harborline({ start: { view: "calendar" }, events: SCHEDULING_EVENTS })),
       tasks: [
         {
-          instruction: "Schedule “Patient Portal Training” with Jen Cole and Omar Haddad on Friday, October 23, 2026, from 10:00 AM to 10:45 AM, with the details “Bring your login.” Send it.",
+          instruction: "Schedule “Customer Portal Training” with Jen Cole and Omar Haddad on Friday, October 23, 2026, from 10:00 AM to 10:45 AM, with the details “Bring your login.” Send it.",
           hint: "Calendar › New event. Title, attendees, Fri 10/23, 10:00 AM to 10:45 AM, details, Send.",
           steps: [
             typeAll(
               "schedule",
-              "Title: Patient Portal Training\nAttendees: Jen Cole; Omar Haddad\nDate: 10/23/2026\nStart: 10:00 AM\nEnd: 10:45 AM\nRepeat: Does not repeat\nChannel: None\nLocation: \nDetails: Bring your login.\nOptional: \nTeams meeting: On",
-              ["title: patient portal training", "attendees: jen cole; omar haddad", "date: 10/23/2026", "start: 10:00 am", "end: 10:45 am", "bring your login"],
+              "Title: Customer Portal Training\nAttendees: Jen Cole; Omar Haddad\nDate: 10/23/2026\nStart: 10:00 AM\nEnd: 10:45 AM\nRepeat: Does not repeat\nChannel: None\nLocation: \nDetails: Bring your login.\nOptional: \nTeams meeting: On",
+              ["title: customer portal training", "attendees: jen cole; omar haddad", "date: 10/23/2026", "start: 10:00 am", "end: 10:45 am", "bring your login"],
             ),
           ],
         },
@@ -306,9 +306,9 @@ export const teamsModule5Sims: Record<string, SimDefinition[]> = {
           steps: [cmd("meeting.react", "Applause", "meeting:e-huddle", "Use React in the meeting controls.")],
         },
         {
-          instruction: "Maria asks to see the November schedule. Share only the window “Provider Schedule - November.xlsx - Excel.”",
-          hint: "Select Share in the meeting controls. Under Window, select Provider Schedule - November.xlsx - Excel.",
-          steps: [cmd("meeting.share", "Provider Schedule - November.xlsx - Excel", "meeting:e-huddle", "Share from the meeting controls.")],
+          instruction: "Maria asks to see the November schedule. Share only the window “Estimator Schedule - November.xlsx - Excel.”",
+          hint: "Select Share in the meeting controls. Under Window, select Estimator Schedule - November.xlsx - Excel.",
+          steps: [cmd("meeting.share", "Estimator Schedule - November.xlsx - Excel", "meeting:e-huddle", "Share from the meeting controls.")],
         },
         {
           instruction: "Stop sharing, then leave the meeting.",
@@ -383,7 +383,7 @@ export const teamsModule5Sims: Record<string, SimDefinition[]> = {
       app: "teams",
       title: "Host the coverage review",
       scenario:
-        "You organize today's Front Desk Coverage Review. Dana Brooks from Riverside Imaging is waiting in the lobby, Omar is presenting the schedule, and the review will be recorded for coworkers who cannot attend. Run the meeting controls like a professional host.",
+        "You organize today's Front Desk Coverage Review. Dana Brooks from Riverside Electric is waiting in the lobby, Omar is presenting the schedule, and the review will be recorded for coworkers who cannot attend. Run the meeting controls like a professional host.",
       fileName: "Microsoft Teams",
       minutes: 7,
       initial: doc(hosting(harborline({ start: { view: "calendar" } }))),
@@ -394,7 +394,7 @@ export const teamsModule5Sims: Record<string, SimDefinition[]> = {
           steps: [cmd("meeting.joinNow", undefined, "prejoin:e-review", "Join the Front Desk Coverage Review meeting.")],
         },
         {
-          instruction: "Dana Brooks from Riverside Imaging is waiting in the lobby. Admit her.",
+          instruction: "Dana Brooks from Riverside Electric is waiting in the lobby. Admit her.",
           hint: "Select Admit in the lobby banner, or select People and the check mark next to Dana Brooks.",
           steps: [{ action: { kind: "command", id: "meeting.admit", value: "p-dana" }, alt: [{ kind: "command", id: "meeting.admit", value: "all" }], requires: { selection: "meeting:e-review" }, selectHint: "Admit her from the meeting window." }],
         },
@@ -439,15 +439,15 @@ export const teamsModule5Sims: Record<string, SimDefinition[]> = {
       role: "challenge",
       title: "Challenge Lab: Run the committee meeting",
       scenario:
-        "You organize the Patient Experience Committee meeting. Admit a late arrival, keep the audio clean, capture a transcript and notes, and end the meeting for everyone. Print or save your results page when you finish.",
+        "You organize the Customer Experience Committee meeting. Admit a late arrival, keep the audio clean, capture a transcript and notes, and end the meeting for everyone. Print or save your results page when you finish.",
       fileName: "Microsoft Teams",
       minutes: 6,
       initial: doc(committee(harborline({ start: { view: "calendar" } }))),
       tasks: [
         {
-          instruction: "Join “Patient Experience Committee,” the meeting you organize.",
-          hint: "Calendar › Patient Experience Committee › Join › Join now.",
-          steps: [cmd("meeting.joinNow", undefined, "prejoin:e-pec", "Join the Patient Experience Committee meeting.")],
+          instruction: "Join “Customer Experience Committee,” the meeting you organize.",
+          hint: "Calendar › Customer Experience Committee › Join › Join now.",
+          steps: [cmd("meeting.joinNow", undefined, "prejoin:e-pec", "Join the Customer Experience Committee meeting.")],
         },
         {
           instruction: "Admit Jen Cole from the lobby.",
@@ -499,9 +499,9 @@ export const teamsModule5Sims: Record<string, SimDefinition[]> = {
           steps: [cmd("files.open", "f-rec", "file:f-rec", "Open the recording from the meeting chat.")],
         },
         {
-          instruction: "Close the recording. In the same meeting chat, reply to Kevin: “Thanks, Kevin. I'll update the copay log by Friday.”",
+          instruction: "Close the recording. In the same meeting chat, reply to Kevin: “Thanks, Kevin. I'll update the trip fee log by Friday.”",
           hint: "Select Close. Point to Kevin's message › More options (…) › Reply. Type and press Enter.",
-          steps: [typeAll("reply:m-bw1", "Thanks, Kevin. I'll update the copay log by Friday.", ["copay log"])],
+          steps: [typeAll("reply:m-bw1", "Thanks, Kevin. I'll update the trip fee log by Friday.", ["trip fee log"])],
         },
         {
           instruction: "Join the Front Office Huddle from your calendar with your camera on.",

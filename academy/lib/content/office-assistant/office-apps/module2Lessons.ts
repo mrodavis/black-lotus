@@ -5,7 +5,7 @@ export const module2Lessons: Lesson[] = [
     slug: "mail-merge",
     title: "Mail Merge for Mass Communications",
     description:
-      "Learn to automate bulk patient and staff communications using Word's mail merge feature — from building a recipient list to producing 200 personalized letters in minutes.",
+      "Learn to automate bulk customer and staff communications using Word's mail merge feature — from building a recipient list to producing 200 personalized letters in minutes.",
     duration: "20 min",
     videoUrl: "https://www.youtube.com/embed/i1OJeqUClKg",
 
@@ -36,7 +36,7 @@ export const module2Lessons: Lesson[] = [
       },
       {
         src: "/images/office-assistant/office-apps/module-2/mail-merge/slide-07.jpg",
-        alt: "Filtering Recipients — sending only to patients meeting specific criteria",
+        alt: "Filtering Recipients — sending only to customers meeting specific criteria",
       },
       {
         src: "/images/office-assistant/office-apps/module-2/mail-merge/slide-08.jpg",
@@ -55,7 +55,7 @@ export const module2Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "Harborline Builders is sending flu season appointment reminders to 200 patients. Each letter must be personally addressed with the patient's name, their provider's name, and their scheduled appointment date. Typing 200 individual letters would take hours — and would inevitably introduce errors. Mail merge produces all 200 letters from a single template and a single data file in under 10 minutes, with zero risk of a name being wrong because the data itself is the source. This is one of the highest-value productivity skills an office assistant can demonstrate.",
+            text: "Harborline Builders is sending storm season appointment reminders to 200 customers. Each letter must be personally addressed with the customer's name, their estimator's name, and their scheduled appointment date. Typing 200 individual letters would take hours — and would inevitably introduce errors. Mail merge produces all 200 letters from a single template and a single data file in under 10 minutes, with zero risk of a name being wrong because the data itself is the source. This is one of the highest-value productivity skills an office assistant can demonstrate.",
           },
         ],
       },
@@ -70,8 +70,8 @@ export const module2Lessons: Lesson[] = [
             type: "list",
             items: [
               "Use mail merge when you have 10 or more recipients — for fewer than 10 recipients, manual editing may be faster. But for any bulk communication — appointment reminders, annual wellness check notices, billing statements, staff announcements, or holiday closures — mail merge saves enormous time and eliminates transcription errors.",
-              "Mail merge works for letters, envelopes, labels, and email — while letters are the most common use in a medical office, the same mail merge workflow can automatically print addressed envelopes for a mailing campaign, generate a sheet of address labels from a contact list, or send personalized bulk emails through Outlook if you have Outlook configured as your email client (email merges work fully with classic Outlook; the new Outlook for Windows supports mail merge only partly).",
-              "The two required components are a main document (the template with static content and merge field placeholders) and a data source (a list of records with the variable information — patient names, addresses, appointment dates, provider names) — Word merges these two files together at the moment you complete the merge, producing one output document per data record.",
+              "Mail merge works for letters, envelopes, labels, and email — while letters are the most common use in a construction office, the same mail merge workflow can automatically print addressed envelopes for a mailing campaign, generate a sheet of address labels from a contact list, or send personalized bulk emails through Outlook if you have Outlook configured as your email client (email merges work fully with classic Outlook; the new Outlook for Windows supports mail merge only partly).",
+              "The two required components are a main document (the template with static content and merge field placeholders) and a data source (a list of records with the variable information — customer names, addresses, appointment dates, estimator names) — Word merges these two files together at the moment you complete the merge, producing one output document per data record.",
             ],
           },
         ],
@@ -86,12 +86,12 @@ export const module2Lessons: Lesson[] = [
           {
             type: "list",
             items: [
-              "Step 1 — Select document type: choose Letters, E-mail Messages, Envelopes, Labels, or Directory from the Mailings > Start Mail Merge dropdown. For patient appointment reminders at Harborline Builders, choose 'Letters.' This tells Word what kind of merged output to produce.",
-              "Step 2 — Select recipients (your data source): click Mailings > Select Recipients. You can 'Use an Existing List' (link to an Excel spreadsheet or Access database), 'Select from Outlook Contacts,' or 'Type a New List' to create a recipient table directly in Word. For a professional medical office setup, an Excel spreadsheet is the best data source — it is easy to maintain, sort, and filter outside of Word.",
-              "Step 3 — Write the main document: compose your letter with standard text in the body and click Mailings > Insert Merge Field wherever variable data should appear. Insert field placeholders like «FirstName», «LastName», «AppointmentDate», and «ProviderName». These appear in the document surrounded by chevrons (« ») to indicate they are merge fields, not static text.",
-              "Step 4 — Preview results: click Mailings > Preview Results. Word substitutes real data from your first record into the merge fields so you can verify the letter looks correct with actual patient information. Use the navigation arrows in the Mailings tab to scroll through several records and check for formatting or data issues before committing to the full merge.",
-              "Step 5 — Filter or sort if needed: before completing the merge, you can filter the recipient list to include only specific records — for example, only patients assigned to Dr. Chen, or only patients with appointments in June. Use Mailings > Edit Recipient List to apply filters, sort the list, or deselect individual recipients.",
-              "Step 6 — Complete the merge: click Mailings > Finish & Merge and choose 'Edit Individual Documents' (to review all letters in a single new document before printing), 'Print Documents' (to send directly to the printer), or 'Send Email Messages' (to send through classic Outlook). For patient letters, always choose 'Edit Individual Documents' first so you can spot-check a sample of the output.",
+              "Step 1 — Select document type: choose Letters, E-mail Messages, Envelopes, Labels, or Directory from the Mailings > Start Mail Merge dropdown. For customer appointment reminders at Harborline Builders, choose 'Letters.' This tells Word what kind of merged output to produce.",
+              "Step 2 — Select recipients (your data source): click Mailings > Select Recipients. You can 'Use an Existing List' (link to an Excel spreadsheet or Access database), 'Select from Outlook Contacts,' or 'Type a New List' to create a recipient table directly in Word. For a professional construction office setup, an Excel spreadsheet is the best data source — it is easy to maintain, sort, and filter outside of Word.",
+              "Step 3 — Write the main document: compose your letter with standard text in the body and click Mailings > Insert Merge Field wherever variable data should appear. Insert field placeholders like «FirstName», «LastName», «AppointmentDate», and «EstimatorName». These appear in the document surrounded by chevrons (« ») to indicate they are merge fields, not static text.",
+              "Step 4 — Preview results: click Mailings > Preview Results. Word substitutes real data from your first record into the merge fields so you can verify the letter looks correct with actual customer information. Use the navigation arrows in the Mailings tab to scroll through several records and check for formatting or data issues before committing to the full merge.",
+              "Step 5 — Filter or sort if needed: before completing the merge, you can filter the recipient list to include only specific records — for example, only customers assigned to Sarah Chen, or only customers with appointments in June. Use Mailings > Edit Recipient List to apply filters, sort the list, or deselect individual recipients.",
+              "Step 6 — Complete the merge: click Mailings > Finish & Merge and choose 'Edit Individual Documents' (to review all letters in a single new document before printing), 'Print Documents' (to send directly to the printer), or 'Send Email Messages' (to send through classic Outlook). For customer letters, always choose 'Edit Individual Documents' first so you can spot-check a sample of the output.",
             ],
           },
         ],
@@ -106,8 +106,8 @@ export const module2Lessons: Lesson[] = [
           {
             type: "list",
             items: [
-              "Structure the spreadsheet with column headers in row 1 — each column header becomes a merge field name. Use simple, clear names: FirstName, LastName, StreetAddress, City, State, ZIP, ProviderName, AppointmentDate, AppointmentTime. Avoid spaces or special characters in column header names, as they can cause field recognition issues in Word.",
-              "Each row represents one recipient — every row below the header row is a separate record that will produce a separate merged letter. A file with 200 patient records will produce 200 letters. Leave no blank rows in the data — blank rows create blank merged letters that can slip into your output undetected.",
+              "Structure the spreadsheet with column headers in row 1 — each column header becomes a merge field name. Use simple, clear names: FirstName, LastName, StreetAddress, City, State, ZIP, EstimatorName, AppointmentDate, AppointmentTime. Avoid spaces or special characters in column header names, as they can cause field recognition issues in Word.",
+              "Each row represents one recipient — every row below the header row is a separate record that will produce a separate merged letter. A file with 200 customer records will produce 200 letters. Leave no blank rows in the data — blank rows create blank merged letters that can slip into your output undetected.",
               "Format data columns for consistency — dates should be formatted as dates in Excel (not plain text) so they appear correctly in the merged letter. Name fields should be in title case (Maria Rodriguez, not MARIA RODRIGUEZ or maria rodriguez). ZIP codes should be formatted as Text in Excel to preserve leading zeros (01234, not 1234). Clean data produces clean letters.",
               "Common mail merge errors and fixes — if merge fields show field codes ({MERGEFIELD FirstName}) instead of data, press Alt+F9 to toggle field code display. If dates appear as numbers (e.g., 45782 instead of May 5, 2025), add a format switch to the merge field: right-click the field, choose Toggle Field Codes, and add \\@ \"MMMM d, yyyy\" after the field name. If records are skipping, check your filter settings in Edit Recipient List.",
             ],
@@ -131,7 +131,7 @@ export const module2Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "Patient data used in a mail merge — names, addresses, appointment dates, provider names — is protected health information under HIPAA. The Excel spreadsheet containing this data must be stored in Harborline Builders' secured network drive, not on a personal computer, USB drive, or personal cloud storage. After completing a mail merge, do not leave the recipient data file open on your screen or printed as a reference sheet. If you make an error and merge letters with the wrong data (wrong names, wrong dates), report the error to your supervisor immediately before any letters are mailed — sending incorrect appointment information to patients can cause missed appointments, patient frustration, and potential liability.",
+            text: "Customer data used in a mail merge — names, addresses, appointment dates, estimator names — is protected health information under HIPAA. The Excel spreadsheet containing this data must be stored in Harborline Builders' secured network drive, not on a personal computer, USB drive, or personal cloud storage. After completing a mail merge, do not leave the recipient data file open on your screen or printed as a reference sheet. If you make an error and merge letters with the wrong data (wrong names, wrong dates), report the error to your supervisor immediately before any letters are mailed — sending incorrect appointment information to customers can cause missed appointments, customer frustration, and potential liability.",
           },
         ],
       },
@@ -140,7 +140,7 @@ export const module2Lessons: Lesson[] = [
         blocks: [
           {
             type: "tip",
-            text: "AI Task: Ask ChatGPT — 'Write a professional patient appointment reminder letter template for a medical office that uses mail merge fields for patient first name, appointment date, appointment time, and provider name. The letter should be in block format, about 3 paragraphs, and include directions for confirming or rescheduling the appointment by phone.' Use the generated template as your main merge document — paste it into Word, then replace the variable text with actual Word merge fields from your Mailings tab.",
+            text: "AI Task: Ask ChatGPT — 'Write a professional customer appointment reminder letter template for a construction office that uses mail merge fields for customer first name, appointment date, appointment time, and estimator name. The letter should be in block format, about 3 paragraphs, and include directions for confirming or rescheduling the appointment by phone.' Use the generated template as your main merge document — paste it into Word, then replace the variable text with actual Word merge fields from your Mailings tab.",
           },
         ],
       },
@@ -149,7 +149,7 @@ export const module2Lessons: Lesson[] = [
         blocks: [
           {
             type: "knowledge-check",
-            question: "Which step in the mail merge process allows you to confirm that patient data is populating correctly before producing all 200 letters?",
+            question: "Which step in the mail merge process allows you to confirm that customer data is populating correctly before producing all 200 letters?",
             options: [
               "Insert Merge Field",
               "Select Recipients",
@@ -165,17 +165,17 @@ export const module2Lessons: Lesson[] = [
     challenge: [
       {
         type: "paragraph",
-        text: "Conduct a complete mail merge for Harborline Builders, producing personalized appointment reminder letters for a group of 8 fictional patients. Your merge must use an Excel data source and include at least four merge fields in the letter.",
+        text: "Conduct a complete mail merge for Harborline Builders, producing personalized appointment reminder letters for a group of 8 fictional customers. Your merge must use an Excel data source and include at least four merge fields in the letter.",
       },
       {
         type: "list",
         ordered: true,
         items: [
-          "Create an Excel spreadsheet with the following columns: FirstName, LastName, StreetAddress, City, State, ZIP, ProviderName, AppointmentDate, AppointmentTime. Enter 8 fictional patient records with realistic data — vary the providers between Raj Patel, Dr. Chen, and Denise Okafor, and use appointment dates over the next month. Save the file as 'Patient Reminder Data – Harborline Builders.xlsx.'",
-          "Create a Word mail merge main document — a professional appointment reminder letter in block format on Harborline Builders letterhead (create a simple text letterhead if needed). The letter must include merge fields for: patient first name (in the salutation), appointment date, appointment time, and provider name. Write 2–3 body paragraphs reminding the patient about their appointment, providing the clinic address and parking information, and asking them to confirm by calling (555) 234-5678 at least two business days before their appointment.",
+          "Create an Excel spreadsheet with the following columns: FirstName, LastName, StreetAddress, City, State, ZIP, EstimatorName, AppointmentDate, AppointmentTime. Enter 8 fictional customer records with realistic data — vary the estimators between Raj Patel, Sarah Chen, and Denise Okafor, and use appointment dates over the next month. Save the file as 'Customer Reminder Data – Harborline Builders.xlsx.'",
+          "Create a Word mail merge main document — a professional appointment reminder letter in block format on Harborline Builders letterhead (create a simple text letterhead if needed). The letter must include merge fields for: customer first name (in the salutation), appointment date, appointment time, and estimator name. Write 2–3 body paragraphs reminding the customer about their appointment, providing the office address and parking information, and asking them to confirm by calling (555) 234-5678 at least two business days before their appointment.",
           "Connect the Excel data source to the Word document using Mailings > Select Recipients > Use an Existing List. Preview results and scroll through all 8 records to confirm each one looks correct and the merge fields are populating properly.",
-          "Filter the recipient list to only include patients assigned to Dr. Chen. Complete a partial merge to a new document — confirm the output contains only Dr. Chen's patients.",
-          "Clear the filter and complete the full merge for all 8 patients to a new document. Save the merged document as 'Appointment Reminders – Harborline Builders.docx.'",
+          "Filter the recipient list to only include customers assigned to Sarah Chen. Complete a partial merge to a new document — confirm the output contains only Sarah Chen's customers.",
+          "Clear the filter and complete the full merge for all 8 customers to a new document. Save the merged document as 'Appointment Reminders – Harborline Builders.docx.'",
         ],
       },
       {
@@ -331,7 +331,7 @@ export const module2Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "Regulatory citations in medical office policy documents carry legal weight — a footnote citing the wrong HIPAA section number, or a Table of Contents that points to the wrong page because it was not updated before printing, can create compliance problems. Never distribute a final policy document without updating all reference fields (Ctrl+A, then F9) and reviewing the TOC for accuracy. When citing regulatory or legal references in any Harborline Builders document, verify the citation from the original regulatory source — do not cite from memory or from a previous document that may be outdated.",
+            text: "Regulatory citations in construction office policy documents carry legal weight — a footnote citing the wrong HIPAA section number, or a Table of Contents that points to the wrong page because it was not updated before printing, can create compliance problems. Never distribute a final policy document without updating all reference fields (Ctrl+A, then F9) and reviewing the TOC for accuracy. When citing regulatory or legal references in any Harborline Builders document, verify the citation from the original regulatory source — do not cite from memory or from a previous document that may be outdated.",
           },
         ],
       },
@@ -340,7 +340,7 @@ export const module2Lessons: Lesson[] = [
         blocks: [
           {
             type: "tip",
-            text: "AI Task: Ask ChatGPT — 'Write the first 3 sections of a patient privacy policy document for a small medical office, structured with clear section headings (Heading 1 level) and subsection headings (Heading 2 level). Include a footnote at the end of the first section citing HIPAA's privacy rule (45 CFR Part 164). Format the content so I can paste it into Microsoft Word and immediately generate an automatic Table of Contents.' Use the generated content to practice building a real TOC in Word — paste the text, apply Heading styles, insert the TOC, and confirm it generates correctly.",
+            text: "AI Task: Ask ChatGPT — 'Write the first 3 sections of a customer privacy policy document for a small construction office, structured with clear section headings (Heading 1 level) and subsection headings (Heading 2 level). Include a footnote at the end of the first section citing HIPAA's privacy rule (45 CFR Part 164). Format the content so I can paste it into Microsoft Word and immediately generate an automatic Table of Contents.' Use the generated content to practice building a real TOC in Word — paste the text, apply Heading styles, insert the TOC, and confirm it generates correctly.",
           },
         ],
       },
@@ -373,9 +373,9 @@ export const module2Lessons: Lesson[] = [
         items: [
           "Create a Word document with a title page (Page 1): 'Harborline Builders — Front Desk Operations Manual' centered on the page with the date below. Enable 'Different First Page' so no header or footer appears on page 1.",
           "On pages 2 onward, insert a header with 'Harborline Builders — Confidential' left-aligned and the document title right-aligned. Insert a footer with 'Page X of Y' centered. Confirm the header and footer do not appear on page 1.",
-          "Build at least 4 sections with Heading 1 titles and at least 2 subsections each with Heading 2 titles. Sections should cover: Patient Check-In Procedures, Telephone Communication Standards, Records Management, and Appointment Scheduling. Write 2–3 sentences of body text under each subsection (content can be realistic but brief).",
+          "Build at least 4 sections with Heading 1 titles and at least 2 subsections each with Heading 2 titles. Sections should cover: Customer Check-In Procedures, Telephone Communication Standards, Records Management, and Appointment Scheduling. Write 2–3 sentences of body text under each subsection (content can be realistic but brief).",
           "Insert an automatic Table of Contents on page 2 (after the title page) showing 2 levels of headings. After inserting the TOC, add a sentence to one section, then update the TOC to confirm it reflects the change.",
-          "Add at least two footnotes in the Records Management section citing HIPAA regulations (e.g., 45 CFR §164.502 for patient privacy and 45 CFR §164.530 for administrative requirements). Save as 'Front Desk Operations Manual – Harborline Builders.docx.'",
+          "Add at least two footnotes in the Records Management section citing HIPAA regulations (e.g., 45 CFR §164.502 for customer privacy and 45 CFR §164.530 for administrative requirements). Save as 'Front Desk Operations Manual – Harborline Builders.docx.'",
         ],
       },
       {
@@ -440,7 +440,7 @@ export const module2Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "Harborline Builders is updating its patient confidentiality policy. Your supervisor has written the first draft and emailed it to the office manager and the compliance officer for review. Both will make edits — but if they simply save over the original, the changes will be invisible and unattributed. Using Track Changes, each reviewer's edits appear in a different color, attributed to their name, and the final decision-maker can accept or reject each change individually. This is how professional document collaboration works — and it is a skill that immediately distinguishes experienced office professionals from beginners.",
+            text: "Harborline Builders is updating its customer confidentiality policy. Your supervisor has written the first draft and emailed it to the office manager and the compliance officer for review. Both will make edits — but if they simply save over the original, the changes will be invisible and unattributed. Using Track Changes, each reviewer's edits appear in a different color, attributed to their name, and the final decision-maker can accept or reject each change individually. This is how professional document collaboration works — and it is a skill that immediately distinguishes experienced office professionals from beginners.",
           },
         ],
       },
@@ -514,7 +514,7 @@ export const module2Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "Tracked changes and comments in a document contain metadata — reviewer names, edit timestamps, and the original text before each change. Before sharing a document externally (to a patient, a referring physician, or a regulatory body), use File > Info > Check for Issues > Inspect Document to detect and remove all tracked changes, comments, and hidden metadata. Sending a policy document to an external party with visible reviewer disagreements in the tracked changes is unprofessional and potentially revealing of internal conflicts. Always accept or reject all changes and delete all comments before any document leaves Harborline Builders.",
+            text: "Tracked changes and comments in a document contain metadata — reviewer names, edit timestamps, and the original text before each change. Before sharing a document externally (to a customer, a referring estimator, or a regulatory body), use File > Info > Check for Issues > Inspect Document to detect and remove all tracked changes, comments, and hidden metadata. Sending a policy document to an external party with visible reviewer disagreements in the tracked changes is unprofessional and potentially revealing of internal conflicts. Always accept or reject all changes and delete all comments before any document leaves Harborline Builders.",
           },
         ],
       },
@@ -523,7 +523,7 @@ export const module2Lessons: Lesson[] = [
         blocks: [
           {
             type: "tip",
-            text: "AI Task: Ask ChatGPT — 'I work in a medical office and need to set up a professional document review workflow. What are the best practices for using Track Changes when multiple people review the same policy document? Describe the step-by-step process from the first draft through final approval, including who reviews, in what order, and how the final decision-maker should manage conflicting suggestions.' Use the response to design a formal document review SOP (Standard Operating Procedure) for Harborline Builders.",
+            text: "AI Task: Ask ChatGPT — 'I work in a construction office and need to set up a professional document review workflow. What are the best practices for using Track Changes when multiple people review the same policy document? Describe the step-by-step process from the first draft through final approval, including who reviews, in what order, and how the final decision-maker should manage conflicting suggestions.' Use the response to design a formal document review SOP (Standard Operating Procedure) for Harborline Builders.",
           },
         ],
       },
@@ -554,7 +554,7 @@ export const module2Lessons: Lesson[] = [
         type: "list",
         ordered: true,
         items: [
-          "Open a Word document and write a 3-paragraph draft patient privacy notice for Harborline Builders (you may use ChatGPT to generate the content, then paste it in). Save it as 'Privacy Notice Draft – v1.docx.'",
+          "Open a Word document and write a 3-paragraph draft customer privacy notice for Harborline Builders (you may use ChatGPT to generate the content, then paste it in). Save it as 'Privacy Notice Draft – v1.docx.'",
           "Turn on Track Changes (Ctrl+Shift+E). Make at least 5 substantive edits to the document: insert two new sentences, delete one sentence, change at least 3 words, and reformat one heading. Confirm all changes appear as colored markup before turning Track Changes off.",
           "Add 3 comments in the document at different locations: one asking a clarifying question about the content, one suggesting a specific edit, and one flagging a compliance concern that needs supervisor review. Ensure each comment is specific and professional.",
           "Use Review > Compare to compare your edited v1 with a copy of the original (save a separate copy first to simulate a second reviewer's version). Review the comparison document to understand how the differences appear.",
@@ -619,7 +619,7 @@ export const module2Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "Harborline Builders sends the same types of letters week after week: appointment confirmations, referral requests, insurance authorization letters, patient welcome letters. Your supervisor wants you to set up templates for each of these so any staff member can open a template, fill in the patient-specific details, and have a properly formatted, professional letter in under 2 minutes — without any risk of accidentally overwriting the template itself. This lesson shows you how to build that system.",
+            text: "Harborline Builders sends the same types of letters week after week: appointment confirmations, work order requests, insurance permit letters, customer welcome letters. Your supervisor wants you to set up templates for each of these so any staff member can open a template, fill in the customer-specific details, and have a properly formatted, professional letter in under 2 minutes — without any risk of accidentally overwriting the template itself. This lesson shows you how to build that system.",
           },
         ],
       },
@@ -633,8 +633,8 @@ export const module2Lessons: Lesson[] = [
           {
             type: "list",
             items: [
-              "Templates guarantee consistency — every letter produced from the same template has identical margins, fonts, styles, letterhead, and structural layout. This eliminates the formatting variation that happens when different staff members each format their own letters from a blank document. At Harborline Builders, consistent formatting across all patient communications projects professionalism and institutional credibility.",
-              "Templates protect the master layout from accidental changes — when you open a .dotx template file, Word creates a new, unsaved .docx document based on the template rather than opening the template itself for editing. This means you can fill in patient-specific information, save the completed letter, and the original template remains unchanged and ready for the next use. Editing a template requires deliberately right-clicking the file and choosing 'Open' (not double-clicking).",
+              "Templates guarantee consistency — every letter produced from the same template has identical margins, fonts, styles, letterhead, and structural layout. This eliminates the formatting variation that happens when different staff members each format their own letters from a blank document. At Harborline Builders, consistent formatting across all customer communications projects professionalism and institutional credibility.",
+              "Templates protect the master layout from accidental changes — when you open a .dotx template file, Word creates a new, unsaved .docx document based on the template rather than opening the template itself for editing. This means you can fill in customer-specific information, save the completed letter, and the original template remains unchanged and ready for the next use. Editing a template requires deliberately right-clicking the file and choosing 'Open' (not double-clicking).",
               "Creating a custom template: build a document with all your standard formatting, styles, letterhead, and placeholder text exactly as you want it. Then use File > Save As and change the 'Save as type' dropdown to 'Word Template (*.dotx).' Save it to your Templates folder (Word will suggest this location automatically). Going forward, it will appear in the Personal section of the File > New template gallery.",
               "Using built-in Word templates: click File > New and browse the template gallery — Word provides hundreds of professionally designed templates for letters, memos, resumes, reports, invoices, and more. Choose a built-in template as a starting point and customize it for Harborline Builders by modifying the styles, replacing placeholder text, and saving it as a personal template under a new name.",
             ],
@@ -653,7 +653,7 @@ export const module2Lessons: Lesson[] = [
             items: [
               "Quick Parts are reusable content blocks — paragraphs, formatted tables, letterhead elements, or any multi-line content — that you save once and insert anywhere with two clicks. To create a Quick Part: select the formatted content you want to save, click Insert > Quick Parts > Save Selection to Quick Part Gallery. Give it a descriptive name and category. To insert it later: click Insert > Quick Parts and choose your saved entry from the gallery. This is ideal for saving Harborline Builders' standard closing paragraph, privacy disclaimers, or HIPAA notice language that appears in multiple document types.",
               "AutoText is a subset of Quick Parts specifically designed for text content — it works the same way but is optimized for paragraph-length text entries. The practical difference is minimal; both live in the Building Blocks Organizer (Insert > Quick Parts > Building Blocks Organizer) and can be managed, renamed, or deleted from there.",
-              "AutoCorrect goes one step further by automatically replacing a short code with a longer text whenever you type it and press Space or Enter — no menu navigation required. To set up an AutoCorrect entry: go to File > Options > Proofing > AutoCorrect Options. In the 'Replace' field, type a short code (e.g., 'lmadd'), and in the 'With' field, type the full expansion (e.g., '123 Lakeview Drive, Suite 200, Harborline, CA 90210'). Press Add, then OK. Now whenever you type 'lmadd' and press Space, Word automatically expands it to the full address. Set up AutoCorrect entries for your most frequently typed phrases: the practice address, the practice phone number, common medical office terms, and standard closing phrases.",
+              "AutoCorrect goes one step further by automatically replacing a short code with a longer text whenever you type it and press Space or Enter — no menu navigation required. To set up an AutoCorrect entry: go to File > Options > Proofing > AutoCorrect Options. In the 'Replace' field, type a short code (e.g., 'lmadd'), and in the 'With' field, type the full expansion (e.g., '123 Lakeview Drive, Suite 200, Harborline, CA 90210'). Press Add, then OK. Now whenever you type 'lmadd' and press Space, Word automatically expands it to the full address. Set up AutoCorrect entries for your most frequently typed phrases: the practice address, the practice phone number, common construction office terms, and standard closing phrases.",
             ],
           },
         ],
@@ -663,7 +663,7 @@ export const module2Lessons: Lesson[] = [
         blocks: [
           {
             type: "paragraph",
-            text: "Content controls turn a Word template into a fillable form — restricting what users can change while guiding them to fill in only the designated fields. This is the professional way to create patient intake forms, referral request forms, and staff request forms in Word:",
+            text: "Content controls turn a Word template into a fillable form — restricting what users can change while guiding them to fill in only the designated fields. This is the professional way to create customer intake forms, work order request forms, and staff request forms in Word:",
           },
           {
             type: "list",
@@ -671,7 +671,7 @@ export const module2Lessons: Lesson[] = [
               "Enable the Developer tab first: click File > Options > Customize Ribbon, check the 'Developer' checkbox in the right column, and click OK. The Developer tab now appears in the Ribbon and contains all content control tools.",
               "Types of content controls available: Rich Text Content Control (for multi-line formatted text), Plain Text Content Control (for single-line entries), Date Picker (for dates — displays a calendar popup when the user clicks the field), Combo Box or Drop-Down List (for selecting from a predefined list of options), and Check Box Content Control (for yes/no or multiple-choice fields). Insert any control by clicking in the document where you want it, then clicking the desired control type in the Developer tab.",
               "Protecting the form: after inserting all content controls, use Developer > Restrict Editing, set editing restrictions to 'Filling in forms,' and click 'Yes, Start Enforcing Protection' (with an optional password). Now users can only type in the content control fields — they cannot accidentally edit or delete the form's structure, labels, or standard text.",
-              "Practical application: a patient intake form for Harborline Builders might include a Plain Text Content Control for patient name, a Date Picker for date of birth, a Drop-Down List for insurance type (Medicare, Medicaid, Blue Cross, Aetna, Self-Pay), and Check Box controls for a list of current medications. When protected, the receptionist fills in only the designated fields — the form structure is preserved every time.",
+              "Practical application: a customer intake form for Harborline Builders might include a Plain Text Content Control for customer name, a Date Picker for date of birth, a Drop-Down List for insurance type (Medicare, Medicaid, Blue Cross, Aetna, Self-Pay), and Check Box controls for a list of current medications. When protected, the receptionist fills in only the designated fields — the form structure is preserved every time.",
             ],
           },
         ],
@@ -693,7 +693,7 @@ export const module2Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "Templates containing patient intake forms or standard letters on practice letterhead must be stored in Harborline Builders' secured network drive, not on individual staff members' personal computers. If a template is edited and saved incorrectly (overwriting the .dotx), it may corrupt the standard document format for everyone who uses it. Assign one person (your supervisor or office manager) as the template administrator responsible for maintaining and updating all official templates. Document automation tools like AutoCorrect entries and Quick Parts that contain patient information or standard clinical language should be reviewed annually for accuracy and compliance with current regulations.",
+            text: "Templates containing customer intake forms or standard letters on practice letterhead must be stored in Harborline Builders' secured network drive, not on individual staff members' personal computers. If a template is edited and saved incorrectly (overwriting the .dotx), it may corrupt the standard document format for everyone who uses it. Assign one person (your supervisor or office manager) as the template administrator responsible for maintaining and updating all official templates. Document automation tools like AutoCorrect entries and Quick Parts that contain customer information or standard clinical language should be reviewed annually for accuracy and compliance with current regulations.",
           },
         ],
       },
@@ -702,7 +702,7 @@ export const module2Lessons: Lesson[] = [
         blocks: [
           {
             type: "tip",
-            text: "AI Task: Ask ChatGPT — 'I work as an office assistant at a medical clinic. Give me 10 specific AutoCorrect shortcut codes and their full expansions that would save me the most time in my daily Word document work. Include shortcuts for common medical office phrases, the types of form labels I would type repeatedly, and professional closing paragraphs for patient letters.' Use the response to set up all 10 AutoCorrect entries in your Word application and test each one by typing the shortcut code followed by Space.",
+            text: "AI Task: Ask ChatGPT — 'I work as an office assistant at a medical office. Give me 10 specific AutoCorrect shortcut codes and their full expansions that would save me the most time in my daily Word document work. Include shortcuts for common construction office phrases, the types of form labels I would type repeatedly, and professional closing paragraphs for customer letters.' Use the response to set up all 10 AutoCorrect entries in your Word application and test each one by typing the shortcut code followed by Space.",
           },
         ],
       },
@@ -734,25 +734,25 @@ export const module2Lessons: Lesson[] = [
         ordered: true,
         items: [
           "Create a professional letter template for Harborline Builders in block format including: a text-based letterhead (practice name, address, phone, fax), date line with an auto-updating date field, inside address placeholder text, subject line, salutation, three body paragraph placeholders, and a closing and signature block. Apply Calibri 11pt body text and proper 1-inch margins. Save as 'Harborline Builders Letter Template.dotx.'",
-          "Create at least 4 Quick Parts entries for frequently used content: (1) the full practice address block, (2) a standard HIPAA privacy footer sentence, (3) a referral request opening paragraph, and (4) a professional closing paragraph. Test each Quick Part by inserting it into a blank document to confirm it inserts correctly.",
-          "Set up 5 AutoCorrect entries for common medical office abbreviations and phrases (e.g., 'lma' → 'Harborline Builders,' 'hb' → 'HIPAA Business Associate,' and 3 others of your choice). Test each one in a blank Word document.",
-          "Using the Developer tab, build a one-page patient intake form template with at least 6 content controls: Plain Text for patient name and phone number, Date Picker for date of birth, Drop-Down List for insurance type (with at least 4 options), Check Boxes for primary care vs specialist visit, and a Rich Text Content Control for 'Reason for visit.' Label each control clearly.",
-          "Protect the intake form for 'Filling in forms only' without a password (so it can be updated later if needed). Test it by tabbing through each field and entering sample data to confirm it works correctly. Save as 'Patient Intake Form – Harborline Builders.dotx.'",
+          "Create at least 4 Quick Parts entries for frequently used content: (1) the full practice address block, (2) a standard HIPAA privacy footer sentence, (3) a work order request opening paragraph, and (4) a professional closing paragraph. Test each Quick Part by inserting it into a blank document to confirm it inserts correctly.",
+          "Set up 5 AutoCorrect entries for common construction office abbreviations and phrases (e.g., 'lma' → 'Harborline Builders,' 'hb' → 'HIPAA Business Associate,' and 3 others of your choice). Test each one in a blank Word document.",
+          "Using the Developer tab, build a one-page customer intake form template with at least 6 content controls: Plain Text for customer name and phone number, Date Picker for date of birth, Drop-Down List for insurance type (with at least 4 options), Check Boxes for primary care vs subcontractor visit, and a Rich Text Content Control for 'Reason for visit.' Label each control clearly.",
+          "Protect the intake form for 'Filling in forms only' without a password (so it can be updated later if needed). Test it by tabbing through each field and entering sample data to confirm it works correctly. Save as 'Customer Intake Form – Harborline Builders.dotx.'",
         ],
       },
       {
         type: "callout",
         variant: "success",
-        text: "Deliverable: Submit three files to your instructor or course folder: (1) the letter template (.dotx), (2) a test document showing all 4 Quick Parts inserted and labeled, and (3) the protected patient intake form (.dotx). Your submission will be evaluated on template formatting quality, Quick Parts functionality, AutoCorrect setup (describe your 5 entries in a note), and intake form with correctly configured and protected content controls. This automation system would give Harborline Builders immediate productivity gains on day one.",
+        text: "Deliverable: Submit three files to your instructor or course folder: (1) the letter template (.dotx), (2) a test document showing all 4 Quick Parts inserted and labeled, and (3) the protected customer intake form (.dotx). Your submission will be evaluated on template formatting quality, Quick Parts functionality, AutoCorrect setup (describe your 5 entries in a note), and intake form with correctly configured and protected content controls. This automation system would give Harborline Builders immediate productivity gains on day one.",
       },
     ],
   },
 
   {
     slug: "word-advanced-capstone",
-    title: "Hands-On: Patient Newsletter with Mail Merge",
+    title: "Hands-On: Customer Newsletter with Mail Merge",
     description:
-      "Apply all Word Advanced skills in a single integrated project — build a patient newsletter, perform a mail merge, incorporate Track Changes feedback, and deliver a final PDF-ready publication.",
+      "Apply all Word Advanced skills in a single integrated project — build a customer newsletter, perform a mail merge, incorporate Track Changes feedback, and deliver a final PDF-ready publication.",
     duration: "30 min",
     videoUrl: "https://www.youtube.com/embed/X1n2VG1yxFs?si=WLrIc_XyiWiQtSBB",
 
@@ -763,7 +763,7 @@ export const module2Lessons: Lesson[] = [
       },
       {
         src: "/images/office-assistant/office-apps/module-2/word-advanced-capstone/slide-02.jpg",
-        alt: "Creating a Patient Data Table in Excel for the Mail Merge",
+        alt: "Creating a Customer Data Table in Excel for the Mail Merge",
       },
       {
         src: "/images/office-assistant/office-apps/module-2/word-advanced-capstone/slide-03.jpg",
@@ -798,7 +798,7 @@ export const module2Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "It is the beginning of flu season. Your supervisor at Harborline Builders asks you to create the company's quarterly patient newsletter, personalize it with a mail merge greeting for each of 10 patients on a test list, add a Table of Contents for the multi-page version, incorporate your supervisor's Track Changes feedback from a draft review, and deliver the final version as a PDF for email distribution by end of day. This is the full Word Advanced skill set applied to one real deliverable — the most realistic capstone exercise you will do in this module.",
+            text: "It is the beginning of storm season. Your supervisor at Harborline Builders asks you to create the company's quarterly customer newsletter, personalize it with a mail merge greeting for each of 10 customers on a test list, add a Table of Contents for the multi-page version, incorporate your supervisor's Track Changes feedback from a draft review, and deliver the final version as a PDF for email distribution by end of day. This is the full Word Advanced skill set applied to one real deliverable — the most realistic capstone exercise you will do in this module.",
           },
         ],
       },
@@ -812,10 +812,10 @@ export const module2Lessons: Lesson[] = [
           {
             type: "list",
             items: [
-              "A newsletter header spans the full width of the top of the first page — type 'Harborline Builders — Patient Health Quarterly' in large, bold text (24pt, dark blue or black) and below it the issue date and volume number in smaller text (12pt). This is the identity banner that makes the document recognizable as a newsletter, not a letter.",
+              "A newsletter header spans the full width of the top of the first page — type 'Harborline Builders — Customer Health Quarterly' in large, bold text (24pt, dark blue or black) and below it the issue date and volume number in smaller text (12pt). This is the identity banner that makes the document recognizable as a newsletter, not a letter.",
               "For multi-column body layout, use Layout > Columns > Two to format the newsletter body in two columns — this creates the classic newsletter visual structure that is more scannable than a single full-width column. You can apply two-column layout to a section only (use a section break before and after the two-column area) while keeping the header at full width.",
-              "Each newsletter section gets a Heading 1 style for its section title — 'Flu Season Reminders,' 'New Provider Spotlight,' 'Office Hours Update,' 'Wellness Tips' — these will populate the automatic Table of Contents. Body text within each section uses the Normal style. This consistent style usage is what makes the advanced features work correctly.",
-              "A personalized greeting at the top of each newsletter — 'Dear [FirstName],' — is a merge field that mail merge will replace with each patient's actual first name. Place this merge field immediately below the newsletter header, before the first article section. This small personalization has a significant impact on patient engagement.",
+              "Each newsletter section gets a Heading 1 style for its section title — 'Storm Season Reminders,' 'New Estimator Spotlight,' 'Office Hours Update,' 'Wellness Tips' — these will populate the automatic Table of Contents. Body text within each section uses the Normal style. This consistent style usage is what makes the advanced features work correctly.",
+              "A personalized greeting at the top of each newsletter — 'Dear [FirstName],' — is a merge field that mail merge will replace with each customer's actual first name. Place this merge field immediately below the newsletter header, before the first article section. This small personalization has a significant impact on customer engagement.",
             ],
           },
         ],
@@ -830,12 +830,12 @@ export const module2Lessons: Lesson[] = [
           {
             type: "list",
             items: [
-              "Step 1 — Build the Excel data source first: create a spreadsheet with columns FirstName, LastName, Email, and PatientID. Enter 10 fictional patient records. Save as 'Newsletter Recipients – Fall 2025.xlsx.' This is your mail merge data source.",
+              "Step 1 — Build the Excel data source first: create a spreadsheet with columns FirstName, LastName, Email, and CustomerID. Enter 10 fictional customer records. Save as 'Newsletter Recipients – Fall 2025.xlsx.' This is your mail merge data source.",
               "Step 2 — Build the newsletter main document: create the two-column newsletter layout in Word with at least three content sections (each with a Heading 1 title and 2–3 paragraphs of body text). Insert the merge field «FirstName» in the salutation line 'Dear «FirstName»,' using the Mailings > Insert Merge Field tool after connecting to the Excel data source.",
               "Step 3 — Insert a Table of Contents: on page 2 of the newsletter, insert an automatic TOC using References > Table of Contents. Confirm all three section headings appear correctly. Test the update function by temporarily changing one heading and updating the TOC.",
               "Step 4 — Track Changes review simulation: save the document, then turn on Track Changes and make 5 edits as if you were the supervisor reviewing the draft. Turn off Track Changes. Then, acting as the document owner, accept 3 changes and reject 2. Confirm the document reflects your decisions correctly.",
-              "Step 5 — Complete the mail merge: connect the newsletter to the Excel data source, preview results for all 10 patients, and merge to a new document. Verify the first, fifth, and tenth merged letters to confirm the personalization is correct throughout.",
-              "Step 6 — Final review and PDF export: check all pages in Print Preview, confirm the TOC reflects final page numbers, ensure no tracked changes or comments remain, and export the merged document as 'Patient Newsletter – Fall 2025 – Harborline Builders.pdf.'",
+              "Step 5 — Complete the mail merge: connect the newsletter to the Excel data source, preview results for all 10 customers, and merge to a new document. Verify the first, fifth, and tenth merged letters to confirm the personalization is correct throughout.",
+              "Step 6 — Final review and PDF export: check all pages in Print Preview, confirm the TOC reflects final page numbers, ensure no tracked changes or comments remain, and export the merged document as 'Customer Newsletter – Fall 2025 – Harborline Builders.pdf.'",
             ],
           },
         ],
@@ -845,13 +845,13 @@ export const module2Lessons: Lesson[] = [
         blocks: [
           {
             type: "paragraph",
-            text: "A patient newsletter distributed on behalf of Harborline Builders is a public-facing document that reflects the company's brand, values, and professionalism. Before any newsletter is distributed, it must meet these professional quality standards:",
+            text: "A customer newsletter distributed on behalf of Harborline Builders is a public-facing document that reflects the company's brand, values, and professionalism. Before any newsletter is distributed, it must meet these professional quality standards:",
           },
           {
             type: "list",
             items: [
-              "All medical information in the newsletter must be accurate, current, and approved by a licensed clinical staff member — office assistants should not independently write or approve clinical health advice. If your supervisor provides content, incorporate it exactly as approved. Flag any clinical content you wrote yourself and ask for provider review before the newsletter is distributed.",
-              "All patient names in the merge must be correctly spelled and formatted — preview at least 20% of the merged letters before distributing, and check that first names appear in title case (Maria, not MARIA or maria). A newsletter that addresses a patient incorrectly by name is worse than an impersonal one.",
+              "All medical information in the newsletter must be accurate, current, and approved by a licensed field staff member — office assistants should not independently write or approve clinical health advice. If your supervisor provides content, incorporate it exactly as approved. Flag any clinical content you wrote yourself and ask for estimator review before the newsletter is distributed.",
+              "All customer names in the merge must be correctly spelled and formatted — preview at least 20% of the merged letters before distributing, and check that first names appear in title case (Maria, not MARIA or maria). A newsletter that addresses a customer incorrectly by name is worse than an impersonal one.",
               "The newsletter must be free of spelling errors, grammar errors, and formatting inconsistencies — run Spelling & Grammar (F7) on the final document, visually review the two-column layout for any orphaned lines or awkward column breaks, and confirm all heading styles are consistent throughout.",
             ],
           },
@@ -874,7 +874,7 @@ export const module2Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "A patient newsletter distributed by email must comply with HIPAA's communication requirements — you may not email a document that contains one patient's information to another patient. In a mail merge to email, each patient receives only their own personalized copy. Verify your merge output carefully to ensure that each merged document contains only the personalized salutation for one patient — no other patient's name or information should appear anywhere in the body of any individual's newsletter. If distributing by postal mail, apply the same verification to ensure envelopes and letters are matched correctly before sealing and mailing.",
+            text: "A customer newsletter distributed by email must comply with HIPAA's communication requirements — you may not email a document that contains one customer's information to another customer. In a mail merge to email, each customer receives only their own personalized copy. Verify your merge output carefully to ensure that each merged document contains only the personalized salutation for one customer — no other customer's name or information should appear anywhere in the body of any individual's newsletter. If distributing by postal mail, apply the same verification to ensure envelopes and letters are matched correctly before sealing and mailing.",
           },
         ],
       },
@@ -883,7 +883,7 @@ export const module2Lessons: Lesson[] = [
         blocks: [
           {
             type: "tip",
-            text: "AI Task: Ask ChatGPT — 'Write three 150-word patient newsletter articles for a small family medical practice's fall newsletter. The topics are: (1) flu vaccination reminders, (2) a brief introduction to a new provider Dr. Sarah Chen who is joining the practice in November, and (3) updated office hours for the holiday season. Write in a warm, professional tone appropriate for patients of all ages.' Use the generated articles as the body content for your newsletter template — review and lightly edit each article for accuracy and practice voice before inserting them into your Word newsletter layout.",
+            text: "AI Task: Ask ChatGPT — 'Write three 150-word customer newsletter articles for a small family contracting company's fall newsletter. The topics are: (1) flu vaccination reminders, (2) a brief introduction to a new estimator Sarah Chen who is joining the practice in November, and (3) updated office hours for the holiday season. Write in a warm, professional tone appropriate for customers of all ages.' Use the generated articles as the body content for your newsletter template — review and lightly edit each article for accuracy and practice voice before inserting them into your Word newsletter layout.",
           },
         ],
       },
@@ -908,23 +908,23 @@ export const module2Lessons: Lesson[] = [
     challenge: [
       {
         type: "paragraph",
-        text: "Produce a complete, distribution-ready patient newsletter for Harborline Builders using every Word Advanced skill covered in this module. Your final submission must include all five components listed below.",
+        text: "Produce a complete, distribution-ready customer newsletter for Harborline Builders using every Word Advanced skill covered in this module. Your final submission must include all five components listed below.",
       },
       {
         type: "list",
         ordered: true,
         items: [
-          "Build a two-page Word newsletter with a full-width header ('Harborline Builders — Patient Health Quarterly | Fall 2025 | Volume 3'), a Table of Contents on page 1, and three content sections on pages 1–2 formatted in two columns with Heading 1 style section titles and Normal style body text. Content topics: flu vaccine reminders, winter office hours update, and a patient wellness tip. Write or generate content for each section (minimum 100 words per section).",
-          "Create an Excel data source with 10 fictional patient records (FirstName, LastName, Email). Connect it to your Word newsletter and insert a «FirstName» merge field in the salutation 'Dear «FirstName»,' above the first article. Preview all 10 records and confirm the salutation populates correctly.",
-          "After completing the newsletter, simulate a supervisor review: turn on Track Changes, make 4 specific edits (change a word in the headline, add a sentence in one section, delete a sentence in another, and add a comment asking for provider approval of the clinical content). Save the tracked-changes version.",
+          "Build a two-page Word newsletter with a full-width header ('Harborline Builders — Customer Health Quarterly | Fall 2025 | Volume 3'), a Table of Contents on page 1, and three content sections on pages 1–2 formatted in two columns with Heading 1 style section titles and Normal style body text. Content topics: flu vaccine reminders, winter office hours update, and a customer wellness tip. Write or generate content for each section (minimum 100 words per section).",
+          "Create an Excel data source with 10 fictional customer records (FirstName, LastName, Email). Connect it to your Word newsletter and insert a «FirstName» merge field in the salutation 'Dear «FirstName»,' above the first article. Preview all 10 records and confirm the salutation populates correctly.",
+          "After completing the newsletter, simulate a supervisor review: turn on Track Changes, make 4 specific edits (change a word in the headline, add a sentence in one section, delete a sentence in another, and add a comment asking for estimator approval of the clinical content). Save the tracked-changes version.",
           "Acting as the document owner, review and act on all tracked changes (accept 3, reject 1) and respond to the comment. Confirm no tracked changes or unresolved comments remain. Update the Table of Contents to reflect final page numbers.",
-          "Merge the newsletter for all 10 patients into a new document. Spot-check 3 letters (first, fifth, and tenth). Export the merged newsletter as 'Patient Newsletter – Fall 2025 – Harborline Builders.pdf.' Also save the newsletter template (.dotx) for future quarterly use.",
+          "Merge the newsletter for all 10 customers into a new document. Spot-check 3 letters (first, fifth, and tenth). Export the merged newsletter as 'Customer Newsletter – Fall 2025 – Harborline Builders.pdf.' Also save the newsletter template (.dotx) for future quarterly use.",
         ],
       },
       {
         type: "callout",
         variant: "success",
-        text: "Deliverable: Submit five files to your instructor or course folder: (1) the Excel data source, (2) the newsletter template (.dotx), (3) the tracked-changes version, (4) the merged 10-patient document (.docx), and (5) the final PDF. Your capstone will be graded on newsletter layout quality, correct TOC generation, proper mail merge execution across all 10 patients, Track Changes workflow, and clean final PDF with no residual tracked changes or metadata. Passing this capstone means you are ready to manage Word-based communications at any professional medical office.",
+        text: "Deliverable: Submit five files to your instructor or course folder: (1) the Excel data source, (2) the newsletter template (.dotx), (3) the tracked-changes version, (4) the merged 10-customer document (.docx), and (5) the final PDF. Your capstone will be graded on newsletter layout quality, correct TOC generation, proper mail merge execution across all 10 customers, Track Changes workflow, and clean final PDF with no residual tracked changes or metadata. Passing this capstone means you are ready to manage Word-based communications at any professional construction office.",
       },
     ],
   },

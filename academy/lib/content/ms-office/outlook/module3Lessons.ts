@@ -9,7 +9,7 @@ export const outlookModule3Lessons: Lesson[] = [
     slug: "folders-archive",
     title: "Folders, Archive, and Favorites",
     description:
-      "Design a folder structure that matches how a medical front desk works, create folders and subfolders, move several messages at once, and keep your busiest folders in Favorites.",
+      "Design a folder structure that matches how a front desk works, create folders and subfolders, move several messages at once, and keep your busiest folders in Favorites.",
     objectives: [
       "Plan a small folder structure based on how the office works",
       "Create folders and subfolders in new Outlook",
@@ -26,20 +26,20 @@ export const outlookModule3Lessons: Lesson[] = [
           {
             type: "scenario",
             role: "You are organizing the Harborline front desk mailbox.",
-            text: "The Inbox has 140 messages: referral confirmations, insurance notices from three plans, vendor invoices, newsletters, and a few messages that actually need you today. Denise asks for a system so that anyone covering the desk can find a referral in seconds.",
+            text: "The Inbox has 140 messages: work order confirmations, insurance notices from three plans, vendor invoices, newsletters, and a few messages that actually need you today. Denise asks for a system so that anyone covering the desk can find a work order in seconds.",
             task: "Build a short list of folders that matches the work, and keep the Inbox for messages that still need action.",
           },
           {
             type: "paragraph",
-            text: "A good folder structure follows the work, not the sender. Ask what question you will be answering when you look for a message later: \"Did the imaging center confirm the referral?\" points to a Referrals folder. Keep it short. Five to eight top-level folders are easier to use than thirty, and search (Lesson 4) finds the rest.",
+            text: "A good folder structure follows the work, not the sender. Ask what question you will be answering when you look for a message later: \"Did the electrical subcontractor confirm the work order?\" points to a Work Orders folder. Keep it short. Five to eight top-level folders are easier to use than thirty, and search (Lesson 4) finds the rest.",
           },
           {
             type: "table",
             caption: "A front desk folder plan",
             columns: ["Folder", "What goes in it"],
             rows: [
-              ["Referrals", "Referral requests and confirmations from other offices"],
-              ["Insurance & Billing › Metro Property Management", "Claim and prior authorization messages, one subfolder per busy plan"],
+              ["Work Orders", "Work order requests and confirmations from other offices"],
+              ["Insurance & Billing › Metro Property Management", "Claim and permit approval messages, one subfolder per busy plan"],
               ["Vendors", "Quotes, orders and invoices"],
               ["Staff & Internal", "Schedules and procedures from coworkers"],
               ["Newsletters", "Subscriptions you read later (a rule can fill this for you)"],
@@ -78,17 +78,17 @@ export const outlookModule3Lessons: Lesson[] = [
             title: "File the mail",
             prompt: "Drag each message into the folder where you would file it.",
             buckets: [
-              { id: "ref", label: "Referrals" },
+              { id: "ref", label: "Work Orders" },
               { id: "ins", label: "Insurance & Billing" },
               { id: "ven", label: "Vendors" },
               { id: "inbox", label: "Leave in Inbox" },
             ],
             items: [
-              { id: "m1", text: "Imaging center: \"Referral received, we will call the patient\"", bucket: "ref" },
+              { id: "m1", text: "Electrical subcontractor: \"Work order received, we will call the customer\"", bucket: "ref" },
               { id: "m2", text: "Metro Property Management: \"Claim 48213 processed\"", bucket: "ins" },
               { id: "m3", text: "BrightPath: \"Invoice BP-20817\"", bucket: "ven" },
-              { id: "m4", text: "Raj Patel: \"Please call the patient back today\"", bucket: "inbox" },
-              { id: "m5", text: "Metro Property Management: \"Prior authorization needed\" (you must act)", bucket: "inbox" },
+              { id: "m4", text: "Raj Patel: \"Please call the customer back today\"", bucket: "inbox" },
+              { id: "m5", text: "Metro Property Management: \"Permit approval needed\" (you must act)", bucket: "inbox" },
             ],
             explanation: "File messages that are finished. A message that still needs action stays in the Inbox until you have done it, even if it belongs in a folder later.",
           },
@@ -104,19 +104,19 @@ export const outlookModule3Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "Folders don't change who can see a message, and they don't replace your practice's records rules. Keep email about patient care, claims and referrals in the practice mailbox, never in personal email or a USB drive.",
+            text: "Folders don't change who can see a message, and they don't replace your practice's records rules. Keep email about customer care, claims and work orders in the practice mailbox, never in personal email or a USB drive.",
           },
           {
             type: "worked-example",
             title: "Setting up for the next person on the desk",
             task: "Make the Harborline mailbox easy for whoever covers the front desk tomorrow.",
             steps: [
-              { move: "Create Referrals under the Inbox, and Metro Property Management under Insurance & Billing.", why: "Folders named for the work answer the questions people actually ask." },
+              { move: "Create Work Orders under the Inbox, and Metro Property Management under Insurance & Billing.", why: "Folders named for the work answer the questions people actually ask." },
               { move: "Ctrl+click both Metro claim messages and move them together.", why: "Moving in batches is faster and keeps related messages together." },
-              { move: "Add Referrals to Favorites.", why: "Referrals are checked many times a day; Favorites keeps the folder at the top." },
+              { move: "Add Work Orders to Favorites.", why: "Work Orders are checked many times a day; Favorites keeps the folder at the top." },
               { move: "Archive the newsletter you already read.", why: "It's finished but harmless to keep. The Inbox now shows only work left to do." },
             ],
-            result: "A short folder list, Referrals one click away, and an Inbox that is a to-do list.",
+            result: "A short folder list, Work Orders one click away, and an Inbox that is a to-do list.",
           },
         ],
       },
@@ -139,7 +139,7 @@ export const outlookModule3Lessons: Lesson[] = [
           {
             type: "knowledge-check",
             question: "Which message should stay in the Inbox?",
-            options: ["A processed claim notice", "An invoice that was already paid", "A physician's request to call a patient back today", "A newsletter you read"],
+            options: ["A processed claim notice", "An invoice that was already paid", "An estimator's request to call a customer back today", "A newsletter you read"],
             correctIndex: 2,
             explanation: "The Inbox holds work that isn't done yet. The callback still needs you.",
             optionRationales: [
@@ -196,7 +196,7 @@ export const outlookModule3Lessons: Lesson[] = [
           {
             type: "scenario",
             role: "You are working the Harborline front desk inbox.",
-            text: "Keisha's copay questions and a vendor invoice both need billing's attention, but they live in different places. A prior authorization needs a follow-up tomorrow. Denise's procedure list should never scroll out of sight. Next week's meeting agenda is noise until next week.",
+            text: "Keisha's trip fee questions and a vendor invoice both need billing's attention, but they live in different places. A permit approval needs a follow-up tomorrow. Denise's procedure list should never scroll out of sight. Next week's meeting agenda is noise until next week.",
             task: "Use categories, flags, pins and snooze so each message shows up when and where you need it.",
           },
           {
@@ -204,7 +204,7 @@ export const outlookModule3Lessons: Lesson[] = [
             caption: "Four ways to tag a message",
             columns: ["Tool", "What it does", "Use it for"],
             rows: [
-              ["Category", "A named color label", "Grouping by topic across folders: Billing, Referrals, Urgent"],
+              ["Category", "A named color label", "Grouping by topic across folders: Billing, Work Orders, Urgent"],
               ["Flag", "Marks a message for follow-up, with a due date if you choose one", "Things you must do later; flagged messages also appear in To Do"],
               ["Pin", "Keeps a message at the top of the message list", "Reference messages you use every day"],
               ["Snooze", "Hides a message until a time you choose, then brings it back", "Messages you can't act on yet"],
@@ -304,7 +304,7 @@ export const outlookModule3Lessons: Lesson[] = [
         type: "list",
         ordered: true,
         items: [
-          "Write a list of four categories for Harborline (for example Billing, Referrals, Patients, Vendors), each with a color and one sentence on when to use it.",
+          "Write a list of four categories for Harborline (for example Billing, Work Orders, Customers, Vendors), each with a color and one sentence on when to use it.",
           "Write three rules of thumb for flags (for example, \"Flag only what I will do within a week\").",
           "Complete the practice simulation in this lesson until every task is done on the first try, then print or save your results.",
         ],
@@ -411,7 +411,7 @@ export const outlookModule3Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "Don't sweep or rule-delete mail that might be a record, such as claim notices or lab messages. Move those to a folder instead, and delete only mail with no future value.",
+            text: "Don't sweep or rule-delete mail that might be a record, such as claim notices or inspection messages. Move those to a folder instead, and delete only mail with no future value.",
           },
         ],
       },
@@ -496,7 +496,7 @@ export const outlookModule3Lessons: Lesson[] = [
           {
             type: "scenario",
             role: "You are answering the phones at the Harborline front desk.",
-            text: "A patient calls about claim 48213. Keisha wants to know which spreadsheets she sent you this month. Luis can't find the vaccine fridge log he emailed weeks ago, which someone archived.",
+            text: "A customer calls about claim 48213. Keisha wants to know which spreadsheets she sent you this month. Luis can't find the paint room log he emailed weeks ago, which someone archived.",
             task: "Find each message in under a minute, without scrolling.",
           },
           {
@@ -530,7 +530,7 @@ export const outlookModule3Lessons: Lesson[] = [
             items: [
               { id: "s1", text: "from:keisha hasattachment:yes", match: "Keisha's messages that have files attached" },
               { id: "s2", text: "48213", match: "Anything about claim number 48213" },
-              { id: "s3", text: "subject:referral", match: "Messages with \"referral\" in the subject" },
+              { id: "s3", text: "subject:work order", match: "Messages with \"work order\" in the subject" },
               { id: "s4", text: "fridge log", match: "Luis's archived temperature log" },
             ],
             explanation: "Plain words search everywhere. Operators narrow the search to one sender, the subject, or messages with attachments.",
@@ -551,7 +551,7 @@ export const outlookModule3Lessons: Lesson[] = [
           },
           {
             type: "tip",
-            text: "Never search by a patient's full name and date of birth on a shared screen where others can see the results. Use claim numbers or account numbers when you can.",
+            text: "Never search by a customer's full name and date of birth on a shared screen where others can see the results. Use claim numbers or account numbers when you can.",
           },
         ],
       },
@@ -627,7 +627,7 @@ export const outlookModule3Lessons: Lesson[] = [
             type: "scenario",
             role: "You process billing mail at the Harborline front desk.",
             text: "Each time you finish with a billing message you do the same three clicks: mark it read, open Move to, choose Insurance & Billing. You do it thirty times a day.",
-            task: "Turn those clicks into one quick step, and set up Focused Inbox so billing and lab notices don't get lost under newsletters.",
+            task: "Turn those clicks into one quick step, and set up Focused Inbox so billing and inspection notices don't get lost under newsletters.",
           },
           {
             type: "list",
@@ -676,12 +676,12 @@ export const outlookModule3Lessons: Lesson[] = [
             ],
             items: [
               { id: "f1", text: "Lab services: results portal notices", bucket: "focused" },
-              { id: "f2", text: "A healthcare admin newsletter", bucket: "other" },
+              { id: "f2", text: "A contractor office newsletter", bucket: "other" },
               { id: "f3", text: "The office manager", bucket: "focused" },
               { id: "f4", text: "A vendor's daily promotions", bucket: "other" },
               { id: "f5", text: "An insurance plan's claim notices", bucket: "focused" },
             ],
-            explanation: "Anything that affects patients, claims or the schedule belongs in Focused. Marketing and newsletters belong in Other.",
+            explanation: "Anything that affects customers, claims or the schedule belongs in Focused. Marketing and newsletters belong in Other.",
           },
         ],
       },
@@ -710,7 +710,7 @@ export const outlookModule3Lessons: Lesson[] = [
     challenge: [
       {
         type: "paragraph",
-        text: "Design quick steps for a medical front desk.",
+        text: "Design quick steps for a front desk.",
       },
       {
         type: "list",

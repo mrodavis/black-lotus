@@ -26,7 +26,7 @@ export const outlookModule4Lessons: Lesson[] = [
           {
             type: "scenario",
             role: "You keep the Harborline Builders front desk calendar.",
-            text: "Coworkers check your calendar before they ask you to cover a phone line or help with a patient. Last week a supply delivery moved and nobody updated the calendar, so the delivery driver waited at a locked back door for twenty minutes.",
+            text: "Coworkers check your calendar before they ask you to cover a phone line or help with a customer. Last week a supply delivery moved and nobody updated the calendar, so the delivery driver waited at a locked back door for twenty minutes.",
             task: "Learn to keep the calendar accurate: the right view for the question, events with useful details, and quick updates when something changes.",
           },
           {
@@ -38,9 +38,9 @@ export const outlookModule4Lessons: Lesson[] = [
             caption: "Calendar views (Calendar › Home tab)",
             columns: ["View", "Best for"],
             rows: [
-              ["Day", "A busy day hour by hour, such as a clinic day with back-to-back appointments"],
+              ["Day", "A busy day hour by hour, such as an office day with back-to-back appointments"],
               ["Work week", "Monday through Friday at a glance; the most common view at a front desk"],
-              ["Week", "All seven days, including weekend events like a Saturday flu clinic"],
+              ["Week", "All seven days, including weekend events like a Saturday estimate day"],
               ["Month", "Planning ahead: time off, trainings, deadlines across the month"],
             ],
           },
@@ -59,7 +59,7 @@ export const outlookModule4Lessons: Lesson[] = [
             ordered: true,
             items: [
               "In Calendar, select New event on the Home tab. (You can also double-click an empty time on the grid.)",
-              "Type a short, specific title, such as \"Flu clinic setup\".",
+              "Type a short, specific title, such as \"Estimate day setup\".",
               "Set the date, start time and end time. For something that lasts all day, such as time off, turn on All day.",
               "Type a location, such as \"Front lobby\".",
               "On the Event tab, open Reminder and choose how long before the event Outlook should remind you, or choose Don't remind me. Use Show as (the Busy button) to choose how that time appears to others, such as Free, Busy or Out of office.",
@@ -69,7 +69,7 @@ export const outlookModule4Lessons: Lesson[] = [
           {
             type: "image",
             src: `${IMG}/event-form.png`,
-            alt: "A new event in new Outlook with the title Flu clinic setup, the date and times, the All day switch, a location, and the Reminder and Show as buttons on the Event tab",
+            alt: "A new event in new Outlook with the title Estimate day setup, the date and times, the All day switch, a location, and the Reminder and Show as buttons on the Event tab",
             caption: "The new event form. Reminder and Show as are on the Event tab.",
           },
           {
@@ -108,7 +108,7 @@ export const outlookModule4Lessons: Lesson[] = [
             items: [
               { id: "v1", text: "Day", match: "What does Raj Patel's afternoon look like, hour by hour?" },
               { id: "v2", text: "Work week", match: "Which weekday this week has the fewest meetings?" },
-              { id: "v3", text: "Week", match: "Is anything scheduled for Saturday's flu clinic?" },
+              { id: "v3", text: "Week", match: "Is anything scheduled for Saturday's estimate day?" },
               { id: "v4", text: "Month", match: "Which days are staff out later this month?" },
             ],
             explanation: "Pick the narrowest view that still shows everything you need: Day for detail, Month for planning.",
@@ -118,8 +118,8 @@ export const outlookModule4Lessons: Lesson[] = [
             title: "Fixing the front desk week",
             task: "Make the calendar match what is really happening this week.",
             steps: [
-              { move: "Switch to Month view.", why: "Saturday's flu clinic and Friday's time off are easier to see across the whole month." },
-              { move: "Create \"Flu clinic setup\" on Saturday, 7:00 to 8:00 AM, Front lobby, reminder 1 day before.", why: "A reminder the day before gives time to gather supplies." },
+              { move: "Switch to Month view.", why: "Saturday's estimate day and Friday's time off are easier to see across the whole month." },
+              { move: "Create \"Estimate day setup\" on Saturday, 7:00 to 8:00 AM, Front lobby, reminder 1 day before.", why: "A reminder the day before gives time to gather supplies." },
               { move: "Add an all-day \"Tom Hill out of office\" event on Friday that shows as Out of office.", why: "Coworkers checking the calendar see the day is blocked." },
               { move: "Drag the supply delivery to 1:00 PM.", why: "The calendar now matches the new delivery time." },
               { move: "Delete the postponed lunch and learn.", why: "An event that isn't happening only causes confusion." },
@@ -218,7 +218,7 @@ export const outlookModule4Lessons: Lesson[] = [
           {
             type: "scenario",
             role: "You are the Harborline front desk coordinator.",
-            text: "Three invitations are waiting: a required safety training from Denise, a vendor lunch you may not be able to attend, and a billing review that lands in the middle of your front desk shift. Raj Patel also wants a short flu clinic planning meeting with Denise on Thursday afternoon.",
+            text: "Three invitations are waiting: a required safety training from Denise, a vendor lunch you may not be able to attend, and a billing review that lands in the middle of your front desk shift. Raj Patel also wants a short estimate day planning meeting with Denise on Thursday afternoon.",
             task: "Answer each invitation in a way that helps the organizer plan, then book the planning meeting at a time that works for everyone.",
           },
           {
@@ -548,7 +548,7 @@ export const outlookModule4Lessons: Lesson[] = [
           {
             type: "scenario",
             role: "You are the Harborline front desk coordinator.",
-            text: "Omar covers the front desk when you're away and needs to know where you are. Denise manages your meetings while you're at a training. Raj Patel shared her calendar so you can book around her clinic hours. The billing service you call every Thursday is three hours behind you.",
+            text: "Omar covers the front desk when you're away and needs to know where you are. Denise manages your meetings while you're at a training. Raj Patel shared her calendar so you can book around her office hours. The billing service you call every Thursday is three hours behind you.",
             task: "Give each person exactly the access they need, open Raj Patel's calendar, and show the billing service's time next to yours.",
           },
           {
@@ -576,7 +576,7 @@ export const outlookModule4Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "Event titles are visible to anyone who can view titles. Keep patient names and health details out of event titles and locations; use something like \"New patient intake\" instead of a patient's name.",
+            text: "Event titles are visible to anyone who can view titles. Keep customer names and health details out of event titles and locations; use something like \"New customer intake\" instead of a customer's name.",
           },
         ],
       },

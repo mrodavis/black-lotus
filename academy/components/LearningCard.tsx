@@ -18,7 +18,7 @@ const tints: Record<string, { bg: string; fg: string }> = {
   Academic: { bg: "#EEEAFF", fg: "#5B3FD9" },
 };
 
-/* Monogram from the title: "Medical Billing and Coding" -> "MBC" */
+/* Monogram from the title: "Billing and Coding" -> "MBC" */
 function monogram(title: string) {
   const paren = title.match(/\(([A-Z0-9]{2,5})\)/);
   if (paren) return paren[1];

@@ -160,12 +160,12 @@ export const cloudModule6Lessons: Lesson[] = [
           {
             type: "scenario",
             role: "You draft a difficult letter at Harborline Builders.",
-            text: "To get help with the wording, you paste the draft into a free AI assistant. The draft contains a patient's name, date of birth, and diagnosis. That content has now left the practice, been transmitted to a third party, and may be retained — and under the free tier's terms, may be used to improve the service.",
+            text: "To get help with the wording, you paste the draft into a free AI assistant. The draft contains a customer's name, date of birth, and diagnosis. That content has now left the practice, been transmitted to a third party, and may be retained — and under the free tier's terms, may be used to improve the service.",
             task: "Understand where your input actually goes, before you decide what may be put into these tools.",
           },
           {
             type: "paragraph",
-            text: "AI services sit squarely in the models from Module 2. A consumer chat assistant is SaaS — a finished application you simply use. An API a developer builds against is closer to PaaS. Renting GPU capacity to run your own model is IaaS. The same shared responsibility applies at every level: the provider secures the infrastructure, and your data remains yours to govern.",
+            text: "AI services sit squarely in the models from Module 2. A consumer chat assistant is SaaS — a finished application you simply use. An API a developer builds against is closer to PaaS. Renting GPU capacity to run your own model is IaaS. The same shared responsibility applies at every level: the estimator secures the infrastructure, and your data remains yours to govern.",
           },
           {
             type: "table",
@@ -174,11 +174,11 @@ export const cloudModule6Lessons: Lesson[] = [
             rows: [
               [
                 "You submit the prompt",
-                "Text is transmitted over the internet to the provider",
+                "Text is transmitted over the internet to the estimator",
                 "It has left your network",
               ],
               [
-                "The provider processes it",
+                "The estimator processes it",
                 "The model runs in the provider's data center",
                 "The content exists on their systems",
               ],
@@ -209,24 +209,24 @@ export const cloudModule6Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "Never enter protected health information into a consumer AI tool. Not a patient name, not a date of birth, not a diagnosis attached to any identifiable person — and not a document you have skimmed rather than read. Doing so is a disclosure of PHI to a third party without authorization, and it is reportable. If a task genuinely needs AI applied to patient data, that requires an enterprise agreement, a business associate agreement, and your employer's explicit approval. When in doubt, de-identify completely or do not use the tool.",
+            text: "Never enter protected health information into a consumer AI tool. Not a customer name, not a date of birth, not a diagnosis attached to any identifiable person — and not a document you have skimmed rather than read. Doing so is a disclosure of PHI to a third party without authorization, and it is reportable. If a task genuinely needs AI applied to customer data, that requires an enterprise agreement, a business associate agreement, and your employer's explicit approval. When in doubt, de-identify completely or do not use the tool.",
           },
           {
             type: "worked-example",
             title: "Getting AI help without disclosing anything",
-            task: "Improve the wording of a difficult letter to a patient about a missed follow-up, without transmitting any patient information.",
+            task: "Improve the wording of a difficult letter to a customer about a missed follow-up, without transmitting any customer information.",
             steps: [
               {
                 move: "Decide what you actually need help with.",
-                why: "You need help with tone and structure, not with this patient's specifics. Naming the real need reveals that the identifying details are not required for the task at all — which is usually the case.",
+                why: "You need help with tone and structure, not with this customer's specifics. Naming the real need reveals that the identifying details are not required for the task at all — which is usually the case.",
               },
               {
                 move: "Write the request generically, with no identifiers.",
-                why: "'Help me phrase a letter to a patient who missed a follow-up appointment, warm but clear about the importance of rescheduling' contains no PHI whatsoever and gets you the same quality of help.",
+                why: "'Help me phrase a letter to a customer who missed a follow-up appointment, warm but clear about the importance of rescheduling' contains no PHI whatsoever and gets you the same quality of help.",
               },
               {
                 move: "If you need structural feedback on your own draft, replace every identifier with a placeholder first.",
-                why: "[PATIENT NAME], [DATE], [CONDITION]. Do this in a separate scratch copy, not in the real letter, so there is no chance of sending the placeholder version. And read the whole draft while doing it — identifiers hide in sentences you did not write.",
+                why: "[CUSTOMER NAME], [DATE], [CONDITION]. Do this in a separate scratch copy, not in the real letter, so there is no chance of sending the placeholder version. And read the whole draft while doing it — identifiers hide in sentences you did not write.",
               },
               {
                 move: "Apply the suggested wording to the real letter yourself, in your own system.",
@@ -241,18 +241,18 @@ export const cloudModule6Lessons: Lesson[] = [
           {
             type: "knowledge-check",
             question:
-              "You want help rewording a letter about a patient's missed appointment. What is the appropriate approach?",
+              "You want help rewording a letter about a customer's missed appointment. What is the appropriate approach?",
             options: [
               "Paste the letter in — AI providers have strong security",
               "Ask for help with the general situation using no identifiers, then apply the wording yourself",
               "Paste it but delete the conversation afterwards",
-              "Change only the patient's surname and paste the rest",
+              "Change only the customer's surname and paste the rest",
             ],
             correctIndex: 1,
             explanation:
-              "The tool can help with tone and structure without knowing anything about the specific patient. Requesting general guidance and applying it yourself keeps every identifier inside the practice, which is both the safe and the equally effective route.",
+              "The tool can help with tone and structure without knowing anything about the specific customer. Requesting general guidance and applying it yourself keeps every identifier inside the practice, which is both the safe and the equally effective route.",
             optionRationales: [
-              "Provider security is not the issue. The disclosure occurs the moment PHI is transmitted to a third party without authorization.",
+              "Estimator security is not the issue. The disclosure occurs the moment PHI is transmitted to a third party without authorization.",
               "Correct. Get generic help and merge the specifics yourself, inside your own systems.",
               "Deleting a conversation does not undo the transmission, and does not guarantee deletion from the provider's systems or logs.",
               "Changing a surname leaves date of birth, dates of service, condition, and other identifiers. Partial redaction is not de-identification.",

@@ -102,8 +102,8 @@ export const pptCore: AppCore<PptDeck> = {
     ],
     recent: [
       { name: "New Staff Orientation.pptx", location: "OneDrive › Documents › Harborline", when: "Yesterday" },
-      { name: "Flu Season Update.pptx", location: "This PC › Documents", when: "Mon" },
-      { name: "Patient Portal Training.pptx", location: "OneDrive › Documents", when: "Oct 12" },
+      { name: "Storm Season Update.pptx", location: "This PC › Documents", when: "Mon" },
+      { name: "Customer Portal Training.pptx", location: "OneDrive › Documents", when: "Oct 12" },
       { name: "Front Desk Procedures 2019.ppt", location: "This PC › Documents › Archive", when: "Sep 30" },
     ],
     formats: [

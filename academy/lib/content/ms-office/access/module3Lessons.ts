@@ -21,7 +21,7 @@ export const accessModule3Lessons: Lesson[] = [
           {
             type: "scenario",
             role: "You answer questions from the practice manager at Harborline Builders.",
-            text: "'Which supplies are below reorder level?' 'Which patients saw Denise Okafor last month?' 'What did we spend by category?' Each is a question about data you already hold. Scrolling the tables to answer them by eye is slow and gets a different answer each time.",
+            text: "'Which supplies are below reorder level?' 'Which customers saw Denise Okafor last month?' 'What did we spend by category?' Each is a question about data you already hold. Scrolling the tables to answer them by eye is slow and gets a different answer each time.",
             task: "Build queries that answer a question correctly every time they run.",
           },
           {
@@ -51,7 +51,7 @@ export const accessModule3Lessons: Lesson[] = [
             caption: "Criteria expressions",
             columns: ["Expression", "Matches"],
             rows: [
-              ['"Medical"', "Exactly that text"],
+              ['"Jobsite"', "Exactly that text"],
               ["<10", "Values below 10"],
               ["Between #1/1/2026# And #3/31/2026#", "Dates in that range, inclusive"],
               ['Like "Glove*"', "Text starting with Glove"],
@@ -136,7 +136,7 @@ ORDER BY Category ASC;`,
         ordered: true,
         items: [
           "Build a query listing supplies below their reorder level, sorted by category. Open SQL View and copy the statement Access generated.",
-          "Build a query across two related tables — for example, appointments with the patient's name. Confirm the join line appears in the design view.",
+          "Build a query across two related tables — for example, appointments with the customer's name. Confirm the join line appears in the design view.",
           "Build a parameter query prompting for a category, and test it with three categories.",
           "Deliberately put two criteria on the same row, note the row count, then move one to the 'or' row and note it again. Explain the difference.",
         ],
@@ -214,7 +214,7 @@ ORDER BY Category ASC;`,
             caption: "Aggregate functions in a Totals query",
             columns: ["Function", "Returns", "Answers"],
             rows: [
-              ["Group By", "The field to group on", "Per what? — per category, per provider"],
+              ["Group By", "The field to group on", "Per what? — per category, per estimator"],
               ["Sum", "The total across the group", "How much altogether?"],
               ["Avg", "The mean", "What is typical?"],
               ["Count", "How many records", "How many are there?"],

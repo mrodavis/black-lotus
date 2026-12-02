@@ -31,12 +31,12 @@ export const powerpointModule5Lessons: Lesson[] = [
          {
            type: "scenario",
            role: "You build a training deck at Harborline Builders.",
-           text: "You add a stock photo of smiling people in scrubs to every slide because the slides looked bare. None of the photos relate to what the slides say. They add nothing, they cost the audience a moment of attention each time, and the file is now 40 MB.",
+           text: "You add a stock photo of smiling people in hard hats to every slide because the slides looked bare. None of the photos relate to what the slides say. They add nothing, they cost the audience a moment of attention each time, and the file is now 40 MB.",
            task: "Use images that carry information, and leave slides alone when they do not need one.",
          },
          {
            type: "paragraph",
-           text: "A picture earns its place when it shows something words handle poorly — what a form looks like, where a control sits, how a workflow branches, what a trend does. A screenshot of the actual EHR screen teaches. A stock photo of anonymous clinicians does not.",
+           text: "A picture earns its place when it shows something words handle poorly — what a form looks like, where a control sits, how a workflow branches, what a trend does. A screenshot of the actual JobTrack screen teaches. A stock photo of anonymous workers does not.",
          },
          {
            type: "callout",
@@ -46,7 +46,7 @@ export const powerpointModule5Lessons: Lesson[] = [
          {
            type: "callout",
            variant: "warning",
-           text: "Screenshots of clinical systems are a particular risk. Before capturing any screen showing patient data, use a training or demo environment, or fully redact the information — and redact by editing the image itself, not by covering it with a shape. A shape laid over a name in PowerPoint can simply be dragged aside by anyone who opens the file.",
+           text: "Screenshots of job systems are a particular risk. Before capturing any screen showing customer data, use a training or demo environment, or fully redact the information — and redact by editing the image itself, not by covering it with a shape. A shape laid over a name in PowerPoint can simply be dragged aside by anyone who opens the file.",
          },
        ],
      },
@@ -179,7 +179,7 @@ export const powerpointModule5Lessons: Lesson[] = [
         {
           type: "paragraph",
           text:
-            "For example, searching for a topic like 'exercise' or 'healthy food' will return relevant images.",
+            "For example, searching for a topic like 'kitchen' or 'roofing' will return relevant images.",
         },
         {
           type: "image",
@@ -400,8 +400,8 @@ export const powerpointModule5Lessons: Lesson[] = [
       start: 6,
       items: [
         "Insert a new slide with a Title Only layout.",
-        "In the Title placeholder, type Learn More at Fitness.gov.",
-        "Open a health information web page in your browser, then insert a screen clipping of it onto the slide you just created.",
+        "In the Title placeholder, type Learn More at Energy.gov.",
+        "Open an energy-saving tips web page in your browser, then insert a screen clipping of it onto the slide you just created.",
         "When you're finished, your slide should look something like this:",
       ],
     },
@@ -456,7 +456,7 @@ export const powerpointModule5Lessons: Lesson[] = [
            {
              type: "callout",
              variant: "warning",
-             text: "Check 'Delete cropped areas of pictures' when compressing. Cropping only hides the removed region — the pixels remain in the file, and anyone can drag the crop handles back out to reveal them. If you cropped a photo to remove a patient in the background, that person is still in the file until you delete the cropped areas.",
+             text: "Check 'Delete cropped areas of pictures' when compressing. Cropping only hides the removed region — the pixels remain in the file, and anyone can drag the crop handles back out to reveal them. If you cropped a photo to remove a customer in the background, that person is still in the file until you delete the cropped areas.",
            },
            {
              type: "tip",
@@ -832,7 +832,7 @@ export const powerpointModule5Lessons: Lesson[] = [
        blocks: [
          {
            type: "scenario",
-           role: "You explain the referral workflow at Harborline Builders.",
+           role: "You explain the new job workflow at Harborline Builders.",
            text: "Described in bullets, the workflow takes three slides and still leaves people unsure where the decision point sits. Drawn as boxes, a diamond, and arrows, it fits on one slide and needs no explanation at all.",
            task: "Use shapes where the relationship between steps is the actual content.",
          },
@@ -1298,7 +1298,7 @@ export const powerpointModule5Lessons: Lesson[] = [
          {
            type: "scenario",
            role: "You finish the workflow diagram at Harborline Builders.",
-           text: "Five boxes positioned by dragging. Projected at three meters wide, the small misalignments become very visible, and the diagram reads as careless — which is not a good impression for a document describing a clinical process.",
+           text: "Five boxes positioned by dragging. Projected at three meters wide, the small misalignments become very visible, and the diagram reads as careless — which is not a good impression for a document describing a job process.",
            task: "Use alignment and distribution so the layout is exact, then group it so it stays that way.",
          },
          {

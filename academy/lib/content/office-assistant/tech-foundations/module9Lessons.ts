@@ -71,7 +71,7 @@ export const module9Lessons: Lesson[] = [
               [
                 "1993",
                 "The Mosaic browser; CERN makes the web's software free for anyone to use",
-                "Images alongside text; the web becomes something non-specialists want to use",
+                "Images alongside text; the web becomes something non-subcontractors want to use",
               ],
               [
                 "Late 1990s",
@@ -141,7 +141,7 @@ export const module9Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "The internet and the web are not the same thing, and the distinction is genuinely useful. The internet is the network — the cables, routers, and protocols. The web is one application running on it, alongside email, video calls, file transfer, and the traffic your practice's EHR generates. When a colleague says 'the internet is down,' the useful diagnostic question is which of those has actually stopped.",
+            text: "The internet and the web are not the same thing, and the distinction is genuinely useful. The internet is the network — the cables, routers, and protocols. The web is one application running on it, alongside email, video calls, file transfer, and the traffic your practice's JobTrack generates. When a colleague says 'the internet is down,' the useful diagnostic question is which of those has actually stopped.",
           },
           {
             type: "knowledge-check",
@@ -222,7 +222,7 @@ export const module9Lessons: Lesson[] = [
               [
                 "1940s-50s",
                 "Mainframes filling a room, using vacuum tubes",
-                "Governments and large institutions; operated by specialists",
+                "Governments and large institutions; operated by subcontractors",
               ],
               [
                 "1960s-70s",
@@ -280,7 +280,7 @@ export const module9Lessons: Lesson[] = [
           {
             type: "worked-example",
             title: "Evaluating a new technology",
-            task: "The practice manager asks whether Harborline should adopt smart-watch notifications so clinical staff see alerts without checking a workstation.",
+            task: "The practice manager asks whether Harborline should adopt smart-watch notifications so field staff see alerts without checking a workstation.",
             steps: [
               {
                 move: "Ask what problem it solves, specifically.",
@@ -292,7 +292,7 @@ export const module9Lessons: Lesson[] = [
               },
               {
                 move: "Ask what new risk it introduces.",
-                why: "A watch displaying patient information is a screen visible to anyone standing nearby, and it leaves the building on someone's wrist. That is a genuine privacy exposure requiring its own controls, and it is the question most likely to be skipped.",
+                why: "A watch displaying customer information is a screen visible to anyone standing nearby, and it leaves the building on someone's wrist. That is a genuine privacy exposure requiring its own controls, and it is the question most likely to be skipped.",
               },
               {
                 move: "Ask who supports it when it fails.",
@@ -339,7 +339,7 @@ export const module9Lessons: Lesson[] = [
           "List every computing device you used yesterday, including ones you would not normally call computers. For each, note what it connects to.",
           "Pick one technology released in the last three years. Answer the four evaluation questions from the worked example for it.",
           "Write a recommendation to the practice manager on whether Harborline should replace desktops with laptops, tablets, or thin clients. Name the trade-off in each option.",
-          "Describe one task in a medical office that is done the same way it was twenty years ago, and explain why technology has not changed it.",
+          "Describe one task in a construction office that is done the same way it was twenty years ago, and explain why technology has not changed it.",
         ],
       },
       {

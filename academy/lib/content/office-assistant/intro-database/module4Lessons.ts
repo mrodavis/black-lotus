@@ -14,7 +14,7 @@ export const module4Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "The billing manager at Harborline Builders pulls you aside with a problem: 'I need a list of all patients who had appointments in April 2025 but haven't been billed yet. I have to cross-reference the Appointments table and the Billing table by hand every month — it takes hours.' You recognize this immediately as a query problem. This lesson shows you how to build that query and many others like it.",
+            text: "The billing manager at Harborline Builders pulls you aside with a problem: 'I need a list of all customers who had appointments in April 2025 but haven't been billed yet. I have to cross-reference the Appointments table and the Billing table by hand every month — it takes hours.' You recognize this immediately as a query problem. This lesson shows you how to build that query and many others like it.",
           },
         ],
       },
@@ -28,9 +28,9 @@ export const module4Lessons: Lesson[] = [
           {
             type: "list",
             items: [
-              "Select queries retrieve records matching your criteria — the most common query type. 'Show all appointments for Dr. Rivera in May' is a select query. Access searches the Appointments table, returns only the matching rows, and displays them in a results grid called the Query Datasheet.",
-              "Calculated fields let you derive new values — a query can calculate values that are not stored in the table. Calculating a patient's age from their Date of Birth field, or computing the total balance owed by subtracting Amount Paid from Amount Billed, are both calculated field examples.",
-              "Multi-table queries pull data from related tables simultaneously — because Access tables are related (Appointments is linked to Patients), a query can show PatientName from the Patients table alongside AppointmentDate from the Appointments table in a single results grid. This is the real power of a relational database.",
+              "Select queries retrieve records matching your criteria — the most common query type. 'Show all appointments for Daniel Rivera in May' is a select query. Access searches the Appointments table, returns only the matching rows, and displays them in a results grid called the Query Datasheet.",
+              "Calculated fields let you derive new values — a query can calculate values that are not stored in the table. Calculating a customer's age from their Date of Birth field, or computing the total balance owed by subtracting Amount Paid from Amount Billed, are both calculated field examples.",
+              "Multi-table queries pull data from related tables simultaneously — because Access tables are related (Appointments is linked to Customers), a query can show CustomerName from the Customers table alongside AppointmentDate from the Appointments table in a single results grid. This is the real power of a relational database.",
               "Queries are always live — unlike a spreadsheet snapshot, a saved query re-runs against current table data every time you open it. If a new appointment is added this morning, a query for today's schedule will include it automatically.",
             ],
           },
@@ -48,7 +48,7 @@ export const module4Lessons: Lesson[] = [
             items: [
               "Open Query Design: On the Create tab on the Ribbon, click Query Design. Access lists the tables in your database; double-click each table you want to query (or select it and click Add).",
               "Add fields to the query grid: The upper half of Design View shows a field list for each table you added. Double-click a field name to add it to the grid at the bottom, or drag it down. Each column in the grid represents one field that will appear in the query results.",
-              "Set criteria for filtering: In the Criteria row under any field, type what you want to filter by. To find appointments on a specific date, click the Criteria row under AppointmentDate and type: #04/01/2025# (Access requires date values enclosed in # symbols). To find a specific provider, type the name in quotes: \"Rivera\" under ProviderLastName.",
+              "Set criteria for filtering: In the Criteria row under any field, type what you want to filter by. To find appointments on a specific date, click the Criteria row under AppointmentDate and type: #04/01/2025# (Access requires date values enclosed in # symbols). To find a specific estimator, type the name in quotes: \"Rivera\" under EstimatorLastName.",
               "Run the query: Click the red exclamation mark Run button (!) on the Query Design tab. Access immediately searches all records and displays only the matches. If the results are wrong, switch back to Design View (View button) and adjust your criteria.",
             ],
           },
@@ -63,7 +63,7 @@ export const module4Lessons: Lesson[] = [
         blocks: [
           {
             type: "paragraph",
-            text: "Access query criteria use a specific syntax. These patterns cover most real medical office scenarios:",
+            text: "Access query criteria use a specific syntax. These patterns cover most real construction office scenarios:",
           },
           {
             type: "list",
@@ -71,8 +71,8 @@ export const module4Lessons: Lesson[] = [
               "Exact match: Type the value directly. For text: \"Smith\" — for numbers: 100 — for dates: #05/15/2025#. Access uses double-quotes for text and # symbols for dates.",
               "Range with Between: Between #04/01/2025# And #04/30/2025# returns all records in April. This is the standard way to filter by a date range — much cleaner than using >= and <=.",
               "Blank and not blank: Is Null finds records where the field is empty (useful for finding appointments with no bill entered). Is Not Null finds records where the field has any value.",
-              "Multiple criteria on the same row are AND conditions — if you put criteria on the same Criteria row under two different fields, Access requires both conditions to be true. To find Dr. Rivera's appointments in April, put \"Rivera\" under ProviderLastName AND Between #04/01/2025# And #04/30/2025# under AppointmentDate — both on the same row.",
-              "Multiple criteria on different rows are OR conditions — criteria in the Or row below create alternative conditions. To find appointments for either Dr. Rivera or Dr. Walsh, put \"Rivera\" in the Criteria row and \"Walsh\" in the Or row under the same field.",
+              "Multiple criteria on the same row are AND conditions — if you put criteria on the same Criteria row under two different fields, Access requires both conditions to be true. To find Daniel Rivera's appointments in April, put \"Rivera\" under EstimatorLastName AND Between #04/01/2025# And #04/30/2025# under AppointmentDate — both on the same row.",
+              "Multiple criteria on different rows are OR conditions — criteria in the Or row below create alternative conditions. To find appointments for either Daniel Rivera or Karen Walsh, put \"Rivera\" in the Criteria row and \"Walsh\" in the Or row under the same field.",
             ],
           },
         ],
@@ -82,13 +82,13 @@ export const module4Lessons: Lesson[] = [
         blocks: [
           {
             type: "paragraph",
-            text: "One of Access's most powerful features is combining data from related tables in a single query. Because the Appointments table and the Patients table share a PatientID field, Access can join them automatically:",
+            text: "One of Access's most powerful features is combining data from related tables in a single query. Because the Appointments table and the Customers table share a CustomerID field, Access can join them automatically:",
           },
           {
             type: "list",
             items: [
-              "Add both tables to Design View: When you open Query Design, add both the Patients table and the Appointments table from the list of tables. Access draws a line (a join line) between the two tables at the shared key field, indicating they are related.",
-              "Add fields from either table: Now you can pull fields from both tables into the grid — PatientFirstName and PatientLastName from Patients, plus AppointmentDate and ProviderLastName from Appointments. When you run the query, Access automatically matches each appointment record to its corresponding patient record using the join.",
+              "Add both tables to Design View: When you open Query Design, add both the Customers table and the Appointments table from the list of tables. Access draws a line (a join line) between the two tables at the shared key field, indicating they are related.",
+              "Add fields from either table: Now you can pull fields from both tables into the grid — CustomerFirstName and CustomerLastName from Customers, plus AppointmentDate and EstimatorLastName from Appointments. When you run the query, Access automatically matches each appointment record to its corresponding customer record using the join.",
               "The join does the work: Without the relationship and join, you would have to manually cross-reference two tables. With the join, Access handles the matching instantly across thousands of records.",
             ],
           },
@@ -109,18 +109,18 @@ export const module4Lessons: Lesson[] = [
           {
             type: "list",
             items: [
-              "Save with Ctrl+S or the save icon — give the query a clear name that describes what it does: AprilUnbilledAppointments, TodayScheduleDrWalsh, PatientsByInsurance. Avoid names like Query1 or New Query.",
+              "Save with Ctrl+S or the save icon — give the query a clear name that describes what it does: AprilUnbilledAppointments, TodayScheduleDrWalsh, CustomersByLeadSource. Avoid names like Query1 or New Query.",
               "Double-click to run — from the Navigation Pane, any user with access to the database can double-click a saved query to run it instantly against the current data. No need to rebuild the query each time.",
               "Modify as needed — right-click a saved query and choose Design View to open it for editing. You can change criteria, add fields, or remove conditions without rebuilding from scratch.",
             ],
           },
           {
             type: "knowledge-check",
-            question: "You want to find all patient appointments scheduled between January 1, 2025 and March 31, 2025 that were seen by Dr. Walsh. Which criteria setup accomplishes this?",
+            question: "You want to find all customer appointments scheduled between January 1, 2025 and March 31, 2025 that were seen by Karen Walsh. Which criteria setup accomplishes this?",
             options: [
-              "AppointmentDate criteria: >01/01/2025, ProviderLastName criteria: Walsh",
-              "AppointmentDate criteria: Between #01/01/2025# And #03/31/2025#, ProviderLastName criteria: \"Walsh\" — both on the same Criteria row",
-              "AppointmentDate criteria: Between #01/01/2025# And #03/31/2025#, ProviderLastName in a separate Or row: \"Walsh\"",
+              "AppointmentDate criteria: >01/01/2025, EstimatorLastName criteria: Walsh",
+              "AppointmentDate criteria: Between #01/01/2025# And #03/31/2025#, EstimatorLastName criteria: \"Walsh\" — both on the same Criteria row",
+              "AppointmentDate criteria: Between #01/01/2025# And #03/31/2025#, EstimatorLastName in a separate Or row: \"Walsh\"",
               "Run two separate queries and combine the results in Excel",
             ],
             correctIndex: 1,
@@ -142,7 +142,7 @@ export const module4Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "After the billing manager's query success, the front desk supervisor at Harborline Builders asks for help with a different problem: 'When new patients register, three different staff members enter their information directly into the table. Dates get typed in five different formats. Phone numbers have no consistent format. Can you make something easier for staff to use?' She is describing a Form — the Access object designed exactly for this purpose.",
+            text: "After the billing manager's query success, the front desk supervisor at Harborline Builders asks for help with a different problem: 'When new customers register, three different staff members enter their information directly into the table. Dates get typed in five different formats. Phone numbers have no consistent format. Can you make something easier for staff to use?' She is describing a Form — the Access object designed exactly for this purpose.",
           },
         ],
       },
@@ -156,10 +156,10 @@ export const module4Lessons: Lesson[] = [
           {
             type: "list",
             items: [
-              "Forms present one record at a time — instead of a grid of 500 rows, the staff member sees a clean screen with labeled fields for one patient. This reduces the chance of accidentally editing the wrong record.",
-              "Forms can guide data entry — dropdowns for common values (like InsurancePlan or State), required field indicators, and tab order that moves logically through the form all reduce the cognitive load on the person entering data.",
-              "Forms can show data from related tables — a patient registration form can show a patient's recent appointments at the bottom, even though that data lives in a separate Appointments table. The form combines data from multiple sources into a single, useful screen.",
-              "Forms protect the underlying table structure — a well-designed form only shows the fields relevant to the task. Staff filling out a patient registration form do not need to see or accidentally modify the PatientID (primary key) field — the form simply does not show it.",
+              "Forms present one record at a time — instead of a grid of 500 rows, the staff member sees a clean screen with labeled fields for one customer. This reduces the chance of accidentally editing the wrong record.",
+              "Forms can guide data entry — dropdowns for common values (like LeadSource or State), required field indicators, and tab order that moves logically through the form all reduce the cognitive load on the person entering data.",
+              "Forms can show data from related tables — a customer registration form can show a customer's recent appointments at the bottom, even though that data lives in a separate Appointments table. The form combines data from multiple sources into a single, useful screen.",
+              "Forms protect the underlying table structure — a well-designed form only shows the fields relevant to the task. Staff filling out a customer registration form do not need to see or accidentally modify the CustomerID (primary key) field — the form simply does not show it.",
             ],
           },
         ],
@@ -174,10 +174,10 @@ export const module4Lessons: Lesson[] = [
           {
             type: "list",
             items: [
-              "Open the Form Wizard: On the Create tab, click Form Wizard. The wizard asks which table or query the form is based on — select the Patients table.",
-              "Select fields: Move only the fields relevant to data entry from Available Fields to Selected Fields. For a registration form, include PatientFirstName, PatientLastName, DateOfBirth, PhoneNumber, Email, InsurancePlan, and PrimaryProviderID. Leave PatientID out — Access manages the primary key automatically.",
-              "Choose a layout: The wizard offers Columnar (one field per row — best for detailed forms), Tabular (all fields on one row, multiple records — similar to a spreadsheet), and Datasheet (like a grid). Choose Columnar for a patient registration form.",
-              "Name and finish: Give the form a descriptive name (PatientRegistrationForm) and click Finish. Access generates the form and opens it in Form View — the live, working version that data entry staff will use.",
+              "Open the Form Wizard: On the Create tab, click Form Wizard. The wizard asks which table or query the form is based on — select the Customers table.",
+              "Select fields: Move only the fields relevant to data entry from Available Fields to Selected Fields. For a registration form, include CustomerFirstName, CustomerLastName, DateOfBirth, PhoneNumber, Email, LeadSource, and PrimaryEstimatorID. Leave CustomerID out — Access manages the primary key automatically.",
+              "Choose a layout: The wizard offers Columnar (one field per row — best for detailed forms), Tabular (all fields on one row, multiple records — similar to a spreadsheet), and Datasheet (like a grid). Choose Columnar for a customer registration form.",
+              "Name and finish: Give the form a descriptive name (CustomerRegistrationForm) and click Finish. Access generates the form and opens it in Form View — the live, working version that data entry staff will use.",
             ],
           },
         ],
@@ -193,9 +193,9 @@ export const module4Lessons: Lesson[] = [
             type: "list",
             items: [
               "Switch to Design View: Right-click the form tab or use the View button. Design View shows the form as a canvas with a grid. Fields appear as text boxes with associated labels. Click any control to select it, then drag to move or resize.",
-              "Improve labels: The label to the left of each field defaults to the field name (PatientFirstName). Double-click the label box and change it to something staff will recognize: 'First Name'. Use sentence case, not camelCase or underscores.",
+              "Improve labels: The label to the left of each field defaults to the field name (CustomerFirstName). Double-click the label box and change it to something staff will recognize: 'First Name'. Use sentence case, not camelCase or underscores.",
               "Set the tab order: When staff press Tab to move between fields, Access should move in a logical order — not the order fields were added. On the Form Design tab, click Tab Order and drag field names into the correct sequence: First Name → Last Name → Date of Birth → Phone Number → Email → Insurance Plan.",
-              "Add combo boxes for controlled data entry: Instead of a plain text box for InsurancePlan (where someone might type 'Blue Cross' vs 'BlueCross' vs 'blue cross'), convert it to a Combo Box. In Design View, right-click the InsurancePlan text box and choose Change To > Combo Box. Set the Row Source to the list of valid insurance plan names. Now staff pick from a dropdown instead of typing freehand.",
+              "Add combo boxes for controlled data entry: Instead of a plain text box for LeadSource (where someone might type 'Blue Cross' vs 'BlueCross' vs 'blue cross'), convert it to a Combo Box. In Design View, right-click the LeadSource text box and choose Change To > Combo Box. Set the Row Source to the list of valid insurance plan names. Now staff pick from a dropdown instead of typing freehand.",
               "Mark required fields visually: Add an asterisk (*) to the labels of required fields, or use the form's header section to add a note: '* Required fields'. This is a visual convention that staff will recognize immediately.",
             ],
           },
@@ -212,14 +212,14 @@ export const module4Lessons: Lesson[] = [
             type: "list",
             items: [
               "The navigation arrows move between records: |< goes to the first record, < goes back one, > goes forward one, >| goes to the last record. The record counter in the middle shows the current record number and total count.",
-              "The New Record button (the > with an asterisk: >*) moves to a blank record for entering a new patient. Train staff to always use this button rather than typing in an empty-looking record — occasionally an apparently blank record has an existing primary key.",
-              "The Search box at the bottom lets staff type part of a name to jump to matching records. This is faster than using the arrow keys to scroll through hundreds of patients.",
+              "The New Record button (the > with an asterisk: >*) moves to a blank record for entering a new customer. Train staff to always use this button rather than typing in an empty-looking record — occasionally an apparently blank record has an existing primary key.",
+              "The Search box at the bottom lets staff type part of a name to jump to matching records. This is faster than using the arrow keys to scroll through hundreds of customers.",
               "Always save before navigating away: Access saves the current record automatically when you move to a different record or close the form. But if you make changes and want to discard them, press Escape before moving away.",
             ],
           },
           {
             type: "tip",
-            text: "Create a separate form for each major data entry task — one for new patient registration, one for appointment scheduling, one for billing entries. A focused form is easier to use and harder to misuse than a single form that tries to do everything.",
+            text: "Create a separate form for each major data entry task — one for new customer registration, one for appointment scheduling, one for billing entries. A focused form is easier to use and harder to misuse than a single form that tries to do everything.",
           },
         ],
       },
@@ -228,19 +228,19 @@ export const module4Lessons: Lesson[] = [
         blocks: [
           {
             type: "paragraph",
-            text: "A subform is a form embedded inside another form, showing related records from a linked table. This is one of Access's most useful features for medical office work:",
+            text: "A subform is a form embedded inside another form, showing related records from a linked table. This is one of Access's most useful features for construction office work:",
           },
           {
             type: "list",
             items: [
-              "Main form / subform relationship: The main form shows one patient record. The subform at the bottom shows all appointments for that patient — fetched automatically based on the PatientID. As you move to a different patient in the main form, the subform updates instantly to show that patient's appointments.",
-              "Building a subform: In Design View, use the Subform/Subreport control on the Controls panel (on the Form Design tab). Select the Appointments table as the data source, choose the fields to display (AppointmentDate, ProviderLastName, AppointmentType), and Access handles the linking automatically.",
-              "Read-only vs editable subforms: For a registration form, the appointments subform might be set to read-only (so front desk staff can see a patient's history but not accidentally change appointment records). For a scheduling form, the appointments subform would be editable.",
+              "Main form / subform relationship: The main form shows one customer record. The subform at the bottom shows all appointments for that customer — fetched automatically based on the CustomerID. As you move to a different customer in the main form, the subform updates instantly to show that customer's appointments.",
+              "Building a subform: In Design View, use the Subform/Subreport control on the Controls panel (on the Form Design tab). Select the Appointments table as the data source, choose the fields to display (AppointmentDate, EstimatorLastName, AppointmentType), and Access handles the linking automatically.",
+              "Read-only vs editable subforms: For a registration form, the appointments subform might be set to read-only (so front desk staff can see a customer's history but not accidentally change appointment records). For a scheduling form, the appointments subform would be editable.",
             ],
           },
           {
             type: "knowledge-check",
-            question: "A staff member reports that when she presses Tab to move between fields on the patient registration form, it jumps from First Name to Insurance Plan instead of going to Last Name next. What should you fix?",
+            question: "A staff member reports that when she presses Tab to move between fields on the customer registration form, it jumps from First Name to Insurance Plan instead of going to Last Name next. What should you fix?",
             options: [
               "Delete the Insurance Plan field and re-add it",
               "Change the Tab Order in Form Design View to sequence fields correctly",
@@ -266,7 +266,7 @@ export const module4Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "The practice manager at Harborline Builders reviews a monthly summary of appointments, grouped by provider and week, at the first staff meeting of each month. Currently, the office manager exports the Appointments table to Excel, manually formats it, adds subtotals, and prints it — a process that takes most of a Monday afternoon. You offer to build an Access report that generates this summary in under 30 seconds. The practice manager is immediately interested.",
+            text: "The practice manager at Harborline Builders reviews a monthly summary of appointments, grouped by estimator and week, at the first staff meeting of each month. Currently, the office manager exports the Appointments table to Excel, manually formats it, adds subtotals, and prints it — a process that takes most of a Monday afternoon. You offer to build an Access report that generates this summary in under 30 seconds. The practice manager is immediately interested.",
           },
         ],
       },
@@ -281,9 +281,9 @@ export const module4Lessons: Lesson[] = [
             type: "list",
             items: [
               "Reports are formatted for printing — margins, fonts, headers, footers, and page numbers are all designed to produce professional printed output. A report looks the same every time it prints.",
-              "Reports can group and summarize — an appointment report grouped by Provider shows each provider's appointments together, with a subtotal of appointment count for each provider and a grand total at the end. Access calculates these totals automatically.",
+              "Reports can group and summarize — an appointment report grouped by Estimator shows each estimator's appointments together, with a subtotal of appointment count for each estimator and a grand total at the end. Access calculates these totals automatically.",
               "Reports can be exported to PDF — with one click, any Access report can be saved as a PDF file, making it easy to email to a manager or attach to a billing submission without printing.",
-              "Reports do not let you edit data — by design, reports are read-only. You cannot accidentally modify a patient record by viewing a report. This makes reports safe to share with anyone who needs information but should not change data.",
+              "Reports do not let you edit data — by design, reports are read-only. You cannot accidentally modify a customer record by viewing a report. This makes reports safe to share with anyone who needs information but should not change data.",
             ],
           },
         ],
@@ -298,10 +298,10 @@ export const module4Lessons: Lesson[] = [
           {
             type: "list",
             items: [
-              "Start the wizard: On the Create tab, click Report Wizard. Select your data source — either a table or a saved query. For the monthly appointment summary, select the query you built earlier that joins Appointments and Patients and filters by date range.",
-              "Choose fields: Select only the fields that belong in the report. For a monthly appointment summary: ProviderLastName, AppointmentDate, PatientLastName, PatientFirstName, AppointmentType. Avoid including internal ID fields that would confuse readers.",
-              "Set grouping: The wizard asks whether to group records. Click ProviderLastName and add it as a grouping level. Access will now organize the report with each provider's name as a section heading, and all that provider's appointments listed beneath it.",
-              "Set sort order: Within each provider group, sort by AppointmentDate ascending so dates appear in chronological order.",
+              "Start the wizard: On the Create tab, click Report Wizard. Select your data source — either a table or a saved query. For the monthly appointment summary, select the query you built earlier that joins Appointments and Customers and filters by date range.",
+              "Choose fields: Select only the fields that belong in the report. For a monthly appointment summary: EstimatorLastName, AppointmentDate, CustomerLastName, CustomerFirstName, AppointmentType. Avoid including internal ID fields that would confuse readers.",
+              "Set grouping: The wizard asks whether to group records. Click EstimatorLastName and add it as a grouping level. Access will now organize the report with each estimator's name as a section heading, and all that estimator's appointments listed beneath it.",
+              "Set sort order: Within each estimator group, sort by AppointmentDate ascending so dates appear in chronological order.",
               "Choose layout and finish: Select Stepped layout (most professional for grouped reports) and name the report: MonthlyAppointmentSummary. Click Finish and Access generates the report in Print Preview.",
             ],
           },
@@ -317,10 +317,10 @@ export const module4Lessons: Lesson[] = [
           {
             type: "list",
             items: [
-              "Report sections: Access divides a report into sections — Report Header (appears once at the top), Page Header (repeats at the top of every page), Group Header (appears at the start of each provider group), Detail (repeats for every record), Group Footer (appears at the end of each provider group), Page Footer (repeats at the bottom of every page), and Report Footer (appears once at the end).",
+              "Report sections: Access divides a report into sections — Report Header (appears once at the top), Page Header (repeats at the top of every page), Group Header (appears at the start of each estimator group), Detail (repeats for every record), Group Footer (appears at the end of each estimator group), Page Footer (repeats at the bottom of every page), and Report Footer (appears once at the end).",
               "Adding a title: Click in the Report Header section and add a label control. Type the report title: 'Monthly Appointment Summary — Harborline Builders'. Increase the font size to 16pt and make it bold.",
               "Adding the report date: In the Page Footer section, use the Date() function to insert today's date automatically. On the Report Design tab, click Date and Time — Access inserts a text box with =Date() that displays the current date every time the report is printed.",
-              "Adding subtotals to group footers: Click in the ProviderLastName Footer section and add a text box. In the Control Source property, type: =Count([AppointmentDate]). This counts appointments for each provider group and displays the count in the footer row. Label it 'Total Appointments:'.",
+              "Adding subtotals to group footers: Click in the EstimatorLastName Footer section and add a text box. In the Control Source property, type: =Count([AppointmentDate]). This counts appointments for each estimator group and displays the count in the footer row. Label it 'Total Appointments:'.",
               "Adjusting column widths: If fields overlap or get cut off, drag the right edge of the field control to resize. Preview the report frequently with Print Preview to see exactly how it will look when printed.",
             ],
           },
@@ -366,11 +366,11 @@ export const module4Lessons: Lesson[] = [
           },
           {
             type: "knowledge-check",
-            question: "The monthly appointment report needs to show a count of appointments for each provider at the bottom of their section. Where in Report Design View do you add the count control?",
+            question: "The monthly appointment report needs to show a count of appointments for each estimator at the bottom of their section. Where in Report Design View do you add the count control?",
             options: [
               "In the Report Header section",
               "In the Detail section, below the last record",
-              "In the Group Footer section for the ProviderLastName group",
+              "In the Group Footer section for the EstimatorLastName group",
               "In the Page Footer section",
             ],
             correctIndex: 2,
@@ -407,7 +407,7 @@ export const module4Lessons: Lesson[] = [
             type: "list",
             items: [
               "Export to Excel when the recipient needs to work with the data — sort it, filter it, chart it, or run their own calculations. Excel is the right choice when the data is an input to further work, not a finished product.",
-              "Export to CSV when the recipient uses software other than Excel — billing platforms, EHR systems, and other business applications typically accept CSV as a universal import format. CSV (Comma-Separated Values) is plain text — no formatting, no formulas, just raw data that any software can read.",
+              "Export to CSV when the recipient uses software other than Excel — billing platforms, JobTrack systems, and other business applications typically accept CSV as a universal import format. CSV (Comma-Separated Values) is plain text — no formatting, no formulas, just raw data that any software can read.",
               "Export to PDF when you want the output to look exactly right — tables, charts, and reports exported as PDF are fixed-format documents. The recipient sees exactly what you created. Use PDF for board meeting summaries, compliance documents, and any output where formatting matters.",
               "Print directly when you need physical paper — for documents that need to be physically signed, filed in a paper chart, or posted on a bulletin board, printing directly from Access is the right choice.",
             ],
@@ -419,7 +419,7 @@ export const module4Lessons: Lesson[] = [
         blocks: [
           {
             type: "paragraph",
-            text: "Exporting a table or query to Excel takes four clicks and is the most common export operation in a medical office that uses both Access and Excel:",
+            text: "Exporting a table or query to Excel takes four clicks and is the most common export operation in a construction office that uses both Access and Excel:",
           },
           {
             type: "list",
@@ -455,7 +455,7 @@ export const module4Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "Never export patient data to CSV and email it as an attachment without encryption. CSV files are plain text — anyone who intercepts the email can read every patient name, date of birth, and insurance number. For transmitting patient data to the billing contractor, use an encrypted file transfer method or a secure portal, not regular email.",
+            text: "Never export customer data to CSV and email it as an attachment without encryption. CSV files are plain text — anyone who intercepts the email can read every customer name, date of birth, and insurance number. For transmitting customer data to the billing contractor, use an encrypted file transfer method or a secure portal, not regular email.",
           },
         ],
       },
@@ -494,7 +494,7 @@ export const module4Lessons: Lesson[] = [
           },
           {
             type: "knowledge-check",
-            question: "The billing contractor asks for a monthly patient appointment file she can import into her billing software. What export format should you use?",
+            question: "The billing contractor asks for a monthly customer appointment file she can import into her billing software. What export format should you use?",
             options: [
               "PDF — it is the most professional format",
               "Excel — everyone uses Excel",

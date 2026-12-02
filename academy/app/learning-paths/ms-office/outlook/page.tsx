@@ -31,8 +31,8 @@ export default function OutlookPage() {
           <div>
             <h1 className="text-4xl md:text-5xl font-bold text-gray-900 mb-4">Microsoft Outlook</h1>
             <p className="text-xl text-gray-600 leading-relaxed max-w-3xl">
-              Email, calendar, contacts and tasks the way a busy medical office uses them: writing professional messages, keeping a shared inbox
-              under control, scheduling meetings across a team, and protecting patient information.
+              Email, calendar, contacts and tasks the way a busy construction office uses them: writing professional messages, keeping a shared inbox
+              under control, scheduling meetings across a team, and protecting customer information.
             </p>
           </div>
         </div>
@@ -62,7 +62,7 @@ export default function OutlookPage() {
           so you can follow along on either one.
         </p>
         <p className="text-gray-800 leading-relaxed">
-          Certification: Microsoft does not offer an Outlook exam in its Microsoft 365 Apps series. The Microsoft Office Specialist Outlook exam
+          Certification: Microsoft does not offer an Outlook exam in its Microsoft 365 Apps series. The Microsoft Office Subcontractor Outlook exam
           that Certiport currently lists is Outlook Associate (Office 2019), exam MO-400, which is based on classic Outlook.
         </p>
       </div>
@@ -93,7 +93,7 @@ export default function OutlookPage() {
         <ul className="space-y-2 text-gray-700">
           <li>• Nothing to install: every lesson has practice simulations you can do on a school computer</li>
           <li>• Optional: the new Outlook for Windows, classic Outlook, or Outlook on the web with a work or school account</li>
-          <li>• Never practice with real patient information. Use the fictional Harborline Builders examples</li>
+          <li>• Never practice with real customer information. Use the fictional Harborline Builders examples</li>
         </ul>
       </div>
     </div>

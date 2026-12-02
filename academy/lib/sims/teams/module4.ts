@@ -18,7 +18,7 @@ function coauthoring(d: TeamsDoc): TeamsDoc {
         modifiedBy: "Maria Santos",
         editors: ["p-maria", "p-omar"],
         comments: [{ from: "p-omar", text: "I added the new phone script to step 5." }],
-        preview: "1. Greet every patient within 30 seconds.\n2. Confirm the appointment and insurance.\n3. Collect the copay at check-in.\n4. Offer the privacy notice to new patients.\n5. Use the reminder call script for no-shows.",
+        preview: "1. Greet every customer within 30 seconds.\n2. Confirm the appointment and insurance.\n3. Collect the trip fee at check-in.\n4. Offer the privacy notice to new customers.\n5. Use the reminder call script for no-shows.",
       },
     ],
     teams: d.teams.map((t) =>
@@ -74,10 +74,10 @@ export const teamsModule4Sims: Record<string, SimDefinition[]> = {
           steps: [typeAll("rename:f-hire", "New Hire Checklist - Front Office.docx", ["new hire checklist - front office"])],
         },
         {
-          instruction: "Open “Provider Schedule - November.xlsx” from the Scheduling channel's Shared tab.",
-          hint: "Chat › Front Office › Scheduling › Shared › Provider Schedule - November.xlsx.",
+          instruction: "Open “Estimator Schedule - November.xlsx” from the Scheduling channel's Shared tab.",
+          hint: "Chat › Front Office › Scheduling › Shared › Estimator Schedule - November.xlsx.",
           judgeFree: true,
-          steps: [cmd("files.open", "f-sched", "file:f-sched", "Open Provider Schedule - November.xlsx from the Scheduling channel.")],
+          steps: [cmd("files.open", "f-sched", "file:f-sched", "Open Estimator Schedule - November.xlsx from the Scheduling channel.")],
         },
       ],
     },
@@ -98,9 +98,9 @@ export const teamsModule4Sims: Record<string, SimDefinition[]> = {
           steps: [typeAll("newfolder:root", "Committee Work", ["committee work"])],
         },
         {
-          instruction: "Open Committee Work and upload “Flu Clinic Flyer.pdf” from your device.",
-          hint: "Committee Work › Upload › Flu Clinic Flyer.pdf › Open.",
-          steps: [cmd("files.upload", "Flu Clinic Flyer.pdf", "folder:committee-work", "Upload it inside the Committee Work folder.")],
+          instruction: "Open Committee Work and upload “Estimate Day Flyer.pdf” from your device.",
+          hint: "Committee Work › Upload › Estimate Day Flyer.pdf › Open.",
+          steps: [cmd("files.upload", "Estimate Day Flyer.pdf", "folder:committee-work", "Upload it inside the Committee Work folder.")],
         },
         {
           instruction: "Move “New Hire Checklist.docx” into Committee Work.",
@@ -113,10 +113,10 @@ export const teamsModule4Sims: Record<string, SimDefinition[]> = {
           steps: [typeAll("rename:f-script", "Reminder Call Script - Draft 2.docx", ["reminder call script - draft 2"])],
         },
         {
-          instruction: "Open “Copay Quick Reference.pdf” from the Billing Questions channel's Shared tab.",
-          hint: "Chat › Front Office › Billing Questions › Shared › Copay Quick Reference.pdf.",
+          instruction: "Open “TripFee Quick Reference.pdf” from the Billing Questions channel's Shared tab.",
+          hint: "Chat › Front Office › Billing Questions › Shared › TripFee Quick Reference.pdf.",
           judgeFree: true,
-          steps: [cmd("files.open", "f-copay", "file:f-copay", "Open Copay Quick Reference.pdf from the Billing Questions channel.")],
+          steps: [cmd("files.open", "f-trip fee", "file:f-trip fee", "Open TripFee Quick Reference.pdf from the Billing Questions channel.")],
         },
       ],
     },
@@ -149,7 +149,7 @@ export const teamsModule4Sims: Record<string, SimDefinition[]> = {
           steps: [typeAll("share:f-script", "People: Maria Santos\nLink: People in Harborline Builders\nPermission: Can edit\nMessage: \nAction: Send", ["people: maria santos", "permission: can edit", "action: send"])],
         },
         {
-          instruction: "From the Scheduling channel's Shared tab, share “Provider Schedule - November.xlsx” with Tasha Greene, view only.",
+          instruction: "From the Scheduling channel's Shared tab, share “Estimator Schedule - November.xlsx” with Tasha Greene, view only.",
           hint: "Chat › Front Office › Scheduling › Shared. Point to the file › More options (…) › Share. Add Tasha Greene, set the link settings to Can view, Apply, and Send.",
           steps: [typeAll("share:f-sched", "People: Tasha Greene\nLink: People you choose\nPermission: Can view\nMessage: \nAction: Send", ["people: tasha greene", "permission: can view", "action: send"])],
         },
@@ -177,9 +177,9 @@ export const teamsModule4Sims: Record<string, SimDefinition[]> = {
           steps: [typeAll("share:f-script", "People: \nLink: People with existing access\nPermission: Can edit\nMessage: \nAction: Copy link", ["link: people with existing access", "action: copy link"])],
         },
         {
-          instruction: "From the Billing Questions channel's Shared tab, share “Copay Quick Reference.pdf” with Jen Cole, view only, and send it.",
+          instruction: "From the Billing Questions channel's Shared tab, share “TripFee Quick Reference.pdf” with Jen Cole, view only, and send it.",
           hint: "Chat › Front Office › Billing Questions › Shared › point to the file › More options (…) › Share. Add Jen Cole, set Can view, Apply, and Send.",
-          steps: [typeAll("share:f-copay", "People: Jen Cole\nLink: People you choose\nPermission: Can view\nMessage: \nAction: Send", ["people: jen cole", "permission: can view", "action: send"])],
+          steps: [typeAll("share:f-trip fee", "People: Jen Cole\nLink: People you choose\nPermission: Can view\nMessage: \nAction: Send", ["people: jen cole", "permission: can view", "action: send"])],
         },
       ],
     },
@@ -203,9 +203,9 @@ export const teamsModule4Sims: Record<string, SimDefinition[]> = {
           steps: [cmd("files.open", "f-team", "file:f-team", "Open Front Desk Procedures - Team.docx.")],
         },
         {
-          instruction: "Open Comments and add a comment: “@Maria Santos Step 3 now matches the new copay rule.”",
+          instruction: "Open Comments and add a comment: “@Maria Santos Step 3 now matches the new trip fee rule.”",
           hint: "Select Comments at the top of the file. Type the comment, starting with @Maria Santos, and select Post.",
-          steps: [typeAll("comment:f-team", "@Maria Santos Step 3 now matches the new copay rule.", ["@maria santos", "step 3"])],
+          steps: [typeAll("comment:f-team", "@Maria Santos Step 3 now matches the new trip fee rule.", ["@maria santos", "step 3"])],
         },
         {
           instruction: "Open the file in the Word desktop app.",

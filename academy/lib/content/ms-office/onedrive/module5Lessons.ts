@@ -161,8 +161,8 @@ export const onedriveModule5Lessons: Lesson[] = [
         blocks: [
           {
             type: "scenario",
-            role: "You are packing the laptop for the community health fair.",
-            text: "The health fair is in a gym with no reliable Wi-Fi. You need the patient forms on the laptop, but the laptop's drive is almost full, mostly with old training videos you rarely watch.",
+            role: "You are packing the laptop for the community home show.",
+            text: "The home show is in a gym with no reliable Wi-Fi. You need the customer forms on the laptop, but the laptop's drive is almost full, mostly with old training videos you rarely watch.",
             task: "Make sure the forms are on the laptop for offline use, and free up space from files that can stay in the cloud.",
           },
           {
@@ -214,10 +214,10 @@ export const onedriveModule5Lessons: Lesson[] = [
           },
           {
             type: "worked-example",
-            title: "Packing for the health fair",
-            task: "Keep the patient forms on the laptop and reclaim space from training videos.",
+            title: "Packing for the home show",
+            task: "Keep the customer forms on the laptop and reclaim space from training videos.",
             steps: [
-              { move: "Right-click the Patient Forms folder › Always keep on this device.", why: "Every form downloads now and stays on the laptop, so it opens in a gym with no Wi-Fi." },
+              { move: "Right-click the Customer Forms folder › Always keep on this device.", why: "Every form downloads now and stays on the laptop, so it opens in a gym with no Wi-Fi." },
               { move: "Watch the Status column until each form shows the solid green circle.", why: "The icon confirms the files are really on the laptop before you leave the office." },
               { move: "Right-click the Training folder › Free up space.", why: "The videos become online-only. They still appear in File Explorer and download if someone opens them later." },
             ],
@@ -357,7 +357,7 @@ export const onedriveModule5Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "Backing up the desktop doesn't make it the right place for patient information. Patient files still belong in the approved location your office uses.",
+            text: "Backing up the desktop doesn't make it the right place for customer information. Customer files still belong in the approved location your office uses.",
           },
         ],
       },

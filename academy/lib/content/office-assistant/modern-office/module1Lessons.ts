@@ -612,7 +612,7 @@ export const module1Lessons: Lesson[] = [
       },
       {
         src: "/images/office-assistant/module-1/setup-digital-workspace/slide-12.jpg",
-        alt: "Moving Forward. Next Up: Module 9, Communication Systems | Brooklyn Educational Opportunity Center",
+        alt: "Moving Forward. Next Up: Module 9, Communication Systems | Freeport Educational Opportunity Center",
       },
     ],
 

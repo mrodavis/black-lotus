@@ -28,18 +28,18 @@ export const introDatabaseModules: IntroDatabaseModule[] = [
     title: "Introduction to Data & Databases",
     emoji: "🗃️",
     description:
-      "Understand what data is, why organized records matter in a medical office, and how the concept of a database solves the problems that paper records and scattered files create.",
+      "Understand what data is, why organized records matter in a construction office, and how the concept of a database solves the problems that paper records and scattered files create.",
     lessons: module1Lessons,
     level: "Beginner",
     estimatedMinutes: 65,
     whatYoullLearn: [
-      "What data is and why structured data management matters in a medical office",
+      "What data is and why structured data management matters in a construction office",
       "The types of office records and how they are categorized and used",
       "The core concepts of databases: tables, records, fields, and relationships",
       "When to use Excel vs. Microsoft Access for different data management needs",
     ],
     scenario:
-      "Harborline Builders has been managing patient records in a mix of paper files, scattered spreadsheets, and a notes folder on the shared drive. The billing team cannot reconcile payments without manually checking three different places. Your supervisor asks you to help design a better system — and to understand why a database approach would solve problems that spreadsheets alone cannot.",
+      "Harborline Builders has been managing customer records in a mix of paper files, scattered spreadsheets, and a notes folder on the shared drive. The billing team cannot reconcile payments without manually checking three different places. Your supervisor asks you to help design a better system — and to understand why a database approach would solve problems that spreadsheets alone cannot.",
   },
   {
     moduleNumber: 2,
@@ -58,7 +58,7 @@ export const introDatabaseModules: IntroDatabaseModule[] = [
       "How to create simple summary reports from Excel data",
     ],
     scenario:
-      "Harborline Builders tracks patient appointments in a spreadsheet, but it is disorganized — no consistent headers, mixed data types, and no way to quickly find how many appointments a specific provider has this month. Your supervisor asks you to restructure the spreadsheet and create a simple monthly summary report.",
+      "Harborline Builders tracks customer appointments in a spreadsheet, but it is disorganized — no consistent headers, mixed data types, and no way to quickly find how many appointments a specific estimator has this month. Your supervisor asks you to restructure the spreadsheet and create a simple monthly summary report.",
   },
   {
     moduleNumber: 3,
@@ -77,7 +77,7 @@ export const introDatabaseModules: IntroDatabaseModule[] = [
       "How to define relationships between tables using primary and foreign keys",
     ],
     scenario:
-      "The practice manager at Harborline Builders decides that patient and billing data has grown too complex for spreadsheets and needs to move to a proper database. You are asked to help set up the initial tables in Microsoft Access for patient records and appointment tracking, and to link them together so that each appointment record automatically connects to the correct patient.",
+      "The practice manager at Harborline Builders decides that customer and billing data has grown too complex for spreadsheets and needs to move to a proper database. You are asked to help set up the initial tables in Microsoft Access for customer records and appointment tracking, and to link them together so that each appointment record automatically connects to the correct customer.",
   },
   {
     moduleNumber: 4,
@@ -96,7 +96,7 @@ export const introDatabaseModules: IntroDatabaseModule[] = [
       "How to export Access data to Excel or PDF for distribution",
     ],
     scenario:
-      "The billing manager at Harborline Builders needs three things: a query that shows all patients who had appointments in April but have not yet been billed, a data entry form for front desk staff that prevents data errors during patient registration, and a monthly appointment report formatted for the practice manager's review. You will build all three.",
+      "The billing manager at Harborline Builders needs three things: a query that shows all customers who had appointments in April but have not yet been billed, a data entry form for front desk staff that prevents data errors during customer registration, and a monthly appointment report formatted for the practice manager's review. You will build all three.",
   },
   {
     moduleNumber: 5,
@@ -111,7 +111,7 @@ export const introDatabaseModules: IntroDatabaseModule[] = [
     whatYoullLearn: [
       "How to apply data validation rules that prevent common data entry errors",
       "How to back up and protect database files from loss or corruption",
-      "What records retention requirements apply to medical office data",
+      "What records retention requirements apply to construction office data",
       "How to build a complete, practical data management system for an office",
     ],
     scenario:
@@ -135,7 +135,7 @@ export const introDatabaseModules: IntroDatabaseModule[] = [
       "Create calculated fields, and explain why calculations do not belong in tables",
     ],
     scenario:
-      "A query built by a previous employee at Harborline returns the wrong patients, and its Design view grid spans four tables with criteria scattered across a dozen columns. Read as SQL it is eight lines, and the error — a filter applied to the wrong table — is visible in about twenty seconds.",
+      "A query built by a previous employee at Harborline returns the wrong customers, and its Design view grid spans four tables with criteria scattered across a dozen columns. Read as SQL it is eight lines, and the error — a filter applied to the wrong table — is visible in about twenty seconds.",
   },
 
   {

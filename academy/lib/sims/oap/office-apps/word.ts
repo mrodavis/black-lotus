@@ -35,7 +35,7 @@ const LETTERHEAD: WordPara[] = [
 /* ---------- Module 1 capstone: the records request letter ---------- */
 
 const RECORDS_BODY_1 =
-  "I am the office assistant at Harborline Builders. Our mutual patient, Mr. James Whitfield (DOB: March 12, 1965), is scheduled for a procedure at our office on November 19, 2026.";
+  "I am the office assistant at Harborline Builders. Our mutual customer, Mr. James Whitfield (DOB: March 12, 1965), is scheduled for a procedure at our office on November 19, 2026.";
 const RECORDS_BODY_3 =
   "Please send the records by November 6, 2026. You can fax them to (555) 234-5679 or mail them to the address above. Thank you for your help.";
 
@@ -66,7 +66,7 @@ const FAX_NOTICE =
 /* ---------- Module 2 capstone: the fall newsletter ---------- */
 
 const NEWSLETTER_FLU =
-  "Flu shots are available now for everyone 6 months and older. Walk in Monday through Friday, 9:00 AM to 4:00 PM, or book a time through the patient portal. Most insurance plans cover the shot at no cost to you.";
+  "Free estimates are available now for everyone 6 months and older. Walk in Monday through Friday, 9:00 AM to 4:00 PM, or book a time through the customer portal. Most insurance plans cover the shot at no cost to you.";
 const NEWSLETTER_HOURS =
   "Starting November 2, we are open Monday through Friday, 8:00 AM to 6:00 PM, and Saturday, 9:00 AM to 1:00 PM. We will close at 2:00 PM on December 24 and December 31.";
 const NEWSLETTER_WELLNESS =
@@ -177,10 +177,10 @@ export const wordSims: Record<string, SimDefinition[]> = {
     {
       id: "oa-word-m1-formatting-1",
       app: "word",
-      title: "Polish the new patient welcome letter",
+      title: "Polish the new customer welcome letter",
       scenario:
-        "Renee Alvarez needs 50 copies of the new patient welcome letter this afternoon. It was typed in a hurry: the margins are too narrow, two paragraphs came from older letters in other fonts, and the body text is cramped. Make it look like it came from one careful office.",
-      fileName: "New Patient Welcome Letter.docx",
+        "Renee Alvarez needs 50 copies of the new customer welcome letter this afternoon. It was typed in a hurry: the margins are too narrow, two paragraphs came from older letters in other fonts, and the body text is cramped. Make it look like it came from one careful office.",
+      fileName: "New Customer Welcome Letter.docx",
       minutes: 5,
       initial: {
         page: { margins: "Narrow" },
@@ -195,7 +195,7 @@ export const wordSims: Record<string, SimDefinition[]> = {
             id: "p8",
             lineSpacing: 1,
             spaceAfter: 0,
-            text: "Thank you for choosing Harborline Builders for your care. Your first appointment is with Dr. Sarah Chen on Tuesday, November 3, at 10:00 AM. Please arrive 15 minutes early so we can complete your registration.",
+            text: "Thank you for choosing Harborline Builders for your care. Your first appointment is with Sarah Chen on Tuesday, November 3, at 10:00 AM. Please arrive 15 minutes early so we can complete your registration.",
           },
           {
             id: "p9",
@@ -204,7 +204,7 @@ export const wordSims: Record<string, SimDefinition[]> = {
             color: "#7030A0",
             lineSpacing: 1,
             spaceAfter: 0,
-            text: "Bring your insurance card, a photo ID, and a list of the medications you take, including vitamins and supplements. If you have records from another doctor, bring those as well.",
+            text: "Bring your signed contract, a photo ID, and a list of the medications you take, including vitamins and supplements. If you have records from another estimator, bring those as well.",
           },
           {
             id: "p10",
@@ -234,14 +234,14 @@ export const wordSims: Record<string, SimDefinition[]> = {
           ],
         },
         {
-          instruction: "Remove all of the formatting from the paragraph that begins “Bring your insurance card”.",
+          instruction: "Remove all of the formatting from the paragraph that begins “Bring your signed contract”.",
           hint: "Click the paragraph. Home tab › Font group › Clear All Formatting (or press Ctrl+Space).",
           steps: [
             {
               action: { kind: "command", id: "home.clearFormatting" },
               alt: [{ kind: "command", id: "home.style", value: "Normal" }],
               requires: { selection: "p9" },
-              selectHint: "Click the paragraph that begins “Bring your insurance card” first.",
+              selectHint: "Click the paragraph that begins “Bring your signed contract” first.",
             },
           ],
         },
@@ -320,7 +320,7 @@ export const wordSims: Record<string, SimDefinition[]> = {
       title: "Build the staff memo on styles",
       scenario:
         "Every staff memo at Harborline Builders looks a little different because each person formats the headings by hand. Renee Alvarez wants one memo built on styles and the office theme, saved as a template so anyone can type a memo that looks right automatically.",
-      fileName: "Staff Memo - Flu Season Coverage.docx",
+      fileName: "Staff Memo - Storm Season Coverage.docx",
       minutes: 6,
       initial: {
         theme: "Retrospect",
@@ -329,11 +329,11 @@ export const wordSims: Record<string, SimDefinition[]> = {
           { id: "p2", spaceAfter: 0, text: "TO: All front desk and billing staff" },
           { id: "p3", spaceAfter: 0, text: "FROM: Renee Alvarez, Practice Manager" },
           { id: "p4", spaceAfter: 0, text: "DATE: October 20, 2026" },
-          { id: "p5", text: "SUBJECT: Flu season coverage plan" },
-          { id: "p6", bold: true, size: 14, text: "Walk-In Flu Clinic Hours" },
-          { id: "p7", text: "Walk-in flu shots start Monday, November 2. The clinic runs Monday through Friday from 9:00 AM to 4:00 PM in Exam Rooms 5 and 6." },
+          { id: "p5", text: "SUBJECT: Storm season coverage plan" },
+          { id: "p6", bold: true, size: 14, text: "Walk-In Estimate Day Hours" },
+          { id: "p7", text: "Walk-in free estimates start Monday, November 2. The office runs Monday through Friday from 9:00 AM to 4:00 PM in Conference Rooms 5 and 6." },
           { id: "p8", bold: true, size: 14, text: "Coverage Requests" },
-          { id: "p9", text: "Each front desk shift needs two people during clinic hours. Submit shift swap requests in the scheduling app at least one week ahead." },
+          { id: "p9", text: "Each front desk shift needs two people during office hours. Submit shift swap requests in the scheduling app at least one week ahead." },
           { id: "p10", style: "Heading 1", text: "Questions" },
           { id: "p11", text: "Contact Renee Alvarez at extension 201." },
         ],
@@ -351,11 +351,11 @@ export const wordSims: Record<string, SimDefinition[]> = {
           ],
         },
         {
-          instruction: "Apply the Heading 1 style to “Walk-In Flu Clinic Hours” and to “Coverage Requests”.",
+          instruction: "Apply the Heading 1 style to “Walk-In Estimate Day Hours” and to “Coverage Requests”.",
           hint: "Click each heading, then Home tab › Styles gallery › Heading 1 (or press Ctrl+Alt+1).",
           anyOrder: true,
           steps: [
-            { action: { kind: "command", id: "home.style", value: "Heading 1" }, requires: { selection: "p6" }, selectHint: "Click “Walk-In Flu Clinic Hours”, then apply Heading 1." },
+            { action: { kind: "command", id: "home.style", value: "Heading 1" }, requires: { selection: "p6" }, selectHint: "Click “Walk-In Estimate Day Hours”, then apply Heading 1." },
             { action: { kind: "command", id: "home.style", value: "Heading 1" }, requires: { selection: "p8" }, selectHint: "Click “Coverage Requests”, then apply Heading 1." },
           ],
         },
@@ -443,8 +443,8 @@ export const wordSims: Record<string, SimDefinition[]> = {
                   path: "paragraphs.tbl1.table.rows",
                   value: [
                     ["", "", "", ""],
-                    ["Exam table paper rolls", "Medical", "12 cases", "$38.50"],
-                    ["Nitrile gloves, medium", "Medical", "20 boxes", "$9.25"],
+                    ["Rosin paper rolls", "Jobsite", "12 cases", "$38.50"],
+                    ["Work gloves, medium", "Jobsite", "20 boxes", "$9.25"],
                     ["Copy paper, letter size", "Office", "10 reams", "$6.75"],
                   ],
                 },
@@ -519,12 +519,12 @@ export const wordSims: Record<string, SimDefinition[]> = {
       app: "word",
       title: "Format the records release procedure",
       scenario:
-        "New front desk staff keep asking how to handle a request for medical records. The procedure is written, but it is all plain text: the steps aren't numbered, the checklist isn't a list, and nothing identifies a page that gets separated from the rest. Fix all three.",
+        "New front desk staff keep asking how to handle a request for job files. The procedure is written, but it is all plain text: the steps aren't numbered, the checklist isn't a list, and nothing identifies a page that gets separated from the rest. Fix all three.",
       fileName: "Records Release Procedure.docx",
       minutes: 7,
       initial: {
         paragraphs: [
-          { id: "p1", style: "Title", text: "Medical Records Release Procedure" },
+          { id: "p1", style: "Title", text: "Job Files Release Procedure" },
           { id: "p2", style: "Subtitle", text: "Harborline Builders · Front Desk and Records Office · Revised October 2026" },
           { id: "p3", kind: "pageBreak" },
           { id: "p4", style: "Heading 1", text: "Processing a Records Request" },
@@ -537,7 +537,7 @@ export const wordSims: Record<string, SimDefinition[]> = {
           { id: "p11", text: "Mail or hand the copies to the requester within 15 business days." },
           { id: "p12", style: "Heading 1", text: "What the Requester Must Provide" },
           { id: "p13", text: "Signed authorization form" },
-          { id: "p14", text: "Signature of the patient or legal guardian" },
+          { id: "p14", text: "Signature of the customer or legal guardian" },
           { id: "p15", text: "Date the form was signed" },
           { id: "p16", text: "Valid photo ID" },
           { id: "p17", text: "Payment for copies, if the request is more than 50 pages" },
@@ -585,12 +585,12 @@ export const wordSims: Record<string, SimDefinition[]> = {
         },
         {
           instruction: "Demote the two lines under “Signed authorization form” one level, so they sit under it as sub-items.",
-          hint: "Click “Signature of the patient…”, Shift+click “Date the form was signed”, and press Tab (or Home tab › Paragraph group › Increase Indent).",
+          hint: "Click “Signature of the customer…”, Shift+click “Date the form was signed”, and press Tab (or Home tab › Paragraph group › Increase Indent).",
           steps: [
             {
               action: { kind: "command", id: "home.indentInc" },
               requires: { selection: "p14,p15" },
-              selectHint: "Select both lines first: click “Signature of the patient or legal guardian”, then Shift+click “Date the form was signed”.",
+              selectHint: "Select both lines first: click “Signature of the customer or legal guardian”, then Shift+click “Date the form was signed”.",
             },
           ],
         },
@@ -626,9 +626,9 @@ export const wordSims: Record<string, SimDefinition[]> = {
     {
       id: "oa-word-m1-capstone-1",
       app: "word",
-      title: "Format the records request to Dr. Yuen",
+      title: "Format the records request to Patricia Yuen",
       scenario:
-        "Your supervisor asked you to request James Whitfield's records from Dr. Patricia Yuen at Riverside Family Practice before his procedure. The draft has every part of a block-format letter, but it fails the company's formatting checklist. Fix each item so the letter can go out on letterhead today.",
+        "Your supervisor asked you to request James Whitfield's records from Patricia Yuen at Riverside Family Practice before his procedure. The draft has every part of a block-format letter, but it fails the company's formatting checklist. Fix each item so the letter can go out on letterhead today.",
       fileName: "Records Request - Whitfield (draft).docx",
       minutes: 6,
       initial: {
@@ -637,19 +637,19 @@ export const wordSims: Record<string, SimDefinition[]> = {
           { ...LETTERHEAD[0], font: "Cambria" },
           { ...LETTERHEAD[1], font: "Cambria" },
           { id: "p3", text: "10/20/26" },
-          { id: "p4", font: "Cambria", spaceAfter: 0, text: "Dr. Patricia Yuen, MD" },
+          { id: "p4", font: "Cambria", spaceAfter: 0, text: "Patricia Yuen, MD" },
           { id: "p5", font: "Cambria", spaceAfter: 0, text: "Riverside Family Practice" },
           { id: "p6", font: "Cambria", spaceAfter: 0, text: "445 Riverside Ave, Suite 100" },
           { id: "p7", font: "Cambria", text: "Riverside, CA 91501" },
-          { id: "p8", text: "Re: Patient James Whitfield - Medical Records Request" },
-          { id: "p9", text: "Dear Dr. Yuen:" },
+          { id: "p8", text: "Re: Customer James Whitfield - Job Files Request" },
+          { id: "p9", text: "Dear Patricia Yuen:" },
           { id: "p10", font: "Cambria", lineSpacing: 1.5, spaceAfter: 0, text: RECORDS_BODY_1 },
           {
             id: "p11",
             font: "Cambria",
             lineSpacing: 1.5,
             spaceAfter: 0,
-            text: "To prepare for his procedure, please send his complete medical records from the past 24 months, including lab results, imaging reports, and a current medication list.",
+            text: "To prepare for his procedure, please send his complete job files from the past 24 months, including inspection results, imaging reports, and a current medication list.",
           },
           { id: "p12", font: "Cambria", lineSpacing: 1.5, spaceAfter: 0, text: RECORDS_BODY_3 },
           { id: "p13", text: "Sincerely," },
@@ -727,7 +727,7 @@ export const wordSims: Record<string, SimDefinition[]> = {
           ],
         },
         {
-          instruction: "Bold the subject line, “Re: Patient James Whitfield - Medical Records Request”.",
+          instruction: "Bold the subject line, “Re: Customer James Whitfield - Job Files Request”.",
           hint: "Click the subject line. Home tab › Font group › Bold (or Ctrl+B).",
           steps: [
             {
@@ -745,7 +745,7 @@ export const wordSims: Record<string, SimDefinition[]> = {
       app: "word",
       title: "Proof, save, and send the records request",
       scenario:
-        "The records request to Dr. Yuen is formatted. Before it leaves the office, finish the checklist: spelling, the recipient's name, and a page break that strands the signature on page 2. Then save the letter in both formats and print the office copy on the secure front desk printer.",
+        "The records request to Patricia Yuen is formatted. Before it leaves the office, finish the checklist: spelling, the recipient's name, and a page break that strands the signature on page 2. Then save the letter in both formats and print the office copy on the secure front desk printer.",
       fileName: "Records Request - Whitfield (draft).docx",
       minutes: 5,
       initial: {
@@ -753,12 +753,12 @@ export const wordSims: Record<string, SimDefinition[]> = {
           { ...LETTERHEAD[0], align: "center" },
           { ...LETTERHEAD[1], align: "center" },
           { id: "p3", text: "October 20, 2026" },
-          { id: "p4", spaceAfter: 0, text: "Dr. Patricia Yeun, MD" },
+          { id: "p4", spaceAfter: 0, text: "Patricia Yeun, MD" },
           { id: "p5", spaceAfter: 0, text: "Riverside Family Practice" },
           { id: "p6", spaceAfter: 0, text: "445 Riverside Ave, Suite 100" },
           { id: "p7", text: "Riverside, CA 91501" },
-          { id: "p8", bold: true, text: "Re: Patient James Whitfield - Medical Records Request" },
-          { id: "p9", text: "Dear Dr. Yeun:" },
+          { id: "p8", bold: true, text: "Re: Customer James Whitfield - Job Files Request" },
+          { id: "p9", text: "Dear Patricia Yeun:" },
           { id: "p10", lineSpacing: 1, spaceAfter: 12, text: RECORDS_BODY_1 },
           {
             id: "p11",
@@ -767,7 +767,7 @@ export const wordSims: Record<string, SimDefinition[]> = {
             runs: [
               { text: "To prepare for his procedure, please send his complete medical " },
               { id: "r1", text: "reccords", misspelled: true, suggestions: ["records", "recorders", "recodes"] },
-              { text: " from the past 24 months, including lab results, imaging reports, and a current medication list." },
+              { text: " from the past 24 months, including inspection results, imaging reports, and a current medication list." },
             ],
           },
           { id: "p12", lineSpacing: 1, spaceAfter: 12, text: RECORDS_BODY_3 },
@@ -798,7 +798,7 @@ export const wordSims: Record<string, SimDefinition[]> = {
           ],
         },
         {
-          instruction: "The doctor's last name is misspelled “Yeun” in the inside address and in the greeting. Replace every “Yeun” in the letter with “Yuen”.",
+          instruction: "The estimator's last name is misspelled “Yeun” in the inside address and in the greeting. Replace every “Yeun” in the letter with “Yuen”.",
           hint: "Home tab › Editing group › Replace (or Ctrl+H). Find what: Yeun. Replace with: Yuen. Replace All. Word should report 2 replacements.",
           steps: [{ action: { kind: "dialog", id: "replace", values: { find: "Yeun", replace: "Yuen" } } }],
         },
@@ -854,19 +854,19 @@ export const wordSims: Record<string, SimDefinition[]> = {
     {
       id: "oa-word-m2-mail-merge-1",
       app: "word",
-      title: "Send the flu shot appointment reminders",
+      title: "Send the free estimate appointment reminders",
       scenario:
-        "Harborline Builders is mailing flu shot appointment reminders. Each letter needs the patient's first name, provider, appointment date, and time. Dr. Sarah Chen asked for her patients' reminders to go out today; the other providers' letters go out next week. Connect this one letter to the flu clinic sign-up list, let mail merge fill in the details, merge only Dr. Chen's patients, and check the results before anything prints.",
-      fileName: "Flu Shot Reminder Letter.docx",
+        "Harborline Builders is mailing free estimate appointment reminders. Each letter needs the customer's first name, estimator, appointment date, and time. Sarah Chen asked for her customers' reminders to go out today; the other estimators' letters go out next week. Connect this one letter to the estimate day sign-up list, let mail merge fill in the details, merge only Sarah Chen's customers, and check the results before anything prints.",
+      fileName: "Free Estimate Reminder Letter.docx",
       minutes: 6,
       initial: {
         merge: {
           recipients: [
-            { First_Name: "Angela", Last_Name: "Brooks", Address: "14 Maple Court", City: "Harborline", State: "CA", ZIP: "90211", Visit_Date: "November 2, 2026", Visit_Time: "9:30 AM", Provider: "Dr. Ravi Patel" },
-            { First_Name: "Luis", Last_Name: "Ortega", Address: "302 Cedar Street", City: "Harborline", State: "CA", ZIP: "90210", Visit_Date: "November 2, 2026", Visit_Time: "11:00 AM", Provider: "Dr. Sarah Chen" },
-            { First_Name: "Mei", Last_Name: "Tanaka", Address: "57 Harbor View Road", City: "Harborline", State: "CA", ZIP: "90212", Visit_Date: "November 3, 2026", Visit_Time: "2:15 PM", Provider: "Dr. Femi Okafor" },
-            { First_Name: "Robert", Last_Name: "Haynes", Address: "9 Orchard Lane", City: "Harborline", State: "CA", ZIP: "90211", Visit_Date: "November 4, 2026", Visit_Time: "10:45 AM", Provider: "Dr. Sarah Chen" },
-            { First_Name: "Nadia", Last_Name: "Nwosu", Address: "1200 Lakeview Drive, Apt 3", City: "Harborline", State: "CA", ZIP: "90210", Visit_Date: "November 5, 2026", Visit_Time: "3:30 PM", Provider: "Dr. Ravi Patel" },
+            { First_Name: "Angela", Last_Name: "Brooks", Address: "14 Maple Court", City: "Harborline", State: "CA", ZIP: "90211", Visit_Date: "November 2, 2026", Visit_Time: "9:30 AM", Estimator: "Ravi Patel" },
+            { First_Name: "Luis", Last_Name: "Ortega", Address: "302 Cedar Street", City: "Harborline", State: "CA", ZIP: "90210", Visit_Date: "November 2, 2026", Visit_Time: "11:00 AM", Estimator: "Sarah Chen" },
+            { First_Name: "Mei", Last_Name: "Tanaka", Address: "57 Harbor View Road", City: "Harborline", State: "CA", ZIP: "90212", Visit_Date: "November 3, 2026", Visit_Time: "2:15 PM", Estimator: "Femi Okafor" },
+            { First_Name: "Robert", Last_Name: "Haynes", Address: "9 Orchard Lane", City: "Harborline", State: "CA", ZIP: "90211", Visit_Date: "November 4, 2026", Visit_Time: "10:45 AM", Estimator: "Sarah Chen" },
+            { First_Name: "Nadia", Last_Name: "Nwosu", Address: "1200 Lakeview Drive, Apt 3", City: "Harborline", State: "CA", ZIP: "90210", Visit_Date: "November 5, 2026", Visit_Time: "3:30 PM", Estimator: "Ravi Patel" },
           ],
         },
         paragraphs: [
@@ -877,8 +877,8 @@ export const wordSims: Record<string, SimDefinition[]> = {
           {
             id: "p5",
             runs: [
-              { text: "This letter is a reminder of your flu shot appointment with " },
-              { id: "r1", text: "[provider]" },
+              { text: "This letter is a reminder of your free estimate appointment with " },
+              { id: "r1", text: "[estimator]" },
               { text: " on " },
               { id: "r2", text: "[appointment date]" },
               { text: " at " },
@@ -886,7 +886,7 @@ export const wordSims: Record<string, SimDefinition[]> = {
               { text: "." },
             ],
           },
-          { id: "p6", text: "Please arrive 10 minutes early and bring your insurance card. Free parking is available in the lot behind the building." },
+          { id: "p6", text: "Please arrive 10 minutes early and bring your signed contract. Free parking is available in the lot behind the building." },
           { id: "p7", text: "To confirm or reschedule, call our front desk at (555) 234-5678 by October 30, 2026." },
           { id: "p8", text: "Sincerely," },
           { id: "p9", text: "The Front Desk Team at Harborline Builders" },
@@ -915,13 +915,13 @@ export const wordSims: Record<string, SimDefinition[]> = {
           ],
         },
         {
-          instruction: "Replace “[provider]” with the Provider merge field.",
-          hint: "Click “[provider]”. Mailings tab › Insert Merge Field › Provider.",
+          instruction: "Replace “[estimator]” with the Estimator merge field.",
+          hint: "Click “[estimator]”. Mailings tab › Insert Merge Field › Estimator.",
           steps: [
             {
-              action: { kind: "command", id: "mail.insertField", value: "Provider" },
+              action: { kind: "command", id: "mail.insertField", value: "Estimator" },
               requires: { selection: "p5.r1" },
-              selectHint: "Click “[provider]” first.",
+              selectHint: "Click “[estimator]” first.",
             },
           ],
         },
@@ -943,20 +943,20 @@ export const wordSims: Record<string, SimDefinition[]> = {
           ],
         },
         {
-          instruction: "Filter the recipient list so the merge includes only Dr. Sarah Chen's patients: the records whose Provider is “Dr. Sarah Chen”.",
-          hint: "Mailings tab › Start Mail Merge group › Edit Recipient List › Filter Records tab › Field: Provider › Comparison: Equal to › Compare to: Dr. Sarah Chen › OK. (Clearing the checkboxes of the other patients on the Recipients tab works too.)",
+          instruction: "Filter the recipient list so the merge includes only Sarah Chen's customers: the records whose Estimator is “Sarah Chen”.",
+          hint: "Mailings tab › Start Mail Merge group › Edit Recipient List › Filter Records tab › Field: Estimator › Comparison: Equal to › Compare to: Sarah Chen › OK. (Clearing the checkboxes of the other customers on the Recipients tab works too.)",
           steps: [
             {
-              action: { kind: "dialog", id: "editRecipients", values: { filterField: "Provider", filterOp: "Equal to", filterValue: "Dr. Sarah Chen" } },
+              action: { kind: "dialog", id: "editRecipients", values: { filterField: "Estimator", filterOp: "Equal to", filterValue: "Sarah Chen" } },
               alt: [
-                { kind: "dialog", id: "editRecipients", values: { filterField: "Provider", filterOp: "Contains", filterValue: ["Chen", "Sarah Chen", "Dr. Sarah Chen"] } },
+                { kind: "dialog", id: "editRecipients", values: { filterField: "Estimator", filterOp: "Contains", filterValue: ["Chen", "Sarah Chen", "Sarah Chen"] } },
                 { kind: "dialog", id: "editRecipients", values: { r1: false, r2: true, r3: false, r4: true, r5: false } },
               ],
             },
           ],
         },
         {
-          instruction: "Preview the merged letters, then move to the next recipient to check Dr. Chen's second patient.",
+          instruction: "Preview the merged letters, then move to the next recipient to check Sarah Chen's second customer.",
           hint: "Mailings tab › Preview Results group › Preview Results, then Next Record. The status bar shows Record 1 of 2.",
           steps: [{ action: { kind: "command", id: "mail.preview" } }, { action: { kind: "command", id: "mail.next" } }],
         },
@@ -985,10 +985,10 @@ export const wordSims: Record<string, SimDefinition[]> = {
           { id: "p3", kind: "pageBreak" },
           { id: "p4", text: "" },
           { id: "p5", kind: "pageBreak" },
-          { id: "p6", style: "Heading 1", text: "Patient Check-In Procedures" },
-          { id: "p7", text: "Greet each patient within 30 seconds of arrival, confirm their name and date of birth, and check that their address and insurance are current." },
+          { id: "p6", style: "Heading 1", text: "Customer Check-In Procedures" },
+          { id: "p7", text: "Greet each customer within 30 seconds of arrival, confirm their name and date of birth, and check that their address and insurance are current." },
           { id: "p8", style: "Heading 2", text: "Verifying Insurance" },
-          { id: "p9", text: "Verify coverage in the practice management system before the patient is roomed. If coverage is inactive, ask the patient to speak with billing." },
+          { id: "p9", text: "Verify coverage in the practice management system before the customer is roomed. If coverage is inactive, ask the customer to speak with billing." },
           { id: "p10", style: "Heading 1", text: "Phone Calls" },
           { id: "p11", text: "Answer by the third ring with the company name and your first name. Never leave test results or a diagnosis in a voicemail." },
           { id: "p12", style: "Heading 1", text: "Records Management" },
@@ -999,7 +999,7 @@ export const wordSims: Record<string, SimDefinition[]> = {
           { id: "p14", style: "Heading 2", text: "Storing Paper Records" },
           { id: "p15", text: "Paper records stay in the locked records room. Return any chart you take out before the end of your shift." },
           { id: "p16", style: "Heading 1", text: "Appointment Scheduling" },
-          { id: "p17", text: "Book new patients for 40 minutes and returning patients for 20 minutes. Leave two open slots each afternoon for same-day sick visits." },
+          { id: "p17", text: "Book new customers for 40 minutes and returning customers for 20 minutes. Leave two open slots each afternoon for same-day repair calls." },
         ],
       },
       tasks: [
@@ -1084,29 +1084,29 @@ export const wordSims: Record<string, SimDefinition[]> = {
     {
       id: "oa-word-m2-track-changes-1",
       app: "word",
-      title: "Review the patient confidentiality policy",
+      title: "Review the customer confidentiality policy",
       scenario:
-        "Renee Alvarez sent her draft of the patient confidentiality policy to the office manager and to Victor Osei, the compliance officer. Both tracked their edits. Make your own two edits with tracking on, then act as the document owner: decide each change and finalize the rest.",
-      fileName: "Patient Confidentiality Policy - Draft 2.docx",
+        "Renee Alvarez sent her draft of the customer confidentiality policy to the office manager and to Victor Osei, the compliance officer. Both tracked their edits. Make your own two edits with tracking on, then act as the document owner: decide each change and finalize the rest.",
+      fileName: "Customer Confidentiality Policy - Draft 2.docx",
       minutes: 6,
       initial: {
         markup: "simple",
         paragraphs: [
-          { id: "p1", style: "Title", text: "Patient Confidentiality Policy" },
+          { id: "p1", style: "Title", text: "Customer Confidentiality Policy" },
           { id: "p2", style: "Subtitle", text: "Harborline Builders · Draft 2, reviewed by the office manager and the compliance officer" },
           { id: "p3", style: "Heading 1", text: "Conversations" },
           {
             id: "p4",
             runs: [
-              { text: "Discuss patient information only in a private area" },
-              { text: ", such as an exam room or the records office", ins: true },
-              { text: ". Lower your voice at the front desk, and never discuss a patient in the waiting room or the break room." },
+              { text: "Discuss customer information only in a private area" },
+              { text: ", such as a conference room or the records office", ins: true },
+              { text: ". Lower your voice at the front desk, and never discuss a customer in the showroom or the break room." },
             ],
           },
           { id: "p5", style: "Heading 1", text: "Records Requests" },
           {
             id: "p6",
-            runs: [{ text: "Patients receive copies of their records within " }, { text: "30", del: true }, { text: "60", ins: true }, { text: " days of a written request." }],
+            runs: [{ text: "Customers receive copies of their records within " }, { text: "30", del: true }, { text: "60", ins: true }, { text: " days of a written request." }],
           },
           { id: "p7", style: "Heading 1", text: "Screens and Computers" },
           {
@@ -1121,8 +1121,8 @@ export const wordSims: Record<string, SimDefinition[]> = {
           {
             id: "p10",
             runs: [
-              { text: "Shred any paper with patient information in the locked shred bin." },
-              { id: "r1", text: " Envelopes that show only a patient's name may go in the recycling bin." },
+              { text: "Shred any paper with customer information in the locked shred bin." },
+              { id: "r1", text: " Envelopes that show only a customer's name may go in the recycling bin." },
             ],
           },
           { id: "p11", style: "Heading 1", text: "Questions" },
@@ -1154,7 +1154,7 @@ export const wordSims: Record<string, SimDefinition[]> = {
           steps: [{ action: { kind: "type", target: "p8.r1", value: "two" } }],
         },
         {
-          instruction: "In the Disposal section, delete the sentence “Envelopes that show only a patient's name may go in the recycling bin.”",
+          instruction: "In the Disposal section, delete the sentence “Envelopes that show only a customer's name may go in the recycling bin.”",
           hint: "Click the sentence and press Delete. With Track Changes on, Word strikes it through instead of removing it.",
           steps: [
             {
@@ -1170,24 +1170,24 @@ export const wordSims: Record<string, SimDefinition[]> = {
           steps: [{ action: { kind: "command", id: "review.trackChanges" } }],
         },
         {
-          instruction: "Accept the inserted phrase “, such as an exam room or the records office” in the Conversations section.",
-          hint: "Click in the paragraph that begins “Discuss patient information”. Review tab › Changes group › Accept arrow › Accept This Change.",
+          instruction: "Accept the inserted phrase “, such as a conference room or the records office” in the Conversations section.",
+          hint: "Click in the paragraph that begins “Discuss customer information”. Review tab › Changes group › Accept arrow › Accept This Change.",
           steps: [
             {
               action: { kind: "command", id: "review.accept", value: ["Accept This Change", "Accept and Move to Next"] },
               requires: { selection: "p4" },
-              selectHint: "Click in the paragraph that begins “Discuss patient information” first.",
+              selectHint: "Click in the paragraph that begins “Discuss customer information” first.",
             },
           ],
         },
         {
           instruction: "Reject the change from “30” to “60” days in the Records Requests section. Practice policy is to answer records requests within 30 days.",
-          hint: "Click in the paragraph that begins “Patients receive copies”. Review tab › Changes group › Reject arrow › Reject Change.",
+          hint: "Click in the paragraph that begins “Customers receive copies”. Review tab › Changes group › Reject arrow › Reject Change.",
           steps: [
             {
               action: { kind: "command", id: "review.reject", value: ["Reject Change", "Reject and Move to Next"] },
               requires: { selection: "p6" },
-              selectHint: "Click in the paragraph that begins “Patients receive copies” first.",
+              selectHint: "Click in the paragraph that begins “Customers receive copies” first.",
             },
           ],
         },
@@ -1203,7 +1203,7 @@ export const wordSims: Record<string, SimDefinition[]> = {
       app: "word",
       title: "Comment on and finalize the privacy notice",
       scenario:
-        "Renee Alvarez and Victor Osei, the compliance officer, left comments on the draft Notice of Privacy Practices. Add your own question, answer and close out theirs, compare the notice with a copy someone edited without tracking, and then prepare the clean version that will be posted for patients.",
+        "Renee Alvarez and Victor Osei, the compliance officer, left comments on the draft Notice of Privacy Practices. Add your own question, answer and close out theirs, compare the notice with a copy someone edited without tracking, and then prepare the clean version that will be posted for customers.",
       fileName: "Notice of Privacy Practices - Draft 3.docx",
       minutes: 5,
       initial: {
@@ -1214,7 +1214,7 @@ export const wordSims: Record<string, SimDefinition[]> = {
           {
             id: "p4",
             text: "We use your health information to treat you, to bill for your care, and to run our practice.",
-            comment: { author: "Renee Alvarez", text: "Should we give patients an example of what “run our practice” means?" },
+            comment: { author: "Renee Alvarez", text: "Should we give customers an example of what “run our practice” means?" },
           },
           { id: "p5", style: "Heading 1", text: "Your Rights" },
           {
@@ -1296,7 +1296,7 @@ export const wordSims: Record<string, SimDefinition[]> = {
       app: "word",
       title: "Build the practice fax cover sheet template",
       scenario:
-        "The front desk faxes insurers and specialists every day, and each person builds the cover sheet differently. Start from Word's fax cover sheet, fill in what is the same on every fax, add the company's saved confidentiality notice, turn the recipient lines into form fields, and protect and save it as a template so no one can overwrite it by accident.",
+        "The front desk faxes insurers and subcontractors every day, and each person builds the cover sheet differently. Start from Word's fax cover sheet, fill in what is the same on every fax, add the company's saved confidentiality notice, turn the recipient lines into form fields, and protect and save it as a template so no one can overwrite it by accident.",
       fileName: "Document1.docx",
       minutes: 7,
       initial: {
@@ -1402,8 +1402,8 @@ export const wordSims: Record<string, SimDefinition[]> = {
       app: "word",
       title: "Review the fall newsletter draft",
       scenario:
-        "The fall issue of Patient Health Quarterly came back from Renee Alvarez with tracked changes and a comment. Set up the headings and the contents list, act on each of her changes, answer her question, and make sure the contents list matches the final headings.",
-      fileName: "Patient Health Quarterly - Fall 2026 (draft).docx",
+        "The fall issue of Customer Health Quarterly came back from Renee Alvarez with tracked changes and a comment. Set up the headings and the contents list, act on each of her changes, answer her question, and make sure the contents list matches the final headings.",
+      fileName: "Customer Health Quarterly - Fall 2026 (draft).docx",
       minutes: 7,
       initial: {
         paragraphs: [
@@ -1413,16 +1413,16 @@ export const wordSims: Record<string, SimDefinition[]> = {
             size: 24,
             color: "#1F4E79",
             spaceAfter: 0,
-            runs: [{ text: "Patient Health Quarterly" }, { text: " · Fall 2026 · Volume 3", ins: true }],
+            runs: [{ text: "Customer Health Quarterly" }, { text: " · Fall 2026 · Volume 3", ins: true }],
           },
           { id: "p2", size: 10, color: "#595959", text: "Harborline Builders · 123 Lakeview Drive, Harborline, CA 90210 · (555) 234-5678" },
           { id: "p3", runs: [{ text: "Dear " }, { id: "r1", text: "[First name]" }, { text: "," }] },
           { id: "p4", text: "" },
-          { id: "p5", bold: true, size: 14, text: "Flu Season Reminders" },
+          { id: "p5", bold: true, size: 14, text: "Storm Season Reminders" },
           {
             id: "p6",
             text: NEWSLETTER_FLU,
-            comment: { author: "Renee Alvarez", text: "Has a provider approved this clinical content? We can't send health advice without that." },
+            comment: { author: "Renee Alvarez", text: "Has an estimator approved this clinical content? We can't send health advice without that." },
           },
           {
             id: "p7",
@@ -1451,11 +1451,11 @@ export const wordSims: Record<string, SimDefinition[]> = {
       },
       tasks: [
         {
-          instruction: "Apply the Heading 1 style to the three article titles: “Flu Season Reminders”, the office hours title, and “Winter Wellness Tip”.",
+          instruction: "Apply the Heading 1 style to the three article titles: “Storm Season Reminders”, the office hours title, and “Winter Wellness Tip”.",
           hint: "Click each article title, then Home tab › Styles gallery › Heading 1 (or press Ctrl+Alt+1).",
           anyOrder: true,
           steps: [
-            { action: { kind: "command", id: "home.style", value: "Heading 1" }, requires: { selection: "p5" }, selectHint: "Click “Flu Season Reminders”, then apply Heading 1." },
+            { action: { kind: "command", id: "home.style", value: "Heading 1" }, requires: { selection: "p5" }, selectHint: "Click “Storm Season Reminders”, then apply Heading 1." },
             { action: { kind: "command", id: "home.style", value: "Heading 1" }, requires: { selection: "p7" }, selectHint: "Click the office hours title, then apply Heading 1." },
             { action: { kind: "command", id: "home.style", value: "Heading 1" }, requires: { selection: "p9" }, selectHint: "Click “Winter Wellness Tip”, then apply Heading 1." },
           ],
@@ -1473,7 +1473,7 @@ export const wordSims: Record<string, SimDefinition[]> = {
         },
         {
           instruction: "Accept Renee's change to the newsletter title at the top of the page.",
-          hint: "Click the title “Patient Health Quarterly”. Review tab › Changes group › Accept arrow › Accept This Change.",
+          hint: "Click the title “Customer Health Quarterly”. Review tab › Changes group › Accept arrow › Accept This Change.",
           steps: [
             {
               action: { kind: "command", id: "review.accept", value: ["Accept This Change", "Accept and Move to Next"] },
@@ -1494,13 +1494,13 @@ export const wordSims: Record<string, SimDefinition[]> = {
           ],
         },
         {
-          instruction: "Reply to Renee's comment on the flu article with “Yes. Dr. Sarah Chen approved this article on October 19.”",
+          instruction: "Reply to Renee's comment on the flu article with “Yes. Sarah Chen approved this article on October 19.”",
           hint: "Click Renee's comment card in the margin, type the reply in its Reply box, and press Enter.",
           steps: [
             {
-              action: { kind: "command", id: "comment.reply", value: "Yes. Dr. Sarah Chen approved this article on October 19." },
+              action: { kind: "command", id: "comment.reply", value: "Yes. Sarah Chen approved this article on October 19." },
               requires: { selection: "p6" },
-              selectHint: "Click Renee's comment about provider approval first.",
+              selectHint: "Click Renee's comment about estimator approval first.",
             },
           ],
         },
@@ -1526,8 +1526,8 @@ export const wordSims: Record<string, SimDefinition[]> = {
       app: "word",
       title: "Merge and deliver the fall newsletter",
       scenario:
-        "The fall newsletter is approved. Lay the articles out in newsletter columns, personalize the greeting for each patient with mail merge, check the results, and deliver a PDF. Then save the layout as a template for the winter issue.",
-      fileName: "Patient Health Quarterly - Fall 2026.docx",
+        "The fall newsletter is approved. Lay the articles out in newsletter columns, personalize the greeting for each customer with mail merge, check the results, and deliver a PDF. Then save the layout as a template for the winter issue.",
+      fileName: "Customer Health Quarterly - Fall 2026.docx",
       minutes: 7,
       initial: {
         merge: {
@@ -1540,7 +1540,7 @@ export const wordSims: Record<string, SimDefinition[]> = {
           ],
         },
         paragraphs: [
-          { id: "p1", bold: true, size: 24, color: "#1F4E79", spaceAfter: 0, text: "Patient Health Quarterly · Fall 2026 · Volume 3" },
+          { id: "p1", bold: true, size: 24, color: "#1F4E79", spaceAfter: 0, text: "Customer Health Quarterly · Fall 2026 · Volume 3" },
           { id: "p2", size: 10, color: "#595959", text: "Harborline Builders · 123 Lakeview Drive, Harborline, CA 90210 · (555) 234-5678" },
           { id: "p3", runs: [{ text: "Dear " }, { id: "r1", text: "[First name]" }, { text: "," }] },
           {
@@ -1548,12 +1548,12 @@ export const wordSims: Record<string, SimDefinition[]> = {
             kind: "toc",
             text: "Automatic Table 1",
             entries: [
-              { id: "p5", text: "Flu Season Reminders", level: 1 },
+              { id: "p5", text: "Storm Season Reminders", level: 1 },
               { id: "p7", text: "Winter Office Hours", level: 1 },
               { id: "p9", text: "Winter Wellness Tip", level: 1 },
             ],
           } as WordPara,
-          { id: "p5", style: "Heading 1", text: "Flu Season Reminders" },
+          { id: "p5", style: "Heading 1", text: "Storm Season Reminders" },
           { id: "p6", text: NEWSLETTER_FLU },
           { id: "p7", style: "Heading 1", text: "Winter Office Hours" },
           { id: "p8", text: NEWSLETTER_HOURS },
@@ -1564,13 +1564,13 @@ export const wordSims: Record<string, SimDefinition[]> = {
       },
       tasks: [
         {
-          instruction: "Format the three articles, from “Flu Season Reminders” through the paragraph that begins “Dress in layers”, in two columns.",
-          hint: "Click “Flu Season Reminders”, then Shift+click the paragraph that begins “Dress in layers”. Layout tab › Page Setup group › Columns › Two. Word adds section breaks around the selection.",
+          instruction: "Format the three articles, from “Storm Season Reminders” through the paragraph that begins “Dress in layers”, in two columns.",
+          hint: "Click “Storm Season Reminders”, then Shift+click the paragraph that begins “Dress in layers”. Layout tab › Page Setup group › Columns › Two. Word adds section breaks around the selection.",
           steps: [
             {
               action: { kind: "command", id: "layout.columns", value: "Two" },
               requires: { selection: "p5,p6,p7,p8,p9,p10" },
-              selectHint: "Select all three articles first: click “Flu Season Reminders”, then Shift+click the paragraph that begins “Dress in layers”.",
+              selectHint: "Select all three articles first: click “Storm Season Reminders”, then Shift+click the paragraph that begins “Dress in layers”.",
             },
           ],
         },
@@ -1606,19 +1606,19 @@ export const wordSims: Record<string, SimDefinition[]> = {
           steps: [{ action: { kind: "command", id: "mail.finish", value: "Edit Individual Documents..." } }],
         },
         {
-          instruction: "Export the newsletter as a PDF named “Patient Newsletter - Fall 2026 - Harborline Builders”.",
+          instruction: "Export the newsletter as a PDF named “Customer Newsletter - Fall 2026 - Harborline Builders”.",
           hint: "File tab › Export › Create PDF/XPS Document › type the file name › Create PDF/XPS. (Save As with the PDF file type works too.)",
           steps: [
             {
-              action: { kind: "dialog", id: "file.exportPdf", values: { name: "Patient Newsletter - Fall 2026 - Harborline Builders" } },
-              alt: [{ kind: "dialog", id: "file.saveAs", values: { name: "Patient Newsletter - Fall 2026 - Harborline Builders", format: "PDF (*.pdf)" } }],
+              action: { kind: "dialog", id: "file.exportPdf", values: { name: "Customer Newsletter - Fall 2026 - Harborline Builders" } },
+              alt: [{ kind: "dialog", id: "file.saveAs", values: { name: "Customer Newsletter - Fall 2026 - Harborline Builders", format: "PDF (*.pdf)" } }],
             },
           ],
         },
         {
-          instruction: "Save the newsletter as a Word Template named “Patient Health Quarterly Template” for next quarter.",
-          hint: "File tab › Save As › This PC › File name: Patient Health Quarterly Template › File type: Word Template (*.dotx) › Save.",
-          steps: [{ action: { kind: "dialog", id: "file.saveAs", values: { name: "Patient Health Quarterly Template", format: "Word Template (*.dotx)" } } }],
+          instruction: "Save the newsletter as a Word Template named “Customer Health Quarterly Template” for next quarter.",
+          hint: "File tab › Save As › This PC › File name: Customer Health Quarterly Template › File type: Word Template (*.dotx) › Save.",
+          steps: [{ action: { kind: "dialog", id: "file.saveAs", values: { name: "Customer Health Quarterly Template", format: "Word Template (*.dotx)" } } }],
         },
       ],
     },

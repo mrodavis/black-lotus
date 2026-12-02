@@ -26,7 +26,7 @@ export const outlookModule6Lessons: Lesson[] = [
           {
             type: "scenario",
             role: "You are leaving the Harborline front desk for a two-day training class.",
-            text: "Patients, partner offices and coworkers will keep emailing you. Coworkers need to know who's covering; outside senders need a polite answer and a phone number, without an announcement that you're away to every stranger who writes.",
+            text: "Customers, partner offices and coworkers will keep emailing you. Coworkers need to know who's covering; outside senders need a polite answer and a phone number, without an announcement that you're away to every stranger who writes.",
             task: "Schedule automatic replies with one message for inside the organization and a shorter one for outside senders.",
           },
           {
@@ -98,9 +98,9 @@ export const outlookModule6Lessons: Lesson[] = [
               { id: "d2", text: "\"Contact Omar Haddad for front desk help\"", bucket: "in" },
               { id: "d3", text: "\"I'm on a cruise in the Bahamas!\"", bucket: "none" },
               { id: "d4", text: "The office's main scheduling number", bucket: "both" },
-              { id: "d5", text: "A patient's name you're following up on", bucket: "none" },
+              { id: "d5", text: "A customer's name you're following up on", bucket: "none" },
             ],
-            explanation: "Return dates and general contact numbers help everyone. Coworker names are for coworkers. Travel details and patient information don't belong in any automatic reply.",
+            explanation: "Return dates and general contact numbers help everyone. Coworker names are for coworkers. Travel details and customer information don't belong in any automatic reply.",
           },
         ],
       },
@@ -135,7 +135,7 @@ export const outlookModule6Lessons: Lesson[] = [
         type: "list",
         ordered: true,
         items: [
-          "Write two automatic replies for a day off at a medical office: one for coworkers and one for outside senders. Each should be three sentences or fewer.",
+          "Write two automatic replies for a day off at a construction office: one for coworkers and one for outside senders. Each should be three sentences or fewer.",
           "In your own Outlook (new Outlook or Outlook on the web), schedule the replies for a date in the future, take a screenshot of the Automatic replies page, then turn them off if you don't need them.",
           "On a school computer, do this in the Challenge Lab below instead of your own mailbox.",
         ],
@@ -170,7 +170,7 @@ export const outlookModule6Lessons: Lesson[] = [
           {
             type: "scenario",
             role: "You are one of three people who answer the Harborline front desk mailbox.",
-            text: "Patients write to frontdesk@harborline.example, not to you. When you're out, Omar or Priya answers. Replies should come from the front desk address so patients keep writing there, and so the next person can see what was already answered.",
+            text: "Customers write to frontdesk@harborline.example, not to you. When you're out, Omar or Priya answers. Replies should come from the front desk address so customers keep writing there, and so the next person can see what was already answered.",
             task: "Add the shared mailbox, answer from the team address, and leave it tidy for your teammates.",
           },
           {
@@ -202,7 +202,7 @@ export const outlookModule6Lessons: Lesson[] = [
             items: [
               "Start a reply or a new message. If you don't see a From line, select Options › Show From.",
               "Select From and choose the shared mailbox's address.",
-              "Check the From line before you select Send. A reply from your personal address sends the patient's next message to you instead of the team.",
+              "Check the From line before you select Send. A reply from your personal address sends the customer's next message to you instead of the team.",
               "Your administrator decides whether you may send from the shared address. If sending fails, ask IT to check your permissions.",
             ],
           },
@@ -235,7 +235,7 @@ export const outlookModule6Lessons: Lesson[] = [
             items: [
               "Everyone sees the same messages, so read, flag and file with the team in mind: a flag tells teammates something still needs action.",
               "Agree on simple rules, such as \"whoever replies files the message\" or a category for each person.",
-              "Patient messages in a shared mailbox follow the same privacy rules as any practice email: answer only what's needed and keep health details out of subject lines.",
+              "Customer messages in a shared mailbox follow the same privacy rules as any practice email: answer only what's needed and keep health details out of subject lines.",
             ],
           },
           {
@@ -250,10 +250,10 @@ export const outlookModule6Lessons: Lesson[] = [
         blocks: [
           {
             type: "knowledge-check",
-            question: "You replied to a patient from the front desk shared mailbox, but your personal address was in From. What's the problem?",
-            options: ["Nothing; it's the same mailbox", "The patient's next message comes to you, not the team", "The message can't be delivered", "The reply is encrypted"],
+            question: "You replied to a customer from the front desk shared mailbox, but your personal address was in From. What's the problem?",
+            options: ["Nothing; it's the same mailbox", "The customer's next message comes to you, not the team", "The message can't be delivered", "The reply is encrypted"],
             correctIndex: 1,
-            explanation: "The patient replies to whatever address sent the message. Use the shared address so the whole team sees the answer.",
+            explanation: "The customer replies to whatever address sent the message. Use the shared address so the whole team sees the answer.",
             optionRationales: ["Your personal mailbox is separate from the shared one.", "Correct.", "It's delivered, just from the wrong address.", "Sending address has nothing to do with encryption."],
           },
           {
@@ -310,12 +310,12 @@ export const outlookModule6Lessons: Lesson[] = [
           {
             type: "scenario",
             role: "You check the Harborline front desk inbox first thing Monday.",
-            text: "A message that looks like it's from IT says your mailbox is full and asks you to verify your password. A gift card offer, three glove promotions, and a real imaging confirmation stuck in Junk Email are waiting too.",
+            text: "A message that looks like it's from IT says your mailbox is full and asks you to verify your password. A gift card offer, three glove promotions, and a real work order confirmation stuck in Junk Email are waiting too.",
             task: "Handle each message the safe way: report, block, or rescue.",
           },
           {
             type: "paragraph",
-            text: "Phishing messages pretend to come from someone you trust to get you to click a link, open an attachment, or type a password. Medical offices are common targets because they handle health and payment information, and front desk staff open messages from strangers all day.",
+            text: "Phishing messages pretend to come from someone you trust to get you to click a link, open an attachment, or type a password. Construction offices are common targets because they handle health and payment information, and front desk staff open messages from strangers all day.",
           },
           {
             type: "table",
@@ -378,7 +378,7 @@ export const outlookModule6Lessons: Lesson[] = [
               { id: "p1", text: "\"Your mailbox is full. Sign in here to keep your account.\"", bucket: "phish" },
               { id: "p2", text: "\"Payroll: confirm your bank details today\" from a look-alike domain", bucket: "phish" },
               { id: "p3", text: "A daily glove sale from a vendor you never use", bucket: "junk" },
-              { id: "p4", text: "Riverside Imaging's referral confirmation, found in Junk Email", bucket: "notjunk" },
+              { id: "p4", text: "Riverside Electric's work order confirmation, found in Junk Email", bucket: "notjunk" },
             ],
             explanation: "Phishing tries to steal something. Junk is just unwanted. Real mail in Junk Email gets marked Not junk so Outlook learns.",
           },
@@ -409,7 +409,7 @@ export const outlookModule6Lessons: Lesson[] = [
     challenge: [
       {
         type: "paragraph",
-        text: "Make a phishing quick-reference card for a medical front desk.",
+        text: "Make a phishing quick-reference card for a front desk.",
       },
       {
         type: "list",
@@ -449,12 +449,12 @@ export const outlookModule6Lessons: Lesson[] = [
           {
             type: "scenario",
             role: "You send internal reports and notices from the Harborline front desk.",
-            text: "Keisha needs the October billing report, which lists patient account balances. The new staff parking map goes to the front desk team, including Omar, who uses a screen reader. Raj Patel must see a Friday schedule change.",
+            text: "Keisha needs the October billing report, which lists customer account balances. The new staff parking map goes to the front desk team, including Omar, who uses a screen reader. Raj Patel must see a Friday schedule change.",
             task: "Protect the report, make the map usable for everyone, and confirm Raj Patel reads the change.",
           },
           {
             type: "paragraph",
-            text: "Under the HIPAA Privacy Rule, health care providers may email patients and others about health information, but they must use reasonable safeguards. Email isn't forbidden; carelessness is. Your practice decides which tools to use. Follow its policy, send only the minimum information needed, and double-check every recipient.",
+            text: "Under the HIPAA Privacy Rule, health care estimators may email customers and others about health information, but they must use reasonable safeguards. Email isn't forbidden; carelessness is. Your practice decides which tools to use. Follow its policy, send only the minimum information needed, and double-check every recipient.",
           },
           {
             type: "list",
@@ -530,7 +530,7 @@ export const outlookModule6Lessons: Lesson[] = [
           {
             type: "knowledge-check",
             question: "Does the HIPAA Privacy Rule forbid sending health information by email?",
-            options: ["Yes, always", "No, but providers must use reasonable safeguards and follow their policies", "Only on weekends", "Only for attachments"],
+            options: ["Yes, always", "No, but estimators must use reasonable safeguards and follow their policies", "Only on weekends", "Only for attachments"],
             correctIndex: 1,
             explanation: "HHS says email is allowed with reasonable safeguards. Follow your practice's policy on encryption and what to send.",
             optionRationales: ["Email isn't forbidden.", "Correct.", "Days of the week don't matter.", "The rule isn't about attachments specifically."],
@@ -589,8 +589,8 @@ export const outlookModule6Lessons: Lesson[] = [
         blocks: [
           {
             type: "scenario",
-            role: "You coordinate Saturday's flu clinic at Harborline.",
-            text: "The planning thread has eleven replies, and you need the final decisions in a minute. Then the clinic staff need a short, friendly reminder.",
+            role: "You coordinate Saturday's estimate day at Harborline.",
+            text: "The planning thread has eleven replies, and you need the final decisions in a minute. Then the office staff need a short, friendly reminder.",
             task: "Let Copilot do the first draft, then make sure every fact is right before anything goes out.",
           },
           {
@@ -622,7 +622,7 @@ export const outlookModule6Lessons: Lesson[] = [
               "Compare every date, time, name and number with the original message.",
               "Add what Copilot couldn't know (\"Please bring your badge\").",
               "Match your office's tone, and remove anything you wouldn't say yourself.",
-              "Follow your organization's rules about using AI with patient information.",
+              "Follow your organization's rules about using AI with customer information.",
             ],
           },
           {
@@ -645,7 +645,7 @@ export const outlookModule6Lessons: Lesson[] = [
             task: "Turn Denise's eleven-message thread into a staff reminder.",
             steps: [
               { move: "Select Summary by Copilot on the thread.", why: "The decisions (7:30 AM arrival, Elm Street parking) are visible in seconds." },
-              { move: "New mail › Copilot › Draft with Copilot: \"Write a short, friendly reminder to arrive by 7:30 AM Saturday for the flu clinic.\"", why: "The prompt carries the facts that matter." },
+              { move: "New mail › Copilot › Draft with Copilot: \"Write a short, friendly reminder to arrive by 7:30 AM Saturday for the estimate day.\"", why: "The prompt carries the facts that matter." },
               { move: "Compare the draft with the thread, then add \"Please bring your badge.\"", why: "You confirm the facts and add what Copilot couldn't know." },
               { move: "Address it to Omar and Priya, add a subject, and send.", why: "You are the one sending, so you check last." },
             ],
@@ -701,8 +701,8 @@ export const outlookModule6Lessons: Lesson[] = [
         type: "list",
         ordered: true,
         items: [
-          "Write a prompt you would give Copilot to draft a reminder for Saturday's flu clinic. Include the facts it needs: arrival time, door time, parking and what to bring.",
-          "Here is a draft an assistant produced: \"Hi team! Don't forget the flu clinic on Sunday. Please be there at 8:00 AM sharp and park anywhere. Thanks!\" Compare it with Denise's plan in the practice sim (staff arrive by 7:30 AM, doors open at 8:00 AM, Saturday, Elm Street lot). List every error you find.",
+          "Write a prompt you would give Copilot to draft a reminder for Saturday's estimate day. Include the facts it needs: arrival time, door time, parking and what to bring.",
+          "Here is a draft an assistant produced: \"Hi team! Don't forget the estimate day on Sunday. Please be there at 8:00 AM sharp and park anywhere. Thanks!\" Compare it with Denise's plan in the practice sim (staff arrive by 7:30 AM, doors open at 8:00 AM, Saturday, Elm Street lot). List every error you find.",
           "Rewrite the message correctly in your own words.",
           "If your organization provides Copilot, try your prompt in Outlook and compare the result with your rewrite.",
         ],

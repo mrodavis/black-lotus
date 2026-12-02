@@ -83,7 +83,7 @@ export const module10Lessons: Lesson[] = [
               { id: "a4", text: "A scheduling site staff open in Microsoft Edge on any computer", bucket: "web" },
               { id: "a5", text: "The ink-level utility that came on the printer's installation disc", bucket: "oem" },
               { id: "a6", text: "The support assistant the laptop's maker preinstalled", bucket: "oem" },
-              { id: "a7", text: "The EHR the whole practice uses, run on the vendor's cloud with a signed business associate agreement", bucket: "ent" },
+              { id: "a7", text: "JobTrack the whole practice uses, run on the vendor's cloud with a signed business associate agreement", bucket: "ent" },
               { id: "a8", text: "The billing system every location shares, managed by the organization's IT team", bucket: "ent" },
             ],
             explanation:
@@ -130,7 +130,7 @@ export const module10Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "Any software that touches patient information needs a specific set of answers before adoption: where the data is stored, whether the vendor will sign a business associate agreement, how access is controlled, what happens to the data if the practice stops using the product, and how long the vendor commits to security updates. A demonstration answers none of these. Ask them in writing.",
+            text: "Any software that touches customer information needs a specific set of answers before adoption: where the data is stored, whether the vendor will sign a business associate agreement, how access is controlled, what happens to the data if the practice stops using the product, and how long the vendor commits to security updates. A demonstration answers none of these. Ask them in writing.",
           },
           {
             type: "knowledge-check",
@@ -166,7 +166,7 @@ export const module10Lessons: Lesson[] = [
         items: [
           "List five applications you use regularly and classify each as native, web, OEM, or enterprise.",
           "Choose one and research: who maintains it, how often it is updated, and where it stores your data. Note anything you could not find out — that gap is itself a finding.",
-          "Write five questions you would put to a vendor before your practice adopted software handling patient information.",
+          "Write five questions you would put to a vendor before your practice adopted software handling customer information.",
           "Find one piece of OEM software on a computer you use (Settings › Apps › Installed apps; look for an app whose publisher is the company that made the computer or printer). Check the manufacturer's support page to see whether it is still supported, and write two sentences on the risk if it is not. On a school computer, do this in the Challenge Lab below.",
         ],
       },
@@ -196,20 +196,20 @@ export const module10Lessons: Lesson[] = [
           {
             type: "scenario",
             role: "You manage office technology at Harborline Builders.",
-            text: "The practice installs a smart thermostat, two network cameras, a connected refrigerator monitoring vaccine temperatures, and a smart doorbell. Each solves a real problem. Each is also a small computer on the company's network, running software that may never be updated, sitting on the same network as the systems holding patient records.",
+            text: "The practice installs a smart thermostat, two network cameras, a connected refrigerator monitoring vaccine temperatures, and a smart doorbell. Each solves a real problem. Each is also a small computer on the company's network, running software that may never be updated, sitting on the same network as the systems holding customer records.",
             task: "Understand what these devices are, so their benefits can be gained without opening the network.",
           },
           {
             type: "paragraph",
-            text: "The Internet of Things describes everyday objects with a processor, a network connection, and usually sensors — devices that collect and transmit data without anyone operating them. The vaccine refrigerator is the clearest example of why this matters in healthcare: it monitors temperature continuously and alerts staff before a temperature excursion spoils inventory, which is a genuinely better outcome than someone checking a dial twice a day.",
+            text: "The Internet of Things describes everyday objects with a processor, a network connection, and usually sensors — devices that collect and transmit data without anyone operating them. The paint room is the clearest example of why this matters in healthcare: it monitors temperature continuously and alerts staff before a temperature excursion spoils inventory, which is a genuinely better outcome than someone checking a dial twice a day.",
           },
           {
             type: "table",
-            caption: "IoT in a medical office",
+            caption: "IoT in a construction office",
             columns: ["Device", "Solves", "Risk it brings"],
             rows: [
               [
-                "Vaccine refrigerator monitor",
+                "Paint room temperature monitor",
                 "Continuous temperature logging and alerts before loss",
                 "Alerts depend on the network and the vendor's cloud being up",
               ],
@@ -231,7 +231,7 @@ export const module10Lessons: Lesson[] = [
               [
                 "Connected medical devices",
                 "Readings flowing straight into the record",
-                "Regulated; may transmit patient data",
+                "Regulated; may transmit customer data",
               ],
             ],
           },
@@ -251,7 +251,7 @@ export const module10Lessons: Lesson[] = [
               ],
               [
                 "Put IoT devices on a separate network from workstations",
-                "A compromised device then cannot reach the systems holding patient records",
+                "A compromised device then cannot reach the systems holding customer records",
               ],
               [
                 "Keep an inventory of every connected device",
@@ -274,7 +274,7 @@ export const module10Lessons: Lesson[] = [
             prompt: "Drag each reason onto the IoT control it explains.",
             items: [
               { id: "c1", text: "Change every default password at installation", match: "Default passwords are published online for anyone to look up" },
-              { id: "c2", text: "Put IoT devices on a separate network", match: "A hacked device can't reach the computers holding patient records" },
+              { id: "c2", text: "Put IoT devices on a separate network", match: "A hacked device can't reach the computers holding customer records" },
               { id: "c3", text: "Keep an inventory of every connected device", match: "You can't patch or retire a device nobody wrote down" },
               { id: "c4", text: "Check whether the vendor still issues updates", match: "An unsupported device stays vulnerable forever" },
               { id: "c5", text: "Disable features you do not use", match: "Remote access left on is an open door from the internet" },
@@ -285,21 +285,21 @@ export const module10Lessons: Lesson[] = [
           {
             type: "knowledge-check",
             question:
-              "Why is a smart thermostat considered a meaningful security risk on a medical office network?",
+              "Why is a smart thermostat considered a meaningful security risk on a construction office network?",
             options: [
               "It can overheat the server room and damage equipment",
               "It is a networked computer that is often unpatched and unmonitored, and a compromise puts an attacker inside the network",
-              "It consumes bandwidth that the EHR system needs",
-              "Thermostats are not a security risk, since they hold no patient data",
+              "It consumes bandwidth that JobTrack system needs",
+              "Thermostats are not a security risk, since they hold no customer data",
             ],
             correctIndex: 1,
             explanation:
-              "The thermostat's own data is uninteresting; its network position is the problem. It is a small computer, often with default credentials and no update path, sitting on the same network as systems holding patient records. Compromising it gives an attacker a foothold from which to reach far more valuable systems.",
+              "The thermostat's own data is uninteresting; its network position is the problem. It is a small computer, often with default credentials and no update path, sitting on the same network as systems holding customer records. Compromising it gives an attacker a foothold from which to reach far more valuable systems.",
             optionRationales: [
               "A physical concern, and not the security issue in question.",
               "Correct. The risk is the foothold it provides, not the data the thermostat itself holds.",
               "Bandwidth use is negligible and is not a security matter.",
-              "Holding no patient data does not make a device safe. Its value to an attacker is as an entry point.",
+              "Holding no customer data does not make a device safe. Its value to an attacker is as an entry point.",
             ],
           },
         ],
@@ -316,7 +316,7 @@ export const module10Lessons: Lesson[] = [
         items: [
           "List every connected device in a home or workplace you know, including ones not normally thought of as computers. (A router's connected-devices page lists them all, if you are allowed to sign in to it.)",
           "For three of them, find out whether the manufacturer still issues security updates. Note where you looked.",
-          "Write a short IoT policy for a small medical office covering passwords, network placement, inventory, and end-of-support devices. Keep it to one page.",
+          "Write a short IoT policy for a small construction office covering passwords, network placement, inventory, and end-of-support devices. Keep it to one page.",
           "Explain in three sentences why a compromised camera is more serious than a compromised thermostat, and why both still matter.",
           "School and office networks don't let students into the router. On a school computer, do steps 1 and 2 in the Challenge Lab below: it gives you a practice office's router and the manufacturers' support pages.",
         ],
@@ -337,8 +337,8 @@ export const module10Lessons: Lesson[] = [
     objectives: [
       "Identify the components of a small office network and what each does",
       "Distinguish LAN from WAN, and wired from wireless",
-      "Design a segmented network appropriate to a small medical practice",
-      "Explain why guest and IoT traffic must be separated from clinical systems",
+      "Design a segmented network appropriate to a small contracting company",
+      "Explain why guest and IoT traffic must be separated from job systems",
     ],
     sections: [
       {
@@ -347,7 +347,7 @@ export const module10Lessons: Lesson[] = [
           {
             type: "scenario",
             role: "Harborline Builders is opening a second location.",
-            text: "The new office needs eight workstations, two printers, wireless for staff, wireless for patients in the waiting room, four IoT devices, and a connection to the main office's systems. The vendor quote is one router, one switch, and a single wireless network for everyone. That design would put a patient's phone on the same network as the workstation holding patient records.",
+            text: "The new office needs eight workstations, two printers, wireless for staff, wireless for customers in the showroom, four IoT devices, and a connection to the main office's systems. The vendor quote is one router, one switch, and a single wireless network for everyone. That design would put a customer's phone on the same network as the workstation holding customer records.",
             task: "Design a network where the pieces are separated according to what they are trusted with.",
           },
           {
@@ -406,7 +406,7 @@ export const module10Lessons: Lesson[] = [
               },
               {
                 move: "Separate the network into segments by trust level.",
-                why: "Four segments: clinical workstations, staff wireless, guest wireless, and IoT. Each holds devices trusted with different things. A patient's phone and a workstation with the EHR open have no business being able to reach each other, and segmentation is what makes that structural rather than a matter of hoping.",
+                why: "Four segments: clinical workstations, staff wireless, guest wireless, and IoT. Each holds devices trusted with different things. A customer's phone and a workstation with JobTrack open have no business being able to reach each other, and segmentation is what makes that structural rather than a matter of hoping.",
               },
               {
                 move: "Wire the workstations and printers; reserve wireless for devices that must move.",
@@ -414,11 +414,11 @@ export const module10Lessons: Lesson[] = [
               },
               {
                 move: "Give the guest network internet access only, with no route to any internal segment.",
-                why: "Waiting-room patients need the internet, not the company's systems. Guest isolation is a standard router feature and takes minutes to enable — and skipping it is one of the most common small-office mistakes.",
+                why: "Waiting-room customers need the internet, not the company's systems. Guest isolation is a standard router feature and takes minutes to enable — and skipping it is one of the most common small-office mistakes.",
               },
               {
                 move: "Connect the two offices with a VPN over the internet.",
-                why: "A VPN encrypts traffic across the public internet so the link behaves like a private connection at a fraction of the cost of a dedicated line. For traffic that may include patient information, the encryption is not optional.",
+                why: "A VPN encrypts traffic across the public internet so the link behaves like a private connection at a fraction of the cost of a dedicated line. For traffic that may include customer information, the encryption is not optional.",
               },
               {
                 move: "Document the design and label the physical equipment.",
@@ -426,7 +426,7 @@ export const module10Lessons: Lesson[] = [
               },
             ],
             result:
-              "A segmented network where guest and IoT devices cannot reach clinical systems, and the two offices are linked over an encrypted connection.",
+              "A segmented network where guest and IoT devices cannot reach job systems, and the two offices are linked over an encrypted connection.",
             takeaway:
               "Segment by trust level. The question is never only 'can these devices connect' but 'which devices should be able to reach which others.'",
           },
@@ -442,32 +442,32 @@ export const module10Lessons: Lesson[] = [
               { id: "iot", label: "IoT" },
             ],
             items: [
-              { id: "d1", text: "Front desk workstation with the EHR open", bucket: "clin" },
-              { id: "d2", text: "Exam room workstation", bucket: "clin" },
+              { id: "d1", text: "Front desk workstation with JobTrack open", bucket: "clin" },
+              { id: "d2", text: "Conference room workstation", bucket: "clin" },
               { id: "d3", text: "Check-in printer", bucket: "clin" },
               { id: "d4", text: "The practice manager's laptop that moves between rooms", bucket: "staff" },
-              { id: "d5", text: "A provider's work tablet", bucket: "staff" },
-              { id: "d6", text: "A patient's phone in the waiting room", bucket: "guest" },
+              { id: "d5", text: "An estimator's work tablet", bucket: "staff" },
+              { id: "d6", text: "A customer's phone in the showroom", bucket: "guest" },
               { id: "d7", text: "A visiting sales rep's laptop", bucket: "guest" },
-              { id: "d8", text: "Vaccine refrigerator monitor", bucket: "iot" },
+              { id: "d8", text: "Paint room temperature monitor", bucket: "iot" },
               { id: "d9", text: "Lobby security camera", bucket: "iot" },
               { id: "d10", text: "Smart thermostat", bucket: "iot" },
             ],
             explanation:
-              "Wired clinical workstations and printers hold or print patient data. Staff devices that move use the staff wireless. Anything the practice doesn't own goes on guest wireless with internet only. Devices nobody patches like a computer go on IoT, away from everything else.",
+              "Wired clinical workstations and printers hold or print customer data. Staff devices that move use the staff wireless. Anything the practice doesn't own goes on guest wireless with internet only. Devices nobody patches like a computer go on IoT, away from everything else.",
           },
           {
             type: "callout",
             variant: "warning",
-            text: "A flat network — everything on one segment — means any compromised device can reach every other. A patient's malware-infected phone on the same network as a workstation with the EHR open is a direct path to protected health information. Segmentation is the single most valuable network security measure available to a small practice, and on most business routers it costs nothing but configuration time.",
+            text: "A flat network — everything on one segment — means any compromised device can reach every other. A customer's malware-infected phone on the same network as a workstation with JobTrack open is a direct path to protected health information. Segmentation is the single most valuable network security measure available to a small practice, and on most business routers it costs nothing but configuration time.",
           },
           {
             type: "knowledge-check",
             question:
-              "Why should patient wireless in the waiting room be on a separate network segment from clinical workstations?",
+              "Why should customer wireless in the showroom be on a separate network segment from clinical workstations?",
             options: [
-              "To give clinical systems more bandwidth during busy periods",
-              "So that a compromised patient device cannot reach systems holding patient records",
+              "To give job systems more bandwidth during busy periods",
+              "So that a compromised customer device cannot reach systems holding customer records",
               "Because wireless and wired devices cannot share a network",
               "To reduce the company's internet service cost",
             ],
@@ -476,7 +476,7 @@ export const module10Lessons: Lesson[] = [
               "Segmentation is a containment measure. Devices the practice does not control — and cannot patch or inspect — must not be able to reach systems holding protected health information. Bandwidth is a real secondary benefit, but containment is the reason.",
             optionRationales: [
               "Bandwidth management is a genuine benefit but a secondary one. The primary reason is security.",
-              "Correct. Untrusted devices are contained so they cannot reach clinical systems.",
+              "Correct. Untrusted devices are contained so they cannot reach job systems.",
               "Wired and wireless devices routinely share a network. That is not a technical constraint.",
               "Segmentation does not change what the practice pays for its connection.",
             ],

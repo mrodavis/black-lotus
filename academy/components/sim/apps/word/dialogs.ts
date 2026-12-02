@@ -32,7 +32,7 @@ import {
 const MERGE_FIELDS = ["First_Name", "Last_Name", "Address", "City", "State", "ZIP", "Visit_Date", "Visit_Time", "Crew_Lead"];
 
 /** Online Pictures (Bing) results the sim offers. */
-export const ONLINE_PICTURES = ["Nurse giving a flu shot (illustration)", "Hand washing steps (icon set)", "Doctor talking with a patient (photo)", "Healthy plate (illustration)", "Calendar with reminder (icon)", "Clinic waiting room (photo)"];
+export const ONLINE_PICTURES = ["Crew Lead giving a free estimate (illustration)", "Hand washing steps (icon set)", "Estimator talking with a customer (photo)", "Healthy plate (illustration)", "Calendar with reminder (icon)", "Showroom (photo)"];
 
 const colors = ["Automatic", ...THEME_COLORS.map((c) => c.color)];
 
@@ -151,7 +151,7 @@ export const wordDialogs: Record<string, DialogDef> = {
     okLabel: "Insert",
     width: 460,
     fields: [
-      { type: "note", text: "This PC › Pictures › Clinic" },
+      { type: "note", text: "This PC › Pictures › Office" },
       { type: "list", key: "file", label: "File name:", options: PICTURE_FILES, height: 130 },
     ],
   },

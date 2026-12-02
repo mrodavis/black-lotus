@@ -10,28 +10,28 @@ export const teamsModule3Sims: Record<string, SimDefinition[]> = {
       app: "teams",
       title: "Join a team and use its channels",
       scenario:
-        "Maria invited you to help the Patient Experience Committee, a team working on ideas that make visits smoother. Join the team, introduce yourself in the right place, share an idea in the right channel, and keep a private question private.",
+        "Maria invited you to help the Customer Experience Committee, a team working on ideas that make visits smoother. Join the team, introduce yourself in the right place, share an idea in the right channel, and keep a private question private.",
       fileName: "Microsoft Teams",
       minutes: 5,
       initial: doc(harborline()),
       tasks: [
         {
-          instruction: "Join the team “Patient Experience Committee.”",
-          hint: "At the top of the chat list, select the arrow next to New message (New items) › Join team. Find Patient Experience Committee and select Join team.",
+          instruction: "Join the team “Customer Experience Committee.”",
+          hint: "At the top of the chat list, select the arrow next to New message (New items) › Join team. Find Customer Experience Committee and select Join team.",
           steps: [cmd("team.join", "t-pec", "discover", "Join the team from New items › Join team.")],
         },
         {
           instruction: "In the team's General channel, reply to Maria's welcome post: “Hi everyone, I'm Alex from the front office. I'd like to help with check-in ideas.”",
-          hint: "Patient Experience Committee › General. Under Maria's post, select Reply, type, and press Enter.",
+          hint: "Customer Experience Committee › General. Under Maria's post, select Reply, type, and press Enter.",
           steps: [typeAll("reply:m-p1", "Hi everyone, I'm Alex from the front office. I'd like to help with check-in ideas.", ["alex", "check-in ideas"])],
         },
         {
-          instruction: "In the team's Ideas channel, start a post with the subject “Wait-time sign” and the message “A sign at check-in could show the current wait for each provider.”",
-          hint: "Patient Experience Committee › Ideas › Start a post. Type the subject in Add a subject, type the message, and select Post (or press Enter).",
-          steps: [typeAll("channel:ch-pec-ideas", "Subject: Wait-time sign\nA sign at check-in could show the current wait for each provider.", ["subject: wait-time sign", "current wait"])],
+          instruction: "In the team's Ideas channel, start a post with the subject “Wait-time sign” and the message “A sign at check-in could show the current wait for each estimator.”",
+          hint: "Customer Experience Committee › Ideas › Start a post. Type the subject in Add a subject, type the message, and select Post (or press Enter).",
+          steps: [typeAll("channel:ch-pec-ideas", "Subject: Wait-time sign\nA sign at check-in could show the current wait for each estimator.", ["subject: wait-time sign", "current wait"])],
         },
         {
-          instruction: "React to Omar's idea about texting patients with a Like.",
+          instruction: "React to Omar's idea about texting customers with a Like.",
           hint: "In the Ideas channel, point to Omar's post and select 👍 Like.",
           steps: [cmd("msg.react", "Like", "msg:m-p2", "React to Omar's post in the Ideas channel.")],
         },
@@ -48,19 +48,19 @@ export const teamsModule3Sims: Record<string, SimDefinition[]> = {
       role: "challenge",
       title: "Challenge Lab: Join the committee",
       scenario:
-        "Join the Patient Experience Committee and take part the way a good team member does: introduce yourself, share an idea in the right channel, and support someone else's idea. Print or save your results page when you finish.",
+        "Join the Customer Experience Committee and take part the way a good team member does: introduce yourself, share an idea in the right channel, and support someone else's idea. Print or save your results page when you finish.",
       fileName: "Microsoft Teams",
       minutes: 5,
       initial: doc(harborline()),
       tasks: [
         {
-          instruction: "Join the team “Patient Experience Committee.”",
-          hint: "New items (the arrow next to New message) › Join team › Join team on Patient Experience Committee.",
+          instruction: "Join the team “Customer Experience Committee.”",
+          hint: "New items (the arrow next to New message) › Join team › Join team on Customer Experience Committee.",
           steps: [cmd("team.join", "t-pec", "discover", "Join the team from New items › Join team.")],
         },
         {
           instruction: "Reply to Maria's welcome post in the team's General channel: “Hi all, Alex here from the front desk.”",
-          hint: "Patient Experience Committee › General › Reply under Maria's post.",
+          hint: "Customer Experience Committee › General › Reply under Maria's post.",
           steps: [typeAll("reply:m-p1", "Hi all, Alex here from the front desk.", ["alex"])],
         },
         {
@@ -83,7 +83,7 @@ export const teamsModule3Sims: Record<string, SimDefinition[]> = {
       app: "teams",
       title: "Post, reply, and announce in channels",
       scenario:
-        "Today you share a fix with the front office, take some of Priya Shah's reschedule calls, announce the flu shot clinic, and set notifications so you never miss a Scheduling post.",
+        "Today you share a fix with the front office, take some of Priya Shah's reschedule calls, announce the estimate day, and set notifications so you never miss a Scheduling post.",
       fileName: "Microsoft Teams",
       minutes: 6,
       initial: doc(harborline({ start: { view: "chat", conv: "ch-fo-gen", tab: "posts" } })),
@@ -94,14 +94,14 @@ export const teamsModule3Sims: Record<string, SimDefinition[]> = {
           steps: [typeAll("channel:ch-fo-gen", "Subject: Printer fixed\nThe check-in label printer is working again. Luis replaced the roller.", ["subject: printer fixed", "label printer"])],
         },
         {
-          instruction: "In the Scheduling channel, reply to Maria's post about Priya Shah and @mention Omar Haddad: “@Omar Haddad I'll call the 2:30 and 3:00 patients.”",
+          instruction: "In the Scheduling channel, reply to Maria's post about Priya Shah and @mention Omar Haddad: “@Omar Haddad I'll call the 2:30 and 3:00 customers.”",
           hint: "Front Office › Scheduling. Under Maria's post, select Reply. Type @Om, pick Omar Haddad, type the rest, and press Enter.",
-          steps: [typeAll("reply:m-s1", "@Omar Haddad I'll call the 2:30 and 3:00 patients.", ["@omar haddad", "2:30", "3:00"])],
+          steps: [typeAll("reply:m-s1", "@Omar Haddad I'll call the 2:30 and 3:00 customers.", ["@omar haddad", "2:30", "3:00"])],
         },
         {
-          instruction: "In the Front Office General channel, post an announcement with the headline “Flu Shot Clinic Saturday” and the message “Staff flu shots are 9:00 AM to noon in Room 5.”",
+          instruction: "In the Front Office General channel, post an announcement with the headline “Estimate Day Saturday” and the message “Staff free estimates are 9:00 AM to noon in Room 5.”",
           hint: "Front Office › General › Start a post. Change Post type to Announcement, type the headline, then the message, and select Post.",
-          steps: [typeAll("channel:ch-fo-gen", "Headline: Flu Shot Clinic Saturday\nStaff flu shots are 9:00 AM to noon in Room 5.", ["headline: flu shot clinic saturday", "room 5"])],
+          steps: [typeAll("channel:ch-fo-gen", "Headline: Estimate Day Saturday\nStaff free estimates are 9:00 AM to noon in Room 5.", ["headline: estimate day saturday", "room 5"])],
         },
         {
           instruction: "Acknowledge Omar's post about the updated intake packet with a Like.",
@@ -127,9 +127,9 @@ export const teamsModule3Sims: Record<string, SimDefinition[]> = {
       initial: doc(harborline({ start: { view: "chat", conv: "ch-billing", tab: "posts" } })),
       tasks: [
         {
-          instruction: "In the Billing Questions channel, start a post with the subject “Card reader” and the message “The card reader at window 2 is offline. Use window 1 for copays today.”",
+          instruction: "In the Billing Questions channel, start a post with the subject “Card reader” and the message “The card reader at window 2 is offline. Use window 1 for trip fees today.”",
           hint: "Front Office › Billing Questions › Start a post › Add a subject, then the message › Post.",
-          steps: [typeAll("channel:ch-billing", "Subject: Card reader\nThe card reader at window 2 is offline. Use window 1 for copays today.", ["subject: card reader", "window 1"])],
+          steps: [typeAll("channel:ch-billing", "Subject: Card reader\nThe card reader at window 2 is offline. Use window 1 for trip fees today.", ["subject: card reader", "window 1"])],
         },
         {
           instruction: "In the Scheduling channel, reply to Omar's post about the intake packet and @mention him: “@Omar Haddad The packet looks complete. Thanks!”",
@@ -177,20 +177,20 @@ export const teamsModule3Sims: Record<string, SimDefinition[]> = {
           steps: [cmd("files.upload", "Holiday Coverage Schedule.xlsx", "files:ch-sched", "Upload it on the Scheduling channel's Shared tab.")],
         },
         {
-          instruction: "Pin “New Patient Intake Packet.pdf” to the top of the list.",
-          hint: "Point to New Patient Intake Packet.pdf › More options (…) › Pin to top.",
-          steps: [cmd("files.pin", undefined, "file:f-intake", "Pin New Patient Intake Packet.pdf.")],
+          instruction: "Pin “New Customer Intake Packet.pdf” to the top of the list.",
+          hint: "Point to New Customer Intake Packet.pdf › More options (…) › Pin to top.",
+          steps: [cmd("files.pin", undefined, "file:f-intake", "Pin New Customer Intake Packet.pdf.")],
         },
         {
-          instruction: "Copy a link to “Provider Schedule - November.xlsx.”",
-          hint: "Point to Provider Schedule - November.xlsx › More options (…) › Copy link.",
-          steps: [cmd("files.copyLink", undefined, "file:f-sched", "Copy the link to Provider Schedule - November.xlsx.")],
+          instruction: "Copy a link to “Estimator Schedule - November.xlsx.”",
+          hint: "Point to Estimator Schedule - November.xlsx › More options (…) › Copy link.",
+          steps: [cmd("files.copyLink", undefined, "file:f-sched", "Copy the link to Estimator Schedule - November.xlsx.")],
         },
         {
-          instruction: "Open “Provider Schedule - November.xlsx” to check it.",
+          instruction: "Open “Estimator Schedule - November.xlsx” to check it.",
           hint: "Select the file name on the Shared tab.",
           judgeFree: true,
-          steps: [cmd("files.open", "f-sched", "file:f-sched", "Open Provider Schedule - November.xlsx.")],
+          steps: [cmd("files.open", "f-sched", "file:f-sched", "Open Estimator Schedule - November.xlsx.")],
         },
         {
           instruction: "Close the file. Add a Planner tab to the Scheduling channel.",
@@ -205,31 +205,31 @@ export const teamsModule3Sims: Record<string, SimDefinition[]> = {
       role: "challenge",
       title: "Challenge Lab: Organize a channel's files",
       scenario:
-        "Put the flu clinic flyer where the whole front office can find it, make it easy to share, and add a tab the billing team asked for. Print or save your results page when you finish.",
+        "Put the estimate day flyer where the whole front office can find it, make it easy to share, and add a tab the billing team asked for. Print or save your results page when you finish.",
       fileName: "Microsoft Teams",
       minutes: 5,
       initial: doc(harborline({ start: { view: "chat", conv: "ch-fo-gen", tab: "posts" } })),
       tasks: [
         {
-          instruction: "Upload “Flu Clinic Flyer.pdf” to the Shared tab of the Front Office General channel.",
-          hint: "Front Office › General › Shared › Upload › Files › Flu Clinic Flyer.pdf › Open.",
-          steps: [cmd("files.upload", "Flu Clinic Flyer.pdf", "files:ch-fo-gen", "Upload it on the General channel's Shared tab.")],
+          instruction: "Upload “Estimate Day Flyer.pdf” to the Shared tab of the Front Office General channel.",
+          hint: "Front Office › General › Shared › Upload › Files › Estimate Day Flyer.pdf › Open.",
+          steps: [cmd("files.upload", "Estimate Day Flyer.pdf", "files:ch-fo-gen", "Upload it on the General channel's Shared tab.")],
         },
         {
-          instruction: "Pin “Flu Clinic Flyer.pdf” to the top.",
-          hint: "Point to Flu Clinic Flyer.pdf › More options (…) › Pin to top.",
-          steps: [cmd("files.pin", undefined, "file:flu-clinic-flyer-pdf", "Pin Flu Clinic Flyer.pdf.")],
+          instruction: "Pin “Estimate Day Flyer.pdf” to the top.",
+          hint: "Point to Estimate Day Flyer.pdf › More options (…) › Pin to top.",
+          steps: [cmd("files.pin", undefined, "file:flu-office-flyer-pdf", "Pin Estimate Day Flyer.pdf.")],
         },
         {
-          instruction: "Copy a link to “Flu Clinic Flyer.pdf.”",
-          hint: "Point to Flu Clinic Flyer.pdf › More options (…) › Copy link.",
-          steps: [cmd("files.copyLink", undefined, "file:flu-clinic-flyer-pdf", "Copy the link to Flu Clinic Flyer.pdf.")],
+          instruction: "Copy a link to “Estimate Day Flyer.pdf.”",
+          hint: "Point to Estimate Day Flyer.pdf › More options (…) › Copy link.",
+          steps: [cmd("files.copyLink", undefined, "file:flu-office-flyer-pdf", "Copy the link to Estimate Day Flyer.pdf.")],
         },
         {
-          instruction: "Open “Copay Quick Reference.pdf” on the Billing Questions channel's Shared tab.",
-          hint: "Front Office › Billing Questions › Shared › Copay Quick Reference.pdf.",
+          instruction: "Open “TripFee Quick Reference.pdf” on the Billing Questions channel's Shared tab.",
+          hint: "Front Office › Billing Questions › Shared › TripFee Quick Reference.pdf.",
           judgeFree: true,
-          steps: [cmd("files.open", "f-copay", "file:f-copay", "Open Copay Quick Reference.pdf.")],
+          steps: [cmd("files.open", "f-trip fee", "file:f-trip fee", "Open TripFee Quick Reference.pdf.")],
         },
         {
           instruction: "Close the file. Add a Lists tab to the Billing Questions channel.",

@@ -49,9 +49,9 @@ export const onedriveModule5Sims: Record<string, SimDefinition[]> = {
           steps: [{ action: { kind: "command", id: "od.exp.nav", value: "onedrive" } }],
         },
         {
-          instruction: "Create a folder named “Vaccine Clinic” in your OneDrive.",
-          hint: "Select New › Folder, type Vaccine Clinic, and press Enter.",
-          steps: [dlg("od.newFolder", { parent: "root", name: "Vaccine Clinic" })],
+          instruction: "Create a folder named “Estimate Day” in your OneDrive.",
+          hint: "Select New › Folder, type Estimate Day, and press Enter.",
+          steps: [dlg("od.newFolder", { parent: "root", name: "Estimate Day" })],
         },
         {
           instruction: "A video visit is starting on a slow connection. Pause syncing for 2 hours.",
@@ -64,8 +64,8 @@ export const onedriveModule5Sims: Record<string, SimDefinition[]> = {
           steps: [dlg("od.resume", {})],
         },
         {
-          instruction: "Open the Patient Forms folder in OneDrive on the web, straight from File Explorer.",
-          hint: "Right-click Patient Forms › View online.",
+          instruction: "Open the Customer Forms folder in OneDrive on the web, straight from File Explorer.",
+          hint: "Right-click Customer Forms › View online.",
           steps: [go("f-forms")],
         },
       ],
@@ -114,17 +114,17 @@ export const onedriveModule5Sims: Record<string, SimDefinition[]> = {
     {
       id: "onedrive-m5-files-on-demand-1",
       app: "onedrive",
-      title: "Pack the laptop for the health fair",
+      title: "Pack the laptop for the home show",
       scenario:
-        "The community health fair is in a gym with no reliable Wi-Fi, and the laptop's drive is nearly full of training videos. Keep the patient forms on the laptop for offline use and free up space everywhere else.",
+        "The community home show is in a gym with no reliable Wi-Fi, and the laptop's drive is nearly full of training videos. Keep the customer forms on the laptop for offline use and free up space everywhere else.",
       fileName: "File Explorer",
       minutes: 5,
       initial: work({ surface: "explorer", items: syncItems(), pc: pcBase({ location: "onedrive", name: "LMA-LAPTOP-04", free: "4.1 GB" }) }),
       tasks: [
         {
-          instruction: "Make the whole “Patient Forms” folder always available on this device.",
-          hint: "Right-click Patient Forms › Always keep on this device. Its status becomes a solid green circle.",
-          steps: [on("f-forms", "od.keep", {}, "Right-click the Patient Forms folder.")],
+          instruction: "Make the whole “Customer Forms” folder always available on this device.",
+          hint: "Right-click Customer Forms › Always keep on this device. Its status becomes a solid green circle.",
+          steps: [on("f-forms", "od.keep", {}, "Right-click the Customer Forms folder.")],
         },
         {
           instruction: "Free up the space used by the “Training” folder.",

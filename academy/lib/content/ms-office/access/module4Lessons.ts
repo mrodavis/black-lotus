@@ -34,17 +34,17 @@ export const accessModule4Lessons: Lesson[] = [
             columns: ["Control", "Does", "Use for"],
             rows: [
               ["Text box", "Displays and edits a field", "Most fields"],
-              ["Combo box", "Dropdown, optionally from another table", "Category, provider — anything with a fixed set of values"],
+              ["Combo box", "Dropdown, optionally from another table", "Category, estimator — anything with a fixed set of values"],
               ["List box", "Shows several options at once", "Short lists where seeing all options helps"],
               ["Check box", "A Yes/No field", "Flags and toggles"],
               ["Command button", "Runs a macro or VBA", "Save, find, open a related form"],
-              ["Subform", "Shows related records from another table", "A patient's appointments inside the patient form"],
+              ["Subform", "Shows related records from another table", "A customer's appointments inside the customer form"],
             ],
           },
           {
             type: "callout",
             variant: "info",
-            text: "A combo box bound to a lookup table is the single most effective data quality control on a form. It makes 'Medical', 'medical', 'Med.', and 'Medcial' impossible, because the user picks from a list rather than typing. Anywhere a field has a known set of valid values, it should be a combo box.",
+            text: "A combo box bound to a lookup table is the single most effective data quality control on a form. It makes 'Jobsite', 'jobsite', 'Job site', and 'Jobsit' impossible, because the user picks from a list rather than typing. Anywhere a field has a known set of valid values, it should be a combo box.",
           },
           {
             type: "worked-example",
@@ -61,7 +61,7 @@ export const accessModule4Lessons: Lesson[] = [
               },
               {
                 move: "Replace the Category text box with a combo box bound to a Categories table.",
-                why: "This eliminates spelling variants entirely. Free-text categories are the most reliable way to make a database unsortable, because 'Medical' and 'medical' group separately in every report.",
+                why: "This eliminates spelling variants entirely. Free-text categories are the most reliable way to make a database unsortable, because 'Jobsite' and 'jobsite' group separately in every report.",
               },
               {
                 move: "Set calculated and key fields to Locked, or remove them from the form.",

@@ -26,7 +26,7 @@ export const outlookModule2Lessons: Lesson[] = [
           {
             type: "scenario",
             role: "You are the front desk coordinator at Harborline Builders.",
-            text: "Keisha in billing is waiting to hear that the new patients' insurance cards are scanned. Denise wants a copy of anything that goes to billing. Omar needs a heads-up about Saturday's flu clinic, and three volunteers from outside the practice need a reminder. Four messages, four different audiences.",
+            text: "Keisha in billing is waiting to hear that the new customers' signed contracts are scanned. Denise wants a copy of anything that goes to billing. Omar needs a heads-up about Saturday's estimate day, and three volunteers from outside the practice need a reminder. Four messages, four different audiences.",
             task: "Write each message so the right people get it, the subject says what it is, and the reader knows what to do after the first sentence.",
           },
           {
@@ -54,7 +54,7 @@ export const outlookModule2Lessons: Lesson[] = [
             caption: "Choosing the right line for each recipient",
             columns: ["Line", "Use it for", "Example at Harborline"],
             rows: [
-              ["To", "The people who need to act or answer", "Keisha, who files the insurance cards"],
+              ["To", "The people who need to act or answer", "Keisha, who files the signed contracts"],
               ["Cc", "People who should know, but don't need to act", "Denise, who wants a copy of billing messages"],
               ["Bcc", "People who should get the message without seeing each other's addresses", "Outside volunteers, so their personal emails stay private"],
             ],
@@ -66,7 +66,7 @@ export const outlookModule2Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "When you email a group of patients or outside volunteers, put their addresses in Bcc, not To or Cc. Showing a list of patient email addresses to every patient on the list is a privacy problem, and in a medical office it can be a HIPAA incident.",
+            text: "When you email a group of customers or outside volunteers, put their addresses in Bcc, not To or Cc. Showing a list of customer email addresses to every customer on the list is a privacy problem, and in a construction office it can be a HIPAA incident.",
           },
           {
             type: "drag-drop",
@@ -79,14 +79,14 @@ export const outlookModule2Lessons: Lesson[] = [
               { id: "bcc", label: "Bcc" },
             ],
             items: [
-              { id: "r1", text: "The billing specialist you are asking to process a claim", bucket: "to" },
+              { id: "r1", text: "The billing subcontractor you are asking to process a claim", bucket: "to" },
               { id: "r2", text: "Your supervisor, who asked to be kept informed", bucket: "cc" },
-              { id: "r3", text: "Twelve patients getting a flu clinic reminder", bucket: "bcc" },
+              { id: "r3", text: "Twelve customers getting an estimate day reminder", bucket: "bcc" },
               { id: "r4", text: "The vendor who must send you a price quote", bucket: "to" },
               { id: "r5", text: "Outside volunteers who don't know each other", bucket: "bcc" },
-              { id: "r6", text: "The physician who referred the patient, for awareness only", bucket: "cc" },
+              { id: "r6", text: "The estimator who referred the customer, for awareness only", bucket: "cc" },
             ],
-            explanation: "To is for the people who must act. Cc is for people who need to know. Bcc protects the addresses of people who shouldn't see each other, such as patients and outside volunteers.",
+            explanation: "To is for the people who must act. Cc is for people who need to know. Bcc protects the addresses of people who shouldn't see each other, such as customers and outside volunteers.",
           },
         ],
       },
@@ -96,12 +96,12 @@ export const outlookModule2Lessons: Lesson[] = [
           {
             type: "list",
             items: [
-              "Make the subject specific enough to find later: \"Insurance cards scanned: 3 new patients\" beats \"Update.\" Put the key fact first.",
-              "Open with a greeting that fits the reader: \"Hi Keisha,\" for a coworker, \"Dear Dr. Lee,\" for an outside physician you haven't met.",
-              "State the purpose in the first sentence. \"I scanned the insurance cards for this afternoon's three new patients\" tells Keisha everything before she reads further.",
+              "Make the subject specific enough to find later: \"Contracts scanned: 3 new customers\" beats \"Update.\" Put the key fact first.",
+              "Open with a greeting that fits the reader: \"Hi Keisha,\" for a coworker, \"Dear Grace Lee,\" for an outside estimator you haven't met.",
+              "State the purpose in the first sentence. \"I scanned the signed contracts for this afternoon's three new customers\" tells Keisha everything before she reads further.",
               "Keep paragraphs to two or three sentences. Use a numbered list for steps and a bulleted list for items.",
               "End with what happens next (\"Let me know if any are missing.\") and your signature. You will set up signatures in Lesson 4.",
-              "Never put patient names, dates of birth or diagnoses in a subject line. Subjects show in notifications and message lists where others can see them.",
+              "Never put customer names, dates of birth or diagnoses in a subject line. Subjects show in notifications and message lists where others can see them.",
             ],
           },
           {
@@ -109,9 +109,9 @@ export const outlookModule2Lessons: Lesson[] = [
             title: "Rewriting a vague message",
             task: "Taylor's first draft to billing says: Subject \"cards\". \"Hey, did the thing you asked. lmk.\" Make it professional.",
             steps: [
-              { move: "Change the subject to \"Insurance cards scanned: 3 new patients\".", why: "Keisha will search for this next week. A specific subject is how she finds it." },
+              { move: "Change the subject to \"Contracts scanned: 3 new customers\".", why: "Keisha will search for this next week. A specific subject is how she finds it." },
               { move: "Replace \"Hey\" with \"Hi Keisha,\".", why: "\"Hey\" is too casual for work email. A name shows the message was written for her." },
-              { move: "Write the purpose: \"I scanned the insurance cards for this afternoon's three new patients.\"", why: "\"The thing you asked\" makes her remember what she asked. Say it." },
+              { move: "Write the purpose: \"I scanned the signed contracts for this afternoon's three new customers.\"", why: "\"The thing you asked\" makes her remember what she asked. Say it." },
               { move: "Replace \"lmk\" with \"Let me know if any are missing.\"", why: "Texting abbreviations read as careless in a professional message." },
             ],
             result: "A message Keisha understands in one read and can find later.",
@@ -146,10 +146,10 @@ export const outlookModule2Lessons: Lesson[] = [
         blocks: [
           {
             type: "knowledge-check",
-            question: "You are sending a flu clinic reminder to twelve patients. Where do their addresses go?",
+            question: "You are sending an estimate day reminder to twelve customers. Where do their addresses go?",
             options: ["To", "Cc", "Bcc", "Split them between To and Cc"],
             correctIndex: 2,
-            explanation: "Bcc hides recipients from each other, which protects patient privacy. Put your own or the office address in To.",
+            explanation: "Bcc hides recipients from each other, which protects customer privacy. Put your own or the office address in To.",
             optionRationales: [
               "Everyone on the To line can see every other address.",
               "Cc addresses are visible to all recipients too.",
@@ -160,14 +160,14 @@ export const outlookModule2Lessons: Lesson[] = [
           {
             type: "knowledge-check",
             question: "Which subject line is best for a message to billing?",
-            options: ["Question", "URGENT!!!", "Insurance cards scanned: 3 new patients", "Maria Gonzalez DOB 4/12 insurance card"],
+            options: ["Question", "URGENT!!!", "Contracts scanned: 3 new customers", "Maria Gonzalez DOB 4/12 signed contract"],
             correctIndex: 2,
-            explanation: "A specific subject without patient details tells the reader what the message is and is easy to search for.",
+            explanation: "A specific subject without customer details tells the reader what the message is and is easy to search for.",
             optionRationales: [
               "\"Question\" says nothing about the content and is impossible to search for.",
               "All capitals and exclamation points read as shouting and don't say what the message is about.",
-              "Correct. Specific, searchable, and free of patient information.",
-              "Patient names and birth dates should never be in a subject line.",
+              "Correct. Specific, searchable, and free of customer information.",
+              "Customer names and birth dates should never be in a subject line.",
             ],
           },
           {
@@ -195,9 +195,9 @@ export const outlookModule2Lessons: Lesson[] = [
         type: "list",
         ordered: true,
         items: [
-          "To billing (keisha.grant@harborline.example), Cc your supervisor: tell Keisha that two patients' insurance cards were unreadable and need to be rescanned when the patients arrive.",
-          "To a referring office (scheduling@riversideimaging.example.com): confirm you received their fax and ask for the appointment time in writing.",
-          "To five patients, without showing their addresses to each other: remind them that the office is closed Monday for a staff training day. Write which line each address goes on.",
+          "To billing (keisha.grant@harborline.example), Cc your supervisor: tell Keisha that two customers' signed contracts were unreadable and need to be rescanned when the customers arrive.",
+          "To a referring office (scheduling@riversideelectric.example.com): confirm you received their fax and ask for the appointment time in writing.",
+          "To five customers, without showing their addresses to each other: remind them that the office is closed Monday for a staff training day. Write which line each address goes on.",
           "For each message, label the To, Cc and Bcc lines, the subject, the greeting, the purpose sentence and the closing.",
         ],
       },
@@ -231,7 +231,7 @@ export const outlookModule2Lessons: Lesson[] = [
           {
             type: "scenario",
             role: "You are answering the morning's messages at the Harborline front desk.",
-            text: "Denise asked six people who can cover Saturday's flu clinic and said to reply to her only. Priya asked you and Luis to reply all so you don't both restock Room 3. An imaging center confirmed an MRI that Raj Patel ordered. Keisha's message is titled just \"Question.\"",
+            text: "Denise asked six people who can cover Saturday's estimate day and said to reply to her only. Priya asked you and Luis to reply all so you don't both restock Room 3. An electrical subcontractor confirmed a panel upgrade that Raj Patel ordered. Keisha's message is titled just \"Question.\"",
             task: "Pick the right response for each message, and leave each thread easier to follow than you found it.",
           },
           {
@@ -241,7 +241,7 @@ export const outlookModule2Lessons: Lesson[] = [
             rows: [
               ["Reply", "Only the person who sent the message", "Your answer matters only to the sender, such as volunteering for a shift"],
               ["Reply all", "The sender and everyone on To and Cc", "Everyone on the thread needs your update, such as \"I restocked Room 3\""],
-              ["Forward", "People you add; the original and its attachments go along", "Someone who wasn't on the message needs it, such as Raj Patel and the MRI confirmation"],
+              ["Forward", "People you add; the original and its attachments go along", "Someone who wasn't on the message needs it, such as Raj Patel and the panel upgrade confirmation"],
             ],
           },
           {
@@ -274,8 +274,8 @@ export const outlookModule2Lessons: Lesson[] = [
             ],
             items: [
               { id: "q1", text: "The office manager asks the whole staff who can work Saturday, and says reply to her only", bucket: "reply" },
-              { id: "q2", text: "Three nurses are deciding together who restocks the supply closet", bucket: "all" },
-              { id: "q3", text: "A lab result notice should go to the ordering physician, who wasn't on it", bucket: "fwd" },
+              { id: "q2", text: "Three crew leads are deciding together who restocks the supply closet", bucket: "all" },
+              { id: "q3", text: "A lab result notice should go to the ordering estimator, who wasn't on it", bucket: "fwd" },
               { id: "q4", text: "Everyone was invited to a lunch and you just want to say thanks", bucket: "reply" },
               { id: "q5", text: "A vendor's delivery date changed and the whole team planning the move needs to know", bucket: "all" },
             ],
@@ -289,23 +289,23 @@ export const outlookModule2Lessons: Lesson[] = [
           {
             type: "list",
             items: [
-              "Change a vague subject when you reply. Click in the subject line and replace \"Question\" with \"RE: Copay amount for Metro Property Management visits\". Your reply and future replies are easier to find.",
+              "Change a vague subject when you reply. Click in the subject line and replace \"Question\" with \"RE: TripFee amount for Metro Property Management visits\". Your reply and future replies are easier to find.",
               "Type your answer above the original message. The original stays below for context.",
-              "When you forward, add a sentence that tells the new reader why they are getting it: \"Raj Patel, Riverside Imaging confirmed the MRI for Thursday at 10:30 AM.\"",
+              "When you forward, add a sentence that tells the new reader why they are getting it: \"Raj Patel, Riverside Electric confirmed the panel upgrade for Thursday at 10:30 AM.\"",
               "Forwarding includes the attachments. Replying does not, so if the other person needs the file back, attach it.",
             ],
           },
           {
             type: "callout",
             variant: "warning",
-            text: "Before you forward, scroll through the whole thread. Earlier messages may contain another patient's information, a private comment, or details the new reader shouldn't have. Delete those parts or start a new message instead.",
+            text: "Before you forward, scroll through the whole thread. Earlier messages may contain another customer's information, a private comment, or details the new reader shouldn't have. Delete those parts or start a new message instead.",
           },
           {
             type: "worked-example",
-            title: "Forwarding an imaging confirmation to a physician",
-            task: "Riverside Imaging confirmed an MRI that Raj Patel ordered. Get the confirmation to her.",
+            title: "Forwarding a work order confirmation to an estimator",
+            task: "Riverside Electric confirmed a panel upgrade that Raj Patel ordered. Get the confirmation to her.",
             steps: [
-              { move: "Select the message and choose Forward.", why: "Raj Patel wasn't on the original, so Reply would only go back to the imaging center." },
+              { move: "Select the message and choose Forward.", why: "Raj Patel wasn't on the original, so Reply would only go back to the electrical subcontractor." },
               { move: "Type Raj Patel in To and pick her from the suggestions.", why: "Picking from the suggestions uses her internal address, so it can't go to the wrong Raj Patel." },
               { move: "Write one sentence with the date and time above the original.", why: "She can act without opening the attachment." },
               { move: "Scroll the thread, then Send.", why: "A quick check that nothing else is in the thread. The PDF goes along automatically." },
@@ -356,7 +356,7 @@ export const outlookModule2Lessons: Lesson[] = [
         ordered: true,
         items: [
           "Do the practice simulation in this lesson until every task is done on the first try.",
-          "For each of these, write whether you would Reply, Reply all or Forward, and why: (a) the office manager asks the whole staff to confirm they read the new HIPAA policy; (b) two coworkers and you are deciding who opens on Saturday; (c) a lab notice belongs to the nurse practitioner; (d) a coworker thanked everyone for a birthday card; (e) a vendor's message to you should go to billing.",
+          "For each of these, write whether you would Reply, Reply all or Forward, and why: (a) the office manager asks the whole staff to confirm they read the new HIPAA policy; (b) two coworkers and you are deciding who opens on Saturday; (c) a lab notice belongs to the crew lead practitioner; (d) a coworker thanked everyone for a birthday card; (e) a vendor's message to you should go to billing.",
           "Write the reply or forward text for (b) and (c), including the subject line you would use.",
         ],
       },
@@ -390,7 +390,7 @@ export const outlookModule2Lessons: Lesson[] = [
           {
             type: "scenario",
             role: "You handle files for the Harborline front desk.",
-            text: "Omar needs to add his name to the flu clinic volunteer schedule, which lives in OneDrive. A supply vendor needs a copy of your quote request. And the draft you started to billing has \"Scan0042.pdf\" attached, which turns out to be the wrong patient's card.",
+            text: "Omar needs to add his name to the estimate day volunteer schedule, which lives in OneDrive. A supply vendor needs a copy of your quote request. And the draft you started to billing has \"Scan0042.pdf\" attached, which turns out to be the wrong customer's card.",
             task: "Send each file the right way, and fix the wrong attachment before it leaves the office.",
           },
           {
@@ -430,7 +430,7 @@ export const outlookModule2Lessons: Lesson[] = [
               { id: "f1", text: "The volunteer schedule everyone on the team updates", bucket: "link" },
               { id: "f2", text: "A signed quote request for an outside vendor", bucket: "copy" },
               { id: "f3", text: "The staff phone list that HR keeps current", bucket: "link" },
-              { id: "f4", text: "The final, approved patient handout for a printer", bucket: "copy" },
+              { id: "f4", text: "The final, approved customer handout for a printer", bucket: "copy" },
               { id: "f5", text: "A large training video for coworkers", bucket: "link" },
             ],
             explanation: "Links keep one shared, up-to-date file and keep messages small. Copies suit outside recipients and final versions that shouldn't change.",
@@ -446,14 +446,14 @@ export const outlookModule2Lessons: Lesson[] = [
               "Attach first, then write. If you write \"the form is attached\" and forget the file, you have to send a second, apologetic message.",
               "Look at every attachment tile before you send. To remove one, select the X on its tile.",
               "Name files so the reader knows what they are: \"Supply Quote Request.docx\", not \"Document1.docx\" or \"Scan0042.pdf\".",
-              "Open a scanned file before attaching it to make sure it is the right patient and the right page.",
+              "Open a scanned file before attaching it to make sure it is the right customer and the right page.",
               "A file stored in OneDrive can be shared as a link even when it is too large to attach as a copy.",
             ],
           },
           {
             type: "callout",
             variant: "warning",
-            text: "Attaching the wrong patient's document is one of the most common ways patient information goes to the wrong person. If you catch it in a draft, remove the file. If you already sent it, tell your supervisor right away; your practice has a process for possible privacy incidents.",
+            text: "Attaching the wrong customer's document is one of the most common ways customer information goes to the wrong person. If you catch it in a draft, remove the file. If you already sent it, tell your supervisor right away; your practice has a process for possible privacy incidents.",
           },
         ],
       },
@@ -480,7 +480,7 @@ export const outlookModule2Lessons: Lesson[] = [
             correctIndex: 1,
             explanation: "Remove the wrong attachment with the X on its tile, attach the correct file, and check again before sending.",
             optionRationales: [
-              "Sending the wrong file can expose another patient's information.",
+              "Sending the wrong file can expose another customer's information.",
               "Correct.",
               "You can fix the draft; there's no need to start over.",
               "Renaming doesn't change what is in the file.",
@@ -523,7 +523,7 @@ export const outlookModule2Lessons: Lesson[] = [
       "Create a signature in new Outlook from Settings › Accounts › Signatures",
       "Choose which signature Outlook adds to new messages and to replies and forwards",
       "Insert a signature by hand from the Message tab",
-      "Decide what belongs in a professional medical office signature",
+      "Decide what belongs in a professional construction office signature",
     ],
     duration: "14 min",
     videoUrl: "https://www.youtube.com/embed/oO8F3rcMK9k",
@@ -750,7 +750,7 @@ export const outlookModule2Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "Recall is not a safety net for patient information. If a message with patient information goes to the wrong person, tell your supervisor right away, even if you try a recall. Undo send and checking the To line before you select Send prevent the problem in the first place.",
+            text: "Recall is not a safety net for customer information. If a message with customer information goes to the wrong person, tell your supervisor right away, even if you try a recall. Undo send and checking the To line before you select Send prevent the problem in the first place.",
           },
           {
             type: "callout",
@@ -766,7 +766,7 @@ export const outlookModule2Lessons: Lesson[] = [
               { id: "t1", text: "Undo send", match: "You notice a typo one second after selecting Send" },
               { id: "t2", text: "Schedule send", match: "You finish a reply at 9:45 PM that shouldn't arrive until morning" },
               { id: "t3", text: "Recall Message", match: "A coworker in your office got a message meant for someone else, and hasn't opened it" },
-              { id: "t4", text: "Tell your supervisor", match: "Patient information went to an outside address by mistake" },
+              { id: "t4", text: "Tell your supervisor", match: "Customer information went to an outside address by mistake" },
             ],
             explanation: "Undo send covers the first seconds. Schedule send controls timing. Recall can help only inside your organization. A privacy mistake always goes to your supervisor.",
           },
@@ -790,7 +790,7 @@ export const outlookModule2Lessons: Lesson[] = [
           },
           {
             type: "knowledge-check",
-            question: "You sent a message to a patient's Gmail address by mistake. Will recall work?",
+            question: "You sent a message to a customer's Gmail address by mistake. Will recall work?",
             options: ["Yes, always", "Only if they haven't opened it", "No; recall only works inside your organization", "Only if you recall it within an hour"],
             correctIndex: 2,
             explanation: "Recall needs both people to have Microsoft 365 work or school accounts in the same organization. Report the mistake to your supervisor.",

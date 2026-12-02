@@ -5,7 +5,7 @@ import { teamsDoc, typeAll, type TeamsDoc, type TeamsTeam } from "@/components/s
  * Shared fixtures for the Microsoft Teams course: Harborline Builders
  * Associates (fictional), the same staff as the OneDrive and Outlook
  * courses, and a work Teams account. Sims build on `harborline({ ... })`.
- * No real patients: messages refer to "the 10:30 patient", never a name.
+ * No real customers: messages refer to "the 10:30 customer", never a name.
  */
 
 export const TODAY = "2026-10-21";
@@ -13,14 +13,14 @@ export const DOMAIN = "harborlinebuilders.example";
 
 export const PEOPLE: TeamsDoc["people"] = [
   { id: "p-maria", name: "Maria Santos", title: "Office Manager", email: `msantos@${DOMAIN}`, presence: "Available" },
-  { id: "p-shah", name: "Priya Shah", title: "Physician", email: `pshah@${DOMAIN}`, presence: "Busy" },
-  { id: "p-kevin", name: "Kevin Patel", title: "Billing Specialist", email: `kpatel@${DOMAIN}`, presence: "Available" },
-  { id: "p-tasha", name: "Tasha Greene", title: "Medical Assistant", email: `tgreene@${DOMAIN}`, presence: "Available" },
+  { id: "p-shah", name: "Priya Shah", title: "Estimator", email: `pshah@${DOMAIN}`, presence: "Busy" },
+  { id: "p-kevin", name: "Kevin Patel", title: "Billing Subcontractor", email: `kpatel@${DOMAIN}`, presence: "Available" },
+  { id: "p-tasha", name: "Tasha Greene", title: "Crew Lead", email: `tgreene@${DOMAIN}`, presence: "Available" },
   { id: "p-luis", name: "Luis Ortega", title: "IT Coordinator", email: `lortega@${DOMAIN}`, presence: "Be right back" },
   { id: "p-renee", name: "Renee Walker", title: "Practice Administrator", email: `rwalker@${DOMAIN}`, presence: "Do not disturb" },
   { id: "p-omar", name: "Omar Haddad", title: "Front Desk Associate", email: `ohaddad@${DOMAIN}`, presence: "Available" },
   { id: "p-jen", name: "Jen Cole", title: "Temporary Receptionist", email: `jcole@${DOMAIN}`, presence: "Away" },
-  { id: "p-marcus", name: "Marcus Bell", title: "Registered Nurse", email: `mbell@${DOMAIN}`, presence: "In a meeting" },
+  { id: "p-marcus", name: "Marcus Bell", title: "Lead Carpenter", email: `mbell@${DOMAIN}`, presence: "In a meeting" },
 ];
 
 export const FRONT_OFFICE: TeamsTeam = {
@@ -32,21 +32,21 @@ export const FRONT_OFFICE: TeamsTeam = {
       id: "ch-fo-gen",
       name: "General",
       posts: [
-        { id: "m-fo1", from: "p-maria", time: "Mon 8:02 AM", subject: "Welcome to the Front Office team", text: "This team is for the front desk, scheduling, and billing questions. Please keep patient details out of channels. Use the EHR for anything about a specific patient.", replies: [] },
+        { id: "m-fo1", from: "p-maria", time: "Mon 8:02 AM", subject: "Welcome to the Front Office team", text: "This team is for the front desk, scheduling, and billing questions. Please keep customer details out of channels. Use JobTrack for anything about a specific customer.", replies: [] },
       ],
     },
     {
       id: "ch-sched",
       name: "Scheduling",
       posts: [
-        { id: "m-s1", from: "p-maria", time: "8:41 AM", text: "Priya Shah is out Friday afternoon. Please move her 1:00 to 4:00 PM appointments to Monday or to Dr. Bell's open slots.", replies: [{ id: "m-s1r1", from: "p-omar", time: "8:55 AM", text: "I'll start on the 1:00 and 1:30 calls." }] },
-        { id: "m-s2", from: "p-omar", time: "9:01 AM", text: "The new-patient intake packet is updated in the Shared tab. Let me know if anything is missing.", replies: [] },
+        { id: "m-s1", from: "p-maria", time: "8:41 AM", text: "Priya Shah is out Friday afternoon. Please move her 1:00 to 4:00 PM appointments to Monday or to Marcus Bell's open slots.", replies: [{ id: "m-s1r1", from: "p-omar", time: "8:55 AM", text: "I'll start on the 1:00 and 1:30 calls." }] },
+        { id: "m-s2", from: "p-omar", time: "9:01 AM", text: "The new-customer intake packet is updated in the Shared tab. Let me know if anything is missing.", replies: [] },
       ],
     },
     {
       id: "ch-billing",
       name: "Billing Questions",
-      posts: [{ id: "m-b1", from: "p-kevin", time: "Yesterday", text: "Reminder: copays are collected at check-in, not check-out. The copay quick reference is in the Shared tab.", replies: [] }],
+      posts: [{ id: "m-b1", from: "p-kevin", time: "Yesterday", text: "Reminder: trip fees are collected at check-in, not check-out. The trip fee quick reference is in the Shared tab.", replies: [] }],
     },
   ],
 };
@@ -65,13 +65,13 @@ export const ALL_STAFF: TeamsTeam = {
 export const DISCOVER: TeamsTeam[] = [
   {
     id: "t-pec",
-    name: "Patient Experience Committee",
+    name: "Customer Experience Committee",
     color: "#c239b3",
     description: "Ideas that make visits smoother: wait times, signage, reminders.",
     members: 9,
     channels: [
       { id: "ch-pec-gen", name: "General", posts: [{ id: "m-p1", from: "p-maria", time: "Oct 12", text: "Welcome! New members, please introduce yourself in a reply to this post.", replies: [{ id: "m-p1r1", from: "p-tasha", time: "Oct 13", text: "Hi all, Tasha from clinical. Glad to help with check-in ideas." }] }] },
-      { id: "ch-pec-ideas", name: "Ideas", posts: [{ id: "m-p2", from: "p-omar", time: "Oct 15", text: "Could we text patients when the provider is running late?", replies: [] }] },
+      { id: "ch-pec-ideas", name: "Ideas", posts: [{ id: "m-p2", from: "p-omar", time: "Oct 15", text: "Could we text customers when the estimator is running late?", replies: [] }] },
     ],
   },
   { id: "t-wellness", name: "Staff Wellness Club", color: "#13a10e", description: "Walking groups, healthy recipes, and stretch breaks.", members: 22, channels: [{ id: "ch-well-gen", name: "General", posts: [] }] },
@@ -105,7 +105,7 @@ export function harborline(extra: Partial<TeamsDoc> = {}): TeamsDoc {
         ],
       },
       { id: "c-tasha", members: ["p-tasha"], messages: [{ id: "m-ta1", from: "p-tasha", time: "Yesterday", text: "Thanks for restocking the intake clipboards!" }] },
-      { id: "c-kevin", members: ["p-kevin"], messages: [{ id: "m-ke1", from: "p-kevin", time: "Mon", text: "The copay quick reference is updated in Billing Questions." }] },
+      { id: "c-kevin", members: ["p-kevin"], messages: [{ id: "m-ke1", from: "p-kevin", time: "Mon", text: "The trip fee quick reference is updated in Billing Questions." }] },
       {
         id: "c-lunch",
         title: "Front Desk Lunch Orders",
@@ -116,17 +116,17 @@ export function harborline(extra: Partial<TeamsDoc> = {}): TeamsDoc {
     ],
     teams: [FRONT_OFFICE, ALL_STAFF],
     files: [
-      { id: "f-proc", name: "Front Desk Procedures.docx", folder: "root", modified: "Oct 14", modifiedBy: "Alex Morgan", sharing: "Private", preview: "1. Greet every patient within 30 seconds.\n2. Confirm the appointment and insurance.\n3. Collect the copay at check-in." },
-      { id: "f-hire", name: "New Hire Checklist.docx", folder: "root", modified: "Oct 9", modifiedBy: "Alex Morgan", sharing: "Private", preview: "Badge, email account, Teams sign-in, EHR training, privacy training." },
+      { id: "f-proc", name: "Front Desk Procedures.docx", folder: "root", modified: "Oct 14", modifiedBy: "Alex Morgan", sharing: "Private", preview: "1. Greet every customer within 30 seconds.\n2. Confirm the appointment and insurance.\n3. Collect the trip fee at check-in." },
+      { id: "f-hire", name: "New Hire Checklist.docx", folder: "root", modified: "Oct 9", modifiedBy: "Alex Morgan", sharing: "Private", preview: "Badge, email account, Teams sign-in, JobTrack training, privacy training." },
       { id: "f-script", name: "Reminder Call Script.docx", folder: "root", modified: "Oct 2", modifiedBy: "Alex Morgan", sharing: "Private", preview: "Hello, this is Harborline Builders calling to confirm an appointment..." },
       { id: "teams-chat-files", name: "Microsoft Teams Chat Files", folder: "root", isFolder: true, modified: "Oct 20", modifiedBy: "Alex Morgan", sharing: "Private" },
-      { id: "f-sched", name: "Provider Schedule - November.xlsx", folder: "ch:ch-sched", modified: "Yesterday", modifiedBy: "Maria Santos", preview: "Provider, Date, Morning, Afternoon, Notes" },
-      { id: "f-intake", name: "New Patient Intake Packet.pdf", folder: "ch:ch-sched", modified: "Today", modifiedBy: "Omar Haddad", preview: "Welcome letter, registration form, privacy notice acknowledgment, insurance card copy." },
-      { id: "f-copay", name: "Copay Quick Reference.pdf", folder: "ch:ch-billing", modified: "Mon", modifiedBy: "Kevin Patel", preview: "Collect copays at check-in. Accept card, cash, or check." },
+      { id: "f-sched", name: "Estimator Schedule - November.xlsx", folder: "ch:ch-sched", modified: "Yesterday", modifiedBy: "Maria Santos", preview: "Estimator, Date, Morning, Afternoon, Notes" },
+      { id: "f-intake", name: "New Customer Intake Packet.pdf", folder: "ch:ch-sched", modified: "Today", modifiedBy: "Omar Haddad", preview: "Welcome letter, registration form, privacy notice acknowledgment, signed contract copy." },
+      { id: "f-trip fee", name: "TripFee Quick Reference.pdf", folder: "ch:ch-billing", modified: "Mon", modifiedBy: "Kevin Patel", preview: "Collect trip fees at check-in. Accept card, cash, or check." },
       { id: "f-phones", name: "Front Desk Phone List.xlsx", folder: "ch:ch-fo-gen", modified: "Oct 1", modifiedBy: "Maria Santos" },
     ],
     localFiles: [
-      { name: "Flu Clinic Flyer.pdf", size: "420 KB" },
+      { name: "Estimate Day Flyer.pdf", size: "420 KB" },
       { name: "Holiday Coverage Schedule.xlsx", size: "31 KB" },
       { name: "Lobby Wait Times - October.xlsx", size: "18 KB" },
     ],
@@ -134,7 +134,7 @@ export function harborline(extra: Partial<TeamsDoc> = {}): TeamsDoc {
     discover: DISCOVER,
     devices: DEVICES,
     av: { camera: true, mic: true },
-    windows: ["Provider Schedule - November.xlsx - Excel", "Front Desk Procedures.docx - Word", "Microsoft Edge"],
+    windows: ["Estimator Schedule - November.xlsx - Excel", "Front Desk Procedures.docx - Word", "Microsoft Edge"],
     ...extra,
   };
 }

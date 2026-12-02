@@ -15,7 +15,7 @@ export const module5Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "The front desk at Harborline Builders checks in 40 to 60 patients a day. Each check-in means typing a name, a date of birth, an insurance member ID, and visit details. Suppose a check-in takes about 60 words of typing. At 25 words per minute (WPM), that is about 2.4 minutes of typing; at 50 WPM, about 1.2 minutes. Across 50 check-ins, the difference is about an hour a day. Speed is only half of it: a hunt-and-peck typist looks down for every key and has to find their place on the screen again after each glance, which is exactly when digits get swapped. A touch typist keeps their eyes on the screen and the source document and catches mistakes as they happen.",
+            text: "The front desk at Harborline Builders checks in 40 to 60 customers a day. Each check-in means typing a name, a date of birth, an insurance member ID, and visit details. Suppose a check-in takes about 60 words of typing. At 25 words per minute (WPM), that is about 2.4 minutes of typing; at 50 WPM, about 1.2 minutes. Across 50 check-ins, the difference is about an hour a day. Speed is only half of it: a hunt-and-peck typist looks down for every key and has to find their place on the screen again after each glance, which is exactly when digits get swapped. A touch typist keeps their eyes on the screen and the source document and catches mistakes as they happen.",
           },
         ],
       },
@@ -87,7 +87,7 @@ export const module5Lessons: Lesson[] = [
             items: [
               "Accuracy before speed. In the early stages, focus on pressing the correct key with the correct finger, not on going fast. Speed comes as accuracy becomes automatic, while practicing faster than you can type accurately builds the wrong habits. Aim for 95% accuracy or better before you push for speed; the Typing Lab's key lessons do not pass a drill below 95%.",
               "Short, regular sessions work better than occasional long ones. Twenty minutes of focused practice on most days builds skill faster than one three-hour session a week. At Harborline Builders, new staff practice for a few minutes at the start of each shift.",
-              "Practice in the Typing Lab. BEOC Digital's Typing Lab has 28 key lessons that start at the home row and add a few keys at a time, 1- to 5-minute timed tests with medical office passages, and workplace drills for data entry, the numeric keypad, and medical terms. It saves your progress in your browser, so you can see your improvement over time, and nothing you type is sent anywhere.",
+              "Practice in the Typing Lab. BEOC Digital's Typing Lab has 28 key lessons that start at the home row and add a few keys at a time, 1- to 5-minute timed tests with construction office passages, and workplace drills for data entry, the numeric keypad, and trade terms. It saves your progress in your browser, so you can see your improvement over time, and nothing you type is sent anywhere.",
               "Resist looking at the keyboard. This is the hardest discipline and the most important. Every glance down breaks the eye-to-screen flow that makes typing efficient. If you feel lost, stop, find the bumps on F and J by feel, and continue. The urge to look fades with practice.",
             ],
           },
@@ -116,7 +116,7 @@ export const module5Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "Typing errors in patient records have real consequences. A transposed digit in a date of birth can get an insurance claim denied, and a misspelled medication name in a note can affect patient care. As your speed grows, never trade accuracy for speed in clinical data entry. A typo in a practice letter is a minor embarrassment; a typo in a patient record can become a medical error. Accuracy always comes first in EHR and billing systems.",
+            text: "Typing errors in customer records have real consequences. A transposed digit in a date of birth can get an insurance claim denied, and a misspelled medication name in a note can affect customer care. As your speed grows, never trade accuracy for speed in clinical data entry. A typo in a practice letter is a minor embarrassment; a typo in a customer record can become a medical error. Accuracy always comes first in JobTrack and billing systems.",
           },
         ],
       },
@@ -125,7 +125,7 @@ export const module5Lessons: Lesson[] = [
         blocks: [
           {
             type: "tip",
-            text: "AI Task: Ask an AI assistant such as Microsoft Copilot or ChatGPT: 'Design a 30-day touch typing practice plan for a medical office assistant who is a beginner typist. I practice in a typing lab with key lessons (home row, top row, bottom row, numbers, then Shift and punctuation), 1- to 5-minute timed tests, and data entry drills. Include daily practice time, which keys to focus on each week, and realistic net WPM and accuracy goals.' Compare the plan's goals with your own Typing Lab results and adjust them.",
+            text: "AI Task: Ask an AI assistant such as Microsoft Copilot or ChatGPT: 'Design a 30-day touch typing practice plan for a construction office assistant who is a beginner typist. I practice in a typing lab with key lessons (home row, top row, bottom row, numbers, then Shift and punctuation), 1- to 5-minute timed tests, and data entry drills. Include daily practice time, which keys to focus on each week, and realistic net WPM and accuracy goals.' Compare the plan's goals with your own Typing Lab results and adjust them.",
           },
         ],
       },
@@ -160,7 +160,7 @@ export const module5Lessons: Lesson[] = [
         items: [
           "Take a 1-minute timed test in the Typing Lab (Timed Tests, 1 min). This is your starting point. Enter your name and print or save the results page.",
           "Work through the home row key lessons in order, Lesson 1 (F and J) through Lesson 6 (Home row review). A drill passes at 95% accuracy. Do not skip ahead, and do not look down.",
-          "In Word or Notepad, type these entries five times each without looking at the keys: your name, the phrase 'Harborline Builders,' and the sentence 'Patient appointment confirmed for Tuesday at 10:30 AM.'",
+          "In Word or Notepad, type these entries five times each without looking at the keys: your name, the phrase 'Harborline Builders,' and the sentence 'Customer appointment confirmed for Tuesday at 10:30 AM.'",
           "Take another 1-minute timed test and print or save the results. Write a 2-sentence reflection on what changed and what you want to improve.",
         ],
       },
@@ -197,7 +197,7 @@ export const module5Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "The front desk at Harborline Builders moves between the EHR, Outlook, Word, and a web browser all day. Every trip from the keyboard to the mouse and back takes a second or two, and those seconds add up across hundreds of small edits, copies, and window switches. Keyboard shortcuts keep your hands on the keys and your eyes on the screen. This lesson teaches the shortcuts that matter most for the tasks you will actually perform every day.",
+            text: "The front desk at Harborline Builders moves between JobTrack, Outlook, Word, and a web browser all day. Every trip from the keyboard to the mouse and back takes a second or two, and those seconds add up across hundreds of small edits, copies, and window switches. Keyboard shortcuts keep your hands on the keys and your eyes on the screen. This lesson teaches the shortcuts that matter most for the tasks you will actually perform every day.",
           },
         ],
       },
@@ -230,9 +230,9 @@ export const module5Lessons: Lesson[] = [
           {
             type: "list",
             items: [
-              "Alt+Tab (Switch windows): hold Alt and press Tab to cycle through open windows; release Alt when the one you want is highlighted. It is the fastest way to move between the EHR, Outlook, and Word without touching the mouse.",
+              "Alt+Tab (Switch windows): hold Alt and press Tab to cycle through open windows; release Alt when the one you want is highlighted. It is the fastest way to move between JobTrack, Outlook, and Word without touching the mouse.",
               "Windows logo key+D (Show desktop): hides all open windows to show the desktop. Press it again to bring them back.",
-              "Windows logo key+L (Lock): locks your computer immediately; your password is needed to get back in. Use it every time you leave your workstation, even briefly. At Harborline Builders, an unattended, unlocked screen showing a patient record is a privacy risk.",
+              "Windows logo key+L (Lock): locks your computer immediately; your password is needed to get back in. Use it every time you leave your workstation, even briefly. At Harborline Builders, an unattended, unlocked screen showing a customer record is a privacy risk.",
               "Ctrl+W (Close tab): closes the current tab in Microsoft Edge or Google Chrome without closing the whole browser. In many other programs, it closes the current document.",
               "Windows logo key+number (1-9): opens the app pinned to the taskbar in that position, or switches to it if it is already open. If Outlook is the first pinned app and Word the second, Windows+1 opens Outlook and Windows+2 opens Word.",
             ],
@@ -244,7 +244,7 @@ export const module5Lessons: Lesson[] = [
         blocks: [
           {
             type: "paragraph",
-            text: "These shortcuts speed up moving and selecting in any text: email, Word documents, EHR text fields, and web forms:",
+            text: "These shortcuts speed up moving and selecting in any text: email, Word documents, JobTrack text fields, and web forms:",
           },
           {
             type: "list",
@@ -278,7 +278,7 @@ export const module5Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "Windows logo key+L should become the most automatic of all your keyboard habits at Harborline Builders. Every time you stand up from your workstation, to help a patient at the window, answer a phone across the room, or grab something from the printer, lock your screen first. A patient record left visible on an unlocked, unattended screen exposes protected health information even if no one happens to look. Make Windows+L as automatic as standing up.",
+            text: "Windows logo key+L should become the most automatic of all your keyboard habits at Harborline Builders. Every time you stand up from your workstation, to help a customer at the window, answer a phone across the room, or grab something from the printer, lock your screen first. A customer record left visible on an unlocked, unattended screen exposes protected health information even if no one happens to look. Make Windows+L as automatic as standing up.",
           },
         ],
       },
@@ -287,7 +287,7 @@ export const module5Lessons: Lesson[] = [
         blocks: [
           {
             type: "tip",
-            text: "AI Task: Ask an AI assistant such as Microsoft Copilot or ChatGPT: 'Create a keyboard shortcut reference card for a medical office assistant who uses Windows 11, Microsoft Outlook, Microsoft Word, Microsoft Excel, and Microsoft Edge or Google Chrome daily. Group shortcuts by category (Universal, Windows, Outlook, Word, Excel, Browser) and format it as a printable one-page reference.' Check every shortcut it lists against this lesson or Microsoft's support pages before you rely on it, then keep the card at your workstation.",
+            text: "AI Task: Ask an AI assistant such as Microsoft Copilot or ChatGPT: 'Create a keyboard shortcut reference card for a construction office assistant who uses Windows 11, Microsoft Outlook, Microsoft Word, Microsoft Excel, and Microsoft Edge or Google Chrome daily. Group shortcuts by category (Universal, Windows, Outlook, Word, Excel, Browser) and format it as a printable one-page reference.' Check every shortcut it lists against this lesson or Microsoft's support pages before you rely on it, then keep the card at your workstation.",
           },
         ],
       },
@@ -296,11 +296,11 @@ export const module5Lessons: Lesson[] = [
         blocks: [
           {
             type: "knowledge-check",
-            question: "You are working with a patient record in the EHR and need to lock your computer right away because you are stepping away from the desk. What is the fastest way?",
+            question: "You are working with a customer record in JobTrack and need to lock your computer right away because you are stepping away from the desk. What is the fastest way?",
             options: [
               "Ctrl+Alt+Delete, then select Lock",
               "Windows logo key+L",
-              "Alt+Tab to switch away from the patient record",
+              "Alt+Tab to switch away from the customer record",
               "Ctrl+W to close the window",
             ],
             correctIndex: 1,
@@ -336,7 +336,7 @@ export const module5Lessons: Lesson[] = [
     slug: "data-entry-accuracy",
     title: "Data Entry Best Practices",
     description:
-      "Master the accuracy, consistency, and verification habits that make data entry in a medical office reliable and error-free.",
+      "Master the accuracy, consistency, and verification habits that make data entry in a construction office reliable and error-free.",
     duration: "15 min",
     videoUrl: "https://www.youtube.com/embed/mnUsaQ5px7M",
     sections: [
@@ -346,23 +346,23 @@ export const module5Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "A billing staff member at Harborline Builders submitted an insurance claim for patient John R. Martin, but the date of birth in his registration read January 12 instead of January 21. The insurance company denied the claim because the date did not match its records. The billing team had to find the mistake, correct the registration, and send a corrected claim, and the payment was delayed for weeks. The error took seconds to make and hours to fix. This lesson teaches the habits that stop errors like this before they are saved.",
+            text: "A billing staff member at Harborline Builders submitted an insurance claim for customer John R. Martin, but the date of birth in his registration read January 12 instead of January 21. The insurance company denied the claim because the date did not match its records. The billing team had to find the mistake, correct the registration, and send a corrected claim, and the payment was delayed for weeks. The error took seconds to make and hours to fix. This lesson teaches the habits that stop errors like this before they are saved.",
           },
         ],
       },
       {
-        heading: "Accuracy First: The Medical Office Standard",
+        heading: "Accuracy First: The Construction Office Standard",
         blocks: [
           {
             type: "paragraph",
-            text: "In casual typing, a small error rate is acceptable. In a medical office, accurate data is a clinical and financial requirement, because errors in patient records, billing, and scheduling have real consequences:",
+            text: "In casual typing, a small error rate is acceptable. In a construction office, accurate data is a clinical and financial requirement, because errors in customer records, billing, and scheduling have real consequences:",
           },
           {
             type: "list",
             items: [
               "Double-check every number. Numbers are the most error-prone data in manual entry because transpositions (12 instead of 21) are easy to make and hard to spot. Read each number back against the source document before you move to the next field. It takes three seconds and can save hours.",
-              "Verify the spelling of names. A patient named 'Gonzalez' entered as 'Gonzales' will not match the insurance company's records, and the claim can be rejected. Confirm the spelling of patient, provider, and medication names against the official source: the insurance card, the photo ID, or the prescription.",
-              "Copy and paste long codes when you can. Insurance member IDs and authorization numbers are often long strings of letters and digits. (A provider's NPI, the National Provider Identifier, is always 10 digits.) If the code is available digitally, copying it removes the chance of a typing error.",
+              "Verify the spelling of names. A customer named 'Gonzalez' entered as 'Gonzales' will not match the insurance company's records, and the claim can be rejected. Confirm the spelling of customer, estimator, and medication names against the official source: the signed contract, the photo ID, or the prescription.",
+              "Copy and paste long codes when you can. Insurance member IDs and authorization numbers are often long strings of letters and digits. (An estimator's NPI, the National Estimator Identifier, is always 10 digits.) If the code is available digitally, copying it removes the chance of a typing error.",
               "Enter data once and reuse it. If the same insurance ID must appear in three fields, enter it once and copy it to the others instead of retyping it three times. Data entered once stays consistent.",
             ],
           },
@@ -378,17 +378,17 @@ export const module5Lessons: Lesson[] = [
           {
             type: "list",
             items: [
-              "Gather all source documents before you start. For a new patient registration, that means the photo ID, the insurance card, and the completed intake form. Starting with missing information leads to guessing, interruptions, and half-filled forms.",
-              "Work left to right and top to bottom through every form. EHR and billing screens are designed to be completed in order, and jumping around makes it easy to skip a required field. If you cannot fill a field yet, flag it clearly and come back to it.",
-              "Read it back. After entering critical data (patient ID, date of birth, procedure code, medication), stop and read every field back against the source document before you save. This one habit catches most data entry errors.",
-              "Use the Tab key. In most forms and EHR systems, Tab moves to the next field and Shift+Tab moves back. Tab-driven entry is faster than clicking and keeps your hands in typing position.",
+              "Gather all source documents before you start. For a new customer registration, that means the photo ID, the signed contract, and the completed intake form. Starting with missing information leads to guessing, interruptions, and half-filled forms.",
+              "Work left to right and top to bottom through every form. JobTrack and billing screens are designed to be completed in order, and jumping around makes it easy to skip a required field. If you cannot fill a field yet, flag it clearly and come back to it.",
+              "Read it back. After entering critical data (customer ID, date of birth, procedure code, medication), stop and read every field back against the source document before you save. This one habit catches most data entry errors.",
+              "Use the Tab key. In most forms and JobTrack systems, Tab moves to the next field and Shift+Tab moves back. Tab-driven entry is faster than clicking and keeps your hands in typing position.",
             ],
           },
           {
             type: "link",
             href: "/typing-lab/drills/data-entry",
-            label: "Practice it: Typing Lab, patient registration data entry",
-            description: "Copy five fictional patients from an intake form and insurance card into a registration screen, with a read-back check on every record.",
+            label: "Practice it: Typing Lab, customer registration data entry",
+            description: "Copy five fictional customers from an intake form and signed contract into a registration screen, with a read-back check on every record.",
           },
         ],
       },
@@ -402,7 +402,7 @@ export const module5Lessons: Lesson[] = [
           {
             type: "list",
             items: [
-              "In the EHR, follow your office's correction process. The history of changes is part of the medical record, so clinical systems usually do not let you simply overwrite patient data. The typical process adds a correction, marks the original entry as corrected, and records who made the change and when.",
+              "In JobTrack, follow your office's correction process. The history of changes is part of the job file, so job systems usually do not let you simply overwrite customer data. The typical process adds a correction, marks the original entry as corrected, and records who made the change and when.",
               "For billing, a corrected claim replaces the original claim; it is not a second claim. Check with your billing supervisor before sending one so it is processed correctly and does not create a duplicate charge.",
               "Report corrections you discover. If you find an error someone else made, do not fix it silently. Tell your supervisor what was wrong and what you changed. This creates an audit trail and can reveal a training need or a system problem.",
             ],
@@ -415,7 +415,7 @@ export const module5Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "Accurate data entry in a medical office is a patient safety issue, not just an efficiency issue. A wrong medication dose, a missing allergy, or a transposed date of birth can harm a patient and create liability for the practice. If you are not sure an entry is correct, do not guess and move on. Stop, verify, and ask your supervisor. An incomplete record that you flag for follow-up is far better than a complete record with a wrong value.",
+            text: "Accurate data entry in a construction office is a customer safety issue, not just an efficiency issue. A wrong medication dose, a missing allergy, or a transposed date of birth can harm a customer and create liability for the practice. If you are not sure an entry is correct, do not guess and move on. Stop, verify, and ask your supervisor. An incomplete record that you flag for follow-up is far better than a complete record with a wrong value.",
           },
         ],
       },
@@ -424,7 +424,7 @@ export const module5Lessons: Lesson[] = [
         blocks: [
           {
             type: "tip",
-            text: "AI Task: Ask an AI assistant such as Microsoft Copilot or ChatGPT: 'Create a data entry quality checklist for a medical office front desk assistant. Include separate sections for patient registration, insurance information, appointment scheduling, and billing codes, with 3 to 5 specific verification steps in each.' Edit the checklist to match what you learned in this lesson and keep it at your workstation.",
+            text: "AI Task: Ask an AI assistant such as Microsoft Copilot or ChatGPT: 'Create a data entry quality checklist for a construction office front desk assistant. Include separate sections for customer registration, insurance information, appointment scheduling, and billing codes, with 3 to 5 specific verification steps in each.' Edit the checklist to match what you learned in this lesson and keep it at your workstation.",
           },
         ],
       },
@@ -433,11 +433,11 @@ export const module5Lessons: Lesson[] = [
         blocks: [
           {
             type: "knowledge-check",
-            question: "You just entered a patient's 12-digit insurance member ID into the EHR. What should you do next?",
+            question: "You just entered a customer's 12-digit insurance member ID into JobTrack. What should you do next?",
             options: [
               "Move to the next field immediately to save time",
-              "Ask the patient to read the ID aloud again",
-              "Read the entered ID back against the insurance card before moving to the next field",
+              "Ask the customer to read the ID aloud again",
+              "Read the entered ID back against the signed contract before moving to the next field",
               "Copy the ID to your clipboard for later use",
             ],
             correctIndex: 2,
@@ -455,7 +455,7 @@ export const module5Lessons: Lesson[] = [
         type: "list",
         ordered: true,
         items: [
-          "Open the Typing Lab's patient registration data entry drill. Enter all five records from the intake form and insurance card, using Tab to move between fields. Read every field back, then check each record.",
+          "Open the Typing Lab's customer registration data entry drill. Enter all five records from the intake form and signed contract, using Tab to move between fields. Read every field back, then check each record.",
           "Look at the fields marked ✗ on your first check. For each one, write one sentence about what caused it (a swapped digit, a capital letter, a skipped field, a misread name).",
           "Enter your name on the results screen and print or save the results page.",
           "Write a 3-step Data Entry Verification Protocol for Harborline Builders (one sentence per step) and save it as 'DataEntry_Protocol.docx'.",
@@ -464,7 +464,7 @@ export const module5Lessons: Lesson[] = [
       {
         type: "link",
         href: "/typing-lab/drills/data-entry",
-        label: "Open the Typing Lab: patient registration data entry",
+        label: "Open the Typing Lab: customer registration data entry",
       },
       {
         type: "callout",
@@ -478,7 +478,7 @@ export const module5Lessons: Lesson[] = [
     slug: "typing-speed-practice",
     title: "Speed and Accuracy: Building Your Typing Skills",
     description:
-      "Learn how typing speed is measured, then use structured practice to raise your speed while keeping the accuracy a medical office requires.",
+      "Learn how typing speed is measured, then use structured practice to raise your speed while keeping the accuracy a construction office requires.",
     duration: "20 min",
     videoUrl: "https://www.youtube.com/embed/mzX2ClRSLTY",
     sections: [
@@ -488,7 +488,7 @@ export const module5Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "Harborline Builders tracks how long each patient registration takes. When the office manager compared the front desk staff, the quickest registrations did not come from the people who typed in fast bursts and then went back to fix mistakes. They came from steady typists who rarely needed a correction. This lesson shows you how employers measure typing, and how to practice so that your speed and your accuracy both go up.",
+            text: "Harborline Builders tracks how long each customer registration takes. When the office manager compared the front desk staff, the quickest registrations did not come from the people who typed in fast bursts and then went back to fix mistakes. They came from steady typists who rarely needed a correction. This lesson shows you how employers measure typing, and how to practice so that your speed and your accuracy both go up.",
           },
         ],
       },
@@ -514,14 +514,14 @@ export const module5Lessons: Lesson[] = [
             items: [
               "Net WPM is the number employers ask for. When a job application or an employment typing test asks for your typing speed, give your net WPM and your accuracy. Net WPM already takes off the errors you left behind, so it measures usable work.",
               "Requirements vary by employer. For example, U.S. federal job postings for office and clerical jobs often define a qualified typist as someone who can type 40 words per minute on a 5-minute sample with three or fewer errors. Private employers set their own requirements, so read each job posting.",
-              "Accuracy matters more than raw speed. 60 WPM is about 300 keystrokes a minute; at 90% accuracy, that is about 30 wrong characters every minute to find and fix. At 45 WPM with 99% accuracy, it is about 2. In a patient record, the slower, accurate typist produces far better work.",
+              "Accuracy matters more than raw speed. 60 WPM is about 300 keystrokes a minute; at 90% accuracy, that is about 30 wrong characters every minute to find and fix. At 45 WPM with 99% accuracy, it is about 2. In a customer record, the slower, accurate typist produces far better work.",
             ],
           },
           {
             type: "link",
             href: "/typing-lab/tests",
             label: "Take a timed test in the Typing Lab",
-            description: "1, 2, 3, or 5 minutes, with medical office, front desk, customer service, and email passages. The results screen shows the math.",
+            description: "1, 2, 3, or 5 minutes, with construction office, front desk, customer service, and email passages. The results screen shows the math.",
           },
         ],
       },
@@ -536,7 +536,7 @@ export const module5Lessons: Lesson[] = [
             type: "list",
             items: [
               "Find your weakest keys and drill them. The Typing Lab's test results list your problem keys and link to the key lesson for each one. Often these are reach keys far from the home row, such as the number row and the keys your pinkies reach. Spend the first few minutes of a session on them before moving to full passages.",
-              "Practice with real office content. Typing real workplace text (patient names, appointment confirmations, insurance terms, and phrases like 'insurance verification required') makes your improvement show up directly at work. Every Typing Lab passage and drill is written from a medical office.",
+              "Practice with real office content. Typing real workplace text (customer names, appointment confirmations, insurance terms, and phrases like 'permit verification required') makes your improvement show up directly at work. Every Typing Lab passage and drill is written from a construction office.",
               "Alternate speed and accuracy. Try a short burst at your top speed to push your ceiling (the Typing Lab's pace car race is good for this), then a longer session slightly slower with the goal of zero errors. The burst stretches your speed; the slower session locks in accuracy.",
               "Track progress over many tests. Take a timed test at about the same time of day a few times a week. Progress is not a straight line, and some days will be flat or lower. The trend across many tests, which the Typing Lab's My Progress page charts for you, is the true measure.",
             ],
@@ -544,16 +544,16 @@ export const module5Lessons: Lesson[] = [
         ],
       },
       {
-        heading: "Typing Medical Terminology",
+        heading: "Typing Trade Terminology",
         blocks: [
           {
             type: "paragraph",
-            text: "Medical terminology brings its own typing challenges: long compound words, terms built from Greek and Latin parts, and abbreviations that must be exactly right.",
+            text: "Trade terminology brings its own typing challenges: long compound words, terms built from Greek and Latin parts, and abbreviations that must be exactly right.",
           },
           {
             type: "list",
             items: [
-              "Common medical terms to practice: hypertension, hyperlipidemia, gastroesophageal, myocardial infarction, electrocardiogram, pharmaceutical, immunization, ophthalmology, otolaryngology, endocrinology, orthopedic, neurological, cardiovascular, and gastrointestinal. These words appear constantly in notes, billing descriptions, and referral letters.",
+              "Common trade terms to practice: hypertension, hyperlipidemia, gastroesophageal, myocardial infarction, electrocardiogram, pharmaceutical, immunization, ophthalmology, otolaryngology, endocrinology, orthopedic, neurological, cardiovascular, and gastrointestinal. These words appear constantly in notes, billing descriptions, and work order letters.",
               "Some abbreviations are too easy to misread. The Joint Commission, which accredits hospitals, keeps an official 'Do Not Use' list of abbreviations that have caused errors. For example, 'q.d.' (daily) has been mistaken for 'q.i.d.' (four times a day), so the list says to write 'daily' instead. Use only the abbreviations your office has approved, and read abbreviations back the way you read back numbers.",
               "Let Word's AutoCorrect type long names for you. In Word for Microsoft 365, AutoCorrect can expand a short code into a full phrase, such as 'lma' into 'Harborline Builders'. Select File > Options > Proofing > AutoCorrect Options, type the code in the Replace box and the full text in the With box, then select Add. Choose codes that are not real words, so they never expand by accident.",
             ],
@@ -561,7 +561,7 @@ export const module5Lessons: Lesson[] = [
           {
             type: "link",
             href: "/typing-lab/drills/medical-terms",
-            label: "Practice these terms: Typing Lab, medical terms drill",
+            label: "Practice these terms: Typing Lab, trade terms drill",
           },
         ],
       },
@@ -571,7 +571,7 @@ export const module5Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "Practice only with fictional data. The Typing Lab uses made-up patients and numbers and does not send what you type anywhere. Never type or paste real patient names, ID numbers, or any other protected health information (PHI) into a practice website, a typing game, or any app your employer has not approved. Putting real PHI into an unapproved site is a privacy breach, whether or not the site saves it.",
+            text: "Practice only with fictional data. The Typing Lab uses made-up customers and numbers and does not send what you type anywhere. Never type or paste real customer names, ID numbers, or any other protected health information (PHI) into a practice website, a typing game, or any app your employer has not approved. Putting real PHI into an unapproved site is a privacy breach, whether or not the site saves it.",
           },
         ],
       },
@@ -580,7 +580,7 @@ export const module5Lessons: Lesson[] = [
         blocks: [
           {
             type: "tip",
-            text: "AI Task: Ask an AI assistant such as Microsoft Copilot or ChatGPT: 'Generate 20 realistic but fully fictional patient registration entries for typing practice. Each entry should include a first name, last name, date of birth, street address, phone number using the 555-01XX range, a made-up insurance company name, and a member ID. Make everything clearly fictional.' Type the list into a Word table using Tab to move between cells, then read each row back.",
+            text: "AI Task: Ask an AI assistant such as Microsoft Copilot or ChatGPT: 'Generate 20 realistic but fully fictional customer registration entries for typing practice. Each entry should include a first name, last name, date of birth, street address, phone number using the 555-01XX range, a made-up insurance company name, and a member ID. Make everything clearly fictional.' Type the list into a Word table using Tab to move between cells, then read each row back.",
           },
         ],
       },
@@ -589,12 +589,12 @@ export const module5Lessons: Lesson[] = [
         blocks: [
           {
             type: "knowledge-check",
-            question: "A medical office assistant types at 55 WPM but makes errors on 8% of keystrokes. Another types at 40 WPM with 99% accuracy. For patient registration data entry, which performance profile is preferable?",
+            question: "A construction office assistant types at 55 WPM but makes errors on 8% of keystrokes. Another types at 40 WPM with 99% accuracy. For customer registration data entry, which performance profile is preferable?",
             options: [
               "55 WPM, because speed is the priority in a busy front office",
-              "40 WPM with 99% accuracy, because accuracy is critical for patient data and 40 WPM keeps up with most front desk work",
+              "40 WPM with 99% accuracy, because accuracy is critical for customer data and 40 WPM keeps up with most front desk work",
               "Both are equally acceptable for clinical data entry",
-              "Neither, because both should reach 70 WPM before working with patient data",
+              "Neither, because both should reach 70 WPM before working with customer data",
             ],
             correctIndex: 1,
             explanation: "At 55 WPM with 8% errors, the first typist leaves about 22 wrong characters a minute to find and fix. The accurate typist produces records that can be trusted the first time.",
@@ -625,7 +625,7 @@ export const module5Lessons: Lesson[] = [
         ordered: true,
         items: [
           "Take a 3-minute timed test in the Typing Lab. Enter your name and print or save the results page. (For extra practice, also try a 5-minute test, the length federal job postings use.)",
-          "In the Typing Lab's medical terms drill, type all 14 terms three times each. Print or save the results page, which shows your time and the terms where you made errors.",
+          "In the Typing Lab's trade terms drill, type all 14 terms three times each. Print or save the results page, which shows your time and the terms where you made errors.",
           "Configure three AutoCorrect entries in Word for phrases you will type often (for example, 'lma' for 'Harborline Builders'). Take a screenshot of the AutoCorrect dialog box showing your entries.",
           "Write a personal 30-Day Typing Practice Plan: your daily practice time, which Typing Lab lessons, tests, and drills you will use, and your weekly net WPM and accuracy goals. Save it as 'MyTypingPracticePlan.docx'.",
         ],
@@ -638,12 +638,12 @@ export const module5Lessons: Lesson[] = [
       {
         type: "link",
         href: "/typing-lab/drills/medical-terms",
-        label: "Open the Typing Lab: medical terms drill",
+        label: "Open the Typing Lab: trade terms drill",
       },
       {
         type: "callout",
         variant: "success",
-        text: "Deliverable: Submit your Typing Lab timed test results page, your medical terms results page, your AutoCorrect screenshot, and your 30-Day Practice Plan to your instructor or course folder. As you follow the plan, retake a timed test and compare it with this one; the Typing Lab's My Progress page charts every test you take on the same browser.",
+        text: "Deliverable: Submit your Typing Lab timed test results page, your trade terms results page, your AutoCorrect screenshot, and your 30-Day Practice Plan to your instructor or course folder. As you follow the plan, retake a timed test and compare it with this one; the Typing Lab's My Progress page charts every test you take on the same browser.",
       },
     ],
   },

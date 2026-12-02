@@ -14,8 +14,8 @@ export const pptModule3Sims: Record<string, SimDefinition[]> = {
         active: "s1",
         slides: [
           { id: "s1", layout: "Title Slide", title: "2026 Annual Staff Briefing", subtitle: "Harborline Builders" },
-          { id: "s2", layout: "Title and Content", title: "A Year in Numbers", body: ["41,200 patient visits", "1,240 new portal users", "Average wait time down 8 minutes"] },
-          { id: "s3", layout: "Two Content", title: "What Worked, What's Next", body: ["Online check-in", "Saturday hours"], body2: ["Text reminders", "Second billing specialist"] },
+          { id: "s2", layout: "Title and Content", title: "A Year in Numbers", body: ["312 completed jobs", "1,240 new portal users", "Average wait for an estimate down 2 days"] },
+          { id: "s3", layout: "Two Content", title: "What Worked, What's Next", body: ["Online scheduling", "Saturday estimate days"], body2: ["Text reminders", "A second framing crew"] },
           { id: "s4", layout: "Section Header", title: "Thank You", subtitle: "Questions and discussion" },
         ],
       },
@@ -105,17 +105,17 @@ export const pptModule3Sims: Record<string, SimDefinition[]> = {
     {
       id: "ppt-m3-slide-master-1",
       app: "powerpoint",
-      title: "Put the practice logo on every slide at once",
-      scenario: "The Harborline Builders logo must appear on every patient education slide in the same spot, except the title slide. Do it once on the slide master instead of forty times by hand.",
-      fileName: "Patient Education Template.pptx",
+      title: "Put the company logo on every slide at once",
+      scenario: "The Harborline Builders logo must appear on every customer education slide in the same spot, except the title slide. Do it once on the slide master instead of forty times by hand.",
+      fileName: "Customer Education Template.pptx",
       minutes: 7,
       initial: {
         active: "s1",
         slides: [
-          { id: "s1", layout: "Title Slide", title: "Managing High Blood Pressure", subtitle: "Patient Education · Harborline Builders" },
-          { id: "s2", layout: "Title and Content", title: "What the Numbers Mean", body: ["Top number: pressure when the heart beats", "Bottom number: pressure between beats", "Goal for most adults: below 130/80"] },
-          { id: "s3", layout: "Title and Content", title: "Small Changes That Help", body: ["Cut back on salt", "Walk 30 minutes most days", "Take medicine at the same time daily"] },
-          { id: "s4", layout: "Title Only", title: "Questions? Ask Your Care Team" },
+          { id: "s1", layout: "Title Slide", title: "Caring for Your New Deck", subtitle: "Customer Education · Harborline Builders" },
+          { id: "s2", layout: "Title and Content", title: "When to Seal It", body: ["Let new pressure-treated wood dry first", "Test it: sprinkle water on the boards", "If the water soaks in, it is ready to seal"] },
+          { id: "s3", layout: "Title and Content", title: "Simple Care That Helps", body: ["Sweep off leaves and debris", "Wash the deck each spring", "Reseal every two to three years"] },
+          { id: "s4", layout: "Title Only", title: "Questions? Ask Your Project Manager" },
         ],
       },
       tasks: [
@@ -143,17 +143,17 @@ export const pptModule3Sims: Record<string, SimDefinition[]> = {
           steps: [{ action: { kind: "command", id: "master.hideBackground" }, requires: { slide: "layout:Title Slide" }, selectHint: "Click the Title Slide Layout thumbnail, the first one under the slide master." }],
         },
         {
-          instruction: "Edit one layout only: on the Title Only layout, add a text box that says “Questions? Call (718) 555-0142”.",
+          instruction: "Edit one layout only: on the Title Only layout, add a text box that says “Questions? Call (516) 555-0142”.",
           hint: "Click the Title Only Layout thumbnail in the left pane. Insert tab › Text group › Text Box, type the text, then click outside the box. Only slides that use Title Only get it.",
           steps: [
             { action: { kind: "command", id: "insert.textBox" }, requires: { slide: "layout:Title Only" }, selectHint: "Click the Title Only Layout thumbnail in the left pane first, so only Title Only slides get the text box." },
-            { action: { kind: "type", target: "layout:Title Only.o1", value: "Questions? Call (718) 555-0142" } },
+            { action: { kind: "type", target: "layout:Title Only.o1", value: "Questions? Call (516) 555-0142" } },
           ],
         },
         {
-          instruction: "Rename the Title Only layout to “Clinic Update”.",
-          hint: "Click the Title Only Layout thumbnail. Slide Master tab › Edit Master › Rename. Type Clinic Update, then click Rename.",
-          steps: [{ action: { kind: "dialog", id: "renameLayout", values: { name: "Clinic Update" } }, requires: { slide: "layout:Title Only" }, selectHint: "Click the Title Only Layout thumbnail in the left pane first." }],
+          instruction: "Rename the Title Only layout to “Questions Slide”.",
+          hint: "Click the Title Only Layout thumbnail. Slide Master tab › Edit Master › Rename. Type Questions Slide, then click Rename.",
+          steps: [{ action: { kind: "dialog", id: "renameLayout", values: { name: "Questions Slide" } }, requires: { slide: "layout:Title Only" }, selectHint: "Click the Title Only Layout thumbnail in the left pane first." }],
         },
         {
           instruction: "Change the theme fonts to Georgia.",

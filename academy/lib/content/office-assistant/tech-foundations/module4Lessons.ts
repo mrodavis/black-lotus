@@ -5,7 +5,7 @@ export const module4Lessons: Lesson[] = [
     slug: "email-fundamentals",
     title: "Email Fundamentals",
     description:
-      "Understand how email works, navigate your inbox confidently, and set up your account for professional use in a medical office environment.",
+      "Understand how email works, navigate your inbox confidently, and set up your account for professional use in a construction office environment.",
     duration: "15 min",
     videoUrl: "https://www.youtube.com/embed/WidJjNyZ-K4",
     sections: [
@@ -31,7 +31,7 @@ export const module4Lessons: Lesson[] = [
             items: [
               "An email address identifies a specific mailbox on a mail server — the part before the @ sign is the username (or alias), and the part after is the domain name of the mail server. 'frontdesk@harborline.example' means the mailbox named 'frontdesk' on the mail server for harborline.example. Every organization that hosts email has one or more mail servers managing their email traffic.",
               "When you send an email, it travels from your email client (Outlook, Gmail) to your organization's mail server, then across the internet to the recipient's mail server, where it waits until the recipient's email client downloads it. This process typically takes seconds, but can take minutes if either mail server is under load. If an email bounces back, the error message tells you whether the problem was the address (invalid), the recipient's server (full inbox or unreachable), or a security filter (spam rejection).",
-              "Microsoft Outlook is the email client used in most medical offices that use Microsoft 365 — it connects to Exchange Online, Microsoft's business mail service. Outlook comes in several versions that all open the same mailbox: the new Outlook for Windows (included with recent versions of Windows 11, with a Settings gear at the top right and no File tab), classic Outlook (the older desktop app with a File tab, still supported), Outlook on the web in a browser, and the Outlook mobile app. New Outlook was built from Outlook on the web, so the two look and work almost the same. This lesson gives new Outlook steps first and classic Outlook steps in parentheses.",
+              "Microsoft Outlook is the email client used in most construction offices that use Microsoft 365 — it connects to Exchange Online, Microsoft's business mail service. Outlook comes in several versions that all open the same mailbox: the new Outlook for Windows (included with recent versions of Windows 11, with a Settings gear at the top right and no File tab), classic Outlook (the older desktop app with a File tab, still supported), Outlook on the web in a browser, and the Outlook mobile app. New Outlook was built from Outlook on the web, so the two look and work almost the same. This lesson gives new Outlook steps first and classic Outlook steps in parentheses.",
               "IMAP and POP3 are the technical protocols email clients use to retrieve mail — you do not need to manage these directly in a configured office environment, but if you are ever asked by IT to set up an email account manually, IMAP is the correct choice for most situations because it syncs email across all your devices (unlike POP3, which downloads email to one device only).",
             ],
           },
@@ -66,7 +66,7 @@ export const module4Lessons: Lesson[] = [
             type: "list",
             items: [
               "To create a signature in new Outlook: on the View tab select View settings (or select Settings, the gear at the top right) › Accounts › Signatures. Select New signature, give it a name (e.g., 'Standard'), type your signature, and select Save. Then, under Select default signatures, choose it for new messages (and for replies and forwards, if you want) and select Save again. In classic Outlook, the path is File › Options › Mail › Signatures, where you choose the signature for New messages and Replies/forwards.",
-              "A professional medical office email signature should include: your full name, your job title (Office Assistant), the company name (Harborline Builders), phone number with extension, fax number (if applicable), office address, and the practice website. Do not include your personal phone number or personal email address in a work signature.",
+              "A professional construction office email signature should include: your full name, your job title (Office Assistant), the company name (Harborline Builders), phone number with extension, fax number (if applicable), office address, and the practice website. Do not include your personal phone number or personal email address in a work signature.",
               "Include a HIPAA confidentiality notice in your signature — most healthcare organizations include a standard disclaimer such as: 'This email may contain confidential or protected health information. If you are not the intended recipient, please notify the sender immediately and destroy this message.' Your supervisor or IT department will provide the exact text your practice uses.",
             ],
           },
@@ -78,7 +78,7 @@ export const module4Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "Your work email account is property of Harborline Builders and may be monitored by IT and management. Do not use your work email for personal correspondence, subscribing to personal mailing lists, or conducting any activity unrelated to your work duties. Emails sent from your work account represent the practice even if you intend them as personal messages. Additionally, handle patient information in email only the way your practice's policy allows. HIPAA permits health care providers to email patients when they use reasonable safeguards, and many practices require encryption or a secure messaging portal for anything that identifies a patient. When in doubt, ask your supervisor before you send.",
+            text: "Your work email account is property of Harborline Builders and may be monitored by IT and management. Do not use your work email for personal correspondence, subscribing to personal mailing lists, or conducting any activity unrelated to your work duties. Emails sent from your work account represent the practice even if you intend them as personal messages. Additionally, handle customer information in email only the way your practice's policy allows. HIPAA permits health care estimators to email customers when they use reasonable safeguards, and many practices require encryption or a secure messaging portal for anything that identifies a customer. When in doubt, ask your supervisor before you send.",
           },
         ],
       },
@@ -87,7 +87,7 @@ export const module4Lessons: Lesson[] = [
         blocks: [
           {
             type: "tip",
-            text: "AI Task: Ask ChatGPT — 'Write a professional email signature for a medical office front desk assistant named [your name] at Harborline Builders. Include all standard elements including a HIPAA confidentiality notice. Format it cleanly without excessive design.' Review the output, customize it with your actual information, and use it as the starting point for your Outlook signature.",
+            text: "AI Task: Ask ChatGPT — 'Write a professional email signature for a construction office front desk assistant named [your name] at Harborline Builders. Include all standard elements including a HIPAA confidentiality notice. Format it cleanly without excessive design.' Review the output, customize it with your actual information, and use it as the starting point for your Outlook signature.",
           },
         ],
       },
@@ -118,7 +118,7 @@ export const module4Lessons: Lesson[] = [
         ordered: true,
         items: [
           "Create a professional email signature in Outlook following the format: Full Name, Title, Practice Name, Phone, Fax, Address, Website, and a confidentiality notice. Apply it to new messages. Screenshot the Signatures settings page showing your completed signature.",
-          "Create four email folders in Outlook: Patient Inquiries, Insurance & Billing, Staff Communications, and Vendors. These will be used for organizing incoming email in the next lesson.",
+          "Create four email folders in Outlook: Customer Inquiries, Insurance & Billing, Staff Communications, and Vendors. These will be used for organizing incoming email in the next lesson.",
           "Send yourself a test email with the subject line 'Signature Test — [Your Name]' and confirm your signature appears correctly in the received email. Screenshot the received email showing your full signature.",
           "On a school computer, do this in the Challenge Lab below instead of your own mailbox. Its results page replaces the two screenshots.",
           "Write a brief paragraph (3–5 sentences) describing how your work email differs from your personal email in terms of appropriate use, content, and professionalism expectations.",
@@ -145,7 +145,7 @@ export const module4Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "You have five emails to send this morning: a response to a patient's appointment question, a follow-up to an insurance company about a delayed reimbursement, a request to a medical supply vendor for a quote, a reminder to a referring physician's office about missing records, and an internal memo to the clinical staff about a schedule change. Each requires a different tone, level of formality, and structure — but all five must be professional, clear, and represent Harborline Builders well.",
+            text: "You have five emails to send this morning: a response to a customer's appointment question, a follow-up to an insurance company about a delayed reimbursement, a request to a building supply vendor for a quote, a reminder to a referring estimator's office about missing records, and an internal memo to the field staff about a schedule change. Each requires a different tone, level of formality, and structure — but all five must be professional, clear, and represent Harborline Builders well.",
           },
         ],
       },
@@ -159,8 +159,8 @@ export const module4Lessons: Lesson[] = [
           {
             type: "list",
             items: [
-              "The subject line is the most important line in your email — it determines whether the email is opened and how quickly. A good subject line is specific, actionable, and front-loads the key information: 'Appointment Question — Thursday, 10:30 AM' is better than 'Question.' 'Reimbursement Follow-Up — Claim #4892' is better than 'RE: RE: RE: Claim.' Keep patient names and health details out of subject lines; they show up in notifications and message lists where anyone nearby can read them. In a medical office inbox that receives hundreds of emails per day, vague subject lines get deprioritized.",
-              "The salutation opens the email professionally — use 'Dear Dr. Yuen,' for a physician you have not met, 'Dear Ms. Thompson,' for a formal external contact, or 'Hi James,' for a colleague you work with regularly. 'Hello,' without a name is acceptable when you do not know the recipient's name. 'Hey' is never appropriate in professional email. When in doubt, err toward the more formal option.",
+              "The subject line is the most important line in your email — it determines whether the email is opened and how quickly. A good subject line is specific, actionable, and front-loads the key information: 'Appointment Question — Thursday, 10:30 AM' is better than 'Question.' 'Reimbursement Follow-Up — Claim #4892' is better than 'RE: RE: RE: Claim.' Keep customer names and health details out of subject lines; they show up in notifications and message lists where anyone nearby can read them. In a construction office inbox that receives hundreds of emails per day, vague subject lines get deprioritized.",
+              "The salutation opens the email professionally — use 'Dear Patricia Yuen,' for an estimator you have not met, 'Dear Ms. Thompson,' for a formal external contact, or 'Hi James,' for a colleague you work with regularly. 'Hello,' without a name is acceptable when you do not know the recipient's name. 'Hey' is never appropriate in professional email. When in doubt, err toward the more formal option.",
               "The opening sentence states your purpose immediately — do not bury the main point. 'I am writing to follow up on Claim #4892, submitted to Metro Property Management on March 10' is professional and efficient. 'I hope this email finds you well' wastes the recipient's time and is considered hollow filler in most professional settings. State your purpose in the first sentence.",
               "The body expands on the purpose with all relevant details — include only what the recipient needs to take action. If you are requesting a callback, include the best time and number. If you are attaching a document, name it specifically in the email body. Keep paragraphs short (3–4 sentences each). Use numbered lists for sequential steps and bullet points for grouped information.",
               "The closing should be professional and direct — 'Please let me know if you have any questions' or 'I look forward to your response by [date]' sets clear expectations. Close with 'Sincerely,' 'Best regards,' or 'Thank you,' followed by your full signature. Do not close with 'Thanks!' or abbreviations like 'Thx.'",
@@ -178,10 +178,10 @@ export const module4Lessons: Lesson[] = [
           {
             type: "list",
             items: [
-              "Use formal language for external communications — when emailing patients, insurance companies, vendors, or referring physicians, write in a formal register. Use full words rather than abbreviations, complete sentences, and correct grammar. 'We will follow up regarding your claim within 48 hours' is formal. 'We'll get back to u about that' is not appropriate in any professional email.",
-              "Use a neutral, professional tone for sensitive topics — when addressing a billing dispute, a patient complaint, or a delayed service, acknowledge the issue without blame and state what will be done. 'I understand this has caused inconvenience. We are reviewing the claim and will follow up within 48 hours' is professionally appropriate. Defensive or accusatory language ('That is not our fault') escalates conflict and reflects poorly on the practice.",
-              "Match formality to the relationship — internal emails to close colleagues can be less formal than external communications, but should never be casual to the point of being unprofessional. An internal email saying 'Hey team, heads up — patient schedule is updated for Tuesday' is appropriate. The same message sent to a referring physician's office would require a formal structure.",
-              "Proofread before sending — fix the words Outlook underlines as you type (in classic Outlook, F7 runs a full spelling and grammar check), re-read the email once for clarity, and verify the recipient's name and email address are correct before clicking Send. Sending an email with the wrong name in the salutation to a physician is embarrassing. Sending patient information to the wrong email address can be a HIPAA breach that your practice must report.",
+              "Use formal language for external communications — when emailing customers, insurance companies, vendors, or referring estimators, write in a formal register. Use full words rather than abbreviations, complete sentences, and correct grammar. 'We will follow up regarding your claim within 48 hours' is formal. 'We'll get back to u about that' is not appropriate in any professional email.",
+              "Use a neutral, professional tone for sensitive topics — when addressing a billing dispute, a customer complaint, or a delayed service, acknowledge the issue without blame and state what will be done. 'I understand this has caused inconvenience. We are reviewing the claim and will follow up within 48 hours' is professionally appropriate. Defensive or accusatory language ('That is not our fault') escalates conflict and reflects poorly on the practice.",
+              "Match formality to the relationship — internal emails to close colleagues can be less formal than external communications, but should never be casual to the point of being unprofessional. An internal email saying 'Hey team, heads up — customer schedule is updated for Tuesday' is appropriate. The same message sent to a referring estimator's office would require a formal structure.",
+              "Proofread before sending — fix the words Outlook underlines as you type (in classic Outlook, F7 runs a full spelling and grammar check), re-read the email once for clarity, and verify the recipient's name and email address are correct before clicking Send. Sending an email with the wrong name in the salutation to an estimator is embarrassing. Sending customer information to the wrong email address can be a HIPAA breach that your practice must report.",
             ],
           },
         ],
@@ -191,14 +191,14 @@ export const module4Lessons: Lesson[] = [
         blocks: [
           {
             type: "paragraph",
-            text: "Attachments and forwarded messages require extra care in a medical office environment:",
+            text: "Attachments and forwarded messages require extra care in a construction office environment:",
           },
           {
             type: "list",
             items: [
-              "Attach files before writing the body — do not write the email first and then try to remember whether you attached the file. If your email says 'I have attached the referral form' but you forgot to attach it, you must send a follow-up apology — a situation easily avoided by attaching first. Outlook may warn you if your message mentions an attachment but no file is attached, but don't count on the reminder.",
-              "Name attachments descriptively before attaching — 'Referral_Form_2026-05_Riverside_Imaging.pdf' is a professional attachment name that the recipient can save and find later. 'Document1.docx' or 'Scan0042.pdf' provides no information and reflects poorly on your organization.",
-              "Think carefully before forwarding — a forwarded email thread may contain information the new recipient should not see. Before forwarding, scroll through the entire thread to confirm all content is appropriate for the new recipient. In a medical office, a forwarded thread that accidentally includes another patient's information is a HIPAA incident.",
+              "Attach files before writing the body — do not write the email first and then try to remember whether you attached the file. If your email says 'I have attached the work order form' but you forgot to attach it, you must send a follow-up apology — a situation easily avoided by attaching first. Outlook may warn you if your message mentions an attachment but no file is attached, but don't count on the reminder.",
+              "Name attachments descriptively before attaching — 'WorkOrder_Form_2026-05_Riverside_Imaging.pdf' is a professional attachment name that the recipient can save and find later. 'Document1.docx' or 'Scan0042.pdf' provides no information and reflects poorly on your organization.",
+              "Think carefully before forwarding — a forwarded email thread may contain information the new recipient should not see. Before forwarding, scroll through the entire thread to confirm all content is appropriate for the new recipient. In a construction office, a forwarded thread that accidentally includes another customer's information is a HIPAA incident.",
             ],
           },
         ],
@@ -209,7 +209,7 @@ export const module4Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "Treat Protected Health Information (PHI) in email with care. HIPAA does not forbid email, but health care providers must use reasonable safeguards, such as checking the address, limiting the information to what is needed, and using encryption or a secure messaging system when the practice requires it. A patient may ask to receive information by regular email after being told about the risks. Follow your practice's policy for any email containing patient names, diagnoses, appointment details, or billing information, and if you are unsure whether a message contains PHI, ask your supervisor before sending.",
+            text: "Treat Protected Health Information (PHI) in email with care. HIPAA does not forbid email, but health care estimators must use reasonable safeguards, such as checking the address, limiting the information to what is needed, and using encryption or a secure messaging system when the practice requires it. A customer may ask to receive information by regular email after being told about the risks. Follow your practice's policy for any email containing customer names, diagnoses, appointment details, or billing information, and if you are unsure whether a message contains PHI, ask your supervisor before sending.",
           },
         ],
       },
@@ -218,7 +218,7 @@ export const module4Lessons: Lesson[] = [
         blocks: [
           {
             type: "tip",
-            text: "AI Task: Ask an AI assistant such as Microsoft Copilot or ChatGPT — 'Write a professional email from a medical office assistant at Harborline Builders to an insurance claims representative following up on a reimbursement claim submitted 45 days ago that has not yet been processed. The tone should be polite but firm, and the email should include a request for a response by a specific date.' Never type real patient names, claim numbers, or other patient information into an AI tool unless your practice has approved it. Review the draft, customize it as needed, and use it as a model for your own follow-up emails.",
+            text: "AI Task: Ask an AI assistant such as Microsoft Copilot or ChatGPT — 'Write a professional email from a construction office assistant at Harborline Builders to an insurance claims representative following up on a reimbursement claim submitted 45 days ago that has not yet been processed. The tone should be polite but firm, and the email should include a request for a response by a specific date.' Never type real customer names, claim numbers, or other customer information into an AI tool unless your practice has approved it. Review the draft, customize it as needed, and use it as a model for your own follow-up emails.",
           },
         ],
       },
@@ -248,18 +248,18 @@ export const module4Lessons: Lesson[] = [
         type: "list",
         ordered: true,
         items: [
-          "Patient response: Reply to a patient named Mr. Carlos Reyes who emailed asking whether his appointment on Tuesday at 2:00 PM is confirmed and whether he should bring his insurance card. Confirm the appointment, ask him to bring both his insurance card and a photo ID, and sign with your full signature.",
+          "Customer response: Reply to a customer named Mr. Carlos Reyes who emailed asking whether his appointment on Tuesday at 2:00 PM is confirmed and whether he should bring his signed contract. Confirm the appointment, ask him to bring both his signed contract and a photo ID, and sign with your full signature.",
           "Insurance follow-up: Write to claims@metrohealthplan.example.com following up on Claim #BR-4892, submitted six weeks ago, which has not been processed. Request a status update by a specific date.",
-          "Vendor inquiry: Email orders@brightpathsupply.example.com requesting a price quote for 500 units of blue exam table paper and 100 boxes of nitrile gloves (size medium). Ask for the quote by a specific date.",
-          "Internal memo: Write a brief email to the clinical staff (to: clinical@harborline.example) announcing that Tuesday's schedule has been updated because a provider is out. Patients have been notified. The email should be informative but informal in tone.",
-          "Referring physician: Email Riverside Family Practice (records@riversidefamily.example.com) to request medical records for a patient who has a procedure scheduled next month. Request the records within 14 days, and say that you will send the patient's identifying details through the company's secure method.",
+          "Vendor inquiry: Email orders@brightpathsupply.example.com requesting a price quote for 500 units of blue rosin paper and 100 boxes of nitrile gloves (size medium). Ask for the quote by a specific date.",
+          "Internal memo: Write a brief email to the field staff (to: clinical@harborline.example) announcing that Tuesday's schedule has been updated because an estimator is out. Customers have been notified. The email should be informative but informal in tone.",
+          "Referring estimator: Email Riverside Family Practice (records@riversidefamily.example.com) to request job files for a customer who has a procedure scheduled next month. Request the records within 14 days, and say that you will send the customer's identifying details through the company's secure method.",
           "You can write the five emails in a Word document, or send them in the Challenge Lab below (on a school computer, use the lab instead of a real mailbox). Use only the example.com addresses above, never real company addresses.",
         ],
       },
       {
         type: "callout",
         variant: "success",
-        text: "Deliverable: Submit all five emails as a single Word document, clearly labeled by scenario number, or your Challenge Lab results page (Print or save results). Each email will be graded on subject line quality, appropriate salutation, clear purpose statement, correct body structure, professional closing, and correct signature. These five emails represent the types of communication you will write every week as a medical office professional.",
+        text: "Deliverable: Submit all five emails as a single Word document, clearly labeled by scenario number, or your Challenge Lab results page (Print or save results). Each email will be graded on subject line quality, appropriate salutation, clear purpose statement, correct body structure, professional closing, and correct signature. These five emails represent the types of communication you will write every week as a construction office professional.",
       },
     ],
   },
@@ -278,7 +278,7 @@ export const module4Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "The Harborline Builders main inbox receives 80–100 emails per day. By Friday afternoon, the inbox has 400 unread messages. Appointment requests are buried under insurance notifications and vendor newsletters. Important referral records from physicians are mixed in with automated billing reports. Your supervisor asks you to design and implement an email organization system that ensures nothing important is missed — and implement it before Monday morning.",
+            text: "The Harborline Builders main inbox receives 80–100 emails per day. By Friday afternoon, the inbox has 400 unread messages. Appointment requests are buried under insurance notifications and vendor newsletters. Important work order records from estimators are mixed in with automated billing reports. Your supervisor asks you to design and implement an email organization system that ensures nothing important is missed — and implement it before Monday morning.",
           },
         ],
       },
@@ -293,7 +293,7 @@ export const module4Lessons: Lesson[] = [
             type: "list",
             items: [
               "The Inbox should contain only emails that require action — emails you have read and acted on should be filed into category folders, not left sitting in the Inbox. When the Inbox is a to-do list rather than a dumping ground, you can see at a glance what still needs your attention. A processed, organized inbox typically has 10–30 emails at any one time, not 400.",
-              "Create category folders that match your workflow — for Harborline Builders, appropriate top-level email folders might be: Patient Inquiries, Insurance & Billing, Referrals, Staff & Internal, Vendors, and Reference (for information you need to keep but not act on). Each folder becomes a searchable archive of that communication type.",
+              "Create category folders that match your workflow — for Harborline Builders, appropriate top-level email folders might be: Customer Inquiries, Insurance & Billing, Work Orders, Staff & Internal, Vendors, and Reference (for information you need to keep but not act on). Each folder becomes a searchable archive of that communication type.",
               "Use subfolders for high-volume categories — if the Insurance & Billing folder receives 30 emails per day, create subfolders by payer, such as Metro Property Management, Medicare, and Medicaid. This makes it easy to find all correspondence about a specific payer without scrolling through hundreds of mixed messages.",
               "An '@Action' folder (the @ symbol sorts it to the top of the folder list) is useful for emails that require follow-up but cannot be immediately resolved — move any email there that is pending a callback, a document, or another person's response. Review this folder each morning and afternoon.",
             ],
@@ -313,7 +313,7 @@ export const module4Lessons: Lesson[] = [
               "Outlook Rules automatically process incoming emails based on conditions you define — for example: 'If the sender is claims@metrohealthplan.example.com, move to Insurance & Billing > Metro Property Management.' To create a rule, right-click an email from the sender and choose Rules › Create rule, or go to Settings › Mail › Rules › Add new rule for more options (classic Outlook: Home tab › Rules › Create Rule). You can set rules based on sender, recipient, subject line keywords, or whether you are on the To or CC line. Rules run on new mail; to sort messages already in your Inbox, use Run rule now in Settings › Mail › Rules.",
               "Flags (the flag icon on each email) mark messages for follow-up — in new Outlook, a flagged email also appears in the Flagged email list in To Do (classic Outlook shows it in the To-Do Bar and Tasks). Use flags for emails that need a response but cannot be addressed immediately. Use the arrow next to Flag / Unflag (or right-click › Flag) to choose when you want to follow up, such as today or later this week, and Outlook tracks the due date for you.",
               "Junk email filters move obvious spam out of your inbox — Outlook's built-in junk filter catches most spam, but some still gets through. Select the message and choose Report › Report junk (or Report phishing for a scam). Reporting doesn't block the sender; to block an address, add it under Settings › Mail › Junk email › Blocked senders (classic Outlook: Home tab › Junk › Block Sender). If a legitimate email lands in Junk Email, select it and choose Not junk to move it back to your Inbox.",
-              "Categories (color labels) provide a visual organization layer without moving emails between folders — right-click any email and choose 'Categorize' to assign a color-coded label. You might use red for urgent, blue for billing, green for patient communications. Sort or filter by category to see all messages of a specific type at once. Categories work well alongside folders rather than as a replacement for them.",
+              "Categories (color labels) provide a visual organization layer without moving emails between folders — right-click any email and choose 'Categorize' to assign a color-coded label. You might use red for urgent, blue for billing, green for customer communications. Sort or filter by category to see all messages of a specific type at once. Categories work well alongside folders rather than as a replacement for them.",
             ],
           },
         ],
@@ -341,7 +341,7 @@ export const module4Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "Never delete emails that may have legal, compliance, or patient care significance — in a medical office, email correspondence about patient appointments, insurance claims, billing disputes, and referrals may be subject to records retention requirements and may be needed as evidence in a complaint or audit. When you are unsure whether an email is safe to delete, move it to an Archive folder rather than deleting it. Check with your supervisor about your practice's email retention policy before mass-deleting any category of messages.",
+            text: "Never delete emails that may have legal, compliance, or customer care significance — in a construction office, email correspondence about customer appointments, insurance claims, billing disputes, and work orders may be subject to records retention requirements and may be needed as evidence in a complaint or audit. When you are unsure whether an email is safe to delete, move it to an Archive folder rather than deleting it. Check with your supervisor about your practice's email retention policy before mass-deleting any category of messages.",
           },
         ],
       },
@@ -350,7 +350,7 @@ export const module4Lessons: Lesson[] = [
         blocks: [
           {
             type: "tip",
-            text: "AI Task: Ask ChatGPT — 'Design a complete email organization system for a medical office front desk assistant who receives 80+ emails per day from patients, insurance companies, referring physicians, vendors, and internal staff. Include: folder structure, Outlook rule suggestions, a system for flagging follow-ups, and a daily inbox processing routine that takes no more than 30 minutes total.' Implement as much of the system as your Outlook account allows.",
+            text: "AI Task: Ask ChatGPT — 'Design a complete email organization system for a construction office front desk assistant who receives 80+ emails per day from customers, insurance companies, referring estimators, vendors, and internal staff. Include: folder structure, Outlook rule suggestions, a system for flagging follow-ups, and a daily inbox processing routine that takes no more than 30 minutes total.' Implement as much of the system as your Outlook account allows.",
           },
         ],
       },
@@ -380,7 +380,7 @@ export const module4Lessons: Lesson[] = [
         type: "list",
         ordered: true,
         items: [
-          "In Outlook, create the following folder structure: Patient Inquiries, Insurance & Billing (with subfolders such as Metro Property Management and Medicare), Referrals, Staff & Internal, Vendors, @Action, and Reference. Screenshot the folder tree in Outlook.",
+          "In Outlook, create the following folder structure: Customer Inquiries, Insurance & Billing (with subfolders such as Metro Property Management and Medicare), Work Orders, Staff & Internal, Vendors, @Action, and Reference. Screenshot the folder tree in Outlook.",
           "Create at least two Outlook Rules to automatically sort incoming email. Write down each rule's conditions and action in a simple table format.",
           "Flag three existing emails in your Inbox for follow-up (for example, one for today and one for later in the week). Screenshot the Flagged email list in To Do (classic Outlook: the To-Do Bar) showing the flagged items.",
           "On a school computer, do this in the Challenge Lab below instead of your own mailbox. Its results page replaces the folder and flag screenshots.",
@@ -409,7 +409,7 @@ export const module4Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "A new staff member at Harborline Builders hits Reply All on an internal email about a difficult patient situation — accidentally including the patient in the reply. Another staff member sends an angry email at 11 PM that causes a tense situation the next morning. A third sends a three-sentence message that requires five follow-up emails because the original did not include enough information. This lesson ensures you never become the source of these common, reputation-damaging email mistakes.",
+            text: "A new staff member at Harborline Builders hits Reply All on an internal email about a difficult customer situation — accidentally including the customer in the reply. Another staff member sends an angry email at 11 PM that causes a tense situation the next morning. A third sends a three-sentence message that requires five follow-up emails because the original did not include enough information. This lesson ensures you never become the source of these common, reputation-damaging email mistakes.",
           },
         ],
       },
@@ -418,7 +418,7 @@ export const module4Lessons: Lesson[] = [
         blocks: [
           {
             type: "paragraph",
-            text: "Email response time is one of the clearest signals of professionalism and reliability. In a medical office, delayed responses can affect patient care and practice operations:",
+            text: "Email response time is one of the clearest signals of professionalism and reliability. In a construction office, delayed responses can affect customer care and practice operations:",
           },
           {
             type: "list",
@@ -459,10 +459,10 @@ export const module4Lessons: Lesson[] = [
           {
             type: "list",
             items: [
-              "Sending to the wrong recipient — always verify the email address before sending, especially when typing a name that autocompletes. 'Dr. Jennifer Smith' at your practice and 'Dr. Jennifer Smith' at a different practice may both appear in your autocomplete suggestions. In a medical office, sending patient information to the wrong Dr. Smith is a HIPAA breach. Double-check addresses when sending anything sensitive.",
-              "Vague subject lines that create confusion — if every email in a thread has the subject line 'Re: Re: Re: Question,' no one can find what they need. Update the subject line when the topic of a thread changes: 'Re: Patient Inquiry [Updated — Appointment Rescheduled to May 22].'",
-              "Email chains that should be a phone call — if a topic has generated more than 4–5 back-and-forth replies with no resolution, pick up the phone. Long, complex email chains about nuanced situations are inefficient and create confusion. In a medical office, never use email to resolve a clinical concern that requires immediate judgment — call.",
-              "Missing attachments — mention any attachment in the body of the email ('I have attached the referral form') and confirm the file is attached before clicking Send. Outlook may warn you when a message mentions an attachment but has none — pay attention to that prompt, but check for yourself.",
+              "Sending to the wrong recipient — always verify the email address before sending, especially when typing a name that autocompletes. 'Jennifer Smith' at your practice and 'Jennifer Smith' at a different practice may both appear in your autocomplete suggestions. In a construction office, sending customer information to the wrong Jennifer Smith is a HIPAA breach. Double-check addresses when sending anything sensitive.",
+              "Vague subject lines that create confusion — if every email in a thread has the subject line 'Re: Re: Re: Question,' no one can find what they need. Update the subject line when the topic of a thread changes: 'Re: Customer Inquiry [Updated — Appointment Rescheduled to May 22].'",
+              "Email chains that should be a phone call — if a topic has generated more than 4–5 back-and-forth replies with no resolution, pick up the phone. Long, complex email chains about nuanced situations are inefficient and create confusion. In a construction office, never use email to resolve a clinical concern that requires immediate judgment — call.",
+              "Missing attachments — mention any attachment in the body of the email ('I have attached the work order form') and confirm the file is attached before clicking Send. Outlook may warn you when a message mentions an attachment but has none — pay attention to that prompt, but check for yourself.",
             ],
           },
         ],
@@ -473,7 +473,7 @@ export const module4Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "In any patient-related dispute, billing conflict, or compliance issue, your email communication creates a permanent written record that could be reviewed during an audit, insurance appeal, or legal proceeding. Write every professional email assuming it may someday be read by someone other than the intended recipient — a supervisor, an attorney, or a regulatory investigator. This is not a reason to be evasive or withhold information — it is a reason to be accurate, professional, and precise in every email you send.",
+            text: "In any customer-related dispute, billing conflict, or compliance issue, your email communication creates a permanent written record that could be reviewed during an audit, insurance appeal, or legal proceeding. Write every professional email assuming it may someday be read by someone other than the intended recipient — a supervisor, an attorney, or a regulatory investigator. This is not a reason to be evasive or withhold information — it is a reason to be accurate, professional, and precise in every email you send.",
           },
         ],
       },
@@ -482,7 +482,7 @@ export const module4Lessons: Lesson[] = [
         blocks: [
           {
             type: "tip",
-            text: "AI Task: Ask ChatGPT — 'Give me 10 email etiquette rules for medical office professionals that I should follow every single day, with a one-sentence explanation of why each rule matters in a healthcare setting.' Review the list and identify which two rules are most important for your specific role, and write a sentence explaining why each is particularly relevant to your daily responsibilities.",
+            text: "AI Task: Ask ChatGPT — 'Give me 10 email etiquette rules for construction office professionals that I should follow every single day, with a one-sentence explanation of why each rule matters in a healthcare setting.' Review the list and identify which two rules are most important for your specific role, and write a sentence explaining why each is particularly relevant to your daily responsibilities.",
           },
         ],
       },
@@ -522,7 +522,7 @@ export const module4Lessons: Lesson[] = [
       {
         type: "callout",
         variant: "success",
-        text: "Deliverable: Submit your email evaluation notes (5 emails × one improvement note), your Schedule send screenshot (or your Challenge Lab results page), your Out of Office message, and your Email Etiquette Guide (Word document, max 1 page). This module capstone demonstrates that you can write, organize, and manage professional email at the level expected of a medical office front desk professional from your first day on the job.",
+        text: "Deliverable: Submit your email evaluation notes (5 emails × one improvement note), your Schedule send screenshot (or your Challenge Lab results page), your Out of Office message, and your Email Etiquette Guide (Word document, max 1 page). This module capstone demonstrates that you can write, organize, and manage professional email at the level expected of a construction office front desk professional from your first day on the job.",
       },
     ],
   },

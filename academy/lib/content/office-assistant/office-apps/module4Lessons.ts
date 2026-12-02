@@ -55,7 +55,7 @@ export const module4Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "Your supervisor at Harborline Builders is preparing for the quarterly provider meeting and needs three charts ready by Thursday: a column chart showing monthly supply expenses by department, a line chart showing patient appointment volume over the past 6 months by provider, and a pie chart breaking down total spending by category. Raw data in a spreadsheet is hard to discuss in a meeting — charts make the same information instantly understandable. Your job is to build professional, accurate charts that will appear in the quarterly report and on the projected screen during the meeting.",
+            text: "Your supervisor at Harborline Builders is preparing for the quarterly estimator meeting and needs three charts ready by Thursday: a column chart showing monthly supply expenses by department, a line chart showing customer appointment volume over the past 6 months by estimator, and a pie chart breaking down total spending by category. Raw data in a spreadsheet is hard to discuss in a meeting — charts make the same information instantly understandable. Your job is to build professional, accurate charts that will appear in the quarterly report and on the projected screen during the meeting.",
           },
         ],
       },
@@ -69,10 +69,10 @@ export const module4Lessons: Lesson[] = [
           {
             type: "list",
             items: [
-              "Column and bar charts are for comparisons — use a column chart (vertical bars) when comparing discrete categories side by side, such as monthly supply costs by department or patient counts by provider. Use a bar chart (horizontal bars) when category names are long and would overlap on a horizontal axis, or when the comparison benefits from a horizontal visual flow. Column charts are the most common chart type in business reporting and the default choice when you need to show 'which is biggest.'",
-              "Line charts are for trends over time — use a line chart when your data has a time axis (months, quarters, years) and the important story is whether values are going up, going down, or staying flat. A line chart of monthly appointment counts from January through June tells a trend story that a column chart would obscure. If you have multiple series (one line per provider), line charts efficiently show multiple trends on one visual without the clutter of grouped columns.",
-              "Pie charts show proportional composition — use a pie chart only when you want to show each category's share of a total, and only when you have 5 or fewer categories. A pie chart showing that Medical Supplies represent 45%, Office Supplies 30%, and Cleaning Supplies 25% of total spending answers the composition question clearly. Do not use a pie chart to compare absolute values across categories — use a column chart instead. Never use a pie chart with more than 6 slices; too many slices make the chart unreadable.",
-              "Scatter charts show correlations between two numeric variables — they plot data points at the intersection of two values and reveal whether the variables are correlated (do higher appointment counts correlate with higher supply usage?). Scatter charts are less common in routine medical office reporting but essential for data analysis tasks where you are exploring relationships between variables.",
+              "Column and bar charts are for comparisons — use a column chart (vertical bars) when comparing discrete categories side by side, such as monthly supply costs by department or customer counts by estimator. Use a bar chart (horizontal bars) when category names are long and would overlap on a horizontal axis, or when the comparison benefits from a horizontal visual flow. Column charts are the most common chart type in business reporting and the default choice when you need to show 'which is biggest.'",
+              "Line charts are for trends over time — use a line chart when your data has a time axis (months, quarters, years) and the important story is whether values are going up, going down, or staying flat. A line chart of monthly appointment counts from January through June tells a trend story that a column chart would obscure. If you have multiple series (one line per estimator), line charts efficiently show multiple trends on one visual without the clutter of grouped columns.",
+              "Pie charts show proportional composition — use a pie chart only when you want to show each category's share of a total, and only when you have 5 or fewer categories. A pie chart showing that Job Supplies represent 45%, Office Supplies 30%, and Cleaning Supplies 25% of total spending answers the composition question clearly. Do not use a pie chart to compare absolute values across categories — use a column chart instead. Never use a pie chart with more than 6 slices; too many slices make the chart unreadable.",
+              "Scatter charts show correlations between two numeric variables — they plot data points at the intersection of two values and reveal whether the variables are correlated (do higher appointment counts correlate with higher supply usage?). Scatter charts are less common in routine construction office reporting but essential for data analysis tasks where you are exploring relationships between variables.",
             ],
           },
         ],
@@ -129,7 +129,7 @@ export const module4Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "Charts that mislead are more dangerous than no chart at all — a y-axis that does not start at zero can make a small difference look dramatic, and a poorly chosen chart type can reverse the apparent message of the data. Before presenting any chart in a Harborline Builders provider or staff meeting, verify that the chart accurately represents the underlying data and that the scale is not distorted. Never use a chart to make a trend look more positive or more alarming than the data actually shows — clinical and operational decisions may be based on these visuals, and visual misrepresentation in a healthcare context can have real patient and financial consequences.",
+            text: "Charts that mislead are more dangerous than no chart at all — a y-axis that does not start at zero can make a small difference look dramatic, and a poorly chosen chart type can reverse the apparent message of the data. Before presenting any chart in a Harborline Builders estimator or staff meeting, verify that the chart accurately represents the underlying data and that the scale is not distorted. Never use a chart to make a trend look more positive or more alarming than the data actually shows — clinical and operational decisions may be based on these visuals, and visual misrepresentation in a healthcare context can have real customer and financial consequences.",
           },
         ],
       },
@@ -138,7 +138,7 @@ export const module4Lessons: Lesson[] = [
         blocks: [
           {
             type: "tip",
-            text: "AI Task: Ask ChatGPT — 'I am creating a quarterly expense dashboard for a small medical office. I have monthly expense data by department (Medical, Nursing, Administration, Facilities) for January through June. What combination of charts should I include in the dashboard, what chart type should each be, and why? Also describe what chart elements (title, axis labels, data labels, legend) should be included in each chart for maximum clarity in a meeting presentation.' Use the response to plan the chart layout for your Module 4 capstone dashboard.",
+            text: "AI Task: Ask ChatGPT — 'I am creating a quarterly expense dashboard for a small construction office. I have monthly expense data by department (Medical, Nursing, Administration, Facilities) for January through June. What combination of charts should I include in the dashboard, what chart type should each be, and why? Also describe what chart elements (title, axis labels, data labels, legend) should be included in each chart for maximum clarity in a meeting presentation.' Use the response to plan the chart layout for your Module 4 capstone dashboard.",
           },
         ],
       },
@@ -147,11 +147,11 @@ export const module4Lessons: Lesson[] = [
         blocks: [
           {
             type: "knowledge-check",
-            question: "Your supervisor wants to show how patient appointment volume has changed each month from January through June across three providers. Which chart type is most appropriate?",
+            question: "Your supervisor wants to show how customer appointment volume has changed each month from January through June across three estimators. Which chart type is most appropriate?",
             options: [
-              "Pie chart — to show each provider's share of total appointments",
-              "Scatter chart — to show the correlation between provider experience and appointment count",
-              "Line chart — to show appointment volume trends over time for each provider",
+              "Pie chart — to show each estimator's share of total appointments",
+              "Scatter chart — to show the correlation between estimator experience and appointment count",
+              "Line chart — to show appointment volume trends over time for each estimator",
               "Column chart — to show which month had the single highest appointment count",
             ],
             correctIndex: 2,
@@ -169,9 +169,9 @@ export const module4Lessons: Lesson[] = [
         type: "list",
         ordered: true,
         items: [
-          "Create a new Excel workbook. On Sheet1 named 'Data,' build three data tables: (1) Monthly Supply Expenses by Department — 6 months across 4 departments (Medical, Nursing, Administration, Facilities). (2) Provider Appointment Volume — 6 months across 3 providers (Raj Patel, Dr. Chen, Denise Okafor). (3) Total Spending by Category — 5 categories with total amounts for the quarter.",
+          "Create a new Excel workbook. On Sheet1 named 'Data,' build three data tables: (1) Monthly Supply Expenses by Department — 6 months across 4 departments (Medical, Nursing, Administration, Facilities). (2) Estimator Appointment Volume — 6 months across 3 estimators (Raj Patel, Sarah Chen, Denise Okafor). (3) Total Spending by Category — 5 categories with total amounts for the quarter.",
           "From table 1, create a clustered column chart showing all 4 departments across 6 months. Title it 'Quarterly Supply Expenses by Department.' Add axis titles (Month and Expense ($)), a legend showing department colors, and data labels on one department's bars only. Apply a clean, flat chart style (no 3D). Move the chart to its own sheet named 'Department Chart.'",
-          "From table 2, create a line chart with 3 lines (one per provider) showing appointment volume over 6 months. Title it 'Patient Appointment Volume by Provider — Q2 2025.' Add a legend, axis titles, and markers on each data point. Move to a sheet named 'Appointment Chart.'",
+          "From table 2, create a line chart with 3 lines (one per estimator) showing appointment volume over 6 months. Title it 'Customer Appointment Volume by Estimator — Q2 2025.' Add a legend, axis titles, and markers on each data point. Move to a sheet named 'Appointment Chart.'",
           "From table 3, create a pie chart showing each category's percentage of total spending. Title it 'Total Supply Spending by Category — Q2 2025.' Add percentage data labels on each slice and a legend. Move to a sheet named 'Category Chart.'",
           "On the Data sheet, add sparklines in column I next to the Department Expenses table showing the 6-month trend for each department as a line sparkline. Save the workbook as 'Quarterly Charts – Harborline Builders.xlsx.'",
         ],
@@ -179,7 +179,7 @@ export const module4Lessons: Lesson[] = [
       {
         type: "callout",
         variant: "success",
-        text: "Deliverable: Submit your .xlsx workbook (with 5 sheets: Data, Department Chart, Appointment Chart, Category Chart, and sparklines visible on the Data sheet) to your instructor or course folder. Each chart will be evaluated on: correct chart type for the data question, accurate data representation, required chart elements (title, axis titles, legend, data labels), professional formatting, and placement on its own chart sheet. These three charts are ready to copy into a PowerPoint presentation for Thursday's provider meeting.",
+        text: "Deliverable: Submit your .xlsx workbook (with 5 sheets: Data, Department Chart, Appointment Chart, Category Chart, and sparklines visible on the Data sheet) to your instructor or course folder. Each chart will be evaluated on: correct chart type for the data question, accurate data representation, required chart elements (title, axis titles, legend, data labels), professional formatting, and placement on its own chart sheet. These three charts are ready to copy into a PowerPoint presentation for Thursday's estimator meeting.",
       },
     ],
   },
@@ -284,7 +284,7 @@ export const module4Lessons: Lesson[] = [
         blocks: [
           {
             type: "paragraph",
-            text: "Slicers and PivotCharts transform a static PivotTable analysis into an interactive exploration tool — making it possible for non-Excel users like physicians and office managers to explore the data themselves without needing to understand PivotTable mechanics:",
+            text: "Slicers and PivotCharts transform a static PivotTable analysis into an interactive exploration tool — making it possible for non-Excel users like estimators and office managers to explore the data themselves without needing to understand PivotTable mechanics:",
           },
           {
             type: "list",
@@ -313,7 +313,7 @@ export const module4Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "PivotTables do not validate the accuracy of their source data — if the source expense ledger contains duplicate entries, incorrectly categorized transactions, or data entry errors, the PivotTable will summarize those errors faithfully. A PivotTable that shows 'Department: Administration — Total Spend: $15,230' is only as accurate as the underlying data. Before presenting PivotTable results to the physician owner or leadership team at Harborline Builders, spot-check the source data for obvious errors (duplicate rows, missing department tags, implausibly large single transactions) and verify that the PivotTable grand totals match what you would expect based on known expense patterns. Presenting incorrect financial summaries with the confidence that a polished dashboard projects is one of the most dangerous professional mistakes you can make.",
+            text: "PivotTables do not validate the accuracy of their source data — if the source expense ledger contains duplicate entries, incorrectly categorized transactions, or data entry errors, the PivotTable will summarize those errors faithfully. A PivotTable that shows 'Department: Administration — Total Spend: $15,230' is only as accurate as the underlying data. Before presenting PivotTable results to the estimator owner or leadership team at Harborline Builders, spot-check the source data for obvious errors (duplicate rows, missing department tags, implausibly large single transactions) and verify that the PivotTable grand totals match what you would expect based on known expense patterns. Presenting incorrect financial summaries with the confidence that a polished dashboard projects is one of the most dangerous professional mistakes you can make.",
           },
         ],
       },
@@ -322,7 +322,7 @@ export const module4Lessons: Lesson[] = [
         blocks: [
           {
             type: "tip",
-            text: "AI Task: Ask ChatGPT — 'Generate 30 rows of realistic expense data for a small medical office with the following columns: Date (between January 1 and June 30, 2025), Department (Medical, Nursing, Administration, Facilities), Category (Supplies, Equipment, Services, Utilities, Staff Training), Vendor (use 8 realistic vendor names), and Amount (realistic dollar amounts from $25 to $2,500). Format as a table I can paste directly into Excel.' Use this data to build your Module 4 PivotTable capstone and practice all the PivotTable skills from this lesson.",
+            text: "AI Task: Ask ChatGPT — 'Generate 30 rows of realistic expense data for a small construction office with the following columns: Date (between January 1 and June 30, 2025), Department (Medical, Nursing, Administration, Facilities), Category (Supplies, Equipment, Services, Utilities, Staff Training), Vendor (use 8 realistic vendor names), and Amount (realistic dollar amounts from $25 to $2,500). Format as a table I can paste directly into Excel.' Use this data to build your Module 4 PivotTable capstone and practice all the PivotTable skills from this lesson.",
           },
         ],
       },
@@ -372,7 +372,7 @@ export const module4Lessons: Lesson[] = [
     slug: "advanced-functions",
     title: "Advanced Functions: VLOOKUP, IF, SUMIF, COUNTIF",
     description:
-      "Learn Excel's most powerful analytical functions — VLOOKUP for data lookup, nested IF for conditional logic, SUMIF and COUNTIF for conditional aggregation — applied to real medical office scenarios.",
+      "Learn Excel's most powerful analytical functions — VLOOKUP for data lookup, nested IF for conditional logic, SUMIF and COUNTIF for conditional aggregation — applied to real construction office scenarios.",
     duration: "20 min",
     videoUrl: "https://www.youtube.com/embed/-9d4m79twdA",
 
@@ -422,7 +422,7 @@ export const module4Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "Your supervisor at Harborline Builders has given you four separate tasks this week that all require advanced Excel functions: (1) look up the billing rate for each provider from a rate table; (2) flag each appointment as 'New Patient,' 'Follow-Up,' or 'Specialist Referral' based on multiple conditions; (3) sum total appointment revenue for each specific provider; and (4) count how many appointments of each type were completed in May. You could solve each one with VLOOKUP, nested IF, SUMIF, and COUNTIF respectively — but only if you know how to write each function correctly. This lesson builds those skills with direct medical office examples.",
+            text: "Your supervisor at Harborline Builders has given you four separate tasks this week that all require advanced Excel functions: (1) look up the billing rate for each estimator from a rate table; (2) flag each appointment as 'New Customer,' 'Follow-Up,' or 'Subcontractor Visit' based on multiple conditions; (3) sum total appointment revenue for each specific estimator; and (4) count how many appointments of each type were completed in May. You could solve each one with VLOOKUP, nested IF, SUMIF, and COUNTIF respectively — but only if you know how to write each function correctly. This lesson builds those skills with direct construction office examples.",
           },
         ],
       },
@@ -436,9 +436,9 @@ export const module4Lessons: Lesson[] = [
           {
             type: "list",
             items: [
-              "VLOOKUP syntax: =VLOOKUP(lookup_value, table_array, col_index_num, [range_lookup]). The lookup_value is what you are searching for (e.g., the provider name in the appointments table). The table_array is the lookup table (the provider rate table). The col_index_num is which column in the table to return (1 for the first column, 2 for the second, etc.). Range_lookup should almost always be 0 or FALSE for exact match in office data work.",
-              "Practical medical office example: your appointment log has a Provider column (column B) with names like 'Raj Patel.' Your rate table (on a separate sheet) has provider names in column A and billing rates in column B. In your appointment log, the formula =VLOOKUP(B2, RateTable!$A:$B, 2, 0) looks up 'Raj Patel' in the rate table and returns the corresponding rate. Use absolute references ($A:$B) for the table_array so the formula does not shift when copied down the column.",
-              "Exact match (range_lookup = 0 or FALSE) is the correct setting for almost all lookup tasks in a medical office — you want to find Raj Patel exactly, not the closest alphabetical match. Approximate match (range_lookup = 1 or TRUE) is only used for numeric range lookups (e.g., tax brackets or commission tiers) where values fall within ranges. Using approximate match with text data produces random incorrect results.",
+              "VLOOKUP syntax: =VLOOKUP(lookup_value, table_array, col_index_num, [range_lookup]). The lookup_value is what you are searching for (e.g., the estimator name in the appointments table). The table_array is the lookup table (the estimator rate table). The col_index_num is which column in the table to return (1 for the first column, 2 for the second, etc.). Range_lookup should almost always be 0 or FALSE for exact match in office data work.",
+              "Practical construction office example: your appointment log has a Estimator column (column B) with names like 'Raj Patel.' Your rate table (on a separate sheet) has estimator names in column A and billing rates in column B. In your appointment log, the formula =VLOOKUP(B2, RateTable!$A:$B, 2, 0) looks up 'Raj Patel' in the rate table and returns the corresponding rate. Use absolute references ($A:$B) for the table_array so the formula does not shift when copied down the column.",
+              "Exact match (range_lookup = 0 or FALSE) is the correct setting for almost all lookup tasks in a construction office — you want to find Raj Patel exactly, not the closest alphabetical match. Approximate match (range_lookup = 1 or TRUE) is only used for numeric range lookups (e.g., tax brackets or commission tiers) where values fall within ranges. Using approximate match with text data produces random incorrect results.",
               "Common VLOOKUP errors: #N/A means the lookup_value was not found in the first column of the table_array — check for typos in either table, extra spaces, or a data type mismatch (for example, an ID stored as a number in one table and as text in the other). VLOOKUP is not case-sensitive, so a capitalization difference alone does not cause #N/A. Wrap with IFERROR to return a blank or 'Not Found' message instead: =IFERROR(VLOOKUP(B2, RateTable!$A:$B, 2, 0), \"Rate Not Found\"). #REF! means the col_index_num is larger than the number of columns in the table_array — reduce the column index number.",
             ],
           },
@@ -459,9 +459,9 @@ export const module4Lessons: Lesson[] = [
           {
             type: "list",
             items: [
-              "Basic IF syntax: =IF(logical_test, value_if_true, value_if_false). For a simple appointment flag: =IF(D2=\"New Patient\", \"First Visit\", \"Returning Patient\") returns 'First Visit' if D2 (the appointment type) contains 'New Patient' and 'Returning Patient' for any other value. The logical_test can use any comparison operator: = (equal), <> (not equal), > (greater than), < (less than), >= (greater than or equal), <= (less than or equal).",
-              "Nested IF handles more than two outcomes — =IF(D2=\"New Patient\", \"First Visit\", IF(D2=\"Follow-Up\", \"Follow-Up\", \"Specialist Referral\")) evaluates the first condition, and if false, evaluates a second condition before returning the final value. Excel lets you nest up to 64 IF functions, but more than 2–3 levels quickly becomes unreadable. For complex multi-condition logic, consider using IFS (a flatter alternative) or VLOOKUP with a lookup table.",
-              "AND requires ALL conditions to be true — =IF(AND(B2=\"Raj Patel\", D2=\"New Patient\"), \"Patel New Patient\", \"Other\") returns 'Patel New Patient' only when both conditions are met simultaneously. This is useful when you need to combine provider AND appointment type filters in a single formula. OR requires ANY condition to be true — =IF(OR(G2=\"OUT\", G2=\"LOW\"), \"Needs Reorder\", \"OK\") returns 'Needs Reorder' when the supply tracker's Status (column G) is either OUT or LOW.",
+              "Basic IF syntax: =IF(logical_test, value_if_true, value_if_false). For a simple appointment flag: =IF(D2=\"New Customer\", \"First Visit\", \"Returning Customer\") returns 'First Visit' if D2 (the appointment type) contains 'New Customer' and 'Returning Customer' for any other value. The logical_test can use any comparison operator: = (equal), <> (not equal), > (greater than), < (less than), >= (greater than or equal), <= (less than or equal).",
+              "Nested IF handles more than two outcomes — =IF(D2=\"New Customer\", \"First Visit\", IF(D2=\"Follow-Up\", \"Follow-Up\", \"Subcontractor Visit\")) evaluates the first condition, and if false, evaluates a second condition before returning the final value. Excel lets you nest up to 64 IF functions, but more than 2–3 levels quickly becomes unreadable. For complex multi-condition logic, consider using IFS (a flatter alternative) or VLOOKUP with a lookup table.",
+              "AND requires ALL conditions to be true — =IF(AND(B2=\"Raj Patel\", D2=\"New Customer\"), \"Patel New Customer\", \"Other\") returns 'Patel New Customer' only when both conditions are met simultaneously. This is useful when you need to combine estimator AND appointment type filters in a single formula. OR requires ANY condition to be true — =IF(OR(G2=\"OUT\", G2=\"LOW\"), \"Needs Reorder\", \"OK\") returns 'Needs Reorder' when the supply tracker's Status (column G) is either OUT or LOW.",
             ],
           },
         ],
@@ -476,10 +476,10 @@ export const module4Lessons: Lesson[] = [
           {
             type: "list",
             items: [
-              "SUMIF syntax: =SUMIF(range, criteria, [sum_range]). The range is the column to check the condition against, criteria is the value to match, and sum_range is the column to sum. For total revenue from Dr. Chen: =SUMIF(B2:B100, \"Dr. Chen\", E2:E100) checks each row's Provider column (B) and sums the Revenue column (E) for all rows where Provider equals 'Dr. Chen.' If the sum_range is the same as the range (checking and summing the same column), you can omit the third argument.",
-              "SUMIFS handles multiple conditions — =SUMIFS(sum_range, criteria_range1, criteria1, criteria_range2, criteria2). For Dr. Chen's revenue in May 2025: =SUMIFS(E2:E100, B2:B100, \"Dr. Chen\", C2:C100, \">=5/1/2025\", C2:C100, \"<=5/31/2025\") sums revenue for rows where Provider is Dr. Chen AND date is within May. SUMIFS is strictly more flexible than SUMIF — it can handle one condition or many.",
-              "COUNTIF counts rows matching a condition — =COUNTIF(B2:B100, \"Dr. Chen\") counts how many rows have 'Dr. Chen' in the Provider column. =COUNTIF(D2:D100, \"New Patient\") counts all new patient appointment rows. This is the function for answering 'how many' questions: how many appointments this month, how many LOW-status items, how many vendors used.",
-              "COUNTIFS handles multiple conditions — =COUNTIFS(B2:B100, \"Raj Patel\", D2:D100, \"New Patient\") counts rows where Provider is Raj Patel AND appointment type is New Patient. Like SUMIFS, COUNTIFS accepts as many condition pairs as you need. Use COUNTIFS whenever you need to count within a specific segment of your data (a specific month, provider, department, or status).",
+              "SUMIF syntax: =SUMIF(range, criteria, [sum_range]). The range is the column to check the condition against, criteria is the value to match, and sum_range is the column to sum. For total revenue from Sarah Chen: =SUMIF(B2:B100, \"Sarah Chen\", E2:E100) checks each row's Estimator column (B) and sums the Revenue column (E) for all rows where Estimator equals 'Sarah Chen.' If the sum_range is the same as the range (checking and summing the same column), you can omit the third argument.",
+              "SUMIFS handles multiple conditions — =SUMIFS(sum_range, criteria_range1, criteria1, criteria_range2, criteria2). For Sarah Chen's revenue in May 2025: =SUMIFS(E2:E100, B2:B100, \"Sarah Chen\", C2:C100, \">=5/1/2025\", C2:C100, \"<=5/31/2025\") sums revenue for rows where Estimator is Sarah Chen AND date is within May. SUMIFS is strictly more flexible than SUMIF — it can handle one condition or many.",
+              "COUNTIF counts rows matching a condition — =COUNTIF(B2:B100, \"Sarah Chen\") counts how many rows have 'Sarah Chen' in the Estimator column. =COUNTIF(D2:D100, \"New Customer\") counts all new customer appointment rows. This is the function for answering 'how many' questions: how many appointments this month, how many LOW-status items, how many vendors used.",
+              "COUNTIFS handles multiple conditions — =COUNTIFS(B2:B100, \"Raj Patel\", D2:D100, \"New Customer\") counts rows where Estimator is Raj Patel AND appointment type is New Customer. Like SUMIFS, COUNTIFS accepts as many condition pairs as you need. Use COUNTIFS whenever you need to count within a specific segment of your data (a specific month, estimator, department, or status).",
               "IFERROR wraps any formula to prevent error codes from appearing in your spreadsheet — =IFERROR(VLOOKUP(B2, RateTable!$A:$B, 2, 0), 0) returns 0 instead of #N/A if the lookup fails. SUMIF and SUMIFS do not need IFERROR for missing data: when no rows match the criteria, they simply return 0. Use IFERROR on formulas that can return an error code when data is missing, such as lookups and division, as error codes in a shared dashboard look unprofessional and cause confusion.",
             ],
           },
@@ -492,7 +492,7 @@ export const module4Lessons: Lesson[] = [
             type: "image",
             src: "/images/office-assistant/office-apps/module-4/advanced-functions/infographic.png",
             alt: "Advanced Functions Quick Reference — VLOOKUP syntax diagram with argument labels, nested IF structure template, AND/OR with IF examples, SUMIF vs SUMIFS vs COUNTIF vs COUNTIFS comparison table, IFERROR wrapping pattern",
-            caption: "Advanced Functions Quick Reference — VLOOKUP, nested IF, SUMIF, and COUNTIF for medical office data",
+            caption: "Advanced Functions Quick Reference — VLOOKUP, nested IF, SUMIF, and COUNTIF for construction office data",
           },
         ],
       },
@@ -502,7 +502,7 @@ export const module4Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "VLOOKUP formulas that return incorrect values without triggering an error code are more dangerous than visible errors — an #N/A error is immediately obvious, and with exact match (0 or FALSE) that is what a name entered inconsistently ('Dr Chen' vs 'Dr. Chen') produces. But a VLOOKUP whose fourth argument is TRUE or left out uses approximate match, and on a rate table that is not sorted it can return the wrong provider's rate: a plausible-looking number that is silently wrong. In a medical billing context, VLOOKUP errors on provider rates can result in incorrect claim submissions, revenue calculation errors, and audit findings. Always validate VLOOKUP results by spot-checking 5–10 rows against the source lookup table before the formula is used in any financial or billing calculation. Add data validation (Module 4, Lesson 4) to the lookup key columns to prevent inconsistent entry from causing lookup failures.",
+            text: "VLOOKUP formulas that return incorrect values without triggering an error code are more dangerous than visible errors — an #N/A error is immediately obvious, and with exact match (0 or FALSE) that is what a name entered inconsistently ('Dr Chen' vs 'Sarah Chen') produces. But a VLOOKUP whose fourth argument is TRUE or left out uses approximate match, and on a rate table that is not sorted it can return the wrong estimator's rate: a plausible-looking number that is silently wrong. In a billing context, VLOOKUP errors on estimator rates can result in incorrect claim submissions, revenue calculation errors, and audit findings. Always validate VLOOKUP results by spot-checking 5–10 rows against the source lookup table before the formula is used in any financial or billing calculation. Add data validation (Module 4, Lesson 4) to the lookup key columns to prevent inconsistent entry from causing lookup failures.",
           },
         ],
       },
@@ -511,7 +511,7 @@ export const module4Lessons: Lesson[] = [
         blocks: [
           {
             type: "tip",
-            text: "AI Task: Ask ChatGPT — 'I have an Excel appointment log for a medical office with columns: A=AppointmentID, B=ProviderName, C=AppointmentDate, D=AppointmentType (New Patient/Follow-Up/Specialist), E=Revenue. Write the following formulas for me: (1) VLOOKUP to get the provider billing rate from a separate rate table (columns: ProviderName, BillingRate), (2) A nested IF formula to categorize revenue as High (>$300), Medium ($100-$300), or Low (<$100), (3) SUMIFS for total revenue by provider AND appointment type, (4) COUNTIFS for count of appointments by provider AND month.' Test each formula in your own appointment log spreadsheet.",
+            text: "AI Task: Ask ChatGPT — 'I have an Excel appointment log for a construction office with columns: A=AppointmentID, B=EstimatorName, C=AppointmentDate, D=AppointmentType (New Customer/Follow-Up/Subcontractor), E=Revenue. Write the following formulas for me: (1) VLOOKUP to get the estimator billing rate from a separate rate table (columns: EstimatorName, BillingRate), (2) A nested IF formula to categorize revenue as High (>$300), Medium ($100-$300), or Low (<$100), (3) SUMIFS for total revenue by estimator AND appointment type, (4) COUNTIFS for count of appointments by estimator AND month.' Test each formula in your own appointment log spreadsheet.",
           },
         ],
       },
@@ -520,11 +520,11 @@ export const module4Lessons: Lesson[] = [
         blocks: [
           {
             type: "knowledge-check",
-            question: "You want to sum the Revenue column (E) only for rows where the Provider (column B) is 'Denise Okafor' AND the Appointment Type (column D) is 'New Patient.' Which function is correct?",
+            question: "You want to sum the Revenue column (E) only for rows where the Estimator (column B) is 'Denise Okafor' AND the Appointment Type (column D) is 'New Customer.' Which function is correct?",
             options: [
               "=SUMIF(B2:B100, \"Denise Okafor\", E2:E100)",
-              "=SUMIFS(E2:E100, B2:B100, \"Denise Okafor\", D2:D100, \"New Patient\")",
-              "=IF(AND(B2=\"Denise Okafor\", D2=\"New Patient\"), SUM(E2:E100), 0)",
+              "=SUMIFS(E2:E100, B2:B100, \"Denise Okafor\", D2:D100, \"New Customer\")",
+              "=IF(AND(B2=\"Denise Okafor\", D2=\"New Customer\"), SUM(E2:E100), 0)",
               "=COUNTIFS(E2:E100, B2:B100, \"Denise Okafor\")",
             ],
             correctIndex: 1,
@@ -542,11 +542,11 @@ export const module4Lessons: Lesson[] = [
         type: "list",
         ordered: true,
         items: [
-          "Create or use the appointment log from your earlier practice (or generate a new 30-row dataset with columns: AppointmentID, ProviderName, AppointmentDate, AppointmentType, Revenue). Also create a 5-row Provider Rate Table on a separate sheet with ProviderName and BillingRate columns.",
-          "In a new column F named 'Lookup Rate,' write a VLOOKUP formula to retrieve each provider's billing rate from the Rate Table. Use an absolute reference for the table_array and exact match. Wrap with IFERROR to return 'Not Found' if the provider is missing from the rate table. Copy down all 30 rows.",
+          "Create or use the appointment log from your earlier practice (or generate a new 30-row dataset with columns: AppointmentID, EstimatorName, AppointmentDate, AppointmentType, Revenue). Also create a 5-row Estimator Rate Table on a separate sheet with EstimatorName and BillingRate columns.",
+          "In a new column F named 'Lookup Rate,' write a VLOOKUP formula to retrieve each estimator's billing rate from the Rate Table. Use an absolute reference for the table_array and exact match. Wrap with IFERROR to return 'Not Found' if the estimator is missing from the rate table. Copy down all 30 rows.",
           "In column G named 'Revenue Category,' write a nested IF formula to classify each appointment's revenue as 'High' (>$400), 'Medium' ($200–$400), or 'Low' (<$200). Copy down all 30 rows and verify the categories look correct.",
-          "Create a summary table below the data (rows 35–45): use SUMIFS to calculate total revenue for each of the 3 providers for New Patient appointments only. Use COUNTIFS to count how many appointments each provider had in each month represented in your data.",
-          "Format all revenue totals as Currency, then confirm that any provider with no matching New Patient appointments shows $0.00 (SUMIFS returns 0 when no records match, so no IFERROR wrap is needed). Save as 'Advanced Functions – Harborline Builders.xlsx.'",
+          "Create a summary table below the data (rows 35–45): use SUMIFS to calculate total revenue for each of the 3 estimators for New Customer appointments only. Use COUNTIFS to count how many appointments each estimator had in each month represented in your data.",
+          "Format all revenue totals as Currency, then confirm that any estimator with no matching New Customer appointments shows $0.00 (SUMIFS returns 0 when no records match, so no IFERROR wrap is needed). Save as 'Advanced Functions – Harborline Builders.xlsx.'",
         ],
       },
       {
@@ -607,7 +607,7 @@ export const module4Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "Your supply tracker is now being used by three different staff members at Harborline Builders — the receptionist, the nurse manager, and the billing coordinator. Last week, someone typed 'Ofice' instead of 'Office' in the Category column, so the COUNTIF formulas stopped counting that row. Someone else typed a negative quantity (-5) in the Quantity column, and another person accidentally deleted a Total Cost formula. You need to prevent all three types of errors before they happen again — through data validation and sheet protection. This lesson shows you how.",
+            text: "Your supply tracker is now being used by three different staff members at Harborline Builders — the receptionist, the crew lead manager, and the billing coordinator. Last week, someone typed 'Ofice' instead of 'Office' in the Category column, so the COUNTIF formulas stopped counting that row. Someone else typed a negative quantity (-5) in the Quantity column, and another person accidentally deleted a Total Cost formula. You need to prevent all three types of errors before they happen again — through data validation and sheet protection. This lesson shows you how.",
           },
         ],
       },
@@ -658,8 +658,8 @@ export const module4Lessons: Lesson[] = [
           {
             type: "list",
             items: [
-              "Allow Users to Edit Ranges (Review > Allow Users to Edit Ranges) lets you define specific cell ranges that can be unlocked with a unique password — different from the sheet protection password. For example, the nurse manager gets the password for the Medical Supplies range, while the billing coordinator gets the password for the Budget Totals range. Neither can access the other's range. This provides granular access control without needing multiple separate workbooks.",
-              "In practice for Harborline Builders: the supply tracker might allow the receptionist to edit Item and Date columns, the nurse manager to edit Quantity and Reorder Level, and the billing coordinator to edit Unit Cost — with sheet protection preventing anyone from accidentally editing formulas or headers. This level of setup takes extra time but prevents months of accumulating data errors in a multi-user workbook.",
+              "Allow Users to Edit Ranges (Review > Allow Users to Edit Ranges) lets you define specific cell ranges that can be unlocked with a unique password — different from the sheet protection password. For example, the crew lead manager gets the password for the Job Supplies range, while the billing coordinator gets the password for the Budget Totals range. Neither can access the other's range. This provides granular access control without needing multiple separate workbooks.",
+              "In practice for Harborline Builders: the supply tracker might allow the receptionist to edit Item and Date columns, the crew lead manager to edit Quantity and Reorder Level, and the billing coordinator to edit Unit Cost — with sheet protection preventing anyone from accidentally editing formulas or headers. This level of setup takes extra time but prevents months of accumulating data errors in a multi-user workbook.",
             ],
           },
         ],
@@ -681,7 +681,7 @@ export const module4Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "Sheet protection passwords at Harborline Builders must be documented and stored in the company's secure password manager — not written on sticky notes, not saved in the workbook's own properties, and not shared by email. If the sheet protection password is lost, the sheet cannot be unprotected without third-party tools, and the formulas cannot be updated if the company's needs change. Designate one person (your supervisor or the office manager) as the keeper of all spreadsheet protection passwords, and document them in the same secure system used for other practice credentials. Also remember that sheet protection prevents accidental edits — it is not a security tool for sensitive data. A protected sheet's password can be circumvented with specialized software. For sensitive patient financial data, use the company's secured network storage and file-level encryption, not just sheet protection.",
+            text: "Sheet protection passwords at Harborline Builders must be documented and stored in the company's secure password manager — not written on sticky notes, not saved in the workbook's own properties, and not shared by email. If the sheet protection password is lost, the sheet cannot be unprotected without third-party tools, and the formulas cannot be updated if the company's needs change. Designate one person (your supervisor or the office manager) as the keeper of all spreadsheet protection passwords, and document them in the same secure system used for other practice credentials. Also remember that sheet protection prevents accidental edits — it is not a security tool for sensitive data. A protected sheet's password can be circumvented with specialized software. For sensitive customer financial data, use the company's secured network storage and file-level encryption, not just sheet protection.",
           },
         ],
       },
@@ -690,7 +690,7 @@ export const module4Lessons: Lesson[] = [
         blocks: [
           {
             type: "tip",
-            text: "AI Task: Ask ChatGPT — 'I manage an Excel supply tracker used by 3 staff members at a medical office. The tracker has formula columns (Total Cost, Status) that should never be edited, and data entry columns (Item, Category, Quantity, Unit Cost, Reorder Level, Date) that staff must be able to update. Walk me through exactly how to: (1) unlock only the data entry columns, (2) protect the sheet so formulas are locked, (3) add a dropdown validation list for the Category column with 4 options, and (4) add a whole-number validation to the Quantity column that prevents negative values. Give me step-by-step instructions for Excel for Microsoft 365.' Follow the steps on your supply tracker.",
+            text: "AI Task: Ask ChatGPT — 'I manage an Excel supply tracker used by 3 staff members at a construction office. The tracker has formula columns (Total Cost, Status) that should never be edited, and data entry columns (Item, Category, Quantity, Unit Cost, Reorder Level, Date) that staff must be able to update. Walk me through exactly how to: (1) unlock only the data entry columns, (2) protect the sheet so formulas are locked, (3) add a dropdown validation list for the Category column with 4 options, and (4) add a whole-number validation to the Quantity column that prevents negative values. Give me step-by-step instructions for Excel for Microsoft 365.' Follow the steps on your supply tracker.",
           },
         ],
       },
@@ -724,7 +724,7 @@ export const module4Lessons: Lesson[] = [
           "Apply dropdown list validation to the Category column — allow only: Medical, Office, Cleaning, Break Room. Set a Stop error alert with the message 'Category must be selected from the dropdown list only.' Add an Input Message that says 'Select a category for this supply item.' Test by typing an invalid category and confirming the Stop alert appears.",
           "Apply whole number validation (minimum: 0, maximum: 9999) to the Quantity column with a Stop error alert ('Quantity cannot be negative. Enter 0 for out-of-stock items'). Apply decimal validation (minimum: 0.01) to the Unit Cost column with a Warning alert (users can override but are warned). Test both validations.",
           "Select all data entry cells (Item, Category, Quantity, Unit Cost, Reorder Level, Date Ordered). Right-click > Format Cells > Protection > uncheck 'Locked.' Leave all formula cells (Total Cost, Status) and the header row as Locked.",
-          "Protect the sheet using Review > Protect Sheet. Allow: 'Select locked cells' and 'Select unlocked cells.' Use the password 'HarborlineMedical2025.' Test that clicking a formula cell in the Total Cost column shows the 'Sheet is protected' message, while Quantity cells remain editable.",
+          "Protect the sheet using Review > Protect Sheet. Allow: 'Select locked cells' and 'Select unlocked cells.' Use the password 'Harborline2025.' Test that clicking a formula cell in the Total Cost column shows the 'Sheet is protected' message, while Quantity cells remain editable.",
           "Apply workbook protection (Review > Protect Workbook) to prevent sheet renaming or deletion. Save as 'Supply Tracker – Protected – Harborline Builders.xlsx.' Document the sheet protection password in a separate text file named 'Password Documentation – Harborline Builders.txt' (simulating secure password storage).",
         ],
       },
@@ -790,7 +790,7 @@ export const module4Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "Your supervisor at Harborline Builders has given you your most important Excel project so far: build a monthly expense tracking and analysis dashboard that the physician owner will review at next month's leadership meeting. The dashboard must show expenses by department and category (PivotTable and chart), provide a formula-based summary that does not require the physician to interact with PivotTable fields, prevent data entry errors in the shared expense log, and protect all formulas and summary structures from accidental editing. This is a real professional deliverable — the complete capstone that integrates every skill from this module.",
+            text: "Your supervisor at Harborline Builders has given you your most important Excel project so far: build a monthly expense tracking and analysis dashboard that the estimator owner will review at next month's leadership meeting. The dashboard must show expenses by department and category (PivotTable and chart), provide a formula-based summary that does not require the estimator to interact with PivotTable fields, prevent data entry errors in the shared expense log, and protect all formulas and summary structures from accidental editing. This is a real professional deliverable — the complete capstone that integrates every skill from this module.",
           },
         ],
       },
@@ -805,7 +805,7 @@ export const module4Lessons: Lesson[] = [
             type: "list",
             items: [
               "The Expense Data sheet is the only place where raw expense records live — each row is one transaction with columns: Date, Department, Category, Vendor, Amount. This sheet has validation on the Department and Category columns (dropdown lists) and a decimal validation (minimum 0.01) on the Amount column to prevent zero or negative entries while still allowing cents. This is the only sheet where staff can enter new data. No charts, no PivotTables, no summary tables appear here — just clean, validated data.",
-              "The Analysis sheet contains the PivotTables, SUMIF summary table, and PivotChart — this is where the data is interrogated and summarized. The physician or office manager opens this sheet to explore the data from different angles. PivotTable filters and Slicers live here. Formula cells are protected so the analysis structure cannot be accidentally broken. Staff do not directly edit this sheet.",
+              "The Analysis sheet contains the PivotTables, SUMIF summary table, and PivotChart — this is where the data is interrogated and summarized. The estimator or office manager opens this sheet to explore the data from different angles. PivotTable filters and Slicers live here. Formula cells are protected so the analysis structure cannot be accidentally broken. Staff do not directly edit this sheet.",
               "The Dashboard sheet is the executive presentation view — a clean, visually organized layout that shows the most important summary numbers (total monthly spend, top category, biggest vendor, month-over-month change) alongside the PivotChart, formatted as a professional one-page report. This is what appears on the projected screen during the leadership meeting. It references cells from the Analysis sheet using cross-sheet formulas and contains no editable cells.",
             ],
           },
@@ -823,8 +823,8 @@ export const module4Lessons: Lesson[] = [
             items: [
               "PivotTable 1 — Department vs Category cross-tab: create a PivotTable from the Expense Data table with Department in Rows, Category in Columns, and Sum of Amount in Values. Format all values as Currency. Add a Grand Total row and Grand Total column. This one PivotTable shows the complete spending matrix — what each department spent in each category — which is the most information-dense summary the leadership team needs.",
               "PivotChart — column chart from PivotTable 1: insert a clustered column chart from the PivotTable. A PivotChart mirrors its PivotTable, so with Department in Rows and Category in Columns, the chart shows a bar for each category within each department (departments along the horizontal axis, categories in the legend). Title it 'Monthly Expenses by Department — [Month Year].' Format with the company's color scheme, clean flat style, no 3D effects, currency data labels on each bar. Place the chart adjacent to the PivotTable on the Analysis sheet.",
-              "SUMIF Summary Table — formula-based alternative: below the PivotTable, build a static summary table using SUMIF: =SUMIF(ExpenseData[Department], \"Medical\", ExpenseData[Amount]) for each department. This table serves the physician who prefers to see clean labeled totals rather than interacting with PivotTable fields. Format as an Excel table with a professional style, Currency formatting, and a total row using SUM.",
-              "Add a Slicer for Month — connect it to PivotTable 1 so the physician can filter the analysis to a specific month during the meeting without needing to understand PivotTable mechanics. Place the slicer prominently above the PivotTable with a clear label.",
+              "SUMIF Summary Table — formula-based alternative: below the PivotTable, build a static summary table using SUMIF: =SUMIF(ExpenseData[Department], \"Medical\", ExpenseData[Amount]) for each department. This table serves the estimator who prefers to see clean labeled totals rather than interacting with PivotTable fields. Format as an Excel table with a professional style, Currency formatting, and a total row using SUM.",
+              "Add a Slicer for Month — connect it to PivotTable 1 so the estimator can filter the analysis to a specific month during the meeting without needing to understand PivotTable mechanics. Place the slicer prominently above the PivotTable with a clear label.",
             ],
           },
         ],
@@ -853,7 +853,7 @@ export const module4Lessons: Lesson[] = [
             type: "image",
             src: "/images/office-assistant/office-apps/module-4/excel-advanced-capstone/infographic.png",
             alt: "Excel Advanced Capstone Quick Reference — three-sheet architecture diagram, PivotTable configuration checklist, SUMIF summary table formula template, data validation setup for expense log, protection workflow for all three sheets, and Dashboard layout template",
-            caption: "Excel Advanced Dashboard Quick Reference — building a physician-ready monthly expense dashboard",
+            caption: "Excel Advanced Dashboard Quick Reference — building an estimator-ready monthly expense dashboard",
           },
         ],
       },
@@ -863,7 +863,7 @@ export const module4Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "The monthly expense dashboard you build will be viewed by the physician owner of Harborline Builders during the leadership meeting. This means every number must be accurate, every chart must be correctly scaled, and every label must be professional. Before delivering the dashboard, have your supervisor review it and independently verify 3–5 expense totals against the source records. A dashboard that shows incorrect financial totals in a leadership meeting damages your professional credibility and may lead to incorrect financial decisions. Never present data you have not personally verified. Include a visible 'Data as of [Date]' label on the Dashboard sheet so leadership knows the time period the analysis covers and can request an update if needed.",
+            text: "The monthly expense dashboard you build will be viewed by the estimator owner of Harborline Builders during the leadership meeting. This means every number must be accurate, every chart must be correctly scaled, and every label must be professional. Before delivering the dashboard, have your supervisor review it and independently verify 3–5 expense totals against the source records. A dashboard that shows incorrect financial totals in a leadership meeting damages your professional credibility and may lead to incorrect financial decisions. Never present data you have not personally verified. Include a visible 'Data as of [Date]' label on the Dashboard sheet so leadership knows the time period the analysis covers and can request an update if needed.",
           },
         ],
       },
@@ -872,7 +872,7 @@ export const module4Lessons: Lesson[] = [
         blocks: [
           {
             type: "tip",
-            text: "AI Task: Ask ChatGPT — 'Generate 25 realistic expense records for a small medical practice for May 2025. Use these columns: Date (within May 1–31, 2025), Department (Medical, Nursing, Administration, Facilities), Category (Supplies, Equipment, Services, Utilities, Staff Training), Vendor (use 8 realistic vendor names), Amount (between $50 and $2,500). Include a realistic mix of departments and categories, and make some departments spend significantly more than others to create an interesting analysis. Format as a table I can paste into Excel.' Use this data to populate your Expense Data sheet for the capstone project.",
+            text: "AI Task: Ask ChatGPT — 'Generate 25 realistic expense records for a small contracting company for May 2025. Use these columns: Date (within May 1–31, 2025), Department (Medical, Nursing, Administration, Facilities), Category (Supplies, Equipment, Services, Utilities, Staff Training), Vendor (use 8 realistic vendor names), Amount (between $50 and $2,500). Include a realistic mix of departments and categories, and make some departments spend significantly more than others to create an interesting analysis. Format as a table I can paste into Excel.' Use this data to populate your Expense Data sheet for the capstone project.",
           },
         ],
       },

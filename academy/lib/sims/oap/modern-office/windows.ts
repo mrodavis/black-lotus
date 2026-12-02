@@ -52,7 +52,7 @@ const click = (id: string): SimStep => ({ action: { kind: "click", target: `web:
 const ONEDRIVE_WEB: SimStep = { action: { kind: "command", id: "edge.nav", value: ["onedrive.live.com", "onedrive.com"] } };
 
 const TOR = { name: "Jordan Rivera", email: "jordan.rivera@tortech.com", org: "TOR Tech" };
-const LMA = { name: "Dana Brooks", email: "dana.brooks@harborlineical.org", org: "Harborline Builders" };
+const LMA = { name: "Dana Brooks", email: "dana.brooks@harborline.example", org: "Harborline Builders" };
 
 /* ------------------------------------------------------------------ */
 /* Sims                                                                */
@@ -355,7 +355,7 @@ export const windowsSims: Record<string, SimDefinition[]> = {
       app: "windows",
       title: "Spec a front desk workstation on a budget",
       scenario:
-        "Harborline Builders is replacing four front desk workstations with a budget of $1,000 each, including a monitor and support. They run an EHR, Office, and a browser with a dozen tabs, all day, for five years. Start from the workload, not the price list: check the current machine, then shop the vendor's site.",
+        "Harborline Builders is replacing four front desk workstations with a budget of $1,000 each, including a monitor and support. They run a job management system, Office, and a browser with a dozen tabs, all day, for five years. Start from the workload, not the price list: check the current machine, then shop the vendor's site.",
       fileName: "Windows",
       minutes: 6,
       initial: winDoc({
@@ -432,9 +432,9 @@ export const windowsSims: Record<string, SimDefinition[]> = {
           steps: [cmd("web.set", "warranty=3-year business support (+$59)")],
         },
         {
-          instruction: "Type the justification \"SSD and 16 GB RAM for the EHR and many tabs\" and submit it for approval.",
+          instruction: "Type the justification \"SSD and 16 GB RAM for JobTrack and many tabs\" and submit it for approval.",
           hint: "In the Order note box, type the text exactly, then select Submit for approval.",
-          steps: [form("order-note", "Justification: SSD and 16 GB RAM for the EHR and many tabs")],
+          steps: [form("order-note", "Justification: SSD and 16 GB RAM for JobTrack and many tabs")],
         },
       ],
     },
@@ -457,7 +457,7 @@ export const windowsSims: Record<string, SimDefinition[]> = {
             name: "Practice Server (S:)",
             items: [
               D("Policies", [F("Privacy Policy 2026.docx"), F("Office Hours.docx"), F("Phone Script.docx")]),
-              D("Forms", [F("New Patient Intake.pdf"), F("Records Release.pdf")]),
+              D("Forms", [F("New Customer Intake.pdf"), F("Records Release.pdf")]),
               D("Old Backups", [F("backup_2023.bak", "1/4/2024 2:00 AM", "4.1 GB")]),
             ],
           },
@@ -510,7 +510,7 @@ export const windowsSims: Record<string, SimDefinition[]> = {
       initial: winDoc({
         user: LMA,
         web: {
-          "training.harborlineical.org/cloud-models": {
+          "training.harborline.example/cloud-models": {
             title: "Cloud service models worksheet",
             site: "Harborline Training",
             color: "#0f766e",
@@ -570,9 +570,9 @@ export const windowsSims: Record<string, SimDefinition[]> = {
       }),
       tasks: [
         {
-          instruction: "Open the worksheet at \"training.harborlineical.org/cloud-models\".",
+          instruction: "Open the worksheet at \"training.harborline.example/cloud-models\".",
           hint: "Type the address in Edge's address bar and press Enter.",
-          steps: [cmd("edge.nav", "training.harborlineical.org/cloud-models")],
+          steps: [cmd("edge.nav", "training.harborline.example/cloud-models")],
         },
         {
           instruction: "Classify Google Docs, Amazon EC2, Azure App Service, and Microsoft 365, then submit the worksheet.",
@@ -605,15 +605,15 @@ export const windowsSims: Record<string, SimDefinition[]> = {
       app: "windows",
       title: "Snap windows and use virtual desktops",
       scenario:
-        "At the Harborline Builders front desk you move between Outlook, the EHR in Edge, and a spreadsheet all day. Set up snapping and a second desktop so switching costs nothing, then lock up when you step away.",
+        "At the Harborline Builders front desk you move between Outlook, JobTrack in Edge, and a spreadsheet all day. Set up snapping and a second desktop so switching costs nothing, then lock up when you step away.",
       fileName: "Windows",
       minutes: 5,
       initial: winDoc({
         user: LMA,
-        web: { "ehr.harborlineical.org": { title: "Harborline EHR | Schedule", site: "Harborline EHR", color: "#0f766e", blocks: [{ t: "h1", text: "Today's schedule" }, { t: "table", head: ["Time", "Patient", "Provider"], rows: [["9:00 AM", "Appointment 1", "Raj Patel"], ["9:30 AM", "Appointment 2", "Dr. Kim"]] }] } },
+        web: { "jobtrack.harborline.example": { title: "Harborline JobTrack | Schedule", site: "Harborline JobTrack", color: "#0f766e", blocks: [{ t: "h1", text: "Today's schedule" }, { t: "table", head: ["Time", "Customer", "Estimator"], rows: [["9:00 AM", "Appointment 1", "Raj Patel"], ["9:30 AM", "Appointment 2", "Rachel Kim"]] }] } },
         fs: pc({ documents: [F("Daily Schedule.xlsx")] }),
         windows: [
-          { id: "edge", app: "edge", tabs: [{ id: "t1", url: "ehr.harborlineical.org" }], tab: "t1" },
+          { id: "edge", app: "edge", tabs: [{ id: "t1", url: "jobtrack.harborline.example" }], tab: "t1" },
           { id: "outlook", app: "outlook" },
         ],
         focus: "outlook",
@@ -745,7 +745,7 @@ export const windowsSims: Record<string, SimDefinition[]> = {
               text: "Staff meeting notes\n(Notes deleted by mistake.)",
               versions: [
                 { label: "October 20, 9:12 AM", by: "Dana Brooks" },
-                { label: "October 14, 3:40 PM", by: "Priya Shah", text: "Staff meeting notes, October 14\nFlu clinic moves to Saturday mornings.\nNew phone script starts Monday." },
+                { label: "October 14, 3:40 PM", by: "Priya Shah", text: "Staff meeting notes, October 14\nEstimate day moves to Saturday mornings.\nNew phone script starts Monday." },
                 { label: "September 28, 2:15 PM", by: "Priya Shah", text: "Staff meeting notes, September 28\n1. Front desk coverage for the second location.\n2. Holiday schedule draft is due October 1.\n3. Badge readers go live October 5." },
               ],
             }),
@@ -808,10 +808,10 @@ export const windowsSims: Record<string, SimDefinition[]> = {
             F("Draft Privacy Policy", "10/19/2026 2:30 PM", "18 KB", {
               link: "anyone:edit",
               shared: [{ email: "contractor@quickdocs-services.com", perm: "edit" }],
-              text: "Draft privacy policy\nPatients may request a copy of their records [[s1]].\nRequests are answered in writing[[s2]].",
+              text: "Draft privacy policy\nCustomers may request a copy of their records [[s1]].\nRequests are answered in writing[[s2]].",
               suggestions: [
                 { id: "s1", by: "Priya Shah", text: "within 30 days" },
-                { id: "s2", by: "Luis Ortega", text: " or by fax to any number the patient gives" },
+                { id: "s2", by: "Luis Ortega", text: " or by fax to any number the customer gives" },
               ],
             }),
             F("Front Desk Phone Script", "10/1/2026 9:00 AM", "9 KB"),
@@ -823,14 +823,14 @@ export const windowsSims: Record<string, SimDefinition[]> = {
       }),
       tasks: [
         {
-          instruction: "Share \"Draft Privacy Policy\" with priya.shah@harborlineical.org as a Commenter.",
+          instruction: "Share \"Draft Privacy Policy\" with priya.shah@harborline.example as a Commenter.",
           hint: "Select the file › Share (or right-click › Share), type the email, set the role to Commenter, then Send.",
-          steps: [onSel(cmd("share.send", "priya.shah@harborlineical.org:comment"), "file:Google Drive/Draft Privacy Policy", "Open the Share window for Draft Privacy Policy first.")],
+          steps: [onSel(cmd("share.send", "priya.shah@harborline.example:comment"), "file:Google Drive/Draft Privacy Policy", "Open the Share window for Draft Privacy Policy first.")],
         },
         {
-          instruction: "Share it with luis.ortega@harborlineical.org as a Commenter too.",
+          instruction: "Share it with luis.ortega@harborline.example as a Commenter too.",
           hint: "In the Share window, type the email, set Commenter, then Send.",
-          steps: [onSel(cmd("share.send", "luis.ortega@harborlineical.org:comment"), "file:Google Drive/Draft Privacy Policy", "Open the Share window for Draft Privacy Policy first.")],
+          steps: [onSel(cmd("share.send", "luis.ortega@harborline.example:comment"), "file:Google Drive/Draft Privacy Policy", "Open the Share window for Draft Privacy Policy first.")],
         },
         {
           instruction: "Give the outside consultant, r.adams@complianceworks.com, Viewer access.",
@@ -872,18 +872,18 @@ export const windowsSims: Record<string, SimDefinition[]> = {
       app: "windows",
       title: "Diagnose \"the internet is down\"",
       scenario:
-        "A Harborline colleague says the internet is down: the EHR won't load, but Outlook still receives mail. Walk the request steps (DNS lookup, connection, request) with Command Prompt and Edge to find which one is failing, then check the vendor's status page.",
+        "A Harborline colleague says the internet is down: JobTrack won't load, but Outlook still receives mail. Walk the request steps (DNS lookup, connection, request) with Command Prompt and Edge to find which one is failing, then check the vendor's status page.",
       fileName: "Windows",
       minutes: 6,
       initial: winDoc({
         user: LMA,
-        net: { type: "ethernet", ip: "192.168.1.42", gateway: "192.168.1.1", dns: "192.168.1.1", nxdomain: ["ehr.harborlineical.org"], hosts: { "status.contosohealth.com": "198.51.100.77" } },
+        net: { type: "ethernet", ip: "192.168.1.42", gateway: "192.168.1.1", dns: "192.168.1.1", nxdomain: ["jobtrack.harborline.example"], hosts: { "status.contosohealth.com": "198.51.100.77" } },
         web: {
           "203.0.113.50": {
-            title: "Harborline EHR | Sign in",
-            site: "Harborline EHR",
+            title: "Harborline JobTrack | Sign in",
+            site: "Harborline JobTrack",
             color: "#0f766e",
-            blocks: [{ t: "h1", text: "Sign in" }, { t: "p", text: "The EHR server is up. Reaching it by IP address works, so the problem is the name lookup (DNS)." }],
+            blocks: [{ t: "h1", text: "Sign in" }, { t: "p", text: "JobTrack server is up. Reaching it by IP address works, so the problem is the name lookup (DNS)." }],
           },
           "status.contosohealth.com": {
             title: "Contoso Health Status",
@@ -891,13 +891,13 @@ export const windowsSims: Record<string, SimDefinition[]> = {
             color: "#334155",
             blocks: [
               { t: "h1", text: "System status" },
-              { t: "table", head: ["Service", "Status"], rows: [["EHR application servers", "Operational"], ["DNS for customer domains", "Degraded: some names not resolving"], ["E-prescribing", "Operational"]] },
+              { t: "table", head: ["Service", "Status"], rows: [["JobTrack application servers", "Operational"], ["DNS for customer domains", "Degraded: some names not resolving"], ["E-prescribing", "Operational"]] },
               { t: "alert", tone: "warn", text: "We are investigating DNS issues affecting customer domains. Workaround: use the IP address your IT team provided." },
             ],
           },
         },
         fs: pc({ documents: [D("Front Desk")] }),
-        windows: [{ id: "edge", app: "edge", tabs: [{ id: "t1", url: "ehr.harborlineical.org" }], tab: "t1" }],
+        windows: [{ id: "edge", app: "edge", tabs: [{ id: "t1", url: "jobtrack.harborline.example" }], tab: "t1" }],
         focus: "edge",
       }),
       tasks: [
@@ -907,9 +907,9 @@ export const windowsSims: Record<string, SimDefinition[]> = {
           steps: [cmd("cmd.run", "ping google.com")],
         },
         {
-          instruction: "Run \"nslookup ehr.harborlineical.org\" to test the DNS lookup for the EHR.",
-          hint: "Type nslookup ehr.harborlineical.org and press Enter. Non-existent domain means DNS can't find it.",
-          steps: [cmd("cmd.run", "nslookup ehr.harborlineical.org")],
+          instruction: "Run \"nslookup jobtrack.harborline.example\" to test the DNS lookup for JobTrack.",
+          hint: "Type nslookup jobtrack.harborline.example and press Enter. Non-existent domain means DNS can't find it.",
+          steps: [cmd("cmd.run", "nslookup jobtrack.harborline.example")],
         },
         {
           instruction: "Run \"tracert google.com\" and look for the hop with the largest delay.",
@@ -922,7 +922,7 @@ export const windowsSims: Record<string, SimDefinition[]> = {
           steps: [{ action: { kind: "command", id: "cmd.run", value: ["ipconfig /all", "ipconfig/all"] } }],
         },
         {
-          instruction: "In Edge, try the EHR by its IP address, 203.0.113.50.",
+          instruction: "In Edge, try JobTrack by its IP address, 203.0.113.50.",
           hint: "Click the address bar, type 203.0.113.50 and press Enter.",
           steps: [cmd("edge.nav", "203.0.113.50")],
         },
@@ -946,7 +946,7 @@ export const windowsSims: Record<string, SimDefinition[]> = {
       minutes: 6,
       initial: winDoc({
         user: LMA,
-        net: { type: "ethernet", ip: "192.168.20.31", gateway: "192.168.20.1", dns: "192.168.20.1", publicIp: "198.51.100.140", vpns: [{ name: "Harborline Main Office", server: "vpn.harborlineical.org" }], hosts: { "files.harborline.local": "10.20.0.15" } },
+        net: { type: "ethernet", ip: "192.168.20.31", gateway: "192.168.20.1", dns: "192.168.20.1", publicIp: "198.51.100.140", vpns: [{ name: "Harborline Main Office", server: "vpn.harborline.example" }], hosts: { "files.harborline.local": "10.20.0.15" } },
         web: {
           "192.168.20.1": {
             title: "Contoso Router | Status",

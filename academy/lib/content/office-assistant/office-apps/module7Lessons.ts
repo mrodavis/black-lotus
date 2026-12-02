@@ -26,7 +26,7 @@ export const module7Lessons: Lesson[] = [
           {
             type: "scenario",
             role: "You handle correspondence at Harborline Builders.",
-            text: "The practice manager asks you to draft the new patient welcome letter so that three people can comment on it before Friday. She also asks for the finished version as a formatted PDF on practice letterhead. One of those jobs suits Google Docs. The other suits Word. Choosing wrongly means either a week of emailed attachments or a letter whose letterhead shifts on the page.",
+            text: "The practice manager asks you to draft the new customer welcome letter so that three people can comment on it before Friday. She also asks for the finished version as a formatted PDF on practice letterhead. One of those jobs suits Google Docs. The other suits Word. Choosing wrongly means either a week of emailed attachments or a letter whose letterhead shifts on the page.",
             task: "Learn Docs well enough to know when it is the better tool and when it is not.",
           },
           {
@@ -123,7 +123,7 @@ export const module7Lessons: Lesson[] = [
           {
             type: "worked-example",
             title: "Drafting a letter three people will review",
-            task: "Produce the new patient welcome letter as a Docs draft the manager and two nurses can comment on, then deliver a final PDF.",
+            task: "Produce the new customer welcome letter as a Docs draft the manager and two crew leads can comment on, then deliver a final PDF.",
             steps: [
               {
                 move: "Create the document in a shared Drive folder rather than your own My Drive.",
@@ -154,7 +154,7 @@ export const module7Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "A personal Google account is not an approved place for protected health information. Patient names, dates of birth, and visit details belong only in systems your employer has assessed and covered by a business associate agreement. Google Workspace can be configured to meet those requirements, but a personal gmail.com account is not — and 'anyone with the link can edit' on a document containing patient data is a reportable breach, not a convenience.",
+            text: "A personal Google account is not an approved place for protected health information. Customer names, dates of birth, and visit details belong only in systems your employer has assessed and covered by a business associate agreement. Google Workspace can be configured to meet those requirements, but a personal gmail.com account is not — and 'anyone with the link can edit' on a document containing customer data is a reportable breach, not a convenience.",
           },
           {
             type: "knowledge-check",
@@ -188,10 +188,10 @@ export const module7Lessons: Lesson[] = [
         type: "list",
         ordered: true,
         items: [
-          "Create a Google Doc named 'New Patient Welcome — Harborline Builders'. Structure it with a Title, two Heading 1 sections, and body text under each. Confirm all three appear in the document outline (click the Show tabs & outlines icon at the top left of the document).",
+          "Create a Google Doc named 'New Customer Welcome — Harborline Builders'. Structure it with a Title, two Heading 1 sections, and body text under each. Confirm all three appear in the document outline (click the Show tabs & outlines icon at the top left of the document).",
           "Share it with a classmate as Commenter and ask them to suggest one change. Accept it, then open File > Version history and identify the version before their suggestion.",
           "Download the document as both .docx and PDF. Open the .docx in Word and note every formatting difference you can find — there will be some.",
-          "Write three sentences on when you would draft in Docs and finish in Word, using a specific task from a medical office as your example.",
+          "Write three sentences on when you would draft in Docs and finish in Word, using a specific task from a construction office as your example.",
         ],
       },
     ],

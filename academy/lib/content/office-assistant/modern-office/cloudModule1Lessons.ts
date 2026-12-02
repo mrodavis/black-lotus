@@ -29,7 +29,7 @@ export const cloudModule1Lessons: Lesson[] = [
           },
           {
             type: "paragraph",
-            text: "A computer is a device that accepts input, processes it according to instructions, produces output, and stores data for later. Every computer follows this model — a phone, a laptop, a server in a data center, the machine in a vaccine refrigerator. What changes between them is scale, not structure.",
+            text: "A computer is a device that accepts input, processes it according to instructions, produces output, and stores data for later. Every computer follows this model — a phone, a laptop, a server in a data center, the machine in a paint room. What changes between them is scale, not structure.",
           },
           {
             type: "table",
@@ -113,7 +113,7 @@ export const cloudModule1Lessons: Lesson[] = [
         items: [
           "Find the specifications of a computer you use: CPU model, RAM, storage type and size. On Windows, Settings > System > About shows most of it.",
           "Classify each component you found as input, processing, output, or storage.",
-          "Specify a workstation for a medical office front desk running an EHR, a browser with many tabs, and Office. Justify each choice in a sentence.",
+          "Specify a workstation for a construction office front desk running a job management system, a browser with many tabs, and Office. Justify each choice in a sentence.",
           "Specify a second machine for the same budget optimized for a different job — say, a machine that mostly displays a waiting-room slideshow. Explain what you changed and why.",
         ],
       },
@@ -138,7 +138,7 @@ export const cloudModule1Lessons: Lesson[] = [
           {
             type: "scenario",
             role: "Harborline Builders is replacing four workstations.",
-            text: "The budget is $900 per machine. They run an EHR, Office, and a browser with a dozen tabs, all day, for five years. A gaming machine at that price would be poor value here, and so would the cheapest available laptop. The right specification comes from the workload, not from the price.",
+            text: "The budget is $900 per machine. They run a job management system, Office, and a browser with a dozen tabs, all day, for five years. A gaming machine at that price would be poor value here, and so would the cheapest available laptop. The right specification comes from the workload, not from the price.",
             task: "Learn to specify a machine from the job it must do.",
           },
           {
@@ -161,7 +161,7 @@ export const cloudModule1Lessons: Lesson[] = [
           {
             type: "worked-example",
             title: "Specifying the front-desk workstation",
-            task: "Specify a machine for EHR, Office, and heavy browser use, at $900, expected to last five years.",
+            task: "Specify a machine for JobTrack, Office, and heavy browser use, at $900, expected to last five years.",
             steps: [
               {
                 move: "Start from the workload, not the price list.",
@@ -177,7 +177,7 @@ export const cloudModule1Lessons: Lesson[] = [
               },
               {
                 move: "Add a second monitor rather than upgrading the first.",
-                why: "Front-desk staff work across the EHR and a browser constantly. Two screens removes continuous window-switching — usually the single most valuable thing you can buy at this budget, and the one most often left out.",
+                why: "Front-desk staff work across JobTrack and a browser constantly. Two screens removes continuous window-switching — usually the single most valuable thing you can buy at this budget, and the one most often left out.",
               },
               {
                 move: "Check the warranty and support terms before finalizing.",
@@ -192,7 +192,7 @@ export const cloudModule1Lessons: Lesson[] = [
           {
             type: "knowledge-check",
             question:
-              "For a front-desk workstation running an EHR, Office, and many browser tabs, which upgrade delivers the most noticeable improvement for the money?",
+              "For a front-desk workstation running a job management system, Office, and many browser tabs, which upgrade delivers the most noticeable improvement for the money?",
             options: [
               "A high-end dedicated graphics card",
               "Increasing RAM from 8 GB to 16 GB",
@@ -203,7 +203,7 @@ export const cloudModule1Lessons: Lesson[] = [
             explanation:
               "This workload is defined by many applications open at once, which is precisely what RAM governs. When RAM runs out the system swaps to disk and everything slows noticeably. Graphics and CPU headroom go unused by office software.",
             optionRationales: [
-              "Office applications and an EHR make no meaningful use of a dedicated GPU. Integrated graphics handle them completely.",
+              "Office applications and a job management system make no meaningful use of a dedicated GPU. Integrated graphics handle them completely.",
               "Correct. Many concurrent applications is a RAM-bound workload.",
               "A top-end CPU would sit idle. This workload does not stress the processor.",
               "More capacity does not make anything faster, and files here largely live on the server or in the cloud.",

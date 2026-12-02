@@ -17,8 +17,8 @@ export const pptModule7Sims: Record<string, SimDefinition[]> = {
         active: "s1",
         slides: [
           { id: "s1", layout: "Title Slide", title: "Billing Team Update", subtitle: "Harborline Builders" },
-          { id: "s2", layout: "Title and Content", title: "This Quarter", body: ["Claims denials down 6%", "Average days to payment: 24"] },
-          { id: "s3", layout: "Title and Content", title: "Claims Workflow", body: ["Code the visit", "Scrub the claim", "Submit and track"] },
+          { id: "s2", layout: "Title and Content", title: "This Quarter", body: ["Late payments down 6%", "Average days to payment: 24"] },
+          { id: "s3", layout: "Title and Content", title: "Invoice Workflow", body: ["Close out the job", "Check the invoice", "Send and track"] },
         ],
       },
       tasks: [
@@ -192,9 +192,9 @@ export const pptModule7Sims: Record<string, SimDefinition[]> = {
           steps: [{ action: { kind: "dialog", id: "insertSmartArt", values: { graphic: "Hierarchy" } }, requires: { slide: "s4" }, selectHint: "Go to slide 4 first." }],
         },
         {
-          instruction: "Replace the placeholder text in the hierarchy with “Practice Manager”, “Front Desk Lead”, “Billing Lead”, and “Clinical Lead”, one per line.",
-          hint: "In the Text Pane, replace the [Text] lines: type Practice Manager on the first line, then each lead on its own line. Click outside the Text Pane to update the graphic.",
-          steps: [{ action: { kind: "type", target: "s4.o1", value: "Practice Manager\nFront Desk Lead\nBilling Lead\nClinical Lead" } }],
+          instruction: "Replace the placeholder text in the hierarchy with “Office Manager”, “Front Desk Lead”, “Billing Lead”, and “Field Lead”, one per line.",
+          hint: "In the Text Pane, replace the [Text] lines: type Office Manager on the first line, then each lead on its own line. Click outside the Text Pane to update the graphic.",
+          steps: [{ action: { kind: "type", target: "s4.o1", value: "Office Manager\nFront Desk Lead\nBilling Lead\nField Lead" } }],
         },
       ],
     },

@@ -20,8 +20,8 @@ export const cloudModule7Lessons: Lesson[] = [
         blocks: [
           {
             type: "scenario",
-            role: "You draft patient communications at Harborline Builders.",
-            text: "You type 'write a letter about missed appointments' and get four bland paragraphs that could belong to any organization, at a reading level most of your patients would struggle with, in a tone that sounds faintly like a debt collector. The tool was not wrong; it had nothing to work with.",
+            role: "You draft customer communications at Harborline Builders.",
+            text: "You type 'write a letter about missed appointments' and get four bland paragraphs that could belong to any organization, at a reading level most of your customers would struggle with, in a tone that sounds faintly like a debt collector. The tool was not wrong; it had nothing to work with.",
             task: "Learn to supply the context that turns a generic response into a usable draft.",
           },
           {
@@ -41,12 +41,12 @@ export const cloudModule7Lessons: Lesson[] = [
               [
                 "Task",
                 "What you want, specifically",
-                "Draft a letter to a patient who missed a follow-up",
+                "Draft a letter to a customer who missed a follow-up",
               ],
               [
                 "Context",
                 "The situation and audience",
-                "The patient has a chronic condition needing regular monitoring",
+                "The customer has a chronic condition needing regular monitoring",
               ],
               [
                 "Format",
@@ -72,7 +72,7 @@ export const cloudModule7Lessons: Lesson[] = [
             steps: [
               {
                 move: "Add the role and the audience.",
-                why: "'You are an administrator at a small family medicine practice writing to a patient' immediately narrows register and vocabulary. Without it the model averages across every organization that has ever written about missed appointments, including debt collectors.",
+                why: "'You are an administrator at a small family medicine practice writing to a customer' immediately narrows register and vocabulary. Without it the model averages across every organization that has ever written about missed appointments, including debt collectors.",
               },
               {
                 move: "Add the constraints that matter most to you.",
@@ -230,7 +230,7 @@ export const cloudModule7Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "You are accountable for anything you send, regardless of what produced the draft. 'The AI wrote it' is not a defense for an incorrect letter to a patient, a wrong figure in a report, or a fabricated citation in a policy. Treat AI output as a draft from a fast, confident, sometimes-wrong assistant whose work you are signing off.",
+            text: "You are accountable for anything you send, regardless of what produced the draft. 'The AI wrote it' is not a defense for an incorrect letter to a customer, a wrong figure in a report, or a fabricated citation in a policy. Treat AI output as a draft from a fast, confident, sometimes-wrong assistant whose work you are signing off.",
           },
           {
             type: "knowledge-check",

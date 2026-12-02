@@ -14,7 +14,7 @@ export const outlookModule1Lessons: Lesson[] = [
       "Name the versions of Outlook you will meet at work and at school: new Outlook for Windows, classic Outlook, Outlook on the web, and the Outlook mobile app",
       "Tell new Outlook from classic Outlook in a few seconds by looking for the Settings button and the File tab",
       "Explain why this course teaches new Outlook first and when you still need the classic Outlook steps",
-      "Describe the Microsoft Office Specialist (MOS) exam that currently covers Outlook",
+      "Describe the Microsoft Office Subcontractor (MOS) exam that currently covers Outlook",
     ],
     duration: "12 min",
     videoUrl: "https://www.youtube.com/embed/kG9Sj5IVA5U",
@@ -122,7 +122,7 @@ export const outlookModule1Lessons: Lesson[] = [
         blocks: [
           {
             type: "paragraph",
-            text: "Microsoft is moving organizations from classic Outlook to new Outlook in stages. Recent versions of Windows 11 already include the new Outlook app. For large organizations, Microsoft has announced that new Outlook will be turned on by default starting in March 2027, and people will still be able to switch back to classic Outlook during that stage. Microsoft has also said it will keep supporting classic Outlook until at least 2029, so you will see both versions at work for years. New Outlook is where Microsoft adds new features, and it matches Outlook on the web, which many schools and clinics give staff and students in a browser.",
+            text: "Microsoft is moving organizations from classic Outlook to new Outlook in stages. Recent versions of Windows 11 already include the new Outlook app. For large organizations, Microsoft has announced that new Outlook will be turned on by default starting in March 2027, and people will still be able to switch back to classic Outlook during that stage. Microsoft has also said it will keep supporting classic Outlook until at least 2029, so you will see both versions at work for years. New Outlook is where Microsoft adds new features, and it matches Outlook on the web, which many schools and offices give staff and students in a browser.",
           },
           {
             type: "list",
@@ -154,7 +154,7 @@ export const outlookModule1Lessons: Lesson[] = [
         blocks: [
           {
             type: "paragraph",
-            text: "Microsoft Office Specialist (MOS) certifications are run by Certiport. The Microsoft 365 Apps series of MOS exams covers Word, Excel and PowerPoint, but it has no Outlook exam. The Outlook exam Certiport currently lists is Outlook Associate (Office 2019), exam MO-400, and Microsoft's exam page shows no retirement date for it.",
+            text: "Microsoft Office Subcontractor (MOS) certifications are run by Certiport. The Microsoft 365 Apps series of MOS exams covers Word, Excel and PowerPoint, but it has no Outlook exam. The Outlook exam Certiport currently lists is Outlook Associate (Office 2019), exam MO-400, and Microsoft's exam page shows no retirement date for it.",
           },
           {
             type: "callout",
@@ -199,7 +199,7 @@ export const outlookModule1Lessons: Lesson[] = [
           },
           {
             type: "knowledge-check",
-            question: "Which Microsoft Office Specialist exam currently covers Outlook?",
+            question: "Which Microsoft Office Subcontractor exam currently covers Outlook?",
             options: [
               "An Outlook exam in the Microsoft 365 Apps series",
               "Outlook Associate (Office 2019), exam MO-400",
@@ -263,7 +263,7 @@ export const outlookModule1Lessons: Lesson[] = [
           {
             type: "scenario",
             role: "You share the front desk computer at Harborline Builders.",
-            text: "Omar works the early shift and likes the reading pane at the bottom and the folder list hidden. When you sit down at 10:00, the window looks nothing like yours, a patient is waiting, and you can't find the Junk Email folder.",
+            text: "Omar works the early shift and likes the reading pane at the bottom and the folder list hidden. When you sit down at 10:00, the window looks nothing like yours, a customer is waiting, and you can't find the Junk Email folder.",
             task: "Learn what each part of the window is for, so you can put it back the way you work in a few clicks.",
           },
           {
@@ -341,7 +341,7 @@ export const outlookModule1Lessons: Lesson[] = [
           {
             type: "worked-example",
             title: "Putting the front desk window back the way you work",
-            task: "Omar left the reading pane at the bottom and the folder pane hidden. Restore your layout before the next patient arrives.",
+            task: "Omar left the reading pane at the bottom and the folder pane hidden. Restore your layout before the next customer arrives.",
             steps: [
               { move: "Select the three-line button at the left end of the Ribbon tab row.", why: "That button shows or hides the folder pane. You need it to reach Junk Email and your own folders." },
               { move: "On the View tab, open Layout and choose to show the reading pane on the right.", why: "Side by side, you can scan the list and read the selected message at the same time, which is faster on a wide monitor." },
@@ -429,7 +429,7 @@ export const outlookModule1Lessons: Lesson[] = [
           {
             type: "scenario",
             role: "You are covering the Harborline front desk inbox this week.",
-            text: "Denise's rule is simple: the Inbox holds only messages that still need action. On Monday morning there are a referral confirmation, a handout to print, two newsletters, a fridge temperature log the practice must keep, and an IT notice that is already out of date.",
+            text: "Denise's rule is simple: the Inbox holds only messages that still need action. On Monday morning there are a work order confirmation, a handout to print, two newsletters, a fridge temperature log the practice must keep, and an IT notice that is already out of date.",
             task: "Read each message once and decide right away: act, keep, or let it go.",
           },
           {
@@ -458,10 +458,10 @@ export const outlookModule1Lessons: Lesson[] = [
               { id: "go", label: "Let go: Delete" },
             ],
             items: [
-              { id: "a1", text: "Raj Patel asks you to print 50 flu clinic handouts for Saturday", bucket: "act" },
-              { id: "a2", text: "October vaccine fridge temperature log (practice must keep it)", bucket: "keep" },
+              { id: "a1", text: "Raj Patel asks you to print 50 estimate day handouts for Saturday", bucket: "act" },
+              { id: "a2", text: "October paint room temperature log (practice must keep it)", bucket: "keep" },
               { id: "a3", text: "IT notice about badge readers that were replaced last week", bucket: "go" },
-              { id: "a4", text: "Imaging center asks you to confirm you received a referral", bucket: "act" },
+              { id: "a4", text: "Electrical subcontractor asks you to confirm you received a work order", bucket: "act" },
               { id: "a5", text: "Shipping confirmation for a supply order that already arrived", bucket: "keep" },
               { id: "a6", text: "Expired webinar invitation from a newsletter", bucket: "go" },
             ],
@@ -523,7 +523,7 @@ export const outlookModule1Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "In a medical office, email about appointments, claims and referrals can be part of the company's records. Never empty Deleted Items or delete groups of messages to make room without checking your practice's retention policy with your supervisor.",
+            text: "In a construction office, email about appointments, claims and work orders can be part of the company's records. Never empty Deleted Items or delete groups of messages to make room without checking your practice's retention policy with your supervisor.",
           },
         ],
       },
@@ -532,7 +532,7 @@ export const outlookModule1Lessons: Lesson[] = [
         blocks: [
           {
             type: "paragraph",
-            text: "With conversation grouping on, Outlook shows a message and all its replies as one item in the message list, so a long back-and-forth about one referral takes one line instead of eight. Change it in Settings › Mail › Reading pane, under Message organization: Group messages by conversation, Group messages by branches within conversations, or Do not group messages.",
+            text: "With conversation grouping on, Outlook shows a message and all its replies as one item in the message list, so a long back-and-forth about one work order takes one line instead of eight. Change it in Settings › Mail › Reading pane, under Message organization: Group messages by conversation, Group messages by branches within conversations, or Do not group messages.",
           },
           {
             type: "callout",
@@ -559,7 +559,7 @@ export const outlookModule1Lessons: Lesson[] = [
           },
           {
             type: "knowledge-check",
-            question: "Every newsletter from Healthcare Admin Weekly lands in Focused. What is the best fix?",
+            question: "Every newsletter from Contractor Office Weekly lands in Focused. What is the best fix?",
             options: [
               "Delete each one when it arrives",
               "Right-click one › Move › Always move to Other inbox",
@@ -572,15 +572,15 @@ export const outlookModule1Lessons: Lesson[] = [
               "That works but you have to do it every week.",
               "Correct. Outlook remembers the sender from now on.",
               "Turning off Focused Inbox puts everything back into one list, which makes the problem worse.",
-              "Marking as read hides the bold text but leaves the newsletters mixed in with patient mail.",
+              "Marking as read hides the bold text but leaves the newsletters mixed in with customer mail.",
             ],
           },
           {
             type: "knowledge-check",
             question: "Which message should you archive instead of delete?",
-            options: ["An expired webinar invitation", "A duplicate copy of a message", "A referral confirmation from an imaging center", "A promotion from a vendor you don't use"],
+            options: ["An expired webinar invitation", "A duplicate copy of a message", "A work order confirmation from an electrical subcontractor", "A promotion from a vendor you don't use"],
             correctIndex: 2,
-            explanation: "A referral confirmation may be needed later to show that the office received it. Archive keeps it out of the Inbox but keeps it searchable.",
+            explanation: "A work order confirmation may be needed later to show that the office received it. Archive keeps it out of the Inbox but keeps it searchable.",
             optionRationales: [
               "An expired invitation has no future value.",
               "A duplicate has no extra value; keep one copy.",

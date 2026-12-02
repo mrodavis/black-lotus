@@ -26,7 +26,7 @@ export const outlookModule5Lessons: Lesson[] = [
           {
             type: "scenario",
             role: "You keep the Harborline front desk's outside contacts.",
-            text: "Every day the front desk calls the imaging center, the lab, the supply company and three insurance plans. Phone numbers are on sticky notes, and when a scheduler changes, nobody updates them. A wrong number costs a patient a missed referral.",
+            text: "Every day the front desk calls the electrical subcontractor, the lab, the supply company and three insurance carriers. Phone numbers are on sticky notes, and when a scheduler changes, nobody updates them. A wrong number costs a customer a missed work order.",
             task: "Move those numbers into Outlook contacts that anyone at the desk can use, and keep them current.",
           },
           {
@@ -39,16 +39,16 @@ export const outlookModule5Lessons: Lesson[] = [
             columns: ["Field", "Example", "Why"],
             rows: [
               ["Name", "Dana Whitaker", "Who you ask for"],
-              ["Email", "dana.whitaker@riversideimaging.example.com", "Outlook suggests it as you type"],
+              ["Email", "dana.whitaker@riversideelectric.example.com", "Outlook suggests it as you type"],
               ["Phone", "(555) 014-2215", "The direct line, not the main switchboard"],
-              ["Company and job title", "Riverside Imaging, Scheduling Coordinator", "Find the contact by company later"],
-              ["Notes", "Fax referrals before 3:00 PM", "Office habits that save time"],
+              ["Company and job title", "Riverside Electric, Scheduling Coordinator", "Find the contact by company later"],
+              ["Notes", "Fax work orders before 3:00 PM", "Office habits that save time"],
             ],
           },
           {
             type: "callout",
             variant: "warning",
-            text: "Contacts are for business contacts. Don't store patient information in Outlook contacts; patient demographics belong in the company's EHR or practice management system.",
+            text: "Contacts are for business contacts. Don't store customer information in Outlook contacts; customer demographics belong in the company's JobTrack or practice management system.",
           },
         ],
       },
@@ -69,7 +69,7 @@ export const outlookModule5Lessons: Lesson[] = [
           {
             type: "image",
             src: `${IMG}/contact-details.png`,
-            alt: "People in new Outlook: the All contacts list with Riverside Imaging Scheduling selected, and its details with Email, Add to list, Edit contact and Delete buttons, the email address, phone and company",
+            alt: "People in new Outlook: the All contacts list with Riverside Electric Scheduling selected, and its details with Email, Add to list, Edit contact and Delete buttons, the email address, phone and company",
             caption: "Select a contact to see its details and actions.",
           },
           {
@@ -98,7 +98,7 @@ export const outlookModule5Lessons: Lesson[] = [
         blocks: [
           {
             type: "knowledge-check",
-            question: "A new scheduler at the imaging center emailed you. What's the fastest way to add her as a contact?",
+            question: "A new scheduler at the electrical subcontractor emailed you. What's the fastest way to add her as a contact?",
             options: [
               "Copy her address into Notepad",
               "Select her name in the message › More options › Add to contacts",
@@ -116,14 +116,14 @@ export const outlookModule5Lessons: Lesson[] = [
           },
           {
             type: "knowledge-check",
-            question: "Which of these belongs in an Outlook contact at a medical office?",
-            options: ["A patient's diagnosis", "A vendor's direct phone line", "A patient's insurance ID", "A coworker's home address without permission"],
+            question: "Which of these belongs in an Outlook contact at a construction office?",
+            options: ["A customer's diagnosis", "A vendor's direct phone line", "A customer's insurance ID", "A coworker's home address without permission"],
             correctIndex: 1,
-            explanation: "Contacts are for business contacts like vendors and partner offices. Patient information belongs in the company's systems.",
+            explanation: "Contacts are for business contacts like vendors and partner offices. Customer information belongs in the company's systems.",
             optionRationales: [
-              "Patient health information doesn't belong in Outlook contacts.",
+              "Customer health information doesn't belong in Outlook contacts.",
               "Correct.",
-              "Patient insurance details belong in the practice management system.",
+              "Customer insurance details belong in the practice management system.",
               "Personal details need a business reason and permission.",
             ],
           },
@@ -139,7 +139,7 @@ export const outlookModule5Lessons: Lesson[] = [
         type: "list",
         ordered: true,
         items: [
-          "List five outside offices a medical front desk calls often (for example an imaging center, a lab, a supply company, an insurance plan and a pharmacy). Use made-up names and example.com-style addresses.",
+          "List five outside offices a front desk calls often (for example an electrical subcontractor, a lab, a supply company, an insurance plan and a pharmacy). Use made-up names and example.com-style addresses.",
           "In your own Outlook (new Outlook or Outlook on the web), add at least three of them as contacts with a name, email, phone, company and a useful note. Edit one, then take a screenshot of People.",
           "On a school computer, do this in the Challenge Lab below instead of your own mailbox.",
         ],
@@ -173,8 +173,8 @@ export const outlookModule5Lessons: Lesson[] = [
         blocks: [
           {
             type: "scenario",
-            role: "You send the weekly clinic reminders at Harborline.",
-            text: "Every Thursday you type the same three or four names to remind the Saturday clinic staff, and last month you forgot Priya. Keisha now joins the front desk team meetings, and an old holiday party list keeps appearing when you type.",
+            role: "You send the weekly office reminders at Harborline.",
+            text: "Every Thursday you type the same three or four names to remind the Saturday estimate day staff, and last month you forgot Priya. Keisha now joins the front desk team meetings, and an old holiday party list keeps appearing when you type.",
             task: "Set up contact lists so one name reaches the right people every time, and clean up the old one.",
           },
           {
@@ -198,7 +198,7 @@ export const outlookModule5Lessons: Lesson[] = [
           {
             type: "image",
             src: `${IMG}/new-contact-list.png`,
-            alt: "The New contact list form in new Outlook with the name Saturday Clinic Staff and three people under Add email addresses: Luis Ortega, Priya Nair and Omar Haddad",
+            alt: "The New contact list form in new Outlook with the name Saturday Estimate Day Staff and three people under Add email addresses: Luis Ortega, Priya Nair and Omar Haddad",
             caption: "A new contact list started from Luis Ortega's contact.",
           },
           {
@@ -216,7 +216,7 @@ export const outlookModule5Lessons: Lesson[] = [
             items: [
               "Start a new message and type the first letters of the list name in To, Cc or Bcc, then pick the list from the suggestions.",
               "For coworkers who work together, To is fine: they already know each other.",
-              "For outside people who don't know each other (volunteers, patients' family members, vendors), put the list in Bcc so no one sees anyone else's address (Module 2).",
+              "For outside people who don't know each other (volunteers, customers' family members, vendors), put the list in Bcc so no one sees anyone else's address (Module 2).",
               "Check the list before an important message. A list is only as good as its last update.",
             ],
           },
@@ -231,21 +231,21 @@ export const outlookModule5Lessons: Lesson[] = [
             ],
             items: [
               { id: "l1", text: "Front Desk Team: schedule change next week", bucket: "to" },
-              { id: "l2", text: "Community flu clinic volunteers: Saturday reminder", bucket: "bcc" },
-              { id: "l3", text: "Saturday Clinic Staff: arrive by 7:30 AM", bucket: "to" },
+              { id: "l2", text: "Community estimate day volunteers: Saturday reminder", bucket: "bcc" },
+              { id: "l3", text: "Saturday Estimate Day Staff: arrive by 7:30 AM", bucket: "to" },
               { id: "l4", text: "Vendors list: holiday closure notice", bucket: "bcc" },
             ],
             explanation: "Coworkers can see each other's work addresses. Outside people on one list shouldn't see each other's addresses.",
           },
           {
             type: "worked-example",
-            title: "Saturday clinic lists",
+            title: "Saturday estimate day lists",
             task: "Make Thursday's reminder a one-name job.",
             steps: [
               { move: "Select Luis Ortega › Add to list › New contact list.", why: "Starting from a contact puts that person on the list right away." },
-              { move: "Name it Saturday Clinic Staff, add Priya and Omar, select Create.", why: "A clear name is easy to find when you type." },
+              { move: "Name it Saturday Estimate Day Staff, add Priya and Omar, select Create.", why: "A clear name is easy to find when you type." },
               { move: "Select Keisha › Add to list › Front Desk Team.", why: "Existing lists grow as the team changes." },
-              { move: "New mail › To: Saturday Clinic Staff › subject › Send.", why: "One name reaches everyone, and nobody is forgotten." },
+              { move: "New mail › To: Saturday Estimate Day Staff › subject › Send.", why: "One name reaches everyone, and nobody is forgotten." },
               { move: "Delete Holiday Party 2025.", why: "Old lists clutter suggestions and invite mistakes." },
             ],
             result: "Lists that match the real teams, and reminders that reach everyone.",
@@ -319,7 +319,7 @@ export const outlookModule5Lessons: Lesson[] = [
           {
             type: "scenario",
             role: "You run the Harborline front desk on a busy Tuesday.",
-            text: "Your follow-ups are everywhere: a sticky note to restock brochures, a flagged prior authorization message, a promise to Raj Patel to confirm volunteers, and a call to Metro Property Management you keep putting off.",
+            text: "Your follow-ups are everywhere: a sticky note to restock brochures, a flagged permit approval message, a promise to Raj Patel to confirm volunteers, and a call to Metro Property Management you keep putting off.",
             task: "Put every follow-up in To Do, decide what happens today, and mark things done as you finish them.",
           },
           {
@@ -388,7 +388,7 @@ export const outlookModule5Lessons: Lesson[] = [
               { id: "t1", text: "Add to My Day", match: "Something you've decided to do today" },
               { id: "t2", text: "Star (Important)", match: "A call that must not slip, even if it isn't due today" },
               { id: "t3", text: "Add due date", match: "Count the supply closet by Friday" },
-              { id: "t4", text: "Flagged email", match: "Reply to a prior authorization message later" },
+              { id: "t4", text: "Flagged email", match: "Reply to a permit approval message later" },
             ],
             explanation: "My Day is today's plan, the star marks priority, due dates set deadlines, and flags turn messages into follow-ups.",
           },

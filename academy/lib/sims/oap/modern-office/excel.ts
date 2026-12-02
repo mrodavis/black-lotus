@@ -18,9 +18,9 @@ const CLIENTS: [string, string, number, number][] = [
   ["Northgate Auto Repair", "555-0131", serial(11, 3, 2024), 5400],
   ["Silverline Accounting", "555-0187", serial(4, 30, 2026), 9800],
   ["Brightpath Tutoring", "555-0153", serial(2, 12, 2025), 4200],
-  ["Redwood Veterinary Clinic", "555-0126", serial(8, 19, 2025), 15600],
+  ["Redwood Veterinary Office", "555-0126", serial(8, 19, 2025), 15600],
   ["Harborline Print Shop", "555-0195", serial(12, 1, 2025), 2900],
-  ["Summit Physical Therapy", "555-0108", serial(7, 7, 2024), 11300],
+  ["Summit Painting", "555-0108", serial(7, 7, 2024), 11300],
 ];
 
 /** TOR Tech office supply orders: item, quantity, cost per unit, date ordered, status. */

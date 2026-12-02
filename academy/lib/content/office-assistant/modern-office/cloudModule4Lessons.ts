@@ -193,7 +193,7 @@ export const cloudModule4Lessons: Lesson[] = [
           "Share a document with a classmate as Commenter. Have them add a comment and a suggested edit. Accept one and reject the other.",
           "Create a link share, then convert it to named sharing. Describe what changed about who can reach the file.",
           "Audit your own Drive: find every file currently shared by link. Note how many you had forgotten and revoke any that no longer need it.",
-          "Write a four-rule sharing policy for a small medical office. Include a rule about reviewing access, and state who is responsible for it.",
+          "Write a four-rule sharing policy for a small construction office. Include a rule about reviewing access, and state who is responsible for it.",
         ],
       },
     ],

@@ -30,7 +30,7 @@ export const module3Lessons: Lesson[] = [
             type: "list",
             items: [
               "Your local network (LAN) is the network inside your office — the computers, printers, and other devices connected to the office's router and switch via Wi-Fi or ethernet cables. Devices on the local network can communicate with each other even when the internet is down. If you can print to the office printer but cannot reach Gmail, the local network is working — the problem is the internet connection itself.",
-              "Your internet connection is provided by an ISP (Internet Service Provider) — a company like Comcast, AT&T, or a regional provider that connects your office's router to the wider internet. The router receives internet service from the ISP's network and distributes it to devices in your office via Wi-Fi and ethernet ports. If the ISP has an outage, no device in your office can reach the internet, but local network functions (file sharing, local printing) still work.",
+              "Your internet connection is provided by an ISP (Internet Service Provider) — a company like Comcast, AT&T, or a regional estimator that connects your office's router to the wider internet. The router receives internet service from the ISP's network and distributes it to devices in your office via Wi-Fi and ethernet ports. If the ISP has an outage, no device in your office can reach the internet, but local network functions (file sharing, local printing) still work.",
               "IP addresses are the identification numbers computers use to find each other on a network — similar to a mailing address. Your computer has a local IP address (like 192.168.1.5) that identifies it on your office's local network. Websites also have IP addresses, but we access them using domain names (like google.com) because names are easier to remember. The DNS (Domain Name System) translates domain names into IP addresses behind the scenes.",
               "A website is just a file (or collection of files) stored on a remote computer called a web server — when you type a URL in your browser, the browser requests those files from the server, the server sends them to your computer, and your browser displays them as a webpage. If a website is slow, the problem could be with the server (overloaded), your internet connection (slow), or your browser (a bug or extension conflict).",
             ],
@@ -42,14 +42,14 @@ export const module3Lessons: Lesson[] = [
         blocks: [
           {
             type: "paragraph",
-            text: "In an office setting, understanding the difference between Wi-Fi and wired ethernet connections affects speed, reliability, and security — all three matter in a medical office:",
+            text: "In an office setting, understanding the difference between Wi-Fi and wired ethernet connections affects speed, reliability, and security — all three matter in a construction office:",
           },
           {
             type: "list",
             items: [
-              "Ethernet (wired) connections are faster and more reliable than Wi-Fi — a physical cable connects your computer directly to the office network switch. Wired connections do not suffer from interference, signal degradation through walls, or competition from other wireless devices. For workstations that stay in one place — such as a front desk computer — ethernet is preferred. The EHR system and other clinical software typically run better on wired connections.",
+              "Ethernet (wired) connections are faster and more reliable than Wi-Fi — a physical cable connects your computer directly to the office network switch. Wired connections do not suffer from interference, signal degradation through walls, or competition from other wireless devices. For workstations that stay in one place — such as a front desk computer — ethernet is preferred. JobTrack system and other clinical software typically run better on wired connections.",
               "Wi-Fi (wireless) is convenient but more variable — signal strength depends on distance from the router, physical obstacles (walls, metal furniture), and interference from other wireless devices. If your computer shows full Wi-Fi bars but internet pages load slowly, try an ethernet connection as a diagnostic test. In a multi-story medical building, a Wi-Fi extender or access point on each floor ensures consistent coverage.",
-              "Guest Wi-Fi vs. office Wi-Fi — many offices run two separate wireless networks: a private network for staff devices and office computers, and a public/guest network for the waiting room. Never connect office computers containing patient data to the guest network, and never share the staff network password with patients or visitors. The two networks are intentionally isolated for security.",
+              "Guest Wi-Fi vs. office Wi-Fi — many offices run two separate wireless networks: a private network for staff devices and office computers, and a public/guest network for the showroom. Never connect office computers containing customer data to the guest network, and never share the staff network password with customers or visitors. The two networks are intentionally isolated for security.",
             ],
           },
         ],
@@ -66,7 +66,7 @@ export const module3Lessons: Lesson[] = [
             items: [
               "Step 1 — Check if only your computer is affected or if it affects all computers. Ask a colleague if they can reach the internet. If only your computer is affected, the issue is specific to your workstation: check the Wi-Fi or ethernet connection, make sure Airplane mode is off (Settings > Network & internet), and run the Network and Internet troubleshooter in the Get Help app. If multiple computers are affected, the problem is the router or ISP.",
               "Step 2 — Restart the computer and, if IT allows it, the modem and router. Most temporary connectivity issues resolve with a restart. Unplug the router and then the modem, wait at least 30 seconds, plug the modem back in and wait for its lights to stop blinking, then plug the router back in and wait a few minutes for both to fully reconnect. The router should not need to be restarted more than once a month — if it does, there is an underlying problem to report to IT.",
-              "Step 3 — Check the ISP status page from a phone on cellular data to determine whether there is a known outage. Most ISPs have a status page or app. If a known outage is listed, the only action is to wait and notify your supervisor so they can manage patient appointments accordingly.",
+              "Step 3 — Check the ISP status page from a phone on cellular data to determine whether there is a known outage. Most ISPs have a status page or app. If a known outage is listed, the only action is to wait and notify your supervisor so they can manage customer appointments accordingly.",
               "Step 4 — Report to IT with specifics. 'The internet is not working' is not actionable. 'All workstations in the front office cannot reach the internet but local network printing works. We restarted the router 10 minutes ago with no change. The ISP status page shows no outage in our area' gives IT exactly what they need to diagnose the problem remotely.",
             ],
           },
@@ -82,7 +82,7 @@ export const module3Lessons: Lesson[] = [
               { id: "s4", text: "Check the ISP's outage page from a phone on cellular data" },
               { id: "s5", text: "Report to IT with what you saw and what you already tried" },
             ],
-            explanation: "Start by finding out how far the problem reaches, try the simple fixes, rule out a provider outage, and only then escalate, with details IT can act on.",
+            explanation: "Start by finding out how far the problem reaches, try the simple fixes, rule out an estimator outage, and only then escalate, with details IT can act on.",
           },
         ],
       },
@@ -92,7 +92,7 @@ export const module3Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "The office internet connection is a business resource intended for work-related tasks. Using it for personal streaming, heavy downloads, or online gaming during clinic hours slows the connection for everyone — including clinical staff accessing the EHR system and billing staff processing insurance claims. Most office networks are monitored by IT, and internet usage logs can be reviewed. Keep personal internet use to your break time and use your personal device's cellular data rather than the office Wi-Fi for personal browsing during the workday.",
+            text: "The office internet connection is a business resource intended for work-related tasks. Using it for personal streaming, heavy downloads, or online gaming during office hours slows the connection for everyone — including field staff accessing JobTrack system and billing staff processing insurance claims. Most office networks are monitored by IT, and internet usage logs can be reviewed. Keep personal internet use to your break time and use your personal device's cellular data rather than the office Wi-Fi for personal browsing during the workday.",
           },
         ],
       },
@@ -101,7 +101,7 @@ export const module3Lessons: Lesson[] = [
         blocks: [
           {
             type: "tip",
-            text: "AI Task: Ask ChatGPT — 'The internet is not working at my medical office and I need to troubleshoot it before calling IT. Walk me through a step-by-step diagnostic process, starting from the simplest possible cause and ending with what information I should give IT if I cannot resolve it myself.' Print the response and keep it at your workstation for the next time connectivity goes out.",
+            text: "AI Task: Ask ChatGPT — 'The internet is not working at my construction office and I need to troubleshoot it before calling IT. Walk me through a step-by-step diagnostic process, starting from the simplest possible cause and ending with what information I should give IT if I cannot resolve it myself.' Print the response and keep it at your workstation for the next time connectivity goes out.",
           },
         ],
       },
@@ -179,8 +179,8 @@ export const module3Lessons: Lesson[] = [
             type: "list",
             items: [
               "The address bar (URL bar) at the top of the browser serves two purposes — type a website address (URL) to navigate directly to a specific page, or type a search query and press Enter to search with your default search engine (Bing in Microsoft Edge unless it has been changed). If you type a full website address like 'cms.gov' and press Enter, the browser goes directly to that site. If you type 'medicare coding guidelines,' the browser opens a search results page.",
-              "Tabs allow you to have multiple websites open simultaneously without opening multiple browser windows — Ctrl+T opens a new tab, Ctrl+W closes the current tab, and Ctrl+Tab cycles through open tabs. In a medical office workflow, you might have the EHR web portal in one tab, the insurance billing site in another, a reference page in a third, and Outlook web in a fourth. Managing tabs effectively means you switch between tasks in one click rather than reopening pages constantly.",
-              "Favorites (called bookmarks in Chrome) save a page's address so you can return to it instantly — Ctrl+D saves the current page, and you choose which folder it goes in. Organize them into folders for sites you visit regularly, such as 'Insurance Portals,' 'Medical References,' and 'Government & Regulatory.' In Edge, open Favorites (Ctrl+Shift+O), select Add folder to make a folder, and use More options (…) › Export favorites to save them as a file you can share with new staff. Other browsers have a similar export option in their bookmark manager.",
+              "Tabs allow you to have multiple websites open simultaneously without opening multiple browser windows — Ctrl+T opens a new tab, Ctrl+W closes the current tab, and Ctrl+Tab cycles through open tabs. In a construction office workflow, you might have JobTrack web portal in one tab, the insurance billing site in another, a reference page in a third, and Outlook web in a fourth. Managing tabs effectively means you switch between tasks in one click rather than reopening pages constantly.",
+              "Favorites (called bookmarks in Chrome) save a page's address so you can return to it instantly — Ctrl+D saves the current page, and you choose which folder it goes in. Organize them into folders for sites you visit regularly, such as 'Insurance Portals,' 'Trade References,' and 'Government & Regulatory.' In Edge, open Favorites (Ctrl+Shift+O), select Add folder to make a folder, and use More options (…) › Export favorites to save them as a file you can share with new staff. Other browsers have a similar export option in their bookmark manager.",
               "Browser history records every page you have visited — press Ctrl+H to view it. History is useful for returning to a site you forgot to save as a favorite. To clear it in Edge, go to Settings and more (…) › Settings › Privacy, search, and services › Clear browsing data › Choose what to clear, pick a time range and the data types, and select Clear now. At a shared workstation, follow your office's policy for clearing browsing data at the end of a shift.",
             ],
           },
@@ -215,7 +215,7 @@ export const module3Lessons: Lesson[] = [
             type: "list",
             items: [
               "Keep your browser updated — browsers release frequent updates that fix security vulnerabilities. Chrome and Edge update automatically when you close and reopen the browser. If you see an 'Update available' icon in the browser toolbar, click it and update during a break.",
-              "Enable pop-up blocking — most insurance portals and EHR systems open new windows for certain functions, but random pop-ups from websites are almost always nuisance ads or worse. Make sure pop-up blocking is enabled (it is on by default in all major browsers) and add exceptions only for sites you trust that need pop-ups to function.",
+              "Enable pop-up blocking — most insurance portals and JobTrack systems open new windows for certain functions, but random pop-ups from websites are almost always nuisance ads or worse. Make sure pop-up blocking is enabled (it is on by default in all major browsers) and add exceptions only for sites you trust that need pop-ups to function.",
               "Manage browser extensions carefully — extensions are small programs that add features to your browser. Only install extensions approved by IT. Malicious browser extensions can steal login credentials, redirect your searches to phishing sites, and monitor your activity. If IT asks you to remove a specific extension, do it promptly.",
             ],
           },
@@ -227,7 +227,7 @@ export const module3Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "Never save passwords for medical practice portals, EHR systems, or insurance websites in your browser's built-in password manager on a shared workstation. Anyone who uses that computer after you can access saved passwords. Use a password manager approved by your IT department instead, or log in manually each time for sensitive systems. If a browser offers to save a password on a shared workstation, decline (choose Never) for any system that accesses patient data. In Edge, you can turn the prompt off: Settings and more (…) › Passwords › Settings › Offer to save passwords › Off.",
+            text: "Never save passwords for contracting company portals, JobTrack systems, or insurance websites in your browser's built-in password manager on a shared workstation. Anyone who uses that computer after you can access saved passwords. Use a password manager approved by your IT department instead, or log in manually each time for sensitive systems. If a browser offers to save a password on a shared workstation, decline (choose Never) for any system that accesses customer data. In Edge, you can turn the prompt off: Settings and more (…) › Passwords › Settings › Offer to save passwords › Off.",
           },
         ],
       },
@@ -248,7 +248,7 @@ export const module3Lessons: Lesson[] = [
             question: "You need the current CMS payment rate for a specific procedure code. Which search approach gives you the most reliable result?",
             options: [
               "Search 'procedure code payment' and click the first result",
-              "Search '\"CMS physician fee schedule\" site:cms.gov' and check that the page is for the current year",
+              "Search '\"CMS estimator fee schedule\" site:cms.gov' and check that the page is for the current year",
               "Ask a colleague and rely on their memory",
               "Search in Wikipedia for the procedure code",
             ],
@@ -271,8 +271,8 @@ export const module3Lessons: Lesson[] = [
         type: "list",
         ordered: true,
         items: [
-          "Create four favorites folders: Government & Regulatory, Insurance Portals, Medical References, and Practice Tools. (On your own computer you can put all four inside one folder named Harborline Builders References.)",
-          "Save authoritative websites into the folders, for example cdc.gov in Government & Regulatory and medlineplus.gov in Medical References. On your own computer, save at least two sites in each folder.",
+          "Create four favorites folders: Government & Regulatory, Insurance Portals, Trade References, and Practice Tools. (On your own computer you can put all four inside one folder named Harborline Builders References.)",
+          "Save authoritative websites into the folders, for example cdc.gov in Government & Regulatory and medlineplus.gov in Trade References. On your own computer, save at least two sites in each folder.",
           "Search for 'HIPAA Privacy Rule summary site:hhs.gov', open the official HHS summary page, and save it in Government & Regulatory. Write one sentence on why this is a more reliable source than a general search result.",
           "Export your favorites to an HTML file you could share with a colleague: in Edge, Favorites › More options (…) › Export favorites. Give the file a professional name, such as LMA_Favorites.",
         ],
@@ -289,7 +289,7 @@ export const module3Lessons: Lesson[] = [
     slug: "safe-browsing",
     title: "Safe Browsing Practices",
     description:
-      "Recognize unsafe websites, protect your login credentials online, and adopt browsing habits that keep the office network and patient data secure.",
+      "Recognize unsafe websites, protect your login credentials online, and adopt browsing habits that keep the office network and customer data secure.",
     duration: "15 min",
     videoUrl: "https://www.youtube.com/embed/2-hkxh6qYgI",
     sections: [
@@ -299,7 +299,7 @@ export const module3Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "You receive an email with a link to 'update your Outlook password.' The page that opens looks exactly like Microsoft's login page. Before you type your credentials, you notice the URL is 'microsoft-security-update.biz' — not microsoft.com. You close the tab, report the phishing attempt, and save the clinic from a potential credential theft. That split-second decision — checking the URL before entering a password — is the skill this lesson builds.",
+            text: "You receive an email with a link to 'update your Outlook password.' The page that opens looks exactly like Microsoft's login page. Before you type your credentials, you notice the URL is 'microsoft-security-update.biz' — not microsoft.com. You close the tab, report the phishing attempt, and save the office from a potential credential theft. That split-second decision — checking the URL before entering a password — is the skill this lesson builds.",
           },
         ],
       },
@@ -332,8 +332,8 @@ export const module3Lessons: Lesson[] = [
             type: "list",
             items: [
               "Never enter a password on a page you reached by clicking a link in an email — instead, open a new browser tab and type the website address directly. This ensures you are on the real site, not a fake one designed to look like it. This single habit prevents the vast majority of credential phishing attacks.",
-              "Use a unique password for every work system — if you use the same password for your EHR login and your email, and one of those systems is breached, attackers immediately have access to both. Many healthcare data breaches are traced to credential reuse. Use a password manager (covered in Module 8) to manage unique passwords without memorizing all of them.",
-              "Log out of sensitive systems when you finish — especially on a shared workstation. Leaving the EHR, insurance portal, or email logged in while you go to lunch means anyone who sits at that workstation can access patient data. Most clinical systems have short auto-logout timers, but you should always log out manually when you leave a workstation unattended.",
+              "Use a unique password for every work system — if you use the same password for your JobTrack login and your email, and one of those systems is breached, attackers immediately have access to both. Many healthcare data breaches are traced to credential reuse. Use a password manager (covered in Module 8) to manage unique passwords without memorizing all of them.",
+              "Log out of sensitive systems when you finish — especially on a shared workstation. Leaving JobTrack, insurance portal, or email logged in while you go to lunch means anyone who sits at that workstation can access customer data. Most job systems have short auto-logout timers, but you should always log out manually when you leave a workstation unattended.",
             ],
           },
         ],
@@ -361,7 +361,7 @@ export const module3Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "In a medical office, your online behavior affects not just your own security but the security of every patient's records in the system. A single malware infection from an unsafe download can encrypt every file on the network drive, demanding a ransom to restore access. These ransomware attacks have shut down hospitals and medical practices for days, causing delayed care and significant financial loss. Safe browsing is not a personal preference — it is a professional obligation when you have access to protected health information.",
+            text: "In a construction office, your online behavior affects not just your own security but the security of every customer's records in the system. A single malware infection from an unsafe download can encrypt every file on the network drive, demanding a ransom to restore access. These ransomware attacks have shut down hospitals and contracting companies for days, causing delayed care and significant financial loss. Safe browsing is not a personal preference — it is a professional obligation when you have access to protected health information.",
           },
         ],
       },
@@ -370,7 +370,7 @@ export const module3Lessons: Lesson[] = [
         blocks: [
           {
             type: "tip",
-            text: "AI Task: Ask ChatGPT — 'Create a one-page Safe Browsing Quick Reference guide for medical office staff. It should cover: how to check if a website URL is legitimate, why HTTPS does not mean a site is safe, what to do if you see a virus warning popup, how to handle unexpected email attachments, and the login habit that prevents phishing. Keep each item to 2-3 sentences.' Review the guide and compare it to the content of this lesson.",
+            text: "AI Task: Ask ChatGPT — 'Create a one-page Safe Browsing Quick Reference guide for construction office staff. It should cover: how to check if a website URL is legitimate, why HTTPS does not mean a site is safe, what to do if you see a virus warning popup, how to handle unexpected email attachments, and the login habit that prevents phishing. Keep each item to 2-3 sentences.' Review the guide and compare it to the content of this lesson.",
           },
         ],
       },
@@ -400,7 +400,7 @@ export const module3Lessons: Lesson[] = [
         type: "list",
         ordered: true,
         items: [
-          "Analyze these five web addresses and decide which are legitimate and which are suspicious. Write one sentence explaining your reasoning for each: (1) https://www.cms.gov/ (2) https://cms-medicare-update.net/login (3) https://providers.contoso.com/login (4) https://contoso-provider-portal.com/update-credentials (5) https://oig.hhs.gov/. Check your answers with the sorting activity below.",
+          "Analyze these five web addresses and decide which are legitimate and which are suspicious. Write one sentence explaining your reasoning for each: (1) https://www.cms.gov/ (2) https://cms-medicare-update.net/login (3) https://estimators.contoso.com/login (4) https://contoso-estimator-portal.com/update-credentials (5) https://oig.hhs.gov/. Check your answers with the sorting activity below.",
           "Inspect the two suspicious links in the Challenge Lab below (on any computer, because you should never open suspicious links on a real computer to test them): view the site information, report the fake page to Microsoft, heed the Microsoft Defender SmartScreen warning, and reach the real sites by typing their addresses.",
           "In a Word document, write a 5-point Safe Browsing Checklist for Harborline Builders front desk staff. Each point should be one actionable sentence.",
           "Save the checklist as 'LMA_SafeBrowsing_YYYY-MM.docx' (use the current year and month) and export it as a PDF.",
@@ -418,11 +418,11 @@ export const module3Lessons: Lesson[] = [
         items: [
           { id: "u1", text: "https://www.cms.gov/", bucket: "ok" },
           { id: "u2", text: "https://cms-medicare-update.net/login", bucket: "bad" },
-          { id: "u3", text: "https://providers.contoso.com/login", bucket: "ok" },
-          { id: "u4", text: "https://contoso-provider-portal.com/update-credentials", bucket: "bad" },
+          { id: "u3", text: "https://estimators.contoso.com/login", bucket: "ok" },
+          { id: "u4", text: "https://contoso-estimator-portal.com/update-credentials", bucket: "bad" },
           { id: "u5", text: "https://oig.hhs.gov/", bucket: "ok" },
         ],
-        explanation: "cms.gov and oig.hhs.gov are U.S. government domains, and providers.contoso.com is a page on the insurer's own contoso.com domain. The other two only borrow familiar words: their real domains are cms-medicare-update.net and contoso-provider-portal.com, which have nothing to do with CMS or Contoso.",
+        explanation: "cms.gov and oig.hhs.gov are U.S. government domains, and estimators.contoso.com is a page on the insurer's own contoso.com domain. The other two only borrow familiar words: their real domains are cms-medicare-update.net and contoso-estimator-portal.com, which have nothing to do with CMS or Contoso.",
       },
       {
         type: "callout",

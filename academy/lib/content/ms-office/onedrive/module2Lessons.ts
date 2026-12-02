@@ -30,8 +30,8 @@ export const onedriveModule2Lessons: Lesson[] = [
         blocks: [
           {
             type: "scenario",
-            role: "You track patient referrals at Harborline Builders.",
-            text: "Referral paperwork lives in three places right now: an email folder, a USB drive, and a printout on Maria's desk. Maria asks you to set up a Referrals folder in OneDrive, put the tracking log and fax cover sheet in it, start a phone log, and upload the Health Fair materials a volunteer gave you on a flash drive.",
+            role: "You track customer work orders at Harborline Builders.",
+            text: "Work order paperwork lives in three places right now: an email folder, a USB drive, and a printout on Maria's desk. Maria asks you to set up a Work Orders folder in OneDrive, put the tracking log and fax cover sheet in it, start a phone log, and upload the Home Show materials a volunteer gave you on a flash drive.",
             task: "Create the folder, upload files and a folder, and start a new document, with names the whole team will understand.",
           },
           {
@@ -61,7 +61,7 @@ export const onedriveModule2Lessons: Lesson[] = [
         blocks: [
           {
             type: "paragraph",
-            text: "Organize by the work, not by the person. A folder called Referrals tells everyone what is inside; a folder called Alex's Stuff tells no one anything. Keep the structure shallow: two or three levels is easier to navigate than seven. And put a file in one folder only. Two copies in two folders means two versions, and soon nobody knows which one is current.",
+            text: "Organize by the work, not by the person. A folder called Work Orders tells everyone what is inside; a folder called Alex's Stuff tells no one anything. Keep the structure shallow: two or three levels is easier to navigate than seven. And put a file in one folder only. Two copies in two folders means two versions, and soon nobody knows which one is current.",
           },
           {
             type: "drag-drop",
@@ -73,12 +73,12 @@ export const onedriveModule2Lessons: Lesson[] = [
               { id: "bad", label: "Rename it" },
             ],
             items: [
-              { id: "a", text: "Referral Tracking Log.xlsx", bucket: "good" },
+              { id: "a", text: "Work Order Tracking Log.xlsx", bucket: "good" },
               { id: "b", text: "scan0042.pdf", bucket: "bad" },
-              { id: "c", text: "Flu Clinic Flyer.docx", bucket: "good" },
+              { id: "c", text: "Estimate Day Flyer.docx", bucket: "good" },
               { id: "d", text: "Document (3).docx", bucket: "bad" },
               { id: "e", text: "Fax: Riverside?.docx", bucket: "bad" },
-              { id: "f", text: "Insurance Verification Checklist.docx", bucket: "good" },
+              { id: "f", text: "Permit Checklist.docx", bucket: "good" },
             ],
             explanation: "A name should tell a coworker what the file is without opening it. OneDrive doesn't allow these characters in names: \" * : < > ? / \\ | so a name with a colon or question mark has to change.",
           },
@@ -94,10 +94,10 @@ export const onedriveModule2Lessons: Lesson[] = [
         blocks: [
           {
             type: "worked-example",
-            title: "Uploading two referral files into the new folder",
-            task: "Put Referral Tracking Log.xlsx and Referral Fax Cover Sheet.docx from your computer into the Referrals folder.",
+            title: "Uploading two work order files into the new folder",
+            task: "Put Work Order Tracking Log.xlsx and Work order Fax Cover Sheet.docx from your computer into the Work Orders folder.",
             steps: [
-              { move: "Open the Referrals folder first.", why: "Uploads land in the folder you have open. Uploading from My files and moving later is extra work." },
+              { move: "Open the Work Orders folder first.", why: "Uploads land in the folder you have open. Uploading from My files and moving later is extra work." },
               { move: "Select Create or upload, then Files upload.", why: "Files upload opens your computer's file picker, the same Open window you use everywhere in Windows." },
               { move: "Click the first file, hold Ctrl, click the second, then select Open.", why: "Ctrl+click picks several files at once, so both upload in one step." },
               { move: "Watch for the upload message, then check that both files are in the list.", why: "Confirming takes a second and catches a file that was skipped or picked by mistake." },
@@ -129,7 +129,7 @@ export const onedriveModule2Lessons: Lesson[] = [
         blocks: [
           {
             type: "knowledge-check",
-            question: "You select Create or upload › Word document in the Referrals folder. What should you do next?",
+            question: "You select Create or upload › Word document in the Work Orders folder. What should you do next?",
             options: [
               "Nothing; OneDrive names it for you",
               "Rename it from Document to a name that says what it is",
@@ -142,13 +142,13 @@ export const onedriveModule2Lessons: Lesson[] = [
               "OneDrive gives it a generic name like Document. That name won't help anyone find it.",
               "Correct. Rename it right away with a clear name.",
               "Files in OneDrive are saved in the cloud already. Downloading makes an extra copy.",
-              "It is already where it belongs, in the Referrals folder.",
+              "It is already where it belongs, in the Work Orders folder.",
             ],
           },
           {
             type: "knowledge-check",
             question: "Which file name will OneDrive refuse?",
-            options: ["Referral Log - Riverside.xlsx", "Referral Log (Riverside).xlsx", "Referral Log: Riverside.xlsx", "Referral_Log_Riverside.xlsx"],
+            options: ["Work order Log - Riverside.xlsx", "Work order Log (Riverside).xlsx", "Work order Log: Riverside.xlsx", "WorkOrder_Log_Riverside.xlsx"],
             correctIndex: 2,
             explanation: "A colon (:) is one of the characters OneDrive doesn't allow, along with \" * < > ? / \\ |. Hyphens, parentheses, and underscores are fine.",
             optionRationales: [
@@ -169,7 +169,7 @@ export const onedriveModule2Lessons: Lesson[] = [
         items: [
           "Sign in at onedrive.com with your school account.",
           "In My files, create a folder named OneDrive Practice.",
-          "Open it and upload two files from the computer (any class files, never patient information).",
+          "Open it and upload two files from the computer (any class files, never customer information).",
           "Create a new Word document in the folder and rename it Practice Notes.",
           "Type one sentence in Practice Notes describing how you named your files and why.",
         ],
@@ -205,7 +205,7 @@ export const onedriveModule2Lessons: Lesson[] = [
           {
             type: "scenario",
             role: "You are tidying the front desk's OneDrive after a busy week.",
-            text: "My files has a scanned invoice called scan0042.pdf, three patient forms that should be in Patient Forms, a Copy of Flu Clinic Flyer nobody needs, and a supply log with no folder. Tasha needs the reminder template for her training packet, but the original must stay with the front desk files.",
+            text: "My files has a scanned invoice called scan0042.pdf, three customer forms that should be in Customer Forms, a Copy of Estimate Day Flyer nobody needs, and a supply log with no folder. Tasha needs the reminder template for her training packet, but the original must stay with the front desk files.",
             task: "Rename, move, copy, and delete so every file has a clear name and one home.",
           },
           {
@@ -242,7 +242,7 @@ export const onedriveModule2Lessons: Lesson[] = [
               { id: "copy", label: "Copy to" },
             ],
             items: [
-              { id: "a", text: "A form was saved in My files instead of Patient Forms", bucket: "move" },
+              { id: "a", text: "A form was saved in My files instead of Customer Forms", bucket: "move" },
               { id: "b", text: "Tasha needs her own copy of the reminder template to customize", bucket: "copy" },
               { id: "c", text: "The supply log belongs in the new Supplies folder", bucket: "move" },
               { id: "d", text: "You want to start next month's flyer from this month's", bucket: "copy" },
@@ -253,14 +253,14 @@ export const onedriveModule2Lessons: Lesson[] = [
           {
             type: "worked-example",
             title: "Moving three forms in one step",
-            task: "Move Medical Records Release Form, Financial Policy Form, and Telehealth Consent Form from My files into Patient Forms.",
+            task: "Move Job Files Release Form, Financial Policy Form, and Telehealth Consent Form from My files into Customer Forms.",
             steps: [
               { move: "Select the round check box on each of the three rows.", why: "Selecting all three first means one Move instead of three." },
               { move: "Select Move to in the command bar.", why: "Move to opens a panel where you choose a destination folder, which is more precise than dragging in a long list." },
-              { move: "Select Patient Forms in the panel, then Move here.", why: "Move here puts the files inside the folder you opened in the panel." },
-              { move: "Open Patient Forms to confirm.", why: "A quick look confirms all three arrived." },
+              { move: "Select Customer Forms in the panel, then Move here.", why: "Move here puts the files inside the folder you opened in the panel." },
+              { move: "Open Customer Forms to confirm.", why: "A quick look confirms all three arrived." },
             ],
-            result: "All three forms are in Patient Forms, and My files is shorter.",
+            result: "All three forms are in Customer Forms, and My files is shorter.",
             takeaway: "Select everything first, then act once. You can also drag selected files onto a folder in the list.",
           },
         ],
@@ -359,7 +359,7 @@ export const onedriveModule2Lessons: Lesson[] = [
           {
             type: "scenario",
             role: "You start every shift at the Harborline check-in desk.",
-            text: "Every morning you open the same three files: the New Patient Intake Form, the Office Phone List, and the Front Desk Procedures folder that Maria shares with the team. Every morning you click through folders to reach them, while patients wait.",
+            text: "Every morning you open the same three files: the New Customer Intake Form, the Office Phone List, and the Front Desk Procedures folder that Maria shares with the team. Every morning you click through folders to reach them, while customers wait.",
             task: "Set up OneDrive so your everyday files are one click away, and learn the fastest way to find anything else.",
           },
           {

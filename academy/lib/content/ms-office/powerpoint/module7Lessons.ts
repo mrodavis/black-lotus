@@ -734,7 +734,7 @@ export const powerpointModule7Lessons: Lesson[] = [
        blocks: [
          {
            type: "scenario",
-           role: "You present the referral process at Harborline Builders.",
+           role: "You present the new job process at Harborline Builders.",
            text: "Six sequential steps as bullets read as six equal items. The same six in a Process graphic show direction, order, and where the flow branches — the structure becomes visible rather than merely stated.",
            task: "Choose the SmartArt category that matches the actual relationship in your content.",
          },

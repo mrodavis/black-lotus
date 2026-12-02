@@ -9,12 +9,12 @@ export const onedriveModule1Lessons: Lesson[] = [
     slug: "what-is-onedrive",
     title: "What OneDrive Is and When to Use It",
     description:
-      "Learn what cloud storage is, what OneDrive does for you at work, how it relates to SharePoint and Teams, and where patient information is and is not allowed to go.",
+      "Learn what cloud storage is, what OneDrive does for you at work, how it relates to SharePoint and Teams, and where customer information is and is not allowed to go.",
     objectives: [
       "Explain cloud storage and what OneDrive adds: access anywhere, sharing, version history, the Recycle bin, and syncing",
       "Tell the difference between your OneDrive and a shared team library in SharePoint or Teams",
       "Describe how much storage free, Microsoft 365, and work accounts include",
-      "Apply the rule that patient information stays in approved work locations and is never shared with an Anyone link",
+      "Apply the rule that customer information stays in approved work locations and is never shared with an Anyone link",
     ],
     duration: "15 min",
     slides: slides("what-is-onedrive", [
@@ -22,7 +22,7 @@ export const onedriveModule1Lessons: Lesson[] = [
       "Five things OneDrive does for you at the front desk",
       "OneDrive, SharePoint, and Teams: whose files live where",
       "How much storage each kind of account includes",
-      "The patient information rule: approved places only, never an Anyone link",
+      "The customer information rule: approved places only, never an Anyone link",
       "Quick check: OneDrive or a team library?",
     ]),
     sections: [
@@ -32,7 +32,7 @@ export const onedriveModule1Lessons: Lesson[] = [
           {
             type: "scenario",
             role: "You are a front office assistant at Harborline Builders.",
-            text: "Last month the computer at the second check-in window stopped starting. Everything saved on its desktop, including the only copy of the new-patient phone script, was gone. Harborline has now moved everyone to Microsoft 365, and your office manager, Maria Santos, has a new rule: work files are saved to OneDrive or the shared team library, not to one computer's desktop or a USB drive.",
+            text: "Last month the computer at the second check-in window stopped starting. Everything saved on its desktop, including the only copy of the new-customer phone script, was gone. Harborline has now moved everyone to Microsoft 365, and your office manager, Maria Santos, has a new rule: work files are saved to OneDrive or the shared team library, not to one computer's desktop or a USB drive.",
             task: "Understand what OneDrive is, what it protects you from, and which of your files belong in it.",
           },
           {
@@ -103,7 +103,7 @@ export const onedriveModule1Lessons: Lesson[] = [
               { id: "a", text: "Your first draft of a new reminder-call script", bucket: "od" },
               { id: "b", text: "The front desk procedures binder everyone follows", bucket: "team" },
               { id: "c", text: "Your notes from training on the phone system", bucket: "od" },
-              { id: "d", text: "The approved New Patient Intake Form the whole office prints", bucket: "team" },
+              { id: "d", text: "The approved New Customer Intake Form the whole office prints", bucket: "team" },
               { id: "e", text: "A spreadsheet you are building before you share it with your manager", bucket: "od" },
               { id: "f", text: "The holiday coverage schedule the whole team edits", bucket: "team" },
             ],
@@ -112,7 +112,7 @@ export const onedriveModule1Lessons: Lesson[] = [
           {
             type: "image",
             src: `${IMG}/what-is-onedrive/infographic.png`,
-            alt: "OneDrive at a glance: what OneDrive does, where files belong, storage amounts, and the patient information rule",
+            alt: "OneDrive at a glance: what OneDrive does, where files belong, storage amounts, and the customer information rule",
             caption: "Quick reference: OneDrive at a glance.",
           },
         ],
@@ -132,16 +132,16 @@ export const onedriveModule1Lessons: Lesson[] = [
         ],
       },
       {
-        heading: "Patient information stays in approved places",
+        heading: "Customer information stays in approved places",
         blocks: [
           {
             type: "callout",
             variant: "warning",
-            text: "Harborline's rule (and the rule at most medical offices): patient information (PHI) goes only in locations your organization approved, such as your work OneDrive or the company's SharePoint library, and it is shared only with the specific people who need it. Never put patient information in a personal OneDrive, and never share it with an Anyone link. An Anyone link works for whoever gets it, including people outside the practice.",
+            text: "Harborline's rule (and the rule at most construction offices): customer information (PHI) goes only in locations your organization approved, such as your work OneDrive or the company's SharePoint library, and it is shared only with the specific people who need it. Never put customer information in a personal OneDrive, and never share it with an Anyone link. An Anyone link works for whoever gets it, including people outside the practice.",
           },
           {
             type: "paragraph",
-            text: "OneDrive makes sharing easy, which is exactly why the rule matters. In Module 3 you will practice choosing the right kind of link. For now, remember the order of questions: Is this patient information? Is this the approved place for it? Who exactly needs it?",
+            text: "OneDrive makes sharing easy, which is exactly why the rule matters. In Module 3 you will practice choosing the right kind of link. For now, remember the order of questions: Is this customer information? Is this the approved place for it? Who exactly needs it?",
           },
         ],
       },
@@ -168,15 +168,15 @@ export const onedriveModule1Lessons: Lesson[] = [
           },
           {
             type: "knowledge-check",
-            question: "A coworker suggests sharing a patient's referral packet with an Anyone link because it is faster. What is the right response?",
+            question: "A coworker suggests sharing a customer's work order packet with an Anyone link because it is faster. What is the right response?",
             options: [
               "Agree, as long as the link has an expiration date",
               "Agree, because only the person you send it to will know the link",
-              "Decline: patient information is shared only with the specific people who need it, never with an Anyone link",
+              "Decline: customer information is shared only with the specific people who need it, never with an Anyone link",
               "Decline, and email the packet as an attachment to everyone on the care team instead",
             ],
             correctIndex: 2,
-            explanation: "An Anyone link works for whoever has it, so it can be forwarded, guessed from a shared screen, or opened by the wrong person. Patient information is shared only with named people, from an approved location.",
+            explanation: "An Anyone link works for whoever has it, so it can be forwarded, guessed from a shared screen, or opened by the wrong person. Customer information is shared only with named people, from an approved location.",
             optionRationales: [
               "An expiration date limits how long the link works, but anyone who gets it before then can open the file.",
               "Links get forwarded and pasted. An Anyone link does not check who is opening it.",
@@ -235,7 +235,7 @@ export const onedriveModule1Lessons: Lesson[] = [
           {
             type: "scenario",
             role: "You are covering the check-in window at Harborline Builders.",
-            text: "A patient is waiting while you look for the Office Phone List. You know it is in OneDrive somewhere, but you are on a computer you have never used, and every click feels like a guess.",
+            text: "A customer is waiting while you look for the Office Phone List. You know it is in OneDrive somewhere, but you are on a computer you have never used, and every click feels like a guess.",
             task: "Learn the OneDrive layout well enough to find any file in a few seconds, on any computer.",
           },
           {
@@ -345,7 +345,7 @@ export const onedriveModule1Lessons: Lesson[] = [
           },
           {
             type: "knowledge-check",
-            question: "You finished checking the schedule on the computer in the patient education room. What should you do before you walk away?",
+            question: "You finished checking the schedule on the computer in the customer education room. What should you do before you walk away?",
             options: [
               "Close the OneDrive tab",
               "Minimize the browser",
@@ -394,7 +394,7 @@ export const onedriveModule1Lessons: Lesson[] = [
     objectives: [
       "Tell a work or school OneDrive from a personal OneDrive by its sign-in, address, and labels",
       "List features that differ: Personal Vault, Photos, Recycle bin retention, and organization sharing rules",
-      "Keep work files, and especially patient information, out of personal storage",
+      "Keep work files, and especially customer information, out of personal storage",
       "Remove a work file that ended up in a personal OneDrive",
     ],
     duration: "12 min",
@@ -459,7 +459,7 @@ export const onedriveModule1Lessons: Lesson[] = [
         blocks: [
           {
             type: "paragraph",
-            text: "Copying work files into a personal account feels harmless, but it moves the file outside every protection your organization set up: its security rules, its retention, its ability to remove access when you leave. For a medical office, a work file in a personal account can also be a privacy problem. If you need a work file at home, open it in your work OneDrive by signing in with your work account (if your organization allows it), and don't save a copy anywhere else.",
+            text: "Copying work files into a personal account feels harmless, but it moves the file outside every protection your organization set up: its security rules, its retention, its ability to remove access when you leave. For a construction office, a work file in a personal account can also be a privacy problem. If you need a work file at home, open it in your work OneDrive by signing in with your work account (if your organization allows it), and don't save a copy anywhere else.",
           },
           {
             type: "drag-drop",
@@ -473,12 +473,12 @@ export const onedriveModule1Lessons: Lesson[] = [
             items: [
               { id: "a", text: "Harborline staff schedule with phone numbers", bucket: "work" },
               { id: "b", text: "Your own resume", bucket: "personal" },
-              { id: "c", text: "Insurance verification checklist for the front desk", bucket: "work" },
+              { id: "c", text: "Permit checklist for the front desk", bucket: "work" },
               { id: "d", text: "Photos from your family's vacation", bucket: "personal" },
-              { id: "e", text: "A patient's scanned insurance card", bucket: "work" },
+              { id: "e", text: "A customer's scanned signed contract", bucket: "work" },
               { id: "f", text: "Your car insurance card", bucket: "personal" },
             ],
-            explanation: "Anything about the practice, its staff, or its patients stays in the work account. Your own documents and photos go in your personal account.",
+            explanation: "Anything about the practice, its staff, or its customers stays in the work account. Your own documents and photos go in your personal account.",
           },
           {
             type: "worked-example",
@@ -488,7 +488,7 @@ export const onedriveModule1Lessons: Lesson[] = [
               { move: "Check that the original is in your work OneDrive or the team library.", why: "You are deleting a copy, not the only copy. Confirm the real file is safe first." },
               { move: "In your personal OneDrive, select the file and select Delete, then confirm.", why: "Delete moves it to the personal Recycle bin, where it would still sit for 30 days." },
               { move: "Open the Recycle bin, select the file, and select Delete again to delete it permanently.", why: "The goal is no copy in personal storage. Permanently deleting it from the Recycle bin finishes the job." },
-              { move: "Tell your supervisor if the file had patient information in it.", why: "Medical offices have a process for possible privacy problems. Reporting it is part of fixing it." },
+              { move: "Tell your supervisor if the file had customer information in it.", why: "Construction offices have a process for possible privacy problems. Reporting it is part of fixing it." },
             ],
             result: "The work file exists only in the work account.",
             takeaway: "One work file, in one work location. Copies in personal storage are risks, not backups.",

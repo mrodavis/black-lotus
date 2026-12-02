@@ -108,7 +108,7 @@ export const outlookModule6Sims: Record<string, SimDefinition[]> = {
       app: "outlook-new",
       title: "Answer mail from the front desk mailbox",
       scenario:
-        "Patients and partner offices write to frontdesk@harborline.example, a shared mailbox the whole front desk team can open. You have permission to it, but it isn't in your folder pane yet. Patients should get replies from the front desk address, not your personal one.",
+        "Customers and partner offices write to frontdesk@harborline.example, a shared mailbox the whole front desk team can open. You have permission to it, but it isn't in your folder pane yet. Customers should get replies from the front desk address, not your personal one.",
       fileName: "Inbox",
       minutes: 7,
       initial: harborline(
@@ -138,7 +138,7 @@ export const outlookModule6Sims: Record<string, SimDefinition[]> = {
         },
         {
           instruction:
-            'Send a new message from the front desk mailbox to Riverside Imaging Scheduling (scheduling@riversideimaging.example.com) with the subject "Fax line down until noon".',
+            'Send a new message from the front desk mailbox to Riverside Electric Scheduling (scheduling@riversideelectric.example.com) with the subject "Fax line down until noon".',
           hint: "New mail › Options › Show From (if From isn't showing) › From: frontdesk@harborline.example › To › subject › Send.",
           steps: [
             NEW_MAIL,
@@ -184,7 +184,7 @@ export const outlookModule6Sims: Record<string, SimDefinition[]> = {
           ],
         },
         {
-          instruction: "Maria's walk-in question needs a phone call from a nurse. Flag it for follow-up tomorrow so the team sees it in the shared mailbox.",
+          instruction: "Maria's walk-in question needs a phone call from a crew lead. Flag it for follow-up tomorrow so the team sees it in the shared mailbox.",
           hint: "Select Maria's message in the shared Inbox › Home tab › the arrow next to Flag / Unflag › Tomorrow.",
           steps: [{ action: { kind: "command", id: "item.followUp", value: "Tomorrow" }, requires: { selection: "msg:s2" }, selectHint: "Select Maria's message in the shared Inbox first." }],
         },
@@ -198,14 +198,14 @@ export const outlookModule6Sims: Record<string, SimDefinition[]> = {
       app: "outlook-new",
       title: "Clean up suspicious and unwanted mail",
       scenario:
-        "Monday's Inbox has a message that claims to be from IT and asks for your password, a flood of promotions, and an imaging confirmation that landed in Junk Email by mistake. Handle each one the safe way.",
+        "Monday's Inbox has a message that claims to be from IT and asks for your password, a flood of promotions, and a work order confirmation that landed in Junk Email by mistake. Handle each one the safe way.",
       fileName: "Inbox",
       minutes: 7,
       initial: harborline([
         msg("m1", FAKE_IT, "Action required: your mailbox is full", "Your mailbox has exceeded its limit. Verify your password within 24 hours or your account will be closed: [Verify now](http://harborline-help.example.net/verify)", "2026-10-20T08:50", { to: [ME], external: true }),
         msg("m2", PROMO, "You've been selected for a FREE gift card", "Claim your reward today. Limited time only!", "2026-10-20T08:10", { to: [ME], external: true }),
         msg("m3", BLAST, "Huge savings on exam gloves!!!", "Third message this week. Order now.", "2026-10-20T07:30", { to: [ME], external: true }),
-        msg("m4", IMAGING, "Appointment confirmation: CT referral", "We have scheduled the referred patient for Friday at 1:15 PM.", "2026-10-19T16:40", { to: [ME], external: true, folder: "junk" }),
+        msg("m4", IMAGING, "Appointment confirmation: Rewiring job", "We have scheduled the referred customer for Friday at 1:15 PM.", "2026-10-19T16:40", { to: [ME], external: true, folder: "junk" }),
         msg("m5", DENISE, "Front desk coverage this week", "Thanks for covering the front desk inbox this week.", "2026-10-20T07:00", { to: [ME] }),
       ]),
       tasks: [
@@ -225,12 +225,12 @@ export const outlookModule6Sims: Record<string, SimDefinition[]> = {
           steps: [{ action: { kind: "command", id: "junk.blockAddress", value: BLAST.email }, alt: [{ kind: "command", id: "home.junk", value: "Block Sender" }] }],
         },
         {
-          instruction: 'Riverside Imaging\'s CT confirmation went to Junk Email. Mark it as not junk so it goes back to the Inbox.',
+          instruction: 'Riverside Electric\'s rewiring confirmation went to Junk Email. Mark it as not junk so it goes back to the Inbox.',
           hint: "Open the Junk Email folder, select the message, and select Not junk (Home tab › Report, or the It's not junk link in the message).",
-          steps: [{ action: { kind: "command", id: "home.junk", value: "Not Junk" }, requires: { selection: "msg:m4" }, selectHint: "Open Junk Email and select the Riverside Imaging message first." }],
+          steps: [{ action: { kind: "command", id: "home.junk", value: "Not Junk" }, requires: { selection: "msg:m4" }, selectHint: "Open Junk Email and select the Riverside Electric message first." }],
         },
         {
-          instruction: "Make sure Riverside Imaging (scheduling@riversideimaging.example.com) never goes to Junk again: add it to Safe senders.",
+          instruction: "Make sure Riverside Electric (scheduling@riversideelectric.example.com) never goes to Junk again: add it to Safe senders.",
           hint: "Settings › Mail › Junk email › Safe senders and domains: type the address, select Add, then Save.",
           steps: [{ action: { kind: "command", id: "junk.safeAddress", value: IMAGING.email } }],
         },
@@ -247,9 +247,9 @@ export const outlookModule6Sims: Record<string, SimDefinition[]> = {
       minutes: 6,
       initial: harborline([
         msg("m1", person("Harborline Payroll", "payroll@harborline-pay.example.net"), "Update your direct deposit today", "Your direct deposit will stop unless you sign in and confirm your bank details: [Sign in](http://harborline-pay.example.net/login)", "2026-10-20T09:00", { to: [ME], external: true }),
-        msg("m2", NEWS, "This week: 5 ways to shorten patient wait times", "Healthcare Admin Weekly. Tips for front desk teams.", "2026-10-20T06:00", { to: [ME], external: true }),
+        msg("m2", NEWS, "This week: 5 ways to shorten customer wait times", "Contractor Office Weekly. Tips for front desk teams.", "2026-10-20T06:00", { to: [ME], external: true }),
         msg("m3", BLAST, "Last chance: glove sale", "Order now.", "2026-10-20T07:30", { to: [ME], external: true }),
-        msg("m4", PATEL, "Flu clinic staffing", "Can you confirm staffing for Saturday?", "2026-10-19T17:10", { to: [ME], folder: "junk" }),
+        msg("m4", PATEL, "Estimate day staffing", "Can you confirm staffing for Saturday?", "2026-10-19T17:10", { to: [ME], folder: "junk" }),
       ]),
       tasks: [
         {
@@ -277,7 +277,7 @@ export const outlookModule6Sims: Record<string, SimDefinition[]> = {
       app: "outlook-new",
       title: "Protect sensitive mail and make it accessible",
       scenario:
-        "Keisha needs the October billing report, which lists patient account balances. Denise wants the new staff parking map sent to the front desk team, including Omar, who uses a screen reader. And Raj Patel asked you to confirm she reads the schedule change.",
+        "Keisha needs the October billing report, which lists customer account balances. Denise wants the new staff parking map sent to the front desk team, including Omar, who uses a screen reader. And Raj Patel asked you to confirm she reads the schedule change.",
       fileName: "Inbox",
       minutes: 9,
       initial: harborline(morningMail().slice(0, 3), {
@@ -285,7 +285,7 @@ export const outlookModule6Sims: Record<string, SimDefinition[]> = {
         files: [
           { name: "Billing Report October.xlsx", size: "96 KB" },
           { name: "Staff parking map.png", size: "240 KB" },
-          { name: "Flu Clinic Handout.pdf", size: "412 KB" },
+          { name: "Estimate Day Handout.pdf", size: "412 KB" },
         ],
       }),
       tasks: [
@@ -317,13 +317,13 @@ export const outlookModule6Sims: Record<string, SimDefinition[]> = {
           ],
         },
         {
-          instruction: 'Send Raj Patel a message with the subject "Clinic schedule change Friday" and request a read receipt.',
+          instruction: 'Send Raj Patel a message with the subject "Estimate day schedule change Friday" and request a read receipt.',
           hint: "New mail › Options tab › Request a read receipt. Then To: Raj Patel, the subject, and Send.",
           steps: [
             NEW_MAIL,
             { action: { kind: "command", id: "options.readReceipt" } },
             { action: { kind: "type", target: "compose.to", value: recipients(PATEL.email) } },
-            { action: { kind: "type", target: "compose.subject", value: "Clinic schedule change Friday" } },
+            { action: { kind: "type", target: "compose.subject", value: "Estimate day schedule change Friday" } },
             SEND,
           ],
         },
@@ -341,21 +341,21 @@ export const outlookModule6Sims: Record<string, SimDefinition[]> = {
       initial: harborline(morningMail().slice(0, 2), {
         sensitivityLabels: LABELS,
         files: [
-          { name: "Insurance Card Scans.pdf", size: "640 KB" },
+          { name: "Signed Contract Scans.pdf", size: "640 KB" },
           { name: "Front desk seating chart.png", size: "180 KB" },
         ],
       }),
       tasks: [
         {
-          instruction: 'Send "Insurance Card Scans.pdf" to Keisha with the subject "Insurance card scans", labeled Confidential and encrypted with Do Not Forward.',
+          instruction: 'Send "Signed Contract Scans.pdf" to Keisha with the subject "Signed contract scans", labeled Confidential and encrypted with Do Not Forward.',
           hint: "New mail › Attach file › the PDF › Message tab › Sensitivity › Confidential › Options tab › Encrypt › Do Not Forward › To › subject › Send.",
           steps: [
             NEW_MAIL,
-            { action: { kind: "dialog", id: "attachFile", values: { file: "Insurance Card Scans.pdf" } } },
+            { action: { kind: "dialog", id: "attachFile", values: { file: "Signed Contract Scans.pdf" } } },
             { action: { kind: "command", id: "compose.sensitivity", value: "Confidential" } },
             { action: { kind: "command", id: "compose.encrypt", value: "Do Not Forward" } },
             { action: { kind: "type", target: "compose.to", value: recipients(KEISHA.email) } },
-            { action: { kind: "type", target: "compose.subject", value: "Insurance card scans" } },
+            { action: { kind: "type", target: "compose.subject", value: "Signed contract scans" } },
             SEND,
           ],
         },
@@ -372,14 +372,14 @@ export const outlookModule6Sims: Record<string, SimDefinition[]> = {
           ],
         },
         {
-          instruction: 'Send Raj Patel a message with the subject "Vaccine fridge check moved to 4:00 PM", marked high importance, with a read receipt requested.',
+          instruction: 'Send Raj Patel a message with the subject "Paint room check moved to 4:00 PM", marked high importance, with a read receipt requested.',
           hint: "New mail › Options tab › High importance and Request a read receipt › To › subject › Send.",
           steps: [
             NEW_MAIL,
             { action: { kind: "command", id: "message.importanceHigh" }, alt: [{ kind: "command", id: "options.readReceipt" }] },
             { action: { kind: "command", id: "options.readReceipt" }, alt: [{ kind: "command", id: "message.importanceHigh" }] },
             { action: { kind: "type", target: "compose.to", value: recipients(PATEL.email) } },
-            { action: { kind: "type", target: "compose.subject", value: "Vaccine fridge check moved to 4:00 PM" } },
+            { action: { kind: "type", target: "compose.subject", value: "Paint room check moved to 4:00 PM" } },
             SEND,
           ],
         },
@@ -393,7 +393,7 @@ export const outlookModule6Sims: Record<string, SimDefinition[]> = {
       app: "outlook-new",
       title: "Use Copilot, then check its work",
       scenario:
-        "Harborline has Microsoft 365 Copilot. A long thread about Saturday's flu clinic has eleven replies, and you need the decisions fast. Then you need a short, friendly reminder for the clinic staff. Copilot can help with both, but you are responsible for what you send.",
+        "Harborline has Microsoft 365 Copilot. A long thread about Saturday's estimate day has eleven replies, and you need the decisions fast. Then you need a short, friendly reminder for the office staff. Copilot can help with both, but you are responsible for what you send.",
       fileName: "Inbox",
       minutes: 7,
       initial: harborline(
@@ -401,13 +401,13 @@ export const outlookModule6Sims: Record<string, SimDefinition[]> = {
           msg(
             "m1",
             DENISE,
-            "RE: Saturday flu clinic plan (11 messages)",
+            "RE: Saturday estimate day plan (11 messages)",
             "Final plan after everyone's replies:\n\n- Doors open at 8:00 AM; staff arrive by 7:30 AM.\n- Luis and Priya give the vaccines; Omar runs check-in.\n- Taylor brings the sign-in sheets and handouts.\n- Raj Patel is on call by phone.\n- Parking: staff use the Elm Street lot.\n\nDenise",
             "2026-10-20T08:45",
             {
               to: [ME, OMAR, PRIYA],
               summary:
-                "Denise confirmed the flu clinic plan: staff arrive by 7:30 AM and doors open at 8:00 AM. Luis and Priya give vaccines, Omar runs check-in, and you bring the sign-in sheets and handouts. Raj Patel is on call, and staff park in the Elm Street lot.",
+                "Denise confirmed the estimate day plan: staff arrive by 7:30 AM and doors open at 8:00 AM. Luis and Priya give vaccines, Omar runs check-in, and you bring the sign-in sheets and handouts. Raj Patel is on call, and staff park in the Elm Street lot.",
             },
           ),
           ...morningMail().slice(1, 4),
@@ -415,34 +415,34 @@ export const outlookModule6Sims: Record<string, SimDefinition[]> = {
         {
           copilot: true,
           copilotDraft:
-            "Hi everyone,\n\nA quick reminder about Saturday's flu clinic: please arrive by 7:30 AM so we're ready when doors open at 8:00 AM. Staff parking is in the Elm Street lot.\n\nThank you for helping our patients stay healthy this season!\n\nTaylor",
+            "Hi everyone,\n\nA quick reminder about Saturday's estimate day: please arrive by 7:30 AM so we're ready when doors open at 8:00 AM. Staff parking is in the Elm Street lot.\n\nThank you for helping our customers stay healthy this season!\n\nTaylor",
         },
       ),
       tasks: [
         {
-          instruction: 'Use Copilot to summarize the thread "RE: Saturday flu clinic plan".',
+          instruction: 'Use Copilot to summarize the thread "RE: Saturday estimate day plan".',
           hint: "Select the message, then select Summary by Copilot at the top of the message.",
-          steps: [{ action: { kind: "command", id: "copilot.summarize" }, requires: { selection: "msg:m1" }, selectHint: "Select the flu clinic thread first." }],
+          steps: [{ action: { kind: "command", id: "copilot.summarize" }, requires: { selection: "msg:m1" }, selectHint: "Select the estimate day thread first." }],
         },
         {
           instruction:
-            'Start a new message to Omar and Priya and use Draft with Copilot. Ask for a short, friendly reminder to arrive by 7:30 AM Saturday for the flu clinic, and keep the draft.',
+            'Start a new message to Omar and Priya and use Draft with Copilot. Ask for a short, friendly reminder to arrive by 7:30 AM Saturday for the estimate day, and keep the draft.',
           hint: "New mail › Message tab › Copilot › Draft with Copilot. Type a prompt that includes 7:30 AM and Saturday, select Generate, read the draft, and select Keep.",
           steps: [
             NEW_MAIL,
             {
-              action: { kind: "type", target: "copilot.prompt", value: "Write a short, friendly reminder to arrive by 7:30 AM Saturday for the flu clinic", match: "includes" },
+              action: { kind: "type", target: "copilot.prompt", value: "Write a short, friendly reminder to arrive by 7:30 AM Saturday for the estimate day", match: "includes" },
               alt: [{ kind: "type", target: "copilot.prompt", value: ["7:30", "Saturday"], match: "all" }],
             },
           ],
         },
         {
           instruction:
-            'Check the draft against the thread, then add this line before you send: "Please bring your badge." Address it to Omar and Priya with the subject "Saturday flu clinic reminder" and send it.',
+            'Check the draft against the thread, then add this line before you send: "Please bring your badge." Address it to Omar and Priya with the subject "Saturday estimate day reminder" and send it.',
           hint: "Read the kept draft: the times and parking match Denise's plan. Click at the end of the draft text, type the new line, fill in To and the subject, and select Send.",
           steps: [
             { action: { kind: "type", target: "compose.to", value: recipients(OMAR.email, PRIYA.email) } },
-            { action: { kind: "type", target: "compose.subject", value: "Saturday flu clinic reminder" } },
+            { action: { kind: "type", target: "compose.subject", value: "Saturday estimate day reminder" } },
             { action: { kind: "type", target: "compose.body", value: ["7:30 AM", "Please bring your badge."], match: "all" } },
             SEND,
           ],

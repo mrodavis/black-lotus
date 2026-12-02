@@ -9,7 +9,7 @@ const NEW_CONTACT: Pick<SimStep, "action" | "alt"> = { action: { kind: "command"
 const NEW_MAIL: Pick<SimStep, "action" | "alt"> = { action: { kind: "command", id: "mail.newEmail" }, alt: [{ kind: "command", id: "item.new" }] };
 
 const VENDOR_CONTACTS: OlContact[] = [
-  { id: "c1", name: "Riverside Imaging Scheduling", email: IMAGING.email, company: "Riverside Imaging", phone: "(555) 014-2200" },
+  { id: "c1", name: "Riverside Electric Scheduling", email: IMAGING.email, company: "Riverside Electric", phone: "(555) 014-2200" },
   { id: "c2", name: "Metro Property Management Claims", email: METRO.email, company: "Metro Property Management", phone: "(555) 018-7700" },
   { id: "c3", name: "BrightPath Building Supply", email: BRIGHT.email, company: "BrightPath Building Supply", phone: "(555) 012-3344" },
   { id: "c4", name: "Valley Courier", email: "dispatch@valleycourier.example.com", company: "Valley Courier", phone: "(555) 016-0100", notes: "Contract ended in 2025." },
@@ -17,16 +17,16 @@ const VENDOR_CONTACTS: OlContact[] = [
 
 const STAFF_CONTACTS: OlContact[] = [
   ...VENDOR_CONTACTS.slice(0, 3),
-  { id: "c4", name: LUIS.name, email: LUIS.email, company: "Harborline Builders", jobTitle: "Registered Nurse" },
-  { id: "c5", name: PRIYA.name, email: PRIYA.email, company: "Harborline Builders", jobTitle: "Medical Assistant" },
+  { id: "c4", name: LUIS.name, email: LUIS.email, company: "Harborline Builders", jobTitle: "Lead Carpenter" },
+  { id: "c5", name: PRIYA.name, email: PRIYA.email, company: "Harborline Builders", jobTitle: "Crew Lead" },
   { id: "c6", name: OMAR.name, email: OMAR.email, company: "Harborline Builders", jobTitle: "Front Desk Associate" },
-  { id: "c7", name: KEISHA.name, email: KEISHA.email, company: "Harborline Builders", jobTitle: "Billing Specialist" },
+  { id: "c7", name: KEISHA.name, email: KEISHA.email, company: "Harborline Builders", jobTitle: "Billing Subcontractor" },
 ];
 
 const TASKS: OlTask[] = [
-  { id: "t1", subject: "Restock patient brochures", status: "Not Started", priority: "Normal", percent: 0, list: "Tasks" },
+  { id: "t1", subject: "Restock customer brochures", status: "Not Started", priority: "Normal", percent: 0, list: "Tasks" },
   { id: "t2", subject: "Call Metro Property Management about claim 48190", status: "Not Started", priority: "Normal", percent: 0, list: "Tasks", due: "2026-10-21" },
-  { id: "t3", subject: "Confirm Saturday flu clinic volunteers", status: "Not Started", priority: "Normal", percent: 0, list: "Tasks" },
+  { id: "t3", subject: "Confirm Saturday estimate day volunteers", status: "Not Started", priority: "Normal", percent: 0, list: "Tasks" },
 ];
 
 export const outlookModule5Sims: Record<string, SimDefinition[]> = {
@@ -36,7 +36,7 @@ export const outlookModule5Sims: Record<string, SimDefinition[]> = {
       app: "outlook-new",
       title: "Keep the front desk contacts current",
       scenario:
-        "The front desk calls the same outside offices every day. A new scheduler started at Riverside Imaging, BrightPath changed its phone number, the lab's results team keeps emailing you, and a courier service the practice stopped using is still in the list.",
+        "The front desk calls the same outside offices every day. A new scheduler started at Riverside Electric, BrightPath changed its phone number, the lab's results team keeps emailing you, and a courier service the practice stopped using is still in the list.",
       fileName: "People",
       minutes: 8,
       initial: harborline(
@@ -48,7 +48,7 @@ export const outlookModule5Sims: Record<string, SimDefinition[]> = {
       tasks: [
         {
           instruction:
-            'Add a contact for Dana Whitaker, Scheduling Coordinator at Riverside Imaging: email dana.whitaker@riversideimaging.example.com, phone (555) 014-2215.',
+            'Add a contact for Dana Whitaker, Scheduling Coordinator at Riverside Electric: email dana.whitaker@riversideelectric.example.com, phone (555) 014-2215.',
           hint: "People › Home tab › New contact. Type the first and last name, email, phone, company and job title, then select Save.",
           steps: [
             NEW_CONTACT,
@@ -56,7 +56,7 @@ export const outlookModule5Sims: Record<string, SimDefinition[]> = {
               action: {
                 kind: "dialog",
                 id: "contact.save",
-                values: { name: "Dana Whitaker", email: "dana.whitaker@riversideimaging.example.com", phone: "(555) 014-2215", company: "Riverside Imaging", jobTitle: "Scheduling Coordinator" },
+                values: { name: "Dana Whitaker", email: "dana.whitaker@riversideelectric.example.com", phone: "(555) 014-2215", company: "Riverside Electric", jobTitle: "Scheduling Coordinator" },
               },
             },
           ],
@@ -67,10 +67,10 @@ export const outlookModule5Sims: Record<string, SimDefinition[]> = {
           steps: [{ action: { kind: "dialog", id: "contact.save", values: { phone: "(555) 012-3399" } }, requires: { selection: "contact:c3" }, selectHint: "Select the BrightPath Building Supply contact first." }],
         },
         {
-          instruction: "Add Northside Lab Services to your contacts straight from their message, with the phone number (555) 019-4400 from the message.",
+          instruction: "Add Northside Inspection Services to your contacts straight from their message, with the phone number (555) 019-4400 from the message.",
           hint: "Go to Mail and select the Northside Lab message. Select the sender's name, then More options (…) › Add to contacts. Type the phone number and select Save.",
           steps: [
-            { action: { kind: "command", id: "people.addSender", value: LAB.email }, requires: { selection: "msg:m1" }, selectHint: "Go to Mail and select the Northside Lab Services message first." },
+            { action: { kind: "command", id: "people.addSender", value: LAB.email }, requires: { selection: "msg:m1" }, selectHint: "Go to Mail and select the Northside Inspection Services message first." },
             { action: { kind: "dialog", id: "contact.save", values: { email: LAB.email, phone: "(555) 019-4400" } } },
           ],
         },
@@ -80,12 +80,12 @@ export const outlookModule5Sims: Record<string, SimDefinition[]> = {
           steps: [{ action: { kind: "command", id: "item.delete" }, requires: { selection: "contact:c4" }, selectHint: "Select the Valley Courier contact first." }],
         },
         {
-          instruction: 'Email Riverside Imaging Scheduling from their contact with the subject "Referral fax number" and send it.',
-          hint: "Select Riverside Imaging Scheduling › Email. The To line is filled in. Type the subject and select Send.",
+          instruction: 'Email Riverside Electric Scheduling from their contact with the subject "Work order fax number" and send it.',
+          hint: "Select Riverside Electric Scheduling › Email. The To line is filled in. Type the subject and select Send.",
           steps: [
-            { action: { kind: "command", id: "contact.emailTo" }, requires: { selection: "contact:c1" }, selectHint: "Select the Riverside Imaging Scheduling contact first." },
+            { action: { kind: "command", id: "contact.emailTo" }, requires: { selection: "contact:c1" }, selectHint: "Select the Riverside Electric Scheduling contact first." },
             { action: { kind: "type", target: "compose.to", value: recipients(IMAGING.email) } },
-            { action: { kind: "type", target: "compose.subject", value: "Referral fax number" } },
+            { action: { kind: "type", target: "compose.subject", value: "Work order fax number" } },
             { action: { kind: "command", id: "compose.send" }, alt: [{ kind: "command", id: "compose.requestSend" }] },
           ],
         },
@@ -101,14 +101,14 @@ export const outlookModule5Sims: Record<string, SimDefinition[]> = {
       fileName: "People",
       minutes: 9,
       initial: harborline(
-        [msg("m1", IMAGING, "New scheduling line", "Riverside Imaging has a new direct scheduling line: (555) 014-2299.", "2026-10-20T08:00", { to: [ME], external: true })],
+        [msg("m1", IMAGING, "New scheduling line", "Riverside Electric has a new direct scheduling line: (555) 014-2299.", "2026-10-20T08:00", { to: [ME], external: true })],
         { module: "people", contacts: VENDOR_CONTACTS },
       ),
       tasks: [
         {
-          instruction: 'Add a contact for "Northside Lab Services" with the email results@northsidelab.example.com, phone (555) 019-4400, and company Northside Lab Services.',
-          hint: "People › New contact. Type Northside in First name and Lab Services in Last name (or the whole name in First name), then the email, phone and company, and select Save.",
-          steps: [NEW_CONTACT, { action: { kind: "dialog", id: "contact.save", values: { email: LAB.email, phone: "(555) 019-4400", company: "Northside Lab Services" } } }],
+          instruction: 'Add a contact for "Northside Inspection Services" with the email results@northsidelab.example.com, phone (555) 019-4400, and company Northside Inspection Services.',
+          hint: "People › New contact. Type Northside in First name and Inspection Services in Last name (or the whole name in First name), then the email, phone and company, and select Save.",
+          steps: [NEW_CONTACT, { action: { kind: "dialog", id: "contact.save", values: { email: LAB.email, phone: "(555) 019-4400", company: "Northside Inspection Services" } } }],
         },
         {
           instruction: 'Add a contact for Marco Ruiz, Account Manager at BrightPath Building Supply: marco.ruiz@brightpathsupply.example.com, (555) 012-3350.',
@@ -119,9 +119,9 @@ export const outlookModule5Sims: Record<string, SimDefinition[]> = {
           ],
         },
         {
-          instruction: "Riverside Imaging has a new scheduling number, (555) 014-2299. Update the Riverside Imaging Scheduling contact.",
+          instruction: "Riverside Electric has a new scheduling number, (555) 014-2299. Update the Riverside Electric Scheduling contact.",
           hint: "Select the contact › Edit contact › change the phone › Save.",
-          steps: [{ action: { kind: "dialog", id: "contact.save", values: { phone: "(555) 014-2299" } }, requires: { selection: "contact:c1" }, selectHint: "Select Riverside Imaging Scheduling first." }],
+          steps: [{ action: { kind: "dialog", id: "contact.save", values: { phone: "(555) 014-2299" } }, requires: { selection: "contact:c1" }, selectHint: "Select Riverside Electric Scheduling first." }],
         },
         {
           instruction: "Delete the out-of-date Valley Courier contact.",
@@ -136,9 +136,9 @@ export const outlookModule5Sims: Record<string, SimDefinition[]> = {
     {
       id: "ol-m5-contact-lists-1",
       app: "outlook-new",
-      title: "Contact lists for the clinic team",
+      title: "Contact lists for the office team",
       scenario:
-        "You email the same groups of coworkers every week. Saturday's clinic needs its own list, Keisha now joins the front desk team meetings, and an old holiday party list is cluttering People.",
+        "You email the same groups of coworkers every week. Saturday's office needs its own list, Keisha now joins the front desk team meetings, and an old holiday party list is cluttering People.",
       fileName: "People",
       minutes: 7,
       initial: harborline([], {
@@ -151,12 +151,12 @@ export const outlookModule5Sims: Record<string, SimDefinition[]> = {
       }),
       tasks: [
         {
-          instruction: 'Create a contact list named "Saturday Clinic Staff" with Luis Ortega, Priya Nair and Omar Haddad. Start from Luis\'s contact.',
-          hint: "Select Luis Ortega › Add to list › New contact list. Name it Saturday Clinic Staff, add Priya and Omar under Add email addresses, and select Create.",
+          instruction: 'Create a contact list named "Saturday Estimate Day Staff" with Luis Ortega, Priya Nair and Omar Haddad. Start from Luis\'s contact.',
+          hint: "Select Luis Ortega › Add to list › New contact list. Name it Saturday Estimate Day Staff, add Priya and Omar under Add email addresses, and select Create.",
           steps: [
             { action: { kind: "command", id: "people.addToList", value: "New contact list" }, requires: { selection: "contact:c4" }, selectHint: "Select Luis Ortega's contact first." },
             { action: { kind: "type", target: "group.members", value: recipients(LUIS.email, PRIYA.email, OMAR.email) } },
-            { action: { kind: "dialog", id: "group.save", values: { name: "Saturday Clinic Staff" } } },
+            { action: { kind: "dialog", id: "group.save", values: { name: "Saturday Estimate Day Staff" } } },
           ],
         },
         {
@@ -165,12 +165,12 @@ export const outlookModule5Sims: Record<string, SimDefinition[]> = {
           steps: [{ action: { kind: "command", id: "people.addToList", value: "Front Desk Team" }, requires: { selection: "contact:c7" }, selectHint: "Select Keisha Grant's contact first." }],
         },
         {
-          instruction: 'Send a message to the "Saturday Clinic Staff" list with the subject "Saturday clinic: please arrive by 7:30 AM".',
+          instruction: 'Send a message to the "Saturday Estimate Day Staff" list with the subject "Saturday estimate day: please arrive by 7:30 AM".',
           hint: "New mail (go to Mail first, or select New mail from the Home tab). Type Saturday in the To line and pick the list, type the subject, and select Send.",
           steps: [
             NEW_MAIL,
-            { action: { kind: "type", target: "compose.to", value: recipients("Saturday Clinic Staff") } },
-            { action: { kind: "type", target: "compose.subject", value: "Saturday clinic: please arrive by 7:30 AM" } },
+            { action: { kind: "type", target: "compose.to", value: recipients("Saturday Estimate Day Staff") } },
+            { action: { kind: "type", target: "compose.subject", value: "Saturday estimate day: please arrive by 7:30 AM" } },
             { action: { kind: "command", id: "compose.send" }, alt: [{ kind: "command", id: "compose.requestSend" }] },
           ],
         },
@@ -211,12 +211,12 @@ export const outlookModule5Sims: Record<string, SimDefinition[]> = {
           steps: [{ action: { kind: "command", id: "people.addToList", value: "Front Desk Team" }, requires: { selection: "contact:c4" }, selectHint: "Select Luis Ortega's contact first." }],
         },
         {
-          instruction: 'Send a message to the "Billing Questions" list with the subject "Copay questions this week".',
+          instruction: 'Send a message to the "Billing Questions" list with the subject "TripFee questions this week".',
           hint: "New mail › To: Billing Questions › subject › Send.",
           steps: [
             NEW_MAIL,
             { action: { kind: "type", target: "compose.to", value: recipients("Billing Questions") } },
-            { action: { kind: "type", target: "compose.subject", value: "Copay questions this week" } },
+            { action: { kind: "type", target: "compose.subject", value: "TripFee questions this week" } },
             { action: { kind: "command", id: "compose.send" }, alt: [{ kind: "command", id: "compose.requestSend" }] },
           ],
         },
@@ -235,27 +235,27 @@ export const outlookModule5Sims: Record<string, SimDefinition[]> = {
       minutes: 7,
       initial: harborline(
         [
-          msg("m1", METRO, "Prior authorization needed: MRI referral", "A prior authorization is needed before the MRI can be scheduled.", "2026-10-19T15:10", {
+          msg("m1", METRO, "Permit approval needed: panel upgrade", "A permit approval is needed before the panel upgrade can be scheduled.", "2026-10-19T15:10", {
             to: [ME],
             external: true,
             read: true,
             flag: { due: "2026-10-20" },
           }),
           msg("m2", DENISE, "Supply closet inventory", "Please count the supply closet before Friday.", "2026-10-19T09:00", { to: [ME], read: true, flag: { due: "2026-10-23" } }),
-          msg("m3", PATEL, "Flu clinic handout", "Please print 50 copies of the handout.", "2026-10-20T07:55", { to: [ME] }),
+          msg("m3", PATEL, "Estimate day handout", "Please print 50 copies of the handout.", "2026-10-20T07:55", { to: [ME] }),
         ],
         { module: "tasks", todoList: "Tasks", tasks: TASKS },
       ),
       tasks: [
         {
-          instruction: 'In the Tasks list, add a task named "Order exam table paper".',
+          instruction: 'In the Tasks list, add a task named "Order rosin paper".',
           hint: "To Do › Tasks › select Add a task, type the name, and press Enter.",
-          steps: [{ action: { kind: "type", target: "todo.new", value: "Order exam table paper" } }],
+          steps: [{ action: { kind: "type", target: "todo.new", value: "Order rosin paper" } }],
         },
         {
           instruction: "Give the new task a due date of tomorrow.",
           hint: "Select the task to open its details, select Add due date, and choose Tomorrow.",
-          steps: [{ action: { kind: "command", id: "todo.due", value: "Tomorrow" }, requires: { selection: "task:t4" }, selectHint: 'Select "Order exam table paper" first.' }],
+          steps: [{ action: { kind: "command", id: "todo.due", value: "Tomorrow" }, requires: { selection: "task:t4" }, selectHint: 'Select "Order rosin paper" first.' }],
         },
         {
           instruction: 'Mark "Call Metro Property Management about claim 48190" as important.',
@@ -263,25 +263,25 @@ export const outlookModule5Sims: Record<string, SimDefinition[]> = {
           steps: [{ action: { kind: "command", id: "todo.important" }, requires: { selection: "task:t2" }, selectHint: 'Select "Call Metro Property Management about claim 48190" first.' }],
         },
         {
-          instruction: 'Add "Confirm Saturday flu clinic volunteers" to My Day.',
+          instruction: 'Add "Confirm Saturday estimate day volunteers" to My Day.',
           hint: "Select the task, then select Add to My Day in the details pane.",
-          steps: [{ action: { kind: "command", id: "todo.myDay" }, requires: { selection: "task:t3" }, selectHint: 'Select "Confirm Saturday flu clinic volunteers" first.' }],
+          steps: [{ action: { kind: "command", id: "todo.myDay" }, requires: { selection: "task:t3" }, selectHint: 'Select "Confirm Saturday estimate day volunteers" first.' }],
         },
         {
-          instruction: 'Open the Flagged email list and mark "Prior authorization needed: MRI referral" complete. You sent the authorization this morning.',
+          instruction: 'Open the Flagged email list and mark "Permit approval needed: panel upgrade" complete. You sent the authorization this morning.',
           hint: "Select Flagged email in the To Do list pane, then select the circle next to the message.",
           steps: [
             {
               action: { kind: "command", id: "item.followUp", value: "Mark Complete" },
               requires: { selection: "msg:m1" },
-              selectHint: 'Open Flagged email and select "Prior authorization needed: MRI referral" first.',
+              selectHint: 'Open Flagged email and select "Permit approval needed: panel upgrade" first.',
             },
           ],
         },
         {
-          instruction: 'You restocked the brochures. Complete "Restock patient brochures" in the Tasks list.',
+          instruction: 'You restocked the brochures. Complete "Restock customer brochures" in the Tasks list.',
           hint: "Open the Tasks list and select the circle next to the task.",
-          steps: [{ action: { kind: "command", id: "task.complete" }, requires: { selection: "task:t1" }, selectHint: 'Open Tasks and select "Restock patient brochures" first.' }],
+          steps: [{ action: { kind: "command", id: "task.complete" }, requires: { selection: "task:t1" }, selectHint: 'Open Tasks and select "Restock customer brochures" first.' }],
         },
       ],
     },
@@ -296,32 +296,32 @@ export const outlookModule5Sims: Record<string, SimDefinition[]> = {
       minutes: 8,
       initial: harborline(
         [
-          msg("m1", KEISHA, "Copay list for October", "Can you check the copay list against the schedule before Thursday?", "2026-10-20T08:30", { to: [ME] }),
-          msg("m2", PATEL, "Flu clinic handout", "Please print 50 copies of the handout for Saturday.", "2026-10-20T07:55", { to: [ME] }),
+          msg("m1", KEISHA, "TripFee list for October", "Can you check the trip fee list against the schedule before Thursday?", "2026-10-20T08:30", { to: [ME] }),
+          msg("m2", PATEL, "Estimate day handout", "Please print 50 copies of the handout for Saturday.", "2026-10-20T07:55", { to: [ME] }),
         ],
         { tasks: TASKS },
       ),
       tasks: [
         {
-          instruction: "Flag Keisha's message \"Copay list for October\" for tomorrow.",
+          instruction: "Flag Keisha's message \"TripFee list for October\" for tomorrow.",
           hint: "Select the message › Home tab › the arrow next to Flag / Unflag, and choose tomorrow (or right-click › Flag).",
           steps: [{ action: { kind: "command", id: "item.followUp", value: "Tomorrow" }, requires: { selection: "msg:m1" }, selectHint: "Select Keisha's message first." }],
         },
         {
-          instruction: 'Open To Do and add a task named "Print flu clinic handouts" to the Tasks list.',
+          instruction: 'Open To Do and add a task named "Print estimate day handouts" to the Tasks list.',
           hint: "Select To Do in the navigation bar › Tasks › Add a task › type › Enter.",
-          steps: [{ action: { kind: "type", target: "todo.new", value: "Print flu clinic handouts" } }],
+          steps: [{ action: { kind: "type", target: "todo.new", value: "Print estimate day handouts" } }],
         },
         {
           instruction: "Give that task a due date of today and add it to My Day.",
           hint: "Select the task › Add due date › Today, then Add to My Day.",
           steps: [
-            { action: { kind: "command", id: "todo.due", value: "Today" }, requires: { selection: "task:t4" }, selectHint: 'Select "Print flu clinic handouts" first.' },
-            { action: { kind: "command", id: "todo.myDay" }, requires: { selection: "task:t4" }, selectHint: 'Select "Print flu clinic handouts" first.' },
+            { action: { kind: "command", id: "todo.due", value: "Today" }, requires: { selection: "task:t4" }, selectHint: 'Select "Print estimate day handouts" first.' },
+            { action: { kind: "command", id: "todo.myDay" }, requires: { selection: "task:t4" }, selectHint: 'Select "Print estimate day handouts" first.' },
           ],
         },
         {
-          instruction: 'Mark "Confirm Saturday flu clinic volunteers" as important.',
+          instruction: 'Mark "Confirm Saturday estimate day volunteers" as important.',
           hint: "Select the star next to the task.",
           steps: [{ action: { kind: "command", id: "todo.important" }, requires: { selection: "task:t3" }, selectHint: "Select the task first." }],
         },

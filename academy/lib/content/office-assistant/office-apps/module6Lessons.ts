@@ -55,7 +55,7 @@ export const module6Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "It is your first morning managing communications at Harborline Builders. The company's main inbox receives 40–60 emails per day — appointment requests, insurance authorizations, referral letters, supply invoices, and staff messages all arriving in the same place. Before you can manage any of it effectively, you need to know where everything lives in Outlook, how to configure your view for maximum efficiency, and how to set up a professional signature that represents the practice correctly on every email you send. This lesson gets you set up before the first message needs a response.",
+            text: "It is your first morning managing communications at Harborline Builders. The company's main inbox receives 40–60 emails per day — appointment requests, insurance authorizations, work order letters, supply invoices, and staff messages all arriving in the same place. Before you can manage any of it effectively, you need to know where everything lives in Outlook, how to configure your view for maximum efficiency, and how to set up a professional signature that represents the practice correctly on every email you send. This lesson gets you set up before the first message needs a response.",
           },
           {
             type: "callout",
@@ -94,8 +94,8 @@ export const module6Lessons: Lesson[] = [
             items: [
               "To create a signature in classic Outlook: go to File > Options > Mail > Signatures, or in a new email, click Message > Signature > Signatures. Click 'New,' give the signature a name (e.g., 'Harborline Builders – Full Signature'), and type your signature content in the editor below. Format it with font choices that match the company's professional standards. In the new Outlook, go to Settings (the gear) > Accounts > Signatures, select New signature, and choose the defaults under Select default signatures.",
               "A complete professional signature for Harborline Builders includes: your full name (bold, 11pt), your title (normal, 11pt), the company name ('Harborline Builders,' normal or bold, 11pt), the practice address (123 Lakeview Drive, Suite 200, Harborline, CA 90210), main phone number (555-234-5678), direct phone number if applicable, fax number if applicable, and the practice website or email. Optionally include a HIPAA confidentiality notice as one or two small-font sentences below the contact block.",
-              "Set the signature to append automatically: in the Signatures dialog, under 'Choose default signature,' select your email account, choose your created signature from the 'New messages' dropdown, and optionally from the 'Replies/forwards' dropdown. Setting both ensures every outgoing message carries the signature without needing to insert it manually. For patient communications, use the full signature. For internal staff emails, a shorter version with just name and title is more appropriate — create two signature variations.",
-              "The confidentiality notice (optional but common in medical offices) is a legal disclaimer appended below the contact block: 'This email and any attachments are confidential and intended solely for the addressee. If you have received this email in error, please notify the sender immediately and permanently delete all copies. Unauthorized use, disclosure, or distribution of this information may violate applicable laws.' Many medical offices include this notice on all outgoing emails as a standard HIPAA best practice.",
+              "Set the signature to append automatically: in the Signatures dialog, under 'Choose default signature,' select your email account, choose your created signature from the 'New messages' dropdown, and optionally from the 'Replies/forwards' dropdown. Setting both ensures every outgoing message carries the signature without needing to insert it manually. For customer communications, use the full signature. For internal staff emails, a shorter version with just name and title is more appropriate — create two signature variations.",
+              "The confidentiality notice (optional but common in construction offices) is a legal disclaimer appended below the contact block: 'This email and any attachments are confidential and intended solely for the addressee. If you have received this email in error, please notify the sender immediately and permanently delete all copies. Unauthorized use, disclosure, or distribution of this information may violate applicable laws.' Many construction offices include this notice on all outgoing emails as a standard HIPAA best practice.",
             ],
           },
         ],
@@ -110,7 +110,7 @@ export const module6Lessons: Lesson[] = [
           {
             type: "list",
             items: [
-              "Focused Inbox separates high-priority messages (in the Focused tab) from lower-priority messages (in the Other tab) using machine learning to predict which emails are most important based on your behavior. In a busy medical office inbox, Focused Inbox can be helpful for surfacing urgent patient and provider messages while routing newsletters, automated notifications, and low-priority vendor emails to Other. In classic Outlook, turn it on with View > Show Focused Inbox; the new Outlook has the same Focused and Other tabs. Click the Other tab to review and manually move any misclassified messages to teach the algorithm what belongs in Focused.",
+              "Focused Inbox separates high-priority messages (in the Focused tab) from lower-priority messages (in the Other tab) using machine learning to predict which emails are most important based on your behavior. In a busy construction office inbox, Focused Inbox can be helpful for surfacing urgent customer and estimator messages while routing newsletters, automated notifications, and low-priority vendor emails to Other. In classic Outlook, turn it on with View > Show Focused Inbox; the new Outlook has the same Focused and Other tabs. Click the Other tab to review and manually move any misclassified messages to teach the algorithm what belongs in Focused.",
               "Outlook Today (classic Outlook) gives you a one-screen overview of your day's email, calendar appointments, and tasks — click on your mailbox name at the top of the Folder Pane (not a specific folder) to open Outlook Today. Customize it by clicking 'Customize Outlook Today' in the top right — choose how many days of calendar to show, how many tasks to display, and whether to have Outlook Today display automatically when Outlook opens. The new Outlook does not have Outlook Today; select My Day at the top of the window instead to see your upcoming calendar events and your To Do tasks in one pane. Either way, it is a 10-second daily briefing before diving into individual emails and appointments.",
             ],
           },
@@ -133,7 +133,7 @@ export const module6Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "At Harborline Builders, your Outlook account is the company's official communication channel — not your personal email. Never use your Outlook account for personal correspondence, online shopping, or personal subscriptions. Never forward patient emails, referral letters, or insurance documents to your personal email account. Your Outlook account is monitored by the company's IT administrator and all email is retained per HIPAA record-keeping requirements. Every email you send from your Outlook account is a practice communication with legal standing. Write every email as if your supervisor and the company's compliance officer will read it — because in an audit, they might.",
+            text: "At Harborline Builders, your Outlook account is the company's official communication channel — not your personal email. Never use your Outlook account for personal correspondence, online shopping, or personal subscriptions. Never forward customer emails, work order letters, or insurance documents to your personal email account. Your Outlook account is monitored by the company's IT administrator and all email is retained per HIPAA record-keeping requirements. Every email you send from your Outlook account is a practice communication with legal standing. Write every email as if your supervisor and the company's compliance officer will read it — because in an audit, they might.",
           },
         ],
       },
@@ -142,7 +142,7 @@ export const module6Lessons: Lesson[] = [
         blocks: [
           {
             type: "tip",
-            text: "AI Task: Ask ChatGPT — 'Design a professional email signature for a medical office assistant at Harborline Builders. Include: name placeholder, title (Office Assistant), practice name, address (123 Lakeview Drive, Suite 200, Harborline, CA 90210), phone (555-234-5678), fax (555-234-5679), and a HIPAA confidentiality notice of 2 sentences maximum. Also create a shorter version for internal emails with just name, title, and direct phone. Format both in plain text so I can paste them into Outlook's signature editor.' Set up both signatures in Outlook immediately after completing this lesson.",
+            text: "AI Task: Ask ChatGPT — 'Design a professional email signature for a construction office assistant at Harborline Builders. Include: name placeholder, title (Office Assistant), practice name, address (123 Lakeview Drive, Suite 200, Harborline, CA 90210), phone (555-234-5678), fax (555-234-5679), and a HIPAA confidentiality notice of 2 sentences maximum. Also create a shorter version for internal emails with just name, title, and direct phone. Format both in plain text so I can paste them into Outlook's signature editor.' Set up both signatures in Outlook immediately after completing this lesson.",
           },
         ],
       },
@@ -213,7 +213,7 @@ export const module6Lessons: Lesson[] = [
       },
       {
         src: "/images/office-assistant/office-apps/module-6/email-management-outlook/slide-04.jpg",
-        alt: "Folders and Organization — creating a folder structure for a medical office inbox",
+        alt: "Folders and Organization — creating a folder structure for a construction office inbox",
       },
       {
         src: "/images/office-assistant/office-apps/module-6/email-management-outlook/slide-05.jpg",
@@ -244,7 +244,7 @@ export const module6Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "It is 9:00 AM at Harborline Builders and 23 new emails arrived overnight. Six are appointment requests from patients that need to be confirmed and moved to the Appointments folder. Four are insurance authorization responses that need to be forwarded to the billing coordinator and filed. Three are supply invoices that need the office manager's attention flagged with a reminder for Friday. Two are from providers on clinical matters that need immediate action. And eight are newsletters and vendor announcements that can be deleted. Without a systematic approach, this inbox will control your day instead of you controlling it. This lesson gives you that system.",
+            text: "It is 9:00 AM at Harborline Builders and 23 new emails arrived overnight. Six are appointment requests from customers that need to be confirmed and moved to the Appointments folder. Four are insurance authorization responses that need to be forwarded to the billing coordinator and filed. Three are supply invoices that need the office manager's attention flagged with a reminder for Friday. Two are from estimators on clinical matters that need immediate action. And eight are newsletters and vendor announcements that can be deleted. Without a systematic approach, this inbox will control your day instead of you controlling it. This lesson gives you that system.",
           },
         ],
       },
@@ -258,11 +258,11 @@ export const module6Lessons: Lesson[] = [
           {
             type: "list",
             items: [
-              "To, CC, and BCC serve distinct purposes — To is for the primary recipient(s) who must read and respond. CC (carbon copy) is for recipients who need to be informed but are not required to act. BCC (blind carbon copy) is for recipients who should receive the message without other recipients seeing their address — used for large announcement mailings to protect privacy (patient notifications, vendor announcements). Never CC your supervisor on every email as a reflex — only CC when the recipient genuinely needs to be in the loop. Never put multiple patient email addresses in the To or CC field together — always use BCC for patient group mailings.",
-              "Subject lines should be specific and action-oriented — 'Patient Appointment Request – Maria Rodriguez – May 15' is more professional and searchable than 'Appointment Request' or (worst of all) no subject at all. A good subject line tells the recipient what the email is about before they open it. If your email requires action, include the action in the subject: 'Action Required: Insurance Auth for Patient #4421 – Due May 10.' In a busy medical office inbox, subject lines are the first filter — weak subject lines cause emails to be overlooked.",
+              "To, CC, and BCC serve distinct purposes — To is for the primary recipient(s) who must read and respond. CC (carbon copy) is for recipients who need to be informed but are not required to act. BCC (blind carbon copy) is for recipients who should receive the message without other recipients seeing their address — used for large announcement mailings to protect privacy (customer notifications, vendor announcements). Never CC your supervisor on every email as a reflex — only CC when the recipient genuinely needs to be in the loop. Never put multiple customer email addresses in the To or CC field together — always use BCC for customer group mailings.",
+              "Subject lines should be specific and action-oriented — 'Customer Appointment Request – Maria Rodriguez – May 15' is more professional and searchable than 'Appointment Request' or (worst of all) no subject at all. A good subject line tells the recipient what the email is about before they open it. If your email requires action, include the action in the subject: 'Action Required: Insurance Auth for Customer #4421 – Due May 10.' In a busy construction office inbox, subject lines are the first filter — weak subject lines cause emails to be overlooked.",
               "Attachments should be added before writing the body of the email — the most common email mistake is writing about an attachment, sending the email, and then realizing the attachment was not attached. In Outlook, drag files directly onto the message window to attach them, or use the Attach File button in the Ribbon. For large files (over 10 MB), use a shared OneDrive link rather than an attachment — large attachments can fail to deliver or get caught by spam filters.",
-              "Message format matters for compatibility and professionalism — HTML format (the default) supports fonts, colors, bullet points, and images. Plain Text format strips all formatting and is compatible with every email client. Use HTML for external patient and partner communications. Use Plain Text only when the recipient's system is known to have issues with HTML formatting, or for very simple, fast internal notes where formatting adds no value.",
-              "High Importance flag (the red exclamation mark) should be used sparingly — reserve it for genuinely time-sensitive items that require the recipient to act before their normal email review cycle. Marking routine correspondence as High Importance is the professional equivalent of crying wolf — recipients quickly learn to ignore your importance flags and will miss the genuinely urgent ones. In a medical office context, use High Importance for: urgent prior authorization deadlines, critical lab result follow-ups, and time-sensitive scheduling changes.",
+              "Message format matters for compatibility and professionalism — HTML format (the default) supports fonts, colors, bullet points, and images. Plain Text format strips all formatting and is compatible with every email client. Use HTML for external customer and partner communications. Use Plain Text only when the recipient's system is known to have issues with HTML formatting, or for very simple, fast internal notes where formatting adds no value.",
+              "High Importance flag (the red exclamation mark) should be used sparingly — reserve it for genuinely time-sensitive items that require the recipient to act before their normal email review cycle. Marking routine correspondence as High Importance is the professional equivalent of crying wolf — recipients quickly learn to ignore your importance flags and will miss the genuinely urgent ones. In a construction office context, use High Importance for: urgent permit approval deadlines, critical lab result follow-ups, and time-sensitive scheduling changes.",
             ],
           },
         ],
@@ -277,9 +277,9 @@ export const module6Lessons: Lesson[] = [
           {
             type: "list",
             items: [
-              "Creating folders for a medical office inbox: right-click your Inbox in the Folder Pane and choose 'New Folder.' Build a folder structure that mirrors the company's main workflow categories — Appointments (incoming request and confirmation emails), Insurance (auth requests, responses, EOBs), Referrals (incoming and outgoing referral correspondence), Billing (invoices, statements, payment confirmations), Providers (clinical communications from/to providers), Staff (internal staff messages), and Vendors (supply orders and invoices). Never file everything in subfolders of subfolders — 2 levels of hierarchy is the professional maximum for an inbox folder structure.",
+              "Creating folders for a construction office inbox: right-click your Inbox in the Folder Pane and choose 'New Folder.' Build a folder structure that mirrors the company's main workflow categories — Appointments (incoming request and confirmation emails), Insurance (auth requests, responses, EOBs), Work Orders (incoming and outgoing work order correspondence), Billing (invoices, statements, payment confirmations), Estimators (clinical communications from/to estimators), Staff (internal staff messages), and Vendors (supply orders and invoices). Never file everything in subfolders of subfolders — 2 levels of hierarchy is the professional maximum for an inbox folder structure.",
               "Quick Steps are one-click multi-action automations for your most frequent email processing tasks — in classic Outlook, click Home > Quick Steps > Create New (in the new Outlook, open the Quick steps drop-down on the Home tab and choose Manage quick steps). Define a name and a sequence of actions: for example, the 'File Insurance Auth' Quick Step would Mark as Read, Move to 'Insurance' folder, and Flag for Follow-up with a 3-day reminder — all in one click. Quick Steps appear in the Ribbon for rapid access. Create Quick Steps for your 4–5 most frequent email processing actions to save significant time across a busy inbox day.",
-              "Rules automatically process incoming messages without any manual action — in classic Outlook, click Home > Rules > Manage Rules & Alerts > New Rule (in the new Outlook, right-click a message, point to Rules, choose Create rule, then More options). The most common rule types for a medical office: automatically move emails from specific senders (the insurance company's email domain) to specific folders, automatically flag emails with specific subjects ('URGENT' or 'Authorization Needed') with High Importance, automatically forward emails matching specific keywords to a specific recipient, and automatically delete emails matching spam patterns before they reach the inbox. Rules run in the order listed — place more specific rules above more general ones to prevent conflicts.",
+              "Rules automatically process incoming messages without any manual action — in classic Outlook, click Home > Rules > Manage Rules & Alerts > New Rule (in the new Outlook, right-click a message, point to Rules, choose Create rule, then More options). The most common rule types for a construction office: automatically move emails from specific senders (the insurance company's email domain) to specific folders, automatically flag emails with specific subjects ('URGENT' or 'Authorization Needed') with High Importance, automatically forward emails matching specific keywords to a specific recipient, and automatically delete emails matching spam patterns before they reach the inbox. Rules run in the order listed — place more specific rules above more general ones to prevent conflicts.",
             ],
           },
         ],
@@ -294,9 +294,9 @@ export const module6Lessons: Lesson[] = [
           {
             type: "list",
             items: [
-              "Conversation View groups all emails with the same subject line into a single expandable thread — enable it via View > Show as Conversations. When you click a conversation in the message list, all related emails (sent and received) are grouped together. This prevents the situation where a patient sends 4 follow-up emails about the same appointment and they appear as 4 separate unrelated items in the inbox. Right-click a conversation and choose 'Ignore Conversation' to automatically move all current and future messages in that thread to Deleted Items — useful for email chains you have been CC'd on but no longer need to follow.",
-              "Flagging for follow-up marks an email with a reminder so it does not fall off your radar — right-click any message and choose Follow Up, then select a due date (Today, Tomorrow, This Week, Next Week) or Custom date. Flagged messages show a flag icon in the message list and appear in your task list (the To-Do List and Tasks in classic Outlook; Microsoft To Do and My Day in the new Outlook). At Harborline Builders, flag every email that requires an action you cannot complete immediately: insurance response needed in 3 days, patient call-back needed by tomorrow, supply order confirmation needed this week. Clearing flags immediately when actions are complete keeps your task list accurate.",
-              "Search is the fastest way to find any email — press Ctrl+E to activate the search bar in Outlook. Type keywords, sender names, or subject text. Use the Search tab that appears in the Ribbon to filter by date range (Within: this week, this month), sender, folder, or whether the email has attachments. For a medical office, saving frequent searches as Search Folders in classic Outlook (right-click on Search Folders in the Folder Pane > New Search Folder; the new Outlook supports only some Search Folder types) creates permanent filtered views — for example, a 'Flagged Insurance Emails' search folder that always shows all flagged emails in the Insurance folder, updated automatically.",
+              "Conversation View groups all emails with the same subject line into a single expandable thread — enable it via View > Show as Conversations. When you click a conversation in the message list, all related emails (sent and received) are grouped together. This prevents the situation where a customer sends 4 follow-up emails about the same appointment and they appear as 4 separate unrelated items in the inbox. Right-click a conversation and choose 'Ignore Conversation' to automatically move all current and future messages in that thread to Deleted Items — useful for email chains you have been CC'd on but no longer need to follow.",
+              "Flagging for follow-up marks an email with a reminder so it does not fall off your radar — right-click any message and choose Follow Up, then select a due date (Today, Tomorrow, This Week, Next Week) or Custom date. Flagged messages show a flag icon in the message list and appear in your task list (the To-Do List and Tasks in classic Outlook; Microsoft To Do and My Day in the new Outlook). At Harborline Builders, flag every email that requires an action you cannot complete immediately: insurance response needed in 3 days, customer call-back needed by tomorrow, supply order confirmation needed this week. Clearing flags immediately when actions are complete keeps your task list accurate.",
+              "Search is the fastest way to find any email — press Ctrl+E to activate the search bar in Outlook. Type keywords, sender names, or subject text. Use the Search tab that appears in the Ribbon to filter by date range (Within: this week, this month), sender, folder, or whether the email has attachments. For a construction office, saving frequent searches as Search Folders in classic Outlook (right-click on Search Folders in the Folder Pane > New Search Folder; the new Outlook supports only some Search Folder types) creates permanent filtered views — for example, a 'Flagged Insurance Emails' search folder that always shows all flagged emails in the Insurance folder, updated automatically.",
             ],
           },
         ],
@@ -307,7 +307,7 @@ export const module6Lessons: Lesson[] = [
           {
             type: "image",
             src: "/images/office-assistant/office-apps/module-6/email-management-outlook/infographic.png",
-            alt: "Professional Email Management Quick Reference — To/CC/BCC usage guide, subject line formula, folder structure template for medical offices, Quick Steps creation steps, Rule setup workflow, Conversation View controls, and Flag due date options",
+            alt: "Professional Email Management Quick Reference — To/CC/BCC usage guide, subject line formula, folder structure template for construction offices, Quick Steps creation steps, Rule setup workflow, Conversation View controls, and Flag due date options",
             caption: "Professional Email Management Quick Reference — the Harborline Builders inbox system",
           },
         ],
@@ -318,7 +318,7 @@ export const module6Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "Email at Harborline Builders falls under the company's records-retention policy. How long patient records must be kept is set by state law and practice policy, not by a single HIPAA rule (HIPAA's own six-year retention requirement covers the company's HIPAA compliance documentation, such as its policies and privacy notices). Never permanently delete emails that contain patient information, clinical communications from providers, insurance authorization decisions, or billing correspondence. Instead of deleting, move to the appropriate archival folder. The company's IT administrator may have Outlook configured with automatic retention policies — do not attempt to override them. If you receive a subpoena or legal hold notice, immediately preserve all related emails in a designated folder and notify your supervisor — do not delete anything while a legal matter is active.",
+            text: "Email at Harborline Builders falls under the company's records-retention policy. How long customer records must be kept is set by state law and practice policy, not by a single HIPAA rule (HIPAA's own six-year retention requirement covers the company's HIPAA compliance documentation, such as its policies and privacy notices). Never permanently delete emails that contain customer information, clinical communications from estimators, insurance authorization decisions, or billing correspondence. Instead of deleting, move to the appropriate archival folder. The company's IT administrator may have Outlook configured with automatic retention policies — do not attempt to override them. If you receive a subpoena or legal hold notice, immediately preserve all related emails in a designated folder and notify your supervisor — do not delete anything while a legal matter is active.",
           },
         ],
       },
@@ -327,7 +327,7 @@ export const module6Lessons: Lesson[] = [
         blocks: [
           {
             type: "tip",
-            text: "AI Task: Ask ChatGPT — 'I manage the main email inbox for a small medical office (Harborline Builders) that receives 40–60 emails per day from patients, insurance companies, referring physicians, and vendors. Design a folder structure, list 5 Quick Steps I should create, and describe 4 automatic Rules I should set up to manage this inbox professionally. Also suggest how I should process the inbox at the start and end of each workday.' Use the response to set up your Outlook folder structure, Quick Steps, and Rules before your next work session.",
+            text: "AI Task: Ask ChatGPT — 'I manage the main email inbox for a small construction office (Harborline Builders) that receives 40–60 emails per day from customers, insurance companies, referring estimators, and vendors. Design a folder structure, list 5 Quick Steps I should create, and describe 4 automatic Rules I should set up to manage this inbox professionally. Also suggest how I should process the inbox at the start and end of each workday.' Use the response to set up your Outlook folder structure, Quick Steps, and Rules before your next work session.",
           },
         ],
       },
@@ -336,11 +336,11 @@ export const module6Lessons: Lesson[] = [
         blocks: [
           {
             type: "knowledge-check",
-            question: "You need to send an appointment reminder to 50 patients in one email without each patient seeing the other patients' email addresses. Which email field should you use?",
+            question: "You need to send an appointment reminder to 50 customers in one email without each customer seeing the other customers' email addresses. Which email field should you use?",
             options: [
-              "To — list all 50 patients in the To field",
-              "CC — list all 50 patients in the CC field",
-              "BCC — list all 50 patients in the BCC field",
+              "To — list all 50 customers in the To field",
+              "CC — list all 50 customers in the CC field",
+              "BCC — list all 50 customers in the BCC field",
               "Reply All — reply to a previous email with all 50 addresses",
             ],
             correctIndex: 2,
@@ -358,17 +358,17 @@ export const module6Lessons: Lesson[] = [
         type: "list",
         ordered: true,
         items: [
-          "Create the following folders under your Inbox: Appointments, Insurance, Referrals, Billing, Providers, Staff, and Vendors. Create one subfolder within Insurance named 'Pending Authorization.' Take a screenshot of the complete folder structure in the Folder Pane.",
+          "Create the following folders under your Inbox: Appointments, Insurance, Work Orders, Billing, Estimators, Staff, and Vendors. Create one subfolder within Insurance named 'Pending Authorization.' Take a screenshot of the complete folder structure in the Folder Pane.",
           "Create 3 Quick Steps: (1) 'File as Appointment' — Mark as Read + Move to Appointments folder. (2) 'Forward to Billing Coordinator' — Forward to a fictional colleague email address + Move to Billing folder. (3) 'Flag for Friday' — Flag for follow-up due This Week + Mark as Read. Test each Quick Step on a test email.",
           "Create a Rule: automatically move any email where the Subject contains 'Authorization' OR 'Auth Request' to the Insurance > Pending Authorization subfolder. Test by creating a test email to yourself with 'Authorization' in the subject and verifying it routes correctly.",
-          "Compose a professional email to a fictional referring physician (Dr. Sarah Nguyen at Riverside Family Practice) as a referral follow-up letter — proper subject line, professional salutation, 2 body paragraphs requesting medical records, professional closing, and your Harborline Builders external signature. Attach a fictional document named 'Referral Request Form.docx' (create a blank file if needed). Set importance to Normal (do not use High unless genuinely urgent).",
+          "Compose a professional email to a fictional referring estimator (Sarah Nguyen at Riverside Family Practice) as a work order follow-up letter — proper subject line, professional salutation, 2 body paragraphs requesting job files, professional closing, and your Harborline Builders external signature. Attach a fictional document named 'Work order Request Form.docx' (create a blank file if needed). Set importance to Normal (do not use High unless genuinely urgent).",
           "Enable Conversation View (View > Show as Conversations) and flag 3 existing emails in your inbox for follow-up on different dates (Today, Tomorrow, and Next Week). Confirm all 3 appear in your task list with their due dates (Tasks in classic Outlook; To Do in the new Outlook).",
         ],
       },
       {
         type: "callout",
         variant: "success",
-        text: "Deliverable: Submit screenshots of: (1) the complete folder structure in the Folder Pane, (2) the Quick Steps gallery showing your 3 Quick Steps, (3) the Rules dialog showing your Authorization routing rule, (4) the composed referral email before sending, and (5) your task list showing your 3 flagged emails with due dates. This inbox system represents a professional Outlook configuration ready for managing 40–60 emails per day at Harborline Builders.",
+        text: "Deliverable: Submit screenshots of: (1) the complete folder structure in the Folder Pane, (2) the Quick Steps gallery showing your 3 Quick Steps, (3) the Rules dialog showing your Authorization routing rule, (4) the composed work order email before sending, and (5) your task list showing your 3 flagged emails with due dates. This inbox system represents a professional Outlook configuration ready for managing 40–60 emails per day at Harborline Builders.",
       },
     ],
   },
@@ -377,7 +377,7 @@ export const module6Lessons: Lesson[] = [
     slug: "calendar-and-meetings-outlook",
     title: "Calendar and Meeting Management in Outlook",
     description:
-      "Master Outlook's Calendar for scheduling appointments, sending meeting requests, using the Scheduling Assistant, managing recurring meetings, and coordinating the clinic's full schedule professionally.",
+      "Master Outlook's Calendar for scheduling appointments, sending meeting requests, using the Scheduling Assistant, managing recurring meetings, and coordinating the office's full schedule professionally.",
     duration: "20 min",
     videoUrl: "https://www.youtube.com/embed/_OgfbhdsaOw",
 
@@ -427,7 +427,7 @@ export const module6Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "Your supervisor is traveling Thursday and Friday and asks you to manage all scheduling for those two days. Your task list includes: scheduling a provider staff meeting for next Tuesday when all three providers are available, sending a meeting request for the monthly billing review to the office manager and billing coordinator, setting up a weekly recurring reminder for the Friday supply order review, responding to a meeting request from an insurance auditor, and configuring an out-of-office reply for your supervisor. All of this happens in Outlook Calendar — and none of it should require a phone call or back-and-forth email chain.",
+            text: "Your supervisor is traveling Thursday and Friday and asks you to manage all scheduling for those two days. Your task list includes: scheduling an estimator staff meeting for next Tuesday when all three estimators are available, sending a meeting request for the monthly billing review to the office manager and billing coordinator, setting up a weekly recurring reminder for the Friday supply order review, responding to a meeting request from an insurance auditor, and configuring an out-of-office reply for your supervisor. All of this happens in Outlook Calendar — and none of it should require a phone call or back-and-forth email chain.",
           },
         ],
       },
@@ -442,7 +442,7 @@ export const module6Lessons: Lesson[] = [
             type: "list",
             items: [
               "Day view shows all appointments for a single day in a time-slot grid format — the most detailed view, showing appointments from the day's start to end hour by hour. Use Day view when you are scheduling within a specific day and need to see exactly which hours are available and occupied. The time slots are 30 minutes by default; right-click the time grid to change the time scale to 15 or 60 minutes.",
-              "Work Week view shows Monday through Friday of the current week in a five-column grid — the most commonly used view for a medical office assistant coordinating a busy work week. You can see all appointments for the week at a glance, identify gaps, spot conflicts, and schedule new appointments in open slots by double-clicking the desired time slot.",
+              "Work Week view shows Monday through Friday of the current week in a five-column grid — the most commonly used view for a construction office assistant coordinating a busy work week. You can see all appointments for the week at a glance, identify gaps, spot conflicts, and schedule new appointments in open slots by double-clicking the desired time slot.",
               "Month view shows a full calendar month in grid format with appointments appearing as colored blocks — too small to show appointment details, but ideal for seeing patterns across the month (which weeks are heavy, which days have recurring meetings, when extended absences are scheduled). Use Month view for long-range scheduling planning, never for day-to-day appointment management.",
               "Navigate between dates using the mini calendar on the left (click any date to jump to it) or the forward/back arrows in the toolbar (advance by one day, week, or month depending on current view). In classic Outlook, switch views from the keyboard with Ctrl+Alt+1 (Day), Ctrl+Alt+2 (Work Week), Ctrl+Alt+3 (Week), or Ctrl+Alt+4 (Month). Click Home > Today to jump back to today's date from anywhere in the calendar.",
             ],
@@ -460,7 +460,7 @@ export const module6Lessons: Lesson[] = [
             type: "list",
             items: [
               "An Appointment is a calendar block that only affects your own calendar — no invitations are sent to other people. Use Appointments for: personal reminders (submit supply order by Friday), blocked time (lunch, professional development hours), and events that do not involve coordinating anyone else's attendance. Double-click a time slot in Calendar to create an Appointment (the new window shows no attendee fields).",
-              "A Meeting is a calendar event that sends invitations to one or more other people and expects a response — use Meetings for: provider staff meetings, billing review sessions, vendor calls, and any event where you need to coordinate multiple people's availability and receive confirmation of their attendance. Click Home > New Meeting in the Calendar module to create a meeting (the window includes To/CC fields for attendees, a Scheduling Assistant button, and response tracking).",
+              "A Meeting is a calendar event that sends invitations to one or more other people and expects a response — use Meetings for: estimator staff meetings, billing review sessions, vendor calls, and any event where you need to coordinate multiple people's availability and receive confirmation of their attendance. Click Home > New Meeting in the Calendar module to create a meeting (the window includes To/CC fields for attendees, a Scheduling Assistant button, and response tracking).",
               "The Scheduling Assistant is Outlook's most powerful scheduling tool — it shows the free/busy status of all attendees' calendars side by side, allowing you to find the earliest time slot when everyone is available without making a single phone call or sending a scheduling email chain. Click the Scheduling Assistant tab in a new Meeting window. Add all required and optional attendees. The grid shows each person's calendar as a horizontal timeline with colored blocks for busy time. Available times appear as clear white rows. Click any clear time slot on the grid to set the meeting start time automatically. This is the professional way to schedule any meeting with more than 2 attendees.",
               "Meeting requests include the full meeting context — the attendee fields (required vs optional), a Location field (room name, physical address, or online meeting link), a Start/End time, and a body field for the agenda. Always include an agenda in the meeting body — a bullet point list of what will be covered and what attendees should prepare. A meeting invitation with an agenda signals professional planning; an invitation with no description forces attendees to ask 'what is this meeting about?'",
             ],
@@ -478,9 +478,9 @@ export const module6Lessons: Lesson[] = [
             type: "list",
             items: [
               "Recurring meetings occur on a defined schedule automatically — when creating or editing a meeting, click Recurrence in the Meeting toolbar to open the Appointment Recurrence dialog. Choose the recurrence pattern: Daily (every day or every N days or every weekday), Weekly (on specific days, every N weeks), Monthly (on a specific date or a specific day-of-month like 'the first Tuesday'), or Yearly. Set the range: recurring indefinitely (no end date), ending after N occurrences, or ending by a specific date. For the Harborline Builders weekly supply order review (every Friday at 2:00 PM), create a weekly recurring appointment on Friday with no end date.",
-              "Sharing your calendar allows other staff members to view your schedule — right-click your Calendar in the Folder Pane and choose 'Share Calendar' or 'Share.' You can grant View-only access (colleagues can see your appointments but cannot edit), or Can Edit access (colleagues can add and modify appointments on your calendar). For the office assistant managing multiple providers' schedules, having view access to all provider calendars is essential for coordinating patient appointments without conflicts.",
+              "Sharing your calendar allows other staff members to view your schedule — right-click your Calendar in the Folder Pane and choose 'Share Calendar' or 'Share.' You can grant View-only access (colleagues can see your appointments but cannot edit), or Can Edit access (colleagues can add and modify appointments on your calendar). For the office assistant managing multiple estimators' schedules, having view access to all estimator calendars is essential for coordinating customer appointments without conflicts.",
               "Viewing multiple calendars in overlay mode stacks two or more calendars on top of each other with transparent coloring — click the arrow beside any additional calendar in the Folder Pane to overlay it on your primary calendar. You can see your calendar and the office manager's calendar together, with each person's appointments in a different color. This is how you find open times for joint meetings without needing to call each person.",
-              "Automatic Out-of-Office replies notify senders that you are unavailable — in classic Outlook, go to File > Automatic Replies (in the new Outlook, select View > View settings > Accounts > Automatic replies). Set a start and end date, compose different replies for Inside My Organization (the internal staff message) and Outside My Organization (the external message for patients and partners). The internal message can include who to contact in your absence (with name and phone number). The external message should be professional and brief: 'Thank you for contacting Harborline Builders. I am out of the office from [dates] and will respond upon my return on [date]. For urgent matters, please call (555) 234-5678.' Never leave an automatic reply running after you return — turn it off the morning you are back.",
+              "Automatic Out-of-Office replies notify senders that you are unavailable — in classic Outlook, go to File > Automatic Replies (in the new Outlook, select View > View settings > Accounts > Automatic replies). Set a start and end date, compose different replies for Inside My Organization (the internal staff message) and Outside My Organization (the external message for customers and partners). The internal message can include who to contact in your absence (with name and phone number). The external message should be professional and brief: 'Thank you for contacting Harborline Builders. I am out of the office from [dates] and will respond upon my return on [date]. For urgent matters, please call (555) 234-5678.' Never leave an automatic reply running after you return — turn it off the morning you are back.",
             ],
           },
         ],
@@ -502,7 +502,7 @@ export const module6Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "When scheduling meetings that include providers at Harborline Builders, always use the Scheduling Assistant to verify their availability before sending a meeting request — never assume a provider is available during a time not blocked on their calendar. Providers who receive meeting requests for times they are seeing patients must decline and reschedule, which wastes everyone's time. Additionally, any meeting involving patient-specific discussion (case conferences, billing reviews for specific patients) should have an access restriction in Outlook so only invited clinical staff can see the meeting details — not the general administrative staff. Mark these meetings as Private in the meeting dialog to limit calendar detail visibility to non-invited attendees who have view access to the calendar.",
+            text: "When scheduling meetings that include estimators at Harborline Builders, always use the Scheduling Assistant to verify their availability before sending a meeting request — never assume an estimator is available during a time not blocked on their calendar. Estimators who receive meeting requests for times they are seeing customers must decline and reschedule, which wastes everyone's time. Additionally, any meeting involving customer-specific discussion (case conferences, billing reviews for specific customers) should have an access restriction in Outlook so only invited field staff can see the meeting details — not the general administrative staff. Mark these meetings as Private in the meeting dialog to limit calendar detail visibility to non-invited attendees who have view access to the calendar.",
           },
         ],
       },
@@ -511,7 +511,7 @@ export const module6Lessons: Lesson[] = [
         blocks: [
           {
             type: "tip",
-            text: "AI Task: Ask ChatGPT — 'Write the meeting agenda body text for an Outlook meeting invitation for the following three meetings at a small medical office: (1) a monthly provider staff meeting (30 minutes, first Tuesday of the month, all 3 providers required, 2 admin staff optional), (2) a quarterly billing review (60 minutes, office manager and billing coordinator required), and (3) a weekly supply order check-in (15 minutes, office assistant and nurse manager, recurring every Friday). For each meeting, include a subject line, 4–5 agenda bullets, and a brief preparation instruction for attendees.' Use the generated agendas as the body text for your meeting requests in the challenge below.",
+            text: "AI Task: Ask ChatGPT — 'Write the meeting agenda body text for an Outlook meeting invitation for the following three meetings at a small construction office: (1) a monthly estimator staff meeting (30 minutes, first Tuesday of the month, all 3 estimators required, 2 admin staff optional), (2) a quarterly billing review (60 minutes, office manager and billing coordinator required), and (3) a weekly supply order check-in (15 minutes, office assistant and crew lead manager, recurring every Friday). For each meeting, include a subject line, 4–5 agenda bullets, and a brief preparation instruction for attendees.' Use the generated agendas as the body text for your meeting requests in the challenge below.",
           },
         ],
       },
@@ -520,12 +520,12 @@ export const module6Lessons: Lesson[] = [
         blocks: [
           {
             type: "knowledge-check",
-            question: "You need to schedule a provider staff meeting for next Tuesday when all three providers are available. What Outlook feature shows you each provider's busy/free time side by side so you can find the right time without emailing everyone?",
+            question: "You need to schedule an estimator staff meeting for next Tuesday when all three estimators are available. What Outlook feature shows you each estimator's busy/free time side by side so you can find the right time without emailing everyone?",
             options: [
-              "Month view — zoom out to see the full week for all providers",
+              "Month view — zoom out to see the full week for all estimators",
               "The Scheduling Assistant tab in a new Meeting window",
-              "The Focused Inbox filter showing only provider emails",
-              "The Task list showing each provider's pending tasks",
+              "The Focused Inbox filter showing only estimator emails",
+              "The Task list showing each estimator's pending tasks",
             ],
             correctIndex: 1,
           },
@@ -543,16 +543,16 @@ export const module6Lessons: Lesson[] = [
         ordered: true,
         items: [
           "Create a personal Appointment on today's date at 2:00 PM titled 'Submit Weekly Supply Order' with a reminder set for 30 minutes before. Change it to a recurring appointment (Weekly, every Friday, no end date).",
-          "Create a Meeting Request for next Tuesday at 10:00 AM titled 'Monthly Provider Staff Meeting.' Add three fictional required attendees (Raj Patel, Dr. Chen, Denise Okafor at made-up @harborlineical.com addresses) and the office manager as Optional. Include a professional meeting agenda in the body (use your AI-generated agenda). Set the location to 'Conference Room A.' Open the Scheduling Assistant tab and take a screenshot showing the attendee grid (even if showing no conflict, as these are fictional addresses).",
+          "Create a Meeting Request for next Tuesday at 10:00 AM titled 'Monthly Estimator Staff Meeting.' Add three fictional required attendees (Raj Patel, Sarah Chen, Denise Okafor at made-up @harborline.example addresses) and the office manager as Optional. Include a professional meeting agenda in the body (use your AI-generated agenda). Set the location to 'Conference Room A.' Open the Scheduling Assistant tab and take a screenshot showing the attendee grid (even if showing no conflict, as these are fictional addresses).",
           "Create a second Meeting Request for the quarterly billing review: a 60-minute meeting next month's first Wednesday at 9:00 AM, required attendees are the office manager and billing coordinator, with the AI-generated agenda in the body.",
-          "Set up a recurring Weekly meeting for the Friday supply check-in (15 minutes, every Friday, Recurring Weekly, starting this Friday) with yourself and a fictional nurse manager as attendees.",
+          "Set up a recurring Weekly meeting for the Friday supply check-in (15 minutes, every Friday, Recurring Weekly, starting this Friday) with yourself and a fictional crew lead manager as attendees.",
           "Configure an Automatic Reply for a fictional 2-day absence next week (choose any 2 consecutive days). Write a professional internal message (different contact for urgent matters) and a professional external message (brief, with the office phone number). Take a screenshot of the Automatic Replies dialog showing both messages configured.",
         ],
       },
       {
         type: "callout",
         variant: "success",
-        text: "Deliverable: Submit screenshots of: (1) the recurring Friday supply appointment in Calendar view, (2) the Provider Staff Meeting request with the Scheduling Assistant tab visible, (3) the Billing Review meeting request, (4) the Friday supply check-in recurring meeting confirmation, and (5) the Automatic Replies dialog with both internal and external messages. This scheduling setup represents a professional week of calendar management at Harborline Builders.",
+        text: "Deliverable: Submit screenshots of: (1) the recurring Friday supply appointment in Calendar view, (2) the Estimator Staff Meeting request with the Scheduling Assistant tab visible, (3) the Billing Review meeting request, (4) the Friday supply check-in recurring meeting confirmation, and (5) the Automatic Replies dialog with both internal and external messages. This scheduling setup represents a professional week of calendar management at Harborline Builders.",
       },
     ],
   },
@@ -611,7 +611,7 @@ export const module6Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "Your supervisor at Harborline Builders asks you to produce a monthly operations package: an Excel dashboard showing expense data, a Word report that incorporates the expense table and a commentary narrative, a PowerPoint slide with the expense chart linked to the Excel file, and an Outlook email to the physician owner with both the Word report and PowerPoint attached — with a OneDrive link to the Excel dashboard for interactive review. This is a fully integrated Office workflow — and the ability to execute it smoothly is what separates an organized professional office assistant from someone who manages each application in isolation.",
+            text: "Your supervisor at Harborline Builders asks you to produce a monthly operations package: an Excel dashboard showing expense data, a Word report that incorporates the expense table and a commentary narrative, a PowerPoint slide with the expense chart linked to the Excel file, and an Outlook email to the estimator owner with both the Word report and PowerPoint attached — with a OneDrive link to the Excel dashboard for interactive review. This is a fully integrated Office workflow — and the ability to execute it smoothly is what separates an organized professional office assistant from someone who manages each application in isolation.",
           },
         ],
       },
@@ -683,7 +683,7 @@ export const module6Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "When sharing OneDrive links with external parties — insurance companies, referring physicians, patient advocates — carefully verify the link permission before sending. A link set to 'Can Edit' allows the recipient to modify your files. A link set to 'Anyone with the link' makes the file accessible to anyone who receives the link, potentially including unauthorized parties. For Harborline Builders documents containing patient or financial information, always use 'Specific People' sharing (entering individual email addresses) rather than 'Anyone with the link,' and always use 'Can View' rather than 'Can Edit' for external recipients unless editing access is explicitly required and approved. Review and revoke external sharing permissions quarterly to ensure no links remain active beyond their intended use.",
+            text: "When sharing OneDrive links with external parties — insurance companies, referring estimators, customer advocates — carefully verify the link permission before sending. A link set to 'Can Edit' allows the recipient to modify your files. A link set to 'Anyone with the link' makes the file accessible to anyone who receives the link, potentially including unauthorized parties. For Harborline Builders documents containing customer or financial information, always use 'Specific People' sharing (entering individual email addresses) rather than 'Anyone with the link,' and always use 'Can View' rather than 'Can Edit' for external recipients unless editing access is explicitly required and approved. Review and revoke external sharing permissions quarterly to ensure no links remain active beyond their intended use.",
           },
         ],
       },
@@ -692,7 +692,7 @@ export const module6Lessons: Lesson[] = [
         blocks: [
           {
             type: "tip",
-            text: "AI Task: Ask ChatGPT — 'I need to create a monthly operations report package for a small medical office practice. Describe the complete integrated workflow: (1) which data goes in Excel and how it should be structured, (2) how to bring Excel data into a Word report using Paste Special, (3) how to link the Excel chart into a PowerPoint summary slide, (4) how to set up the Outlook email to the physician owner with the correct attachments and a OneDrive link, and (5) what permissions to set on the OneDrive link for the physician. Give step-by-step instructions for each stage.' Follow the workflow to build your capstone operations package.",
+            text: "AI Task: Ask ChatGPT — 'I need to create a monthly operations report package for a small construction office practice. Describe the complete integrated workflow: (1) which data goes in Excel and how it should be structured, (2) how to bring Excel data into a Word report using Paste Special, (3) how to link the Excel chart into a PowerPoint summary slide, (4) how to set up the Outlook email to the estimator owner with the correct attachments and a OneDrive link, and (5) what permissions to set on the OneDrive link for the estimator. Give step-by-step instructions for each stage.' Follow the workflow to build your capstone operations package.",
           },
         ],
       },
@@ -726,7 +726,7 @@ export const module6Lessons: Lesson[] = [
           "Open your Excel expense dashboard from Module 4 (or create a simple 10-row expense table with Department, Category, Amount columns). Ensure it has a summary table and a chart. Save to a location where you can reference it. This is your data source.",
           "Create a new Word document titled 'Harborline Builders — Monthly Operations Report — May 2025.' Write an executive summary paragraph (3–4 sentences describing the month's overall expenses). Use Paste Special > Paste Link to insert the Excel summary table into the Word document below the paragraph. Write a 2-sentence analysis below the linked table. Save as 'Monthly Report – May 2025 – Harborline Builders.docx.'",
           "Open PowerPoint and create a 3-slide summary deck: (1) Title slide, (2) 'Monthly Expense Summary' slide with the Excel chart linked via Paste Special > Paste Link, (3) 'Key Observations' slide with 3 bullet points referencing the data. Update one value in the Excel source data, then open PowerPoint and confirm the linked chart updates. Save as 'Monthly Summary – May 2025 – Harborline Builders.pptx.'",
-          "In Outlook, compose a professional email to a fictional physician owner (Dr. Rachel Kim at drkim@harborlineical.com). Subject: 'Monthly Operations Report — May 2025 — Action: Please Review Before June 1.' Body: 2 paragraphs summarizing the report and requesting review. Attach the Word report as a PDF (export it first). Attach the PowerPoint. Include a fictional OneDrive link in the email body: 'Interactive dashboard: [OneDrive link — see shared folder].' Use your full external Outlook signature.",
+          "In Outlook, compose a professional email to a fictional estimator owner (Rachel Kim at drkim@harborline.example). Subject: 'Monthly Operations Report — May 2025 — Action: Please Review Before June 1.' Body: 2 paragraphs summarizing the report and requesting review. Attach the Word report as a PDF (export it first). Attach the PowerPoint. Include a fictional OneDrive link in the email body: 'Interactive dashboard: [OneDrive link — see shared folder].' Use your full external Outlook signature.",
           "Take screenshots of: the linked Excel table in the Word document, the linked Excel chart in PowerPoint, and the Outlook email composition window showing both attachments and the OneDrive link reference. Do NOT send the email — take the screenshot while composing.",
         ],
       },
@@ -753,7 +753,7 @@ export const module6Lessons: Lesson[] = [
       },
       {
         src: "/images/office-assistant/office-apps/module-6/outlook-integration-capstone/slide-02.jpg",
-        alt: "Step 1: Excel Appointment Summary — counts by provider using COUNTIF",
+        alt: "Step 1: Excel Appointment Summary — counts by estimator using COUNTIF",
       },
       {
         src: "/images/office-assistant/office-apps/module-6/outlook-integration-capstone/slide-03.jpg",
@@ -765,7 +765,7 @@ export const module6Lessons: Lesson[] = [
       },
       {
         src: "/images/office-assistant/office-apps/module-6/outlook-integration-capstone/slide-05.jpg",
-        alt: "Step 4: Outlook Email to Clinic Director — professional composition and attachment strategy",
+        alt: "Step 4: Outlook Email to Office Director — professional composition and attachment strategy",
       },
       {
         src: "/images/office-assistant/office-apps/module-6/outlook-integration-capstone/slide-06.jpg",
@@ -792,7 +792,7 @@ export const module6Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "The clinic director at Harborline Builders has asked for the monthly appointment activity report — including an Excel summary of appointment counts by provider, a formal Word report with narrative analysis, a PowerPoint summary for the upcoming board presentation, and a review meeting scheduled for next Thursday. Additionally, you need a one-click way to flag the director's replies to the report email and file them into a designated folder so no communication is missed. This six-step workflow uses every skill from Module 6 and every Office application in the course. Completing it successfully means you are ready for the full scope of an office assistant role at a professional medical practice.",
+            text: "The office director at Harborline Builders has asked for the monthly appointment activity report — including an Excel summary of appointment counts by estimator, a formal Word report with narrative analysis, a PowerPoint summary for the upcoming board presentation, and a review meeting scheduled for next Thursday. Additionally, you need a one-click way to flag the director's replies to the report email and file them into a designated folder so no communication is missed. This six-step workflow uses every skill from Module 6 and every Office application in the course. Completing it successfully means you are ready for the full scope of an office assistant role at a professional contracting company.",
           },
         ],
       },
@@ -806,12 +806,12 @@ export const module6Lessons: Lesson[] = [
           {
             type: "list",
             items: [
-              "Step 1 — Excel Appointment Summary: create or use an existing appointment log with at least 20 rows and columns for Provider, Appointment Date, Appointment Type, and Revenue. On a separate summary tab, use COUNTIF to calculate total appointments per provider (Raj Patel, Dr. Chen, Denise Okafor) and SUMIF to calculate total revenue per provider. Create a column chart from the appointment counts. This is the data foundation everything else references.",
-              "Step 2 — Word Monthly Report: create a formal, multi-page Word report titled 'Harborline Builders — Monthly Appointment Activity Report — May 2025.' The report should include: an Executive Summary (1 paragraph), a Provider Activity section with the Excel summary table inserted via Paste Special > Paste Link, a Revenue Overview section with analysis of SUMIF totals, and an Appendix with a footnote citing the data source. Apply Heading styles throughout, add an automatic Table of Contents on page 2, include a header with the company name and a footer with page numbers and date.",
-              "Step 3 — PowerPoint Summary: build a 3-slide deck: Title slide, 'Appointment Activity by Provider' slide with the Excel chart linked via Paste Special > Paste Link (so it updates if Excel data changes), and a 'Key Findings' slide with 3 bullet points. Apply a professional theme, add the Slide Master footer, ensure 6×6 compliance, and export as PDF.",
-              "Step 4 — Outlook Email: compose a professional email to the clinic director (fictional: Dr. Kim at drkim@harborlineical.com). Subject: 'May 2025 Appointment Activity Report — Please Review Before Thursday's Meeting.' Body: 2 professional paragraphs summarizing the attached report and inviting questions ahead of the review meeting. Attach the Word report as PDF. Attach the PowerPoint. Include a OneDrive sharing link reference for the Excel dashboard. Use your full external Outlook signature.",
-              "Step 5 — Calendar Meeting: in Outlook Calendar, create a Meeting Request for the report review meeting next Thursday at 10:00 AM, 45 minutes duration. Title: 'Monthly Activity Report Review — May 2025.' Required attendee: Dr. Kim. Use the Scheduling Assistant to confirm she has no known conflicts (this is fictional, but demonstrate the Scheduling Assistant interface). Include a 3-item meeting agenda in the body.",
-              "Step 6 — Quick Step Automation: create a Quick Step named 'File Director Reply' that performs: Flag for Follow-up (Today) + Move to a new folder named 'Director Communications' + Mark as Read. When a reply from the clinic director arrives, select it and click the Quick Step: all three actions happen at once, so every reply is flagged for action and organized. A Quick Step runs only when you click it. To file the director's messages automatically as they arrive, you would create a Rule instead.",
+              "Step 1 — Excel Appointment Summary: create or use an existing appointment log with at least 20 rows and columns for Estimator, Appointment Date, Appointment Type, and Revenue. On a separate summary tab, use COUNTIF to calculate total appointments per estimator (Raj Patel, Sarah Chen, Denise Okafor) and SUMIF to calculate total revenue per estimator. Create a column chart from the appointment counts. This is the data foundation everything else references.",
+              "Step 2 — Word Monthly Report: create a formal, multi-page Word report titled 'Harborline Builders — Monthly Appointment Activity Report — May 2025.' The report should include: an Executive Summary (1 paragraph), a Estimator Activity section with the Excel summary table inserted via Paste Special > Paste Link, a Revenue Overview section with analysis of SUMIF totals, and an Appendix with a footnote citing the data source. Apply Heading styles throughout, add an automatic Table of Contents on page 2, include a header with the company name and a footer with page numbers and date.",
+              "Step 3 — PowerPoint Summary: build a 3-slide deck: Title slide, 'Appointment Activity by Estimator' slide with the Excel chart linked via Paste Special > Paste Link (so it updates if Excel data changes), and a 'Key Findings' slide with 3 bullet points. Apply a professional theme, add the Slide Master footer, ensure 6×6 compliance, and export as PDF.",
+              "Step 4 — Outlook Email: compose a professional email to the office director (fictional: Rachel Kim at drkim@harborline.example). Subject: 'May 2025 Appointment Activity Report — Please Review Before Thursday's Meeting.' Body: 2 professional paragraphs summarizing the attached report and inviting questions ahead of the review meeting. Attach the Word report as PDF. Attach the PowerPoint. Include a OneDrive sharing link reference for the Excel dashboard. Use your full external Outlook signature.",
+              "Step 5 — Calendar Meeting: in Outlook Calendar, create a Meeting Request for the report review meeting next Thursday at 10:00 AM, 45 minutes duration. Title: 'Monthly Activity Report Review — May 2025.' Required attendee: Rachel Kim. Use the Scheduling Assistant to confirm she has no known conflicts (this is fictional, but demonstrate the Scheduling Assistant interface). Include a 3-item meeting agenda in the body.",
+              "Step 6 — Quick Step Automation: create a Quick Step named 'File Director Reply' that performs: Flag for Follow-up (Today) + Move to a new folder named 'Director Communications' + Mark as Read. When a reply from the office director arrives, select it and click the Quick Step: all three actions happen at once, so every reply is flagged for action and organized. A Quick Step runs only when you click it. To file the director's messages automatically as they arrive, you would create a Rule instead.",
             ],
           },
         ],
@@ -826,7 +826,7 @@ export const module6Lessons: Lesson[] = [
           {
             type: "list",
             items: [
-              "Excel: all COUNTIF and SUMIF formulas verified manually for at least 3 providers — totals match what you would get by manually counting the appointment log. Chart is correctly labeled with title, axis labels, and data labels. Summary tab is clearly organized and legible without the need to navigate the data tab.",
+              "Excel: all COUNTIF and SUMIF formulas verified manually for at least 3 estimators — totals match what you would get by manually counting the appointment log. Chart is correctly labeled with title, axis labels, and data labels. Summary tab is clearly organized and legible without the need to navigate the data tab.",
               "Word report: Table of Contents is updated and reflects final page numbers. All Heading styles are applied consistently. The linked Excel table shows current data. Footnotes cite the correct source. The document has been spell-checked and grammar-checked (F7). No tracked changes or comments remain. PDF export opens correctly and shows all content.",
               "PowerPoint: linked chart shows current Excel data. Slide Master footer appears on all non-title slides. All slides comply with the 6×6 rule. Fade transitions on all slides. PDF export opens and renders correctly.",
               "Outlook email: subject line is specific and professional. Body is 2 substantive paragraphs (not one-line). Both the Word PDF and PowerPoint are confirmed attached (not just referenced). Full external signature appears. Email importance is set to Normal (not High).",
@@ -852,7 +852,7 @@ export const module6Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "The monthly appointment activity report contains financial data (revenue by provider) and patient-volume data that are confidential operational statistics at Harborline Builders. This report must not be shared outside of the leadership team (physician owner, clinic director, office manager) without explicit authorization. Do not leave the Word report, PowerPoint, or Excel file open on a shared computer when you step away. Lock your workstation (Windows key + L) any time you leave your desk. When sending via email, confirm the recipient's email address is correct before clicking Send — sending a financial operations report to a wrong address (even accidentally) constitutes a confidential information breach. Double-check every address in the To field before clicking Send on any document containing practice financial data.",
+            text: "The monthly appointment activity report contains financial data (revenue by estimator) and customer-volume data that are confidential operational statistics at Harborline Builders. This report must not be shared outside of the leadership team (estimator owner, office director, office manager) without explicit authorization. Do not leave the Word report, PowerPoint, or Excel file open on a shared computer when you step away. Lock your workstation (Windows key + L) any time you leave your desk. When sending via email, confirm the recipient's email address is correct before clicking Send — sending a financial operations report to a wrong address (even accidentally) constitutes a confidential information breach. Double-check every address in the To field before clicking Send on any document containing practice financial data.",
           },
         ],
       },
@@ -861,7 +861,7 @@ export const module6Lessons: Lesson[] = [
         blocks: [
           {
             type: "tip",
-            text: "AI Task: Ask ChatGPT — 'Write the complete content for a formal monthly appointment activity report for a small medical practice (Harborline Builders). The report covers May 2025 and includes: (1) a 3-sentence executive summary noting overall volume, top-performing provider, and revenue total, (2) a Provider Activity section with analysis text for 3 providers (Raj Patel: 42 appointments, $18,500 revenue; Dr. Chen: 38 appointments, $16,200 revenue; Denise Okafor: 29 appointments, $13,800 revenue), and (3) a Key Findings section with 3 bullet observations and 2 recommendations for June. Format appropriately for insertion into a professional Word document with Heading styles.' Use the generated content as the narrative body of your Word report for this capstone.",
+            text: "AI Task: Ask ChatGPT — 'Write the complete content for a formal monthly appointment activity report for a small contracting company (Harborline Builders). The report covers May 2025 and includes: (1) a 3-sentence executive summary noting overall volume, top-performing estimator, and revenue total, (2) a Estimator Activity section with analysis text for 3 estimators (Raj Patel: 42 appointments, $18,500 revenue; Sarah Chen: 38 appointments, $16,200 revenue; Denise Okafor: 29 appointments, $13,800 revenue), and (3) a Key Findings section with 3 bullet observations and 2 recommendations for June. Format appropriately for insertion into a professional Word document with Heading styles.' Use the generated content as the narrative body of your Word report for this capstone.",
           },
         ],
       },
@@ -870,7 +870,7 @@ export const module6Lessons: Lesson[] = [
         blocks: [
           {
             type: "knowledge-check",
-            question: "In the Harborline Builders integrated workflow, which step must be completed BEFORE you can compose the Outlook email to the clinic director?",
+            question: "In the Harborline Builders integrated workflow, which step must be completed BEFORE you can compose the Outlook email to the office director?",
             options: [
               "The Calendar meeting must be scheduled first so you can reference the meeting date in the email",
               "The Quick Step must be set up first so you can file the director's replies with one click",
@@ -892,17 +892,17 @@ export const module6Lessons: Lesson[] = [
         type: "list",
         ordered: true,
         items: [
-          "Build the Excel appointment summary: create a 20-row appointment log, a summary sheet with COUNTIF and SUMIF formulas for 3 providers, and a column chart. Verify all formulas manually. Save as 'Appointment Summary – May 2025 – Harborline Builders.xlsx.'",
-          "Build the Word report: formal multi-page document with TOC, Executive Summary, Provider Activity section with linked Excel table, Revenue Overview, and a cited data source footnote. Apply all heading styles, header/footer with page numbers, spell-check, and export as PDF. Save .docx and PDF.",
+          "Build the Excel appointment summary: create a 20-row appointment log, a summary sheet with COUNTIF and SUMIF formulas for 3 estimators, and a column chart. Verify all formulas manually. Save as 'Appointment Summary – May 2025 – Harborline Builders.xlsx.'",
+          "Build the Word report: formal multi-page document with TOC, Executive Summary, Estimator Activity section with linked Excel table, Revenue Overview, and a cited data source footnote. Apply all heading styles, header/footer with page numbers, spell-check, and export as PDF. Save .docx and PDF.",
           "Build the PowerPoint: 3 slides (Title, Chart, Key Findings) with linked Excel chart, professional theme, Slide Master footer, 6×6 compliance, and PDF export. Save .pptx and PDF.",
-          "Compose the Outlook email to the clinic director — professional 2-paragraph body, Word PDF attached, PowerPoint attached, OneDrive link reference in body, full external signature. Take a screenshot of the complete composed email before sending — do NOT send.",
-          "Create the Calendar meeting request (next Thursday, 10:00 AM, 45 min) with the clinic director as required attendee, 3-item agenda in body, and Scheduling Assistant screenshot. Create the 'File Director Reply' Quick Step and take a screenshot of it in the Quick Steps gallery. Save all six outputs: Excel workbook, Word .docx, Word PDF, PowerPoint .pptx, PowerPoint PDF, and the four screenshots.",
+          "Compose the Outlook email to the office director — professional 2-paragraph body, Word PDF attached, PowerPoint attached, OneDrive link reference in body, full external signature. Take a screenshot of the complete composed email before sending — do NOT send.",
+          "Create the Calendar meeting request (next Thursday, 10:00 AM, 45 min) with the office director as required attendee, 3-item agenda in body, and Scheduling Assistant screenshot. Create the 'File Director Reply' Quick Step and take a screenshot of it in the Quick Steps gallery. Save all six outputs: Excel workbook, Word .docx, Word PDF, PowerPoint .pptx, PowerPoint PDF, and the four screenshots.",
         ],
       },
       {
         type: "callout",
         variant: "success",
-        text: "Final Deliverable: Submit to your instructor — (1) Excel workbook, (2) Word .docx, (3) Word PDF, (4) PowerPoint .pptx, (5) PowerPoint PDF, and (6) four screenshots (composed Outlook email, Calendar meeting with Scheduling Assistant, Quick Step gallery showing 'File Director Reply,' and the linked Excel table inside the Word document). Your complete capstone submission will be graded on: data accuracy in Excel, professional narrative quality in Word, correct linked chart in PowerPoint, professional Outlook email composition, proper Calendar meeting setup, and Quick Step automation configured. Completing this capstone at a passing grade means you are ready to serve as an Office Productivity specialist at Harborline Builders or any professional office environment that uses Microsoft 365.",
+        text: "Final Deliverable: Submit to your instructor — (1) Excel workbook, (2) Word .docx, (3) Word PDF, (4) PowerPoint .pptx, (5) PowerPoint PDF, and (6) four screenshots (composed Outlook email, Calendar meeting with Scheduling Assistant, Quick Step gallery showing 'File Director Reply,' and the linked Excel table inside the Word document). Your complete capstone submission will be graded on: data accuracy in Excel, professional narrative quality in Word, correct linked chart in PowerPoint, professional Outlook email composition, proper Calendar meeting setup, and Quick Step automation configured. Completing this capstone at a passing grade means you are ready to serve as an Office Productivity subcontractor at Harborline Builders or any professional office environment that uses Microsoft 365.",
       },
     ],
   },

@@ -57,7 +57,7 @@ export default function TeamsPage() {
         <h2 className="text-lg font-semibold text-gray-900 mb-2">How you will practice</h2>
         <p className="text-gray-800 leading-relaxed">
           You do not need a Teams account for this course. Every lesson has a practice simulation and a Challenge Lab: a working
-          copy of Teams at Harborline Builders, a fictional medical office. Your Challenge Lab results page is what you
+          copy of Teams at Harborline Builders, a fictional construction office. Your Challenge Lab results page is what you
           submit. If you have Teams through work or school, try the same steps there too.
         </p>
       </div>

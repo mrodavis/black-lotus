@@ -17,9 +17,9 @@ import { winDoc, type WebPage, type WinItem, type WinRoot } from "@/components/s
 
 const DOMAIN = "harborlinebuilders.example";
 const ME = { name: "Alex Morgan", email: `amorgan@${DOMAIN}`, title: "Front Office Assistant" };
-const TASHA = { name: "Tasha Greene", email: `tgreene@${DOMAIN}`, title: "Medical Assistant" };
+const TASHA = { name: "Tasha Greene", email: `tgreene@${DOMAIN}`, title: "Crew Lead" };
 const MARIA = { name: "Maria Santos", email: `msantos@${DOMAIN}`, title: "Office Manager" };
-const KEVIN = { name: "Kevin Patel", email: `kpatel@${DOMAIN}`, title: "Billing Specialist" };
+const KEVIN = { name: "Kevin Patel", email: `kpatel@${DOMAIN}`, title: "Billing Subcontractor" };
 
 const file = (id: string, name: string, parent: string, extra: Partial<OdItem> = {}): OdItem => ({
   id,
@@ -38,10 +38,10 @@ const folder = (id: string, name: string, parent: string, extra: Partial<OdItem>
 function odItems(): OdItem[] {
   return [
     folder("f-frontdesk", "Front Desk", "root"),
-    file("fd-script", "Phone Script - New Patients.docx", "f-frontdesk", { sync: "cloud" }),
+    file("fd-script", "Phone Script - New Customers.docx", "f-frontdesk", { sync: "cloud" }),
     file("fd-huddle", "Daily Huddle Notes.docx", "f-frontdesk", { modified: "Yesterday at 8:12 AM" }),
-    folder("f-forms", "Patient Forms", "root", { sync: "cloud" }),
-    file("forms-intake", "New Patient Intake Form.pdf", "f-forms", { sync: "cloud", size: "188 KB" }),
+    folder("f-forms", "Customer Forms", "root", { sync: "cloud" }),
+    file("forms-intake", "New Customer Intake Form.pdf", "f-forms", { sync: "cloud", size: "188 KB" }),
     file("root-schedule", "Staff Schedule - November.xlsx", "root", { modified: "October 20", sync: "always" }),
     file("root-phones", "Office Phone List.docx", "root", { modified: "October 7", sync: "cloud" }),
   ];
@@ -76,9 +76,9 @@ function harborlineTeams(extra: Partial<TeamsDoc>): TeamsDoc {
     now: "10:02 AM",
     me: { name: ME.name, title: ME.title, email: ME.email, presence: "Available" },
     people: [
-      { id: "p-tasha", name: "Tasha Greene", title: "Medical Assistant", presence: "Available" },
+      { id: "p-tasha", name: "Tasha Greene", title: "Crew Lead", presence: "Available" },
       { id: "p-maria", name: "Maria Santos", title: "Office Manager", presence: "Available" },
-      { id: "p-kevin", name: "Kevin Patel", title: "Billing Specialist", presence: "Busy" },
+      { id: "p-kevin", name: "Kevin Patel", title: "Billing Subcontractor", presence: "Busy" },
     ],
     chats: [
       {
@@ -202,7 +202,7 @@ const SIGNIN_PAGES: Record<string, WebPage> = {
     nav: MYACCOUNT_NAV,
     blocks: [
       { t: "h1", text: "Recent Activity" },
-      { t: "table", head: ["When", "Location", "App", "Result"], rows: [["Today 8:02 AM", "Brooklyn, New York, US", "OneDrive", "Successful"], ["Yesterday 2:14 AM", "Unknown location, overseas", "Office 365", "Successful"], ["Yesterday 8:10 AM", "Brooklyn, New York, US", "Outlook", "Successful"]] },
+      { t: "table", head: ["When", "Location", "App", "Result"], rows: [["Today 8:02 AM", "Freeport, New York, US", "OneDrive", "Successful"], ["Yesterday 2:14 AM", "Unknown location, overseas", "Office 365", "Successful"], ["Yesterday 8:10 AM", "Freeport, New York, US", "Outlook", "Successful"]] },
       { t: "alert", tone: "warn", text: "Don't recognize a successful sign-in? Change your password, then update your Security info, and tell IT." },
     ],
   },
@@ -325,9 +325,9 @@ export const labsCloudSims: Record<string, SimDefinition[]> = {
       initial: teamsDoc(harborlineTeams({ start: { view: "chat", conv: "c-tasha" } })),
       tasks: [
         {
-          instruction: "In your chat with Tasha Greene, send a professional message that @mentions her and checks on a patient appointment.",
+          instruction: "In your chat with Tasha Greene, send a professional message that @mentions her and checks on a customer appointment.",
           hint: "In the chat with Tasha Greene, type @Tas and pick Tasha Greene, type your message about the appointment, and press Enter.",
-          steps: [typeAll("chat:c-tasha", "@Tasha Greene can you confirm the 2:30 appointment for the patient in Room 3?", ["@Tasha Greene", "appointment"])],
+          steps: [typeAll("chat:c-tasha", "@Tasha Greene can you confirm the 2:30 appointment for the customer in Room 3?", ["@Tasha Greene", "appointment"])],
         },
         {
           instruction: "Upload “LMA_FileManagementGuide.docx” to the Check-In channel's Shared tab.",
@@ -379,7 +379,7 @@ export const labsCloudSims: Record<string, SimDefinition[]> = {
           W("Staff Phone List.xlsx", { link: "anyone:edit" }),
           W("Supply Order Log.xlsx", { shared: [{ email: "orders@northwindsupply.example", name: "Northwind Building Supply", perm: "edit" }] }),
           W("Holiday Coverage Plan.docx", { shared: [{ email: MARIA.email, name: MARIA.name, perm: "edit" }, { email: `jcole@${DOMAIN}`, name: "Jen Cole", perm: "edit" }] }),
-          W("Flu Clinic Flyer.docx"),
+          W("Estimate Day Flyer.docx"),
         ]),
         windows: [{ id: "edge", app: "edge", tabs: [{ id: "t1", url: "edge://newtab" }], tab: "t1" }],
         focus: "edge",

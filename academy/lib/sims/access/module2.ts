@@ -1,7 +1,7 @@
 import type { SimDefinition } from "@/types/sim";
 import { accessDoc } from "@/components/sim/apps/access/types";
 import { cell, cmd, designField, dlg, openObj, prop, rowOf, saveAs, typed, viewSwitch } from "@/components/sim/apps/access/simkit";
-import { appointments, patients, providers } from "./harborline";
+import { appointments, customers, estimators } from "./harborline";
 
 /*
  * Microsoft Office (INFO3033), Access Module 2: Tables, data types and relationships.
@@ -46,9 +46,9 @@ export const accessModule2Sims: Record<string, SimDefinition[]> = {
           ],
         },
         {
-          instruction: "Add a Category field (Short Text) with the default value Medical.",
-          hint: "Type Category in the next empty Field Name cell. In Field Properties, type Medical in Default Value.",
-          steps: [typed("fname:Table1.new", "Category"), prop("Default Value", ['"Medical"', "Medical"], f("Category"), "Click the Category row first.")],
+          instruction: "Add a Category field (Short Text) with the default value Jobsite.",
+          hint: "Type Category in the next empty Field Name cell. In Field Properties, type Jobsite in Default Value.",
+          steps: [typed("fname:Table1.new", "Category"), prop("Default Value", ['"Jobsite"', "Jobsite"], f("Category"), "Click the Category row first.")],
         },
         {
           instruction: "Add a required Quantity field (Number) with the validation rule >=0 and the validation text “Quantity cannot be negative.”",
@@ -83,12 +83,12 @@ export const accessModule2Sims: Record<string, SimDefinition[]> = {
           steps: [saveAs("Supplies")],
         },
         {
-          instruction: "Switch to Datasheet View and enter the first item: ItemName Exam Gloves (Box), Quantity 24, UnitCost 8.95, ReorderLevel 10, LastOrdered 10/1/2026. Leave Category as Medical.",
+          instruction: "Switch to Datasheet View and enter the first item: ItemName Work Gloves (Box), Quantity 24, UnitCost 8.95, ReorderLevel 10, LastOrdered 10/1/2026. Leave Category as Jobsite.",
           hint: "Home › Views › View › Datasheet View. Click the ItemName cell in the (New) row, type each value, and press Tab to move on.",
           anyOrder: true,
           steps: [
             viewSwitch("Datasheet View"),
-            cell("Supplies", "r1", "ItemName", "Exam Gloves (Box)"),
+            cell("Supplies", "r1", "ItemName", "Work Gloves (Box)"),
             cell("Supplies", "r1", "Quantity", "24"),
             cell("Supplies", "r1", "UnitCost", "8.95"),
             cell("Supplies", "r1", "ReorderLevel", "10"),
@@ -105,41 +105,41 @@ export const accessModule2Sims: Record<string, SimDefinition[]> = {
       app: "access",
       title: "Make the database enforce its links",
       scenario:
-        "The Patients, Providers and Appointments tables are well designed but not connected, so nothing stops an appointment for a patient who does not exist. You create the relationships with referential integrity, then work with the linked data.",
+        "The Customers, Estimators and Appointments tables are well designed but not connected, so nothing stops an appointment for a customer who does not exist. You create the relationships with referential integrity, then work with the linked data.",
       fileName: "Harborline_Appointments.accdb",
       minutes: 8,
-      initial: accessDoc({ tables: [patients(), providers(), relAppts] }),
+      initial: accessDoc({ tables: [customers(), estimators(), relAppts] }),
       tasks: [
         {
-          instruction: "Open the Relationships window and add the Patients, Providers and Appointments tables.",
+          instruction: "Open the Relationships window and add the Customers, Estimators and Appointments tables.",
           hint: "Database Tools › Relationships › Relationships. In the Add Tables pane, double-click each of the three tables.",
           anyOrder: true,
-          steps: [cmd("dbtools.relationships"), cmd("relationships.addTable", "Patients"), cmd("relationships.addTable", "Providers"), cmd("relationships.addTable", "Appointments")],
+          steps: [cmd("dbtools.relationships"), cmd("relationships.addTable", "Customers"), cmd("relationships.addTable", "Estimators"), cmd("relationships.addTable", "Appointments")],
         },
         {
-          instruction: "Create a one-to-many relationship from PatientID in Patients to PatientID in Appointments. Enforce referential integrity and leave cascade delete off.",
-          hint: "Drag PatientID from the Patients box onto PatientID in the Appointments box. Check Enforce Referential Integrity only, confirm the type reads One-To-Many, and click Create.",
-          steps: [dlg("backstage:editRelationship", { table: "Patients", field: "PatientID", relatedTable: "Appointments", relatedField: "PatientID", enforce: true, cascadeDelete: false })],
+          instruction: "Create a one-to-many relationship from CustomerID in Customers to CustomerID in Appointments. Enforce referential integrity and leave cascade delete off.",
+          hint: "Drag CustomerID from the Customers box onto CustomerID in the Appointments box. Check Enforce Referential Integrity only, confirm the type reads One-To-Many, and click Create.",
+          steps: [dlg("backstage:editRelationship", { table: "Customers", field: "CustomerID", relatedTable: "Appointments", relatedField: "CustomerID", enforce: true, cascadeDelete: false })],
         },
         {
-          instruction: "Create a one-to-many relationship from ProviderID in Providers to ProviderID in Appointments, with referential integrity enforced.",
-          hint: "Drag ProviderID from the Providers box onto ProviderID in the Appointments box, check Enforce Referential Integrity, and click Create.",
-          steps: [dlg("backstage:editRelationship", { table: "Providers", field: "ProviderID", relatedTable: "Appointments", relatedField: "ProviderID", enforce: true })],
+          instruction: "Create a one-to-many relationship from EstimatorID in Estimators to EstimatorID in Appointments, with referential integrity enforced.",
+          hint: "Drag EstimatorID from the Estimators box onto EstimatorID in the Appointments box, check Enforce Referential Integrity, and click Create.",
+          steps: [dlg("backstage:editRelationship", { table: "Estimators", field: "EstimatorID", relatedTable: "Appointments", relatedField: "EstimatorID", enforce: true })],
         },
         {
-          instruction: "Open the Appointments table and add an appointment for PatientID 1003 with ProviderID 2 on 10/27/2026, VisitType Follow-Up.",
+          instruction: "Open the Appointments table and add an appointment for CustomerID 1003 with EstimatorID 2 on 10/27/2026, VisitType Follow-Up.",
           hint: "Double-click Appointments. In the (New) row, skip AppointmentID (Access fills it in), type each value, and press Tab to move on.",
           anyOrder: true,
           steps: [
             openObj("table", "Appointments"),
-            cell("Appointments", "r17", "PatientID", "1003"),
-            cell("Appointments", "r17", "ProviderID", "2"),
+            cell("Appointments", "r17", "CustomerID", "1003"),
+            cell("Appointments", "r17", "EstimatorID", "2"),
             cell("Appointments", "r17", "AppointmentDate", "10/27/2026"),
             cell("Appointments", "r17", "VisitType", "Follow-Up"),
           ],
         },
         {
-          instruction: "The patient with AppointmentID 12 canceled. Delete that appointment record.",
+          instruction: "The customer with AppointmentID 12 canceled. Delete that appointment record.",
           hint: "Click the record selector to the left of AppointmentID 12, press Delete (Home › Records › Delete), and click Yes.",
           steps: [cmd("record.delete", `Appointments.${rowOf(relAppts, "AppointmentID", 12)}`)],
         },

@@ -28,10 +28,10 @@ function versionItems(): OdItem[] {
         version: "3.0",
         modified: "Today at 8:51 AM",
         modifiedBy: P.omar.email,
-        text: ["Phone Script - New Patients", "Hi, Harborline.", "What do you want?"],
+        text: ["Phone Script - New Customers", "Hi, Harborline.", "What do you want?"],
         versions: [
-          { id: "ps2", label: "2.0", modified: "October 2 at 11:20 AM", by: "amorgan@harborlinebuilders.example", size: "27 KB", text: ["Phone Script - New Patients", "Thank you for calling Harborline Builders. This is Alex. How can I help you?", "Ask for the caller's name, date of birth, and insurance."] },
-          { id: "ps1", label: "1.0", modified: "September 29 at 3:00 PM", by: "amorgan@harborlinebuilders.example", size: "20 KB", text: ["Phone Script - New Patients", "Draft"] },
+          { id: "ps2", label: "2.0", modified: "October 2 at 11:20 AM", by: "amorgan@harborlinebuilders.example", size: "27 KB", text: ["Phone Script - New Customers", "Thank you for calling Harborline Builders. This is Alex. How can I help you?", "Ask for the caller's name, date of birth, and insurance."] },
+          { id: "ps1", label: "1.0", modified: "September 29 at 3:00 PM", by: "amorgan@harborlinebuilders.example", size: "20 KB", text: ["Phone Script - New Customers", "Draft"] },
         ],
       };
     if (i.id === "frontdesk-huddle")
@@ -42,7 +42,7 @@ function versionItems(): OdItem[] {
         modifiedBy: P.tasha.email,
         text: ["Daily Huddle Notes", "(notes deleted by mistake)"],
         versions: [
-          { id: "hn2", label: "2.0", modified: "Yesterday at 8:12 AM", by: "amorgan@harborlinebuilders.example", size: "31 KB", text: ["Daily Huddle Notes", "Two providers out Friday afternoon. Move walk-ins to Priya Shah.", "The fax line is fixed.", "Reminder: verify insurance at every visit."] },
+          { id: "hn2", label: "2.0", modified: "Yesterday at 8:12 AM", by: "amorgan@harborlinebuilders.example", size: "31 KB", text: ["Daily Huddle Notes", "Two estimators out Friday afternoon. Move walk-ins to Priya Shah.", "The fax line is fixed.", "Reminder: verify permits at every visit."] },
           { id: "hn1", label: "1.0", modified: "October 19 at 8:05 AM", by: "amorgan@harborlinebuilders.example", size: "18 KB", text: ["Daily Huddle Notes"] },
         ],
       };
@@ -68,11 +68,11 @@ const ATTACK: OdActivity[] = [
   { id: "a9", time: "Today 8:40 AM", daysAgo: 0, text: "Maria Santos edited Staff Schedule - November.xlsx", file: "root-schedule", undo: { op: "text", text: ["Staff Schedule - November"] } },
   { id: "a8", time: "Yesterday 11:58 PM", daysAgo: 1, text: "READ_ME_TO_RECOVER.txt was created", file: "ransom-note", undo: { op: "remove" } },
   { id: "a7", time: "Yesterday 11:55 PM", daysAgo: 1, text: "Office Phone List.docx was renamed to Office Phone List.docx.locked", file: "root-phones", undo: renamed("root-phones", "Office Phone List.docx") },
-  { id: "a6", time: "Yesterday 11:54 PM", daysAgo: 1, text: "Insurance Verification Checklist.docx was renamed to Insurance Verification Checklist.docx.locked", file: "forms-insurance", undo: renamed("forms-insurance", "Insurance Verification Checklist.docx") },
+  { id: "a6", time: "Yesterday 11:54 PM", daysAgo: 1, text: "Permit Checklist.docx was renamed to Permit Checklist.docx.locked", file: "forms-insurance", undo: renamed("forms-insurance", "Permit Checklist.docx") },
   { id: "a5", time: "Yesterday 11:53 PM", daysAgo: 1, text: "Appointment Reminder Template.docx was renamed to Appointment Reminder Template.docx.locked", file: "frontdesk-reminder", undo: renamed("frontdesk-reminder", "Appointment Reminder Template.docx") },
-  { id: "a4", time: "Yesterday 11:52 PM", daysAgo: 1, text: "Phone Script - New Patients.docx was renamed to Phone Script - New Patients.docx.locked", file: "frontdesk-script", undo: renamed("frontdesk-script", "Phone Script - New Patients.docx") },
+  { id: "a4", time: "Yesterday 11:52 PM", daysAgo: 1, text: "Phone Script - New Customers.docx was renamed to Phone Script - New Customers.docx.locked", file: "frontdesk-script", undo: renamed("frontdesk-script", "Phone Script - New Customers.docx") },
   { id: "a3", time: "Yesterday 11:52 PM", daysAgo: 1, text: "Daily Huddle Notes.docx was renamed to Daily Huddle Notes.docx.locked", file: "frontdesk-huddle", undo: renamed("frontdesk-huddle", "Daily Huddle Notes.docx") },
-  { id: "a2", time: "Yesterday 4:12 PM", daysAgo: 1, text: "You edited Flu Clinic Flyer.docx", file: "root-flyer", undo: { op: "text", text: ["Flu Shot Clinic"] } },
+  { id: "a2", time: "Yesterday 4:12 PM", daysAgo: 1, text: "You edited Estimate Day Flyer.docx", file: "root-flyer", undo: { op: "text", text: ["Estimate Day"] } },
   { id: "a1", time: "October 16 10:30 AM", daysAgo: 5, text: "You uploaded Supply Order Log.xlsx", file: "root-supply", undo: { op: "remove" } },
 ];
 
@@ -83,7 +83,7 @@ export const onedriveModule4Sims: Record<string, SimDefinition[]> = {
       app: "onedrive",
       title: "Undo the overwrites with version history",
       scenario:
-        "Three files went wrong this morning at Harborline: Kevin pasted October's shifts over the November schedule, the new-patient phone script was replaced with a rough draft, and the huddle notes were wiped. OneDrive kept the earlier versions.",
+        "Three files went wrong this morning at Harborline: Kevin pasted October's shifts over the November schedule, the new-customer phone script was replaced with a rough draft, and the huddle notes were wiped. OneDrive kept the earlier versions.",
       fileName: "OneDrive",
       minutes: 6,
       initial: work({ items: versionItems() }),
@@ -94,9 +94,9 @@ export const onedriveModule4Sims: Record<string, SimDefinition[]> = {
           steps: [on("root-schedule", "od.restoreVersion", { version: "sv4" }, "Open the version history of Staff Schedule - November.xlsx.")],
         },
         {
-          instruction: "In the Front Desk folder, restore version 2.0 of “Phone Script - New Patients.docx”.",
-          hint: "Open Front Desk, right-click Phone Script - New Patients.docx › Version history › the ellipses (…) next to 2.0 › Restore.",
-          steps: [on("frontdesk-script", "od.restoreVersion", { version: "ps2" }, "Open the version history of Phone Script - New Patients.docx.")],
+          instruction: "In the Front Desk folder, restore version 2.0 of “Phone Script - New Customers.docx”.",
+          hint: "Open Front Desk, right-click Phone Script - New Customers.docx › Version history › the ellipses (…) next to 2.0 › Restore.",
+          steps: [on("frontdesk-script", "od.restoreVersion", { version: "ps2" }, "Open the version history of Phone Script - New Customers.docx.")],
         },
         {
           instruction: "Open “Daily Huddle Notes.docx” in the Word app.",
@@ -123,7 +123,7 @@ export const onedriveModule4Sims: Record<string, SimDefinition[]> = {
       app: "onedrive",
       title: "Get back what you deleted by mistake",
       scenario:
-        "While tidying up yesterday, you deleted one file too many: the flu clinic team can't find their flyer, the vendor contacts and training video are gone, and so is a folder of health fair photos. Restore what people need and permanently remove only the duplicate.",
+        "While tidying up yesterday, you deleted one file too many: the estimate day team can't find their flyer, the vendor contacts and training video are gone, and so is a folder of home show photos. Restore what people need and permanently remove only the duplicate.",
       fileName: "OneDrive",
       minutes: 5,
       initial: work({
@@ -131,7 +131,7 @@ export const onedriveModule4Sims: Record<string, SimDefinition[]> = {
           ...baseItems().map((i) => (i.id === "root-flyer" ? { ...i, deleted: { on: "Yesterday at 5:41 PM", by: "Alex Morgan" } } : i)),
           F("bin-vendors", "Vendor Contacts.xlsx", "root", { deleted: { on: "Yesterday at 5:42 PM", by: "Alex Morgan" } }),
           F("bin-video", "Front Desk Training Video.mp4", "f-training", { size: "84 MB", deleted: { on: "Yesterday at 5:42 PM", by: "Alex Morgan" } }),
-          D("bin-photos", "Health Fair Photos", "root", { deleted: { on: "Yesterday at 5:43 PM", by: "Alex Morgan" } }),
+          D("bin-photos", "Home Show Photos", "root", { deleted: { on: "Yesterday at 5:43 PM", by: "Alex Morgan" } }),
           F("bin-photo1", "Blood Pressure Table.jpg", "bin-photos", { size: "2.9 MB" }),
           F("bin-photo2", "Volunteer Team.jpg", "bin-photos", { size: "3.4 MB" }),
           F("bin-faxcopy", "Old Fax Cover Sheet (copy).docx", "root", { deleted: { on: "October 17", by: "Alex Morgan" } }),
@@ -144,9 +144,9 @@ export const onedriveModule4Sims: Record<string, SimDefinition[]> = {
           steps: [go("recycle")],
         },
         {
-          instruction: "Restore “Flu Clinic Flyer.docx”.",
+          instruction: "Restore “Estimate Day Flyer.docx”.",
           hint: "Select the flyer's row, then select Restore.",
-          steps: [on("root-flyer", "od.restore", {}, "Select Flu Clinic Flyer.docx in the Recycle bin first.")],
+          steps: [on("root-flyer", "od.restore", {}, "Select Estimate Day Flyer.docx in the Recycle bin first.")],
         },
         {
           instruction: "Restore “Vendor Contacts.xlsx” and “Front Desk Training Video.mp4” in one step.",
@@ -154,9 +154,9 @@ export const onedriveModule4Sims: Record<string, SimDefinition[]> = {
           steps: [dlg("od.restore", { file: "bin-vendors,bin-video" })],
         },
         {
-          instruction: "Restore the “Health Fair Photos” folder with everything in it.",
-          hint: "Select Health Fair Photos, then select Restore.",
-          steps: [on("bin-photos", "od.restore", {}, "Select the Health Fair Photos folder first.")],
+          instruction: "Restore the “Home Show Photos” folder with everything in it.",
+          hint: "Select Home Show Photos, then select Restore.",
+          steps: [on("bin-photos", "od.restore", {}, "Select the Home Show Photos folder first.")],
         },
         {
           instruction: "Permanently delete the duplicate “Old Fax Cover Sheet (copy).docx”.",
@@ -164,8 +164,8 @@ export const onedriveModule4Sims: Record<string, SimDefinition[]> = {
           steps: [on("bin-faxcopy", "od.purge", {}, "Select Old Fax Cover Sheet (copy).docx first.")],
         },
         {
-          instruction: "Open the restored Health Fair Photos folder from My files.",
-          hint: "Select My files, then select Health Fair Photos.",
+          instruction: "Open the restored Home Show Photos folder from My files.",
+          hint: "Select My files, then select Home Show Photos.",
           steps: [go("bin-photos")],
         },
       ],

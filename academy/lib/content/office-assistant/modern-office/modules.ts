@@ -122,7 +122,7 @@ export const modernOfficeModules: ModernOfficeModule[] = [
       "Wired against wireless, and when each is the right choice",
     ],
     scenario:
-      "A colleague reports that 'the internet is down.' The EHR will not load, but Outlook is receiving mail and a colleague's phone loads pages fine on the office wireless. Something is wrong, and the description you have been given is too vague to act on.",
+      "A colleague reports that 'the internet is down.' JobTrack will not load, but Outlook is receiving mail and a colleague's phone loads pages fine on the office wireless. Something is wrong, and the description you have been given is too vague to act on.",
   },
   {
     moduleNumber: 6,
@@ -141,7 +141,7 @@ export const modernOfficeModules: ModernOfficeModule[] = [
       "What happens to a prompt after you submit it, and what must never be put in one",
     ],
     scenario:
-      "A scheduling vendor tells Harborline its product is 'AI-powered.' That could mean a language model, a statistical predictor, or a set of if-then rules written in 2015 — all marketed identically, all carrying different risks. Meanwhile a colleague has been pasting draft letters containing patient names into a free AI assistant to improve the wording.",
+      "A scheduling vendor tells Harborline its product is 'AI-powered.' That could mean a language model, a statistical predictor, or a set of if-then rules written in 2015 — all marketed identically, all carrying different risks. Meanwhile a colleague has been pasting draft letters containing customer names into a free AI assistant to improve the wording.",
   },
   {
     moduleNumber: 7,

@@ -33,7 +33,7 @@ export const teamsModule5Lessons: Lesson[] = [
           {
             type: "scenario",
             role: "You are the front office assistant at Harborline Builders.",
-            text: "Maria asks you to set up a planning meeting for Saturday's flu clinic. Last time, the invitation said only “Flu stuff,” two people came without the supply counts, and the meeting ran 40 minutes over.",
+            text: "Maria asks you to set up a planning meeting for Saturday's estimate day. Last time, the invitation said only “Flu stuff,” two people came without the supply counts, and the meeting ran 40 minutes over.",
             task: "Schedule meetings with a clear title, the right people, the right time, and an agenda, and answer the invitations you receive.",
           },
           {
@@ -74,10 +74,10 @@ export const teamsModule5Lessons: Lesson[] = [
           },
           {
             type: "worked-example",
-            title: "Scheduling the flu clinic planning meeting",
+            title: "Scheduling the estimate day planning meeting",
             task: "Get the right people together for 30 minutes with a clear agenda.",
             steps: [
-              { move: "Calendar › New event. Title: “Flu Clinic Planning.”", why: "The title tells people what the meeting is for before they open it." },
+              { move: "Calendar › New event. Title: “Estimate Day Planning.”", why: "The title tells people what the meeting is for before they open it." },
               { move: "Required: Maria Santos and Tasha Greene. Optional: Omar Haddad.", why: "Maria and Tasha must decide; Omar can come if he is free. Marking him optional tells him so." },
               { move: "Thursday, 2:00 PM to 2:30 PM, after checking the Scheduling Assistant.", why: "Picking a time when everyone is free saves a round of reschedules." },
               { move: "Details: “1. Supplies 2. Volunteers 3. Signage.” Then Send.", why: "An agenda lets people bring what is needed and keeps the meeting to 30 minutes." },
@@ -151,7 +151,7 @@ export const teamsModule5Lessons: Lesson[] = [
         type: "list",
         ordered: true,
         items: [
-          "Schedule “Patient Portal Training” with Jen Cole and Omar Haddad on Friday, October 23, 2026, from 10:00 AM to 10:45 AM, with the details “Bring your login.” Send it.",
+          "Schedule “Customer Portal Training” with Jen Cole and Omar Haddad on Friday, October 23, 2026, from 10:00 AM to 10:45 AM, with the details “Bring your login.” Send it.",
           "From your chat with Maria Santos, schedule “Weekly Check-in” on Monday, October 26, 2026, from 3:00 PM to 3:15 PM, repeating weekly.",
           "Accept “Privacy Training Refresher.”",
           "Decline “Vendor demo: Phone headsets.”",
@@ -181,7 +181,7 @@ export const teamsModule5Lessons: Lesson[] = [
       "Use the pre-join screen to set your camera, microphone, and background before you join",
       "Use the meeting controls: Mic, Camera, Chat, People, Raise, React, View, Notes, and Leave",
       "Share a single window instead of your whole screen, and stop sharing",
-      "Follow meeting etiquette, including keeping patient information off a shared screen",
+      "Follow meeting etiquette, including keeping customer information off a shared screen",
     ],
     duration: "18 min",
     videoUrl: "https://www.youtube.com/embed/OEXshseuW0s",
@@ -200,7 +200,7 @@ export const teamsModule5Lessons: Lesson[] = [
           {
             type: "scenario",
             role: "You are the front office assistant at Harborline Builders.",
-            text: "The Front Office Huddle starts in one minute. You are at the check-in desk with patients in the background, a phone ringing, and the November schedule open on your screen next to the EHR. Last week someone joined unmuted and the whole huddle heard a patient give their date of birth at the window.",
+            text: "The Front Office Huddle starts in one minute. You are at the check-in desk with customers in the background, a phone ringing, and the November schedule open on your screen next to JobTrack. Last week someone joined unmuted and the whole huddle heard a customer give their date of birth at the window.",
             task: "Join the meeting ready: the right camera and microphone settings, a blurred background, and only the right window shared.",
           },
           {
@@ -261,14 +261,14 @@ export const teamsModule5Lessons: Lesson[] = [
         blocks: [
           {
             type: "paragraph",
-            text: "Select Share and choose what to show. Sharing your whole screen shows everything on it, including pop-up notifications and any other window you click by mistake. Sharing a single window shows only that program. At a medical office, share the specific window you need, close or minimize anything with patient information first, and select Stop sharing as soon as you are done. Teams turns on Do not disturb while you present, so chat pop-ups do not appear for everyone.",
+            text: "Select Share and choose what to show. Sharing your whole screen shows everything on it, including pop-up notifications and any other window you click by mistake. Sharing a single window shows only that program. At a construction office, share the specific window you need, close or minimize anything with customer information first, and select Stop sharing as soon as you are done. Teams turns on Do not disturb while you present, so chat pop-ups do not appear for everyone.",
           },
           {
             type: "worked-example",
             title: "Showing the November schedule in the huddle",
-            task: "Maria asks you to show the schedule while the EHR is also open on your screen.",
+            task: "Maria asks you to show the schedule while JobTrack is also open on your screen.",
             steps: [
-              { move: "Select Share, and under Window choose Provider Schedule - November.xlsx - Excel.", why: "Only the schedule is visible. The EHR window stays private even if you click on it." },
+              { move: "Select Share, and under Window choose Estimator Schedule - November.xlsx - Excel.", why: "Only the schedule is visible. JobTrack window stays private even if you click on it." },
               { move: "Talk through the schedule.", why: "Everyone sees the same thing, so there is no confusion about which day you mean." },
               { move: "Select Stop sharing at the top of the window.", why: "Ending the share right away means nothing else appears by accident." },
             ],
@@ -281,10 +281,10 @@ export const teamsModule5Lessons: Lesson[] = [
             columns: ["Do", "Don't"],
             rows: [
               ["Join on time and muted", "Join unmuted from a busy front desk"],
-              ["Blur or choose a background in patient areas", "Show patients or screens behind you"],
+              ["Blur or choose a background in customer areas", "Show customers or screens behind you"],
               ["Raise your hand to speak", "Talk over the presenter"],
-              ["Use the meeting chat for links and questions", "Paste patient details into the meeting chat"],
-              ["Share one window, then stop sharing", "Share your whole screen with the EHR open"],
+              ["Use the meeting chat for links and questions", "Paste customer details into the meeting chat"],
+              ["Share one window, then stop sharing", "Share your whole screen with JobTrack open"],
             ],
           },
         ],
@@ -302,11 +302,11 @@ export const teamsModule5Lessons: Lesson[] = [
           },
           {
             type: "knowledge-check",
-            question: "You need to show the schedule in a meeting, and the EHR is open on your screen. What should you share?",
+            question: "You need to show the schedule in a meeting, and JobTrack is open on your screen. What should you share?",
             options: ["Your entire screen", "Only the schedule's window", "Nothing; read it out loud", "A photo of your screen"],
             correctIndex: 1,
-            explanation: "Sharing one window keeps everything else, including patient information, off the meeting.",
-            optionRationales: ["Your whole screen would show the EHR and any pop-ups.", "Correct.", "Sharing the schedule is fine when you share only its window.", "A photo could still capture patient information."],
+            explanation: "Sharing one window keeps everything else, including customer information, off the meeting.",
+            optionRationales: ["Your whole screen would show JobTrack and any pop-ups.", "Correct.", "Sharing the schedule is fine when you share only its window.", "A photo could still capture customer information."],
           },
         ],
       },
@@ -366,7 +366,7 @@ export const teamsModule5Lessons: Lesson[] = [
           {
             type: "scenario",
             role: "You are the front office assistant at Harborline Builders.",
-            text: "You organize today's Front Desk Coverage Review. Dana Brooks from Riverside Imaging, an outside partner, is joining to explain their referral process, Omar is presenting the schedule, and Maria wants it recorded for the evening staff. Last month someone else's review ran 20 minutes over and a vendor sat in the lobby the whole time because nobody noticed.",
+            text: "You organize today's Front Desk Coverage Review. Dana Brooks from Riverside Electric, an outside partner, is joining to explain their work order process, Omar is presenting the schedule, and Maria wants it recorded for the evening staff. Last month someone else's review ran 20 minutes over and a vendor sat in the lobby the whole time because nobody noticed.",
             task: "Use the host controls so the right people get in, the right people present, everyone knows about the recording, and the meeting ends on time.",
           },
           {
@@ -429,7 +429,7 @@ export const teamsModule5Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "Only record when you have a business reason and people know about it. At Harborline, do not record meetings where patient information will be discussed unless the practice has approved it, and never record a meeting with outside partners without telling them first.",
+            text: "Only record when you have a business reason and people know about it. At Harborline, do not record meetings where customer information will be discussed unless the practice has approved it, and never record a meeting with outside partners without telling them first.",
           },
           {
             type: "paragraph",
@@ -465,9 +465,9 @@ export const teamsModule5Lessons: Lesson[] = [
           {
             type: "knowledge-check",
             question: "What should you do before you start recording a meeting?",
-            options: ["Nothing; Teams handles it", "Tell participants, and make sure there is a business reason and approval if patient information may come up", "Turn off everyone's camera", "Make everyone an attendee"],
+            options: ["Nothing; Teams handles it", "Tell participants, and make sure there is a business reason and approval if customer information may come up", "Turn off everyone's camera", "Make everyone an attendee"],
             correctIndex: 1,
-            explanation: "Teams notifies everyone when recording starts, but telling people first and having a reason (and approval for anything involving patient information) is part of doing it professionally.",
+            explanation: "Teams notifies everyone when recording starts, but telling people first and having a reason (and approval for anything involving customer information) is part of doing it professionally.",
             optionRationales: [
               "Teams notifies people, but you are still responsible for having a reason and giving notice.",
               "Correct.",
@@ -481,13 +481,13 @@ export const teamsModule5Lessons: Lesson[] = [
     challenge: [
       {
         type: "paragraph",
-        text: "Run the Patient Experience Committee meeting in the Challenge Lab below:",
+        text: "Run the Customer Experience Committee meeting in the Challenge Lab below:",
       },
       {
         type: "list",
         ordered: true,
         items: [
-          "Join “Patient Experience Committee,” the meeting you organize.",
+          "Join “Customer Experience Committee,” the meeting you organize.",
           "Admit Jen Cole from the lobby.",
           "Mute all participants.",
           "Start transcription (without recording).",
@@ -531,7 +531,7 @@ export const teamsModule5Lessons: Lesson[] = [
           {
             type: "scenario",
             role: "You are the front office assistant at Harborline Builders.",
-            text: "You missed the second half of yesterday's Billing Workflow Check-in to help a patient at the window. Today's huddle is in the middle of the noisy front office, where you can barely hear Maria through your earbuds. By Friday, nobody will remember who agreed to cover what.",
+            text: "You missed the second half of yesterday's Billing Workflow Check-in to help a customer at the window. Today's huddle is in the middle of the noisy front office, where you can barely hear Maria through your earbuds. By Friday, nobody will remember who agreed to cover what.",
             task: "Use captions to follow along, catch up from a recording, and send a follow-up that records the decisions.",
           },
           {

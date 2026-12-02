@@ -41,7 +41,7 @@ const PARTS: { kind: Kind; label: string; short: string; count: number; group: "
   { kind: "ws", label: "Workstation", short: "WS", count: 8, group: "Devices" },
   { kind: "printer", label: "Printer", short: "Printer", count: 2, group: "Devices" },
   { kind: "laptop", label: "Staff laptop", short: "Laptop", count: 2, group: "Devices" },
-  { kind: "phone", label: "Patient phone", short: "Patient phone", count: 1, group: "Devices" },
+  { kind: "phone", label: "Customer phone", short: "Customer phone", count: 1, group: "Devices" },
   { kind: "fridge", label: "Fridge monitor", short: "Fridge monitor", count: 1, group: "IoT" },
   { kind: "thermostat", label: "Thermostat", short: "Thermostat", count: 1, group: "IoT" },
   { kind: "camera", label: "Lobby camera", short: "Camera", count: 1, group: "IoT" },
@@ -138,7 +138,7 @@ function runChecks(s: State): Check[] {
     {
       label: "The internet line connects to the modem",
       ok: !!modem && nb("internet").length === 1 && kindOf(nb("internet")[0]) === "modem",
-      fix: "Place the modem and draw one cable from Internet (ISP line) to it. Nothing else plugs into the provider's line.",
+      fix: "Place the modem and draw one cable from Internet (ISP line) to it. Nothing else plugs into the estimator's line.",
     },
     {
       label: "The modem connects only to the internet line and the router",
@@ -176,9 +176,9 @@ function runChecks(s: State): Check[] {
       fix: "Drop both staff laptops in the Staff wireless zone and connect each to an access point.",
     },
     {
-      label: "The patient phone is on Guest wireless, connected to an access point",
+      label: "The customer phone is on Guest wireless, connected to an access point",
       ok: allIn(["phone"], "guest", 1) && of("phone").every((n) => linkedTo(n.id, ["ap"])),
-      fix: "Drop the patient phone in the Guest wireless zone and connect it to an access point.",
+      fix: "Drop the customer phone in the Guest wireless zone and connect it to an access point.",
     },
     {
       label: "All 4 IoT devices are on the IoT segment, connected to the switch or an access point",
@@ -193,7 +193,7 @@ function runChecks(s: State): Check[] {
     {
       label: "IoT cannot reach Clinical, Staff wireless, or the main office",
       ok: !reach.iot.clinical && !reach.iot.staff && !reach.iot.office,
-      fix: "In the router rules, clear Clinical, Staff wireless, and Main office on the IoT row. A hacked thermostat must not reach patient records.",
+      fix: "In the router rules, clear Clinical, Staff wireless, and Main office on the IoT row. A hacked thermostat must not reach customer records.",
     },
     {
       label: "Clinical can reach the main office",
@@ -421,7 +421,7 @@ export default function NetworkDiagramBuilder() {
       <div className="mb-1 text-[11px] font-semibold uppercase tracking-wider text-primary-700">Network Diagram Builder</div>
       <h3 className="mb-1 text-xl font-bold text-gray-900">Design Harborline&apos;s second location</h3>
       <p className="mb-3 text-sm text-gray-700">
-        The brief: eight workstations, two printers, staff wireless, patient wireless in the waiting room, four IoT devices, and a link to the main office. Drag each part onto the board: equipment goes in the top band, and each device goes in the zone for its network segment. Then switch to <b>Connect</b> and drag from one part to another to run a cable (to an access point it becomes Wi-Fi; to Main office, a VPN). Set the router rules, then select <b>Check my design</b>.
+        The brief: eight workstations, two printers, staff wireless, customer wireless in the showroom, four IoT devices, and a link to the main office. Drag each part onto the board: equipment goes in the top band, and each device goes in the zone for its network segment. Then switch to <b>Connect</b> and drag from one part to another to run a cable (to an access point it becomes Wi-Fi; to Main office, a VPN). Set the router rules, then select <b>Check my design</b>.
       </p>
 
       {/* Toolbar */}
@@ -651,7 +651,7 @@ export default function NetworkDiagramBuilder() {
       )}
       {allOk && (
         <div className="mt-4 rounded-lg border border-emerald-200 bg-emerald-50 p-3 text-[13px] text-emerald-900">
-          Your design separates the network by trust level: patients&apos; phones and the IoT devices cannot reach the workstations holding patient records, and the two offices are linked over an encrypted VPN. Now write the justification, single point of failure, and documentation parts of the Challenge.
+          Your design separates the network by trust level: customers&apos; phones and the IoT devices cannot reach the workstations holding customer records, and the two offices are linked over an encrypted VPN. Now write the justification, single point of failure, and documentation parts of the Challenge.
         </div>
       )}
       <div className="mt-4 rounded-lg border border-gray-200 bg-gray-50 p-3">

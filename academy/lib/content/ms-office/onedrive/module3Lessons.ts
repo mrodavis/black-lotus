@@ -9,12 +9,12 @@ export const onedriveModule3Lessons: Lesson[] = [
     slug: "sharing-with-the-right-permission",
     title: "Sharing Files with the Right Permission",
     description:
-      "Share a file by sending it to specific people or by copying a link, choose who the link works for and what it allows, and share patient information the safe way.",
+      "Share a file by sending it to specific people or by copying a link, choose who the link works for and what it allows, and share customer information the safe way.",
     objectives: [
       "Share a file with specific people with Can edit, Can view, or Can review",
       "Copy a link and choose who it works for: Anyone, People in your organization, People with existing access, or People you choose",
       "Add an expiration date or password to a link where your organization allows it",
-      "Share patient information only with named people, view-only unless editing is needed, and never with an Anyone link",
+      "Share customer information only with named people, view-only unless editing is needed, and never with an Anyone link",
     ],
     duration: "20 min",
     slides: slides("sharing-with-the-right-permission", [
@@ -22,7 +22,7 @@ export const onedriveModule3Lessons: Lesson[] = [
       "Permissions: Can edit, Can view, Can review, Can't download",
       "Link settings: who the link works for",
       "Expiration dates and passwords",
-      "Sharing patient information: named people, least access, never Anyone",
+      "Sharing customer information: named people, least access, never Anyone",
       "Quick check: pick the right link",
     ]),
     sections: [
@@ -32,8 +32,8 @@ export const onedriveModule3Lessons: Lesson[] = [
           {
             type: "scenario",
             role: "You handle file requests at the Harborline front desk.",
-            text: "Before lunch, Maria wants to edit the flu clinic flyer, Kevin in billing needs to look at (not change) the November staff schedule, the whole office needs the phone list, and Riverside Imaging's scheduler needs a patient's referral packet. Attaching four files to four emails would create four copies. Sharing from OneDrive gives each person the right access to the one real file.",
-            task: "Share each file with exactly the access each person needs, and handle the patient file safely.",
+            text: "Before lunch, Maria wants to edit the estimate day flyer, Kevin in billing needs to look at (not change) the November staff schedule, the whole office needs the phone list, and Riverside Electric's scheduler needs a customer's work order packet. Attaching four files to four emails would create four copies. Sharing from OneDrive gives each person the right access to the one real file.",
+            task: "Share each file with exactly the access each person needs, and handle the customer file safely.",
           },
           {
             type: "paragraph",
@@ -70,10 +70,10 @@ export const onedriveModule3Lessons: Lesson[] = [
             caption: "Link settings › Share the link with",
             columns: ["Option", "Who can open the link", "At Harborline"],
             rows: [
-              ["Anyone", "Anyone who has the link, including people outside the organization. No sign-in needed", "Only for public material, like the flu clinic flyer. Never for patient information"],
+              ["Anyone", "Anyone who has the link, including people outside the organization. No sign-in needed", "Only for public material, like the estimate day flyer. Never for customer information"],
               ["People in Harborline Builders", "Anyone signed in with a Harborline account", "Internal files the whole office may read"],
               ["People with existing access", "Only people who already have access. It doesn't change anyone's permissions", "Pointing a coworker to a file they can already open"],
-              ["People you choose", "Only the names or emails you enter", "Anything sensitive, including patient files"],
+              ["People you choose", "Only the names or emails you enter", "Anything sensitive, including customer files"],
             ],
           },
           {
@@ -92,43 +92,43 @@ export const onedriveModule3Lessons: Lesson[] = [
               { id: "existing", label: "People with existing access" },
             ],
             items: [
-              { id: "a", text: "The public flu clinic flyer for a community partner's website", bucket: "anyone" },
+              { id: "a", text: "The public estimate day flyer for a community partner's website", bucket: "anyone" },
               { id: "b", text: "The office phone list every Harborline employee may read", bucket: "org" },
-              { id: "c", text: "A patient's referral packet for one scheduler at Riverside Imaging", bucket: "choose" },
+              { id: "c", text: "A customer's work order packet for one scheduler at Riverside Electric", bucket: "choose" },
               { id: "d", text: "Reminding Maria where a file is that she can already edit", bucket: "existing" },
               { id: "e", text: "A billing report only Kevin and Priya Shah should see", bucket: "choose" },
             ],
-            explanation: "Match the link to the smallest group that needs the file. Anyone links are for public material only. Patient information always goes to people you choose.",
+            explanation: "Match the link to the smallest group that needs the file. Anyone links are for public material only. Customer information always goes to people you choose.",
           },
           {
             type: "image",
             src: `${IMG}/sharing-with-the-right-permission/infographic.png`,
-            alt: "Quick reference: the four link options, the four permissions, and the rules for sharing patient information",
+            alt: "Quick reference: the four link options, the four permissions, and the rules for sharing customer information",
             caption: "Quick reference: sharing with the right permission.",
           },
         ],
       },
       {
-        heading: "Sharing patient information safely",
+        heading: "Sharing customer information safely",
         blocks: [
           {
             type: "worked-example",
-            title: "Sending a referral packet to Riverside Imaging",
-            task: "Riverside Imaging's scheduler needs to read the referral packet for an upcoming patient appointment.",
+            title: "Sending a work order packet to Riverside Electric",
+            task: "Riverside Electric's scheduler needs to read the work order packet for an upcoming customer appointment.",
             steps: [
-              { move: "Confirm Harborline shares with Riverside Imaging this way.", why: "Practices share patient information with outside organizations only under agreements and processes they have approved. If you aren't sure, ask your supervisor before sharing." },
-              { move: "Select the packet and select Share. Type scheduling@riversideimaging.example.", why: "Sharing with the named person means only that person can open the file. OneDrive warns you that the address is outside your organization, which is your cue to double-check it." },
-              { move: "Set the permission to Can view.", why: "The scheduler needs to read the packet, not change it. Least access is the rule for patient information." },
-              { move: "Add a short message and select Send.", why: "The message tells them what it is without repeating any patient details in the email." },
+              { move: "Confirm Harborline shares with Riverside Electric this way.", why: "Practices share customer information with outside organizations only under agreements and processes they have approved. If you aren't sure, ask your supervisor before sharing." },
+              { move: "Select the packet and select Share. Type scheduling@riversideelectric.example.", why: "Sharing with the named person means only that person can open the file. OneDrive warns you that the address is outside your organization, which is your cue to double-check it." },
+              { move: "Set the permission to Can view.", why: "The scheduler needs to read the packet, not change it. Least access is the rule for customer information." },
+              { move: "Add a short message and select Send.", why: "The message tells them what it is without repeating any customer details in the email." },
               { move: "Never switch to an Anyone link to save time.", why: "An Anyone link opens for whoever has it. It can be forwarded, pasted in the wrong chat, or seen over a shoulder." },
             ],
-            result: "One person, view-only access, to one file, and an email that contains no patient details.",
-            takeaway: "For patient information: named people, the least access that works, and never an Anyone link.",
+            result: "One person, view-only access, to one file, and an email that contains no customer details.",
+            takeaway: "For customer information: named people, the least access that works, and never an Anyone link.",
           },
           {
             type: "callout",
             variant: "warning",
-            text: "If you share patient information with the wrong person or the wrong kind of link, remove the access right away (the next lesson shows how) and tell your supervisor. Reporting quickly is part of fixing it.",
+            text: "If you share customer information with the wrong person or the wrong kind of link, remove the access right away (the next lesson shows how) and tell your supervisor. Reporting quickly is part of fixing it.",
           },
         ],
       },
@@ -150,14 +150,14 @@ export const onedriveModule3Lessons: Lesson[] = [
           },
           {
             type: "knowledge-check",
-            question: "Which Share option is never right for a patient's records?",
+            question: "Which Share option is never right for a customer's records?",
             options: ["People you choose, with Can view", "Sharing with a named person, Can view", "Anyone", "People with existing access"],
             correctIndex: 2,
-            explanation: "An Anyone link works for whoever has it, with no sign-in. Patient information is shared only with named people.",
+            explanation: "An Anyone link works for whoever has it, with no sign-in. Customer information is shared only with named people.",
             optionRationales: [
-              "People you choose limits the link to named people. That fits patient information.",
+              "People you choose limits the link to named people. That fits customer information.",
               "Sharing with a named person with view-only access is the safe pattern.",
-              "Correct. Never use an Anyone link for patient information.",
+              "Correct. Never use an Anyone link for customer information.",
               "This only works for people who already have access, so it doesn't expose the file to anyone new.",
             ],
           },
@@ -165,7 +165,7 @@ export const onedriveModule3Lessons: Lesson[] = [
       },
     ],
     challenge: [
-      { type: "paragraph", text: "Share a practice file in your real OneDrive (never a file with personal or patient information). Work with a classmate." },
+      { type: "paragraph", text: "Share a practice file in your real OneDrive (never a file with personal or customer information). Work with a classmate." },
       {
         type: "list",
         ordered: true,

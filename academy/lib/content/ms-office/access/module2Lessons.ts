@@ -47,7 +47,7 @@ export const accessModule2Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "Store an identifier you would never calculate with — a phone number, a ZIP code, a patient ID — as Short Text, not Number. A Number field strips leading zeros, so ZIP code 07030 becomes 7030. The test is simple: if you would never add two of these values together, it is text.",
+            text: "Store an identifier you would never calculate with — a phone number, a ZIP code, a customer ID — as Short Text, not Number. A Number field strips leading zeros, so ZIP code 07030 becomes 7030. The test is simple: if you would never add two of these values together, it is text.",
           },
           {
             type: "table",
@@ -152,31 +152,31 @@ export const accessModule2Lessons: Lesson[] = [
         blocks: [
           {
             type: "worked-example",
-            title: "Linking Appointments to Patients",
-            task: "Connect the two tables so Access refuses to accept an appointment for a patient who does not exist.",
+            title: "Linking Appointments to Customers",
+            task: "Connect the two tables so Access refuses to accept an appointment for a customer who does not exist.",
             steps: [
               {
                 move: "Open Database Tools > Relationships and add both tables.",
                 why: "The Relationships window is where links are defined for the whole database, not per-query. A join drawn inside one query applies only to that query; a relationship defined here is enforced everywhere, including direct table entry.",
               },
               {
-                move: "Drag PatientID from Patients onto PatientID in Appointments.",
+                move: "Drag CustomerID from Customers onto CustomerID in Appointments.",
                 why: "Drag from the 'one' side to the 'many' side — from the primary key to the foreign key. Access reads the direction to decide which table is which, and dragging the wrong way produces a relationship that does not mean what you intended.",
               },
               {
                 move: "Tick Enforce Referential Integrity before clicking Create.",
-                why: "This is the whole point of the exercise, and it is off by default. Without it you get a line on a diagram and no enforcement — Access will happily accept an appointment for PatientID 4471 when no such patient exists.",
+                why: "This is the whole point of the exercise, and it is off by default. Without it you get a line on a diagram and no enforcement — Access will happily accept an appointment for CustomerID 4471 when no such customer exists.",
               },
               {
                 move: "Confirm Access reports the relationship as One-To-Many.",
-                why: "If it says One-To-One, the foreign key has a unique index on it and each patient could have only one appointment. If it says Indeterminate, neither field is a primary key or uniquely indexed; check that you dragged from the primary key. If the two fields are different data types, Access will refuse to enforce integrity until you make them match (an AutoNumber key pairs with a Number field set to Long Integer).",
+                why: "If it says One-To-One, the foreign key has a unique index on it and each customer could have only one appointment. If it says Indeterminate, neither field is a primary key or uniquely indexed; check that you dragged from the primary key. If the two fields are different data types, Access will refuse to enforce integrity until you make them match (an AutoNumber key pairs with a Number field set to Long Integer).",
               },
               {
-                move: "Test it: try to enter an appointment with a PatientID that does not exist.",
+                move: "Test it: try to enter an appointment with a CustomerID that does not exist.",
                 why: "A relationship you have not tested is a relationship you are assuming. Access should refuse the record. If it accepts it, integrity is not actually on.",
               },
             ],
-            result: "Appointments can only reference real patients, and a patient with appointments on file cannot be deleted.",
+            result: "Appointments can only reference real customers, and a customer with appointments on file cannot be deleted.",
             takeaway: "Drag from the one side to the many side, and tick Enforce Referential Integrity — it is off by default, and without it the relationship is decorative.",
           },
         ],
@@ -187,49 +187,49 @@ export const accessModule2Lessons: Lesson[] = [
           {
             type: "scenario",
             role: "You finish the appointment database at Harborline Builders.",
-            text: "Your tables are well designed but unconnected. Nothing stops someone entering an appointment for PatientID 4471 when no such patient exists, and nothing warns anyone deleting a patient who still has twelve appointments on file. Those appointments become orphans pointing at nobody.",
+            text: "Your tables are well designed but unconnected. Nothing stops someone entering an appointment for CustomerID 4471 when no such customer exists, and nothing warns anyone deleting a customer who still has twelve appointments on file. Those appointments become orphans pointing at nobody.",
             task: "Define relationships so Access enforces the links your design assumes.",
           },
           {
             type: "paragraph",
-            text: "A relationship connects a primary key in one table to a foreign key in another. The overwhelmingly common form is one-to-many: one patient has many appointments; one provider has many appointments. The 'one' side holds the primary key and the 'many' side holds the foreign key.",
+            text: "A relationship connects a primary key in one table to a foreign key in another. The overwhelmingly common form is one-to-many: one customer has many appointments; one estimator has many appointments. The 'one' side holds the primary key and the 'many' side holds the foreign key.",
           },
           {
             type: "table",
             caption: "Relationship types",
             columns: ["Type", "Means", "Example"],
             rows: [
-              ["One-to-many", "One record relates to many in the other table", "One patient, many appointments"],
-              ["One-to-one", "One record relates to exactly one", "A patient and a rarely-used detail record"],
-              ["Many-to-many", "Records on both sides relate to many", "Patients and insurance plans — requires a junction table"],
+              ["One-to-many", "One record relates to many in the other table", "One customer, many appointments"],
+              ["One-to-one", "One record relates to exactly one", "A customer and a rarely-used detail record"],
+              ["Many-to-many", "Records on both sides relate to many", "Customers and insurance plans — requires a junction table"],
             ],
           },
           {
             type: "paragraph",
-            text: "Access cannot represent many-to-many directly. You create a third junction table holding a foreign key to each side, which turns one many-to-many into two one-to-many relationships. A PatientInsurance table linking PatientID to PlanID is the standard pattern.",
+            text: "Access cannot represent many-to-many directly. You create a third junction table holding a foreign key to each side, which turns one many-to-many into two one-to-many relationships. A JobCrew table linking JobID to CrewMemberID is the standard pattern.",
           },
           {
             type: "paragraph",
-            text: "Referential integrity is the rule Access enforces once you switch it on. It refuses to let you create an appointment for a patient who does not exist, and refuses to delete a patient who still has appointments. It converts your design assumption into something the database actually guarantees.",
+            text: "Referential integrity is the rule Access enforces once you switch it on. It refuses to let you create an appointment for a customer who does not exist, and refuses to delete a customer who still has appointments. It converts your design assumption into something the database actually guarantees.",
           },
           {
             type: "callout",
             variant: "warning",
-            text: "Cascade Delete Related Records removes the children when you delete the parent. Deleting one patient silently deletes all twelve of their appointments, with no second confirmation. That is occasionally what you want and usually a disaster in a records system where history must be retained. Leave it off unless you have a specific reason, and think hard before enabling it on anything holding patient data. Cascade Update, which propagates a changed key value, is far safer and rarely needed if your keys are AutoNumbers that never change.",
+            text: "Cascade Delete Related Records removes the children when you delete the parent. Deleting one customer silently deletes all twelve of their appointments, with no second confirmation. That is occasionally what you want and usually a disaster in a records system where history must be retained. Leave it off unless you have a specific reason, and think hard before enabling it on anything holding customer data. Cascade Update, which propagates a changed key value, is far safer and rarely needed if your keys are AutoNumbers that never change.",
           },
           {
             type: "knowledge-check",
             question:
-              "With referential integrity enabled and cascade delete off, what happens when you try to delete a patient who has twelve appointments on file?",
+              "With referential integrity enabled and cascade delete off, what happens when you try to delete a customer who has twelve appointments on file?",
             options: [
-              "The patient and all twelve appointments are deleted",
-              "Access refuses the deletion, because appointments still reference that patient",
-              "The patient is deleted and the appointments are left pointing at nothing",
-              "Access deletes the patient and asks what to do with the appointments",
+              "The customer and all twelve appointments are deleted",
+              "Access refuses the deletion, because appointments still reference that customer",
+              "The customer is deleted and the appointments are left pointing at nothing",
+              "Access deletes the customer and asks what to do with the appointments",
             ],
             correctIndex: 1,
             explanation:
-              "Referential integrity prevents orphaned records. Since the appointments reference that PatientID, Access refuses the deletion until those child records are dealt with. That refusal is the feature working — it is what stops twelve appointments pointing at a patient who no longer exists.",
+              "Referential integrity prevents orphaned records. Since the appointments reference that CustomerID, Access refuses the deletion until those child records are dealt with. That refusal is the feature working — it is what stops twelve appointments pointing at a customer who no longer exists.",
             optionRationales: [
               "That is what cascade delete would do, and it is off in this scenario.",
               "Correct. Access blocks the deletion to prevent orphaned appointment records.",
@@ -249,10 +249,10 @@ export const accessModule2Lessons: Lesson[] = [
         type: "list",
         ordered: true,
         items: [
-          "Create Patients, Providers, and Appointments tables from your Module 1 design, with appropriate keys.",
-          "Open Database Tools > Relationships and create one-to-many relationships from Patients and Providers to Appointments. Enable referential integrity on both.",
-          "Try to enter an appointment with a PatientID that does not exist. Record what happens.",
-          "Try to delete a patient who has appointments. Record what happens, then explain in two sentences why you would not enable cascade delete on this database.",
+          "Create Customers, Estimators, and Appointments tables from your Module 1 design, with appropriate keys.",
+          "Open Database Tools > Relationships and create one-to-many relationships from Customers and Estimators to Appointments. Enable referential integrity on both.",
+          "Try to enter an appointment with a CustomerID that does not exist. Record what happens.",
+          "Try to delete a customer who has appointments. Record what happens, then explain in two sentences why you would not enable cascade delete on this database.",
         ],
       },
     ],

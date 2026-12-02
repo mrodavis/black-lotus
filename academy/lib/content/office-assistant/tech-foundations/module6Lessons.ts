@@ -5,7 +5,7 @@ export const module6Lessons: Lesson[] = [
     slug: "printers-scanners-copiers",
     title: "Printers, Scanners, and Copiers in the Office",
     description:
-      "Operate and troubleshoot the printers, scanners, and copiers that every medical office relies on daily — from loading paper to resolving jams and configuring scan-to-email.",
+      "Operate and troubleshoot the printers, scanners, and copiers that every construction office relies on daily — from loading paper to resolving jams and configuring scan-to-email.",
     duration: "20 min",
     videoUrl: "https://www.youtube.com/embed/-2vShNF3cYU",
     sections: [
@@ -15,7 +15,7 @@ export const module6Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "It is 8:55 AM at Harborline Builders — five minutes before the first patient arrives. The waiting room printer jams mid-print on intake forms. The scanner at the front desk says it cannot connect to the network. And someone printed 200 copies of the wrong version of a document to the shared copier. You are the only staff member currently available. This lesson gives you the skills to handle all three situations calmly and independently.",
+            text: "It is 8:55 AM at Harborline Builders — five minutes before the first customer arrives. The showroom printer jams mid-print on intake forms. The scanner at the front desk says it cannot connect to the network. And someone printed 200 copies of the wrong version of a document to the shared copier. You are the only staff member currently available. This lesson gives you the skills to handle all three situations calmly and independently.",
           },
         ],
       },
@@ -60,15 +60,15 @@ export const module6Lessons: Lesson[] = [
         blocks: [
           {
             type: "paragraph",
-            text: "Scanners convert physical documents to digital files — an essential workflow in medical offices for patient intake forms, insurance cards, referral documents, and signed consent forms:",
+            text: "Scanners convert physical documents to digital files — an essential workflow in construction offices for customer intake forms, signed contracts, work order documents, and signed consent forms:",
           },
           {
             type: "list",
             items: [
-              "Document feeder vs. flatbed scanning — most office multifunction printers have both. The automatic document feeder (ADF) accepts a stack of pages and scans each one automatically — use it for multi-page documents where the original condition does not matter. The flatbed (the glass surface) scans one page at a time but handles fragile, wrinkled, or bound documents that cannot go through the ADF. Always use the flatbed for original insurance cards, passports, and any document that cannot be damaged.",
-              "Scan resolution for medical offices — 200–300 DPI (dots per inch) produces a clear, readable scan of most documents at a manageable file size. Higher resolutions (600+ DPI) are for detailed graphics or when text must be very small. Scanning at 600 DPI creates files 4× larger than 300 DPI for no practical improvement in readability for standard documents. Set the scanner's default to 300 DPI PDF output (on the multifunction printer or in its scanning software) for consistent, efficient document handling. The free Windows Scan app is simpler: it saves JPEG, PNG, TIFF, or Bitmap files, by default to Pictures › Scans.",
+              "Document feeder vs. flatbed scanning — most office multifunction printers have both. The automatic document feeder (ADF) accepts a stack of pages and scans each one automatically — use it for multi-page documents where the original condition does not matter. The flatbed (the glass surface) scans one page at a time but handles fragile, wrinkled, or bound documents that cannot go through the ADF. Always use the flatbed for original signed contracts, passports, and any document that cannot be damaged.",
+              "Scan resolution for construction offices — 200–300 DPI (dots per inch) produces a clear, readable scan of most documents at a manageable file size. Higher resolutions (600+ DPI) are for detailed graphics or when text must be very small. Scanning at 600 DPI creates files 4× larger than 300 DPI for no practical improvement in readability for standard documents. Set the scanner's default to 300 DPI PDF output (on the multifunction printer or in its scanning software) for consistent, efficient document handling. The free Windows Scan app is simpler: it saves JPEG, PNG, TIFF, or Bitmap files, by default to Pictures › Scans.",
               "Scan-to-email routes the scanned file directly to an email address without a computer — set up on the printer's touchscreen by entering a scan destination email address. At Harborline Builders, scan-to-email is typically configured to send scanned documents to a shared email inbox or directly to your workstation email. If scan-to-email stops working, the most common causes are an expired email password (update it in the printer's network settings) or a change in the email server settings (notify IT).",
-              "Scan-to-folder sends the scanned file directly to a network folder — a common and efficient setup in medical offices where scanned patient documents should go directly to a specific folder on the network drive. This avoids the email attachment workflow entirely. If your printer supports it, ask IT to configure scan-to-folder destinations for the most common document types you handle.",
+              "Scan-to-folder sends the scanned file directly to a network folder — a common and efficient setup in construction offices where scanned customer documents should go directly to a specific folder on the network drive. This avoids the email attachment workflow entirely. If your printer supports it, ask IT to configure scan-to-folder destinations for the most common document types you handle.",
             ],
           },
           {
@@ -93,7 +93,7 @@ export const module6Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "Scanned patient documents — especially insurance cards, intake forms, and consent forms — are Protected Health Information and must be handled with HIPAA-level care from the moment they leave the scanner. Do not scan patient documents to your personal email, a personal USB drive, or an unapproved cloud storage location. Confirm before scanning that the scan destination (email address or network folder) is the correct, approved location for that document type. Once scanned, the original paper document should be handled per your office's document management policy — typically stored securely or shredded if the digital version is the official record.",
+            text: "Scanned customer documents — especially signed contracts, intake forms, and consent forms — are Protected Health Information and must be handled with HIPAA-level care from the moment they leave the scanner. Do not scan customer documents to your personal email, a personal USB drive, or an unapproved cloud storage location. Confirm before scanning that the scan destination (email address or network folder) is the correct, approved location for that document type. Once scanned, the original paper document should be handled per your office's document management policy — typically stored securely or shredded if the digital version is the official record.",
           },
         ],
       },
@@ -102,7 +102,7 @@ export const module6Lessons: Lesson[] = [
         blocks: [
           {
             type: "tip",
-            text: "AI Task: Ask ChatGPT — 'Create a one-page Printer and Scanner Troubleshooting Guide for medical office front desk staff. Include sections for: print queue jams (computer-side), paper jams (printer-side), scanner not connecting, and scan-to-email failures. Each section should have 3–4 clear steps a non-technical staff member can follow before calling IT.' Customize the guide for your specific printer model if known.",
+            text: "AI Task: Ask ChatGPT — 'Create a one-page Printer and Scanner Troubleshooting Guide for construction office front desk staff. Include sections for: print queue jams (computer-side), paper jams (printer-side), scanner not connecting, and scan-to-email failures. Each section should have 3–4 clear steps a non-technical staff member can follow before calling IT.' Customize the guide for your specific printer model if known.",
           },
         ],
       },
@@ -404,7 +404,7 @@ export const module6Lessons: Lesson[] = [
         blocks: [
           {
             type: "tip",
-            text: "AI Task: Ask ChatGPT — 'Create a Hardware Troubleshooting Decision Tree for a medical office front desk assistant. It should cover: monitor issues, keyboard/mouse issues (both wired and wireless), printer connectivity issues, and USB device problems. Each branch should lead to a clear action or an IT escalation point.' Use the decision tree as the basis for a laminated reference card for your workstation.",
+            text: "AI Task: Ask ChatGPT — 'Create a Hardware Troubleshooting Decision Tree for a construction office front desk assistant. It should cover: monitor issues, keyboard/mouse issues (both wired and wireless), printer connectivity issues, and USB device problems. Each branch should lead to a clear action or an IT escalation point.' Use the decision tree as the basis for a laminated reference card for your workstation.",
           },
         ],
       },
@@ -467,7 +467,7 @@ export const module6Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "Harborline Builders holds a weekly all-staff meeting on Microsoft Teams, a monthly billing review with the insurance liaison on Zoom, and periodic telehealth visits where the front desk coordinates the setup and waiting room experience for patients. All three require you to be competent with video conferencing software — not just knowing how to join, but knowing how to present professionally, troubleshoot audio and video problems, and maintain the clinic's professionalism on screen.",
+            text: "Harborline Builders holds a weekly all-staff meeting on Microsoft Teams, a monthly billing review with the insurance liaison on Zoom, and periodic telehealth visits where the front desk coordinates the setup and showroom experience for customers. All three require you to be competent with video conferencing software — not just knowing how to join, but knowing how to present professionally, troubleshoot audio and video problems, and maintain the office's professionalism on screen.",
           },
         ],
       },
@@ -482,7 +482,7 @@ export const module6Lessons: Lesson[] = [
             type: "list",
             items: [
               "Webcam — most modern laptops have a built-in webcam adequate for professional calls. For desktop workstations, an external USB webcam (1080p resolution is standard for professional use) provides clear video. Position the webcam at eye level — a camera positioned too low (below the desk level pointing upward) is unflattering and unprofessional. A camera at eye level simulates a natural face-to-face conversation.",
-              "Microphone — the built-in laptop microphone or webcam microphone is adequate for most calls, but can pick up background noise in a busy front office environment. A headset (USB or 3.5mm headset with a close-range microphone) significantly reduces background noise and produces clearer audio for other participants. In a medical office where patient sounds may be in the background, a headset is the professional choice for any call involving sensitive topics.",
+              "Microphone — the built-in laptop microphone or webcam microphone is adequate for most calls, but can pick up background noise in a busy front office environment. A headset (USB or 3.5mm headset with a close-range microphone) significantly reduces background noise and produces clearer audio for other participants. In a construction office where customer sounds may be in the background, a headset is the professional choice for any call involving sensitive topics.",
               "Headphones or speakers — wearing headphones or a headset eliminates echo (when your own audio is picked up by the microphone and re-transmitted to participants). On a call with speakers, any noise near your microphone — including other participants' voices from the speakers — can create feedback loops or distracting echo for everyone else.",
               "Test hardware before every meeting — in Microsoft Teams, select Settings and more (…) › Settings › Devices, choose your speaker, microphone, and camera, and select Make a test call. In Zoom, use the pre-meeting video and audio check. Testing takes 60 seconds and prevents the 5-minute delay of 'Can you hear me? We cannot hear you' that opens too many professional meetings.",
             ],
@@ -499,9 +499,9 @@ export const module6Lessons: Lesson[] = [
           {
             type: "list",
             items: [
-              "Background and setting — ensure your background is professional: a plain wall, a neutral office background, or a professional virtual background (available in Teams and Zoom). Remove visible clutter, personal items, and anything in the frame that does not belong in a professional setting. Patient intake paperwork, medical records, or any PHI must never be visible in your video background.",
+              "Background and setting — ensure your background is professional: a plain wall, a neutral office background, or a professional virtual background (available in Teams and Zoom). Remove visible clutter, personal items, and anything in the frame that does not belong in a professional setting. Customer intake paperwork, job files, or any PHI must never be visible in your video background.",
               "Lighting — you should be facing a light source, not sitting with a window behind you (backlit backgrounds make you appear as a dark silhouette). A desk lamp positioned in front of you and slightly above eye level produces flattering, professional lighting. Ring lights provide excellent even lighting for regular video meeting participants.",
-              "Mute when not speaking — background office noise (phones ringing, doors closing, patient conversations) is amplified through microphones in ways that disrupt the meeting for everyone else. When not actively speaking, keep yourself muted. In Teams, press Ctrl+Shift+M to turn your mic on or off, or turn on Settings › Privacy › Keyboard shortcut to unmute and then hold Ctrl+Spacebar to talk while you are muted.",
+              "Mute when not speaking — background office noise (phones ringing, doors closing, customer conversations) is amplified through microphones in ways that disrupt the meeting for everyone else. When not actively speaking, keep yourself muted. In Teams, press Ctrl+Shift+M to turn your mic on or off, or turn on Settings › Privacy › Keyboard shortcut to unmute and then hold Ctrl+Spacebar to talk while you are muted.",
               "Camera position and composure — look at the camera, not at your own video on screen — eye contact in video calls is created by looking at the camera, not at the participant's face. Sit upright, not reclined. Show your face clearly — do not sit so far from the camera that participants cannot read your expression.",
             ],
           },
@@ -519,7 +519,7 @@ export const module6Lessons: Lesson[] = [
             items: [
               "Scheduling a Teams meeting — in the new Outlook, go to Calendar, select New event, and turn on the Teams meeting toggle next to the title; in classic Outlook, create a Meeting and select Teams Meeting. You can also use New event in the Teams calendar. Add attendees, set the date and time, add an agenda, and send. Recipients receive a calendar invitation with a Join button that opens the Teams meeting at the scheduled time.",
               "Meeting controls during the call — as a host or presenter, you can: mute all participants (to stop background noise during a presentation), manage the participant list (People in Teams, Participants in Zoom), share your screen (Share › choose a window or your screen), and record the meeting (in Teams, More › Record › Confirm; in Zoom, Record), telling participants first as required by policy and law.",
-              "Screen sharing — press the Share button in Teams or Zoom to share your entire screen or a specific window. Best practice: share a specific window (not your entire screen) to avoid accidentally showing other open content. Before sharing, close any tabs or windows that should not be visible, and check that no patient records or PHI are open.",
+              "Screen sharing — press the Share button in Teams or Zoom to share your entire screen or a specific window. Best practice: share a specific window (not your entire screen) to avoid accidentally showing other open content. Before sharing, close any tabs or windows that should not be visible, and check that no customer records or PHI are open.",
             ],
           },
         ],
@@ -530,7 +530,7 @@ export const module6Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "Video calls that involve patient care discussions — such as telehealth appointments or case consultations — must meet HIPAA requirements. During the COVID-19 public health emergency, HHS temporarily allowed everyday video apps such as FaceTime for telehealth, but that flexibility ended in 2023 (with a transition period through August 9, 2023). Patient video visits now belong on a platform the practice has approved, from a vendor that signs a HIPAA business associate agreement (BAA) with the practice. Harborline Builders uses an approved telehealth platform for patient-facing video sessions. For internal staff meetings, standard Teams or Zoom is acceptable. Always confirm which platform is appropriate for the type of meeting before scheduling.",
+            text: "Video calls that involve customer care discussions — such as telehealth appointments or case consultations — must meet HIPAA requirements. During the COVID-19 public health emergency, HHS temporarily allowed everyday video apps such as FaceTime for telehealth, but that flexibility ended in 2023 (with a transition period through August 9, 2023). Customer video visits now belong on a platform the practice has approved, from a vendor that signs a HIPAA business associate agreement (BAA) with the practice. Harborline Builders uses an approved telehealth platform for customer-facing video sessions. For internal staff meetings, standard Teams or Zoom is acceptable. Always confirm which platform is appropriate for the type of meeting before scheduling.",
           },
         ],
       },
@@ -539,7 +539,7 @@ export const module6Lessons: Lesson[] = [
         blocks: [
           {
             type: "tip",
-            text: "AI Task: Ask ChatGPT — 'Create a Video Meeting Preparation Checklist for medical office staff. Include sections for: hardware check (camera, microphone, speakers), environment check (background, lighting, noise), platform check (software updated, settings configured), and conduct reminders (mute, camera position, screen sharing safety). Format it as a printable checklist.' Customize and print the checklist for use before every video meeting.",
+            text: "AI Task: Ask ChatGPT — 'Create a Video Meeting Preparation Checklist for construction office staff. Include sections for: hardware check (camera, microphone, speakers), environment check (background, lighting, noise), platform check (software updated, settings configured), and conduct reminders (mute, camera position, screen sharing safety). Format it as a printable checklist.' Customize and print the checklist for use before every video meeting.",
           },
         ],
       },
@@ -548,11 +548,11 @@ export const module6Lessons: Lesson[] = [
         blocks: [
           {
             type: "knowledge-check",
-            question: "During a video meeting with a referring physician's office, your phone rings loudly in the background. What should you have done to prevent this?",
+            question: "During a video meeting with a referring estimator's office, your phone rings loudly in the background. What should you have done to prevent this?",
             options: [
               "Used a different video platform",
               "Set your phone to silent or Do Not Disturb before joining the meeting, and used a headset to prevent microphone pickup of background noise",
-              "Asked the physician to mute their microphone",
+              "Asked the estimator to mute their microphone",
               "Recorded the meeting for review later",
             ],
             correctIndex: 1,

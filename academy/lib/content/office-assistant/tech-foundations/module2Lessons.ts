@@ -14,7 +14,7 @@ export const module2Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "A new patient at Harborline Builders filled out paperwork that needs to be scanned and saved to the correct folder on the network drive. A billing invoice arrived by email and needs to be downloaded into the Billing folder for this month. And a staff member accidentally saved a file to the Desktop instead of the proper network location. All three tasks require you to understand how files, folders, and drives work — and this lesson gives you exactly that foundation.",
+            text: "A new customer at Harborline Builders filled out paperwork that needs to be scanned and saved to the correct folder on the network drive. A billing invoice arrived by email and needs to be downloaded into the Billing folder for this month. And a staff member accidentally saved a file to the Desktop instead of the proper network location. All three tasks require you to understand how files, folders, and drives work — and this lesson gives you exactly that foundation.",
           },
         ],
       },
@@ -28,9 +28,9 @@ export const module2Lessons: Lesson[] = [
           {
             type: "list",
             items: [
-              "Every file has a name and an extension — the extension is the three or four letters after the period in the file name, and it tells Windows (and you) what type of data the file contains. .docx is a Word document. .xlsx is an Excel spreadsheet. .pdf is a PDF document. .jpg is a photo. .mp4 is a video. At a medical office, you will work primarily with .docx, .xlsx, .pdf, and scanned image files (.pdf or .tif from the scanner).",
-              "File names should be descriptive and consistent — a file named 'Document1' or 'Scan001.pdf' is nearly impossible to find later. A file named 'Rodriguez_Maria_NewPatient_Intake_2025-05.pdf' is immediately identifiable by anyone who needs it. Good file naming is a professional habit that saves significant time during records retrieval.",
-              "File size matters for storage and email — small text documents (.docx files) are typically 20–100 KB. PDFs with scanned images can be 1–5 MB each. Photos are usually 2–8 MB. Large files take longer to open, save, and email. When a scanned patient form is unexpectedly large, it is usually because the scanner was set to too high a resolution — 200–300 DPI is appropriate for office documents.",
+              "Every file has a name and an extension — the extension is the three or four letters after the period in the file name, and it tells Windows (and you) what type of data the file contains. .docx is a Word document. .xlsx is an Excel spreadsheet. .pdf is a PDF document. .jpg is a photo. .mp4 is a video. At a construction office, you will work primarily with .docx, .xlsx, .pdf, and scanned image files (.pdf or .tif from the scanner).",
+              "File names should be descriptive and consistent — a file named 'Document1' or 'Scan001.pdf' is nearly impossible to find later. A file named 'Rodriguez_Maria_NewCustomer_Intake_2025-05.pdf' is immediately identifiable by anyone who needs it. Good file naming is a professional habit that saves significant time during records retrieval.",
+              "File size matters for storage and email — small text documents (.docx files) are typically 20–100 KB. PDFs with scanned images can be 1–5 MB each. Photos are usually 2–8 MB. Large files take longer to open, save, and email. When a scanned customer form is unexpectedly large, it is usually because the scanner was set to too high a resolution — 200–300 DPI is appropriate for office documents.",
               "Hidden files and system files exist on every computer but are not visible by default — they are hidden to prevent accidental deletion. You should never need to access hidden files in a normal office workflow. If you search for a file and cannot find it, check that you are looking in the right folder rather than assuming the file is hidden.",
             ],
           },
@@ -46,10 +46,10 @@ export const module2Lessons: Lesson[] = [
           {
             type: "list",
             items: [
-              "Think of folder structure like a physical filing cabinet — the drives are the cabinet, the top-level folders are the drawers, and subfolders are the hanging folders and manila folders inside. At Harborline Builders, the network drive might be organized as: Network Drive (Z:) > Patient Files > 2025 > January > Rodriguez_Maria. Every level of that hierarchy serves a navigation purpose.",
+              "Think of folder structure like a physical filing cabinet — the drives are the cabinet, the top-level folders are the drawers, and subfolders are the hanging folders and manila folders inside. At Harborline Builders, the network drive might be organized as: Network Drive (Z:) > Customer Files > 2025 > January > Rodriguez_Maria. Every level of that hierarchy serves a navigation purpose.",
               "Nesting too deep creates friction — a folder structure that is more than four or five levels deep becomes difficult to navigate. If you find yourself clicking through seven subfolders to reach a file, the structure has become too granular. A good rule is: if you can describe the path in one clear sentence, the structure is about right.",
-              "Top-level folders should reflect major categories of work — for a medical office, top-level folders might be: Patient Files, Billing, Staff, Vendor Contracts, Policies & Procedures, and Marketing. Everything else lives inside these categories. Do not create new top-level folders without discussing with your supervisor — shared drives require organizational agreement to stay consistent.",
-              "Subfolder naming conventions should match parent folders — if patient file folders are named 'LastName_FirstName,' subfolder names should follow a consistent pattern too. Inconsistency makes search and sorting harder. Agree on naming conventions with your team before creating a new folder hierarchy.",
+              "Top-level folders should reflect major categories of work — for a construction office, top-level folders might be: Customer Files, Billing, Staff, Vendor Contracts, Policies & Procedures, and Marketing. Everything else lives inside these categories. Do not create new top-level folders without discussing with your supervisor — shared drives require organizational agreement to stay consistent.",
+              "Subfolder naming conventions should match parent folders — if customer file folders are named 'LastName_FirstName,' subfolder names should follow a consistent pattern too. Inconsistency makes search and sorting harder. Agree on naming conventions with your team before creating a new folder hierarchy.",
             ],
           },
         ],
@@ -64,29 +64,29 @@ export const module2Lessons: Lesson[] = [
           {
             type: "list",
             items: [
-              "Local drives (C: drive) store files on your own computer — files saved here are only accessible from your workstation. This is appropriate for personal notes, draft documents you have not finished, or temporary files. It is NOT appropriate for patient records, billing files, or any file that needs to be accessed by a colleague or survive if your computer fails. At Harborline Builders, saving patient records locally is also a potential HIPAA violation.",
-              "Network drives (mapped drives like Z: or P:) store files on a central server — any authorized staff member can access them from their own workstation. Files here are typically backed up automatically by IT. This is the correct location for all practice-related documents: patient files, billing records, staff communications, and templates. Always confirm with your supervisor which network drive is the correct location for a new type of file.",
-              "Cloud storage (OneDrive, SharePoint) works like a network drive but is accessible from anywhere with an internet connection — it is increasingly common in medical offices that use Microsoft 365. OneDrive files sync automatically between your computer and the cloud, so you can work on a document from home or on a different workstation if needed. In an office with proper IT setup, the network drive and OneDrive may be the same location — SharePoint drives can be mapped like network drives.",
+              "Local drives (C: drive) store files on your own computer — files saved here are only accessible from your workstation. This is appropriate for personal notes, draft documents you have not finished, or temporary files. It is NOT appropriate for customer records, billing files, or any file that needs to be accessed by a colleague or survive if your computer fails. At Harborline Builders, saving customer records locally is also a potential HIPAA violation.",
+              "Network drives (mapped drives like Z: or P:) store files on a central server — any authorized staff member can access them from their own workstation. Files here are typically backed up automatically by IT. This is the correct location for all practice-related documents: customer files, billing records, staff communications, and templates. Always confirm with your supervisor which network drive is the correct location for a new type of file.",
+              "Cloud storage (OneDrive, SharePoint) works like a network drive but is accessible from anywhere with an internet connection — it is increasingly common in construction offices that use Microsoft 365. OneDrive files sync automatically between your computer and the cloud, so you can work on a document from home or on a different workstation if needed. In an office with proper IT setup, the network drive and OneDrive may be the same location — SharePoint drives can be mapped like network drives.",
             ],
           },
           {
             type: "drag-drop",
             mode: "sort",
             title: "Where can a scanned intake form go?",
-            prompt: "Sort each storage location: is it an approved place for patient documents at Harborline Builders, or never for patient documents?",
+            prompt: "Sort each storage location: is it an approved place for customer documents at Harborline Builders, or never for customer documents?",
             buckets: [
-              { id: "ok", label: "Approved for patient documents" },
-              { id: "no", label: "Never for patient documents" },
+              { id: "ok", label: "Approved for customer documents" },
+              { id: "no", label: "Never for customer documents" },
             ],
             items: [
-              { id: "net", text: "The company's network drive (Patient Files folder)", bucket: "ok" },
+              { id: "net", text: "The company's network drive (Customer Files folder)", bucket: "ok" },
               { id: "sp", text: "The company's Microsoft 365 SharePoint or OneDrive set up by IT", bucket: "ok" },
               { id: "desk", text: "Your Desktop on the local C: drive", bucket: "no" },
               { id: "usb", text: "Your personal USB flash drive", bucket: "no" },
               { id: "pcloud", text: "Your personal Google Drive, Dropbox, or iCloud", bucket: "no" },
               { id: "pmail", text: "Your personal email account", bucket: "no" },
             ],
-            explanation: "Patient records belong only in locations the practice controls, backs up, and protects. Local drives, personal devices, and personal accounts are not covered by the company's safeguards.",
+            explanation: "Customer records belong only in locations the practice controls, backs up, and protects. Local drives, personal devices, and personal accounts are not covered by the company's safeguards.",
           },
         ],
       },
@@ -96,7 +96,7 @@ export const module2Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "Never save patient records, insurance information, or any Protected Health Information to your local C: drive, personal USB drive, personal cloud account (personal Google Drive, Dropbox, iCloud), or personal email. These locations are not backed up by IT, not monitored for security, and not covered by the clinic's HIPAA safeguards. If the practice is ever audited for a HIPAA breach, files in unauthorized locations are a serious compliance violation. When in doubt about where to save a file, ask your supervisor before saving — not after.",
+            text: "Never save customer records, insurance information, or any Protected Health Information to your local C: drive, personal USB drive, personal cloud account (personal Google Drive, Dropbox, iCloud), or personal email. These locations are not backed up by IT, not monitored for security, and not covered by the office's HIPAA safeguards. If the practice is ever audited for a HIPAA breach, files in unauthorized locations are a serious compliance violation. When in doubt about where to save a file, ask your supervisor before saving — not after.",
           },
         ],
       },
@@ -105,7 +105,7 @@ export const module2Lessons: Lesson[] = [
         blocks: [
           {
             type: "tip",
-            text: "AI Task: Ask ChatGPT — 'Design a professional folder structure for a small medical office's shared network drive. The practice has 3 providers, handles billing, employs front desk and clinical staff, and stores patient documents, scanned intake forms, and billing records. Create a folder tree with up to 4 levels deep and suggest a file naming convention for patient documents.' Compare the suggested structure to the one your office uses and identify any improvements.",
+            text: "AI Task: Ask ChatGPT — 'Design a professional folder structure for a small construction office's shared network drive. The practice has 3 estimators, handles billing, employs front desk and field staff, and stores customer documents, scanned intake forms, and billing records. Create a folder tree with up to 4 levels deep and suggest a file naming convention for customer documents.' Compare the suggested structure to the one your office uses and identify any improvements.",
           },
         ],
       },
@@ -114,12 +114,12 @@ export const module2Lessons: Lesson[] = [
         blocks: [
           {
             type: "knowledge-check",
-            question: "A newly scanned patient intake form needs to be saved for the patient's record. Where should it be saved?",
+            question: "A newly scanned customer intake form needs to be saved for the customer's record. Where should it be saved?",
             options: [
               "The C: drive (local storage) for fastest access",
               "The Desktop for easy access",
               "Your personal OneDrive or Google Drive for safekeeping",
-              "The designated network drive folder for patient records",
+              "The designated network drive folder for customer records",
             ],
             correctIndex: 3,
           },
@@ -129,7 +129,7 @@ export const module2Lessons: Lesson[] = [
     challenge: [
       {
         type: "paragraph",
-        text: "Build a practice folder structure and apply consistent file naming conventions. Use made-up patient names only.",
+        text: "Build a practice folder structure and apply consistent file naming conventions. Use made-up customer names only.",
       },
       {
         type: "callout",
@@ -140,8 +140,8 @@ export const module2Lessons: Lesson[] = [
         type: "list",
         ordered: true,
         items: [
-          "In your Documents folder, create a top-level folder named \"Harborline Builders Practice Drive\". Inside it, create four folders: Patient Files, Billing, Staff, and Policies.",
-          "Inside Patient Files, create folders for last year and this year (2025 and 2026 in the Challenge Lab). Inside this year's folder, create a folder for each of the first three months: January, February, and March.",
+          "In your Documents folder, create a top-level folder named \"Harborline Builders Practice Drive\". Inside it, create four folders: Customer Files, Billing, Staff, and Policies.",
+          "Inside Customer Files, create folders for last year and this year (2025 and 2026 in the Challenge Lab). Inside this year's folder, create a folder for each of the first three months: January, February, and March.",
           "Create three blank Word documents (New › Microsoft Word Document) with names that follow the convention LastName_FirstName_DocumentType_YYYY-MM, one in each month's folder, for example Rivera_Ana_Intake_2026-01 in January.",
           "In File Explorer, expand the Harborline Builders Practice Drive folder in the navigation pane so the whole folder tree shows.",
         ],
@@ -234,7 +234,7 @@ export const module2Lessons: Lesson[] = [
               "Sending files to the Recycle Bin is the default delete — select the file and press Delete (or right-click > Delete). The file is moved to the Recycle Bin and is NOT immediately deleted. You can restore it from the Recycle Bin at any time until the Recycle Bin is emptied. This is your safety net for accidental deletions.",
               "Permanently deleting files bypasses the Recycle Bin — press Shift+Delete to delete a file without sending it to the Recycle Bin first. Only use Shift+Delete when you are completely certain you want the file gone immediately. For routine file cleanup, always use the normal Delete key so the Recycle Bin provides a recovery window.",
               "Empty the Recycle Bin deliberately, not automatically — right-click the Recycle Bin icon on the Desktop and choose 'Empty Recycle Bin' when you are sure none of the files inside are needed. Never set Windows to auto-empty the Recycle Bin on a schedule if you manage important files, because an accidental deletion discovered the next day cannot be recovered from an emptied Recycle Bin without IT backup restoration.",
-              "For patient records, deleting files may require authorization — at Harborline Builders, you should never permanently delete patient records without explicit supervisor authorization, even if the records appear to be duplicates. Patient records may have legal retention requirements. If you are unsure whether a file should be deleted, archive it in a 'Review for Deletion' folder and consult your supervisor.",
+              "For customer records, deleting files may require authorization — at Harborline Builders, you should never permanently delete customer records without explicit supervisor authorization, even if the records appear to be duplicates. Customer records may have legal retention requirements. If you are unsure whether a file should be deleted, archive it in a 'Review for Deletion' folder and consult your supervisor.",
             ],
           },
         ],
@@ -254,7 +254,7 @@ export const module2Lessons: Lesson[] = [
         blocks: [
           {
             type: "tip",
-            text: "AI Task: Ask ChatGPT — 'I need to archive all files from January–March 2024 on a shared medical office network drive without disrupting current access. What is the safest step-by-step process, and what should I communicate to my colleagues before and after?' Use the response to plan a real archiving task you need to do at your office.",
+            text: "AI Task: Ask ChatGPT — 'I need to archive all files from January–March 2024 on a shared construction office network drive without disrupting current access. What is the safest step-by-step process, and what should I communicate to my colleagues before and after?' Use the response to plan a real archiving task you need to do at your office.",
           },
         ],
       },
@@ -316,7 +316,7 @@ export const module2Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "A provider at Harborline Builders needs the consultation notes from a patient visit in September. It is now May. The file could be on the network drive, in Outlook, or on a backup. You have three minutes to find it before the provider's next appointment. Without knowing how to search effectively — and without a consistent naming convention for the file — you are guessing. With the right search skills and naming system, you find it in 30 seconds.",
+            text: "An estimator at Harborline Builders needs the consultation notes from a customer visit in September. It is now May. The file could be on the network drive, in Outlook, or on a backup. You have three minutes to find it before the estimator's next appointment. Without knowing how to search effectively — and without a consistent naming convention for the file — you are guessing. With the right search skills and naming system, you find it in 30 seconds.",
           },
         ],
       },
@@ -330,7 +330,7 @@ export const module2Lessons: Lesson[] = [
           {
             type: "list",
             items: [
-              "The File Explorer search bar (top-right corner) searches the current folder and all subfolders for files matching your search term. Type any part of the file name, and results appear in real time. This is best when you know roughly where the file is — for example, searching inside the Patient Files folder for a specific patient's last name.",
+              "The File Explorer search bar (top-right corner) searches the current folder and all subfolders for files matching your search term. Type any part of the file name, and results appear in real time. This is best when you know roughly where the file is — for example, searching inside the Customer Files folder for a specific customer's last name.",
               "Windows search (the Search box on the taskbar, or Windows logo key + S) searches your computer's apps, settings, and indexed files at once. Type the file name or a word you remember from the file. Results are grouped by type (apps, settings, documents), and the best match appears at the top with Open file location next to it. This is fastest when you have no idea where the file is saved.",
               "Sorting search results adds precision — the results list shows Date modified, Type, Size, and the folder each file is in. If you search for 'Rodriguez' and get 50 results, select the Date modified column heading to bring the most recent files to the top, or Type to group PDFs together. This is an underused habit that speeds up document retrieval in large shared drives.",
               "Searching inside files: Windows keeps a search index, and for files with text it indexes their contents too, so a word you remember from inside a document can find it. By default (the Classic setting) the index covers your Documents, Pictures, and Music folders and the desktop; locations outside the index are searched more slowly. To find emails that mention a topic, use the search box in Outlook instead.",
@@ -348,7 +348,7 @@ export const module2Lessons: Lesson[] = [
           {
             type: "list",
             items: [
-              "Include identifying information first — the most important identifiers should appear at the start of the file name so they are visible even when file names are truncated. For patient documents, last name first: 'Rodriguez_Maria_' makes all documents for this patient sort together alphabetically and appear in the name when the full name is cut off in a column view.",
+              "Include identifying information first — the most important identifiers should appear at the start of the file name so they are visible even when file names are truncated. For customer documents, last name first: 'Rodriguez_Maria_' makes all documents for this customer sort together alphabetically and appear in the name when the full name is cut off in a column view.",
               "Include a date in YYYY-MM-DD or YYYY-MM format at the end — dates in this format sort chronologically when files are sorted alphabetically, because year comes before month and month before day. A file named 'Rodriguez_Maria_Intake_2025-05' will automatically appear above 'Rodriguez_Maria_Intake_2025-06' in alphabetical sort, giving you natural chronological order without extra effort.",
               "Include the document type — what kind of document is it? Intake, ConsultNotes, LabResult, Invoice, Contract, Policy. Adding the document type in the middle of the name makes file lists scannable at a glance. 'Smith_James_LabResult_2025-03' is immediately recognizable without opening it.",
               "Avoid vague names — 'Final,' 'Updated,' 'New,' 'Revised,' and 'v2' are temporary labels that become meaningless over time. If a document goes through multiple revisions, use dates to distinguish versions: 'PolicyHandbook_2025-01' is clearer than 'PolicyHandbook_Final_v2.' When a final approved version replaces a draft, delete or archive the draft rather than keeping both with confusing names.",
@@ -368,7 +368,7 @@ export const module2Lessons: Lesson[] = [
             type: "list",
             items: [
               "Sort by Date modified to find recently changed files — in Details view, select the Date modified column heading (or choose Sort › Date modified on the command bar). Select it again to reverse the order. The most recently saved file appears at the top, which is useful when you know you just worked on something but cannot remember exactly what it was named.",
-              "Sort by Name for alphabetical browsing — this is the most useful sort when looking for a specific patient's files in a folder organized by last name. Alphabetical sort with consistent naming means you can scan to 'R' for Rodriguez in seconds.",
+              "Sort by Name for alphabetical browsing — this is the most useful sort when looking for a specific customer's files in a folder organized by last name. Alphabetical sort with consistent naming means you can scan to 'R' for Rodriguez in seconds.",
               "Group files by type to distinguish documents from spreadsheets from PDFs at a glance — right-click an empty area of the folder and choose Group by > Type. All PDFs appear together, all Word documents together, making it easy to find a specific format when you know you are looking for, for example, a PDF form.",
             ],
           },
@@ -383,14 +383,14 @@ export const module2Lessons: Lesson[] = [
             ],
             items: [
               { id: "g1", text: "Rivera_Ana_Intake_2026-01.pdf", bucket: "good" },
-              { id: "g2", text: "Chen_David_Referral_2026-02.docx", bucket: "good" },
+              { id: "g2", text: "Chen_David_WorkOrder_2026-02.docx", bucket: "good" },
               { id: "g3", text: "Okafor_Grace_LabResult_2026-03.pdf", bucket: "good" },
               { id: "b1", text: "scan0042.pdf", bucket: "bad" },
               { id: "b2", text: "intake final v2.docx", bucket: "bad" },
               { id: "b3", text: "Ana Rivera diabetes followup.docx", bucket: "bad" },
               { id: "b4", text: "Rivera_Ana_Intake_Jan.pdf", bucket: "bad" },
             ],
-            explanation: "Good names start with the patient's last and first name, say what the document is, and end with a sortable YYYY-MM date. A diagnosis in a file name exposes clinical information to anyone who can see the folder, and words like Jan or final do not sort or age well.",
+            explanation: "Good names start with the customer's last and first name, say what the document is, and end with a sortable YYYY-MM date. A diagnosis in a file name exposes clinical information to anyone who can see the folder, and words like Jan or final do not sort or age well.",
           },
         ],
       },
@@ -400,7 +400,7 @@ export const module2Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "File names on a shared network drive are visible to all staff with access to that folder. Never include sensitive clinical details in a file name — for example, 'Rodriguez_Maria_HIVPositive_2025.docx' is a HIPAA violation in the file name alone. File names should identify the document (patient, date, type) without revealing clinical content. Keep clinical details inside the document, where access is controlled, not in the file name where it is visible to anyone who can see the folder listing.",
+            text: "File names on a shared network drive are visible to all staff with access to that folder. Never include sensitive clinical details in a file name — for example, 'Rodriguez_Maria_HIVPositive_2025.docx' is a HIPAA violation in the file name alone. File names should identify the document (customer, date, type) without revealing clinical content. Keep clinical details inside the document, where access is controlled, not in the file name where it is visible to anyone who can see the folder listing.",
           },
         ],
       },
@@ -409,7 +409,7 @@ export const module2Lessons: Lesson[] = [
         blocks: [
           {
             type: "tip",
-            text: "AI Task: Ask ChatGPT — 'Create a comprehensive file naming convention guide for a small medical office's shared network drive. Include separate conventions for patient documents, billing records, staff files, and vendor contracts. Each convention should be clear enough that any new employee could follow it on their first day.' Bring the guide to your supervisor and discuss whether it matches your current office convention or could be adopted as an improvement.",
+            text: "AI Task: Ask ChatGPT — 'Create a comprehensive file naming convention guide for a small construction office's shared network drive. Include separate conventions for customer documents, billing records, staff files, and vendor contracts. Each convention should be clear enough that any new employee could follow it on their first day.' Bring the guide to your supervisor and discuss whether it matches your current office convention or could be adopted as an improvement.",
           },
         ],
       },
@@ -418,11 +418,11 @@ export const module2Lessons: Lesson[] = [
         blocks: [
           {
             type: "knowledge-check",
-            question: "Which file name follows professional naming conventions for a patient intake form?",
+            question: "Which file name follows professional naming conventions for a customer intake form?",
             options: [
               "intake final.docx",
               "Rodriguez_Maria_IntakeForm_2025-05.pdf",
-              "New Patient - Maria - HIVTest - 2025.pdf",
+              "New Customer - Maria - HIVTest - 2025.pdf",
               "ScanDocument042.pdf",
             ],
             correctIndex: 1,
@@ -438,16 +438,16 @@ export const module2Lessons: Lesson[] = [
       {
         type: "callout",
         variant: "info",
-        text: "On your own computer, use the practice drive you built in the earlier lessons. On a school computer, do the steps in the Challenge Lab below, where the drive already holds a patient's carelessly named files for you to fix.",
+        text: "On your own computer, use the practice drive you built in the earlier lessons. On a school computer, do the steps in the Challenge Lab below, where the drive already holds a customer's carelessly named files for you to fix.",
       },
       {
         type: "list",
         ordered: true,
         items: [
-          "In Details view, rename any files that do not follow the convention LastName_FirstName_DocumentType_YYYY-MM. In the Challenge Lab, fix Ana Rivera's \"rivera intake\" (January) and \"scan0042\" (her insurance card, February).",
+          "In Details view, rename any files that do not follow the convention LastName_FirstName_DocumentType_YYYY-MM. In the Challenge Lab, fix Ana Rivera's \"rivera intake\" (January) and \"scan0042\" (her signed contract, February).",
           "Create two new text documents (New › Text Document) with correctly formatted names in two different folders, for example Rivera_Ana_VisitNotes_2026-03 in March and Rivera_Ana_PaymentPlan_2026-03 in Billing.",
-          "Open the Harborline Builders Practice Drive folder and use the File Explorer search box to search for one patient's last name. Notice that files from several folders appear in one list.",
-          "Sort the results by Date modified, then by Name. Write a one-sentence note on which sort is more useful for finding a patient's most recent document.",
+          "Open the Harborline Builders Practice Drive folder and use the File Explorer search box to search for one customer's last name. Notice that files from several folders appear in one list.",
+          "Sort the results by Date modified, then by Name. Write a one-sentence note on which sort is more useful for finding a customer's most recent document.",
         ],
       },
       {
@@ -504,7 +504,7 @@ export const module2Lessons: Lesson[] = [
             type: "list",
             items: [
               "Archive on a schedule — at the end of each month or quarter, move all closed or completed files from the active working folders into an Archive folder organized by year and month. This keeps working folders showing only current, active documents and reduces search time dramatically.",
-              "Do not archive and delete at the same time — when moving files to an archive, leave them in the archive for at least 90 days before considering deletion, in case they are needed for a follow-up task, audit, or records request. Patient records have legal retention periods: the HIPAA Privacy Rule itself does not set how long medical records must be kept, but state laws generally do, and your practice's records policy follows them. Never delete patient records without explicit authorization from your supervisor and confirmation of the retention requirements.",
+              "Do not archive and delete at the same time — when moving files to an archive, leave them in the archive for at least 90 days before considering deletion, in case they are needed for a follow-up task, audit, or records request. Customer records have legal retention periods: the HIPAA Privacy Rule itself does not set how long job files must be kept, but state laws generally do, and your practice's records policy follows them. Never delete customer records without explicit authorization from your supervisor and confirmation of the retention requirements.",
               "Identify and remove duplicates regularly — search for files with the same or very similar names in the same folder. If you find duplicates, confirm which is the latest version before deleting the others. A monthly 10-minute housekeeping session prevents the accumulation of hundreds of duplicate files that slow down search and create confusion.",
               "Empty deleted items regularly — the Recycle Bin (on the desktop) and Deleted Items folder (in Outlook) accumulate deleted content until manually emptied. Empty the Recycle Bin monthly after confirming you do not need any of its contents. In classic Outlook for Windows, you can have Deleted Items emptied automatically when Outlook closes: File > Options > Advanced > 'Empty Deleted Items folders when exiting Outlook.'",
             ],
@@ -534,7 +534,7 @@ export const module2Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "Proper file management at a medical office is not just an organizational preference — it is a compliance requirement. HIPAA requires that patient records be stored securely and be accessible only to authorized staff for as long as the practice keeps them, and state law sets how long they must be kept. Poor file management that results in lost patient records, unauthorized access, or accidental deletion is a potential compliance violation with serious legal consequences. Treat every patient file you manage with the same care you would expect your own medical records to receive.",
+            text: "Proper file management at a construction office is not just an organizational preference — it is a compliance requirement. HIPAA requires that customer records be stored securely and be accessible only to authorized staff for as long as the practice keeps them, and state law sets how long they must be kept. Poor file management that results in lost customer records, unauthorized access, or accidental deletion is a potential compliance violation with serious legal consequences. Treat every customer file you manage with the same care you would expect your own job files to receive.",
           },
         ],
       },
@@ -543,7 +543,7 @@ export const module2Lessons: Lesson[] = [
         blocks: [
           {
             type: "tip",
-            text: "AI Task: Ask ChatGPT — 'Write a one-page File Management Guide for new front desk staff at a small medical office. It should cover: where to save files (network drive vs. local), our file naming convention (LastName_FirstName_DocumentType_YYYY-MM), when to archive old files, how to handle duplicates, and a reminder about not saving patient files to personal storage. Format it as a simple numbered list that can be printed and kept at the desk.' Review and customize the output to match your actual office's systems.",
+            text: "AI Task: Ask ChatGPT — 'Write a one-page File Management Guide for new front desk staff at a small construction office. It should cover: where to save files (network drive vs. local), our file naming convention (LastName_FirstName_DocumentType_YYYY-MM), when to archive old files, how to handle duplicates, and a reminder about not saving customer files to personal storage. Format it as a simple numbered list that can be printed and kept at the desk.' Review and customize the output to match your actual office's systems.",
           },
         ],
       },

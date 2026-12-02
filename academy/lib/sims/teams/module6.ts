@@ -6,8 +6,8 @@ import { TODAY, cmd, doc, harborline, typeAll } from "./harborline";
 
 const TASKS: TeamsDoc["tasks"] = [
   { id: "t-1", title: "Restock intake clipboards", due: "10/21/2026", assigned: "Alex Morgan", plan: "Front Office" },
-  { id: "t-2", title: "Call Priya Shah's Friday patients", due: "10/22/2026", assigned: "Omar Haddad", plan: "Front Office" },
-  { id: "t-3", title: "Update the copay log", due: "10/23/2026", assigned: "Alex Morgan" },
+  { id: "t-2", title: "Call Priya Shah's Friday customers", due: "10/22/2026", assigned: "Omar Haddad", plan: "Front Office" },
+  { id: "t-3", title: "Update the trip fee log", due: "10/23/2026", assigned: "Alex Morgan" },
 ];
 
 function withLoop(d: TeamsDoc): TeamsDoc {
@@ -20,7 +20,7 @@ function withLoop(d: TeamsDoc): TeamsDoc {
             ...c,
             messages: [
               ...c.messages,
-              { id: "m-loop1", from: "p-maria", time: "9:12 AM", text: "Flu clinic supplies. Add anything we're missing:", loop: { kind: "Checklist", items: ["Gloves", "Bandages", "Sharps container"] } },
+              { id: "m-loop1", from: "p-maria", time: "9:12 AM", text: "Estimate day supplies. Add anything we're missing:", loop: { kind: "Checklist", items: ["Gloves", "Bandages", "Utility blades"] } },
             ],
           },
     ),
@@ -41,7 +41,7 @@ const LONG_POST = {
   from: "p-renee",
   time: "9:00 AM",
   subject: "New check-in privacy steps",
-  text: "Starting Monday, please follow these steps at check-in:\n1. Ask patients to confirm their date of birth quietly or on the tablet, not out loud.\n2. Turn the check-in screen away from the waiting room.\n3. Do not leave printed schedules on the counter.\n4. Lock your screen (Windows logo key + L) whenever you step away.",
+  text: "Starting Monday, please follow these steps at check-in:\n1. Ask customers to confirm their date of birth quietly or on the tablet, not out loud.\n2. Turn the check-in screen away from the showroom.\n3. Do not leave printed schedules on the counter.\n4. Lock your screen (Windows logo key + L) whenever you step away.",
   replies: [],
 };
 
@@ -119,7 +119,7 @@ export const teamsModule6Sims: Record<string, SimDefinition[]> = {
           steps: [cmd("chat.call", "audio", "chat:c-kevin", "Start the call from your chat with Kevin.")],
         },
         {
-          instruction: "Mute yourself while Kevin looks up the copay rule, then hang up.",
+          instruction: "Mute yourself while Kevin looks up the trip fee rule, then hang up.",
           hint: "Mic (Ctrl+Shift+M), then Leave.",
           steps: [
             cmd("av.mic", "off", "meeting:call-c-kevin", "Mute yourself in the call window."),
@@ -127,9 +127,9 @@ export const teamsModule6Sims: Record<string, SimDefinition[]> = {
           ],
         },
         {
-          instruction: "Send Kevin a written summary: “Confirmed: copays are collected at check-in.”",
+          instruction: "Send Kevin a written summary: “Confirmed: trip fees are collected at check-in.”",
           hint: "Type in your chat with Kevin and press Enter.",
-          steps: [typeAll("chat:c-kevin", "Confirmed: copays are collected at check-in.", ["copays", "check-in"])],
+          steps: [typeAll("chat:c-kevin", "Confirmed: trip fees are collected at check-in.", ["trip fees", "check-in"])],
         },
         {
           instruction: "In Calls, call Omar Haddad.",
@@ -149,9 +149,9 @@ export const teamsModule6Sims: Record<string, SimDefinition[]> = {
     {
       id: "teams-m6-apps-planner-and-approvals-1",
       app: "teams",
-      title: "Plan the flu clinic with Planner and Approvals",
+      title: "Plan the estimate day with Planner and Approvals",
       scenario:
-        "Saturday's flu clinic needs a few tasks tracked and a small purchase approved. Add Planner to your app bar, assign the tasks, check off what is done, and send Maria an approval request for the new printer roller.",
+        "Saturday's estimate day needs a few tasks tracked and a small purchase approved. Add Planner to your app bar, assign the tasks, check off what is done, and send Maria an approval request for the new printer roller.",
       fileName: "Microsoft Teams",
       minutes: 6,
       initial: doc(harborline({ tasks: TASKS, start: { view: "chat", conv: "c-maria" } })),
@@ -162,9 +162,9 @@ export const teamsModule6Sims: Record<string, SimDefinition[]> = {
           steps: [cmd("apps.pin", "planner", ["view:planner", "view:apps"], "Pin Planner: right-click it on the app bar, or use Pin on the Apps page.")],
         },
         {
-          instruction: "Open Planner. Add the task “Order flu clinic signage,” due Friday, October 23, and assign it to yourself (Alex Morgan).",
+          instruction: "Open Planner. Add the task “Order estimate day signage,” due Friday, October 23, and assign it to yourself (Alex Morgan).",
           hint: "In Planner (My Tasks), type the task in Add new task, choose the due date and Alex Morgan, and select Add.",
-          steps: [typeAll("planner:new", "Task: Order flu clinic signage\nDue: 10/23/2026\nAssigned to: Alex Morgan", ["task: order flu clinic signage", "due: 10/23/2026", "assigned to: alex morgan"])],
+          steps: [typeAll("planner:new", "Task: Order estimate day signage\nDue: 10/23/2026\nAssigned to: Alex Morgan", ["task: order estimate day signage", "due: 10/23/2026", "assigned to: alex morgan"])],
         },
         {
           instruction: "Add the task “Confirm volunteer list,” due Thursday, October 22, assigned to Tasha Greene.",
@@ -204,13 +204,13 @@ export const teamsModule6Sims: Record<string, SimDefinition[]> = {
           ],
         },
         {
-          instruction: "In Planner, add “Print flu clinic sign-in sheets,” due Friday, October 23, assigned to Omar Haddad.",
+          instruction: "In Planner, add “Print estimate day sign-in sheets,” due Friday, October 23, assigned to Omar Haddad.",
           hint: "Planner › Add new task › Fri 10/23 › Omar Haddad › Add.",
-          steps: [typeAll("planner:new", "Task: Print flu clinic sign-in sheets\nDue: 10/23/2026\nAssigned to: Omar Haddad", ["task: print flu clinic sign-in sheets", "due: 10/23/2026", "assigned to: omar haddad"])],
+          steps: [typeAll("planner:new", "Task: Print estimate day sign-in sheets\nDue: 10/23/2026\nAssigned to: Omar Haddad", ["task: print estimate day sign-in sheets", "due: 10/23/2026", "assigned to: omar haddad"])],
         },
         {
-          instruction: "Mark “Update the copay log” complete.",
-          hint: "Select the circle next to Update the copay log.",
+          instruction: "Mark “Update the trip fee log” complete.",
+          hint: "Select the circle next to Update the trip fee log.",
           steps: [cmd("planner.complete", "t-3", "planner", "Mark the task complete in Planner.")],
         },
         {
@@ -228,13 +228,13 @@ export const teamsModule6Sims: Record<string, SimDefinition[]> = {
       app: "teams",
       title: "Work together with Loop components",
       scenario:
-        "Maria sent a Loop checklist of flu clinic supplies, so everyone can add to one list instead of replying with separate messages. Add what is missing, then start a Loop component of your own.",
+        "Maria sent a Loop checklist of estimate day supplies, so everyone can add to one list instead of replying with separate messages. Add what is missing, then start a Loop component of your own.",
       fileName: "Microsoft Teams",
       minutes: 5,
       initial: doc(withLoop(harborline({ start: { view: "chat", conv: "c-maria" } }))),
       tasks: [
         {
-          instruction: "Add “Alcohol pads” to Maria's flu clinic supplies checklist.",
+          instruction: "Add “Alcohol pads” to Maria's estimate day supplies checklist.",
           hint: "In your chat with Maria, select Add an item in the Loop checklist, type Alcohol pads, and press Enter.",
           steps: [typeAll("loop:m-loop1", "Alcohol pads", ["alcohol pads"])],
         },
@@ -254,9 +254,9 @@ export const teamsModule6Sims: Record<string, SimDefinition[]> = {
           steps: [cmd("compose.loop", "Checklist", "chat:c-lunch", "Insert the Loop component in the Front Desk Lunch Orders chat."), typeAll("chat:c-lunch", "Friday lunch orders.", ["friday lunch orders"])],
         },
         {
-          instruction: "In your chat with Kevin Patel, send a Table Loop component with the message “Copay questions to review.”",
+          instruction: "In your chat with Kevin Patel, send a Table Loop component with the message “TripFee questions to review.”",
           hint: "Chat › Kevin Patel › Loop components › Table. Type the message and press Enter.",
-          steps: [cmd("compose.loop", "Table", "chat:c-kevin", "Insert the Loop component in your chat with Kevin."), typeAll("chat:c-kevin", "Copay questions to review.", ["copay questions"])],
+          steps: [cmd("compose.loop", "Table", "chat:c-kevin", "Insert the Loop component in your chat with Kevin."), typeAll("chat:c-kevin", "TripFee questions to review.", ["trip fee questions"])],
         },
       ],
     },
@@ -272,7 +272,7 @@ export const teamsModule6Sims: Record<string, SimDefinition[]> = {
       initial: doc(withLoop(harborline({ start: { view: "chat", conv: "c-maria" } }))),
       tasks: [
         {
-          instruction: "Add “Ice packs” to Maria's flu clinic supplies checklist.",
+          instruction: "Add “Ice packs” to Maria's estimate day supplies checklist.",
           hint: "In your chat with Maria, type in Add an item in the Loop checklist and press Enter.",
           steps: [typeAll("loop:m-loop1", "Ice packs", ["ice packs"])],
         },
@@ -308,9 +308,9 @@ export const teamsModule6Sims: Record<string, SimDefinition[]> = {
           steps: [cmd("msg.immersiveReader", "m-c2", "msg:m-c2", "Open Renee's post in Immersive Reader.")],
         },
         {
-          instruction: "Close Immersive Reader and reply to Renee's post: “Thanks, Renee. The check-in screen is turned away from the waiting room now.”",
+          instruction: "Close Immersive Reader and reply to Renee's post: “Thanks, Renee. The check-in screen is turned away from the showroom now.”",
           hint: "Select Close Immersive Reader (X). Then select Reply under Renee's post, type, and press Enter.",
-          steps: [typeAll("reply:m-c2", "Thanks, Renee. The check-in screen is turned away from the waiting room now.", ["check-in screen"])],
+          steps: [typeAll("reply:m-c2", "Thanks, Renee. The check-in screen is turned away from the showroom now.", ["check-in screen"])],
         },
         {
           instruction: "Change the Teams theme to Dark.",

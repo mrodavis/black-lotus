@@ -445,7 +445,7 @@ export const module3Lessons: Lesson[] = [
       },
       {
         src: "/images/office-assistant/module-3/spreadsheet-basics/slide-13.jpg",
-        alt: "Brooklyn Educational Opportunity Center — dedicated to providing accessible, high-quality digital skills training for the modern workplace",
+        alt: "Freeport Educational Opportunity Center — dedicated to providing accessible, high-quality digital skills training for the modern workplace",
       },
     ],
 
@@ -692,7 +692,7 @@ export const module3Lessons: Lesson[] = [
       },
       {
         src: "/images/office-assistant/module-3/build-tracking-sheet/slide-15.jpg",
-        alt: "Moving Forward — Next Up: Module 11: Scheduling & Meetings. Brooklyn Educational Opportunity Center: dedicated to providing accessible, high-quality digital skills training.",
+        alt: "Moving Forward — Next Up: Module 11: Scheduling & Meetings. Freeport Educational Opportunity Center: dedicated to providing accessible, high-quality digital skills training.",
       },
     ],
 

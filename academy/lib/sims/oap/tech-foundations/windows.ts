@@ -4,7 +4,7 @@ import { winDoc, type WebPage, type WinItem, type WinRoot } from "@/components/s
 /*
  * Tech Foundations sims that run in the Windows 11 engine.
  * Keys are "<moduleSlug>::<lessonSlug>". Scenarios use general office,
- * school and nonprofit settings (no medical records).
+ * school and nonprofit settings (no job files).
  */
 
 /* ------------------------------------------------------------------ */
@@ -1283,7 +1283,7 @@ export const windowsSims: Record<string, SimDefinition[]> = {
             nav: [{ text: "Security info", href: "mysignins.microsoft.com/security-info" }, { text: "Recent activity", href: "mysignins.microsoft.com/activity" }],
             blocks: [
               { t: "h1", text: "Recent activity" },
-              { t: "table", head: ["When", "Location", "App", "Result"], rows: [["Today 9:12 AM", "Brooklyn, New York, US", "Office 365", "Successful"], ["Yesterday 11:47 PM", "Unknown location, overseas", "Office 365", "Successful"], ["Yesterday 8:55 AM", "Brooklyn, New York, US", "Outlook", "Successful"]] },
+              { t: "table", head: ["When", "Location", "App", "Result"], rows: [["Today 9:12 AM", "Freeport, New York, US", "Office 365", "Successful"], ["Yesterday 11:47 PM", "Unknown location, overseas", "Office 365", "Successful"], ["Yesterday 8:55 AM", "Freeport, New York, US", "Outlook", "Successful"]] },
               { t: "p", text: "Don't recognize the overseas sign-in from yesterday at 11:47 PM?" },
               { t: "button", id: "not-me", text: "This wasn't me", style: "danger", toast: "Thanks. We'll ask you to change your password and secure the account." },
               { t: "hr" },
@@ -1461,7 +1461,7 @@ export const windowsSims: Record<string, SimDefinition[]> = {
       app: "windows",
       title: "Protect confidential client records",
       scenario:
-        "Maple Street Community Center keeps confidential client intake records. The privacy habits that protect patients in a medical office under HIPAA apply here too: keep records only in the restricted folder, remove stray copies, hide previews on the lock screen, and lock the screen whenever you step away.",
+        "Maple Street Community Center keeps confidential client intake records. The privacy habits that protect customers in a construction office under HIPAA apply here too: keep records only in the restricted folder, remove stray copies, hide previews on the lock screen, and lock the screen whenever you step away.",
       fileName: "Windows",
       minutes: 6,
       initial: winDoc({

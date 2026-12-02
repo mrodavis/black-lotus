@@ -222,7 +222,7 @@ export const labsWindowsSims: Record<string, SimDefinition[]> = {
         fs: pc({
           documents: [
             F("Program Check.txt", "10/20/2026 9:05 AM", "1 KB", { text: "Workstation program check\nProgram I don't recognize: \nStartup apps enabled: \nWindows Update status: \nWord memory use: \n" }),
-            F("Patient Reminder Letter.docx", "10/19/2026 3:40 PM", "28 KB", { text: "Harborline Builders\nAppointment reminder\nThis letter is a reminder of your upcoming appointment." }),
+            F("Customer Reminder Letter.docx", "10/19/2026 3:40 PM", "28 KB", { text: "Harborline Builders\nAppointment reminder\nThis letter is a reminder of your upcoming appointment." }),
           ],
         }),
         windows: [{ id: "notepad", app: "notepad", file: "Documents/Program Check.txt" }],
@@ -260,9 +260,9 @@ export const labsWindowsSims: Record<string, SimDefinition[]> = {
           steps: [note("Documents/Program Check.txt", "Updates available")],
         },
         {
-          instruction: "Open \"Patient Reminder Letter\" from Documents and save it.",
-          hint: "In File Explorer, open Documents and double-click Patient Reminder Letter. In Word, press Ctrl+S (or select Save at the top left).",
-          steps: [cmd("office.save", "Documents/Patient Reminder Letter.docx")],
+          instruction: "Open \"Customer Reminder Letter\" from Documents and save it.",
+          hint: "In File Explorer, open Documents and double-click Customer Reminder Letter. In Word, press Ctrl+S (or select Save at the top left).",
+          steps: [cmd("office.save", "Documents/Customer Reminder Letter.docx")],
         },
         {
           instruction: "With Word still open, find Word on Task Manager's Processes page. Type its Memory value after \"Word memory use:\" and save.",
@@ -280,7 +280,7 @@ export const labsWindowsSims: Record<string, SimDefinition[]> = {
       app: "windows",
       title: "Challenge Lab: Set up a comfortable, up-to-date workstation",
       scenario:
-        "You share the reception workstation at Harborline Builders. Make the screen easier to read, set up the headset you use for patient calls and test its microphone, enlarge the text, and handle the waiting Windows updates the way your supervisor asked: install now, restart after clinic hours.",
+        "You share the reception workstation at Harborline Builders. Make the screen easier to read, set up the headset you use for customer calls and test its microphone, enlarge the text, and handle the waiting Windows updates the way your supervisor asked: install now, restart after office hours.",
       fileName: "Windows",
       minutes: 7,
       initial: winDoc({
@@ -335,7 +335,7 @@ export const labsWindowsSims: Record<string, SimDefinition[]> = {
           steps: [cmd("update.install")],
         },
         {
-          instruction: "Schedule the restart for 6:00 PM today, after clinic hours.",
+          instruction: "Schedule the restart for 6:00 PM today, after office hours.",
           hint: "Settings › Windows Update › Schedule the restart. Pick a time: 6:00 PM, Pick a day: Today, then Schedule.",
           steps: [cmd("update.schedule", "Today 6:00 PM")],
         },
@@ -351,7 +351,7 @@ export const labsWindowsSims: Record<string, SimDefinition[]> = {
       app: "windows",
       title: "Challenge Lab: Build the Harborline Builders Practice Drive",
       scenario:
-        "Harborline Builders wants a practice version of its shared drive so new staff can learn the folder structure. Build it in Documents, then save three blank patient documents in the right monthly folders using the office naming convention LastName_FirstName_DocumentType_YYYY-MM.",
+        "Harborline Builders wants a practice version of its shared drive so new staff can learn the folder structure. Build it in Documents, then save three blank customer documents in the right monthly folders using the office naming convention LastName_FirstName_DocumentType_YYYY-MM.",
       fileName: "Windows",
       minutes: 8,
       initial: winDoc({
@@ -367,37 +367,37 @@ export const labsWindowsSims: Record<string, SimDefinition[]> = {
           steps: newFolder("Documents", "Harborline Builders Practice Drive"),
         },
         {
-          instruction: "Inside Harborline Builders Practice Drive, create four folders: \"Patient Files\", \"Billing\", \"Staff\", and \"Policies\".",
+          instruction: "Inside Harborline Builders Practice Drive, create four folders: \"Customer Files\", \"Billing\", \"Staff\", and \"Policies\".",
           hint: "Double-click Harborline Builders Practice Drive to open it. Make each folder with New › Folder, typing its name and pressing Enter before making the next.",
           anyOrder: true,
-          steps: [...newFolder(DRIVE, "Patient Files"), ...newFolder(DRIVE, "Billing"), ...newFolder(DRIVE, "Staff"), ...newFolder(DRIVE, "Policies")],
+          steps: [...newFolder(DRIVE, "Customer Files"), ...newFolder(DRIVE, "Billing"), ...newFolder(DRIVE, "Staff"), ...newFolder(DRIVE, "Policies")],
         },
         {
-          instruction: "Inside Patient Files, create two folders: \"2025\" and \"2026\".",
-          hint: "Open Patient Files, then New › Folder for each one.",
+          instruction: "Inside Customer Files, create two folders: \"2025\" and \"2026\".",
+          hint: "Open Customer Files, then New › Folder for each one.",
           anyOrder: true,
-          steps: [...newFolder(`${DRIVE}/Patient Files`, "2025"), ...newFolder(`${DRIVE}/Patient Files`, "2026")],
+          steps: [...newFolder(`${DRIVE}/Customer Files`, "2025"), ...newFolder(`${DRIVE}/Customer Files`, "2026")],
         },
         {
           instruction: "Inside 2026, create three folders: \"January\", \"February\", and \"March\".",
           hint: "Open 2026, then New › Folder for each month.",
           anyOrder: true,
-          steps: [...newFolder(`${DRIVE}/Patient Files/2026`, "January"), ...newFolder(`${DRIVE}/Patient Files/2026`, "February"), ...newFolder(`${DRIVE}/Patient Files/2026`, "March")],
+          steps: [...newFolder(`${DRIVE}/Customer Files/2026`, "January"), ...newFolder(`${DRIVE}/Customer Files/2026`, "February"), ...newFolder(`${DRIVE}/Customer Files/2026`, "March")],
         },
         {
           instruction: "In January, create a blank Word document named \"Rivera_Ana_Intake_2026-01\".",
           hint: "Open January, then New › Microsoft Word Document (or right-click › New › Microsoft Word Document). Type the name and press Enter.",
-          steps: newFile(`${DRIVE}/Patient Files/2026/January`, "New Microsoft Word Document.docx", "Rivera_Ana_Intake_2026-01.docx"),
+          steps: newFile(`${DRIVE}/Customer Files/2026/January`, "New Microsoft Word Document.docx", "Rivera_Ana_Intake_2026-01.docx"),
         },
         {
-          instruction: "In February, create a blank Word document named \"Chen_David_Referral_2026-02\".",
+          instruction: "In February, create a blank Word document named \"Chen_David_WorkOrder_2026-02\".",
           hint: "Open February, then New › Microsoft Word Document. Type the name and press Enter.",
-          steps: newFile(`${DRIVE}/Patient Files/2026/February`, "New Microsoft Word Document.docx", "Chen_David_Referral_2026-02.docx"),
+          steps: newFile(`${DRIVE}/Customer Files/2026/February`, "New Microsoft Word Document.docx", "Chen_David_WorkOrder_2026-02.docx"),
         },
         {
           instruction: "In March, create a blank Word document named \"Okafor_Grace_LabResult_2026-03\".",
           hint: "Open March, then New › Microsoft Word Document. Type the name and press Enter.",
-          steps: newFile(`${DRIVE}/Patient Files/2026/March`, "New Microsoft Word Document.docx", "Okafor_Grace_LabResult_2026-03.docx"),
+          steps: newFile(`${DRIVE}/Customer Files/2026/March`, "New Microsoft Word Document.docx", "Okafor_Grace_LabResult_2026-03.docx"),
         },
       ],
     },
@@ -424,7 +424,7 @@ export const labsWindowsSims: Record<string, SimDefinition[]> = {
                 F("Invoices_2026-02.txt", "2/27/2026 5:02 PM", "13 KB"),
                 F("Invoices_2026-01 - Copy.txt", "2/3/2026 9:14 AM", "12 KB"),
               ]),
-              D("Patient Files", [D("2025"), D("2026", [D("January"), D("February"), D("March")])]),
+              D("Customer Files", [D("2025"), D("2026", [D("January"), D("February"), D("March")])]),
               D("Policies", [F("Supply_Order_Template.txt", "1/6/2026 11:20 AM", "4 KB")]),
               D("Staff"),
             ]),
@@ -492,9 +492,9 @@ export const labsWindowsSims: Record<string, SimDefinition[]> = {
       id: "tf-m2-file-search-naming-lab",
       role: "challenge",
       app: "windows",
-      title: "Challenge Lab: Rename by the convention and find a patient's files",
+      title: "Challenge Lab: Rename by the convention and find a customer's files",
       scenario:
-        "A provider at Harborline Builders needs every document for patient Ana Rivera. Some of her files were saved with careless names. Fix them using the convention LastName_FirstName_DocumentType_YYYY-MM, add two new files, then search the practice drive and sort the results.",
+        "An estimator at Harborline Builders needs every document for customer Ana Rivera. Some of her files were saved with careless names. Fix them using the convention LastName_FirstName_DocumentType_YYYY-MM, add two new files, then search the practice drive and sort the results.",
       fileName: "Windows",
       minutes: 7,
       initial: winDoc({
@@ -503,10 +503,10 @@ export const labsWindowsSims: Record<string, SimDefinition[]> = {
           documents: [
             D("Harborline Builders Practice Drive", [
               D("Billing", [F("Rivera_Ana_Statement_2026-02.pdf", "2/26/2026 3:30 PM", "88 KB")]),
-              D("Patient Files", [
+              D("Customer Files", [
                 D("2025"),
                 D("2026", [
-                  D("January", [F("rivera intake.docx", "1/14/2026 9:20 AM", "36 KB"), F("Chen_David_Referral_2026-01.docx", "1/22/2026 2:05 PM", "31 KB")]),
+                  D("January", [F("rivera intake.docx", "1/14/2026 9:20 AM", "36 KB"), F("Chen_David_WorkOrder_2026-01.docx", "1/22/2026 2:05 PM", "31 KB")]),
                   D("February", [F("scan0042.pdf", "2/9/2026 10:48 AM", "640 KB"), F("Okafor_Grace_LabResult_2026-02.pdf", "2/17/2026 1:12 PM", "212 KB")]),
                   D("March", [F("Rivera_Ana_LabResult_2026-03.pdf", "3/18/2026 11:40 AM", "198 KB"), F("Patel_Ria_Intake_2026-03.docx", "3/24/2026 9:02 AM", "35 KB")]),
                 ]),
@@ -516,24 +516,24 @@ export const labsWindowsSims: Record<string, SimDefinition[]> = {
             ]),
           ],
         }),
-        windows: [{ id: "explorer", app: "explorer", loc: `${DRIVE}/Patient Files/2026/January`, view: "details" }],
+        windows: [{ id: "explorer", app: "explorer", loc: `${DRIVE}/Customer Files/2026/January`, view: "details" }],
         focus: "explorer",
       }),
       tasks: [
         {
           instruction: "In January, rename \"rivera intake\" to \"Rivera_Ana_Intake_2026-01\".",
           hint: "Select the file and press F2 (or right-click › Rename). Type the new name and press Enter.",
-          steps: [ren(`${DRIVE}/Patient Files/2026/January/rivera intake.docx`, "Rivera_Ana_Intake_2026-01.docx")],
+          steps: [ren(`${DRIVE}/Customer Files/2026/January/rivera intake.docx`, "Rivera_Ana_Intake_2026-01.docx")],
         },
         {
-          instruction: "In February, \"scan0042\" is Ana Rivera's insurance card. Rename it to \"Rivera_Ana_InsuranceCard_2026-02\".",
+          instruction: "In February, \"scan0042\" is Ana Rivera's signed contract. Rename it to \"Rivera_Ana_InsuranceCard_2026-02\".",
           hint: "Open February (navigation pane or address bar), select scan0042, press F2, type the new name and press Enter.",
-          steps: [ren(`${DRIVE}/Patient Files/2026/February/scan0042.pdf`, "Rivera_Ana_InsuranceCard_2026-02.pdf")],
+          steps: [ren(`${DRIVE}/Customer Files/2026/February/scan0042.pdf`, "Rivera_Ana_InsuranceCard_2026-02.pdf")],
         },
         {
           instruction: "In March, create a text document named \"Rivera_Ana_VisitNotes_2026-03\".",
           hint: "Open March, then New › Text Document (or right-click › New › Text Document). Type the name and press Enter.",
-          steps: newFile(`${DRIVE}/Patient Files/2026/March`, "New Text Document.txt", "Rivera_Ana_VisitNotes_2026-03.txt"),
+          steps: newFile(`${DRIVE}/Customer Files/2026/March`, "New Text Document.txt", "Rivera_Ana_VisitNotes_2026-03.txt"),
         },
         {
           instruction: "In Billing, create a text document named \"Rivera_Ana_PaymentPlan_2026-03\".",
@@ -580,7 +580,7 @@ export const labsWindowsSims: Record<string, SimDefinition[]> = {
           ]),
           "cms.gov": page("Centers for Medicare & Medicaid Services | CMS", "CMS.gov", "#0b4778", [
             { t: "h1", text: "Centers for Medicare & Medicaid Services" },
-            { t: "p", text: "Medicare, Medicaid, and the Health Insurance Marketplace information for providers and patients." },
+            { t: "p", text: "Medicare, Medicaid, and the Health Insurance Marketplace information for estimators and customers." },
           ]),
         },
         fs: pc({ documents: [F("Network Check.txt", "10/20/2026 9:10 AM", "1 KB", { text: "Network check\nIPv4 address: \nStarts with 192.168 (yes or no): \nSites that loaded: \nSite that did not load: \n" })] }),
@@ -614,14 +614,14 @@ export const labsWindowsSims: Record<string, SimDefinition[]> = {
           steps: [cmd("edge.newTab"), cmd("edge.nav", "cms.gov")],
         },
         {
-          instruction: "Open a new tab and go to the clinic's billing portal, \"billing.harborlinebuilders.example\".",
+          instruction: "Open a new tab and go to the office's billing portal, \"billing.harborlinebuilders.example\".",
           hint: "Select + next to the tabs, type billing.harborlinebuilders.example and press Enter. Read what Edge shows.",
           steps: [cmd("edge.newTab"), cmd("edge.nav", "billing.harborlinebuilders.example")],
         },
         {
           instruction: "In Network Check.txt, list the sites that loaded after \"Sites that loaded:\" and the address that did not load after \"Site that did not load:\", then save.",
           hint: "Switch to Notepad, type cdc.gov and cms.gov on the first line and the billing portal's address on the second, then press Ctrl+S.",
-          steps: [note("Documents/Network Check.txt", "cdc.gov", "cms.gov", "load: billing.harborlineical")],
+          steps: [note("Documents/Network Check.txt", "cdc.gov", "cms.gov", "load: billing.harborline")],
         },
       ],
     },
@@ -657,7 +657,7 @@ export const labsWindowsSims: Record<string, SimDefinition[]> = {
         search: {
           "hipaa privacy rule summary site:hhs.gov": [
             { title: "Summary of the HIPAA Privacy Rule | HHS.gov", url: "hhs.gov/hipaa/for-professionals/privacy/laws-regulations", snippet: "This is a summary of key elements of the Privacy Rule including who is covered, what information is protected, and how protected health information can be used and disclosed." },
-            { title: "The HIPAA Privacy Rule | HHS.gov", url: "hhs.gov/hipaa/for-professionals/privacy", snippet: "The HIPAA Privacy Rule establishes national standards to protect individuals' medical records and other individually identifiable health information." },
+            { title: "The HIPAA Privacy Rule | HHS.gov", url: "hhs.gov/hipaa/for-professionals/privacy", snippet: "The HIPAA Privacy Rule establishes national standards to protect individuals' job files and other individually identifiable health information." },
           ],
           "hipaa privacy rule summary": [
             { title: "HIPAA Rules Explained Fast - Get Compliant Today", url: "hipaa-quick-guide.net", snippet: "Skip the government website. Our 5-minute guide covers everything.", ad: true },
@@ -670,10 +670,10 @@ export const labsWindowsSims: Record<string, SimDefinition[]> = {
       }),
       tasks: [
         {
-          instruction: "Create four favorites folders: \"Government & Regulatory\", \"Insurance Portals\", \"Medical References\", and \"Practice Tools\".",
+          instruction: "Create four favorites folders: \"Government & Regulatory\", \"Insurance Portals\", \"Trade References\", and \"Practice Tools\".",
           hint: "Select Favorites (the star with lines) on the toolbar › Add folder. Type the name and press Enter. Repeat for each folder.",
           anyOrder: true,
-          steps: [cmd("edge.favFolder", "Government & Regulatory"), cmd("edge.favFolder", "Insurance Portals"), cmd("edge.favFolder", "Medical References"), cmd("edge.favFolder", "Practice Tools")],
+          steps: [cmd("edge.favFolder", "Government & Regulatory"), cmd("edge.favFolder", "Insurance Portals"), cmd("edge.favFolder", "Trade References"), cmd("edge.favFolder", "Practice Tools")],
         },
         {
           instruction: "Go to \"cdc.gov\" and add it to the Government & Regulatory folder.",
@@ -681,9 +681,9 @@ export const labsWindowsSims: Record<string, SimDefinition[]> = {
           steps: [cmd("edge.nav", "cdc.gov"), onSel(cmd("edge.favorite", "Government & Regulatory"), "page:cdc.gov", "Add the favorite while cdc.gov is showing.")],
         },
         {
-          instruction: "Go to \"medlineplus.gov\" and add it to the Medical References folder.",
-          hint: "Type medlineplus.gov in the address bar and press Enter. Select the star (or Ctrl+D), choose Medical References, then Done.",
-          steps: [cmd("edge.nav", "medlineplus.gov"), onSel(cmd("edge.favorite", "Medical References"), "page:medlineplus.gov", "Add the favorite while medlineplus.gov is showing.")],
+          instruction: "Go to \"medlineplus.gov\" and add it to the Trade References folder.",
+          hint: "Type medlineplus.gov in the address bar and press Enter. Select the star (or Ctrl+D), choose Trade References, then Done.",
+          steps: [cmd("edge.nav", "medlineplus.gov"), onSel(cmd("edge.favorite", "Trade References"), "page:medlineplus.gov", "Add the favorite while medlineplus.gov is showing.")],
         },
         {
           instruction: "From the address bar, search for \"HIPAA Privacy Rule summary site:hhs.gov\".",
@@ -721,28 +721,28 @@ export const labsWindowsSims: Record<string, SimDefinition[]> = {
         user: USER,
         web: {
           "mail.harborlinebuilders.example/inbox": page("Inbox - Harborline Builders Mail", "Harborline Builders Mail", "#2b4c7e", [
-            { t: "h2", text: "Action required: revalidate your Medicare provider enrollment" },
-            { t: "small", text: "From: CMS Provider Services <alerts@cms-medicare-update.net>   To: Front Desk" },
+            { t: "h2", text: "Action required: revalidate your Medicare estimator enrollment" },
+            { t: "small", text: "From: CMS Estimator Services <alerts@cms-medicare-update.net>   To: Front Desk" },
             { t: "p", text: "Your enrollment will be deactivated in 24 hours unless you sign in and confirm your details." },
             { t: "link", text: "Revalidate your enrollment", href: "cms-medicare-update.net/login" },
             { t: "hr" },
-            { t: "h2", text: "Contoso Property Group: update your provider portal password" },
-            { t: "small", text: "From: Contoso Property Group <no-reply@contoso-provider-portal.com>   To: Front Desk" },
+            { t: "h2", text: "Contoso Property Group: update your estimator portal password" },
+            { t: "small", text: "From: Contoso Property Group <no-reply@contoso-estimator-portal.com>   To: Front Desk" },
             { t: "p", text: "We upgraded our security. Update your credentials to keep submitting claims." },
-            { t: "link", text: "Update credentials", href: "contoso-provider-portal.com/update-credentials" },
+            { t: "link", text: "Update credentials", href: "contoso-estimator-portal.com/update-credentials" },
           ]),
-          "cms-medicare-update.net/login": page("CMS | Provider Sign In", "CMS Provider Services", "#0b4778", [
+          "cms-medicare-update.net/login": page("CMS | Estimator Sign In", "CMS Estimator Services", "#0b4778", [
             { t: "alert", tone: "warn", text: "Your enrollment will be deactivated in 24 hours. Sign in to keep billing privileges." },
             { t: "form", id: "fake-cms", title: "Sign in", fields: [{ name: "npi", label: "NPI" }, { name: "pw", label: "Password", type: "password" }], submit: "Sign in", toast: "Signed in." },
           ], { secure: false }),
           "cms.gov": page("Centers for Medicare & Medicaid Services | CMS", "CMS.gov", "#0b4778", [
             { t: "h1", text: "Centers for Medicare & Medicaid Services" },
-            { t: "p", text: "Official information for providers and patients. CMS does not ask you to sign in through a link in an email." },
+            { t: "p", text: "Official information for estimators and customers. CMS does not ask you to sign in through a link in an email." },
           ]),
-          "contoso-provider-portal.com/update-credentials": page("Contoso Property Group | Update credentials", "Contoso Property Group", "#0b6a5a", [{ t: "h1", text: "Update your credentials" }], { unsafe: true }),
-          "providers.contoso.com": page("Contoso Property Group | Provider portal", "Contoso Property Group", "#0b6a5a", [
-            { t: "h1", text: "Provider portal" },
-            { t: "p", text: "Sign in with your provider account. Contoso Property Group never emails you a link to change your password." },
+          "contoso-estimator-portal.com/update-credentials": page("Contoso Property Group | Update credentials", "Contoso Property Group", "#0b6a5a", [{ t: "h1", text: "Update your credentials" }], { unsafe: true }),
+          "estimators.contoso.com": page("Contoso Property Group | Estimator portal", "Contoso Property Group", "#0b6a5a", [
+            { t: "h1", text: "Estimator portal" },
+            { t: "p", text: "Sign in with your estimator account. Contoso Property Group never emails you a link to change your password." },
           ]),
         },
         fs: pc({ documents: [D("Front Desk")] }),
@@ -768,12 +768,12 @@ export const labsWindowsSims: Record<string, SimDefinition[]> = {
         {
           instruction: "Go back to the inbox, open the \"Update credentials\" link, and leave the site when Microsoft Defender SmartScreen warns you.",
           hint: "Select Back until the inbox shows (or type mail.harborlinebuilders.example/inbox). Select Update credentials, then select Go back on the red warning page.",
-          steps: [cmd("edge.nav", "contoso-provider-portal.com/update-credentials"), cmd("edge.smartBack")],
+          steps: [cmd("edge.nav", "contoso-estimator-portal.com/update-credentials"), cmd("edge.smartBack")],
         },
         {
-          instruction: "Reach the real Contoso Property Group portal by typing \"providers.contoso.com\".",
-          hint: "Click the address bar, type providers.contoso.com and press Enter.",
-          steps: [cmd("edge.nav", "providers.contoso.com")],
+          instruction: "Reach the real Contoso Property Group portal by typing \"estimators.contoso.com\".",
+          hint: "Click the address bar, type estimators.contoso.com and press Enter.",
+          steps: [cmd("edge.nav", "estimators.contoso.com")],
         },
       ],
     },
@@ -799,7 +799,7 @@ export const labsWindowsSims: Record<string, SimDefinition[]> = {
         fs: pc({
           documents: [
             F("Equipment Check.txt", "10/20/2026 9:12 AM", "1 KB", { text: "Printer and scanner check\nDefault printer: \nScan file size: \n" }),
-            F("Intake Form.docx", "10/15/2026 8:30 AM", "42 KB", { text: "Harborline Builders\nNew Patient Intake Form\nName: ____________  Date of birth: ________" }),
+            F("Intake Form.docx", "10/15/2026 8:30 AM", "42 KB", { text: "Harborline Builders\nNew Customer Intake Form\nName: ____________  Date of birth: ________" }),
           ],
           pictures: [D("Screenshots")],
         }),
@@ -987,7 +987,7 @@ export const labsWindowsSims: Record<string, SimDefinition[]> = {
         me: { name: "Maya Torres", title: "Front Desk Assistant", email: "maya.torres@harborlinebuilders.example", presence: "Available" },
         people: [
           { id: "p-rosa", name: "Rosa Delgado", title: "Office Manager", presence: "Available" },
-          { id: "p-ken", name: "Ken Watanabe", title: "Billing Specialist", presence: "Busy" },
+          { id: "p-ken", name: "Ken Watanabe", title: "Billing Subcontractor", presence: "Busy" },
         ],
         chats: [
           { id: "c-rosa", members: ["p-rosa"], messages: [{ id: "m-r1", from: "p-rosa", time: "9:40 AM", text: "Please test your headset and practice sharing a window before the staff meeting." }] },
@@ -1004,7 +1004,7 @@ export const labsWindowsSims: Record<string, SimDefinition[]> = {
           noise: "Auto",
         },
         av: { camera: true, mic: true },
-        windows: ["Front Desk Procedures.docx - Word", "Harborline EHR - Patient Chart", "Inbox - Maya Torres - Outlook", "Microsoft Edge"],
+        windows: ["Front Desk Procedures.docx - Word", "Harborline JobTrack - Customer Chart", "Inbox - Maya Torres - Outlook", "Microsoft Edge"],
         events: [],
         seq: 100,
         start: { view: "calendar" },
@@ -1040,7 +1040,7 @@ export const labsWindowsSims: Record<string, SimDefinition[]> = {
           steps: [{ action: { kind: "command", id: "meeting.joinNow" }, requires: { selection: "prejoin:ev101" }, selectHint: "Select Join now on the Video Practice pre-join screen." }],
         },
         {
-          instruction: "Share only the Word window \"Front Desk Procedures.docx - Word\", not your entire screen or the patient chart.",
+          instruction: "Share only the Word window \"Front Desk Procedures.docx - Word\", not your entire screen or the customer chart.",
           hint: "Select Share in the meeting toolbar. Under Window, choose Front Desk Procedures.docx - Word.",
           steps: [{ action: { kind: "command", id: "meeting.share", value: "Front Desk Procedures.docx - Word" }, requires: { selection: "meeting:ev101" }, selectHint: "Share from the meeting toolbar." }],
         },

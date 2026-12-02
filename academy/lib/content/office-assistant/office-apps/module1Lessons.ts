@@ -55,7 +55,7 @@ export const module1Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "It is your first morning at Harborline Builders. Your supervisor, the practice manager, hands you a task list: draft a patient welcome letter, format a staff memo template, and save both as PDFs to send before noon. You open your computer and see Microsoft Word on the desktop. Before you can produce anything, you need to understand the landscape — where things live, how to navigate the interface, and how to save your work safely. This lesson gets you oriented so nothing slows you down.",
+            text: "It is your first morning at Harborline Builders. Your supervisor, the practice manager, hands you a task list: draft a customer welcome letter, format a staff memo template, and save both as PDFs to send before noon. You open your computer and see Microsoft Word on the desktop. Before you can produce anything, you need to understand the landscape — where things live, how to navigate the interface, and how to save your work safely. This lesson gets you oriented so nothing slows you down.",
           },
         ],
       },
@@ -64,7 +64,7 @@ export const module1Lessons: Lesson[] = [
         blocks: [
           {
             type: "paragraph",
-            text: "Microsoft Word is the document creation standard in medical offices, law firms, government agencies, schools, and virtually every other professional environment. Learning the interface thoroughly — not just the basics — means you can work quickly, confidently, and without interrupting colleagues to ask where things are. Here is why a solid foundation in Word matters from day one:",
+            text: "Microsoft Word is the document creation standard in construction offices, law firms, government agencies, schools, and virtually every other professional environment. Learning the interface thoroughly — not just the basics — means you can work quickly, confidently, and without interrupting colleagues to ask where things are. Here is why a solid foundation in Word matters from day one:",
           },
           {
             type: "list",
@@ -108,7 +108,7 @@ export const module1Lessons: Lesson[] = [
             items: [
               "Print Layout is the default view and shows exactly how your document will appear when printed — with visible margins, headers, footers, and page breaks. This is the view you will spend most of your time in when creating and formatting professional documents at Harborline Builders.",
               "Read Mode removes the Ribbon and displays your document in a two-column reader-style format optimized for comfortable reading on screen. Use Read Mode when you are reviewing a finished document for content, not editing it. You can highlight text and leave comments in Read Mode but cannot type directly into the document.",
-              "Web Layout shows how your document would appear as a web page, with no visible page breaks — the content simply flows in one long column. This view is useful if you are creating content that will be published online or pasted into a website, but it is rarely needed in a medical office context.",
+              "Web Layout shows how your document would appear as a web page, with no visible page breaks — the content simply flows in one long column. This view is useful if you are creating content that will be published online or pasted into a website, but it is rarely needed in a construction office context.",
               "The Zoom slider at the bottom right of the screen (or in the View tab > Zoom group) lets you increase or decrease the display magnification without changing the document itself. Zooming to 100% shows normal size, while zooming to 150% or 200% is helpful when reviewing small text or fine formatting details. Ctrl+Scroll Wheel also adjusts zoom rapidly.",
             ],
           },
@@ -119,15 +119,15 @@ export const module1Lessons: Lesson[] = [
         blocks: [
           {
             type: "paragraph",
-            text: "Knowing how to create, name, and save documents correctly — and in the right format — is a foundational professional skill. A document saved in the wrong format or the wrong location can cause real problems in a busy medical office:",
+            text: "Knowing how to create, name, and save documents correctly — and in the right format — is a foundational professional skill. A document saved in the wrong format or the wrong location can cause real problems in a busy construction office:",
           },
           {
             type: "list",
             items: [
               "Creating a new document: Click File > New, then choose 'Blank Document' to start from scratch, or browse the template gallery to start with a pre-built layout. The keyboard shortcut Ctrl+N opens a new blank document instantly without navigating the Ribbon, which is the fastest method when you need a clean page quickly.",
-              "Saving for the first time: Press Ctrl+S or click File > Save As to choose a file name and location. Always give your document a clear, descriptive name — not 'Document1' or 'Untitled.' A file named 'Patient Welcome Letter – Harborline Builders – May 2025' is findable, professional, and self-explanatory to anyone who opens the shared drive.",
+              "Saving for the first time: Press Ctrl+S or click File > Save As to choose a file name and location. Always give your document a clear, descriptive name — not 'Document1' or 'Untitled.' A file named 'Customer Welcome Letter – Harborline Builders – May 2025' is findable, professional, and self-explanatory to anyone who opens the shared drive.",
               "The .docx format is Word's default and keeps all formatting, styles, and editing features intact. Use .docx when you need to share a document with someone who will edit it, or when you are saving a working draft. This is the format to use for internal files like templates, drafts, and staff documents.",
-              "PDF format locks the document's appearance so it looks identical on any device regardless of what software the recipient has. Use File > Export > Create PDF/XPS to save as PDF. Always save patient-facing letters, signed forms, and external communications as PDFs to ensure professional consistency — a letter that reflows or loses formatting because the recipient has a different version of Word reflects poorly on the practice.",
+              "PDF format locks the document's appearance so it looks identical on any device regardless of what software the recipient has. Use File > Export > Create PDF/XPS to save as PDF. Always save customer-facing letters, signed forms, and external communications as PDFs to ensure professional consistency — a letter that reflows or loses formatting because the recipient has a different version of Word reflects poorly on the practice.",
               "AutoSave and AutoRecover: Word automatically saves a recovery version of your document every 10 minutes by default (adjustable in File > Options > Save). If Word crashes or your computer loses power, AutoRecover will offer to restore your last auto-saved version when you reopen Word. You should still save manually with Ctrl+S frequently — AutoRecover is a backup, not a substitute for saving.",
             ],
           },
@@ -150,7 +150,7 @@ export const module1Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "In a medical office, every document you create may contain protected health information (PHI) subject to HIPAA regulations. Never save patient documents to a personal USB drive, email them from a personal account, or store them in a personal cloud folder. Always use the company's designated network drives or approved cloud storage. When in doubt about where a file should be saved, ask your supervisor before creating or saving it — the consequence of a HIPAA breach is severe for both the practice and the patients it serves.",
+            text: "In a construction office, every document you create may contain protected health information (PHI) subject to HIPAA regulations. Never save customer documents to a personal USB drive, email them from a personal account, or store them in a personal cloud folder. Always use the company's designated network drives or approved cloud storage. When in doubt about where a file should be saved, ask your supervisor before creating or saving it — the consequence of a HIPAA breach is severe for both the practice and the customers it serves.",
           },
         ],
       },
@@ -159,7 +159,7 @@ export const module1Lessons: Lesson[] = [
         blocks: [
           {
             type: "tip",
-            text: "AI Task: Ask ChatGPT — 'I am new to Microsoft Word and work in a medical office. What are the 10 most important keyboard shortcuts I should memorize in my first week, and what does each one do?' Review the list and practice each shortcut while your Word document is open. Knowing shortcuts by muscle memory will make you noticeably faster within days.",
+            text: "AI Task: Ask ChatGPT — 'I am new to Microsoft Word and work in a construction office. What are the 10 most important keyboard shortcuts I should memorize in my first week, and what does each one do?' Review the list and practice each shortcut while your Word document is open. Knowing shortcuts by muscle memory will make you noticeably faster within days.",
           },
         ],
       },
@@ -168,7 +168,7 @@ export const module1Lessons: Lesson[] = [
         blocks: [
           {
             type: "knowledge-check",
-            question: "Which file format should you use when sending a final patient letter to ensure it looks identical on the recipient's device regardless of their software?",
+            question: "Which file format should you use when sending a final customer letter to ensure it looks identical on the recipient's device regardless of their software?",
             options: [
               ".docx — because it preserves all Word formatting",
               ".doc — because it is compatible with older versions of Word",
@@ -248,7 +248,7 @@ export const module1Lessons: Lesson[] = [
       },
       {
         src: "/images/office-assistant/office-apps/module-1/document-formatting/slide-09.jpg",
-        alt: "Professional Formatting Checklist for medical office documents",
+        alt: "Professional Formatting Checklist for construction office documents",
       },
       {
         src: "/images/office-assistant/office-apps/module-1/document-formatting/slide-10.jpg",
@@ -263,7 +263,7 @@ export const module1Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "Your supervisor at Harborline Builders has asked you to reformat a patient welcome letter that was typed in a hurry — the font is inconsistent, the spacing looks cramped, and the margins are too narrow to look professional. Before you can print and mail 50 copies, the letter needs to look polished. In this lesson, you will learn every formatting tool you need to transform a sloppy draft into a document that represents the practice with professionalism.",
+            text: "Your supervisor at Harborline Builders has asked you to reformat a customer welcome letter that was typed in a hurry — the font is inconsistent, the spacing looks cramped, and the margins are too narrow to look professional. Before you can print and mail 50 copies, the letter needs to look polished. In this lesson, you will learn every formatting tool you need to transform a sloppy draft into a document that represents the practice with professionalism.",
           },
         ],
       },
@@ -272,15 +272,15 @@ export const module1Lessons: Lesson[] = [
         blocks: [
           {
             type: "paragraph",
-            text: "Typography is the art and science of arranging text so it is readable, appropriate for its purpose, and visually professional. In a medical office, every document you produce — letters, memos, forms, reports — reflects the credibility of the practice. Here is what you need to know to make every document look its best:",
+            text: "Typography is the art and science of arranging text so it is readable, appropriate for its purpose, and visually professional. In a construction office, every document you produce — letters, memos, forms, reports — reflects the credibility of the practice. Here is what you need to know to make every document look its best:",
           },
           {
             type: "list",
             items: [
-              "Font choice conveys professionalism — serif fonts like Times New Roman and Georgia project formality and are traditional choices for letters and legal-style documents. Sans-serif fonts like Aptos (Word's default in Microsoft 365), Calibri (the previous default), Arial, and Helvetica project a cleaner, more modern appearance appropriate for internal memos and reports. In a medical office, Aptos 12pt, Calibri 11pt, or Times New Roman 12pt are all safe, professional choices. Avoid decorative or novelty fonts in any professional document — they undermine credibility immediately.",
+              "Font choice conveys professionalism — serif fonts like Times New Roman and Georgia project formality and are traditional choices for letters and legal-style documents. Sans-serif fonts like Aptos (Word's default in Microsoft 365), Calibri (the previous default), Arial, and Helvetica project a cleaner, more modern appearance appropriate for internal memos and reports. In a construction office, Aptos 12pt, Calibri 11pt, or Times New Roman 12pt are all safe, professional choices. Avoid decorative or novelty fonts in any professional document — they undermine credibility immediately.",
               "Font size must match the document's purpose — body text in professional letters and reports should be 11pt or 12pt for comfortable reading. Headings should be 14pt to 16pt and bold. Never mix dramatically different font sizes in the same document body — inconsistency signals that the document was not carefully prepared. Use size to create visual hierarchy, not decoration.",
               "Bold, italic, and underline serve specific purposes and should not be overused — bold is for important terms, headings, and key information. Italic is for titles of documents, publications, and for gentle emphasis. Underline is typically reserved for hyperlinks in digital documents and should be avoided for emphasis in printed professional documents, where it can look dated. Using all three together is almost always a sign of overformatting.",
-              "Font color should nearly always be black for body text in professional documents — colored text is appropriate for headings in branded documents or for highlighting specific data in reports, but patient letters and formal communications should use black text exclusively. When in doubt at Harborline Builders, use black on white for maximum legibility and professionalism.",
+              "Font color should nearly always be black for body text in professional documents — colored text is appropriate for headings in branded documents or for highlighting specific data in reports, but customer letters and formal communications should use black text exclusively. When in doubt at Harborline Builders, use black on white for maximum legibility and professionalism.",
             ],
           },
         ],
@@ -296,7 +296,7 @@ export const module1Lessons: Lesson[] = [
             type: "list",
             items: [
               "Alignment determines how text lines up horizontally — Left alignment (Ctrl+L) is standard for body text in business letters and most professional documents. Justified alignment (Ctrl+J) aligns text at both the left and right margins, creating a neat block appearance common in formal reports and newsletters, but can create awkward spacing gaps in narrow columns. Center alignment is for headings, titles, and table cells. Right alignment is rarely used except for dates in headers and financial figures in tables.",
-              "Line spacing controls the vertical space between each line of text within a paragraph — single spacing (1.0) is compact and appropriate for patient intake forms and tables where space is limited. 1.15 spacing is Word's default for the Normal style in Microsoft 365; it is slightly more open and easy to read, and it is a good choice for most body text. 1.5 spacing is comfortable for long reports and policy documents. Double spacing (2.0) is required for academic papers and some formal reports where handwritten edits will be added. Access line spacing via the Paragraph group on the Home tab or press Ctrl+1 (single), Ctrl+5 (1.5), or Ctrl+2 (double).",
+              "Line spacing controls the vertical space between each line of text within a paragraph — single spacing (1.0) is compact and appropriate for customer intake forms and tables where space is limited. 1.15 spacing is Word's default for the Normal style in Microsoft 365; it is slightly more open and easy to read, and it is a good choice for most body text. 1.5 spacing is comfortable for long reports and policy documents. Double spacing (2.0) is required for academic papers and some formal reports where handwritten edits will be added. Access line spacing via the Paragraph group on the Home tab or press Ctrl+1 (single), Ctrl+5 (1.5), or Ctrl+2 (double).",
               "Paragraph spacing (Before and After) controls the extra space above and below each paragraph — this is separate from line spacing and is the professional way to create visual separation between paragraphs. Instead of pressing Enter twice between paragraphs (which creates inconsistent spacing), set 'After' spacing to 6pt–12pt in the Paragraph dialog box. This creates consistent, precise spacing throughout the document and is the mark of a professionally formatted document.",
               "Indentation controls how far text is set in from the left or right margin — a first-line indent (0.5 inch) is the traditional way to signal the start of a new paragraph in formal letters. A hanging indent (where the first line is flush left and subsequent lines are indented) is used for reference lists, bibliographies, and some bullet-style formats. Avoid indenting by pressing the Space bar — always use the indent controls in the Paragraph group or the ruler for precise, consistent results.",
             ],
@@ -313,10 +313,10 @@ export const module1Lessons: Lesson[] = [
           {
             type: "list",
             items: [
-              "Margins define the white space border around all four sides of your content — Word's default margins are 1 inch on all sides, which is the professional standard for business letters and most office documents. Narrow margins (0.5 inch) should only be used when you have a large amount of content that must fit on fewer pages. Never reduce margins below 0.5 inch — content that runs too close to the page edge looks amateurish and can be cut off by some printers. For patient correspondence at Harborline Builders, use the 1-inch default unless your supervisor specifies otherwise.",
+              "Margins define the white space border around all four sides of your content — Word's default margins are 1 inch on all sides, which is the professional standard for business letters and most office documents. Narrow margins (0.5 inch) should only be used when you have a large amount of content that must fit on fewer pages. Never reduce margins below 0.5 inch — content that runs too close to the page edge looks amateurish and can be cut off by some printers. For customer correspondence at Harborline Builders, use the 1-inch default unless your supervisor specifies otherwise.",
               "Page orientation is either Portrait (taller than wide, 8.5×11 inches) or Landscape (wider than tall, 11×8.5 inches) — Portrait is the default and correct choice for letters, memos, and reports. Landscape is appropriate for wide tables, spreadsheet printouts, and presentations that have more columns than can comfortably fit in portrait. Change orientation in the Layout tab > Orientation.",
               "Page breaks force Word to start a new page at a specific point in the document, regardless of how much space is left on the current page — press Ctrl+Enter to insert a manual page break. Use page breaks before major new sections, before appendices, or when you want a heading to always appear at the top of a new page. Never press Enter repeatedly to push content to the next page — that creates fragile formatting that breaks as soon as text is added or removed earlier in the document.",
-              "Section breaks divide a document into independently formatted sections — for example, you can have one section with portrait orientation and the next section with landscape orientation, or one section with two columns and the next with one. Section breaks are inserted from the Layout tab > Breaks. For most basic documents at a medical office, you will use page breaks far more often than section breaks, but understanding section breaks is essential for more complex formatting tasks.",
+              "Section breaks divide a document into independently formatted sections — for example, you can have one section with portrait orientation and the next section with landscape orientation, or one section with two columns and the next with one. Section breaks are inserted from the Layout tab > Breaks. For most basic documents at a construction office, you will use page breaks far more often than section breaks, but understanding section breaks is essential for more complex formatting tasks.",
             ],
           },
         ],
@@ -343,7 +343,7 @@ export const module1Lessons: Lesson[] = [
           {
             type: "image",
             src: "/images/office-assistant/office-apps/module-1/document-formatting/infographic.png",
-            alt: "Document Formatting Quick Reference — typography guidelines, paragraph spacing controls, page layout settings, Format Painter steps, and professional formatting checklist for medical office documents",
+            alt: "Document Formatting Quick Reference — typography guidelines, paragraph spacing controls, page layout settings, Format Painter steps, and professional formatting checklist for construction office documents",
             caption: "Document Formatting Quick Reference — professional formatting essentials",
           },
         ],
@@ -354,7 +354,7 @@ export const module1Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "Formatting choices in patient-facing documents affect how patients perceive Harborline Builders. Inconsistent fonts, cramped spacing, and misaligned text signal a lack of attention to detail — which patients may interpret as a reflection of the quality of care they will receive. Before sending or printing any patient communication, review it in Print Preview (Ctrl+P) and check that margins are consistent, fonts are uniform, and spacing is professional. Never rush a final review step — a moment of care in formatting protects the company's reputation.",
+            text: "Formatting choices in customer-facing documents affect how customers perceive Harborline Builders. Inconsistent fonts, cramped spacing, and misaligned text signal a lack of attention to detail — which customers may interpret as a reflection of the quality of care they will receive. Before sending or printing any customer communication, review it in Print Preview (Ctrl+P) and check that margins are consistent, fonts are uniform, and spacing is professional. Never rush a final review step — a moment of care in formatting protects the company's reputation.",
           },
         ],
       },
@@ -363,7 +363,7 @@ export const module1Lessons: Lesson[] = [
         blocks: [
           {
             type: "tip",
-            text: "AI Task: Ask ChatGPT — 'What are the professional formatting standards for a business letter in a medical office? Give me specific settings for font, font size, margins, line spacing, and paragraph spacing.' Use the response to create a formatting checklist you can pin next to your workstation and refer to every time you produce a new patient letter or staff memo at Harborline Builders.",
+            text: "AI Task: Ask ChatGPT — 'What are the professional formatting standards for a business letter in a construction office? Give me specific settings for font, font size, margins, line spacing, and paragraph spacing.' Use the response to create a formatting checklist you can pin next to your workstation and refer to every time you produce a new customer letter or staff memo at Harborline Builders.",
           },
         ],
       },
@@ -388,23 +388,23 @@ export const module1Lessons: Lesson[] = [
     challenge: [
       {
         type: "paragraph",
-        text: "Apply your formatting skills by transforming a rough draft into a professional patient communication for Harborline Builders. Your formatted letter must meet all of the specifications below before it is considered complete.",
+        text: "Apply your formatting skills by transforming a rough draft into a professional customer communication for Harborline Builders. Your formatted letter must meet all of the specifications below before it is considered complete.",
       },
       {
         type: "list",
         ordered: true,
         items: [
-          "Open a new blank Word document and type a patient welcome letter that includes: a date line, an inside address (to a fictional patient), a subject line, three body paragraphs (at least 3 sentences each), a closing, and a signature block with your name and title 'Office Assistant, Harborline Builders.'",
+          "Open a new blank Word document and type a customer welcome letter that includes: a date line, an inside address (to a fictional customer), a subject line, three body paragraphs (at least 3 sentences each), a closing, and a signature block with your name and title 'Office Assistant, Harborline Builders.'",
           "Apply professional typography throughout: use Aptos 12pt, Calibri 11pt, or Times New Roman 12pt for body text, 14pt bold for the subject line, and ensure no text uses decorative fonts, excessive colors, or bold/italic overuse.",
           "Set 1-inch margins on all sides, use 1.15 or 1.5 line spacing for the body, and configure 'After' paragraph spacing of 8pt so you are not pressing Enter twice between paragraphs.",
           "Use the Format Painter to ensure the formatting of all three body paragraphs is identical — same font, size, spacing, and alignment.",
-          "Save the completed letter as a .docx and export it as a PDF. Name both files 'Patient Welcome Letter – Harborline Builders – [Your Name].'",
+          "Save the completed letter as a .docx and export it as a PDF. Name both files 'Customer Welcome Letter – Harborline Builders – [Your Name].'",
         ],
       },
       {
         type: "callout",
         variant: "success",
-        text: "Deliverable: Submit both the .docx and PDF versions of your letter to your instructor or course folder. Your documents will be evaluated on consistent typography, correct margin and spacing settings, appropriate use of the Format Painter, and professional overall appearance. The letter should look like something that could be mailed to a real patient today.",
+        text: "Deliverable: Submit both the .docx and PDF versions of your letter to your instructor or course folder. Your documents will be evaluated on consistent typography, correct margin and spacing settings, appropriate use of the Format Painter, and professional overall appearance. The letter should look like something that could be mailed to a real customer today.",
       },
     ],
   },
@@ -497,8 +497,8 @@ export const module1Lessons: Lesson[] = [
             items: [
               "Normal is the default body text style applied to every paragraph you type — it is the baseline from which all other styles are defined. In most professional documents, your ordinary paragraph text uses the Normal style. If a paragraph needs no special visual distinction, it should use Normal, not a heading style.",
               "Title is used for the main title of a document — it is typically larger and more visually prominent than any heading. In a Harborline Builders staff report, the Title style would be applied to the report's name at the very top of the first page. Use it once per document, at most.",
-              "Heading 1 is the highest-level section heading — the major divisions of your document. In a multi-section report, Heading 1 would mark sections like 'Patient Summary,' 'Financial Overview,' and 'Staff Notes.' Heading 1 appears in the Navigation Pane and in an automatic Table of Contents.",
-              "Heading 2 marks subsections within a Heading 1 section — for example, within 'Patient Summary,' you might have 'New Patients' and 'Returning Patients' as Heading 2 subsections. Word supports Heading 3 through Heading 9 for deeper nesting, though most professional documents rarely need more than two or three heading levels.",
+              "Heading 1 is the highest-level section heading — the major divisions of your document. In a multi-section report, Heading 1 would mark sections like 'Customer Summary,' 'Financial Overview,' and 'Staff Notes.' Heading 1 appears in the Navigation Pane and in an automatic Table of Contents.",
+              "Heading 2 marks subsections within a Heading 1 section — for example, within 'Customer Summary,' you might have 'New Customers' and 'Returning Customers' as Heading 2 subsections. Word supports Heading 3 through Heading 9 for deeper nesting, though most professional documents rarely need more than two or three heading levels.",
               "To apply a style: click anywhere in the paragraph you want to format (no need to select all the text), then click the desired style in the Styles gallery on the Home tab. For quick keyboard access, open the Styles Pane by pressing Ctrl+Alt+Shift+S — this shows all available styles in a scrollable panel.",
             ],
           },
@@ -515,7 +515,7 @@ export const module1Lessons: Lesson[] = [
             type: "list",
             items: [
               "To modify an existing style: right-click the style in the Styles gallery and choose 'Modify.' The Modify Style dialog gives you full control over font, font size, color, alignment, spacing, and any other formatting attribute. When you click OK, every paragraph in the document using that style updates instantly to reflect your changes. Check 'New documents based on this template' to make your modification the default for all future documents created from the same template.",
-              "To create a custom style: format a paragraph exactly the way you want the style to look, then open the Styles Pane (Ctrl+Alt+Shift+S), click the 'New Style' button, and give your style a descriptive name like 'Memo Subheading' or 'Patient Letter Body.' Your custom style is now available in the Styles gallery for that document, and you can save it to a template for use in future documents.",
+              "To create a custom style: format a paragraph exactly the way you want the style to look, then open the Styles Pane (Ctrl+Alt+Shift+S), click the 'New Style' button, and give your style a descriptive name like 'Memo Subheading' or 'Customer Letter Body.' Your custom style is now available in the Styles gallery for that document, and you can save it to a template for use in future documents.",
               "Document themes control three coordinated visual elements: colors (a set of 12 coordinated colors used throughout the document: 4 text and background colors, 6 accent colors, and 2 hyperlink colors), fonts (a heading font and a body font pair), and effects (the style applied to shapes and SmartArt). Change the document theme by clicking Design > Themes on the Ribbon. Switching themes updates the visual identity of the entire document instantly — it is the fastest way to give a document a new look without touching any individual styles.",
             ],
           },
@@ -533,7 +533,7 @@ export const module1Lessons: Lesson[] = [
             items: [
               "Open the Navigation Pane by pressing Ctrl+F or clicking View > Navigation Pane. Click the 'Headings' tab at the top of the pane. Every paragraph formatted with a Heading style (Heading 1, 2, 3, etc.) appears in the pane as a clickable link — click any heading to jump there immediately, no matter how long the document is.",
               "The Navigation Pane also lets you reorganize document sections by dragging headings up or down in the pane — the content under each heading moves with it. This is dramatically faster than cutting and pasting large sections of text, especially in long reports or policy documents.",
-              "In a long Harborline Builders report — such as a monthly operations summary — the Navigation Pane makes it easy to jump directly to 'Provider Schedules,' 'Supply Expenditures,' or 'Patient Volume' without scrolling through dozens of pages. This is only possible because those section headings were formatted with Heading styles rather than manually bolded text.",
+              "In a long Harborline Builders report — such as a monthly operations summary — the Navigation Pane makes it easy to jump directly to 'Estimator Schedules,' 'Supply Expenditures,' or 'Customer Volume' without scrolling through dozens of pages. This is only possible because those section headings were formatted with Heading styles rather than manually bolded text.",
             ],
           },
         ],
@@ -555,7 +555,7 @@ export const module1Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "When you modify a style in a shared template at Harborline Builders, that change affects everyone who uses that template. Before modifying any style in a shared document or template, confirm with your supervisor that the change is intentional and organization-wide. Changing the Normal body text style from 11pt to 9pt to fit more content on a page, for example, would affect every document produced from that template — and could make patient communications harder to read for elderly patients. Style changes in shared environments require clear communication and approval.",
+            text: "When you modify a style in a shared template at Harborline Builders, that change affects everyone who uses that template. Before modifying any style in a shared document or template, confirm with your supervisor that the change is intentional and organization-wide. Changing the Normal body text style from 11pt to 9pt to fit more content on a page, for example, would affect every document produced from that template — and could make customer communications harder to read for elderly customers. Style changes in shared environments require clear communication and approval.",
           },
         ],
       },
@@ -564,7 +564,7 @@ export const module1Lessons: Lesson[] = [
         blocks: [
           {
             type: "tip",
-            text: "AI Task: Ask ChatGPT — 'Design a professional style guide for a small medical office's Word documents. What styles should they define (heading levels, body text, captions, etc.), what fonts should they use, and what colors would look professional for patient-facing communications?' Use the response to plan a style system for Harborline Builders documents that you could propose to your supervisor.",
+            text: "AI Task: Ask ChatGPT — 'Design a professional style guide for a small construction office's Word documents. What styles should they define (heading levels, body text, captions, etc.), what fonts should they use, and what colors would look professional for customer-facing communications?' Use the response to plan a style system for Harborline Builders documents that you could propose to your supervisor.",
           },
         ],
       },
@@ -664,7 +664,7 @@ export const module1Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "Your supervisor at Harborline Builders needs three things before the end of the day: a formatted supply request table showing item, quantity, and cost; a numbered procedure list for patient check-in staff; and a multi-page report with the company name in the header and page numbers in the footer. All three require the skills in this lesson — tables, lists, and page layout tools that most Word users never fully explore.",
+            text: "Your supervisor at Harborline Builders needs three things before the end of the day: a formatted supply request table showing item, quantity, and cost; a numbered procedure list for customer check-in staff; and a multi-page report with the company name in the header and page numbers in the footer. All three require the skills in this lesson — tables, lists, and page layout tools that most Word users never fully explore.",
           },
         ],
       },
@@ -673,7 +673,7 @@ export const module1Lessons: Lesson[] = [
         blocks: [
           {
             type: "paragraph",
-            text: "Tables are one of the most powerful tools in Word for organizing information that has a row-and-column structure — supply lists, schedules, patient intake summaries, pricing sheets, and comparison charts all benefit from table formatting. Here is how to insert and work with tables professionally:",
+            text: "Tables are one of the most powerful tools in Word for organizing information that has a row-and-column structure — supply lists, schedules, customer intake summaries, pricing sheets, and comparison charts all benefit from table formatting. Here is how to insert and work with tables professionally:",
           },
           {
             type: "list",
@@ -696,7 +696,7 @@ export const module1Lessons: Lesson[] = [
           {
             type: "list",
             items: [
-              "Bulleted lists present items where order does not matter — such as a list of required documents for a new patient packet or a group of office supplies needed for restocking. Click the bullet icon in the Home tab > Paragraph group to start a bulleted list. Click the dropdown arrow next to the bullet icon to choose from different bullet styles (filled circle, hollow circle, square, check mark). For professional medical office documents, simple filled circles (•) are the clearest and most appropriate choice.",
+              "Bulleted lists present items where order does not matter — such as a list of required documents for a new customer packet or a group of office supplies needed for restocking. Click the bullet icon in the Home tab > Paragraph group to start a bulleted list. Click the dropdown arrow next to the bullet icon to choose from different bullet styles (filled circle, hollow circle, square, check mark). For professional construction office documents, simple filled circles (•) are the clearest and most appropriate choice.",
               "Numbered lists present items where order matters — step-by-step instructions, ranked priorities, or sequential procedures should always use numbered lists. Click the numbered list icon in the Home tab > Paragraph group. Word automatically numbers each item and renumbers the list if you add, remove, or reorder items. If your list continues after a paragraph of text, right-click the numbered list item where numbering should continue and choose 'Continue Numbering.'",
               "Multi-level lists create hierarchical structures — main items with sub-items beneath them, like a procedure guide with steps and sub-steps. Press Tab while in a list item to indent it to the next level (which gets a different bullet or number style automatically), or Shift+Tab to promote it back. The multi-level list format is ideal for policy documents with main sections and supporting points.",
               "Tab stops let you control exactly where text jumps when you press the Tab key — creating aligned columns of text without a full table. Click on the ruler to place tab stops (left, right, center, or decimal tab). Tab stops are useful for simple two-column lists like a phone directory or a key/value reference list where a full table would be visually heavy. Click the tab alignment selector at the far left of the ruler to switch between tab stop types before clicking.",
@@ -739,7 +739,7 @@ export const module1Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "Tables containing patient information — such as appointment lists, billing summaries, or intake data — must be handled with the same care as any other document containing PHI. Do not share a table with patient names and appointment dates in an email unless the email is sent through HIPAA-compliant channels approved by Harborline Builders. When printing tables with patient data, use the company's secured printer and shred any misprints immediately rather than leaving them in the trash. Data organization tools like tables make information more accessible — which means they also make data breaches more impactful if documents are mishandled.",
+            text: "Tables containing customer information — such as appointment lists, billing summaries, or intake data — must be handled with the same care as any other document containing PHI. Do not share a table with customer names and appointment dates in an email unless the email is sent through HIPAA-compliant channels approved by Harborline Builders. When printing tables with customer data, use the company's secured printer and shred any misprints immediately rather than leaving them in the trash. Data organization tools like tables make information more accessible — which means they also make data breaches more impactful if documents are mishandled.",
           },
         ],
       },
@@ -748,7 +748,7 @@ export const module1Lessons: Lesson[] = [
         blocks: [
           {
             type: "tip",
-            text: "AI Task: Ask ChatGPT — 'Create a formatted supply request table for a small medical office with columns for Item Name, Category (office/medical/cleaning), Quantity Needed, Unit Cost, and Total Cost. Include 10 realistic rows of sample data.' Use the response as a starting point for building an actual supply table in Word — practice inserting the data into a properly formatted Word table with a professional table style applied.",
+            text: "AI Task: Ask ChatGPT — 'Create a formatted supply request table for a small construction office with columns for Item Name, Category (office/medical/cleaning), Quantity Needed, Unit Cost, and Total Cost. Include 10 realistic rows of sample data.' Use the response as a starting point for building an actual supply table in Word — practice inserting the data into a properly formatted Word table with a professional table style applied.",
           },
         ],
       },
@@ -780,9 +780,9 @@ export const module1Lessons: Lesson[] = [
         ordered: true,
         items: [
           "Create a Word document titled 'Harborline Builders — Office Supply Request & Staff Procedures' using the Title style. Add a header on pages 2 and onward (use 'Different First Page') containing the company name left-aligned and the date right-aligned. Add a footer on all pages with 'Page X of Y' centered.",
-          "Insert a supply request table with 5 columns (Item Name, Category, Quantity, Unit Cost, Total Cost) and at least 8 rows of realistic medical office supply data. Apply a professional table style, merge the top row into a single cell labeled 'Monthly Supply Request — Harborline Builders,' and bold all column headers.",
-          "Below the table, add a section titled 'Patient Check-In Procedure' (Heading 1 style) with a numbered list of at least 6 steps describing how front desk staff should check in a patient.",
-          "Add a second section titled 'Required Patient Documents' (Heading 1 style) with a bulleted list of at least 5 items patients must bring to their first appointment.",
+          "Insert a supply request table with 5 columns (Item Name, Category, Quantity, Unit Cost, Total Cost) and at least 8 rows of realistic construction office supply data. Apply a professional table style, merge the top row into a single cell labeled 'Monthly Supply Request — Harborline Builders,' and bold all column headers.",
+          "Below the table, add a section titled 'Customer Check-In Procedure' (Heading 1 style) with a numbered list of at least 6 steps describing how front desk staff should check in a customer.",
+          "Add a second section titled 'Required Customer Documents' (Heading 1 style) with a bulleted list of at least 5 items customers must bring to their first appointment.",
           "Save the completed document as 'Supply Request and Procedures – Harborline Builders.docx' and export as PDF. Confirm in Print Preview that headers, footers, and page numbers appear correctly on all pages.",
         ],
       },
@@ -848,7 +848,7 @@ export const module1Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "Your supervisor at Harborline Builders has given you your most important task of the week: draft an official letter to a referring physician informing them about a mutual patient's upcoming procedure and requesting their medical records. This letter will leave the office on Harborline Builders letterhead and represent the practice to a professional colleague. It must be perfectly formatted, professionally written, and saved as a PDF before 4:00 PM. Everything you have learned in this module comes together right now.",
+            text: "Your supervisor at Harborline Builders has given you your most important task of the week: draft an official letter to a referring estimator informing them about a mutual customer's upcoming procedure and requesting their job files. This letter will leave the office on Harborline Builders letterhead and represent the practice to a professional colleague. It must be perfectly formatted, professionally written, and saved as a PDF before 4:00 PM. Everything you have learned in this module comes together right now.",
           },
         ],
       },
@@ -864,8 +864,8 @@ export const module1Lessons: Lesson[] = [
             items: [
               "The letterhead is the first element — it appears at the very top of the page and contains the organization's name, address, phone number, fax number if applicable, and website. In a professionally designed letter, the letterhead may include a logo image. At Harborline Builders, the letterhead is centered at the top and uses the company's brand font. For a Word document, create the letterhead by typing the organization information and formatting it consistently — larger, bold text for the name, smaller normal text for the contact details.",
               "The date line appears two to four lines below the letterhead and uses the full written date format: May 5, 2025 (not 5/5/25). The full written format is more formal and unambiguous — it cannot be misread across date format conventions. The date line is left-aligned in block format.",
-              "The inside address appears two to four lines below the date — it contains the full name, title, organization, and mailing address of the recipient, formatted exactly as it will appear on the envelope. This is left-aligned and uses the same font and size as the body text. In a letter to a referring physician, the inside address would include: Dr. [Full Name], [Specialty], [Practice Name], [Street Address], [City, State ZIP].",
-              "The subject line (optional but professional) appears two lines below the inside address as 'Re:' followed by the letter's topic — for example, 'Re: Patient Maria Rodriguez — Referral Records Request.' The subject line makes it immediately clear what the letter is about before the recipient reads the body.",
+              "The inside address appears two to four lines below the date — it contains the full name, title, organization, and mailing address of the recipient, formatted exactly as it will appear on the envelope. This is left-aligned and uses the same font and size as the body text. In a letter to a referring estimator, the inside address would include: Dr. [Full Name], [Specialty], [Practice Name], [Street Address], [City, State ZIP].",
+              "The subject line (optional but professional) appears two lines below the inside address as 'Re:' followed by the letter's topic — for example, 'Re: Customer Maria Rodriguez — Work order Records Request.' The subject line makes it immediately clear what the letter is about before the recipient reads the body.",
               "The body of the letter begins two lines after the salutation and consists of clearly written paragraphs explaining your purpose, your request or information, and any next steps. In block format, paragraphs are separated by a blank line and begin at the left margin with no first-line indent. Each paragraph should address one main idea — the first paragraph states your purpose, the middle paragraphs provide details, and the final paragraph states the next step or call to action.",
               "The closing and signature block end the letter — use a professional closing phrase ('Sincerely,' 'Respectfully,' 'Best regards,') followed by four blank lines for a handwritten signature, then your typed name, title, organization, and contact information. In a block letter, the closing is left-aligned like everything else.",
             ],
@@ -877,7 +877,7 @@ export const module1Lessons: Lesson[] = [
         blocks: [
           {
             type: "paragraph",
-            text: "Before a business letter leaves Harborline Builders, every item on this checklist should be confirmed. Skipping this review step is how errors reach recipients — and in a medical office, errors in patient correspondence can have serious consequences:",
+            text: "Before a business letter leaves Harborline Builders, every item on this checklist should be confirmed. Skipping this review step is how errors reach recipients — and in a construction office, errors in customer correspondence can have serious consequences:",
           },
           {
             type: "list",
@@ -907,7 +907,7 @@ export const module1Lessons: Lesson[] = [
             type: "list",
             items: [
               "To save as PDF in Word: click File > Export > Create PDF/XPS Document > Create PDF/XPS, choose a file name and location, and click 'Publish.' The resulting PDF is a pixel-perfect replica of your printed document — fonts, spacing, and layout are locked and will appear identically on any device. Always save the PDF from the final approved version of the .docx, not from a draft.",
-              "To print: press Ctrl+P to open the Print dialog. The preview on the right side of the Backstage view shows exactly how the document will print. In the settings, you can choose to print all pages, a specific page range (type '1-3' or '5, 7, 9'), or only the current page. Select your printer from the dropdown at the top. For final patient letters at Harborline Builders, always use the secure practice printer — never a personal printer or a shared printer in an unsecured location.",
+              "To print: press Ctrl+P to open the Print dialog. The preview on the right side of the Backstage view shows exactly how the document will print. In the settings, you can choose to print all pages, a specific page range (type '1-3' or '5, 7, 9'), or only the current page. Select your printer from the dropdown at the top. For final customer letters at Harborline Builders, always use the secure practice printer — never a personal printer or a shared printer in an unsecured location.",
               "Print Preview is your mandatory last check — if the preview shows a letter that spills onto a second page with just a closing line, you have a formatting problem to fix before printing. Common causes are excessive paragraph spacing, overly large fonts, or margins that are narrower than they appear on screen. Fix the document, return to Print Preview, and confirm before committing to paper.",
             ],
           },
@@ -930,7 +930,7 @@ export const module1Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "A business letter sent on Harborline Builders letterhead is a legal document that represents the practice. Never send a letter on official letterhead without supervisor approval, even if the content seems routine. In a medical office, letters to referring physicians, insurance companies, and regulatory agencies carry legal and clinical implications that go beyond ordinary correspondence. Always have your supervisor review and approve any outgoing letter before it is printed, signed, or emailed. If you send a letter in error — wrong recipient, wrong content — notify your supervisor immediately so corrective action can be taken.",
+            text: "A business letter sent on Harborline Builders letterhead is a legal document that represents the practice. Never send a letter on official letterhead without supervisor approval, even if the content seems routine. In a construction office, letters to referring estimators, insurance companies, and regulatory agencies carry legal and clinical implications that go beyond ordinary correspondence. Always have your supervisor review and approve any outgoing letter before it is printed, signed, or emailed. If you send a letter in error — wrong recipient, wrong content — notify your supervisor immediately so corrective action can be taken.",
           },
         ],
       },
@@ -939,7 +939,7 @@ export const module1Lessons: Lesson[] = [
         blocks: [
           {
             type: "tip",
-            text: "AI Task: Ask ChatGPT — 'Write a professional block-format business letter from a medical office assistant at Harborline Builders to a referring physician at Riverside Family Practice requesting medical records for a shared patient, [Patient Name], who is scheduled for a procedure on [Procedure Date]. The letter should be polite, formal, and include a specific records request with a response deadline of [Deadline Date].' Use bracketed placeholders like these instead of real names or dates of birth: never paste real patient details into an AI tool unless your practice has approved that tool for patient information. Review the generated letter carefully, correct any content that does not match professional medical correspondence standards, and use it as the starting point for your capstone challenge below.",
+            text: "AI Task: Ask ChatGPT — 'Write a professional block-format business letter from a construction office assistant at Harborline Builders to a referring estimator at Riverside Family Practice requesting job files for a shared customer, [Customer Name], who is scheduled for a procedure on [Procedure Date]. The letter should be polite, formal, and include a specific records request with a response deadline of [Deadline Date].' Use bracketed placeholders like these instead of real names or dates of birth: never paste real customer details into an AI tool unless your practice has approved that tool for customer information. Review the generated letter carefully, correct any content that does not match professional medical correspondence standards, and use it as the starting point for your capstone challenge below.",
           },
         ],
       },
@@ -970,8 +970,8 @@ export const module1Lessons: Lesson[] = [
         type: "list",
         ordered: true,
         items: [
-          "Create a block-format letter from Harborline Builders (123 Lakeview Drive, Suite 200, Harborline, CA 90210 | Phone: (555) 234-5678) to Dr. Patricia Yuen, MD, Riverside Family Practice, 445 Riverside Ave, Suite 100, Riverside, CA 91501, dated today. The subject line should read 'Re: Patient James Whitfield — Medical Records Request.'",
-          "Write a three-paragraph body: (1) Introduce yourself as the office assistant at Harborline Builders and state that Mr. James Whitfield (DOB: March 12, 1965) is scheduled for a procedure four weeks from the date of the letter (write out the actual date). (2) Request complete medical records from the past 24 months, specifically including lab results, imaging reports, and current medication list. (3) State a response deadline two weeks from the date of the letter (write out the actual date) and provide a fax number (555-234-5679) and mailing address for sending records.",
+          "Create a block-format letter from Harborline Builders (123 Lakeview Drive, Suite 200, Harborline, CA 90210 | Phone: (555) 234-5678) to Patricia Yuen, MD, Riverside Family Practice, 445 Riverside Ave, Suite 100, Riverside, CA 91501, dated today. The subject line should read 'Re: Customer James Whitfield — Job Files Request.'",
+          "Write a three-paragraph body: (1) Introduce yourself as the office assistant at Harborline Builders and state that Mr. James Whitfield (DOB: March 12, 1965) is scheduled for a procedure four weeks from the date of the letter (write out the actual date). (2) Request complete job files from the past 24 months, specifically including inspection results, imaging reports, and current medication list. (3) State a response deadline two weeks from the date of the letter (write out the actual date) and provide a fax number (555-234-5679) and mailing address for sending records.",
           "Format the letter using Calibri 11pt body text, 1-inch margins, left alignment throughout, and 1.0 line spacing with 12pt After paragraph spacing. Use a signature block that includes your name, 'Office Assistant,' 'Harborline Builders,' and the practice phone number.",
           "Apply the 10-point professional formatting checklist from this lesson — review every item and confirm it is correct before moving to the next step.",
           "Save the final letter as both 'Records Request – Whitfield – Harborline Builders.docx' and as a PDF. Open the PDF to confirm it displays correctly, then submit both files.",
@@ -980,7 +980,7 @@ export const module1Lessons: Lesson[] = [
       {
         type: "callout",
         variant: "success",
-        text: "Deliverable: Submit both the .docx and PDF versions to your instructor or course folder. Your letter will be graded on correct block format structure, consistent professional typography, proper paragraph separation, accurate formatting checklist compliance, and correct PDF export. A passing grade means this letter could be printed on Harborline Builders letterhead and mailed to Dr. Yuen today without any further edits.",
+        text: "Deliverable: Submit both the .docx and PDF versions to your instructor or course folder. Your letter will be graded on correct block format structure, consistent professional typography, proper paragraph separation, accurate formatting checklist compliance, and correct PDF export. A passing grade means this letter could be printed on Harborline Builders letterhead and mailed to Patricia Yuen today without any further edits.",
       },
     ],
   },

@@ -26,7 +26,7 @@ export const excelModule1Lessons: Lesson[] = [
          {
            type: "scenario",
            role: "You are taking over supply tracking at Harborline Builders.",
-           text: "Your predecessor left a workbook with four sheets and about 900 rows. Your supervisor asks a simple question: what did we spend on medical supplies last quarter? You can see all the numbers. You just have no way to make the file answer the question.",
+           text: "Your predecessor left a workbook with four sheets and about 900 rows. Your supervisor asks a simple question: what did we spend on job supplies last quarter? You can see all the numbers. You just have no way to make the file answer the question.",
            task: "Learn how a worksheet is addressed and navigated, because every Excel skill after this depends on referring to cells precisely.",
          },
          {
@@ -320,7 +320,7 @@ export const excelModule1Lessons: Lesson[] = [
          {
            type: "callout",
            variant: "warning",
-           text: "A spreadsheet holding patient names, dates of birth, or visit details is protected health information. It belongs only in systems your employer has assessed and covered by a business associate agreement — never in a personal OneDrive account. If you are unsure whether a workbook qualifies, ask before you save it.",
+           text: "A spreadsheet holding customer names with home addresses, alarm codes, or payment details is private customer information. It belongs only in company storage your employer has approved, never in a personal OneDrive account. If you are unsure whether a workbook qualifies, ask before you save it.",
          },
        ],
      },

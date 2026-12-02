@@ -9,12 +9,12 @@ export const teamsModule1Lessons: Lesson[] = [
     slug: "teams-at-work",
     title: "Teams at Work: What It Is and How It Is Organized",
     description:
-      "Learn what Microsoft Teams is for, how chats, teams, channels, and meetings fit together, which version of Teams you will use at work, and the patient-information rule that comes with it.",
+      "Learn what Microsoft Teams is for, how chats, teams, channels, and meetings fit together, which version of Teams you will use at work, and the customer-information rule that comes with it.",
     objectives: [
       "Explain what Teams is for and name its main parts: Activity, Chat, teams and channels, Calendar, Calls, and OneDrive",
       "Tell the difference between a chat, a team, a channel, and a meeting",
       "Describe how a work or school account differs from Microsoft Teams (free), and why classic Teams no longer appears",
-      "Apply Harborline's rule for patient information in Teams",
+      "Apply Harborline's rule for customer information in Teams",
     ],
     duration: "15 min",
     videoUrl: "https://www.youtube.com/embed/vaeFzrIc9HU",
@@ -24,7 +24,7 @@ export const teamsModule1Lessons: Lesson[] = [
       "Where a conversation belongs: a decision guide",
       "Work or school account versus Microsoft Teams (free)",
       "One Teams app: classic Teams is retired",
-      "The patient information rule for Teams at Harborline",
+      "The customer information rule for Teams at Harborline",
       "Quick check: chat or channel?",
     ]),
     sections: [
@@ -85,7 +85,7 @@ export const teamsModule1Lessons: Lesson[] = [
             ],
             items: [
               { id: "a", text: "Asking Maria privately whether you can swap Friday shifts", bucket: "chat" },
-              { id: "b", text: "Telling the front office that the copay reference sheet was updated", bucket: "channel" },
+              { id: "b", text: "Telling the front office that the trip fee reference sheet was updated", bucket: "channel" },
               { id: "c", text: "A 15-minute talk with the whole front desk about a new check-in process", bucket: "meeting" },
               { id: "d", text: "Letting everyone on the team know Priya Shah is out Friday afternoon", bucket: "channel" },
               { id: "e", text: "Asking Tasha if she has a minute to help with the label printer", bucket: "chat" },
@@ -121,12 +121,12 @@ export const teamsModule1Lessons: Lesson[] = [
         ],
       },
       {
-        heading: "Patient information in Teams",
+        heading: "Customer information in Teams",
         blocks: [
           {
             type: "callout",
             variant: "warning",
-            text: "Harborline's rule: patient details (names with health information, dates of birth, diagnoses, insurance numbers) belong in the EHR, not in Teams channels or group chats. In Teams, refer to a patient the way the office allows (for example, by appointment time and room) and share only what the person you are messaging needs to do their job. Never post patient information in a channel, in a team with guests from outside Harborline, or in a chat with someone who does not need it.",
+            text: "Harborline's rule: customer details (names with health information, dates of birth, diagnoses, insurance numbers) belong in JobTrack, not in Teams channels or group chats. In Teams, refer to a customer the way the office allows (for example, by appointment time and room) and share only what the person you are messaging needs to do their job. Never post customer information in a channel, in a team with guests from outside Harborline, or in a chat with someone who does not need it.",
           },
           {
             type: "worked-example",
@@ -147,7 +147,7 @@ export const teamsModule1Lessons: Lesson[] = [
         blocks: [
           {
             type: "knowledge-check",
-            question: "Priya Shah will be out Friday afternoon, and the whole front office needs to reschedule her patients. Where should Maria share this?",
+            question: "Priya Shah will be out Friday afternoon, and the whole front office needs to reschedule her customers. Where should Maria share this?",
             options: ["In a one-on-one chat with each front desk worker", "As a post in the Front Office team's Scheduling channel", "In her Teams status message", "In a meeting chat for an old meeting"],
             correctIndex: 1,
             explanation: "A channel post reaches the whole team at once, keeps the replies together, and stays searchable for anyone who joins later.",
@@ -228,7 +228,7 @@ export const teamsModule1Lessons: Lesson[] = [
           {
             type: "scenario",
             role: "You are the front office assistant at Harborline Builders.",
-            text: "Maria asks you to check the Safety and Compliance channel, pull up your chat with Kevin in billing, and open the provider schedule, all before the 9:45 huddle. Every one of those is two or three clicks away, if you know where they live.",
+            text: "Maria asks you to check the Safety and Compliance channel, pull up your chat with Kevin in billing, and open the estimator schedule, all before the 9:45 huddle. Every one of those is two or three clicks away, if you know where they live.",
             task: "Learn the layout of Teams so you can get anywhere in a couple of clicks.",
           },
           {
@@ -383,7 +383,7 @@ export const teamsModule1Lessons: Lesson[] = [
       "Explain what Available, Busy, Do not disturb, Be right back, Appear away, and Appear offline tell other people",
       "Describe when Teams changes your status automatically",
       "Set, reset, and time a status, and set a status message that clears itself",
-      "Write a status message that is useful to coworkers and does not include patient information",
+      "Write a status message that is useful to coworkers and does not include customer information",
     ],
     duration: "12 min",
     slides: slides("status-and-presence", [
@@ -401,7 +401,7 @@ export const teamsModule1Lessons: Lesson[] = [
           {
             type: "scenario",
             role: "You are covering the check-in window at Harborline Builders.",
-            text: "Twice this morning, Kevin messaged you a billing question while you were checking in a line of patients, then walked over to ask why you had not answered. Your Teams status said Available the whole time, so as far as Kevin could tell, you were ignoring him.",
+            text: "Twice this morning, Kevin messaged you a billing question while you were checking in a line of customers, then walked over to ask why you had not answered. Your Teams status said Available the whole time, so as far as Kevin could tell, you were ignoring him.",
             task: "Use your status and a status message so coworkers know when you can answer and who to ask in the meantime.",
           },
           {
@@ -414,7 +414,7 @@ export const teamsModule1Lessons: Lesson[] = [
             columns: ["Status", "What it tells people", "Use it when"],
             rows: [
               ["Available", "You can respond", "You are at your desk and free"],
-              ["Busy", "You are working on something; messages still notify you", "You are checking in patients but can glance at messages"],
+              ["Busy", "You are working on something; messages still notify you", "You are checking in customers but can glance at messages"],
               ["Do not disturb", "Only priority contacts get through; notifications are silenced", "Training, a meeting you are leading, or focused work"],
               ["Be right back", "You stepped away briefly", "A short break"],
               ["Appear away", "You are away from your desk", "Lunch or a longer break"],
@@ -448,7 +448,7 @@ export const teamsModule1Lessons: Lesson[] = [
             items: [
               { id: "a", text: "Annual privacy training for one hour", match: "Do not disturb" },
               { id: "b", text: "Stepping away for five minutes to restock clipboards", match: "Be right back" },
-              { id: "c", text: "Checking in a line of patients, still glancing at messages", match: "Busy" },
+              { id: "c", text: "Checking in a line of customers, still glancing at messages", match: "Busy" },
               { id: "d", text: "Back at your desk with nothing urgent", match: "Available" },
               { id: "e", text: "Out to lunch for an hour", match: "Appear away" },
             ],
@@ -478,7 +478,7 @@ export const teamsModule1Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "Everyone in the organization can see your status message. Never include patient details, such as “With Mrs. ___ about her test results.” Describe your task, not the patient.",
+            text: "Everyone in the organization can see your status message. Never include customer details, such as “With Mrs. ___ about her test results.” Describe your task, not the customer.",
           },
         ],
       },
@@ -501,12 +501,12 @@ export const teamsModule1Lessons: Lesson[] = [
           {
             type: "knowledge-check",
             question: "Which status message is the most useful and appropriate?",
-            options: ["“Busy.”", "“With a patient about her lab results until 2.”", "“At the check-in window until 1:00 PM. For urgent questions, call ext. 210.”", "“Don't message me.”"],
+            options: ["“Busy.”", "“With a customer about her inspection results until 2.”", "“At the check-in window until 1:00 PM. For urgent questions, call ext. 210.”", "“Don't message me.”"],
             correctIndex: 2,
-            explanation: "It tells people what you are doing, until when, and who to contact instead, without any patient information.",
+            explanation: "It tells people what you are doing, until when, and who to contact instead, without any customer information.",
             optionRationales: [
               "Your status already says Busy. The message should add detail.",
-              "It includes patient health information that does not belong in a status message.",
+              "It includes customer health information that does not belong in a status message.",
               "Correct.",
               "It is unprofessional and gives no alternative.",
             ],
@@ -640,7 +640,7 @@ export const teamsModule1Lessons: Lesson[] = [
             task: "Make sure the new headset works before the call starts.",
             steps: [
               { move: "Open Settings and more (…) › Settings › Devices.", why: "Devices is where Teams decides which speaker, microphone, and camera to use for every call and meeting." },
-              { move: "Choose Headset Earphone (Jabra Evolve2 40) as the speaker and Headset Microphone (Jabra Evolve2 40) as the microphone.", why: "Teams may keep using the laptop's built-in speaker and microphone until you tell it otherwise. The built-in microphone also picks up the whole waiting room." },
+              { move: "Choose Headset Earphone (Jabra Evolve2 40) as the speaker and Headset Microphone (Jabra Evolve2 40) as the microphone.", why: "Teams may keep using the laptop's built-in speaker and microphone until you tell it otherwise. The built-in microphone also picks up the whole showroom." },
               { move: "Select Make a test call and listen to the playback.", why: "Hearing yourself confirms that both directions work before anyone else is waiting on you." },
             ],
             result: "When the IT call starts, your audio works the first time.",

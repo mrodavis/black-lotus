@@ -54,9 +54,9 @@ export const excelModule4Sims: Record<string, SimDefinition[]> = {
                 "A2",
                 [
                   ["Item", "Qty", "Unit Price", "Line Total"],
-                  ["Nitrile gloves (M), box", 30, 7.25, "=B3*C3"],
-                  ["Exam table paper, case", 6, 18.5, "=B4*C4"],
-                  ["Specimen cups, case", 4, 22.4, "=B5*C5"],
+                  ["Work gloves (M), box", 30, 7.25, "=B3*C3"],
+                  ["Rosin paper, case", 6, 18.5, "=B4*C4"],
+                  ["Wire nuts, case", 4, 22.4, "=B5*C5"],
                   ["Disinfecting wipes, canister", 12, 8.75, "=B6*C6"],
                 ],
                 { header: true, colFmt: { C: MONEY, D: MONEY } },
@@ -242,21 +242,21 @@ export const excelModule4Sims: Record<string, SimDefinition[]> = {
             name: "Fee Grid",
             colWidths: { A: 140, B: 76, C: 82, D: 82, E: 90, F: 82 },
             cells: {
-              A1: { v: "Expected Payment by Visit Type and Payer", fmt: TITLE },
-              ...grid("A2", [["Visit Type", "Base Fee", "Medicare", "Medicaid", "Commercial", "Self-pay"]], { header: true }),
-              A3: { v: "Payer rate", fmt: { italic: true } },
+              A1: { v: "Expected Price by Job Type and Customer Rate", fmt: TITLE },
+              ...grid("A2", [["Job Type", "Base Fee", "Senior", "Nonprofit", "Commercial", "Standard"]], { header: true }),
+              A3: { v: "Customer rate", fmt: { italic: true } },
               ...grid("C3", [[0.82, 0.7, 1.1, 0.9]], { colFmt: { C: PCT, D: PCT, E: PCT, F: PCT } }),
               ...fmtOnly("C4:F10", MONEY),
               ...grid(
                 "A4",
                 [
-                  ["New patient visit", 180],
-                  ["Established visit", 120],
-                  ["Annual physical", 210],
-                  ["Flu shot", 45],
-                  ["Lab draw", 30],
-                  ["ECG", 85],
-                  ["Telehealth visit", 95],
+                  ["New customer estimate", 180],
+                  ["Return customer visit", 120],
+                  ["Yearly checkup", 210],
+                  ["Smoke alarm install", 45],
+                  ["Filter change", 30],
+                  ["Outlet repair", 85],
+                  ["Video consult", 95],
                 ],
                 { colFmt: { B: MONEY } },
               ),
@@ -266,7 +266,7 @@ export const excelModule4Sims: Record<string, SimDefinition[]> = {
       },
       tasks: [
         {
-          instruction: "In C4, multiply the base fee in B4 by the Medicare rate in C3. Lock column B in the fee and row 3 in the rate so the formula can be filled across and down.",
+          instruction: "In C4, multiply the base fee in B4 by the Senior rate in C3. Lock column B in the fee and row 3 in the rate so the formula can be filled across and down.",
           hint: "Click C4 and type =$B4*C$3 (press F4 to cycle through $B$4, B$4, $B4), then press Enter.",
           steps: [
             {
@@ -299,7 +299,7 @@ export const excelModule4Sims: Record<string, SimDefinition[]> = {
           ],
         },
         {
-          instruction: "Medicare updated its rate. Type 85% in C3 and watch the whole Medicare column update.",
+          instruction: "The owner updated the senior rate. Type 85% in C3 and watch the whole Senior column update.",
           hint: "Click C3, type 85% and press Enter.",
           steps: [{ action: { kind: "type", target: "C3", value: ["85%", "0.85"] } }],
         },
@@ -313,7 +313,7 @@ export const excelModule4Sims: Record<string, SimDefinition[]> = {
       app: "excel",
       title: "Summarize the skills check scores",
       scenario:
-        "You track competency scores for the medical assistants at Harborline. Build each person's average, then the lowest, median and highest score for every skill.",
+        "You track competency scores for the crew leads at Harborline. Build each person's average, then the lowest, median and highest score for every skill.",
       fileName: "MA Skills Check.xlsx",
       minutes: 6,
       initial: {
@@ -324,8 +324,8 @@ export const excelModule4Sims: Record<string, SimDefinition[]> = {
             rows: 22,
             colWidths: { A: 120, B: 64, C: 72, D: 72, E: 82, F: 72 },
             cells: {
-              A1: { v: "MA Skills Check - Fall Cohort", fmt: TITLE },
-              ...grid("A2", [["Staff Member", "Vitals", "Injections", "EHR Entry", "Phlebotomy", "Average"], ...STAFF], { header: true }),
+              A1: { v: "Crew Skills Check - Fall Cohort", fmt: TITLE },
+              ...grid("A2", [["Staff Member", "Framing", "Drywall", "JobTrack Entry", "Tile", "Average"], ...STAFF], { header: true }),
               A18: { v: "Lowest", fmt: { bold: true } },
               A19: { v: "Median", fmt: { bold: true } },
               A20: { v: "Highest", fmt: { bold: true } },
@@ -362,7 +362,7 @@ export const excelModule4Sims: Record<string, SimDefinition[]> = {
           ],
         },
         {
-          instruction: "In B18, use AutoSum to find the lowest Vitals score in B3:B17.",
+          instruction: "In B18, use AutoSum to find the lowest Framing score in B3:B17.",
           hint: "Click B18. Home tab › Editing group › AutoSum arrow › Min, then Enter.",
           steps: [
             {
@@ -430,18 +430,18 @@ export const excelModule4Sims: Record<string, SimDefinition[]> = {
                 "A1",
                 [
                   ["Item", "On Hand", "Reorder Level", "Status"],
-                  ["Nitrile gloves (M)", 8, 10, null],
-                  ["Exam table paper", 14, 6, null],
-                  ["Alcohol prep pads", null, 10, null],
-                  ["Gauze pads 4x4", 15, 8, null],
-                  ["Sharps container", 3, 4, null],
-                  ["Specimen cups", 9, 8, null],
+                  ["Work gloves (M)", 8, 10, null],
+                  ["Rosin paper", 14, 6, null],
+                  ["Wood shims", null, 10, null],
+                  ["Drywall screws 1-5/8 in.", 15, 8, null],
+                  ["Utility blades", 3, 4, null],
+                  ["Wire nuts", 9, 8, null],
                   ["Disinfecting wipes", null, 12, null],
                   ["Hand sanitizer 1 L", 11, 6, null],
-                  ["Patient gowns", 30, 20, null],
-                  ["Urine test strips", 2, 4, null],
-                  ["Thermometer covers", 40, 25, null],
-                  ["Tongue depressors", null, 5, null],
+                  ["Drop cloths", 30, 20, null],
+                  ["Outlet testers", 2, 4, null],
+                  ["Paint roller covers", 40, 25, null],
+                  ["Paint stir sticks", null, 5, null],
                   ["Copy paper, case", 4, 3, null],
                 ],
                 { header: true },

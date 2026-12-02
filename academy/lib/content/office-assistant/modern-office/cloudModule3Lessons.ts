@@ -21,7 +21,7 @@ export const cloudModule3Lessons: Lesson[] = [
           {
             type: "scenario",
             role: "You work the front desk at Harborline Builders.",
-            text: "You move between the EHR, Outlook, a browser, and a spreadsheet constantly. Done with the mouse — minimize, find, click, restore — each switch costs several seconds. Across a day of hundreds of switches, that is a meaningful part of your time spent managing windows rather than doing work.",
+            text: "You move between JobTrack, Outlook, a browser, and a spreadsheet constantly. Done with the mouse — minimize, find, click, restore — each switch costs several seconds. Across a day of hundreds of switches, that is a meaningful part of your time spent managing windows rather than doing work.",
             task: "Learn the navigation shortcuts that make window management nearly free.",
           },
           {
@@ -46,17 +46,17 @@ export const cloudModule3Lessons: Lesson[] = [
           },
           {
             type: "paragraph",
-            text: "Window snapping is the other high-value habit. Windows + Left and Windows + Right place two windows side by side instantly, which is how you compare the EHR against a spreadsheet without switching between them. Virtual desktops go further, letting you keep clinical applications on one desktop and administrative work on another.",
+            text: "Window snapping is the other high-value habit. Windows + Left and Windows + Right place two windows side by side instantly, which is how you compare JobTrack against a spreadsheet without switching between them. Virtual desktops go further, letting you keep clinical applications on one desktop and administrative work on another.",
           },
           {
             type: "callout",
             variant: "warning",
-            text: "Windows + L should become the most automatic keystroke you have. Every time you step away from a workstation — to the printer, to answer the phone, to help someone at the window — lock it first. A patient record visible on an unattended screen is a privacy exposure whether or not anyone actually reads it, and locking takes under a second.",
+            text: "Windows + L should become the most automatic keystroke you have. Every time you step away from a workstation — to the printer, to answer the phone, to help someone at the window — lock it first. A customer record visible on an unattended screen is a privacy exposure whether or not anyone actually reads it, and locking takes under a second.",
           },
           {
             type: "knowledge-check",
             question:
-              "You need to compare a spreadsheet against a record in the EHR without switching back and forth. What is the fastest approach?",
+              "You need to compare a spreadsheet against a record in JobTrack without switching back and forth. What is the fastest approach?",
             options: [
               "Print the spreadsheet and read it beside the screen",
               "Snap the two windows side by side with Windows + Left and Windows + Right",
@@ -205,7 +205,7 @@ export const cloudModule3Lessons: Lesson[] = [
         type: "list",
         ordered: true,
         items: [
-          "Design a folder structure for a small medical office covering administration, clinical forms, billing, and templates. Go no deeper than four levels.",
+          "Design a folder structure for a small construction office covering administration, clinical forms, billing, and templates. Go no deeper than four levels.",
           "Write a one-page naming convention someone could follow without asking questions. Include at least three worked examples.",
           "Take a real folder on your own computer holding at least twenty files and reorganize it to your structure, renaming every file to your convention.",
           "Write three sentences on what made the reorganization hardest, and what rule would have prevented it.",

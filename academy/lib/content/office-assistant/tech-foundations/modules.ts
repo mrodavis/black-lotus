@@ -60,7 +60,7 @@ export const techFoundationsModules: TechFoundationsModule[] = [
       "How to apply professional file organization habits in an office setting",
     ],
     scenario:
-      "Harborline Builders has a shared network drive for all patient documents, staff memos, and billing records. You need to organize a folder for a new provider joining the practice, move last month's reports into an archive folder, and find a patient file from six months ago — all in your first hour.",
+      "Harborline Builders has a shared network drive for all customer documents, staff memos, and billing records. You need to organize a folder for a new estimator joining the practice, move last month's reports into an archive folder, and find a customer file from six months ago — all in your first hour.",
   },
   {
     moduleNumber: 3,
@@ -98,7 +98,7 @@ export const techFoundationsModules: TechFoundationsModule[] = [
       "How to apply email etiquette rules that protect your professional reputation",
     ],
     scenario:
-      "As the front desk assistant at Harborline Builders, you are responsible for the main clinic inbox. Each morning you receive 30–50 emails from patients, insurance companies, referring physicians, and vendors. You need to respond professionally, route messages to the right people, and keep the inbox organized so nothing falls through the cracks.",
+      "As the front desk assistant at Harborline Builders, you are responsible for the main office inbox. Each morning you receive 30–50 emails from customers, insurance companies, referring estimators, and vendors. You need to respond professionally, route messages to the right people, and keep the inbox organized so nothing falls through the cracks.",
   },
   {
     moduleNumber: 5,
@@ -117,7 +117,7 @@ export const techFoundationsModules: TechFoundationsModule[] = [
       "How to build typing speed and reduce errors through deliberate practice",
     ],
     scenario:
-      "Your supervisor at Harborline Builders notices that data entry tasks that should take 15 minutes are taking 45. Every appointment booking, patient record update, and billing entry requires fast, accurate typing. This module gives you the keyboard foundation to handle the clinic's data load without slowing down the team.",
+      "Your supervisor at Harborline Builders notices that data entry tasks that should take 15 minutes are taking 45. Every appointment booking, customer record update, and billing entry requires fast, accurate typing. This module gives you the keyboard foundation to handle the office's data load without slowing down the team.",
   },
   {
     moduleNumber: 6,
@@ -136,7 +136,7 @@ export const techFoundationsModules: TechFoundationsModule[] = [
       "How to set up and use video conferencing hardware professionally",
     ],
     scenario:
-      "At Harborline Builders, you are the go-to person when equipment stops working. A paper jam in the waiting room printer, a scanner that will not connect, a monitor that went dark — these happen every week, and your supervisor expects you to resolve them without calling IT for every minor issue.",
+      "At Harborline Builders, you are the go-to person when equipment stops working. A paper jam in the showroom printer, a scanner that will not connect, a monitor that went dark — these happen every week, and your supervisor expects you to resolve them without calling IT for every minor issue.",
   },
   {
     moduleNumber: 7,
@@ -152,7 +152,7 @@ export const techFoundationsModules: TechFoundationsModule[] = [
       "How cloud storage works and how to use OneDrive for professional file management",
       "How to share files and collaborate on documents with colleagues in real time",
       "How to use Microsoft Teams for messaging, video meetings, and file sharing",
-      "How to apply cloud security practices that protect patient data and office files",
+      "How to apply cloud security practices that protect customer data and office files",
     ],
     scenario:
       "Harborline Builders has moved to Microsoft 365. Your supervisor expects you to store all documents in OneDrive, share meeting notes with the team through Teams, and co-author the weekly schedule with two other staff members simultaneously — all without creating duplicate files or losing any version history.",
@@ -171,10 +171,10 @@ export const techFoundationsModules: TechFoundationsModule[] = [
       "How to recognize the most common cybersecurity threats targeting office workers",
       "How to create strong passwords and use multi-factor authentication",
       "How to identify phishing emails and social engineering attacks before falling for them",
-      "How to handle patient data securely in compliance with HIPAA requirements",
+      "How to handle customer data securely in compliance with HIPAA requirements",
     ],
     scenario:
-      "Harborline Builders was nearly the victim of a phishing attack last year — a staff member almost clicked a fake invoice link that would have exposed patient records. Your supervisor has made cybersecurity awareness a priority for every new hire. This module ensures you can recognize threats, protect your accounts, and handle PHI in a way that keeps the practice safe.",
+      "Harborline Builders was nearly the victim of a phishing attack last year — a staff member almost clicked a fake invoice link that would have exposed customer records. Your supervisor has made cybersecurity awareness a priority for every new hire. This module ensures you can recognize threats, protect your accounts, and handle PHI in a way that keeps the practice safe.",
   },
 
   {
@@ -211,9 +211,9 @@ export const techFoundationsModules: TechFoundationsModule[] = [
       "The software development lifecycle, and why maintenance is where most of a program's life is spent",
       "The differences between native apps, web apps, and OEM software",
       "What the Internet of Things is, and the security problem these devices introduce",
-      "How to design a segmented SOHO network for a small medical practice",
+      "How to design a segmented SOHO network for a small contracting company",
     ],
     scenario:
-      "Harborline Builders is opening a second location needing eight workstations, staff and patient wireless, four IoT devices, and a link to the main office. The vendor has quoted a single flat network for everyone — a design that would put a patient's phone on the same network as the workstation holding patient records.",
+      "Harborline Builders is opening a second location needing eight workstations, staff and customer wireless, four IoT devices, and a link to the main office. The vendor has quoted a single flat network for everyone — a design that would put a customer's phone on the same network as the workstation holding customer records.",
   },
 ];

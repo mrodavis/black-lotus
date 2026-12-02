@@ -133,7 +133,7 @@ export const TOTAL_FUNCS = ["Group By", "Sum", "Avg", "Min", "Max", "Count", "St
 export type TotalFunc = (typeof TOTAL_FUNCS)[number];
 
 export type AccQueryCol = {
-  /** "LastName", "Patients.*", "*", "Total: [Qty]*[Price]", or an expression. */
+  /** "LastName", "Customers.*", "*", "Total: [Qty]*[Price]", or an expression. */
   field: string;
   table?: string;
   total?: TotalFunc;

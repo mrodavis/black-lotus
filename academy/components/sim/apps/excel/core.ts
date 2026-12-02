@@ -62,8 +62,8 @@ export const excelCore: AppCore<ExcelBook> = {
       { name: "Appointment tracker", color: "#70AD47" },
     ],
     recent: [
-      { name: "Clinic Supply Budget.xlsx", location: "OneDrive › Documents › Harborline", when: "Yesterday" },
-      { name: "Patient Visits Q3.xlsx", location: "This PC › Documents", when: "Mon" },
+      { name: "Office Supply Budget.xlsx", location: "OneDrive › Documents › Harborline", when: "Yesterday" },
+      { name: "Customer Visits Q3.xlsx", location: "This PC › Documents", when: "Mon" },
       { name: "Staff Hours.xlsx", location: "OneDrive › Documents", when: "Oct 12" },
     ],
     formats: ["Excel Workbook (*.xlsx)", "Excel Macro-Enabled Workbook (*.xlsm)", "Excel 97-2003 Workbook (*.xls)", "CSV (Comma delimited) (*.csv)", "PDF (*.pdf)", "Excel Template (*.xltx)"],

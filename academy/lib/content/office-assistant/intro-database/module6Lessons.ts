@@ -27,7 +27,7 @@ export const module6Lessons: Lesson[] = [
           {
             type: "scenario",
             role: "You maintain the practice database at Harborline Builders.",
-            text: "A query built by a previous employee returns the wrong patients, and its Design view grid spans four tables with criteria scattered across a dozen columns. Read as SQL it is eight lines, and the error — a filter on the wrong table — is visible in about twenty seconds.",
+            text: "A query built by a previous employee returns the wrong customers, and its Design view grid spans four tables with criteria scattered across a dozen columns. Read as SQL it is eight lines, and the error — a filter on the wrong table — is visible in about twenty seconds.",
             task: "Learn to read SQL, because it is often the fastest way to understand what a query is doing.",
           },
           {
@@ -73,27 +73,27 @@ export const module6Lessons: Lesson[] = [
             type: "code",
             language: "sql",
             code: `SELECT LastName, FirstName, DateOfBirth
-FROM Patients
-WHERE City = 'Brooklyn'
+FROM Customers
+WHERE City = 'Freeport'
 ORDER BY LastName ASC;`,
           },
           {
             type: "paragraph",
-            text: "Read that as a sentence: return the last name, first name, and date of birth, from the Patients table, for rows where the city is Brooklyn, sorted by last name. The order of the clauses is fixed — SELECT, FROM, WHERE, ORDER BY — and Access will reject a statement that puts them in another order.",
+            text: "Read that as a sentence: return the last name, first name, and date of birth, from the Customers table, for rows where the city is Freeport, sorted by last name. The order of the clauses is fixed — SELECT, FROM, WHERE, ORDER BY — and Access will reject a statement that puts them in another order.",
           },
           {
             type: "table",
             caption: "Operators used in WHERE",
             columns: ["Operator", "Means", "Example"],
             rows: [
-              ["=", "Equal to", "WHERE City = 'Brooklyn'"],
+              ["=", "Equal to", "WHERE City = 'Freeport'"],
               ["<> ", "Not equal to", "WHERE Status <> 'Inactive'"],
               ["> <  >= <=", "Comparison", "WHERE Quantity < 10"],
               ["BETWEEN", "Within a range, inclusive", "WHERE VisitDate BETWEEN #1/1/2026# AND #3/31/2026#"],
               ["LIKE", "Pattern match", "WHERE LastName LIKE 'Sm*'"],
               ["IN", "Matches any value in a list", "WHERE Category IN ('Medical','Nursing')"],
               ["IS NULL", "Field is empty", "WHERE Phone IS NULL"],
-              ["AND / OR", "Combine conditions", "WHERE City = 'Brooklyn' AND Status = 'Active'"],
+              ["AND / OR", "Combine conditions", "WHERE City = 'Freeport' AND Status = 'Active'"],
             ],
           },
           {
@@ -104,7 +104,7 @@ ORDER BY LastName ASC;`,
           {
             type: "worked-example",
             title: "Finding the query's actual bug",
-            task: "A query is meant to list active Brooklyn patients with appointments this quarter, but returns patients from every city.",
+            task: "A query is meant to list active Freeport customers with appointments this quarter, but returns customers from every city.",
             steps: [
               {
                 move: "Open View > SQL View instead of studying the Design grid.",
@@ -112,7 +112,7 @@ ORDER BY LastName ASC;`,
               },
               {
                 move: "Read the WHERE clause and check which table each condition applies to.",
-                why: "This is where filter bugs live. A condition written against the Appointments table's city field rather than the Patients table's will filter the wrong thing — and in the grid, the two look nearly identical because the column header shows only the field name.",
+                why: "This is where filter bugs live. A condition written against the Appointments table's city field rather than the Customers table's will filter the wrong thing — and in the grid, the two look nearly identical because the column header shows only the field name.",
               },
               {
                 move: "Check how AND and OR are combined, and whether parentheses are present.",
@@ -124,7 +124,7 @@ ORDER BY LastName ASC;`,
               },
             ],
             result:
-              "The filter is corrected to reference the Patients table, and the OR group is parenthesized.",
+              "The filter is corrected to reference the Customers table, and the OR group is parenthesized.",
             takeaway:
               "When a query returns the wrong rows, read its SQL. Filter bugs and operator precedence are visible in the text and nearly invisible in the grid.",
           },

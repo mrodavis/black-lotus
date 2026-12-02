@@ -14,14 +14,14 @@ export const ME: OdPerson = { name: "Alex Morgan", email: `amorgan@${DOMAIN}`, t
 
 export const P = {
   maria: { name: "Maria Santos", email: `msantos@${DOMAIN}`, title: "Office Manager" },
-  shah: { name: "Priya Shah", email: `pshah@${DOMAIN}`, title: "Physician" },
-  kevin: { name: "Kevin Patel", email: `kpatel@${DOMAIN}`, title: "Billing Specialist" },
-  tasha: { name: "Tasha Greene", email: `tgreene@${DOMAIN}`, title: "Medical Assistant" },
+  shah: { name: "Priya Shah", email: `pshah@${DOMAIN}`, title: "Estimator" },
+  kevin: { name: "Kevin Patel", email: `kpatel@${DOMAIN}`, title: "Billing Subcontractor" },
+  tasha: { name: "Tasha Greene", email: `tgreene@${DOMAIN}`, title: "Crew Lead" },
   luis: { name: "Luis Ortega", email: `lortega@${DOMAIN}`, title: "IT Coordinator" },
   renee: { name: "Renee Walker", email: `rwalker@${DOMAIN}`, title: "Practice Administrator" },
   omar: { name: "Omar Haddad", email: `ohaddad@${DOMAIN}`, title: "Front Desk Associate" },
   jen: { name: "Jen Cole", email: `jcole@${DOMAIN}`, title: "Temporary Receptionist" },
-  riverside: { name: "Dana Brooks (Riverside Imaging)", email: "scheduling@riversideimaging.example", title: "Scheduling, Riverside Imaging" },
+  riverside: { name: "Dana Brooks (Riverside Electric)", email: "scheduling@riversideelectric.example", title: "Scheduling, Riverside Electric" },
   harbor: { name: "Sam Ito (Harbor Community Center)", email: "events@harborcommunity.example", title: "Events, Harbor Community Center" },
   northwind: { name: "Northwind Building Supply", email: "orders@northwindsupply.example", title: "Vendor" },
 } satisfies Record<string, OdPerson>;
@@ -45,18 +45,18 @@ export function D(id: string, name: string, parent: string | undefined, extra: P
 export function baseItems(): OdItem[] {
   return [
     D("f-frontdesk", "Front Desk", "root", { modified: "October 19" }),
-    F("frontdesk-huddle", "Daily Huddle Notes.docx", "f-frontdesk", { modified: "Yesterday at 8:12 AM", size: "31 KB", text: ["Daily Huddle Notes", "Two providers out Friday afternoon. Move walk-ins to Priya Shah.", "The fax line is fixed.", "Reminder: verify insurance at every visit."] }),
-    F("frontdesk-script", "Phone Script - New Patients.docx", "f-frontdesk", { modified: "October 2", size: "27 KB", text: ["Phone Script - New Patients", "Thank you for calling Harborline Builders. This is Alex. How can I help you?", "Ask for the caller's name, date of birth, and insurance."] }),
+    F("frontdesk-huddle", "Daily Huddle Notes.docx", "f-frontdesk", { modified: "Yesterday at 8:12 AM", size: "31 KB", text: ["Daily Huddle Notes", "Two estimators out Friday afternoon. Move walk-ins to Priya Shah.", "The fax line is fixed.", "Reminder: verify permits at every visit."] }),
+    F("frontdesk-script", "Phone Script - New Customers.docx", "f-frontdesk", { modified: "October 2", size: "27 KB", text: ["Phone Script - New Customers", "Thank you for calling Harborline Builders. This is Alex. How can I help you?", "Ask for the caller's name, date of birth, and insurance."] }),
     F("frontdesk-reminder", "Appointment Reminder Template.docx", "f-frontdesk", { modified: "September 28", size: "22 KB" }),
-    D("f-forms", "Patient Forms", "root", { modified: "October 12" }),
-    F("forms-intake", "New Patient Intake Form.pdf", "f-forms", { modified: "September 30", size: "188 KB", sync: "cloud" }),
+    D("f-forms", "Customer Forms", "root", { modified: "October 12" }),
+    F("forms-intake", "New Customer Intake Form.pdf", "f-forms", { modified: "September 30", size: "188 KB", sync: "cloud" }),
     F("forms-hipaa", "HIPAA Acknowledgment Form.pdf", "f-forms", { modified: "September 30", size: "96 KB", sync: "cloud" }),
-    F("forms-insurance", "Insurance Verification Checklist.docx", "f-forms", { modified: "October 12", size: "35 KB", text: ["Insurance Verification Checklist", "1. Ask for the insurance card at every visit.", "2. Scan both sides of the card.", "3. Check eligibility before the appointment."] }),
+    F("forms-insurance", "Permit Checklist.docx", "f-forms", { modified: "October 12", size: "35 KB", text: ["Permit Checklist", "1. Ask for the signed contract at every visit.", "2. Scan both sides of the card.", "3. Check eligibility before the appointment."] }),
     D("f-training", "Training", "root", { modified: "October 1" }),
     F("training-od", "OneDrive Quick Start.pdf", "f-training", { modified: "October 1", size: "1.1 MB", sync: "cloud" }),
     F("root-schedule", "Staff Schedule - November.xlsx", "root", { modified: "October 20", size: "64 KB", modifiedBy: P.maria.email }),
     F("root-supply", "Supply Order Log.xlsx", "root", { modified: "October 16", size: "41 KB" }),
-    F("root-flyer", "Flu Clinic Flyer.docx", "root", { modified: "October 18", size: "220 KB", text: ["Flu Shot Clinic", "Walk-ins welcome at Harborline Builders.", "Bring your insurance card. Most plans cover the flu shot."] }),
+    F("root-flyer", "Estimate Day Flyer.docx", "root", { modified: "October 18", size: "220 KB", text: ["Estimate Day", "Walk-ins welcome at Harborline Builders.", "Bring your signed contract. Most plans cover the free estimate."] }),
     F("root-phones", "Office Phone List.docx", "root", { modified: "October 7", size: "19 KB" }),
   ];
 }

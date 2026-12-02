@@ -107,7 +107,7 @@ export const outlookModule1Sims: Record<string, SimDefinition[]> = {
       initial: harborline(
         [
           ...morningMail().map((m) => (m.id === "m1" ? { ...m, read: true } : m.id === "m4" ? { ...m, other: false } : m)),
-          msg("m8", LUIS, "Vaccine fridge temperature log", "Taylor, the vaccine fridge log for October is attached. No action needed; please keep it on file.\n\nLuis", "2026-10-19T09:10", { to: [ME], read: true, attachments: [{ name: "Fridge Log October.xlsx", size: "38 KB" }] }),
+          msg("m8", LUIS, "Paint room temperature log", "Taylor, the paint room log for October is attached. No action needed; please keep it on file.\n\nLuis", "2026-10-19T09:10", { to: [ME], read: true, attachments: [{ name: "Fridge Log October.xlsx", size: "38 KB" }] }),
           msg("m9", NEWS, "Webinar replay: front desk scripts", "The replay of last week's webinar is now available.", "2026-10-16T06:00", { to: [ME], folder: "deleted", read: true, external: true }),
           msg("m10", DENISE, "Holiday schedule draft", "Here is the draft holiday schedule. Please look it over and tell me if your dates are right.\n\nDenise", "2026-10-15T12:00", { to: [ME], folder: "deleted", read: true }),
         ],
@@ -127,25 +127,25 @@ export const outlookModule1Sims: Record<string, SimDefinition[]> = {
           ],
         },
         {
-          instruction: 'The Healthcare Admin Weekly newsletter is in Focused. Move it to the Other inbox.',
+          instruction: 'The Contractor Office Weekly newsletter is in Focused. Move it to the Other inbox.',
           hint: "Right-click the newsletter › Move › Move to Other inbox.",
           steps: [
             {
               action: { kind: "command", id: "mail.moveToOther" },
               requires: { selection: "msg:m4" },
-              selectHint: "Select the Healthcare Admin Weekly message first.",
+              selectHint: "Select the Contractor Office Weekly message first.",
             },
           ],
         },
         {
-          instruction: 'The message "Vaccine fridge temperature log" needs no action, but the practice must keep it. Archive it.',
+          instruction: 'The message "Paint room temperature log" needs no action, but the practice must keep it. Archive it.',
           hint: "Select the message, then Home tab › Archive (or right-click › Archive).",
           steps: [
             {
               action: { kind: "command", id: "mail.archive" },
               alt: [{ kind: "command", id: "mail.move", value: "Archive" }],
               requires: { selection: "msg:m8" },
-              selectHint: 'Select Luis Ortega\'s message "Vaccine fridge temperature log" first.',
+              selectHint: 'Select Luis Ortega\'s message "Paint room temperature log" first.',
             },
           ],
         },

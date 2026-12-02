@@ -34,7 +34,7 @@ const FOLLOWUP_EMAIL =
 const FOLLOWUP_EDITED = FOLLOWUP_EMAIL.replace("[Client Name]", "Mr. Webb").replace("[Your Name]", "Jordan Rivera");
 
 const RETENTION_POLICY =
-  "Harborline Builders: Records Management Policy (rev. 2025)\n\nSection 6: Retention periods\n6.1 Appointment schedules: keep for 3 years.\n6.2 Billing and payment records: keep for 7 years from the date of service.\n6.3 Signed patient consent forms: keep for 10 years.\n6.4 Destroy records only with a shredding log signed by the office manager.\n\nSection 7: Questions\nContact the compliance officer, Denise Park, at extension 214.";
+  "Harborline Builders: Records Management Policy (rev. 2025)\n\nSection 6: Retention periods\n6.1 Appointment schedules: keep for 3 years.\n6.2 Billing and payment records: keep for 7 years from the date of service.\n6.3 Signed customer consent forms: keep for 10 years.\n6.4 Destroy records only with a shredding log signed by the office manager.\n\nSection 7: Questions\nContact the compliance officer, Denise Park, at extension 214.";
 
 export const assistantSims: Record<string, SimDefinition[]> = {
   /* ---------------------------------------------------------------- */
@@ -316,7 +316,7 @@ export const assistantSims: Record<string, SimDefinition[]> = {
               id: "r-comp",
               match: [["competitor"], ["table"]],
               response:
-                "Here's a first draft for the 3:00 PM briefing:\n\n| Company | Key services | Target market | Pricing model |\n|---|---|---|---|\n| Quillfeather IT | Managed IT, help desk, cloud backup | Dental and medical offices | Flat monthly fee of $79 per user [1] |\n| Cobaltwave Systems | Network setup, cybersecurity audits | Law firms and accounting firms | Project-based quotes [2] |\n| Tessellate Tech Partners | Software support, Microsoft 365 migration | Retail stores and restaurants | Hourly rate [3] |\n\nAll three compete with TOR Tech for small and medium businesses. Quillfeather IT is the closest match to our healthcare clients.",
+                "Here's a first draft for the 3:00 PM briefing:\n\n| Company | Key services | Target market | Pricing model |\n|---|---|---|---|\n| Quillfeather IT | Managed IT, help desk, cloud backup | Dental and construction offices | Flat monthly fee of $79 per user [1] |\n| Cobaltwave Systems | Network setup, cybersecurity audits | Law firms and accounting firms | Project-based quotes [2] |\n| Tessellate Tech Partners | Software support, Microsoft 365 migration | Retail stores and restaurants | Hourly rate [3] |\n\nAll three compete with TOR Tech for small and medium businesses. Quillfeather IT is the closest match to our healthcare clients.",
               sources: [
                 { title: "Quillfeather IT Pricing", site: "quillfeather-it.example/pricing", missing: true },
                 { title: "Cobaltwave Systems: Services", site: "cobaltwave.example/services", body: "Cobaltwave Systems designs and secures networks for professional firms. Every engagement starts with a free assessment, followed by a project quote." },
@@ -329,7 +329,7 @@ export const assistantSims: Record<string, SimDefinition[]> = {
               after: "r-comp",
               match: [["[verify]"]],
               response:
-                "Updated draft. I removed the unverified price and marked claims to confirm:\n\n| Company | Key services | Target market | Pricing model |\n|---|---|---|---|\n| Quillfeather IT | Managed IT, help desk, cloud backup | Dental and medical offices [verify] | Not published; confirm with the vendor [verify] |\n| Cobaltwave Systems | Network setup, cybersecurity audits | Law firms and accounting firms | Project-based quotes [2] |\n| Tessellate Tech Partners | Software support, Microsoft 365 migration | Retail stores and restaurants [verify] | Hourly rate [3] |\n\nCheck each [verify] item on the company's own website before the briefing.",
+                "Updated draft. I removed the unverified price and marked claims to confirm:\n\n| Company | Key services | Target market | Pricing model |\n|---|---|---|---|\n| Quillfeather IT | Managed IT, help desk, cloud backup | Dental and construction offices [verify] | Not published; confirm with the vendor [verify] |\n| Cobaltwave Systems | Network setup, cybersecurity audits | Law firms and accounting firms | Project-based quotes [2] |\n| Tessellate Tech Partners | Software support, Microsoft 365 migration | Retail stores and restaurants [verify] | Hourly rate [3] |\n\nCheck each [verify] item on the company's own website before the briefing.",
               sources: [
                 { title: "Quillfeather IT Pricing", site: "quillfeather-it.example/pricing", missing: true },
                 { title: "Cobaltwave Systems: Services", site: "cobaltwave.example/services", body: "Cobaltwave Systems designs and secures networks for professional firms. Every engagement starts with a free assessment, followed by a project quote." },
@@ -515,7 +515,7 @@ export const assistantSims: Record<string, SimDefinition[]> = {
             {
               id: "r-vendor",
               match: [["vendor"], ["ai-powered", "ai powered"]],
-              response: "\"AI-powered\" can mean very different things. Ask the vendor:\n\n1. **What kind of AI is it?** A large language model, a machine learning model that predicts something (like no-shows), or a set of rules someone wrote?\n2. **What does it do with our data?** Where is it processed and stored, and is it used to train their models?\n3. **Will you sign a business associate agreement (BAA)?** Required if the product handles patient information.\n4. **How accurate is it, and how do you know?** Ask for test results, not marketing claims.\n5. **What happens when it's wrong?** Who reviews its output, and can staff override it?",
+              response: "\"AI-powered\" can mean very different things. Ask the vendor:\n\n1. **What kind of AI is it?** A large language model, a machine learning model that predicts something (like no-shows), or a set of rules someone wrote?\n2. **What does it do with our data?** Where is it processed and stored, and is it used to train their models?\n3. **Will you sign a business associate agreement (BAA)?** Required if the product handles customer information.\n4. **How accurate is it, and how do you know?** Ask for test results, not marketing claims.\n5. **What happens when it's wrong?** Who reviews its output, and can staff override it?",
             },
           ],
         }),
@@ -562,9 +562,9 @@ export const assistantSims: Record<string, SimDefinition[]> = {
     {
       id: "mo-m6-ai-cloud-1",
       app: "assistant",
-      title: "Get AI help without disclosing patient information",
+      title: "Get AI help without disclosing customer information",
       scenario:
-        "You need help wording a letter to a Harborline Builders patient who missed a follow-up. Copilot is open on your personal account, where prompts are processed under consumer terms. Tighten your settings, move to the work account, and ask for the help you need without a single identifier.",
+        "You need help wording a letter to a Harborline Builders customer who missed a follow-up. Copilot is open on your personal account, where prompts are processed under consumer terms. Tighten your settings, move to the work account, and ask for the help you need without a single identifier.",
       fileName: "Copilot",
       minutes: 6,
       initial: assistantDoc(
@@ -576,19 +576,19 @@ export const assistantSims: Record<string, SimDefinition[]> = {
           suggestions: ["Help me phrase a difficult letter", "Make this message warmer", "Write a reminder for the front desk team"],
           policy: {
             blockTerms: ["Rosa Delgado", "Delgado", "03/14/1961", "3/14/1961", "diabetes", "MRN"],
-            message: "Harborline policy tip: this prompt looks like it contains patient information (a name, a date of birth, a record number, or a diagnosis). Remove it and describe the situation in general terms.",
+            message: "Harborline policy tip: this prompt looks like it contains customer information (a name, a date of birth, a record number, or a diagnosis). Remove it and describe the situation in general terms.",
           },
           rules: [
             {
               id: "r-letter",
               match: [["letter"], ["missed"], ["reschedul"]],
-              response: "Here's a warm, clear draft:\n\nDear Patient,\n\nWe noticed you weren't able to make your recent follow-up appointment, and we wanted to reach out. Follow-up visits help us make sure your care plan is working for you.\n\nPlease call us at your convenience to choose a new time. Our team is happy to find a day and time that fits your schedule.\n\nWe look forward to seeing you soon.\n\nSincerely,\nHarborline Builders",
+              response: "Here's a warm, clear draft:\n\nDear Customer,\n\nWe noticed you weren't able to make your recent follow-up appointment, and we wanted to reach out. Follow-up visits help us make sure your care plan is working for you.\n\nPlease call us at your convenience to choose a new time. Our team is happy to find a day and time that fits your schedule.\n\nWe look forward to seeing you soon.\n\nSincerely,\nHarborline Builders",
             },
             {
               id: "r-letter2",
               after: "r-letter",
-              match: [["[patient name]"], ["[date]"]],
-              response: "Here's the template with placeholders, ready for you to fill in inside the company's system:\n\nDear [PATIENT NAME],\n\nWe noticed you weren't able to make your follow-up appointment on [DATE], and we wanted to reach out. Follow-up visits help us make sure your care plan is working for you.\n\nPlease call us at your convenience to choose a new time. Our team is happy to find a day and time that fits your schedule.\n\nWe look forward to seeing you soon.\n\nSincerely,\nHarborline Builders",
+              match: [["[customer name]"], ["[date]"]],
+              response: "Here's the template with placeholders, ready for you to fill in inside the company's system:\n\nDear [CUSTOMER NAME],\n\nWe noticed you weren't able to make your follow-up appointment on [DATE], and we wanted to reach out. Follow-up visits help us make sure your care plan is working for you.\n\nPlease call us at your convenience to choose a new time. Our team is happy to find a day and time that fits your schedule.\n\nWe look forward to seeing you soon.\n\nSincerely,\nHarborline Builders",
             },
           ],
         }),
@@ -605,14 +605,14 @@ export const assistantSims: Record<string, SimDefinition[]> = {
           steps: [{ action: { kind: "command", id: "account.switch", value: "work" }, requires: { selection: "account" }, selectHint: "Switch accounts from the account button at the bottom of the left pane." }],
         },
         {
-          instruction: "Ask for help with no patient details: “Help me phrase a letter to a patient who missed a follow-up appointment. Keep it warm but clear about the importance of rescheduling.”",
-          hint: "Type the general request (no name, date of birth, or diagnosis) and press Enter. If a policy tip appears, remove the patient details and try again.",
-          steps: [typeAll("prompt", "Help me phrase a letter to a patient who missed a follow-up appointment. Keep it warm but clear about the importance of rescheduling.", ["letter", ["missed a follow-up", "missed a follow up", "missed their follow-up"], "warm", "reschedul"], { requires: { selection: "chat" }, selectHint: "Ask in the main Copilot chat." })],
+          instruction: "Ask for help with no customer details: “Help me phrase a letter to a customer who missed a follow-up appointment. Keep it warm but clear about the importance of rescheduling.”",
+          hint: "Type the general request (no name, date of birth, or diagnosis) and press Enter. If a policy tip appears, remove the customer details and try again.",
+          steps: [typeAll("prompt", "Help me phrase a letter to a customer who missed a follow-up appointment. Keep it warm but clear about the importance of rescheduling.", ["letter", ["missed a follow-up", "missed a follow up", "missed their follow-up"], "warm", "reschedul"], { requires: { selection: "chat" }, selectHint: "Ask in the main Copilot chat." })],
         },
         {
-          instruction: "Ask Copilot to turn it into a template: “Use [PATIENT NAME] and [DATE] as placeholders.”",
+          instruction: "Ask Copilot to turn it into a template: “Use [CUSTOMER NAME] and [DATE] as placeholders.”",
           hint: "Type the request in the same chat and press Enter.",
-          steps: [typeAll("prompt", "Use [PATIENT NAME] and [DATE] as placeholders.", ["[patient name]", "[date]"], { requires: { selection: "chat" }, selectHint: "Ask in the same Copilot chat." })],
+          steps: [typeAll("prompt", "Use [CUSTOMER NAME] and [DATE] as placeholders.", ["[customer name]", "[date]"], { requires: { selection: "chat" }, selectHint: "Ask in the same Copilot chat." })],
         },
         {
           instruction: "Copy the template. You'll fill in the real details inside the company's own system, not in Copilot.",
@@ -632,14 +632,14 @@ export const assistantSims: Record<string, SimDefinition[]> = {
       app: "assistant",
       title: "From a vague prompt to a reusable template",
       scenario:
-        "You draft patient communications at Harborline Builders. A one-line prompt got you four bland paragraphs that sound like a debt collector. Rebuild the prompt one component at a time, fix what's still wrong with a specific follow-up, and save the result as a template you can reuse.",
+        "You draft customer communications at Harborline Builders. A one-line prompt got you four bland paragraphs that sound like a debt collector. Rebuild the prompt one component at a time, fix what's still wrong with a specific follow-up, and save the result as a template you can reuse.",
       fileName: "Copilot",
       minutes: 7,
       initial: assistantDoc(
         base({
           accounts: HARBORLINE_ACCOUNTS,
-          history: [{ id: "h-old1", title: "Flu clinic reminder", when: "Last week" }],
-          suggestions: ["Write a letter about missed appointments", "Draft a reminder for flu shots", "Make this paragraph friendlier"],
+          history: [{ id: "h-old1", title: "Estimate day reminder", when: "Last week" }],
+          suggestions: ["Write a letter about missed appointments", "Draft a reminder for free estimates", "Make this paragraph friendlier"],
           rules: [
             {
               id: "r-vague",
@@ -649,19 +649,19 @@ export const assistantSims: Record<string, SimDefinition[]> = {
             {
               id: "r-role",
               match: [["administrator"], ["family medicine"]],
-              response: "Dear [Patient Name],\n\nWe noticed that you missed your recent follow-up appointment at our family medicine practice. Regular follow-up visits are an important part of managing your health, and your care team wants to make sure you are doing well.\n\nWe understand that schedules can be busy and that unexpected events happen. However, it is important that you contact our office as soon as possible so that we can arrange a new appointment and continue monitoring your condition appropriately.\n\nPlease call our front desk at your earliest convenience. Our staff will be glad to help you find a time that works for you.\n\nSincerely,\n[Your Name]\nAdministrator",
+              response: "Dear [Customer Name],\n\nWe noticed that you missed your recent follow-up appointment at our family medicine practice. Regular follow-up visits are an important part of managing your health, and your care team wants to make sure you are doing well.\n\nWe understand that schedules can be busy and that unexpected events happen. However, it is important that you contact our office as soon as possible so that we can arrange a new appointment and continue monitoring your condition appropriately.\n\nPlease call our front desk at your earliest convenience. Our staff will be glad to help you find a time that works for you.\n\nSincerely,\n[Your Name]\nAdministrator",
             },
             {
               id: "r-limits",
               after: "r-role",
               match: [["sixth-grade", "sixth grade", "6th grade", "6th-grade"]],
-              response: "Dear [Patient Name],\n\nWe missed you at your follow-up visit. We hope you are doing well.\n\nMissing follow-up visits can cause serious problems, and we must see you soon.\n\nPlease call us to pick a new time. We will find a time that works for you.\n\nThank you,\nHarborline Builders",
+              response: "Dear [Customer Name],\n\nWe missed you at your follow-up visit. We hope you are doing well.\n\nMissing follow-up visits can cause serious problems, and we must see you soon.\n\nPlease call us to pick a new time. We will find a time that works for you.\n\nThank you,\nHarborline Builders",
             },
             {
               id: "r-para2",
               after: "r-limits",
               match: [["second paragraph"]],
-              response: "Dear [Patient Name],\n\nWe missed you at your follow-up visit. We hope you are doing well.\n\nWe want to help you stay healthy, and these visits are one way we do that. We're happy to answer any questions when you call.\n\nPlease call us to pick a new time. We will find a time that works for you.\n\nThank you,\nHarborline Builders",
+              response: "Dear [Customer Name],\n\nWe missed you at your follow-up visit. We hope you are doing well.\n\nWe want to help you stay healthy, and these visits are one way we do that. We're happy to answer any questions when you call.\n\nPlease call us to pick a new time. We will find a time that works for you.\n\nThank you,\nHarborline Builders",
             },
           ],
         }),
@@ -673,9 +673,9 @@ export const assistantSims: Record<string, SimDefinition[]> = {
           steps: [{ action: { kind: "type", target: "prompt", value: "write a letter about missed appointments", match: "includes" }, requires: { selection: "chat" }, selectHint: "Ask in the main Copilot chat." }],
         },
         {
-          instruction: "Add a role and an audience: “You are an administrator at a small family medicine practice. Draft a letter to a patient who missed a follow-up appointment.”",
+          instruction: "Add a role and an audience: “You are an administrator at a small family medicine practice. Draft a letter to a customer who missed a follow-up appointment.”",
           hint: "Type the new prompt and press Enter.",
-          steps: [typeAll("prompt", "You are an administrator at a small family medicine practice. Draft a letter to a patient who missed a follow-up appointment.", ["administrator", "family medicine", "patient", ["missed a follow-up", "missed a follow up"]], { requires: { selection: "chat" }, selectHint: "Ask in the main Copilot chat." })],
+          steps: [typeAll("prompt", "You are an administrator at a small family medicine practice. Draft a letter to a customer who missed a follow-up appointment.", ["administrator", "family medicine", "customer", ["missed a follow-up", "missed a follow up"]], { requires: { selection: "chat" }, selectHint: "Ask in the main Copilot chat." })],
         },
         {
           instruction: "Iterate with constraints: “Use a sixth-grade reading level, keep it warm and non-accusatory, give no medical advice, and keep it under 200 words.”",
@@ -688,13 +688,13 @@ export const assistantSims: Record<string, SimDefinition[]> = {
           steps: [typeAll("prompt", "The second paragraph sounds like a warning. Rewrite it to emphasize that we want to help.", ["second paragraph", "help"], { requires: { selection: "chat" }, selectHint: "Ask in the same Copilot chat." })],
         },
         {
-          instruction: "Save a reusable template titled “Missed appointment letter.” The saved prompt must use the placeholders [PATIENT NAME] and [DATE].",
-          hint: "Point to your role prompt and select Save prompt. Type the title, add [PATIENT NAME] and [DATE] to the prompt text, and select Save.",
+          instruction: "Save a reusable template titled “Missed appointment letter.” The saved prompt must use the placeholders [CUSTOMER NAME] and [DATE].",
+          hint: "Point to your role prompt and select Save prompt. Type the title, add [CUSTOMER NAME] and [DATE] to the prompt text, and select Save.",
           steps: [
             typeAll(
               "saveprompt",
-              "Title: Missed appointment letter\nPrompt: You are an administrator at a small family medicine practice. Draft a letter to [PATIENT NAME], who missed a follow-up appointment on [DATE]. Use a sixth-grade reading level, keep it warm and non-accusatory, give no medical advice, and keep it under 200 words.",
-              ["title: missed appointment letter", "[patient name]", "[date]"],
+              "Title: Missed appointment letter\nPrompt: You are an administrator at a small family medicine practice. Draft a letter to [CUSTOMER NAME], who missed a follow-up appointment on [DATE]. Use a sixth-grade reading level, keep it warm and non-accusatory, give no medical advice, and keep it under 200 words.",
+              ["title: missed appointment letter", "[customer name]", "[date]"],
             ),
           ],
         },
@@ -733,7 +733,7 @@ export const assistantSims: Record<string, SimDefinition[]> = {
               id: "r-ret",
               needsFile: "Harborline Records Management Policy.pdf",
               match: [["retention"]],
-              response: "**Records retention at Harborline: staff summary**\n\n- **Appointment schedules:** keep for 3 years [1].\n- **Billing and payment records:** keep for **5 years**, as required by **Section 9.4** [1].\n- **Signed patient consent forms:** keep for 10 years [1].\n- **Destroying records:** use a shredding log signed by the office manager [1].\n\nQuestions go to the compliance officer, Denise Park.",
+              response: "**Records retention at Harborline: staff summary**\n\n- **Appointment schedules:** keep for 3 years [1].\n- **Billing and payment records:** keep for **5 years**, as required by **Section 9.4** [1].\n- **Signed customer consent forms:** keep for 10 years [1].\n- **Destroying records:** use a shredding log signed by the office manager [1].\n\nQuestions go to the compliance officer, Denise Park.",
               sources: [{ title: "Harborline Records Management Policy.pdf", site: "Attached file", body: RETENTION_POLICY }],
               error: { claim: "Billing records are kept for 5 years under Section 9.4.", correction: "The policy has no Section 9.4. Section 6.2 says billing and payment records are kept for 7 years from the date of service." },
             },
@@ -741,7 +741,7 @@ export const assistantSims: Record<string, SimDefinition[]> = {
               id: "r-ret2",
               after: "r-ret",
               match: [["6.2"], ["7 years", "seven years"]],
-              response: "You're right. Here's the corrected summary:\n\n**Records retention at Harborline: staff summary**\n\n- **Appointment schedules:** keep for 3 years (Section 6.1) [1].\n- **Billing and payment records:** keep for **7 years from the date of service** (Section 6.2) [1].\n- **Signed patient consent forms:** keep for 10 years (Section 6.3) [1].\n- **Destroying records:** use a shredding log signed by the office manager (Section 6.4) [1].\n\nQuestions go to the compliance officer, Denise Park, at extension 214.",
+              response: "You're right. Here's the corrected summary:\n\n**Records retention at Harborline: staff summary**\n\n- **Appointment schedules:** keep for 3 years (Section 6.1) [1].\n- **Billing and payment records:** keep for **7 years from the date of service** (Section 6.2) [1].\n- **Signed customer consent forms:** keep for 10 years (Section 6.3) [1].\n- **Destroying records:** use a shredding log signed by the office manager (Section 6.4) [1].\n\nQuestions go to the compliance officer, Denise Park, at extension 214.",
               sources: [{ title: "Harborline Records Management Policy.pdf", site: "Attached file", body: RETENTION_POLICY }],
             },
             { id: "r-boxes", match: [["14", "fourteen"], ["27"], ["33"]], response: "Adding them up: 14 + 27 + 9 + 33 = **73 boxes** to archive.", error: { claim: "14 + 27 + 9 + 33 = 73.", correction: "The correct total is 83. Language models are unreliable at arithmetic, so recompute every total yourself." } },

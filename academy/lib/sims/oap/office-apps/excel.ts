@@ -40,14 +40,14 @@ const statusOf = (qty: number, reorder: number) => (qty === 0 ? "OUT" : qty <= r
 
 /** The Harborline supply tracker used across Module 3: Item, Category, Quantity, Unit Cost, Reorder Level. */
 const SUPPLIES: [string, string, number, number, number][] = [
-  ["Exam gloves, nitrile, medium", "Medical", 18, 9.6, 12],
-  ["Exam gloves, nitrile, large", "Medical", 6, 9.6, 10],
-  ["Gauze sponges 2x2", "Medical", 0, 5.45, 8],
-  ["Adhesive bandages, box", "Medical", 24, 3.2, 10],
-  ["Thermometer probe covers", "Medical", 9, 4.85, 10],
-  ["Blood pressure cuff, adult", "Medical", 3, 38.5, 2],
-  ["Cotton-tipped applicators", "Medical", 14, 2.75, 6],
-  ["Paper exam gowns", "Medical", 0, 21, 5],
+  ["Cut-resistant gloves, nitrile, medium", "Jobsite", 18, 9.6, 12],
+  ["Cut-resistant gloves, nitrile, large", "Jobsite", 6, 9.6, 10],
+  ["Gauze sponges 2x2", "Jobsite", 0, 5.45, 8],
+  ["Adhesive bandages, box", "Jobsite", 24, 3.2, 10],
+  ["Thermometer probe covers", "Jobsite", 9, 4.85, 10],
+  ["Blood pressure cuff, adult", "Jobsite", 3, 38.5, 2],
+  ["Cotton-tipped applicators", "Jobsite", 14, 2.75, 6],
+  ["Paper exam gowns", "Jobsite", 0, 21, 5],
   ["Printer paper, 10 reams", "Office", 4, 44.99, 3],
   ["Black ink pens, dozen", "Office", 2, 6.5, 4],
   ["Sticky notes, 12 pack", "Office", 7, 8.25, 3],
@@ -65,66 +65,66 @@ const SUPPLIES: [string, string, number, number, number][] = [
 /** Supply room inventory for the navigation sim: 20 items stocked in two places. */
 const ROOM_ITEMS: [string, string, string, number][] = [
   ["Adhesive bandages, assorted", "Wound Care", "Box", 10],
-  ["Alcohol prep pads", "Wound Care", "Box", 12],
+  ["Wood shims", "Wound Care", "Box", 12],
   ["Gauze sponges 2x2", "Wound Care", "Pack", 8],
   ["Gauze rolls, 3 inch", "Wound Care", "Pack", 6],
   ["Paper medical tape", "Wound Care", "Box", 4],
-  ["Exam gloves, nitrile, medium", "PPE", "Box", 12],
-  ["Exam gloves, nitrile, large", "PPE", "Box", 10],
+  ["Cut-resistant gloves, nitrile, medium", "PPE", "Box", 12],
+  ["Cut-resistant gloves, nitrile, large", "PPE", "Box", 10],
   ["Procedure face masks", "PPE", "Box", 8],
   ["Isolation gowns", "PPE", "Pack", 4],
   ["Face shields", "PPE", "Box", 2],
-  ["Table paper, smooth", "Exam Room", "Case", 3],
-  ["Paper exam gowns", "Exam Room", "Pack", 5],
-  ["Disposable speculums", "Exam Room", "Box", 4],
-  ["Tongue blades, wood", "Exam Room", "Box", 6],
-  ["Otoscope tips", "Exam Room", "Box", 5],
-  ["Urine specimen cups", "Lab", "Case", 4],
-  ["Safety lancets", "Lab", "Box", 6],
-  ["Pregnancy test kits", "Lab", "Box", 3],
-  ["Swab transport tubes", "Lab", "Box", 4],
-  ["Sharps containers, 2 gal", "Lab", "Each", 3],
+  ["Table paper, smooth", "Conference Room", "Case", 3],
+  ["Paper exam gowns", "Conference Room", "Pack", 5],
+  ["Disposable speculums", "Conference Room", "Box", 4],
+  ["Tongue blades, wood", "Conference Room", "Box", 6],
+  ["Otoscope tips", "Conference Room", "Box", 5],
+  ["Urine wire nuts", "Electrical", "Case", 4],
+  ["Safety lancets", "Electrical", "Box", 6],
+  ["Pregnancy test kits", "Electrical", "Box", 3],
+  ["Swab transport tubes", "Electrical", "Box", 4],
+  ["Utility bladess, 2 gal", "Electrical", "Each", 3],
 ];
 
 function supplyRoomCells(): Record<string, ExcelCell> {
   const rows: (string | number)[][] = [["Item", "Category", "Storage Location", "On Hand", "Unit", "Reorder Level", "Last Counted"]];
   for (let i = 0; i < 40; i++) {
     const [item, cat, unit, reorder] = ROOM_ITEMS[i % 20];
-    rows.push([item, cat, i < 20 ? "Main Supply Closet" : "Exam Room Cabinets", ((i * 7 + 5) % 23) + 1, unit, reorder, serial(10, 1 + (i % 15))]);
+    rows.push([item, cat, i < 20 ? "Main Supply Closet" : "Conference Room Cabinets", ((i * 7 + 5) % 23) + 1, unit, reorder, serial(10, 1 + (i % 15))]);
   }
   return grid("A1", rows, { header: true, colFmt: { G: DATE } });
 }
 
 /* Module 4 pivot data: April and May operating expenses. */
 const EXPENSES: [string, string, string, string, number][] = [
-  ["Apr", "Medical", "Supplies", "Harbor Building Supply", 1240],
+  ["Apr", "Jobsite", "Supplies", "Harbor Building Supply", 1240],
   ["Apr", "Nursing", "Supplies", "Harbor Building Supply", 865],
   ["Apr", "Administration", "Supplies", "Northgate Office Products", 412],
   ["Apr", "Facilities", "Utilities", "Metro Power and Light", 1980],
-  ["Apr", "Medical", "Equipment", "Pinecrest Equipment Co.", 2350],
+  ["Apr", "Jobsite", "Equipment", "Pinecrest Equipment Co.", 2350],
   ["Apr", "Nursing", "Staff Training", "Summit Learning Group", 600],
   ["Apr", "Administration", "Services", "Crestview IT Solutions", 1150],
   ["Apr", "Facilities", "Services", "Clearwater Facility Services", 1425],
-  ["Apr", "Medical", "Services", "Bayside Linen Service", 540],
+  ["Apr", "Jobsite", "Services", "Bayside Linen Service", 540],
   ["Apr", "Nursing", "Equipment", "Pinecrest Equipment Co.", 780],
   ["Apr", "Administration", "Staff Training", "Summit Learning Group", 450],
   ["Apr", "Facilities", "Supplies", "Clearwater Facility Services", 315],
-  ["Apr", "Medical", "Supplies", "Harbor Building Supply", 960],
+  ["Apr", "Jobsite", "Supplies", "Harbor Building Supply", 960],
   ["Apr", "Administration", "Utilities", "Metro Power and Light", 220],
   ["Apr", "Nursing", "Services", "Bayside Linen Service", 380],
-  ["May", "Medical", "Supplies", "Harbor Building Supply", 1385],
+  ["May", "Jobsite", "Supplies", "Harbor Building Supply", 1385],
   ["May", "Nursing", "Supplies", "Harbor Building Supply", 910],
   ["May", "Administration", "Supplies", "Northgate Office Products", 365],
   ["May", "Facilities", "Utilities", "Metro Power and Light", 2110],
-  ["May", "Medical", "Equipment", "Pinecrest Equipment Co.", 1675],
+  ["May", "Jobsite", "Equipment", "Pinecrest Equipment Co.", 1675],
   ["May", "Nursing", "Staff Training", "Summit Learning Group", 600],
   ["May", "Administration", "Services", "Crestview IT Solutions", 1150],
   ["May", "Facilities", "Services", "Clearwater Facility Services", 1390],
-  ["May", "Medical", "Services", "Bayside Linen Service", 565],
+  ["May", "Jobsite", "Services", "Bayside Linen Service", 565],
   ["May", "Nursing", "Equipment", "Pinecrest Equipment Co.", 420],
   ["May", "Administration", "Staff Training", "Summit Learning Group", 300],
   ["May", "Facilities", "Equipment", "Pinecrest Equipment Co.", 2480],
-  ["May", "Medical", "Staff Training", "Summit Learning Group", 750],
+  ["May", "Jobsite", "Staff Training", "Summit Learning Group", 750],
   ["May", "Administration", "Utilities", "Metro Power and Light", 235],
   ["May", "Nursing", "Services", "Bayside Linen Service", 395],
 ];
@@ -137,11 +137,11 @@ function expenseCells(): Record<string, ExcelCell> {
 
 /** June bills, so the PivotTable practice spans three months. */
 const JUNE_EXPENSES: [string, string, string, string, number][] = [
-  ["Jun", "Medical", "Supplies", "Harbor Building Supply", 1310],
+  ["Jun", "Jobsite", "Supplies", "Harbor Building Supply", 1310],
   ["Jun", "Nursing", "Supplies", "Harbor Building Supply", 885],
   ["Jun", "Administration", "Services", "Crestview IT Solutions", 1150],
   ["Jun", "Facilities", "Utilities", "Metro Power and Light", 2240],
-  ["Jun", "Medical", "Equipment", "Pinecrest Equipment Co.", 980],
+  ["Jun", "Jobsite", "Equipment", "Pinecrest Equipment Co.", 980],
   ["Jun", "Nursing", "Staff Training", "Summit Learning Group", 450],
   ["Jun", "Facilities", "Services", "Clearwater Facility Services", 1405],
   ["Jun", "Administration", "Supplies", "Northgate Office Products", 390],
@@ -170,34 +170,34 @@ function datedExpenseSheet(): ExcelSheet {
 
 /* Module 4 capstone: the May expense log. */
 const DASH_EXPENSES: [string, string, string, string, number][] = [
-  ["Apr", "Medical", "Supplies", "Lakeshore Hardware Supply", 1320],
+  ["Apr", "Jobsite", "Supplies", "Lakeshore Hardware Supply", 1320],
   ["Apr", "Nursing", "Supplies", "Lakeshore Hardware Supply", 740],
   ["Apr", "Administration", "Services", "Brightway Office Supply", 285],
   ["Apr", "Facilities", "Utilities", "Northshore Electric Co-op", 1860],
-  ["Apr", "Medical", "Equipment", "Lumen Diagnostics", 2240],
+  ["Apr", "Jobsite", "Equipment", "Lumen Diagnostics", 2240],
   ["Apr", "Nursing", "Staff Training", "Keystone Training Partners", 550],
   ["Apr", "Administration", "Equipment", "Lumen Diagnostics", 690],
   ["Apr", "Facilities", "Services", "Evergreen Building Services", 1275],
-  ["Apr", "Medical", "Services", "Riverbend Laundry Service", 610],
+  ["Apr", "Jobsite", "Services", "Riverbend Laundry Service", 610],
   ["Apr", "Facilities", "Supplies", "Evergreen Building Services", 340],
   ["Apr", "Nursing", "Services", "Riverbend Laundry Service", 415],
   ["Apr", "Administration", "Staff Training", "Keystone Training Partners", 375],
-  ["May", "Medical", "Supplies", "Lakeshore Hardware Supply", 1455],
+  ["May", "Jobsite", "Supplies", "Lakeshore Hardware Supply", 1455],
   ["May", "Nursing", "Supplies", "Lakeshore Hardware Supply", 805],
   ["May", "Administration", "Supplies", "Brightway Office Supply", 310],
   ["May", "Facilities", "Utilities", "Northshore Electric Co-op", 1990],
-  ["May", "Medical", "Equipment", "Lumen Diagnostics", 1180],
+  ["May", "Jobsite", "Equipment", "Lumen Diagnostics", 1180],
   ["May", "Nursing", "Equipment", "Lumen Diagnostics", 460],
   ["May", "Administration", "Services", "Brightway Office Supply", 295],
   ["May", "Facilities", "Services", "Evergreen Building Services", 1310],
-  ["May", "Medical", "Services", "Riverbend Laundry Service", 640],
+  ["May", "Jobsite", "Services", "Riverbend Laundry Service", 640],
   ["May", "Nursing", "Staff Training", "Keystone Training Partners", 550],
   ["May", "Facilities", "Equipment", "Lumen Diagnostics", 2075],
-  ["May", "Medical", "Staff Training", "Keystone Training Partners", 800],
+  ["May", "Jobsite", "Staff Training", "Keystone Training Partners", 800],
   ["May", "Administration", "Utilities", "Northshore Electric Co-op", 245],
 ];
 
-const DEPARTMENTS = ["Administration", "Facilities", "Medical", "Nursing"];
+const DEPARTMENTS = ["Administration", "Facilities", "Jobsite", "Nursing"];
 
 function dashExpenseSheet(): ExcelSheet {
   return {
@@ -208,27 +208,27 @@ function dashExpenseSheet(): ExcelSheet {
   };
 }
 
-/* Module 4 functions: the May appointment log and the provider rate table. */
+/* Module 4 functions: the May appointment log and the estimator rate table. */
 const APPTS: [string, string, number, string, number][] = [
-  ["A-2101", "Dr. Anika Patel", serial(5, 4), "New Patient", 420],
-  ["A-2102", "Dr. Wei Chen", serial(5, 4), "Follow-Up", 185],
-  ["A-2103", "Dr. Samuel Okafor", serial(5, 5), "Specialist Referral", 515],
+  ["A-2101", "Anika Patel", serial(5, 4), "New Customer", 420],
+  ["A-2102", "Wei Chen", serial(5, 4), "Follow-Up", 185],
+  ["A-2103", "Samuel Okafor", serial(5, 5), "Subcontractor Visit", 515],
   ["A-2104", "NP Lena Marsh", serial(5, 5), "Follow-Up", 140],
-  ["A-2105", "Dr. Anika Patel", serial(5, 6), "Follow-Up", 195],
-  ["A-2106", "Dr. Wei Chen", serial(5, 7), "New Patient", 360],
-  ["A-2107", "Dr. Samuel Okafor", serial(5, 7), "Follow-Up", 210],
-  ["A-2108", "NP Lena Marsh", serial(5, 8), "New Patient", 290],
-  ["A-2109", "Dr. Anika Patel", serial(5, 11), "Specialist Referral", 480],
-  ["A-2110", "Dr. Wei Chen", serial(5, 12), "Follow-Up", 175],
-  ["A-2111", "Dr. Samuel Okafor", serial(5, 13), "New Patient", 445],
-  ["A-2112", "Dr. Anika Patel", serial(5, 14), "New Patient", 395],
+  ["A-2105", "Anika Patel", serial(5, 6), "Follow-Up", 195],
+  ["A-2106", "Wei Chen", serial(5, 7), "New Customer", 360],
+  ["A-2107", "Samuel Okafor", serial(5, 7), "Follow-Up", 210],
+  ["A-2108", "NP Lena Marsh", serial(5, 8), "New Customer", 290],
+  ["A-2109", "Anika Patel", serial(5, 11), "Subcontractor Visit", 480],
+  ["A-2110", "Wei Chen", serial(5, 12), "Follow-Up", 175],
+  ["A-2111", "Samuel Okafor", serial(5, 13), "New Customer", 445],
+  ["A-2112", "Anika Patel", serial(5, 14), "New Customer", 395],
   ["A-2113", "NP Lena Marsh", serial(5, 15), "Follow-Up", 150],
-  ["A-2114", "Dr. Wei Chen", serial(5, 18), "Specialist Referral", 530],
-  ["A-2115", "Dr. Samuel Okafor", serial(5, 19), "Follow-Up", 200],
+  ["A-2114", "Wei Chen", serial(5, 18), "Subcontractor Visit", 530],
+  ["A-2115", "Samuel Okafor", serial(5, 19), "Follow-Up", 200],
 ];
 
 function apptCells(extraHeads: string[] = []): Record<string, ExcelCell> {
-  return grid("A1", [["Appt ID", "Provider", "Date", "Type", "Revenue", ...extraHeads], ...APPTS], { header: true, colFmt: { C: DATE, E: MONEY } });
+  return grid("A1", [["Appt ID", "Estimator", "Date", "Type", "Revenue", ...extraHeads], ...APPTS], { header: true, colFmt: { C: DATE, E: MONEY } });
 }
 
 const APPT_WIDTHS = { A: 64, B: 130, C: 78, D: 128, E: 74, F: 110, G: 120, H: 110 };
@@ -244,20 +244,20 @@ const m3Sims: Record<string, SimDefinition[]> = {
       app: "excel",
       title: "Find the glove count in a long supply list",
       scenario:
-        "Renee Alvarez, the practice manager at Harborline Builders, asks how many boxes of medium exam gloves are in the exam room cabinets. The supply room workbook has 40 rows, so move around it with the Name Box and the keyboard instead of scrolling.",
+        "Renee Alvarez, the practice manager at Harborline Builders, asks how many boxes of medium exam gloves are in the conference room cabinets. The supply room workbook has 40 rows, so move around it with the Name Box and the keyboard instead of scrolling.",
       fileName: "Supply Room Inventory.xlsx",
       minutes: 5,
       initial: {
-        active: "Medical Supplies",
+        active: "Job Supplies",
         sheets: [
-          { name: "Medical Supplies", rows: 44, colWidths: { A: 190, B: 84, C: 140, D: 64, E: 48, F: 92, G: 86 }, cells: supplyRoomCells() },
+          { name: "Job Supplies", rows: 44, colWidths: { A: 190, B: 84, C: 140, D: 64, E: 48, F: 92, G: 86 }, cells: supplyRoomCells() },
           { name: "Office Supplies", colWidths: { A: 170 }, cells: grid("A1", [["Item", "On Hand"], ["Printer paper, 10 reams", 4], ["Black ink pens, dozen", 2]], { header: true }) },
           { name: "Cleaning Supplies", colWidths: { A: 170 }, cells: grid("A1", [["Item", "On Hand"], ["Surface disinfectant spray", 11], ["Paper towels, case", 3]], { header: true }) },
         ],
       },
       tasks: [
         {
-          instruction: "Go to cell D27, the On Hand count for the medium exam gloves in the exam room cabinets.",
+          instruction: "Go to cell D27, the On Hand count for the medium exam gloves in the conference room cabinets.",
           hint: "Click the Name Box at the left end of the formula bar, type D27 and press Enter.",
           steps: [{ action: { kind: "select", target: "D27" } }],
         },
@@ -324,15 +324,15 @@ const m3Sims: Record<string, SimDefinition[]> = {
       },
       tasks: [
         {
-          instruction: "Rename the Sheet1 tab \"Medical Supplies\".",
-          hint: "Double-click the Sheet1 tab (or right-click it › Rename), type Medical Supplies and press Enter.",
-          steps: [{ action: { kind: "type", target: "sheet:Sheet1", value: "Medical Supplies" } }],
+          instruction: "Rename the Sheet1 tab \"Job Supplies\".",
+          hint: "Double-click the Sheet1 tab (or right-click it › Rename), type Job Supplies and press Enter.",
+          steps: [{ action: { kind: "type", target: "sheet:Sheet1", value: "Job Supplies" } }],
         },
         {
-          instruction: "Insert a new worksheet after Medical Supplies and name it \"Office Supplies\".",
-          hint: "With the Medical Supplies tab active, click New sheet (+) to the right of the tabs. Then double-click the new Sheet2 tab, type Office Supplies and press Enter.",
+          instruction: "Insert a new worksheet after Job Supplies and name it \"Office Supplies\".",
+          hint: "With the Job Supplies tab active, click New sheet (+) to the right of the tabs. Then double-click the new Sheet2 tab, type Office Supplies and press Enter.",
           steps: [
-            { action: { kind: "command", id: "sheet.add" }, requires: { sheet: "Medical Supplies" }, selectHint: "Click the Medical Supplies tab first: the new sheet is added after the active sheet." },
+            { action: { kind: "command", id: "sheet.add" }, requires: { sheet: "Job Supplies" }, selectHint: "Click the Job Supplies tab first: the new sheet is added after the active sheet." },
             { action: { kind: "type", target: "sheet:Sheet2", value: "Office Supplies" } },
           ],
         },
@@ -345,11 +345,11 @@ const m3Sims: Record<string, SimDefinition[]> = {
           ],
         },
         {
-          instruction: "Color the tabs: Medical Supplies Blue, Office Supplies Green, and Summary Orange.",
+          instruction: "Color the tabs: Job Supplies Blue, Office Supplies Green, and Summary Orange.",
           hint: "Right-click each tab › Tab Color and pick the color. (Or Home tab › Cells group › Format › Tab Color.)",
           anyOrder: true,
           steps: [
-            { action: { kind: "command", id: "sheet.tabColor", value: "Blue" }, alt: [{ kind: "command", id: "home.format", value: "Tab Color: Blue" }], requires: { sheet: "Medical Supplies" }, selectHint: "Right-click the Medical Supplies tab to color it Blue." },
+            { action: { kind: "command", id: "sheet.tabColor", value: "Blue" }, alt: [{ kind: "command", id: "home.format", value: "Tab Color: Blue" }], requires: { sheet: "Job Supplies" }, selectHint: "Right-click the Job Supplies tab to color it Blue." },
             { action: { kind: "command", id: "sheet.tabColor", value: "Green" }, alt: [{ kind: "command", id: "home.format", value: "Tab Color: Green" }], requires: { sheet: "Office Supplies" }, selectHint: "Right-click the Office Supplies tab to color it Green." },
             { action: { kind: "command", id: "sheet.tabColor", value: "Orange" }, alt: [{ kind: "command", id: "home.format", value: "Tab Color: Orange" }], requires: { sheet: "Summary" }, selectHint: "Right-click the Summary tab to color it Orange." },
           ],
@@ -360,14 +360,14 @@ const m3Sims: Record<string, SimDefinition[]> = {
           steps: [{ action: { kind: "dialog", id: "file.saveAs", values: { location: "This PC", name: "Harborline Supply Tracker - Orientation", format: "Excel Workbook (*.xlsx)" } } }],
         },
         {
-          instruction: "Save a copy for the ordering system on This PC in CSV (Comma delimited) format, named \"Medical Supplies Export\".",
+          instruction: "Save a copy for the ordering system on This PC in CSV (Comma delimited) format, named \"Job Supplies Export\".",
           hint: "File tab › Save As › This PC. Type the name, set File type to CSV (Comma delimited) (*.csv), and click Save. A CSV keeps only the values of one sheet, so keep the .xlsx as your working file.",
-          steps: [{ action: { kind: "dialog", id: "file.saveAs", values: { location: "This PC", name: "Medical Supplies Export", format: "CSV (Comma delimited) (*.csv)" } } }],
+          steps: [{ action: { kind: "dialog", id: "file.saveAs", values: { location: "This PC", name: "Job Supplies Export", format: "CSV (Comma delimited) (*.csv)" } } }],
         },
         {
-          instruction: "Export the workbook as a PDF named \"Medical Supplies Count\" for Renee Alvarez.",
+          instruction: "Export the workbook as a PDF named \"Job Supplies Count\" for Renee Alvarez.",
           hint: "File tab › Export › Create PDF/XPS Document. Type the file name and click Create PDF/XPS.",
-          steps: [{ action: { kind: "dialog", id: "file.exportPdf", values: { name: "Medical Supplies Count" } } }],
+          steps: [{ action: { kind: "dialog", id: "file.exportPdf", values: { name: "Job Supplies Count" } } }],
         },
       ],
     },
@@ -393,15 +393,15 @@ const m3Sims: Record<string, SimDefinition[]> = {
                 "A1",
                 [
                   ["Date Ordered", "Item", "Category", "Qty", "Unit Cost", "Ordered By", "First Name"],
-                  [serial(10, 1), "Exam gloves, nitrile, medium", "Medical", "20", 9.6, "Keisha Morgan"],
+                  [serial(10, 1), "Cut-resistant gloves, nitrile, medium", "Jobsite", "20", 9.6, "Keisha Morgan"],
                   [serial(10, 2), "Printer paper, 10 reams", "Office", "3", 44.99, "Daniel Okoro"],
                   [serial(10, 5), "Surface disinfectant spray", "Cleaning", "12", 6.9, "Priya Raman"],
-                  [serial(10, 7), "Gauze sponges 2x2", "Medical", "15", 5.45, "Keisha Morgan"],
+                  [serial(10, 7), "Gauze sponges 2x2", "Jobsite", "15", 5.45, "Keisha Morgan"],
                   [serial(10, 9), "Coffee pods, 48 count", "Break Room", "4", 24.99, "Marcus Webb"],
-                  ["Oct 14th", "Paper exam gowns", "Medical", "6", 21, "Daniel Okoro"],
+                  ["Oct 14th", "Paper exam gowns", "Jobsite", "6", 21, "Daniel Okoro"],
                   [serial(10, 16), "Black ink pens, dozen", "Office", "5", 6.5, "Lucia Ferrante"],
                   [serial(10, 20), "Paper towels, case", "Cleaning", "4", 29.95, "Priya Raman"],
-                  [serial(10, 22), "Adhesive bandages, box", "Medical", "10", 3.2, "Marcus Webb"],
+                  [serial(10, 22), "Adhesive bandages, box", "Jobsite", "10", 3.2, "Marcus Webb"],
                   [serial(10, 23), "Sticky notes, 12 pack", "Office", "2", 8.25, "Lucia Ferrante"],
                 ],
                 { header: true, colFmt: { A: DATE, E: MONEY } },
@@ -443,7 +443,7 @@ const m3Sims: Record<string, SimDefinition[]> = {
           steps: [
             { action: { kind: "type", target: "A12", value: ["10/28/2026", "10/28/26"] } },
             { action: { kind: "type", target: "B12", value: "Blood pressure cuff, adult" } },
-            { action: { kind: "type", target: "C12", value: "Medical" } },
+            { action: { kind: "type", target: "C12", value: "Jobsite" } },
             { action: { kind: "type", target: "D12", value: "4" } },
           ],
         },
@@ -765,19 +765,19 @@ const m3Sims: Record<string, SimDefinition[]> = {
     {
       id: "oa-excel-m3-formulas-2",
       app: "excel",
-      title: "Fix the errors in the copay summary",
+      title: "Fix the errors in the trip fee summary",
       scenario:
-        "The weekly copay summary goes to Renee Alvarez this afternoon, but it shows #NAME? and #DIV/0! errors and the card fees are not calculated yet. Fix each error, add the fees with an absolute reference to the rate, and date the report.",
-      fileName: "Weekly Copay Summary.xlsx",
+        "The weekly trip fee summary goes to Renee Alvarez this afternoon, but it shows #NAME? and #DIV/0! errors and the card fees are not calculated yet. Fix each error, add the fees with an absolute reference to the rate, and date the report.",
+      fileName: "Weekly TripFee Summary.xlsx",
       minutes: 6,
       initial: {
-        active: "Copays",
+        active: "Trip fees",
         sheets: [
           {
-            name: "Copays",
+            name: "Trip fees",
             colWidths: { A: 150, B: 70, C: 120, D: 104, E: 86 },
             cells: {
-              A1: { v: "Weekly Copay Summary", fmt: TITLE },
+              A1: { v: "Weekly TripFee Summary", fmt: TITLE },
               A2: { v: "Card fee rate", fmt: { bold: true } },
               B2: { v: 0.029, fmt: { numFmt: "Percentage", decimals: 1 } },
               A3: { v: "Report date", fmt: { bold: true } },
@@ -785,11 +785,11 @@ const m3Sims: Record<string, SimDefinition[]> = {
               ...grid(
                 "A5",
                 [
-                  ["Provider", "Visits", "Copays Collected", "Average Copay", "Card Fees"],
-                  ["Dr. Imani Brooks", 42, 1260, "=C6/B6"],
-                  ["Dr. Tomas Lindqvist", 38, 1140, "=C7/B7"],
+                  ["Estimator", "Visits", "Trip fees Collected", "Average TripFee", "Card Fees"],
+                  ["Imani Brooks", 42, 1260, "=C6/B6"],
+                  ["Tomas Lindqvist", 38, 1140, "=C7/B7"],
                   ["NP Grace Adeyemi", 0, 0, "=C8/B8"],
-                  ["Dr. Rafael Ortiz", 51, 1580, "=C9/B9"],
+                  ["Rafael Ortiz", 51, 1580, "=C9/B9"],
                   ["PA Simone Hart", 27, 845, "=C10/B10"],
                 ],
                 { header: true, colFmt: { C: MONEY, D: MONEY } },
@@ -826,7 +826,7 @@ const m3Sims: Record<string, SimDefinition[]> = {
           steps: [fill("D6", "D6:D10")],
         },
         {
-          instruction: "In E6, calculate the card fee rounded to 2 decimal places: the copays in C6 times the rate in B2, with B2 as an absolute reference. Type =ROUND(C6*$B$2,2).",
+          instruction: "In E6, calculate the card fee rounded to 2 decimal places: the trip fees in C6 times the rate in B2, with B2 as an absolute reference. Type =ROUND(C6*$B$2,2).",
           hint: "Click E6 and type =ROUND(C6*$B$2,2) (type B2, then press F4 to add the dollar signs), then press Enter.",
           steps: [{ action: { kind: "type", target: "E6", value: ["=ROUND(C6*$B$2,2)", "=ROUND($B$2*C6,2)"], match: "formula", strictRefs: true } }],
         },
@@ -1290,7 +1290,7 @@ const m4Sims: Record<string, SimDefinition[]> = {
       app: "excel",
       title: "Chart supply expenses by department",
       scenario:
-        "Renee Alvarez is presenting six months of supply expenses at Thursday's provider meeting. Build a labeled column chart on its own sheet, save its look as a template for next month, and add sparklines under the data so each department's trend shows at a glance.",
+        "Renee Alvarez is presenting six months of supply expenses at Thursday's estimator meeting. Build a labeled column chart on its own sheet, save its look as a template for next month, and add sparklines under the data so each department's trend shows at a glance.",
       fileName: "Quarterly Charts.xlsx",
       minutes: 6,
       initial: {
@@ -1303,7 +1303,7 @@ const m4Sims: Record<string, SimDefinition[]> = {
               ...grid(
                 "A1",
                 [
-                  ["Month", "Medical", "Nursing", "Administration", "Facilities"],
+                  ["Month", "Jobsite", "Nursing", "Administration", "Facilities"],
                   ["Jan", 4250, 2180, 1640, 2950],
                   ["Feb", 3980, 2240, 1580, 3120],
                   ["Mar", 4620, 2310, 1710, 2870],
@@ -1407,7 +1407,7 @@ const m4Sims: Record<string, SimDefinition[]> = {
       app: "excel",
       title: "Show appointment trends and the spending mix",
       scenario:
-        "The quarterly report needs two more visuals: how each provider's appointment volume moved over six months, and what share of supply spending went to each category. Each question calls for a different chart type.",
+        "The quarterly report needs two more visuals: how each estimator's appointment volume moved over six months, and what share of supply spending went to each category. Each question calls for a different chart type.",
       fileName: "Quarterly Report Charts.xlsx",
       minutes: 6,
       initial: {
@@ -1419,7 +1419,7 @@ const m4Sims: Record<string, SimDefinition[]> = {
             cells: grid(
               "A1",
               [
-                ["Month", "Dr. Anika Patel", "Dr. Wei Chen", "Dr. Samuel Okafor"],
+                ["Month", "Anika Patel", "Wei Chen", "Samuel Okafor"],
                 ["Jan", 312, 288, 251],
                 ["Feb", 298, 301, 263],
                 ["Mar", 335, 296, 279],
@@ -1435,7 +1435,7 @@ const m4Sims: Record<string, SimDefinition[]> = {
             colWidths: { A: 140, B: 90 },
             cells: grid(
               "A1",
-              [["Category", "Q2 Total"], ["Medical Supplies", 14420], ["Office Supplies", 3260], ["Cleaning Supplies", 2185], ["Break Room", 940], ["Equipment Repair", 1870]],
+              [["Category", "Q2 Total"], ["Job Supplies", 14420], ["Office Supplies", 3260], ["Cleaning Supplies", 2185], ["Break Room", 940], ["Equipment Repair", 1870]],
               { header: true, colFmt: { B: MONEY } },
             ),
           },
@@ -1443,7 +1443,7 @@ const m4Sims: Record<string, SimDefinition[]> = {
       },
       tasks: [
         {
-          instruction: "Select A1:D7 and insert a Line with Markers chart to show each provider's trend over time.",
+          instruction: "Select A1:D7 and insert a Line with Markers chart to show each estimator's trend over time.",
           hint: "Select A1:D7. Insert tab › Charts group › Insert Line or Area Chart › Line with Markers.",
           steps: [
             {
@@ -1455,9 +1455,9 @@ const m4Sims: Record<string, SimDefinition[]> = {
           ],
         },
         {
-          instruction: "Change the chart title to \"Appointment Volume by Provider, January to June\".",
+          instruction: "Change the chart title to \"Appointment Volume by Estimator, January to June\".",
           hint: "Double-click the chart title, type the new title and press Enter.",
-          steps: [{ action: { kind: "type", target: "chart:c1.title", value: "Appointment Volume by Provider, January to June" } }],
+          steps: [{ action: { kind: "type", target: "chart:c1.title", value: "Appointment Volume by Estimator, January to June" } }],
         },
         {
           instruction: "Move the line chart to a new chart sheet named \"Appointment Chart\".",
@@ -1652,7 +1652,7 @@ const m4Sims: Record<string, SimDefinition[]> = {
       app: "excel",
       title: "Look up rates and label each appointment",
       scenario:
-        "The May appointment log needs three new columns before billing reviews it: each provider's billing rate from the Rates sheet, a High, Medium or Low revenue label, and a flag for visit types that need an insurance check.",
+        "The May appointment log needs three new columns before billing reviews it: each estimator's billing rate from the Rates sheet, a High, Medium or Low revenue label, and a flag for visit types that need an insurance check.",
       fileName: "May Appointment Log.xlsx",
       minutes: 6,
       initial: {
@@ -1662,13 +1662,13 @@ const m4Sims: Record<string, SimDefinition[]> = {
           {
             name: "Rates",
             colWidths: { A: 140, B: 90 },
-            cells: grid("A1", [["Provider", "Billing Rate"], ["Dr. Anika Patel", 185], ["Dr. Wei Chen", 210], ["Dr. Samuel Okafor", 195], ["PA Jordan Ellis", 150], ["NP Carmen Vega", 160]], { header: true, colFmt: { B: MONEY } }),
+            cells: grid("A1", [["Estimator", "Billing Rate"], ["Anika Patel", 185], ["Wei Chen", 210], ["Samuel Okafor", 195], ["PA Jordan Ellis", 150], ["NP Carmen Vega", 160]], { header: true, colFmt: { B: MONEY } }),
           },
         ],
       },
       tasks: [
         {
-          instruction: "In F2, look up the provider's billing rate on the Rates sheet, showing \"Rate Not Found\" when the provider is missing: =IFERROR(VLOOKUP(B2,Rates!$A$2:$B$6,2,FALSE),\"Rate Not Found\").",
+          instruction: "In F2, look up the estimator's billing rate on the Rates sheet, showing \"Rate Not Found\" when the estimator is missing: =IFERROR(VLOOKUP(B2,Rates!$A$2:$B$6,2,FALSE),\"Rate Not Found\").",
           hint: "Click F2, type =IFERROR(VLOOKUP(B2,Rates!$A$2:$B$6,2,FALSE),\"Rate Not Found\") and press Enter. The $ signs keep the table in place when you copy the formula down.",
           steps: [
             {
@@ -1707,14 +1707,14 @@ const m4Sims: Record<string, SimDefinition[]> = {
           steps: [fill("G2", "G2:G16")],
         },
         {
-          instruction: "In H2, flag the visit for an insurance check when the type in D2 is \"New Patient\" or \"Specialist Referral\": =IF(OR(D2=\"New Patient\",D2=\"Specialist Referral\"),\"Verify\",\"OK\").",
-          hint: "Click H2, type =IF(OR(D2=\"New Patient\",D2=\"Specialist Referral\"),\"Verify\",\"OK\") and press Enter. OR is true when either test is true.",
+          instruction: "In H2, flag the visit for an insurance check when the type in D2 is \"New Customer\" or \"Subcontractor Visit\": =IF(OR(D2=\"New Customer\",D2=\"Subcontractor Visit\"),\"Verify\",\"OK\").",
+          hint: "Click H2, type =IF(OR(D2=\"New Customer\",D2=\"Subcontractor Visit\"),\"Verify\",\"OK\") and press Enter. OR is true when either test is true.",
           steps: [
             {
               action: {
                 kind: "type",
                 target: "H2",
-                value: ['=IF(OR(D2="New Patient",D2="Specialist Referral"),"Verify","OK")', '=IF(OR(D2="Specialist Referral",D2="New Patient"),"Verify","OK")'],
+                value: ['=IF(OR(D2="New Customer",D2="Subcontractor Visit"),"Verify","OK")', '=IF(OR(D2="Subcontractor Visit",D2="New Customer"),"Verify","OK")'],
                 match: "formula",
               },
             },
@@ -1730,9 +1730,9 @@ const m4Sims: Record<string, SimDefinition[]> = {
     {
       id: "oa-excel-m4-functions-2",
       app: "excel",
-      title: "Summarize May revenue by provider",
+      title: "Summarize May revenue by estimator",
       scenario:
-        "Renee Alvarez wants a provider summary under the appointment log: how many appointments each provider had, their total revenue, and how much of it came from new patients. Build it with COUNTIF, SUMIF, SUMIFS and COUNTIFS so it updates itself.",
+        "Renee Alvarez wants an estimator summary under the appointment log: how many appointments each estimator had, their total revenue, and how much of it came from new customers. Build it with COUNTIF, SUMIF, SUMIFS and COUNTIFS so it updates itself.",
       fileName: "May Appointment Log.xlsx",
       minutes: 7,
       initial: {
@@ -1744,8 +1744,8 @@ const m4Sims: Record<string, SimDefinition[]> = {
             rows: 26,
             cells: {
               ...apptCells(),
-              A18: { v: "Provider Summary", fmt: { bold: true, size: 12 } },
-              ...grid("A19", [["Provider", "Appointments", "Total Revenue", "New Patient Revenue", "New Patient Visits"], ["Dr. Anika Patel"], ["Dr. Wei Chen"], ["Dr. Samuel Okafor"], ["NP Lena Marsh"]], { header: true }),
+              A18: { v: "Estimator Summary", fmt: { bold: true, size: 12 } },
+              ...grid("A19", [["Estimator", "Appointments", "Total Revenue", "New Customer Revenue", "New Customer Visits"], ["Anika Patel"], ["Wei Chen"], ["Samuel Okafor"], ["NP Lena Marsh"]], { header: true }),
               ...fmtOnly("C20:D23", MONEY),
             },
           },
@@ -1753,24 +1753,24 @@ const m4Sims: Record<string, SimDefinition[]> = {
       },
       tasks: [
         {
-          instruction: "In B20, count the appointments for the provider in A20: =COUNTIF($B$2:$B$16,A20). Then copy it down through B23.",
+          instruction: "In B20, count the appointments for the estimator in A20: =COUNTIF($B$2:$B$16,A20). Then copy it down through B23.",
           hint: "Click B20, type =COUNTIF($B$2:$B$16,A20) and press Enter. Select B20 and double-click the fill handle (or drag it to B23). The $ signs keep the range fixed; A20 changes on each row.",
           steps: [{ action: { kind: "type", target: "B20", value: "=COUNTIF($B$2:$B$16,A20)", match: "formula", strictRefs: true } }, fill("B20", "B20:B23")],
         },
         {
-          instruction: "In C20, total each provider's revenue: =SUMIF($B$2:$B$16,A20,$E$2:$E$16). Copy it down through C23.",
+          instruction: "In C20, total each estimator's revenue: =SUMIF($B$2:$B$16,A20,$E$2:$E$16). Copy it down through C23.",
           hint: "Click C20, type =SUMIF($B$2:$B$16,A20,$E$2:$E$16) and press Enter. Then fill C20 down to C23.",
           steps: [{ action: { kind: "type", target: "C20", value: "=SUMIF($B$2:$B$16,A20,$E$2:$E$16)", match: "formula", strictRefs: true } }, fill("C20", "C20:C23")],
         },
         {
-          instruction: "In D20, total only New Patient revenue for each provider: =SUMIFS($E$2:$E$16,$B$2:$B$16,A20,$D$2:$D$16,\"New Patient\"). Copy it down through D23.",
+          instruction: "In D20, total only New Customer revenue for each estimator: =SUMIFS($E$2:$E$16,$B$2:$B$16,A20,$D$2:$D$16,\"New Customer\"). Copy it down through D23.",
           hint: "Click D20, type the formula and press Enter. In SUMIFS the range to add comes first, then each range and criteria pair. Fill D20 down to D23.",
           steps: [
             {
               action: {
                 kind: "type",
                 target: "D20",
-                value: ['=SUMIFS($E$2:$E$16,$B$2:$B$16,A20,$D$2:$D$16,"New Patient")', '=SUMIFS($E$2:$E$16,$D$2:$D$16,"New Patient",$B$2:$B$16,A20)'],
+                value: ['=SUMIFS($E$2:$E$16,$B$2:$B$16,A20,$D$2:$D$16,"New Customer")', '=SUMIFS($E$2:$E$16,$D$2:$D$16,"New Customer",$B$2:$B$16,A20)'],
                 match: "formula",
                 strictRefs: true,
               },
@@ -1779,14 +1779,14 @@ const m4Sims: Record<string, SimDefinition[]> = {
           ],
         },
         {
-          instruction: "In E20, count each provider's New Patient visits: =COUNTIFS($B$2:$B$16,A20,$D$2:$D$16,\"New Patient\"). Copy it down through E23.",
+          instruction: "In E20, count each estimator's New Customer visits: =COUNTIFS($B$2:$B$16,A20,$D$2:$D$16,\"New Customer\"). Copy it down through E23.",
           hint: "Click E20, type the formula and press Enter. Then fill E20 down to E23.",
           steps: [
             {
               action: {
                 kind: "type",
                 target: "E20",
-                value: ['=COUNTIFS($B$2:$B$16,A20,$D$2:$D$16,"New Patient")', '=COUNTIFS($D$2:$D$16,"New Patient",$B$2:$B$16,A20)'],
+                value: ['=COUNTIFS($B$2:$B$16,A20,$D$2:$D$16,"New Customer")', '=COUNTIFS($D$2:$D$16,"New Customer",$B$2:$B$16,A20)'],
                 match: "formula",
                 strictRefs: true,
               },
@@ -1823,7 +1823,7 @@ const m4Sims: Record<string, SimDefinition[]> = {
       app: "excel",
       title: "Make the shared supply tracker error-proof",
       scenario:
-        "Three staff members now update the supply tracker. Last week someone typed \"office\" instead of \"Office\", someone entered a negative quantity, and a Total Cost formula was deleted. Add validation to the entry columns, then hide and lock the formulas, give the nurse manager her own editable range, and protect the sheet and the workbook structure.",
+        "Three staff members now update the supply tracker. Last week someone typed \"office\" instead of \"Office\", someone entered a negative quantity, and a Total Cost formula was deleted. Add validation to the entry columns, then hide and lock the formulas, give the crew lead manager her own editable range, and protect the sheet and the workbook structure.",
       fileName: "Shared Supply Tracker.xlsx",
       minutes: 7,
       initial: {
@@ -1907,11 +1907,11 @@ const m4Sims: Record<string, SimDefinition[]> = {
           ],
         },
         {
-          instruction: "Let the nurse manager change the Reorder Levels with her own password: add an editable range titled \"Reorder Levels\" for E2:E16 with the password \"Nurse2026\".",
-          hint: "Select E2:E16. Review tab › Protect group › Allow Edit Ranges › New. Title: Reorder Levels, Refers to cells: =$E$2:$E$16, Range password: Nurse2026. OK.",
+          instruction: "Let the crew lead manager change the Reorder Levels with her own password: add an editable range titled \"Reorder Levels\" for E2:E16 with the password \"Crew Lead2026\".",
+          hint: "Select E2:E16. Review tab › Protect group › Allow Edit Ranges › New. Title: Reorder Levels, Refers to cells: =$E$2:$E$16, Range password: Crew Lead2026. OK.",
           steps: [
             {
-              action: { kind: "dialog", id: "allowEditRanges", values: { title: "Reorder Levels", refersTo: ["=$E$2:$E$16", "$E$2:$E$16", "E2:E16", "=E2:E16"], password: "Nurse2026" } },
+              action: { kind: "dialog", id: "allowEditRanges", values: { title: "Reorder Levels", refersTo: ["=$E$2:$E$16", "$E$2:$E$16", "E2:E16", "=E2:E16"], password: "Crew Lead2026" } },
               requires: { selection: ["E2:E16", ...cells("E2:E16")] },
               selectHint: "Select the Reorder Levels, E2:E16, first.",
             },
@@ -1948,7 +1948,7 @@ const m4Sims: Record<string, SimDefinition[]> = {
       app: "excel",
       title: "Set up the expense log and the analysis sheet",
       scenario:
-        "The physician owner of Harborline Builders will review April and May expenses at next month's leadership meeting. Start the dashboard: make the expense log a validated table, then build the Analysis sheet with a cross-tab PivotTable and chart.",
+        "The estimator owner of Harborline Builders will review April and May expenses at next month's leadership meeting. Start the dashboard: make the expense log a validated table, then build the Analysis sheet with a cross-tab PivotTable and chart.",
       fileName: "Monthly Expense Dashboard.xlsx",
       minutes: 8,
       initial: { active: "Expense Data", sheets: [dashExpenseSheet()] },
@@ -2056,7 +2056,7 @@ const m4Sims: Record<string, SimDefinition[]> = {
       app: "excel",
       title: "Finish and lock the expense dashboard",
       scenario:
-        "The Analysis sheet is built. Now add a Month slicer, a formula summary the physician owner can read without touching the PivotTable, the Dashboard numbers, and a test entry to prove everything updates. Then protect the Dashboard and export it.",
+        "The Analysis sheet is built. Now add a Month slicer, a formula summary the estimator owner can read without touching the PivotTable, the Dashboard numbers, and a test entry to prove everything updates. Then protect the Dashboard and export it.",
       fileName: "Monthly Expense Dashboard.xlsx",
       minutes: 8,
       initial: {
@@ -2087,7 +2087,7 @@ const m4Sims: Record<string, SimDefinition[]> = {
             table: { range: "A1:E26", style: "Table Style Medium 2", name: "ExpenseData" },
             filter: "A1:E26",
             validation: {
-              "B2:B26": { type: "List", list: ["Medical", "Nursing", "Administration", "Facilities"] },
+              "B2:B26": { type: "List", list: ["Jobsite", "Nursing", "Administration", "Facilities"] },
               "C2:C26": { type: "List", list: ["Supplies", "Equipment", "Services", "Utilities", "Staff Training"] },
               "E2:E26": { type: "Whole number", min: 1 },
             },

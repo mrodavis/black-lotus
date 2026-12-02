@@ -11,7 +11,7 @@ const TOR_PEOPLE: TeamsDoc["people"] = [
   { id: "p-alex", name: "Alex Kim", title: "Finance Coordinator", presence: "Available" },
   { id: "p-dana", name: "Dana Cole", title: "Account Manager", presence: "Available" },
   { id: "p-sam", name: "Sam Patel", title: "Account Manager", presence: "Away" },
-  { id: "p-devon", name: "Devon Price", title: "IT Support Specialist", presence: "Available" },
+  { id: "p-devon", name: "Devon Price", title: "IT Support Subcontractor", presence: "Available" },
   { id: "p-marcus", name: "Marcus Webb", title: "Partner, Webb & Lowe Accounting (Guest)", presence: "Offline" },
   { id: "p-lena", name: "Lena Harper", title: "Office Manager, Harper Dental (Guest)", presence: "Available" },
 ];

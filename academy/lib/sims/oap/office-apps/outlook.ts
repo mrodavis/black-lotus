@@ -9,19 +9,19 @@ import { ACCEPT, OPEN, autoRepliesStep, mentions, msg, person, recipients, signa
  */
 
 const ME = person("Casey Jordan", "casey.jordan@harborline.example.com");
-const KIM = person("Dr. Rachel Kim", "rachel.kim@harborline.example.com");
-const PATEL = person("Dr. Anil Patel", "anil.patel@harborline.example.com");
-const CHEN = person("Dr. Lisa Chen", "lisa.chen@harborline.example.com");
-const OKAFOR = person("Dr. Emeka Okafor", "emeka.okafor@harborline.example.com");
+const KIM = person("Rachel Kim", "rachel.kim@harborline.example.com");
+const PATEL = person("Anil Patel", "anil.patel@harborline.example.com");
+const CHEN = person("Lisa Chen", "lisa.chen@harborline.example.com");
+const OKAFOR = person("Emeka Okafor", "emeka.okafor@harborline.example.com");
 const MONICA = person("Monica Reyes", "monica.reyes@harborline.example.com");
 const DEREK = person("Derek Simmons", "derek.simmons@harborline.example.com");
 const PAULA = person("Paula Grant", "paula.grant@harborline.example.com");
-const NGUYEN = person("Dr. Sarah Nguyen", "sarah.nguyen@riversidefp.example.org");
+const NGUYEN = person("Sarah Nguyen", "sarah.nguyen@riversidefp.example.org");
 const BLUE = person("BlueCross Authorizations", "auth@bluecross.example.com");
 const MARSH = person("Kevin Marsh", "kevin.marsh@auditservices.example.com");
 const VENDOR = person("Jen Alvarez", "jen.alvarez@scanpro.example.com");
 const SUPPLY = person("MedLine Supply", "billing@medlinesupply.example.com");
-const MAILER = person("Medical Supply Monthly", "news@medsupplymonthly.example.com");
+const MAILER = person("Building Supply Monthly", "news@medsupplymonthly.example.com");
 const CARLOS = person("Carlos Reyes", "carlos.reyes@example.net");
 const MARIA = person("Maria Rodriguez", "maria.rodriguez@example.net");
 
@@ -35,9 +35,9 @@ function base(messages: OlMessage[], extra: Partial<OutlookDoc> = {}): Record<st
     readingPane: "Right",
     directory: [...STAFF, NGUYEN, BLUE],
     contacts: [
-      { id: "c1", name: "Dr. Sarah Nguyen", email: NGUYEN.email, company: "Riverside Family Practice", jobTitle: "Physician" },
-      { id: "c2", name: "Maria Rodriguez", email: MARIA.email, company: "Patient" },
-      { id: "c3", name: "Carlos Reyes", email: CARLOS.email, company: "Patient" },
+      { id: "c1", name: "Sarah Nguyen", email: NGUYEN.email, company: "Riverside Family Practice", jobTitle: "Estimator" },
+      { id: "c2", name: "Maria Rodriguez", email: MARIA.email, company: "Customer" },
+      { id: "c3", name: "Carlos Reyes", email: CARLOS.email, company: "Customer" },
     ],
     messages,
     ...extra,
@@ -45,9 +45,9 @@ function base(messages: OlMessage[], extra: Partial<OutlookDoc> = {}): Record<st
 }
 
 const CLINIC_EVENTS: OlEvent[] = [
-  { id: "e1", title: "Patient appointments (Raj Patel)", start: "2026-10-22T13:00", end: "2026-10-22T15:00", showAs: "Busy" },
+  { id: "e1", title: "Customer appointments (Raj Patel)", start: "2026-10-22T13:00", end: "2026-10-22T15:00", showAs: "Busy" },
   { id: "e2", title: "Front desk opening", start: "2026-10-20T08:00", end: "2026-10-20T08:30", recurrence: { freq: "daily", weekdays: true } },
-  { id: "e3", title: "Provider Huddle", start: "2026-10-19T12:00", end: "2026-10-19T12:30", meeting: true, organizer: MONICA, required: [ME, PATEL, CHEN, OKAFOR], recurrence: { freq: "weekly", days: [1] }, location: "Break Room", response: "Accepted" },
+  { id: "e3", title: "Estimator Huddle", start: "2026-10-19T12:00", end: "2026-10-19T12:30", meeting: true, organizer: MONICA, required: [ME, PATEL, CHEN, OKAFOR], recurrence: { freq: "weekly", days: [1] }, location: "Break Room", response: "Accepted" },
   { id: "e4", title: "Lunch and Learn: HIPAA refresher", start: "2026-10-22T12:00", end: "2026-10-22T13:00", location: "Conference Room B" },
 ];
 
@@ -59,7 +59,7 @@ export const outlookSims: Record<string, SimDefinition[]> = {
       app: "outlook",
       title: "Set up Outlook for the Harborline front desk",
       scenario:
-        "It is your first morning managing communications at Harborline Builders. Before the first patient message needs an answer, set up the window so you can scan email fast, create the company's two signatures, and find your way between Mail and Calendar.",
+        "It is your first morning managing communications at Harborline Builders. Before the first customer message needs an answer, set up the window so you can scan email fast, create the company's two signatures, and find your way between Mail and Calendar.",
       fileName: "Inbox",
       minutes: 7,
       initial: base(
@@ -67,7 +67,7 @@ export const outlookSims: Record<string, SimDefinition[]> = {
           msg("m1", MONICA, "Welcome aboard", "Hi Casey,\n\nWelcome to Harborline! Please set up your External and Internal signatures this morning. The practice address is 123 Lakeview Drive, Suite 200.\n\nMonica", "2026-10-20T08:02", { to: [ME] }),
           msg("m2", DEREK, "Billing calendar for November", "Casey, the November billing calendar is posted in the shared drive.", "2026-10-20T07:41", { to: [ME], read: true }),
           msg("m3", person("Harborline IT", "it@harborline.example.com"), "Harborline staff portal password reset", "Your staff portal password reset link is ready. It expires at 5:00 PM today.", "2026-10-20T07:30", { to: [ME], other: true }),
-          msg("m4", MAILER, "Medical Supply Monthly: October deals", "Save on exam table paper and gloves this month.", "2026-10-19T06:00", { to: [ME], other: true }),
+          msg("m4", MAILER, "Building Supply Monthly: October deals", "Save on rosin paper and gloves this month.", "2026-10-19T06:00", { to: [ME], other: true }),
         ],
         { readingPane: "Bottom", focused: false, events: CLINIC_EVENTS },
       ),
@@ -140,64 +140,64 @@ export const outlookSims: Record<string, SimDefinition[]> = {
       app: "outlook",
       title: "Compose with the right fields: To, Cc, Bcc, and attachments",
       scenario:
-        "It is 9:00 AM at Harborline Builders. A referring physician is waiting on a records request, the flu clinic reminder has to go to fifty patients without exposing their addresses, and two messages need the right people in the loop.",
+        "It is 9:00 AM at Harborline Builders. A referring estimator is waiting on a records request, the estimate day reminder has to go to fifty customers without exposing their addresses, and two messages need the right people in the loop.",
       fileName: "Inbox",
       minutes: 7,
       initial: base(
         [
-          msg("m1", BLUE, "Prior authorization approved: Rodriguez", "Prior authorization #PA-77120 for Maria Rodriguez is approved through 01/31/2027.", "2026-10-20T08:44", { to: [ME], external: true }),
-          msg("m2", PATEL, "Lab results needed today", "Casey, are the Henderson lab results in the chart yet? I need them before my 11:00 AM.\n\nRaj Patel", "2026-10-20T09:05", { to: [ME] }),
-          msg("m3", MONICA, "Flu clinic reminder", "Please send the flu clinic reminder to the Flu Clinic Patients group today. Do not let patients see each other's addresses.", "2026-10-20T08:15", { to: [ME], read: true }),
+          msg("m1", BLUE, "Permit approval approved: Rodriguez", "Permit approval #PA-77120 for Maria Rodriguez is approved through 01/31/2027.", "2026-10-20T08:44", { to: [ME], external: true }),
+          msg("m2", PATEL, "Inspection results needed today", "Casey, are the Henderson inspection results in the chart yet? I need them before my 11:00 AM.\n\nRaj Patel", "2026-10-20T09:05", { to: [ME] }),
+          msg("m3", MONICA, "Estimate day reminder", "Please send the estimate day reminder to the Estimate Day Customers group today. Do not let customers see each other's addresses.", "2026-10-20T08:15", { to: [ME], read: true }),
         ],
         {
-          files: [{ name: "Referral Request Form.docx", size: "44 KB" }, { name: "Referral Request Form OLD.docx", size: "40 KB" }, { name: "Scan0042.pdf", size: "220 KB" }],
-          groups: [{ id: "g1", name: "Flu Clinic Patients", members: [MARIA.email, CARLOS.email, "james.whitfield@example.net", "ana.silva@example.net"] }],
+          files: [{ name: "Work order Request Form.docx", size: "44 KB" }, { name: "Work order Request Form OLD.docx", size: "40 KB" }, { name: "Scan0042.pdf", size: "220 KB" }],
+          groups: [{ id: "g1", name: "Estimate Day Customers", members: [MARIA.email, CARLOS.email, "james.whitfield@example.net", "ana.silva@example.net"] }],
         },
       ),
       tasks: [
         {
           instruction:
-            'Create a new message to Dr. Sarah Nguyen. Attach "Referral Request Form.docx", use the subject "Referral Follow-Up: Records Request for James Whitfield", and begin with "Dear Dr. Nguyen, I am writing to request the medical records for James Whitfield before his November 12 procedure." Then send it.',
-          hint: "Home tab › New Email (Ctrl+N) › Message tab › Attach File › Browse This PC... › Referral Request Form.docx › Insert. Fill in To, Subject, and the text, then click Send.",
+            'Create a new message to Sarah Nguyen. Attach "Work order Request Form.docx", use the subject "Work order Follow-Up: Records Request for James Whitfield", and begin with "Dear Sarah Nguyen, I am writing to request the job files for James Whitfield before his November 12 procedure." Then send it.',
+          hint: "Home tab › New Email (Ctrl+N) › Message tab › Attach File › Browse This PC... › Work order Request Form.docx › Insert. Fill in To, Subject, and the text, then click Send.",
           steps: [
             OPEN.email,
-            { action: { kind: "dialog", id: "attachFile", values: { file: "Referral Request Form.docx" } } },
+            { action: { kind: "dialog", id: "attachFile", values: { file: "Work order Request Form.docx" } } },
             { action: { kind: "type", target: "compose.to", value: recipients(NGUYEN.email) } },
-            { action: { kind: "type", target: "compose.subject", value: "Referral Follow-Up: Records Request for James Whitfield" } },
-            mentions("compose.body", "Dear Dr. Nguyen, I am writing to request the medical records for James Whitfield before his November 12 procedure.", ["Dear Dr. Nguyen", "medical records", "November 12"]),
+            { action: { kind: "type", target: "compose.subject", value: "Work order Follow-Up: Records Request for James Whitfield" } },
+            mentions("compose.body", "Dear Sarah Nguyen, I am writing to request the job files for James Whitfield before his November 12 procedure.", ["Dear Sarah Nguyen", "job files", "November 12"]),
             { action: { kind: "command", id: "compose.send" } },
           ],
         },
         {
           instruction:
-            'Send the flu clinic reminder so patients cannot see each other\'s addresses: To yourself, the "Flu Clinic Patients" contact group in Bcc, subject "Reminder: Flu Shot Clinic on Saturday, October 24", and the text "Walk-ins are welcome from 9:00 AM to 12:00 PM."',
+            'Send the estimate day reminder so customers cannot see each other\'s addresses: To yourself, the "Estimate Day Customers" contact group in Bcc, subject "Reminder: Estimate Day on Saturday, October 24", and the text "Walk-ins are welcome from 9:00 AM to 12:00 PM."',
           hint: "New Email › Options tab › Show Fields › Bcc. Put your own address in To and the group in Bcc, type the subject and text, then click Send.",
           steps: [
             OPEN.email,
             { action: { kind: "type", target: "compose.to", value: recipients(ME.email) } },
-            { action: { kind: "type", target: "compose.bcc", value: recipients("Flu Clinic Patients") } },
-            { action: { kind: "type", target: "compose.subject", value: "Reminder: Flu Shot Clinic on Saturday, October 24" } },
+            { action: { kind: "type", target: "compose.bcc", value: recipients("Estimate Day Customers") } },
+            { action: { kind: "type", target: "compose.subject", value: "Reminder: Estimate Day on Saturday, October 24" } },
             mentions("compose.body", "Walk-ins are welcome from 9:00 AM to 12:00 PM.", ["Walk-ins are welcome"]),
             { action: { kind: "command", id: "compose.send" } },
           ],
         },
         {
-          instruction: 'Forward "Prior authorization approved: Rodriguez" to Derek Simmons, the billing coordinator, with the note "Derek, please file this approval with the claim."',
+          instruction: 'Forward "Permit approval approved: Rodriguez" to Derek Simmons, the billing coordinator, with the note "Derek, please file this approval with the claim."',
           hint: "Select the message › Home tab › Respond group › Forward (Ctrl+F) › type Derek in To › type the note › Send.",
           steps: [
-            { action: { kind: "command", id: "mail.forward" }, requires: { selection: "msg:m1" }, selectHint: "Select the BlueCross message \"Prior authorization approved: Rodriguez\" first." },
+            { action: { kind: "command", id: "mail.forward" }, requires: { selection: "msg:m1" }, selectHint: "Select the BlueCross message \"Permit approval approved: Rodriguez\" first." },
             { action: { kind: "type", target: "compose.to", value: recipients(DEREK.email) } },
             mentions("compose.body", "Derek, please file this approval with the claim.", ["file this approval"]),
             { action: { kind: "command", id: "compose.send" } },
           ],
         },
         {
-          instruction: 'Raj Patel needs an answer before his 11:00 AM. Reply to "Lab results needed today" with "The Henderson lab results are in the chart now.", and mark your reply High Importance.',
+          instruction: 'Raj Patel needs an answer before his 11:00 AM. Reply to "Inspection results needed today" with "The Henderson inspection results are in the chart now.", and mark your reply High Importance.',
           hint: "Select the message › Reply (Ctrl+R) › Message tab › Tags group › High Importance › type the text › Send. Save High Importance for messages that really are urgent.",
           steps: [
-            { action: { kind: "command", id: "mail.reply" }, requires: { selection: "msg:m2" }, selectHint: "Select Raj Patel's message \"Lab results needed today\" first." },
+            { action: { kind: "command", id: "mail.reply" }, requires: { selection: "msg:m2" }, selectHint: "Select Raj Patel's message \"Inspection results needed today\" first." },
             { action: { kind: "command", id: "message.importanceHigh" } },
-            mentions("compose.body", "The Henderson lab results are in the chart now.", ["lab results are in the chart"]),
+            mentions("compose.body", "The Henderson inspection results are in the chart now.", ["inspection results are in the chart"]),
             { action: { kind: "command", id: "compose.send" } },
           ],
         },
@@ -217,7 +217,7 @@ export const outlookSims: Record<string, SimDefinition[]> = {
           msg("m2", BLUE, "Authorization request received: Silva", "We received your authorization request for Ana Silva. A decision is due in 3 business days.", "2026-10-20T08:20", { to: [ME], external: true }),
           msg("m3", BLUE, "Auth Request update: Whitfield", "The authorization for James Whitfield needs additional documentation.", "2026-10-20T07:45", { to: [ME], external: true }),
           msg("m4", SUPPLY, "Supply invoice due Friday", "Invoice #2231 for $1,284.50 is due Friday, October 23.", "2026-10-20T07:10", { to: [ME], external: true, attachments: [{ name: "Invoice_2231.pdf", size: "96 KB" }] }),
-          msg("m5", MAILER, "Medical Supply Monthly: October deals", "Save on exam table paper and gloves this month.", "2026-10-20T06:00", { to: [ME] }),
+          msg("m5", MAILER, "Building Supply Monthly: October deals", "Save on rosin paper and gloves this month.", "2026-10-20T06:00", { to: [ME] }),
           msg("m6", MARIA, "RE: Appointment request for next week", "Thursday at 10:00 AM works for me. Thank you!", "2026-10-19T17:30", { to: [ME], conversation: "maria-appt", external: true }),
           msg("m7", MARIA, "Appointment request for next week", "Can I come in next week for my blood pressure check?", "2026-10-19T10:02", { to: [ME], conversation: "maria-appt", external: true, read: true }),
         ],
@@ -267,7 +267,7 @@ export const outlookSims: Record<string, SimDefinition[]> = {
           steps: [{ action: { kind: "command", id: "view.conversations" } }],
         },
         {
-          instruction: 'Delete the newsletter "Medical Supply Monthly: October deals".',
+          instruction: 'Delete the newsletter "Building Supply Monthly: October deals".',
           hint: "Select the message and press Delete, or Home tab › Delete group › Delete.",
           steps: [{ action: { kind: "command", id: "item.delete" }, requires: { selection: "msg:m5" }, selectHint: "Select the newsletter first." }],
         },
@@ -280,9 +280,9 @@ export const outlookSims: Record<string, SimDefinition[]> = {
     {
       id: "oa-m6-calendar-meetings-outlook-1",
       app: "outlook",
-      title: "Schedule the providers' meeting with the Scheduling Assistant",
+      title: "Schedule the estimators' meeting with the Scheduling Assistant",
       scenario:
-        "Your supervisor is traveling and you are running the clinic schedule. Set up the weekly supply reminder, find a time when all three providers are free next Tuesday, and answer two meeting requests waiting in the Inbox.",
+        "Your supervisor is traveling and you are running the estimate day schedule. Set up the weekly supply reminder, find a time when all three estimators are free next Tuesday, and answer two meeting requests waiting in the Inbox.",
       fileName: "Calendar",
       minutes: 8,
       initial: base(
@@ -292,10 +292,10 @@ export const outlookSims: Record<string, SimDefinition[]> = {
             external: true,
             invite: { title: "Insurance audit preparation", start: "2026-10-21T10:00", end: "2026-10-21T10:30", location: "Microsoft Teams Meeting", organizer: MARSH, required: [ME], teams: true },
           }),
-          msg("m2", VENDOR, "Vendor demo: new EHR scanner", "We would love to show the team our new document scanner.", "2026-10-20T07:40", {
+          msg("m2", VENDOR, "Vendor demo: new JobTrack scanner", "We would love to show the team our new document scanner.", "2026-10-20T07:40", {
             to: [ME],
             external: true,
-            invite: { title: "Vendor demo: new EHR scanner", start: "2026-10-22T13:30", end: "2026-10-22T14:00", location: "Front Office", organizer: VENDOR, required: [ME] },
+            invite: { title: "Vendor demo: new JobTrack scanner", start: "2026-10-22T13:30", end: "2026-10-22T14:00", location: "Front Office", organizer: VENDOR, required: [ME] },
           }),
         ],
         {
@@ -327,14 +327,14 @@ export const outlookSims: Record<string, SimDefinition[]> = {
         },
         {
           instruction:
-            'Schedule a meeting titled "Monthly Provider Staff Meeting" in "Conference Room A" on Tuesday, October 27. Invite Raj Patel, Dr. Chen, and Denise Okafor as required and Monica Reyes as optional. Add the agenda "1. Patient volume 2. Flu clinic staffing". Use the Scheduling Assistant to choose the first 30-minute time when all three providers are free, then send it.',
-          hint: "Home tab › New Meeting. Add the doctors in Required and Monica in Optional. Click Scheduling Assistant to see busy times, click the first open half hour (or a Suggested time with no conflicts), then go back to Meeting, type the title, location, and agenda, and click Send.",
+            'Schedule a meeting titled "Monthly Estimator Staff Meeting" in "Conference Room A" on Tuesday, October 27. Invite Raj Patel, Sarah Chen, and Denise Okafor as required and Monica Reyes as optional. Add the agenda "1. Customer volume 2. Estimate day staffing". Use the Scheduling Assistant to choose the first 30-minute time when all three estimators are free, then send it.',
+          hint: "Home tab › New Meeting. Add the estimators in Required and Monica in Optional. Click Scheduling Assistant to see busy times, click the first open half hour (or a Suggested time with no conflicts), then go back to Meeting, type the title, location, and agenda, and click Send.",
           steps: [
             OPEN.meeting,
             { action: { kind: "type", target: "event.required", value: recipients(PATEL.email, CHEN.email, OKAFOR.email) } },
             { action: { kind: "type", target: "event.optional", value: recipients(MONICA.email) } },
-            mentions("event.body", "1. Patient volume 2. Flu clinic staffing", ["Patient volume", "Flu clinic staffing"]),
-            { action: { kind: "dialog", id: "event.save", values: { title: "Monthly Provider Staff Meeting", location: "Conference Room A", startDate: "10/27/2026", startTime: "10:00 AM", endTime: "10:30 AM" } } },
+            mentions("event.body", "1. Customer volume 2. Estimate day staffing", ["Customer volume", "Estimate day staffing"]),
+            { action: { kind: "dialog", id: "event.save", values: { title: "Monthly Estimator Staff Meeting", location: "Conference Room A", startDate: "10/27/2026", startTime: "10:00 AM", endTime: "10:30 AM" } } },
           ],
         },
         {
@@ -343,10 +343,10 @@ export const outlookSims: Record<string, SimDefinition[]> = {
           steps: [{ action: { kind: "command", id: "invite.respond", value: ACCEPT }, requires: { selection: "msg:m1" }, selectHint: "Open Mail and select the meeting request \"Insurance audit preparation\" first." }],
         },
         {
-          instruction: 'The request "Vendor demo: new EHR scanner" conflicts with Raj Patel\'s patient block. Tentatively accept it and propose 3:00 PM to 3:30 PM the same day instead, then send the proposal.',
+          instruction: 'The request "Vendor demo: new JobTrack scanner" conflicts with Raj Patel\'s customer block. Tentatively accept it and propose 3:00 PM to 3:30 PM the same day instead, then send the proposal.',
           hint: "Select the request › Propose New Time › Tentative and Propose New Time... › set 3:00 PM to 3:30 PM › Propose Time › Send.",
           steps: [
-            { action: { kind: "dialog", id: "proposeTime", values: { start: "3:00 PM", end: "3:30 PM" } }, requires: { selection: "msg:m2" }, selectHint: "Select the meeting request \"Vendor demo: new EHR scanner\" first." },
+            { action: { kind: "dialog", id: "proposeTime", values: { start: "3:00 PM", end: "3:30 PM" } }, requires: { selection: "msg:m2" }, selectHint: "Select the meeting request \"Vendor demo: new JobTrack scanner\" first." },
             { action: { kind: "command", id: "compose.send" } },
           ],
         },
@@ -405,9 +405,9 @@ export const outlookSims: Record<string, SimDefinition[]> = {
           ],
         },
         {
-          instruction: 'Monday, October 26 is a holiday. Delete only that day\'s occurrence of the weekly "Provider Huddle" and keep the rest of the series.',
-          hint: "Click the October 26 Provider Huddle › Meeting Occurrence tab › Delete › Delete Occurrence (or press Delete and choose Delete this occurrence).",
-          steps: [{ action: { kind: "command", id: "item.delete", value: "Delete Occurrence" }, requires: { selection: "evt:e3@2026-10-26" }, selectHint: "Click the Provider Huddle on Monday, October 26 first." }],
+          instruction: 'Monday, October 26 is a holiday. Delete only that day\'s occurrence of the weekly "Estimator Huddle" and keep the rest of the series.',
+          hint: "Click the October 26 Estimator Huddle › Meeting Occurrence tab › Delete › Delete Occurrence (or press Delete and choose Delete this occurrence).",
+          steps: [{ action: { kind: "command", id: "item.delete", value: "Delete Occurrence" }, requires: { selection: "evt:e3@2026-10-26" }, selectHint: "Click the Estimator Huddle on Monday, October 26 first." }],
         },
         {
           instruction:
@@ -431,7 +431,7 @@ export const outlookSims: Record<string, SimDefinition[]> = {
       app: "outlook",
       title: "Deliver the monthly operations package from Outlook",
       scenario:
-        "The Word report and PowerPoint summary are finished, and the Excel dashboard lives on OneDrive. Your last steps happen in Outlook: send the package to the physician owner with the right attachments and a link, share your calendar, and set up the review meeting with an agenda.",
+        "The Word report and PowerPoint summary are finished, and the Excel dashboard lives on OneDrive. Your last steps happen in Outlook: send the package to the estimator owner with the right attachments and a link, share your calendar, and set up the review meeting with an agenda.",
       fileName: "Inbox",
       minutes: 7,
       initial: base([msg("m1", KIM, "Operations package", "Casey, please send me the May operations package and set up 30 minutes to review it with Monica next week.", "2026-10-20T08:12", { to: [ME] })], {
@@ -447,7 +447,7 @@ export const outlookSims: Record<string, SimDefinition[]> = {
       tasks: [
         {
           instruction:
-            'Start a new message to Dr. Rachel Kim and attach the PDF "Monthly Report - May 2026 - Harborline Builders.pdf" and the PowerPoint "Monthly Summary - May 2026 - Harborline Builders.pptx". Do not send it yet.',
+            'Start a new message to Rachel Kim and attach the PDF "Monthly Report - May 2026 - Harborline Builders.pdf" and the PowerPoint "Monthly Summary - May 2026 - Harborline Builders.pptx". Do not send it yet.',
           hint: "Home tab › New Email › Message tab › Include group › Attach File › Browse This PC... › pick the PDF › Insert. Repeat for the PowerPoint.",
           anyOrder: true,
           steps: [
@@ -457,30 +457,30 @@ export const outlookSims: Record<string, SimDefinition[]> = {
           ],
         },
         {
-          instruction: 'Add the Excel dashboard "Expense Dashboard - May 2026.xlsx" from OneDrive as a share link, not a copy, so Dr. Kim always sees the current numbers.',
+          instruction: 'Add the Excel dashboard "Expense Dashboard - May 2026.xlsx" from OneDrive as a share link, not a copy, so Rachel Kim always sees the current numbers.',
           hint: "Message tab › Attach File › Browse Web Locations... › Expense Dashboard - May 2026.xlsx › How do you want to attach this file? Share link › Insert.",
           steps: [{ action: { kind: "dialog", id: "attachFile", values: { file: "Expense Dashboard - May 2026.xlsx", attachAs: "Share link" } } }],
         },
         {
           instruction:
-            'Finish the message: To Dr. Rachel Kim, subject "Monthly Operations Report: May 2026, Please Review Before June 1", and the text "Dear Dr. Kim, the May report and summary slides are attached, and the live expense dashboard is linked." Then send it.',
-          hint: "Type Dr. Kim's name in To and pick her, type the subject and the text, and click Send.",
+            'Finish the message: To Rachel Kim, subject "Monthly Operations Report: May 2026, Please Review Before June 1", and the text "Dear Rachel Kim, the May report and summary slides are attached, and the live expense dashboard is linked." Then send it.',
+          hint: "Type Rachel Kim's name in To and pick her, type the subject and the text, and click Send.",
           steps: [
             { action: { kind: "type", target: "compose.to", value: recipients(KIM.email) } },
             { action: { kind: "type", target: "compose.subject", value: "Monthly Operations Report: May 2026, Please Review Before June 1" } },
-            mentions("compose.body", "Dear Dr. Kim, the May report and summary slides are attached, and the live expense dashboard is linked.", ["Dear Dr. Kim", "attached", "dashboard"]),
+            mentions("compose.body", "Dear Rachel Kim, the May report and summary slides are attached, and the live expense dashboard is linked.", ["Dear Rachel Kim", "attached", "dashboard"]),
             { action: { kind: "command", id: "compose.send" } },
           ],
         },
         {
-          instruction: "Share your calendar with Dr. Rachel Kim so she can see titles and locations of your appointments.",
+          instruction: "Share your calendar with Rachel Kim so she can see titles and locations of your appointments.",
           hint: "Calendar (Ctrl+2) › Home tab › Share group › Share Calendar › type rachel.kim@harborline.example.com › Permission: Can view titles and locations › OK.",
-          steps: [{ action: { kind: "dialog", id: "shareCalendar", values: { person: [KIM.email, "Dr. Rachel Kim"], permission: "Can view titles and locations" } } }],
+          steps: [{ action: { kind: "dialog", id: "shareCalendar", values: { person: [KIM.email, "Rachel Kim"], permission: "Can view titles and locations" } } }],
         },
         {
           instruction:
-            'Send a meeting titled "May Operations Report Review" to Dr. Kim and Monica Reyes on Tuesday, October 27 from 2:00 PM to 2:30 PM in "Conference Room A", with the agenda "1. Expense trends 2. June priorities".',
-          hint: "Calendar › Home tab › New Meeting › Required: Dr. Rachel Kim; Monica Reyes › title, location, date, and times › type the agenda › Send. The Scheduling Assistant shows that 2:00 PM is open for both.",
+            'Send a meeting titled "May Operations Report Review" to Rachel Kim and Monica Reyes on Tuesday, October 27 from 2:00 PM to 2:30 PM in "Conference Room A", with the agenda "1. Expense trends 2. June priorities".',
+          hint: "Calendar › Home tab › New Meeting › Required: Rachel Kim; Monica Reyes › title, location, date, and times › type the agenda › Send. The Scheduling Assistant shows that 2:00 PM is open for both.",
           steps: [
             OPEN.meeting,
             { action: { kind: "type", target: "event.required", value: recipients(KIM.email, MONICA.email) } },
@@ -499,13 +499,13 @@ export const outlookSims: Record<string, SimDefinition[]> = {
       app: "outlook",
       title: "Capstone: report email, review meeting, and a Quick Step",
       scenario:
-        "The clinic director, Dr. Kim, asked for the monthly appointment activity report, a review meeting next Thursday, and a way to file her replies automatically. The Excel, Word, and PowerPoint files are done. Finish the Outlook side of the workflow.",
+        "The office director, Rachel Kim, asked for the monthly appointment activity report, a review meeting next Thursday, and a way to file her replies automatically. The Excel, Word, and PowerPoint files are done. Finish the Outlook side of the workflow.",
       fileName: "Inbox",
       minutes: 8,
       initial: base(
         [
           msg("m1", KIM, "Appointment activity report", "Casey, please send the May appointment activity report and book 45 minutes with me next Thursday morning.", "2026-10-20T08:12", { to: [ME] }),
-          msg("m2", KIM, "RE: Appointment activity report", "Thanks Casey. I will review it before Thursday.\n\nDr. Kim", "2026-10-19T17:22", { to: [ME] }),
+          msg("m2", KIM, "RE: Appointment activity report", "Thanks Casey. I will review it before Thursday.\n\nRachel Kim", "2026-10-19T17:22", { to: [ME] }),
         ],
         {
           files: [
@@ -530,23 +530,23 @@ export const outlookSims: Record<string, SimDefinition[]> = {
         },
         {
           instruction:
-            'Address the message to Dr. Rachel Kim, use the subject "May 2026 Appointment Activity Report: Please Review Before Thursday", type "Dear Dr. Kim, the May report and summary slides are attached for your review.", and send it.',
-          hint: "Type Dr. Kim in To and pick her, type the subject and the text, and click Send. Leave Importance at Normal.",
+            'Address the message to Rachel Kim, use the subject "May 2026 Appointment Activity Report: Please Review Before Thursday", type "Dear Rachel Kim, the May report and summary slides are attached for your review.", and send it.',
+          hint: "Type Rachel Kim in To and pick her, type the subject and the text, and click Send. Leave Importance at Normal.",
           steps: [
             { action: { kind: "type", target: "compose.to", value: recipients(KIM.email) } },
             { action: { kind: "type", target: "compose.subject", value: "May 2026 Appointment Activity Report: Please Review Before Thursday" } },
-            mentions("compose.body", "Dear Dr. Kim, the May report and summary slides are attached for your review.", ["Dear Dr. Kim", "attached"]),
+            mentions("compose.body", "Dear Rachel Kim, the May report and summary slides are attached for your review.", ["Dear Rachel Kim", "attached"]),
             { action: { kind: "command", id: "compose.send" } },
           ],
         },
         {
           instruction:
-            'Create a 45-minute meeting titled "Monthly Activity Report Review - May 2026" with Dr. Kim next Thursday, October 29, at 10:00 AM with a 15-minute reminder and the agenda "1. Volume by provider 2. Revenue 3. June goals". Check the Scheduling Assistant first, then send it.',
-          hint: "Calendar › New Meeting › Required: Dr. Rachel Kim › Scheduling Assistant shows 10:00 AM is open › title › Start 10/29/2026 10:00 AM, End 10:45 AM › Reminder: 15 minutes › agenda › Send.",
+            'Create a 45-minute meeting titled "Monthly Activity Report Review - May 2026" with Rachel Kim next Thursday, October 29, at 10:00 AM with a 15-minute reminder and the agenda "1. Volume by estimator 2. Revenue 3. June goals". Check the Scheduling Assistant first, then send it.',
+          hint: "Calendar › New Meeting › Required: Rachel Kim › Scheduling Assistant shows 10:00 AM is open › title › Start 10/29/2026 10:00 AM, End 10:45 AM › Reminder: 15 minutes › agenda › Send.",
           steps: [
             OPEN.meeting,
             { action: { kind: "type", target: "event.required", value: recipients(KIM.email) } },
-            mentions("event.body", "1. Volume by provider 2. Revenue 3. June goals", ["Volume by provider", "Revenue", "June goals"]),
+            mentions("event.body", "1. Volume by estimator 2. Revenue 3. June goals", ["Volume by estimator", "Revenue", "June goals"]),
             { action: { kind: "dialog", id: "event.save", values: { title: "Monthly Activity Report Review - May 2026", startDate: "10/29/2026", startTime: "10:00 AM", endTime: "10:45 AM", reminder: "15 minutes" } } },
           ],
         },
@@ -569,9 +569,9 @@ export const outlookSims: Record<string, SimDefinition[]> = {
           ],
         },
         {
-          instruction: 'Run the File Director Reply Quick Step on Dr. Kim\'s message "RE: Appointment activity report".',
+          instruction: 'Run the File Director Reply Quick Step on Rachel Kim\'s message "RE: Appointment activity report".',
           hint: "Right-click the message › Quick Steps › File Director Reply.",
-          steps: [{ action: { kind: "command", id: "home.quickStep", value: "File Director Reply" }, requires: { selection: "msg:m2" }, selectHint: "Select Dr. Kim's reply \"RE: Appointment activity report\" first." }],
+          steps: [{ action: { kind: "command", id: "home.quickStep", value: "File Director Reply" }, requires: { selection: "msg:m2" }, selectHint: "Select Rachel Kim's reply \"RE: Appointment activity report\" first." }],
         },
       ],
     },

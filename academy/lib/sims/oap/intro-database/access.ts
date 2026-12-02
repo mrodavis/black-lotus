@@ -28,7 +28,7 @@ import {
   typed,
   viewSwitch,
 } from "@/components/sim/apps/access/simkit";
-import { appointments, apptRelationships, patients, patientsReg, PHONE_MASK, providers, providersP, supplies } from "@/lib/sims/access/harborline";
+import { appointments, apptRelationships, customers, customersReg, PHONE_MASK, estimators, estimatorsP, supplies } from "@/lib/sims/access/harborline";
 
 /*
  * Introduction to Database Management: practice sims in the Access engine.
@@ -43,9 +43,9 @@ const SAVE_HINT = "Press Ctrl+S (or File › Save), type the name in the Save As
 /* Module 1                                                            */
 /* ------------------------------------------------------------------ */
 
-/** Patients before clean-up: no primary key yet, and DateOfBirth stored as text. */
-function patientsUnkeyed(): AccTable {
-  const p = patients();
+/** Customers before clean-up: no primary key yet, and DateOfBirth stored as text. */
+function customersUnkeyed(): AccTable {
+  const p = customers();
   p.pk = [];
   const dob = p.fields.find((f) => f.name === "DateOfBirth")!;
   dob.type = "Short Text";
@@ -58,20 +58,20 @@ function patientsUnkeyed(): AccTable {
   return p;
 }
 
-const conceptPatients = patientsUnkeyed();
+const conceptCustomers = customersUnkeyed();
 
 const APPT_LOG = [
-  ["PatientName", "Phone", "ApptDate", "Provider", "VisitType", "Copay"],
-  ["Rodriguez, Maria", "(718) 555-0142", "10/21/2026", "Walsh", "Annual Physical", 25],
-  ["Thompson, James", "(347) 555-0177", "10/21/2026", "Rivera", "Follow-Up", 40],
-  ["Nguyen, Linh", "(718) 555-0103", "10/22/2026", "Walsh", "Sick Visit", 0],
-  ["Patel, Priya", "(917) 555-0188", "10/22/2026", "Chen", "Consultation", 50],
-  ["Delgado, Rosa", "(718) 555-0121", "10/23/2026", "Rivera", "Follow-Up", 0],
-  ["Kim, Daniel", "(646) 555-0135", "10/23/2026", "Okafor", "New Patient", 30],
-  ["Haddad, Omar", "(347) 555-0110", "10/26/2026", "Walsh", "Sick Visit", 40],
-  ["Fischer, Anna", "(718) 555-0199", "10/26/2026", "Chen", "Follow-Up", 0],
-  ["Mensah, Kwame", "(929) 555-0156", "10/27/2026", "Rivera", "Annual Physical", 25],
-  ["Rodriguez, Maria", "(718) 555-0142", "10/28/2026", "Walsh", "Follow-Up", 25],
+  ["CustomerName", "Phone", "ApptDate", "Estimator", "VisitType", "TripFee"],
+  ["Rodriguez, Maria", "(516) 555-0142", "10/21/2026", "Walsh", "Yearly Checkup", 25],
+  ["Thompson, James", "(516) 555-0177", "10/21/2026", "Rivera", "Follow-Up", 40],
+  ["Nguyen, Linh", "(516) 555-0103", "10/22/2026", "Walsh", "Repair Call", 0],
+  ["Patel, Priya", "(516) 555-0188", "10/22/2026", "Chen", "Design Consult", 50],
+  ["Delgado, Rosa", "(516) 555-0121", "10/23/2026", "Rivera", "Follow-Up", 0],
+  ["Kim, Daniel", "(516) 555-0135", "10/23/2026", "Okafor", "New Customer", 30],
+  ["Haddad, Omar", "(516) 555-0110", "10/26/2026", "Walsh", "Repair Call", 40],
+  ["Fischer, Anna", "(516) 555-0199", "10/26/2026", "Chen", "Follow-Up", 0],
+  ["Mensah, Kwame", "(516) 555-0156", "10/27/2026", "Rivera", "Yearly Checkup", 25],
+  ["Rodriguez, Maria", "(516) 555-0142", "10/28/2026", "Walsh", "Follow-Up", 25],
 ];
 /** Selection keys for a field of the table the import creates (r1..r10). */
 const importedField = (field: string) => [`field:Appointments.${field}`, `col:Appointments.${field}`, ...APPT_LOG.slice(1).map((_, i) => `cell:Appointments.r${i + 1}.${field}`)];
@@ -81,39 +81,39 @@ const module1: Record<string, SimDefinition[]> = {
     {
       id: "access-id-m1-database-concepts-1",
       app: "access",
-      title: "Tour the patient database",
+      title: "Tour the customer database",
       scenario:
-        "Harborline Builders moved its paper patient charts into Access. Before the front desk starts using it, you check that the Patients table is sorted, keyed, typed correctly, and linked to Appointments the way a well-built database should be.",
+        "Harborline Builders moved its paper customer charts into Access. Before the front desk starts using it, you check that the Customers table is sorted, keyed, typed correctly, and linked to Appointments the way a well-built database should be.",
       fileName: "Harborline_Practice.accdb",
       minutes: 7,
-      initial: accessDoc({ tables: [conceptPatients, appointments(), providers()] }),
+      initial: accessDoc({ tables: [conceptCustomers, appointments(), estimators()] }),
       tasks: [
         {
-          instruction: "Open the Patients table and sort its records by LastName from A to Z.",
-          hint: "Double-click Patients in the Navigation Pane. Click any cell in the LastName column, then Home › Sort & Filter › Ascending.",
+          instruction: "Open the Customers table and sort its records by LastName from A to Z.",
+          hint: "Double-click Customers in the Navigation Pane. Click any cell in the LastName column, then Home › Sort & Filter › Ascending.",
           steps: [
-            openObj("table", "Patients"),
-            cmd("home.sortAsc", undefined, { requires: { selection: colSel(conceptPatients, "LastName") }, selectHint: "Click a cell in the LastName column first." }),
+            openObj("table", "Customers"),
+            cmd("home.sortAsc", undefined, { requires: { selection: colSel(conceptCustomers, "LastName") }, selectHint: "Click a cell in the LastName column first." }),
           ],
         },
         {
-          instruction: "Select the whole record for the patient Maria Rodriguez.",
+          instruction: "Select the whole record for the customer Maria Rodriguez.",
           hint: "Click the gray record selector at the far left of Maria Rodriguez's row. The whole record highlights.",
-          steps: [{ action: { kind: "select", target: [`row:Patients.${rowOf(conceptPatients, "LastName", "Rodriguez")}`] } }],
+          steps: [{ action: { kind: "select", target: [`row:Customers.${rowOf(conceptCustomers, "LastName", "Rodriguez")}`] } }],
         },
         {
-          instruction: "Switch the Patients table to Design View and set PatientID as the table's primary key.",
-          hint: "Home › Views › View › Design View. Click the PatientID row selector, then Table Design › Tools › Primary Key.",
+          instruction: "Switch the Customers table to Design View and set CustomerID as the table's primary key.",
+          hint: "Home › Views › View › Design View. Click the CustomerID row selector, then Table Design › Tools › Primary Key.",
           steps: [
             viewSwitch("Design View"),
-            cmd("design.primaryKey", undefined, { requires: { selection: designField("Patients", "PatientID") }, selectHint: "Click the PatientID row in the field list first." }),
+            cmd("design.primaryKey", undefined, { requires: { selection: designField("Customers", "CustomerID") }, selectHint: "Click the CustomerID row in the field list first." }),
           ],
         },
         {
           instruction: "Change the data type of the DateOfBirth field to Date/Time, so the database can sort birthdays and reject impossible dates.",
           hint: "Click the DateOfBirth row, open the Data Type list in that row, and choose Date/Time.",
           steps: [
-            cmd("field.dataType", "Date/Time", { requires: { selection: anyField(conceptPatients, "DateOfBirth") }, selectHint: "Click the DateOfBirth field first." }),
+            cmd("field.dataType", "Date/Time", { requires: { selection: anyField(conceptCustomers, "DateOfBirth") }, selectHint: "Click the DateOfBirth field first." }),
           ],
         },
         {
@@ -122,11 +122,11 @@ const module1: Record<string, SimDefinition[]> = {
           steps: [saveObj()],
         },
         {
-          instruction: "Create a one-to-many relationship from PatientID in Patients to PatientID in Appointments, and enforce referential integrity.",
-          hint: "Database Tools › Relationships › Relationships. Add Patients and Appointments from the Add Tables pane, drag PatientID from Patients onto PatientID in Appointments, check Enforce Referential Integrity, and click Create.",
+          instruction: "Create a one-to-many relationship from CustomerID in Customers to CustomerID in Appointments, and enforce referential integrity.",
+          hint: "Database Tools › Relationships › Relationships. Add Customers and Appointments from the Add Tables pane, drag CustomerID from Customers onto CustomerID in Appointments, check Enforce Referential Integrity, and click Create.",
           steps: [
             cmd("dbtools.relationships"),
-            dlg("backstage:editRelationship", { table: "Patients", field: "PatientID", relatedTable: "Appointments", relatedField: "PatientID", enforce: true }),
+            dlg("backstage:editRelationship", { table: "Customers", field: "CustomerID", relatedTable: "Appointments", relatedField: "CustomerID", enforce: true }),
           ],
         },
       ],
@@ -143,7 +143,7 @@ const module1: Record<string, SimDefinition[]> = {
       fileName: "Harborline_FrontDesk.accdb",
       minutes: 7,
       initial: accessDoc({
-        tables: [providers()],
+        tables: [estimators()],
         files: [{ name: "Appointment Log.xlsx", folder: DOCS, kind: "xlsx", sheets: [{ name: "Appointments", rows: APPT_LOG }] }],
       }),
       tasks: [
@@ -155,19 +155,19 @@ const module1: Record<string, SimDefinition[]> = {
           ],
         },
         {
-          instruction: "Open the Appointments table in Design View and change the Copay field to the Currency data type.",
-          hint: "Right-click Appointments in the Navigation Pane and choose Design View. In the Copay row, open the Data Type list and choose Currency.",
+          instruction: "Open the Appointments table in Design View and change the TripFee field to the Currency data type.",
+          hint: "Right-click Appointments in the Navigation Pane and choose Design View. In the TripFee row, open the Data Type list and choose Currency.",
           steps: [
             openIn("table", "Appointments", "Design View"),
-            cmd("field.dataType", "Currency", { requires: { selection: importedField("Copay") }, selectHint: "Click the Copay field first." }),
+            cmd("field.dataType", "Currency", { requires: { selection: importedField("TripFee") }, selectHint: "Click the TripFee field first." }),
           ],
         },
         {
-          instruction: "Make PatientName a required field, so an appointment cannot be saved without a patient.",
-          hint: "Click the PatientName row. In Field Properties at the bottom, set Required to Yes.",
+          instruction: "Make CustomerName a required field, so an appointment cannot be saved without a customer.",
+          hint: "Click the CustomerName row. In Field Properties at the bottom, set Required to Yes.",
           steps: [
-            prop("Required", "Yes", importedField("PatientName"), "Click the PatientName field first.", [
-              { kind: "command", id: "fields.required", requires: { selection: importedField("PatientName").slice(1) } },
+            prop("Required", "Yes", importedField("CustomerName"), "Click the CustomerName field first.", [
+              { kind: "command", id: "fields.required", requires: { selection: importedField("CustomerName").slice(1) } },
             ]),
           ],
         },
@@ -195,18 +195,18 @@ const module1: Record<string, SimDefinition[]> = {
 /* Module 3                                                            */
 /* ------------------------------------------------------------------ */
 
-const entryPatients = patients({ phoneMask: true });
+const entryCustomers = customers({ phoneMask: true });
 const entryAppts = appointments();
 
 /** An Appointments table mid-design: some field types and sizes still wrong. */
 const draftAppointments = (): AccTable =>
   table(
     "Appointments",
-    [fld.auto("AppointmentID"), fld.text("PatientID", 255), fld.num("ProviderID"), fld.date("AppointmentDate"), fld.text("VisitType", 255), fld.text("Notes", 255)],
+    [fld.auto("AppointmentID"), fld.text("CustomerID", 255), fld.num("EstimatorID"), fld.date("AppointmentDate"), fld.text("VisitType", 255), fld.text("Notes", 255)],
     [],
   );
 
-const relPatients = patients();
+const relCustomers = customers();
 const relAppts = appointments();
 
 const module3: Record<string, SimDefinition[]> = {
@@ -217,32 +217,32 @@ const module3: Record<string, SimDefinition[]> = {
       title: "Create your first Access database",
       scenario:
         "The practice manager wants to see whether Access can fix the shared-spreadsheet problems. You create a new database for Harborline Builders and start its first table.",
-      fileName: "HarborlineMedical_Practice.accdb",
+      fileName: "Harborline_Jobs.accdb",
       minutes: 6,
       initial: accessDoc({ noDb: true, tables: [] }),
       tasks: [
         {
-          instruction: "Create a blank database named HarborlineMedical_Practice.",
-          hint: "On the Access start screen, click Blank database. Type HarborlineMedical_Practice in the File Name box and click Create.",
-          steps: [cmd("file.new", ["HarborlineMedical_Practice", "HarborlineMedical_Practice.accdb"])],
+          instruction: "Create a blank database named Harborline_Jobs.",
+          hint: "On the Access start screen, click Blank database. Type Harborline_Jobs in the File Name box and click Create.",
+          steps: [cmd("file.new", ["Harborline_Jobs", "Harborline_Jobs.accdb"])],
         },
         {
-          instruction: "Switch Table1 to Design View and save it as Patients when Access asks.",
-          hint: "Home › Views › View › Design View. In the Save As box, type Patients and click OK.",
-          steps: [viewSwitch("Design View"), saveAs("Patients")],
+          instruction: "Switch Table1 to Design View and save it as Customers when Access asks.",
+          hint: "Home › Views › View › Design View. In the Save As box, type Customers and click OK.",
+          steps: [viewSwitch("Design View"), saveAs("Customers")],
         },
         {
-          instruction: "Rename the ID field to PatientID.",
-          hint: "In Design View, click ID in the Field Name column, type PatientID, and press Enter.",
-          steps: [typed("fname:Patients.ID", "PatientID")],
+          instruction: "Rename the ID field to CustomerID.",
+          hint: "In Design View, click ID in the Field Name column, type CustomerID, and press Enter.",
+          steps: [typed("fname:Customers.ID", "CustomerID")],
         },
         {
           instruction: "Add a field named LastName with the Short Text data type and a field size of 50.",
           hint: "Click the first empty Field Name cell, type LastName, and press Tab (Short Text is the default type). In Field Properties, set Field Size to 50.",
           anyOrder: true,
           steps: [
-            typed("fname:Patients.new", "LastName"),
-            prop("Field Size", "50", designField("Patients", "LastName"), "Click the LastName row first."),
+            typed("fname:Customers.new", "LastName"),
+            prop("Field Size", "50", designField("Customers", "LastName"), "Click the LastName row first."),
           ],
         },
         {
@@ -251,9 +251,9 @@ const module3: Record<string, SimDefinition[]> = {
           steps: [saveObj()],
         },
         {
-          instruction: "Switch to Datasheet View and enter Rodriguez as the LastName of the first patient.",
+          instruction: "Switch to Datasheet View and enter Rodriguez as the LastName of the first customer.",
           hint: "Home › Views › View › Datasheet View. Click the LastName cell in the (New) row, type Rodriguez, and press Enter.",
-          steps: [viewSwitch("Datasheet View"), cell("Patients", "r1", "LastName", "Rodriguez")],
+          steps: [viewSwitch("Datasheet View"), cell("Customers", "r1", "LastName", "Rodriguez")],
         },
       ],
     },
@@ -263,12 +263,12 @@ const module3: Record<string, SimDefinition[]> = {
     {
       id: "access-id-m3-tables-and-fields-1",
       app: "access",
-      title: "Build the Patients table",
+      title: "Build the Customers table",
       scenario:
-        "You are designing the patient registration table for Harborline Builders. Each field's type and properties decide which mistakes the database can stop for years to come.",
-      fileName: "HarborlineMedical_Practice.accdb",
+        "You are designing the customer registration table for Harborline Builders. Each field's type and properties decide which mistakes the database can stop for years to come.",
+      fileName: "Harborline_Jobs.accdb",
       minutes: 8,
-      initial: accessDoc({ tables: [providers()] }),
+      initial: accessDoc({ tables: [estimators()] }),
       tasks: [
         {
           instruction: "Create a new table in Design View.",
@@ -276,12 +276,12 @@ const module3: Record<string, SimDefinition[]> = {
           steps: [cmd("create.tableDesign")],
         },
         {
-          instruction: "Add a field named PatientID with the AutoNumber data type, and make it the primary key.",
-          hint: "Type PatientID in the first Field Name cell and press Tab. Choose AutoNumber in the Data Type list, then Table Design › Tools › Primary Key.",
+          instruction: "Add a field named CustomerID with the AutoNumber data type, and make it the primary key.",
+          hint: "Type CustomerID in the first Field Name cell and press Tab. Choose AutoNumber in the Data Type list, then Table Design › Tools › Primary Key.",
           steps: [
-            typed("fname:Table1.new", "PatientID"),
-            cmd("field.dataType", "AutoNumber", { requires: { selection: designField("Table1", "PatientID") }, selectHint: "Click the PatientID row first." }),
-            cmd("design.primaryKey", undefined, { requires: { selection: designField("Table1", "PatientID") }, selectHint: "Click the PatientID row first." }),
+            typed("fname:Table1.new", "CustomerID"),
+            cmd("field.dataType", "AutoNumber", { requires: { selection: designField("Table1", "CustomerID") }, selectHint: "Click the CustomerID row first." }),
+            cmd("design.primaryKey", undefined, { requires: { selection: designField("Table1", "CustomerID") }, selectHint: "Click the CustomerID row first." }),
           ],
         },
         {
@@ -303,23 +303,23 @@ const module3: Record<string, SimDefinition[]> = {
           ],
         },
         {
-          instruction: "Add an InsuranceID field (Short Text) limited to 15 characters.",
-          hint: "Type InsuranceID in the next empty Field Name cell. In Field Properties, set Field Size to 15.",
-          steps: [typed("fname:Table1.new", "InsuranceID"), prop("Field Size", "15", designField("Table1", "InsuranceID"), "Click the InsuranceID row first.")],
+          instruction: "Add an AccountNo field (Short Text) limited to 15 characters.",
+          hint: "Type AccountNo in the next empty Field Name cell. In Field Properties, set Field Size to 15.",
+          steps: [typed("fname:Table1.new", "AccountNo"), prop("Field Size", "15", designField("Table1", "AccountNo"), "Click the AccountNo row first.")],
         },
         {
-          instruction: "Add an IsActivePatient field with the Yes/No data type and a default value of Yes.",
-          hint: "Type IsActivePatient in the next empty Field Name cell and choose Yes/No as its data type. In Field Properties, type Yes in Default Value.",
+          instruction: "Add an IsActiveCustomer field with the Yes/No data type and a default value of Yes.",
+          hint: "Type IsActiveCustomer in the next empty Field Name cell and choose Yes/No as its data type. In Field Properties, type Yes in Default Value.",
           steps: [
-            typed("fname:Table1.new", "IsActivePatient"),
-            cmd("field.dataType", "Yes/No", { requires: { selection: designField("Table1", "IsActivePatient") }, selectHint: "Click the IsActivePatient row first." }),
-            prop("Default Value", ["Yes", "True", "-1"], designField("Table1", "IsActivePatient"), "Click the IsActivePatient row first."),
+            typed("fname:Table1.new", "IsActiveCustomer"),
+            cmd("field.dataType", "Yes/No", { requires: { selection: designField("Table1", "IsActiveCustomer") }, selectHint: "Click the IsActiveCustomer row first." }),
+            prop("Default Value", ["Yes", "True", "-1"], designField("Table1", "IsActiveCustomer"), "Click the IsActiveCustomer row first."),
           ],
         },
         {
-          instruction: "Save the table as Patients.",
+          instruction: "Save the table as Customers.",
           hint: SAVE_HINT,
-          steps: [saveAs("Patients")],
+          steps: [saveAs("Customers")],
         },
       ],
     },
@@ -329,19 +329,19 @@ const module3: Record<string, SimDefinition[]> = {
       title: "Set field rules for appointments",
       scenario:
         "A coworker started the Appointments table, but several fields still accept anything. You fix the data types and properties before anyone enters a real appointment.",
-      fileName: "HarborlineMedical_Practice.accdb",
+      fileName: "Harborline_Jobs.accdb",
       minutes: 7,
-      initial: accessDoc({ tables: [patients(), draftAppointments()], open: [tab("table", "Appointments", "Design View")], active: "table:Appointments" }),
+      initial: accessDoc({ tables: [customers(), draftAppointments()], open: [tab("table", "Appointments", "Design View")], active: "table:Appointments" }),
       tasks: [
         {
-          instruction: "Change the PatientID field to the Number data type, so it matches the PatientID key in Patients.",
-          hint: "Click the PatientID row, open its Data Type list, and choose Number.",
-          steps: [cmd("field.dataType", "Number", { requires: { selection: designField("Appointments", "PatientID") }, selectHint: "Click the PatientID row first." })],
+          instruction: "Change the CustomerID field to the Number data type, so it matches the CustomerID key in Customers.",
+          hint: "Click the CustomerID row, open its Data Type list, and choose Number.",
+          steps: [cmd("field.dataType", "Number", { requires: { selection: designField("Appointments", "CustomerID") }, selectHint: "Click the CustomerID row first." })],
         },
         {
-          instruction: "Make PatientID a required field.",
-          hint: "With PatientID selected, set Required to Yes in Field Properties.",
-          steps: [prop("Required", "Yes", designField("Appointments", "PatientID"), "Click the PatientID row first.")],
+          instruction: "Make CustomerID a required field.",
+          hint: "With CustomerID selected, set Required to Yes in Field Properties.",
+          steps: [prop("Required", "Yes", designField("Appointments", "CustomerID"), "Click the CustomerID row first.")],
         },
         {
           instruction: "Limit VisitType to 30 characters.",
@@ -377,60 +377,60 @@ const module3: Record<string, SimDefinition[]> = {
       app: "access",
       title: "Front desk data entry",
       scenario:
-        "The new database is live and the front desk is busy. You register a walk-in patient, update a phone number, pull up one insurance plan's patients, and remove a canceled appointment.",
+        "The new database is live and the front desk is busy. You register a walk-in customer, update a phone number, pull up one insurance plan's customers, and remove a canceled appointment.",
       fileName: "Harborline_Practice.accdb",
       minutes: 8,
       initial: accessDoc({
-        tables: [entryPatients, entryAppts, providers()],
+        tables: [entryCustomers, entryAppts, estimators()],
         relationships: apptRelationships(),
-        open: [tab("table", "Patients", "Datasheet View")],
-        active: "table:Patients",
+        open: [tab("table", "Customers", "Datasheet View")],
+        active: "table:Customers",
       }),
       tasks: [
         {
-          instruction: "Add a new patient: LastName Whitfield, FirstName James, DateOfBirth 6/2/1979, Phone (718) 555-0190, City Brooklyn, InsurancePlan Aetna.",
+          instruction: "Add a new customer: LastName Whitfield, FirstName James, DateOfBirth 6/2/1979, Phone (516) 555-0190, City Freeport, LeadSource Aetna.",
           hint: "Click the LastName cell in the (New) row at the bottom of the datasheet. Type each value and press Tab to move to the next field. For Phone, type just the digits.",
           anyOrder: true,
           steps: [
-            cell("Patients", "r13", "LastName", "Whitfield"),
-            cell("Patients", "r13", "FirstName", "James"),
-            cell("Patients", "r13", "DateOfBirth", "6/2/1979"),
-            cell("Patients", "r13", "Phone", "(718) 555-0190"),
-            cell("Patients", "r13", "City", "Brooklyn"),
-            cell("Patients", "r13", "InsurancePlan", "Aetna"),
+            cell("Customers", "r13", "LastName", "Whitfield"),
+            cell("Customers", "r13", "FirstName", "James"),
+            cell("Customers", "r13", "DateOfBirth", "6/2/1979"),
+            cell("Customers", "r13", "Phone", "(516) 555-0190"),
+            cell("Customers", "r13", "City", "Freeport"),
+            cell("Customers", "r13", "LeadSource", "Website"),
           ],
         },
         {
-          instruction: "Use Find to locate the patient whose last name is Delgado.",
+          instruction: "Use Find to locate the customer whose last name is Delgado.",
           hint: "Click any LastName cell and press Ctrl+F (Home › Find › Find). Type Delgado in Find What and click Find Next.",
           steps: [cmd("home.findNext", "Delgado")],
         },
         {
-          instruction: "Change Rosa Delgado's phone number to (347) 555-0123.",
+          instruction: "Change Rosa Delgado's phone number to (516) 555-0123.",
           hint: "Click Rosa Delgado's Phone cell, type the new digits over the old number, and press Enter.",
-          steps: [cell("Patients", rowOf(entryPatients, "LastName", "Delgado"), "Phone", "(347) 555-0123")],
+          steps: [cell("Customers", rowOf(entryCustomers, "LastName", "Delgado"), "Phone", "(516) 555-0123")],
         },
         {
-          instruction: "Show only the patients whose InsurancePlan is BlueCross by filtering on a BlueCross cell.",
-          hint: "Click any InsurancePlan cell that says BlueCross, then Home › Sort & Filter › Selection › Equals Selection. You can also right-click the cell and choose Filter By Selection.",
+          instruction: "Show only the customers whose LeadSource is BlueCross by filtering on a BlueCross cell.",
+          hint: "Click any LeadSource cell that says BlueCross, then Home › Sort & Filter › Selection › Equals Selection. You can also right-click the cell and choose Filter By Selection.",
           steps: [
             cmd("home.selection", "Equals Selection", {
-              requires: { selection: cellsWith(entryPatients, "InsurancePlan", "BlueCross") },
-              selectHint: "Click an InsurancePlan cell that contains BlueCross first.",
+              requires: { selection: cellsWith(entryCustomers, "LeadSource", "Neighbor") },
+              selectHint: "Click an LeadSource cell that contains BlueCross first.",
               alt: [
-                { kind: "command", id: "datasheet.filter", value: ["InsurancePlan=BlueCross", "InsurancePlan:Equals:BlueCross"], requires: { selection: colSel(entryPatients, "InsurancePlan") } },
+                { kind: "command", id: "datasheet.filter", value: ["LeadSource=BlueCross", "LeadSource:Equals:BlueCross"], requires: { selection: colSel(entryCustomers, "LeadSource") } },
               ],
             }),
           ],
         },
         {
-          instruction: "Turn the filter off so every patient shows again.",
+          instruction: "Turn the filter off so every customer shows again.",
           hint: "Home › Sort & Filter › Toggle Filter, or click Filtered on the record navigation bar.",
           steps: [
             cmd("home.toggleFilter", undefined, {
               alt: [
                 { kind: "command", id: "home.advanced", value: "Clear All Filters" },
-                { kind: "command", id: "datasheet.filter", value: "InsurancePlan:clear" },
+                { kind: "command", id: "datasheet.filter", value: "LeadSource:clear" },
               ],
             }),
           ],
@@ -448,54 +448,54 @@ const module3: Record<string, SimDefinition[]> = {
     {
       id: "access-id-m3-table-relationships-1",
       app: "access",
-      title: "Link patients to their appointments",
+      title: "Link customers to their appointments",
       scenario:
-        "Right now nothing stops someone from entering an appointment for PatientID 9999, and nothing connects the tables so you can list Maria Rodriguez's visits. You create the relationships and a query that uses them.",
+        "Right now nothing stops someone from entering an appointment for CustomerID 9999, and nothing connects the tables so you can list Maria Rodriguez's visits. You create the relationships and a query that uses them.",
       fileName: "Harborline_Practice.accdb",
       minutes: 8,
-      initial: accessDoc({ tables: [relPatients, relAppts, providers()] }),
+      initial: accessDoc({ tables: [relCustomers, relAppts, estimators()] }),
       tasks: [
         {
-          instruction: "Open the Relationships window and add the Patients and Appointments tables to it.",
-          hint: "Database Tools › Relationships › Relationships. In the Add Tables pane, double-click Patients and then Appointments.",
+          instruction: "Open the Relationships window and add the Customers and Appointments tables to it.",
+          hint: "Database Tools › Relationships › Relationships. In the Add Tables pane, double-click Customers and then Appointments.",
           anyOrder: true,
-          steps: [cmd("dbtools.relationships"), cmd("relationships.addTable", "Patients"), cmd("relationships.addTable", "Appointments")],
+          steps: [cmd("dbtools.relationships"), cmd("relationships.addTable", "Customers"), cmd("relationships.addTable", "Appointments")],
         },
         {
-          instruction: "Relate PatientID in Patients to PatientID in Appointments. Enforce referential integrity, and leave Cascade Delete Related Records off.",
-          hint: "Drag PatientID from the Patients box onto PatientID in the Appointments box. In Edit Relationships, check Enforce Referential Integrity only, then click Create.",
-          steps: [dlg("backstage:editRelationship", { table: "Patients", field: "PatientID", relatedTable: "Appointments", relatedField: "PatientID", enforce: true, cascadeDelete: false })],
+          instruction: "Relate CustomerID in Customers to CustomerID in Appointments. Enforce referential integrity, and leave Cascade Delete Related Records off.",
+          hint: "Drag CustomerID from the Customers box onto CustomerID in the Appointments box. In Edit Relationships, check Enforce Referential Integrity only, then click Create.",
+          steps: [dlg("backstage:editRelationship", { table: "Customers", field: "CustomerID", relatedTable: "Appointments", relatedField: "CustomerID", enforce: true, cascadeDelete: false })],
         },
         {
-          instruction: "Add the Providers table and relate ProviderID in Providers to ProviderID in Appointments, with referential integrity enforced.",
-          hint: "In the Add Tables pane, double-click Providers (Relationship Design › Relationships › Add Tables reopens it). Drag ProviderID onto ProviderID in Appointments, check Enforce Referential Integrity, and click Create.",
+          instruction: "Add the Estimators table and relate EstimatorID in Estimators to EstimatorID in Appointments, with referential integrity enforced.",
+          hint: "In the Add Tables pane, double-click Estimators (Relationship Design › Relationships › Add Tables reopens it). Drag EstimatorID onto EstimatorID in Appointments, check Enforce Referential Integrity, and click Create.",
           steps: [
-            cmd("relationships.addTable", "Providers"),
-            dlg("backstage:editRelationship", { table: "Providers", field: "ProviderID", relatedTable: "Appointments", relatedField: "ProviderID", enforce: true }),
+            cmd("relationships.addTable", "Estimators"),
+            dlg("backstage:editRelationship", { table: "Estimators", field: "EstimatorID", relatedTable: "Appointments", relatedField: "EstimatorID", enforce: true }),
           ],
         },
         {
-          instruction: "Start a new query in Design View that uses the Patients and Appointments tables.",
-          hint: "Create › Queries › Query Design. In the Add Tables pane, double-click Patients and then Appointments. The relationship line appears between them.",
+          instruction: "Start a new query in Design View that uses the Customers and Appointments tables.",
+          hint: "Create › Queries › Query Design. In the Add Tables pane, double-click Customers and then Appointments. The relationship line appears between them.",
           anyOrder: true,
-          steps: [cmd("create.queryDesign"), cmd("query.addTable", "Patients"), cmd("query.addTable", "Appointments")],
+          steps: [cmd("create.queryDesign"), cmd("query.addTable", "Customers"), cmd("query.addTable", "Appointments")],
         },
         {
-          instruction: "Add LastName and FirstName from Patients, then AppointmentDate and VisitType from Appointments, to the query grid.",
+          instruction: "Add LastName and FirstName from Customers, then AppointmentDate and VisitType from Appointments, to the query grid.",
           hint: "Double-click each field name in the field lists, or drag it down to an empty column in the grid.",
           anyOrder: true,
           steps: [
-            addQField("Query1", "Patients", "LastName"),
-            addQField("Query1", "Patients", "FirstName"),
+            addQField("Query1", "Customers", "LastName"),
+            addQField("Query1", "Customers", "FirstName"),
             addQField("Query1", "Appointments", "AppointmentDate"),
             addQField("Query1", "Appointments", "VisitType"),
           ],
         },
         {
-          instruction: "Run the query, then save it as Patient Appointments.",
-          hint: "Query Design › Results › Run. Then press Ctrl+S, type Patient Appointments, and click OK.",
+          instruction: "Run the query, then save it as Customer Appointments.",
+          hint: "Query Design › Results › Run. Then press Ctrl+S, type Customer Appointments, and click OK.",
           anyOrder: true,
-          steps: [runQuery(), saveAs("Patient Appointments")],
+          steps: [runQuery(), saveAs("Customer Appointments")],
         },
       ],
     },
@@ -507,35 +507,35 @@ const module3: Record<string, SimDefinition[]> = {
 /* ------------------------------------------------------------------ */
 
 
-/** September appointments with provider and patient names (three tables joined). */
+/** September appointments with estimator and customer names (three tables joined). */
 const septemberQuery = (): AccQuery => ({
   name: "SeptemberAppointments",
   type: "Select",
-  tables: ["Providers", "Appointments", "Patients"],
+  tables: ["Estimators", "Appointments", "Customers"],
   joins: [
-    { left: "Providers", leftField: "ProviderID", right: "Appointments", rightField: "ProviderID", type: "inner" },
-    { left: "Patients", leftField: "PatientID", right: "Appointments", rightField: "PatientID", type: "inner" },
+    { left: "Estimators", leftField: "EstimatorID", right: "Appointments", rightField: "EstimatorID", type: "inner" },
+    { left: "Customers", leftField: "CustomerID", right: "Appointments", rightField: "CustomerID", type: "inner" },
   ],
   cols: [
-    { field: "ProviderLastName", table: "Providers", show: true },
+    { field: "EstimatorLastName", table: "Estimators", show: true },
     { field: "AppointmentDate", table: "Appointments", show: true, criteria: "Between #9/1/2026# And #9/30/2026#" },
-    { field: "PatientLastName", table: "Patients", show: true },
-    { field: "PatientFirstName", table: "Patients", show: true },
+    { field: "CustomerLastName", table: "Customers", show: true },
+    { field: "CustomerFirstName", table: "Customers", show: true },
     { field: "VisitType", table: "Appointments", show: true },
   ],
   saved: true,
 });
 
-const providerSchedule = (): AccQuery => ({
-  name: "Provider Schedule",
+const estimatorSchedule = (): AccQuery => ({
+  name: "Estimator Schedule",
   type: "Select",
-  tables: ["Providers", "Appointments"],
-  joins: [{ left: "Providers", leftField: "ProviderID", right: "Appointments", rightField: "ProviderID", type: "inner" }],
+  tables: ["Estimators", "Appointments"],
+  joins: [{ left: "Estimators", leftField: "EstimatorID", right: "Appointments", rightField: "EstimatorID", type: "inner" }],
   cols: [
-    { field: "ProviderLastName", table: "Providers", show: true },
+    { field: "EstimatorLastName", table: "Estimators", show: true },
     { field: "AppointmentDate", table: "Appointments", show: true },
     { field: "VisitType", table: "Appointments", show: true },
-    { field: "PatientID", table: "Appointments", show: true },
+    { field: "CustomerID", table: "Appointments", show: true },
   ],
   saved: true,
 });
@@ -543,8 +543,8 @@ const providerSchedule = (): AccQuery => ({
 const monthlyReport = (): AccReport => ({
   name: "MonthlyAppointmentSummary",
   recordSource: "SeptemberAppointments",
-  fields: ["AppointmentDate", "PatientLastName", "PatientFirstName", "VisitType"],
-  groups: [{ field: "ProviderLastName", dir: "asc", header: true, footer: true }],
+  fields: ["AppointmentDate", "CustomerLastName", "CustomerFirstName", "VisitType"],
+  groups: [{ field: "EstimatorLastName", dir: "asc", header: true, footer: true }],
   sorts: [{ field: "AppointmentDate", dir: "asc" }],
   totals: [{ field: "AppointmentDate", fn: "Count" }],
   layout: "Stepped",
@@ -558,23 +558,23 @@ const monthlyReport = (): AccReport => ({
 });
 
 const REG_FIELDS: [string, string][] = [
-  ["PatientFirstName", "First Name"],
-  ["PatientLastName", "Last Name"],
+  ["CustomerFirstName", "First Name"],
+  ["CustomerLastName", "Last Name"],
   ["DateOfBirth", "Date of Birth"],
   ["PhoneNumber", "Phone Number"],
   ["Email", "Email"],
-  ["InsurancePlan", "Insurance Plan"],
+  ["LeadSource", "Insurance Plan"],
 ];
 /** The registration form after the wizard, with a tab order that jumps from First Name to Insurance Plan. */
 const registrationForm = (): AccForm => ({
-  name: "PatientRegistrationForm",
-  recordSource: "Patients",
+  name: "CustomerRegistrationForm",
+  recordSource: "Customers",
   layout: "Columnar",
   controls: [
-    { id: "Title", kind: "label", caption: "Patient Registration", section: "Form Header", order: 0, fontSize: 18 },
+    { id: "Title", kind: "label", caption: "Customer Registration", section: "Form Header", order: 0, fontSize: 18 },
     ...REG_FIELDS.map(([id, label], i) => ({ id, kind: "textbox" as const, source: id, label, section: "Detail", order: i + 1 })),
   ],
-  tabOrder: ["PatientFirstName", "InsurancePlan", "PatientLastName", "DateOfBirth", "PhoneNumber", "Email"],
+  tabOrder: ["CustomerFirstName", "LeadSource", "CustomerLastName", "DateOfBirth", "PhoneNumber", "Email"],
   saved: true,
   allowAdditions: true,
   allowEdits: true,
@@ -583,7 +583,7 @@ const registrationForm = (): AccForm => ({
   recordSelectors: true,
 });
 
-const m4Tables = () => [patientsReg(), providersP(), appointments()];
+const m4Tables = () => [customersReg(), estimatorsP(), appointments()];
 
 const module4: Record<string, SimDefinition[]> = {
   "module-4::creating-queries": [
@@ -592,24 +592,24 @@ const module4: Record<string, SimDefinition[]> = {
       app: "access",
       title: "Find unbilled September appointments",
       scenario:
-        "The billing manager spends hours each month matching appointments against bills by hand. You build a saved query that lists every September appointment that has not been billed yet, with the patient's name beside it.",
+        "The billing manager spends hours each month matching appointments against bills by hand. You build a saved query that lists every September appointment that has not been billed yet, with the customer's name beside it.",
       fileName: "Harborline_Practice.accdb",
       minutes: 8,
       initial: accessDoc({ tables: m4Tables(), relationships: apptRelationships() }),
       tasks: [
         {
-          instruction: "Start a new query in Design View that uses the Patients and Appointments tables.",
-          hint: "Create › Queries › Query Design. In the Add Tables pane, double-click Patients and then Appointments.",
+          instruction: "Start a new query in Design View that uses the Customers and Appointments tables.",
+          hint: "Create › Queries › Query Design. In the Add Tables pane, double-click Customers and then Appointments.",
           anyOrder: true,
-          steps: [cmd("create.queryDesign"), cmd("query.addTable", "Patients"), cmd("query.addTable", "Appointments")],
+          steps: [cmd("create.queryDesign"), cmd("query.addTable", "Customers"), cmd("query.addTable", "Appointments")],
         },
         {
-          instruction: "Add PatientLastName and PatientFirstName from Patients, then AppointmentDate, VisitType and BilledDate from Appointments.",
+          instruction: "Add CustomerLastName and CustomerFirstName from Customers, then AppointmentDate, VisitType and BilledDate from Appointments.",
           hint: "Double-click each field in the field lists, or drag it to an empty column of the grid.",
           anyOrder: true,
           steps: [
-            addQField("Query1", "Patients", "PatientLastName"),
-            addQField("Query1", "Patients", "PatientFirstName"),
+            addQField("Query1", "Customers", "CustomerLastName"),
+            addQField("Query1", "Customers", "CustomerFirstName"),
             addQField("Query1", "Appointments", "AppointmentDate"),
             addQField("Query1", "Appointments", "VisitType"),
             addQField("Query1", "Appointments", "BilledDate"),
@@ -645,37 +645,37 @@ const module4: Record<string, SimDefinition[]> = {
     {
       id: "access-id-m4-creating-queries-2",
       app: "access",
-      title: "Show two providers' schedules",
+      title: "Show two estimators' schedules",
       scenario:
-        "The office manager wants one list of appointments for Dr. Rivera and Dr. Walsh, in date order. You edit the saved Provider Schedule query instead of building a new one.",
+        "The office manager wants one list of appointments for Daniel Rivera and Karen Walsh, in date order. You edit the saved Estimator Schedule query instead of building a new one.",
       fileName: "Harborline_Practice.accdb",
       minutes: 5,
-      initial: accessDoc({ tables: m4Tables(), relationships: apptRelationships(), queries: [providerSchedule()] }),
+      initial: accessDoc({ tables: m4Tables(), relationships: apptRelationships(), queries: [estimatorSchedule()] }),
       tasks: [
         {
-          instruction: "Open the Provider Schedule query in Design View.",
-          hint: "Right-click Provider Schedule in the Navigation Pane and choose Design View.",
-          steps: [openIn("query", "Provider Schedule", "Design View")],
+          instruction: "Open the Estimator Schedule query in Design View.",
+          hint: "Right-click Estimator Schedule in the Navigation Pane and choose Design View.",
+          steps: [openIn("query", "Estimator Schedule", "Design View")],
         },
         {
-          instruction: "Show only appointments where ProviderLastName is Rivera.",
-          hint: "In the Criteria row under ProviderLastName, type Rivera. Access adds the quotation marks.",
-          steps: [qcell("Provider Schedule", "ProviderLastName", "Criteria", '"Rivera"')],
+          instruction: "Show only appointments where EstimatorLastName is Rivera.",
+          hint: "In the Criteria row under EstimatorLastName, type Rivera. Access adds the quotation marks.",
+          steps: [qcell("Estimator Schedule", "EstimatorLastName", "Criteria", '"Rivera"')],
         },
         {
-          instruction: "Also include appointments where ProviderLastName is Walsh.",
-          hint: "In the or row under ProviderLastName (just below Criteria), type Walsh.",
+          instruction: "Also include appointments where EstimatorLastName is Walsh.",
+          hint: "In the or row under EstimatorLastName (just below Criteria), type Walsh.",
           steps: [
             {
-              ...qcell("Provider Schedule", "ProviderLastName", "Or", '"Walsh"'),
-              alt: [{ kind: "type", target: "qcell:Provider Schedule.ProviderLastName.Criteria", value: ['"Rivera" Or "Walsh"', '"Walsh" Or "Rivera"'] }],
+              ...qcell("Estimator Schedule", "EstimatorLastName", "Or", '"Walsh"'),
+              alt: [{ kind: "type", target: "qcell:Estimator Schedule.EstimatorLastName.Criteria", value: ['"Rivera" Or "Walsh"', '"Walsh" Or "Rivera"'] }],
             },
           ],
         },
         {
           instruction: "Sort the results by AppointmentDate from oldest to newest.",
           hint: "In the Sort row under AppointmentDate, choose Ascending.",
-          steps: [qcell("Provider Schedule", "AppointmentDate", "Sort", "Ascending")],
+          steps: [qcell("Estimator Schedule", "AppointmentDate", "Sort", "Ascending")],
         },
         {
           instruction: "Run the query and save your changes.",
@@ -691,53 +691,53 @@ const module4: Record<string, SimDefinition[]> = {
     {
       id: "access-id-m4-designing-forms-1",
       app: "access",
-      title: "Build the patient registration form",
+      title: "Build the customer registration form",
       scenario:
-        "Three staff members type new patients straight into the table, and dates and insurance names come out five different ways. You build a registration form with plain labels and a drop-down list for insurance plans.",
+        "Three staff members type new customers straight into the table, and dates and insurance names come out five different ways. You build a registration form with plain labels and a drop-down list for insurance plans.",
       fileName: "Harborline_Practice.accdb",
       minutes: 9,
       initial: accessDoc({ tables: m4Tables() }),
       tasks: [
         {
-          instruction: "Use the Form Wizard to build a Columnar form from the Patients table with these fields in this order: PatientFirstName, PatientLastName, DateOfBirth, PhoneNumber, Email, InsurancePlan. Title it PatientRegistrationForm.",
-          hint: "Create › Forms › Form Wizard. Choose Table: Patients, move the six fields to Selected Fields in order with the > button, click Next, choose Columnar, click Next, type the title, and click Finish.",
+          instruction: "Use the Form Wizard to build a Columnar form from the Customers table with these fields in this order: CustomerFirstName, CustomerLastName, DateOfBirth, PhoneNumber, Email, LeadSource. Title it CustomerRegistrationForm.",
+          hint: "Create › Forms › Form Wizard. Choose Table: Customers, move the six fields to Selected Fields in order with the > button, click Next, choose Columnar, click Next, type the title, and click Finish.",
           steps: [
             dlg("backstage:formWizard", {
-              source: "Table: Patients",
-              fields: "PatientFirstName,PatientLastName,DateOfBirth,PhoneNumber,Email,InsurancePlan",
+              source: "Table: Customers",
+              fields: "CustomerFirstName,CustomerLastName,DateOfBirth,PhoneNumber,Email,LeadSource",
               layout: "Columnar",
-              title: "PatientRegistrationForm",
+              title: "CustomerRegistrationForm",
             }),
           ],
         },
         {
-          instruction: "Switch the form to Design View and change the PatientFirstName label to First Name.",
-          hint: "Home › Views › View › Design View. Double-click the PatientFirstName label (on the left of its box), type First Name, and press Enter.",
+          instruction: "Switch the form to Design View and change the CustomerFirstName label to First Name.",
+          hint: "Home › Views › View › Design View. Double-click the CustomerFirstName label (on the left of its box), type First Name, and press Enter.",
           steps: [
             viewSwitch("Design View", "Layout View"),
-            typed("label:PatientRegistrationForm.PatientFirstName", "First Name", {
-              alt: [{ kind: "type", target: "prop:Caption", value: "First Name", requires: { selection: "ctl:PatientRegistrationForm.PatientFirstName_Label" } }],
+            typed("label:CustomerRegistrationForm.CustomerFirstName", "First Name", {
+              alt: [{ kind: "type", target: "prop:Caption", value: "First Name", requires: { selection: "ctl:CustomerRegistrationForm.CustomerFirstName_Label" } }],
             }),
           ],
         },
         {
-          instruction: "Change the PatientLastName label to Last Name and the DateOfBirth label to Date of Birth.",
+          instruction: "Change the CustomerLastName label to Last Name and the DateOfBirth label to Date of Birth.",
           hint: "Double-click each label, type the new text, and press Enter. You can also change Caption in the Property Sheet (F4).",
           anyOrder: true,
           steps: [
-            typed("label:PatientRegistrationForm.PatientLastName", "Last Name", {
-              alt: [{ kind: "type", target: "prop:Caption", value: "Last Name", requires: { selection: "ctl:PatientRegistrationForm.PatientLastName_Label" } }],
+            typed("label:CustomerRegistrationForm.CustomerLastName", "Last Name", {
+              alt: [{ kind: "type", target: "prop:Caption", value: "Last Name", requires: { selection: "ctl:CustomerRegistrationForm.CustomerLastName_Label" } }],
             }),
-            typed("label:PatientRegistrationForm.DateOfBirth", "Date of Birth", {
-              alt: [{ kind: "type", target: "prop:Caption", value: "Date of Birth", requires: { selection: "ctl:PatientRegistrationForm.DateOfBirth_Label" } }],
+            typed("label:CustomerRegistrationForm.DateOfBirth", "Date of Birth", {
+              alt: [{ kind: "type", target: "prop:Caption", value: "Date of Birth", requires: { selection: "ctl:CustomerRegistrationForm.DateOfBirth_Label" } }],
             }),
           ],
         },
         {
-          instruction: "Change the InsurancePlan text box into a combo box.",
-          hint: "Right-click the InsurancePlan box (not its label) and choose Change To › Combo Box.",
+          instruction: "Change the LeadSource text box into a combo box.",
+          hint: "Right-click the LeadSource box (not its label) and choose Change To › Combo Box.",
           steps: [
-            cmd("form.changeTo", "Combo Box", { requires: { selection: "ctl:PatientRegistrationForm.InsurancePlan" }, selectHint: "Click the InsurancePlan box itself, not its label, first." }),
+            cmd("form.changeTo", "Combo Box", { requires: { selection: "ctl:CustomerRegistrationForm.LeadSource" }, selectHint: "Click the LeadSource box itself, not its label, first." }),
           ],
         },
         {
@@ -745,8 +745,8 @@ const module4: Record<string, SimDefinition[]> = {
           hint: "With the combo box selected, open the Property Sheet (F4). On the Data tab, set Row Source Type to Value List, then type \"BlueCross\";\"Aetna\";\"Medicare\" in Row Source.",
           anyOrder: true,
           steps: [
-            prop("Row Source Type", "Value List", "ctl:PatientRegistrationForm.InsurancePlan", "Click the InsurancePlan combo box first."),
-            typed("prop:Row Source", ["BlueCross", "Aetna", "Medicare"], { match: "all", requires: { selection: "ctl:PatientRegistrationForm.InsurancePlan" }, selectHint: "Click the InsurancePlan combo box first." }),
+            prop("Row Source Type", "Value List", "ctl:CustomerRegistrationForm.LeadSource", "Click the LeadSource combo box first."),
+            typed("prop:Row Source", ["Neighbor", "Website", "Home Show"], { match: "all", requires: { selection: "ctl:CustomerRegistrationForm.LeadSource" }, selectHint: "Click the LeadSource combo box first." }),
           ],
         },
         {
@@ -755,14 +755,14 @@ const module4: Record<string, SimDefinition[]> = {
           steps: [saveObj()],
         },
         {
-          instruction: "Switch to Form View and register a new patient: First Name Grace, Last Name Adeyemi, Date of Birth 2/14/1992.",
+          instruction: "Switch to Form View and register a new customer: First Name Grace, Last Name Adeyemi, Date of Birth 2/14/1992.",
           hint: "Home › Views › View › Form View. Click New (blank) record on the navigation bar at the bottom, then type each value and press Tab.",
           anyOrder: true,
           steps: [
             viewSwitch("Form View"),
-            cell("Patients", "r13", "PatientFirstName", "Grace"),
-            cell("Patients", "r13", "PatientLastName", "Adeyemi"),
-            cell("Patients", "r13", "DateOfBirth", "2/14/1992"),
+            cell("Customers", "r13", "CustomerFirstName", "Grace"),
+            cell("Customers", "r13", "CustomerLastName", "Adeyemi"),
+            cell("Customers", "r13", "DateOfBirth", "2/14/1992"),
           ],
         },
       ],
@@ -775,27 +775,27 @@ const module4: Record<string, SimDefinition[]> = {
         "The front desk supervisor reports that pressing Tab on the registration form jumps from First Name straight to Insurance Plan. You fix the tab order, mark the required fields, and add a button for starting a new registration.",
       fileName: "Harborline_Practice.accdb",
       minutes: 7,
-      initial: accessDoc({ tables: m4Tables(), forms: [registrationForm()], open: [tab("form", "PatientRegistrationForm", "Form View")], active: "form:PatientRegistrationForm" }),
+      initial: accessDoc({ tables: m4Tables(), forms: [registrationForm()], open: [tab("form", "CustomerRegistrationForm", "Form View")], active: "form:CustomerRegistrationForm" }),
       tasks: [
         {
-          instruction: "Switch the PatientRegistrationForm form to Design View.",
+          instruction: "Switch the CustomerRegistrationForm form to Design View.",
           hint: "Home › Views › View › Design View, or right-click the form's tab and choose Design View.",
           steps: [viewSwitch("Design View")],
         },
         {
           instruction: "Set the tab order so it follows the order of the fields on the form, top to bottom.",
           hint: "Form Design › Tools › Tab Order. Click Auto Order, then click OK.",
-          steps: [dlg("backstage:tabOrder", { order: "PatientFirstName,PatientLastName,DateOfBirth,PhoneNumber,Email,InsurancePlan" })],
+          steps: [dlg("backstage:tabOrder", { order: "CustomerFirstName,CustomerLastName,DateOfBirth,PhoneNumber,Email,LeadSource" })],
         },
         {
           instruction: "Add a label to the Form Header that reads * Required fields",
           hint: "Form Design › Controls › Label, click an empty spot in the Form Header section, type * Required fields, and press Enter.",
-          steps: [cmd("form.tool", "Label"), typed("section:PatientRegistrationForm.Form Header", "* Required fields")],
+          steps: [cmd("form.tool", "Label"), typed("section:CustomerRegistrationForm.Form Header", "* Required fields")],
         },
         {
-          instruction: "Add a command button that goes to a new record. Show the text Add Patient on it and name it cmdAddPatient.",
-          hint: "Form Design › Controls › Button, then click in the Form Footer. In the wizard choose Record Operations › Add New Record, click Next, choose Text and type Add Patient, click Next, type cmdAddPatient as the name, and click Finish.",
-          steps: [dlg("backstage:buttonWizard", { action: "Add New Record", text: "Add Patient", name: "cmdAddPatient" })],
+          instruction: "Add a command button that goes to a new record. Show the text Add Customer on it and name it cmdAddCustomer.",
+          hint: "Form Design › Controls › Button, then click in the Form Footer. In the wizard choose Record Operations › Add New Record, click Next, choose Text and type Add Customer, click Next, type cmdAddCustomer as the name, and click Finish.",
+          steps: [dlg("backstage:buttonWizard", { action: "Add New Record", text: "Add Customer", name: "cmdAddCustomer" })],
         },
         {
           instruction: "Save the form and switch to Form View.",
@@ -804,14 +804,14 @@ const module4: Record<string, SimDefinition[]> = {
           steps: [saveObj(), viewSwitch("Form View")],
         },
         {
-          instruction: "Click Add Patient, then register First Name Samuel, Last Name Ortiz, Date of Birth 11/30/1986.",
-          hint: "Click the Add Patient button at the bottom of the form. Type each value in its box and press Tab to move on.",
+          instruction: "Click Add Customer, then register First Name Samuel, Last Name Ortiz, Date of Birth 11/30/1986.",
+          hint: "Click the Add Customer button at the bottom of the form. Type each value in its box and press Tab to move on.",
           anyOrder: true,
           steps: [
-            cmd("form.click", "PatientRegistrationForm.cmdAddPatient"),
-            cell("Patients", "r13", "PatientFirstName", "Samuel"),
-            cell("Patients", "r13", "PatientLastName", "Ortiz"),
-            cell("Patients", "r13", "DateOfBirth", "11/30/1986"),
+            cmd("form.click", "CustomerRegistrationForm.cmdAddCustomer"),
+            cell("Customers", "r13", "CustomerFirstName", "Samuel"),
+            cell("Customers", "r13", "CustomerLastName", "Ortiz"),
+            cell("Customers", "r13", "DateOfBirth", "11/30/1986"),
           ],
         },
       ],
@@ -824,19 +824,19 @@ const module4: Record<string, SimDefinition[]> = {
       app: "access",
       title: "Build the monthly appointment summary",
       scenario:
-        "Every month the office manager spends a Monday afternoon turning the appointment list into a printed summary by provider. You build an Access report that does it in seconds and save a PDF copy for the staff meeting.",
+        "Every month the office manager spends a Monday afternoon turning the appointment list into a printed summary by estimator. You build an Access report that does it in seconds and save a PDF copy for the staff meeting.",
       fileName: "Harborline_Practice.accdb",
       minutes: 9,
       initial: accessDoc({ tables: m4Tables(), relationships: apptRelationships(), queries: [septemberQuery()] }),
       tasks: [
         {
-          instruction: "Use the Report Wizard on the SeptemberAppointments query with these fields in this order: ProviderLastName, AppointmentDate, PatientLastName, PatientFirstName, VisitType. Group by ProviderLastName, sort by AppointmentDate ascending, use the Stepped layout, and title it MonthlyAppointmentSummary.",
-          hint: "Create › Reports › Report Wizard. Choose Query: SeptemberAppointments and move the five fields over in order. Add ProviderLastName as the grouping level, pick AppointmentDate in the first sort box, keep Stepped, type the title, and click Finish.",
+          instruction: "Use the Report Wizard on the SeptemberAppointments query with these fields in this order: EstimatorLastName, AppointmentDate, CustomerLastName, CustomerFirstName, VisitType. Group by EstimatorLastName, sort by AppointmentDate ascending, use the Stepped layout, and title it MonthlyAppointmentSummary.",
+          hint: "Create › Reports › Report Wizard. Choose Query: SeptemberAppointments and move the five fields over in order. Add EstimatorLastName as the grouping level, pick AppointmentDate in the first sort box, keep Stepped, type the title, and click Finish.",
           steps: [
             dlg("backstage:reportWizard", {
               source: "Query: SeptemberAppointments",
-              fields: "ProviderLastName,AppointmentDate,PatientLastName,PatientFirstName,VisitType",
-              groups: "ProviderLastName",
+              fields: "EstimatorLastName,AppointmentDate,CustomerLastName,CustomerFirstName,VisitType",
+              groups: "EstimatorLastName",
               sorts: "AppointmentDate:asc",
               layout: "Stepped",
               title: "MonthlyAppointmentSummary",
@@ -854,15 +854,15 @@ const module4: Record<string, SimDefinition[]> = {
           ],
         },
         {
-          instruction: "Give the ProviderLastName group a footer section.",
-          hint: "Report Design › Grouping & Totals › Group & Sort. On the Group on ProviderLastName bar, click More and change without a footer section to with a footer section.",
-          steps: [cmd("report.groupOption", "ProviderLastName|with a footer section")],
+          instruction: "Give the EstimatorLastName group a footer section.",
+          hint: "Report Design › Grouping & Totals › Group & Sort. On the Group on EstimatorLastName bar, click More and change without a footer section to with a footer section.",
+          steps: [cmd("report.groupOption", "EstimatorLastName|with a footer section")],
         },
         {
-          instruction: "In the ProviderLastName Footer, add a text box that counts each provider's appointments with =Count([AppointmentDate])",
-          hint: "Report Design › Controls › Text Box, click in the ProviderLastName Footer section, type =Count([AppointmentDate]), and press Enter.",
+          instruction: "In the EstimatorLastName Footer, add a text box that counts each estimator's appointments with =Count([AppointmentDate])",
+          hint: "Report Design › Controls › Text Box, click in the EstimatorLastName Footer section, type =Count([AppointmentDate]), and press Enter.",
           steps: [
-            typed("section:MonthlyAppointmentSummary.ProviderLastName Footer", spaced("=Count([AppointmentDate])", "=Count(*)"), {
+            typed("section:MonthlyAppointmentSummary.EstimatorLastName Footer", spaced("=Count([AppointmentDate])", "=Count(*)"), {
               alt: [{ kind: "command", id: "report.totals", value: ["Count Records", "Count Values"], requires: { selection: ctl("MonthlyAppointmentSummary", "AppointmentDate") } }],
             }),
           ],
@@ -943,21 +943,21 @@ const module4: Record<string, SimDefinition[]> = {
 /* Module 5                                                            */
 /* ------------------------------------------------------------------ */
 
-/** Appointments where PatientID is not yet required. */
-function apptsOptionalPatient(): AccTable {
+/** Appointments where CustomerID is not yet required. */
+function apptsOptionalCustomer(): AccTable {
   const a = appointments();
-  a.fields.find((f) => f.name === "PatientID")!.required = false;
+  a.fields.find((f) => f.name === "CustomerID")!.required = false;
   return a;
 }
 
-/** Appointments with two records that lost their PatientID. */
+/** Appointments with two records that lost their CustomerID. */
 function apptsWithGaps(): AccTable {
-  const a = apptsOptionalPatient();
-  for (const id of ["r3", "r12"]) delete a.rows.find((r) => r._id === id)!.PatientID;
+  const a = apptsOptionalCustomer();
+  for (const id of ["r3", "r12"]) delete a.rows.find((r) => r._id === id)!.CustomerID;
   return a;
 }
 
-const insurancePlans = (): AccTable => table("InsurancePlans", [fld.auto("PlanID"), fld.text("PlanName", 50, { required: true })], [[1, "BlueCross"], [2, "Aetna"], [3, "Medicare"], [4, "Medicaid"]]);
+const insurancePlans = (): AccTable => table("LeadSources", [fld.auto("PlanID"), fld.text("PlanName", 50, { required: true })], [[1, "Neighbor"], [2, "Website"], [3, "Home Show"], [4, "Medicaid"]]);
 
 const outstandingBilling = (): AccQuery => ({
   name: "qry1",
@@ -966,17 +966,17 @@ const outstandingBilling = (): AccQuery => ({
   cols: [
     { field: "AppointmentID", table: "Appointments", show: true },
     { field: "AppointmentDate", table: "Appointments", show: true },
-    { field: "Copay", table: "Appointments", show: true },
+    { field: "TripFee", table: "Appointments", show: true },
     { field: "BilledDate", table: "Appointments", show: true, criteria: "Is Null" },
   ],
   saved: true,
 });
 
-/** Patients with the date of their most recent visit, for the retention review. */
-const retentionPatients = (): AccTable =>
+/** Customers with the date of their most recent visit, for the retention review. */
+const retentionCustomers = (): AccTable =>
   table(
-    "Patients",
-    [fld.auto("PatientID"), fld.text("LastName", 50, { required: true }), fld.text("FirstName", 50), fld.date("DateOfBirth"), fld.date("LastVisit"), fld.yes("IsActivePatient")],
+    "Customers",
+    [fld.auto("CustomerID"), fld.text("LastName", 50, { required: true }), fld.text("FirstName", 50), fld.date("DateOfBirth"), fld.date("LastVisit"), fld.yes("IsActiveCustomer")],
     [
       [1001, "Rodriguez", "Maria", "1985-03-14", "2026-10-01", true],
       [1002, "Thompson", "James", "1972-11-02", "2026-10-20", true],
@@ -1005,37 +1005,37 @@ const module5: Record<string, SimDefinition[]> = {
     {
       id: "access-id-m5-data-validation-rules-1",
       app: "access",
-      title: "Lock down patient data entry",
+      title: "Lock down customer data entry",
       scenario:
-        "Six months in, the database holds birth dates in the future, four spellings of BlueCross, phone numbers in every format, and appointments with no patient. You add rules so these errors cannot get in at all.",
+        "Six months in, the database holds birth dates in the future, four spellings of BlueCross, phone numbers in every format, and appointments with no customer. You add rules so these errors cannot get in at all.",
       fileName: "Harborline_Practice.accdb",
       minutes: 8,
-      initial: accessDoc({ tables: [patients(), apptsOptionalPatient(), providers()] }),
+      initial: accessDoc({ tables: [customers(), apptsOptionalCustomer(), estimators()] }),
       tasks: [
         {
-          instruction: "Open the Patients table in Design View.",
-          hint: "Right-click Patients in the Navigation Pane and choose Design View.",
-          steps: [openIn("table", "Patients", "Design View")],
+          instruction: "Open the Customers table in Design View.",
+          hint: "Right-click Customers in the Navigation Pane and choose Design View.",
+          steps: [openIn("table", "Customers", "Design View")],
         },
         {
           instruction: "Add the validation rule <=Date() to DateOfBirth, so a birth date cannot be in the future.",
           hint: "Click the DateOfBirth row. In Field Properties, click Validation Rule and type <=Date().",
-          steps: [prop("Validation Rule", "<=Date()", designField("Patients", "DateOfBirth"), "Click the DateOfBirth row first.")],
+          steps: [prop("Validation Rule", "<=Date()", designField("Customers", "DateOfBirth"), "Click the DateOfBirth row first.")],
         },
         {
           instruction: "Set the validation text for DateOfBirth to “Date of birth must be a past date. Please check the entry.”",
           hint: "With DateOfBirth selected, click Validation Text in Field Properties and type the message without quotation marks. Validation Text is plain text that Access shows as the error message; only text values inside a Validation Rule go in quotes.",
-          steps: [prop("Validation Text", "Date of birth must be a past date. Please check the entry.", designField("Patients", "DateOfBirth"), "Click the DateOfBirth row first.")],
+          steps: [prop("Validation Text", "Date of birth must be a past date. Please check the entry.", designField("Customers", "DateOfBirth"), "Click the DateOfBirth row first.")],
         },
         {
-          instruction: 'Allow only three plans in InsurancePlan with the validation rule "BlueCross" Or "Aetna" Or "Medicare"',
-          hint: 'Click the InsurancePlan row and type "BlueCross" Or "Aetna" Or "Medicare" in Validation Rule.',
-          steps: [prop("Validation Rule", '"BlueCross" Or "Aetna" Or "Medicare"', designField("Patients", "InsurancePlan"), "Click the InsurancePlan row first.")],
+          instruction: 'Allow only three plans in LeadSource with the validation rule "Neighbor" Or "Website" Or "Home Show"',
+          hint: 'Click the LeadSource row and type "Neighbor" Or "Website" Or "Home Show" in Validation Rule.',
+          steps: [prop("Validation Rule", '"Neighbor" Or "Website" Or "Home Show"', designField("Customers", "LeadSource"), "Click the LeadSource row first.")],
         },
         {
           instruction: "Give the Phone field the Phone Number input mask, storing the symbols with the data.",
           hint: "Click the Phone row, click in Input Mask, and click the Build button (...). Choose Phone Number, click Next twice, choose With the symbols in the mask, and click Finish.",
-          steps: [prop("Input Mask", [PHONE_MASK, "(999) 000-0000;0;_", "!(999) 000-0000;0;_"], designField("Patients", "Phone"), "Click the Phone row first.")],
+          steps: [prop("Input Mask", [PHONE_MASK, "(999) 000-0000;0;_", "!(999) 000-0000;0;_"], designField("Customers", "Phone"), "Click the Phone row first.")],
         },
         {
           instruction: "Save the table design.",
@@ -1043,11 +1043,11 @@ const module5: Record<string, SimDefinition[]> = {
           steps: [saveObj()],
         },
         {
-          instruction: "Open the Appointments table in Design View, make PatientID required, and save the table.",
-          hint: "Right-click Appointments and choose Design View. Click the PatientID row, set Required to Yes, and press Ctrl+S.",
+          instruction: "Open the Appointments table in Design View, make CustomerID required, and save the table.",
+          hint: "Right-click Appointments and choose Design View. Click the CustomerID row, set Required to Yes, and press Ctrl+S.",
           steps: [
             openIn("table", "Appointments", "Design View"),
-            prop("Required", "Yes", designField("Appointments", "PatientID"), "Click the PatientID row first."),
+            prop("Required", "Yes", designField("Appointments", "CustomerID"), "Click the CustomerID row first."),
             saveObj(),
           ],
         },
@@ -1064,7 +1064,7 @@ const module5: Record<string, SimDefinition[]> = {
         "Last week a power outage corrupted six hours of appointment entries, and there was no backup. You set up the protections the practice manager asked for: dated backups in a second location, a compact and repair, a password, and compacting on close.",
       fileName: "Harborline_Appointments.accdb",
       minutes: 6,
-      initial: accessDoc({ tables: [patients(), appointments(), providers()], relationships: apptRelationships(), saved: { location: "S:\\Harborline Shared" } }),
+      initial: accessDoc({ tables: [customers(), appointments(), estimators()], relationships: apptRelationships(), saved: { location: "S:\\Harborline Shared" } }),
       tasks: [
         {
           instruction: "Back up the database to the OneDrive - BEOC folder, keeping the suggested date-stamped file name.",
@@ -1101,25 +1101,25 @@ const module5: Record<string, SimDefinition[]> = {
       app: "access",
       title: "Archive records past the retention period",
       scenario:
-        "Under the company's seven-year policy for adult records, patients not seen since before 2019 can move out of the active database. You find them with a query, copy them to an archive table, and log the action for the compliance file.",
+        "Under the company's seven-year policy for adult records, customers not seen since before 2019 can move out of the active database. You find them with a query, copy them to an archive table, and log the action for the compliance file.",
       fileName: "Harborline_Practice.accdb",
       minutes: 7,
-      initial: accessDoc({ tables: [retentionPatients(), retentionLog()] }),
+      initial: accessDoc({ tables: [retentionCustomers(), retentionLog()] }),
       tasks: [
         {
-          instruction: "Start a new query in Design View based on the Patients table.",
-          hint: "Create › Queries › Query Design, then double-click Patients in the Add Tables pane.",
+          instruction: "Start a new query in Design View based on the Customers table.",
+          hint: "Create › Queries › Query Design, then double-click Customers in the Add Tables pane.",
           anyOrder: true,
-          steps: [cmd("create.queryDesign"), cmd("query.addTable", "Patients")],
+          steps: [cmd("create.queryDesign"), cmd("query.addTable", "Customers")],
         },
         {
-          instruction: "Add the PatientID, LastName, FirstName and LastVisit fields to the grid.",
-          hint: "Double-click each field in the Patients field list.",
+          instruction: "Add the CustomerID, LastName, FirstName and LastVisit fields to the grid.",
+          hint: "Double-click each field in the Customers field list.",
           anyOrder: true,
-          steps: [addQField("Query1", "Patients", "PatientID"), addQField("Query1", "Patients", "LastName"), addQField("Query1", "Patients", "FirstName"), addQField("Query1", "Patients", "LastVisit")],
+          steps: [addQField("Query1", "Customers", "CustomerID"), addQField("Query1", "Customers", "LastName"), addQField("Query1", "Customers", "FirstName"), addQField("Query1", "Customers", "LastVisit")],
         },
         {
-          instruction: "Show only patients whose last visit was before 1/1/2019.",
+          instruction: "Show only customers whose last visit was before 1/1/2019.",
           hint: "In the Criteria row under LastVisit, type <#1/1/2019#.",
           steps: [qcell("Query1", "LastVisit", "Criteria", "<#1/1/2019#")],
         },
@@ -1130,18 +1130,18 @@ const module5: Record<string, SimDefinition[]> = {
           steps: [runQuery(), saveAs("Archive Candidates")],
         },
         {
-          instruction: "Turn the query into a make-table query that creates a table named Patients_Archive, then run it.",
-          hint: "Home › View › Design View. Query Design › Query Type › Make Table, type Patients_Archive, and click OK. Then click Run and choose Yes to paste the rows.",
-          steps: [dlg("makeTable", { name: "Patients_Archive" }), cmd("query.run"), cmd("query.execute")],
+          instruction: "Turn the query into a make-table query that creates a table named Customers_Archive, then run it.",
+          hint: "Home › View › Design View. Query Design › Query Type › Make Table, type Customers_Archive, and click OK. Then click Run and choose Yes to paste the rows.",
+          steps: [dlg("makeTable", { name: "Customers_Archive" }), cmd("query.run"), cmd("query.execute")],
         },
         {
-          instruction: "Log the archive in the RetentionLog table: ActionDate 10/20/2026, RecordType Patient records, Description Copied 3 patient records to Patients_Archive, AuthorizedBy Practice Manager.",
+          instruction: "Log the archive in the RetentionLog table: ActionDate 10/20/2026, RecordType Customer records, Description Copied 3 customer records to Customers_Archive, AuthorizedBy Practice Manager.",
           hint: "Double-click RetentionLog in the Navigation Pane. In the (New) row, type each value and press Tab to move to the next field.",
           anyOrder: true,
           steps: [
             cell("RetentionLog", "r2", "ActionDate", "10/20/2026"),
-            cell("RetentionLog", "r2", "RecordType", "Patient records"),
-            cell("RetentionLog", "r2", "Description", "Copied 3 patient records to Patients_Archive"),
+            cell("RetentionLog", "r2", "RecordType", "Customer records"),
+            cell("RetentionLog", "r2", "Description", "Copied 3 customer records to Customers_Archive"),
             cell("RetentionLog", "r2", "AuthorizedBy", "Practice Manager"),
           ],
         },
@@ -1155,13 +1155,13 @@ const module5: Record<string, SimDefinition[]> = {
       app: "access",
       title: "Run the weekly data-quality routine",
       scenario:
-        "The new data management plan gives you a weekly checklist: find appointments missing a patient, keep object names readable, make insurance plans a controlled list, and back up the file.",
+        "The new data management plan gives you a weekly checklist: find appointments missing a customer, keep object names readable, make insurance plans a controlled list, and back up the file.",
       fileName: "Harborline_Practice.accdb",
       minutes: 9,
-      initial: accessDoc({ tables: [patients(), apptsWithGaps(), providers(), insurancePlans()], queries: [outstandingBilling()] }),
+      initial: accessDoc({ tables: [customers(), apptsWithGaps(), estimators(), insurancePlans()], queries: [outstandingBilling()] }),
       tasks: [
         {
-          instruction: "Start a new query in Design View on the Appointments table with the AppointmentID, AppointmentDate and PatientID fields.",
+          instruction: "Start a new query in Design View on the Appointments table with the AppointmentID, AppointmentDate and CustomerID fields.",
           hint: "Create › Queries › Query Design, double-click Appointments, then double-click each of the three fields.",
           anyOrder: true,
           steps: [
@@ -1169,19 +1169,19 @@ const module5: Record<string, SimDefinition[]> = {
             cmd("query.addTable", "Appointments"),
             addQField("Query1", "Appointments", "AppointmentID"),
             addQField("Query1", "Appointments", "AppointmentDate"),
-            addQField("Query1", "Appointments", "PatientID"),
+            addQField("Query1", "Appointments", "CustomerID"),
           ],
         },
         {
-          instruction: "Show only appointments that have no PatientID.",
-          hint: "In the Criteria row under PatientID, type Is Null.",
-          steps: [qcell("Query1", "PatientID", "Criteria", "Is Null")],
+          instruction: "Show only appointments that have no CustomerID.",
+          hint: "In the Criteria row under CustomerID, type Is Null.",
+          steps: [qcell("Query1", "CustomerID", "Criteria", "Is Null")],
         },
         {
-          instruction: "Run the query and save it as Appointments Missing PatientID.",
+          instruction: "Run the query and save it as Appointments Missing CustomerID.",
           hint: "Query Design › Results › Run, then press Ctrl+S, type the name, and click OK.",
           anyOrder: true,
-          steps: [runQuery(), saveAs("Appointments Missing PatientID")],
+          steps: [runQuery(), saveAs("Appointments Missing CustomerID")],
         },
         {
           instruction: "Rename the query qry1 to WeeklyOutstandingBilling so its purpose is clear.",
@@ -1189,15 +1189,15 @@ const module5: Record<string, SimDefinition[]> = {
           steps: [typed("nav:query:qry1", "WeeklyOutstandingBilling")],
         },
         {
-          instruction: "In the Patients table, turn InsurancePlan into a lookup field that gets its values from the PlanName field of the InsurancePlans table.",
-          hint: "Open Patients in Design View. In the InsurancePlan row, choose Lookup Wizard in the Data Type list. Choose to get the values from another table, pick InsurancePlans, move only PlanName to Selected Fields, and click Finish.",
+          instruction: "In the Customers table, turn LeadSource into a lookup field that gets its values from the PlanName field of the LeadSources table.",
+          hint: "Open Customers in Design View. In the LeadSource row, choose Lookup Wizard in the Data Type list. Choose to get the values from another table, pick LeadSources, move only PlanName to Selected Fields, and click Finish.",
           steps: [
-            openIn("table", "Patients", "Design View"),
-            dlg("backstage:lookupWizard", { table: "Patients", field: "InsurancePlan", source: LOOKUP_SOURCES[0], lookupTable: "InsurancePlans", lookupField: "PlanName" }),
+            openIn("table", "Customers", "Design View"),
+            dlg("backstage:lookupWizard", { table: "Customers", field: "LeadSource", source: LOOKUP_SOURCES[0], lookupTable: "LeadSources", lookupField: "PlanName" }),
           ],
         },
         {
-          instruction: "Save the Patients table design.",
+          instruction: "Save the Customers table design.",
           hint: "Press Ctrl+S, or click Save on the Quick Access Toolbar.",
           steps: [saveObj()],
         },
@@ -1215,28 +1215,28 @@ const module5: Record<string, SimDefinition[]> = {
 /* Module 6                                                            */
 /* ------------------------------------------------------------------ */
 
-/** Patients with a text Status field, for the SQL lesson's examples. */
-const sqlPatients = (): AccTable => {
-  const p = patients();
+/** Customers with a text Status field, for the SQL lesson's examples. */
+const sqlCustomers = (): AccTable => {
+  const p = customers();
   return table(
-    "Patients",
-    [fld.auto("PatientID"), fld.text("LastName", 50, { required: true }), fld.text("FirstName", 50), fld.text("City", 30), fld.text("Status", 10, { defaultValue: '"Active"' })],
-    p.rows.map((r) => [r.PatientID, r.LastName, r.FirstName, r.City, r.IsActivePatient ? "Active" : "Inactive"]),
+    "Customers",
+    [fld.auto("CustomerID"), fld.text("LastName", 50, { required: true }), fld.text("FirstName", 50), fld.text("City", 30), fld.text("Status", 10, { defaultValue: '"Active"' })],
+    p.rows.map((r) => [r.CustomerID, r.LastName, r.FirstName, r.City, r.IsActiveCustomer ? "Active" : "Inactive"]),
   );
 };
 /* Thompson (Queens) is made inactive so the missing parentheses show up in the results. */
-const sqlPatientsTable = (() => {
-  const t = sqlPatients();
+const sqlCustomersTable = (() => {
+  const t = sqlCustomers();
   t.rows.find((r) => r.LastName === "Thompson")!.Status = "Inactive";
   return t;
 })();
 
 const buggyQuery = (): AccQuery => ({
-  name: "Active Brooklyn and Queens Patients",
+  name: "Active Freeport and Queens Customers",
   type: "Select",
-  tables: ["Patients"],
+  tables: ["Customers"],
   cols: [],
-  sql: "SELECT LastName, FirstName, City, Status\nFROM Patients\nWHERE Status = 'Active' AND City = 'Brooklyn' OR City = 'Queens'\nORDER BY LastName;",
+  sql: "SELECT LastName, FirstName, City, Status\nFROM Customers\nWHERE Status = 'Active' AND City = 'Freeport' OR City = 'Queens'\nORDER BY LastName;",
   saved: true,
 });
 
@@ -1250,22 +1250,22 @@ const module6: Record<string, SimDefinition[]> = {
       app: "access",
       title: "Read and write SQL",
       scenario:
-        "A query left by a previous employee returns inactive patients it should skip. You read its SQL to find the bug, then write two supply queries by hand in SQL View.",
+        "A query left by a previous employee returns inactive customers it should skip. You read its SQL to find the bug, then write two supply queries by hand in SQL View.",
       fileName: "Harborline_Practice.accdb",
       minutes: 9,
-      initial: accessDoc({ tables: [sqlPatientsTable, supplies()], queries: [buggyQuery()] }),
+      initial: accessDoc({ tables: [sqlCustomersTable, supplies()], queries: [buggyQuery()] }),
       tasks: [
         {
-          instruction: "Open the Active Brooklyn and Queens Patients query in SQL View.",
+          instruction: "Open the Active Freeport and Queens Customers query in SQL View.",
           hint: "Right-click the query in the Navigation Pane and choose Design View, then Home › Views › View › SQL View.",
-          steps: [openIn("query", "Active Brooklyn and Queens Patients", "SQL View")],
+          steps: [openIn("query", "Active Freeport and Queens Customers", "SQL View")],
         },
         {
-          instruction: "AND is applied before OR, so inactive Queens patients slip through. Put parentheses around the two City conditions, then run the query.",
-          hint: "Edit the WHERE line so it reads WHERE Status = 'Active' AND (City = 'Brooklyn' OR City = 'Queens'), then click Query Design › Results › Run.",
+          instruction: "AND is applied before OR, so inactive Queens customers slip through. Put parentheses around the two City conditions, then run the query.",
+          hint: "Edit the WHERE line so it reads WHERE Status = 'Active' AND (City = 'Freeport' OR City = 'Queens'), then click Query Design › Results › Run.",
           anyOrder: true,
           steps: [
-            typed("sql:Active Brooklyn and Queens Patients", ["where", "status", "active", "and", "(", "brooklyn", "or", "queens", ")"], { match: "all" }),
+            typed("sql:Active Freeport and Queens Customers", ["where", "status", "active", "and", "(", "brooklyn", "or", "queens", ")"], { match: "all" }),
             runQuery(),
           ],
         },
@@ -1396,7 +1396,7 @@ const module6: Record<string, SimDefinition[]> = {
 /* Module 7                                                            */
 /* ------------------------------------------------------------------ */
 
-const DEPTS = ["Front Desk", "Exam Rooms", "Lab", "Billing"];
+const DEPTS = ["Front Desk", "Conference Rooms", "Electrical", "Billing"];
 /** Supply orders by month and department, for the crosstab. */
 const deptOrders = (): AccTable => {
   const rows: (string | number)[][] = [];
@@ -1413,15 +1413,15 @@ const deptOrders = (): AccTable => {
 const ORDER_FIELDS = () => [fld.auto("OrderID"), fld.date("OrderDate"), fld.text("Department", 30), fld.text("ItemName", 60), fld.cur("TotalCost")];
 const oldOrders = (): AccTable =>
   table("SupplyOrders", ORDER_FIELDS(), [
-    [1, "2025-09-12", "Exam Rooms", "Exam Table Paper", 224],
+    [1, "2025-09-12", "Conference Rooms", "Rosin Paper (Roll)", 224],
     [2, "2025-10-03", "Front Desk", "Appointment Cards", 60],
-    [3, "2025-11-12", "Exam Rooms", "Tongue Depressors", 46.5],
+    [3, "2025-11-12", "Conference Rooms", "Paint Stir Sticks", 46.5],
     [4, "2025-12-03", "Front Desk", "Copy Paper (Case)", 125.97],
-    [5, "2025-12-18", "Lab", "Specimen Cups", 42.5],
-    [6, "2026-01-09", "Exam Rooms", "Gloves, Nitrile Medium", 179],
+    [5, "2025-12-18", "Electrical", "Wire Nuts (Bag)", 42.5],
+    [6, "2026-01-09", "Conference Rooms", "Work Gloves, Medium", 179],
     [7, "2026-02-20", "Billing", "File Folders (Box)", 73.75],
-    [8, "2026-04-11", "Lab", "Specimen Cups", 42.5],
-    [9, "2026-06-30", "Exam Rooms", "Exam Table Paper", 224],
+    [8, "2026-04-11", "Electrical", "Wire Nuts (Bag)", 42.5],
+    [9, "2026-06-30", "Conference Rooms", "Rosin Paper (Roll)", 224],
     [10, "2026-09-25", "Front Desk", "Copy Paper (Case)", 83.98],
   ]);
 const ordersArchive = (): AccTable => {
@@ -1480,7 +1480,7 @@ const module7: Record<string, SimDefinition[]> = {
           steps: [
             addQField("Query1", "Supplies", "Category"),
             addQField("Query1", "Supplies", "UnitCost"),
-            qcell("Query1", "Category", "Criteria", '"Medical"'),
+            qcell("Query1", "Category", "Criteria", '"Jobsite"'),
             qcell("Query1", "UnitCost", "Update To", "[UnitCost]*1.05"),
           ],
         },
@@ -1609,18 +1609,18 @@ const frontDeskForms = (): AccForm[] => [
     layout: "Columnar",
     controls: [
       { id: "Title", kind: "label", caption: "Appointments", section: "Form Header", order: 0, fontSize: 18 },
-      ...["AppointmentID", "PatientID", "ProviderID", "AppointmentDate", "VisitType", "Copay"].map((f, i) => ({ id: f, kind: "textbox" as const, source: f, label: f, section: "Detail", order: i + 1 })),
+      ...["AppointmentID", "CustomerID", "EstimatorID", "AppointmentDate", "VisitType", "TripFee"].map((f, i) => ({ id: f, kind: "textbox" as const, source: f, label: f, section: "Detail", order: i + 1 })),
     ],
     saved: true,
     allowAdditions: true,
   },
   {
-    name: "Patient Check-In",
-    recordSource: "Patients",
+    name: "Customer Check-In",
+    recordSource: "Customers",
     layout: "Columnar",
     controls: [
-      { id: "Title", kind: "label", caption: "Patient Check-In", section: "Form Header", order: 0, fontSize: 18 },
-      ...["PatientID", "LastName", "FirstName", "Phone", "InsurancePlan"].map((f, i) => ({ id: f, kind: "textbox" as const, source: f, label: f, section: "Detail", order: i + 1 })),
+      { id: "Title", kind: "label", caption: "Customer Check-In", section: "Form Header", order: 0, fontSize: 18 },
+      ...["CustomerID", "LastName", "FirstName", "Phone", "LeadSource"].map((f, i) => ({ id: f, kind: "textbox" as const, source: f, label: f, section: "Detail", order: i + 1 })),
     ],
     saved: true,
     allowAdditions: true,
@@ -1673,7 +1673,7 @@ const module8: Record<string, SimDefinition[]> = {
         "Every morning five front desk staff open the appointments form, filter it to today, and open the check-in form, and one of them keeps forgetting the filter. You turn the routine into a macro behind one button.",
       fileName: "Harborline_Practice.accdb",
       minutes: 9,
-      initial: accessDoc({ tables: [patients(), appointments(), providers()], relationships: apptRelationships(), forms: frontDeskForms() }),
+      initial: accessDoc({ tables: [customers(), appointments(), estimators()], relationships: apptRelationships(), forms: frontDeskForms() }),
       tasks: [
         {
           instruction: "Create a new macro whose first action opens the Appointments form.",
@@ -1686,9 +1686,9 @@ const module8: Record<string, SimDefinition[]> = {
           steps: [cmd("macro.addAction", "ApplyFilter"), typed("marg:Macro1.2.Where Condition", spaced("[AppointmentDate]=Date()"))],
         },
         {
-          instruction: "Add a third action that opens the Patient Check-In form.",
-          hint: "In Add New Action, choose OpenForm, then choose Patient Check-In in the Form Name box.",
-          steps: [cmd("macro.addAction", "OpenForm"), typed("marg:Macro1.3.Form Name", "Patient Check-In")],
+          instruction: "Add a third action that opens the Customer Check-In form.",
+          hint: "In Add New Action, choose OpenForm, then choose Customer Check-In in the Form Name box.",
+          steps: [cmd("macro.addAction", "OpenForm"), typed("marg:Macro1.3.Form Name", "Customer Check-In")],
         },
         {
           instruction: "Save the macro as Morning Routine.",

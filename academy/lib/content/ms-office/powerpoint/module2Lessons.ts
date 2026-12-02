@@ -289,7 +289,7 @@ ordered: true,
 items: [
 "Open the practice presentation.",
 "Select slide 4.",
-"Move the text 'Lower blood pressure' so it appears between 'Companionship' and 'Social opportunities'.",
+"Move the text 'Higher resale value' so it appears between 'More living space' and 'Room to entertain'.",
 "Use either Cut and Paste or Drag and Drop.",
 "Select the list of benefits and apply italics formatting.",
 "Select the title 'Did You Know?' remove the bold formatting and change the font size to 36 pt.",
@@ -331,7 +331,7 @@ sections: [
      blocks: [
        {
          type: "scenario",
-         role: "You explain the referral workflow at Harborline Builders.",
+         role: "You explain the new job workflow at Harborline Builders.",
          text: "Six bullets describing six sequential steps. The audience sees six equal-looking items and cannot tell that order matters, that step three depends on step two, or where the decision point is. A simple diagram would have shown all three instantly.",
          task: "Use numbers when sequence matters, and consider whether a list is the right form at all.",
        },

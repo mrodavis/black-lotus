@@ -14,7 +14,7 @@ export const module1Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "It is your first morning at Harborline Builders and your supervisor asks you to move a patient file from the slow old computer at the front desk to the new workstation. The IT vendor is on the phone asking whether the old machine has an SSD or HDD and how much RAM it has. You need to be able to answer those questions, check the settings, and get the job done. This lesson gives you the foundational vocabulary and knowledge to do exactly that.",
+            text: "It is your first morning at Harborline Builders and your supervisor asks you to move a customer file from the slow old computer at the front desk to the new workstation. The IT vendor is on the phone asking whether the old machine has an SSD or HDD and how much RAM it has. You need to be able to answer those questions, check the settings, and get the job done. This lesson gives you the foundational vocabulary and knowledge to do exactly that.",
           },
         ],
       },
@@ -28,8 +28,8 @@ export const module1Lessons: Lesson[] = [
           {
             type: "list",
             items: [
-              "The CPU (Central Processing Unit) is the brain of the computer — it executes every instruction, calculation, and operation the computer performs. A faster CPU means programs open more quickly, files save faster, and the computer handles multiple tasks without slowing down. At Harborline Builders, a computer with a modern multi-core CPU can run the electronic health records system, Outlook, and Word simultaneously without freezing.",
-              "RAM (Random Access Memory) is the computer's short-term working memory — it holds the data and programs that are currently in use. More RAM means you can have more programs and browser tabs open at once without the computer slowing down. Windows 11 requires at least 4 GB of RAM, but an office workstation that runs EHR software, email, and productivity tools at the same time works better with 8 GB, and 16 GB is comfortable.",
+              "The CPU (Central Processing Unit) is the brain of the computer — it executes every instruction, calculation, and operation the computer performs. A faster CPU means programs open more quickly, files save faster, and the computer handles multiple tasks without slowing down. At Harborline Builders, a computer with a modern multi-core CPU can run the job management software system, Outlook, and Word simultaneously without freezing.",
+              "RAM (Random Access Memory) is the computer's short-term working memory — it holds the data and programs that are currently in use. More RAM means you can have more programs and browser tabs open at once without the computer slowing down. Windows 11 requires at least 4 GB of RAM, but an office workstation that runs JobTrack software, email, and productivity tools at the same time works better with 8 GB, and 16 GB is comfortable.",
               "Storage is where your files, programs, and operating system live permanently — even when the computer is off. There are two main types: HDDs (Hard Disk Drives) which are older and slower but less expensive, and SSDs (Solid State Drives) which are significantly faster, more durable, and now the standard in modern workstations. To find out which kind your computer has, open Task Manager › Performance › Disk 0 (C:): the drive type (SSD or HDD) appears under its name.",
               "The motherboard is the main circuit board that connects all components — CPU, RAM, storage, and expansion cards all plug into the motherboard. You will rarely interact with the motherboard directly, but understanding it exists helps you understand why upgrading one component sometimes requires upgrading others.",
               "The power supply converts electricity from the wall outlet into the voltages needed by the computer's components. Desktops have a visible power supply unit (PSU); laptops have an external power adapter (brick) that does the same job. A failing power supply can cause random shutdowns and restarts — a useful thing to know when troubleshooting.",
@@ -47,7 +47,7 @@ export const module1Lessons: Lesson[] = [
           {
             type: "list",
             items: [
-              "Input devices send data into the computer — the keyboard types text and commands, the mouse controls the cursor and clicks, the scanner converts paper documents into digital files, and the webcam captures video for virtual meetings. At a medical office front desk, the keyboard and mouse are your primary input tools, followed by the document scanner for patient intake forms.",
+              "Input devices send data into the computer — the keyboard types text and commands, the mouse controls the cursor and clicks, the scanner converts paper documents into digital files, and the webcam captures video for virtual meetings. At a construction office front desk, the keyboard and mouse are your primary input tools, followed by the document scanner for customer intake forms.",
               "Output devices send information from the computer to the user — the monitor displays everything visually, the printer produces physical documents, and speakers output audio for video calls and system sounds. Monitors come in different sizes and resolutions; a higher resolution (such as 1920x1080 Full HD) displays more detail and reduces eye strain during long work sessions.",
               "USB ports are the most common way to connect peripherals — keyboards, mice, printers, USB drives, and phone chargers all use USB connections. Modern computers may have USB-A ports (the standard rectangular type), USB-C ports (smaller, oval), or both. If a device is not being recognized, a different USB port on the same computer often resolves the issue.",
               "Monitors typically connect via HDMI or DisplayPort cables — both carry both video and audio signals. Older monitors may use VGA, a blue connector with screws that carries video only. If you need to connect two monitors to one computer (common in busy office environments), you will need either two video ports on the computer or a docking station. Dual monitors help staff who work across multiple applications at the same time.",
@@ -123,7 +123,7 @@ export const module1Lessons: Lesson[] = [
         blocks: [
           {
             type: "tip",
-            text: "AI Task: Ask ChatGPT — 'I work as an office assistant in a medical clinic. What are the 5 most important things I should know about my work computer to be able to describe problems accurately to IT support?' Review the response and identify which items you already know and which you need to learn about your specific workstation.",
+            text: "AI Task: Ask ChatGPT — 'I work as an office assistant in a medical office. What are the 5 most important things I should know about my work computer to be able to describe problems accurately to IT support?' Review the response and identify which items you already know and which you need to learn about your specific workstation.",
           },
         ],
       },
@@ -132,7 +132,7 @@ export const module1Lessons: Lesson[] = [
         blocks: [
           {
             type: "knowledge-check",
-            question: "Your computer is running very slowly when you have Outlook, the EHR system, and Word open at the same time. Which component is most likely the bottleneck?",
+            question: "Your computer is running very slowly when you have Outlook, JobTrack system, and Word open at the same time. Which component is most likely the bottleneck?",
             options: [
               "The monitor — the resolution is too high",
               "The power supply — it cannot handle all three programs",
@@ -185,7 +185,7 @@ export const module1Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "A new front desk staff member at Harborline Builders has never used Windows before — they have only used phones and tablets. On their first day, they cannot find the EHR application, do not know how to switch between the patient record and their email, and accidentally close a document without saving it. Learning to navigate Windows fluently is not optional for office work — it is the foundation everything else is built on.",
+            text: "A new front desk staff member at Harborline Builders has never used Windows before — they have only used phones and tablets. On their first day, they cannot find JobTrack application, do not know how to switch between the customer record and their email, and accidentally close a document without saving it. Learning to navigate Windows fluently is not optional for office work — it is the foundation everything else is built on.",
           },
         ],
       },
@@ -199,9 +199,9 @@ export const module1Lessons: Lesson[] = [
           {
             type: "list",
             items: [
-              "The desktop is the main work surface — it can hold shortcuts (icons) to programs and files you access frequently. In an office setting, your desktop should be organized: keep only the icons you use daily (EHR system, Word, Outlook) and avoid cluttering it with dozens of unrelated shortcuts, which makes it harder to find what you need quickly.",
+              "The desktop is the main work surface — it can hold shortcuts (icons) to programs and files you access frequently. In an office setting, your desktop should be organized: keep only the icons you use daily (JobTrack system, Word, Outlook) and avoid cluttering it with dozens of unrelated shortcuts, which makes it harder to find what you need quickly.",
               "The Start menu (select the Start button, the Windows logo on the taskbar, or press the Windows key) is the central launcher for all programs on your computer. In Windows 11 the taskbar is centered by default, so Start sits at the left of the centered icons rather than in the screen's corner. You can click any pinned app to open it immediately, or type the name of any program in the search box at the top to find it instantly. Knowing that you can type to search is the most important shortcut in the Start menu — it is faster than scrolling through an alphabetical list.",
-              "Pinning programs to the Start menu or taskbar is the most efficient way to access frequently used applications — search for the app (or find it in Start), right-click it, and choose Pin to Start or Pin to taskbar (in the All apps list, Pin to taskbar is under More). If the app is already open, right-click its taskbar button and select Pin to taskbar. To remove it later, right-click the pinned button and select Unpin from taskbar. At Harborline Builders, you should pin at minimum: your EHR software, Outlook, Word, and File Explorer. This saves you from searching for them dozens of times per day.",
+              "Pinning programs to the Start menu or taskbar is the most efficient way to access frequently used applications — search for the app (or find it in Start), right-click it, and choose Pin to Start or Pin to taskbar (in the All apps list, Pin to taskbar is under More). If the app is already open, right-click its taskbar button and select Pin to taskbar. To remove it later, right-click the pinned button and select Unpin from taskbar. At Harborline Builders, you should pin at minimum: your JobTrack software, Outlook, Word, and File Explorer. This saves you from searching for them dozens of times per day.",
               "The Search bar on the taskbar (or Windows key + S) searches your entire computer — installed programs, files, settings, and the web — simultaneously. If you cannot find something, search for it. Typing 'printer' opens printer settings. Typing 'sound' opens sound settings. This is faster than navigating through the Settings menu for most tasks.",
             ],
           },
@@ -218,7 +218,7 @@ export const module1Lessons: Lesson[] = [
             type: "list",
             items: [
               "Every open program appears as a button on the taskbar — click it once to bring that window to the front, click it again to minimize it. When multiple windows of the same program are open (such as two Word documents), hovering over the taskbar button shows thumbnails of each window so you can choose the right one.",
-              "Alt+Tab is the keyboard shortcut for switching between open windows — hold Alt and press Tab repeatedly to cycle through every open window. Release Alt to select the highlighted window. This is the fastest way to switch between programs during busy multi-tasking situations, such as copying data from an Excel spreadsheet into a patient record form.",
+              "Alt+Tab is the keyboard shortcut for switching between open windows — hold Alt and press Tab repeatedly to cycle through every open window. Release Alt to select the highlighted window. This is the fastest way to switch between programs during busy multi-tasking situations, such as copying data from an Excel spreadsheet into a customer record form.",
               "Snap layouts allow you to arrange two or more windows side by side on your screen — drag a window to the left edge of the screen to snap it to the left half, or drag to the right edge to snap right. Windows 11 adds snap layouts: hover over a window's maximize button or press Windows logo key + Z, then pick a spot in a preset grid. You can also press Windows logo key + Left or Right arrow to snap the window you are using. Side-by-side layouts are essential when you need to reference one document while typing in another.",
               "The system tray (bottom-right corner of the taskbar) shows background processes like antivirus, OneDrive sync status, volume, network connection, and the clock. A small icon here that you do not recognize is usually a program running in the background — right-click it to see options. The network icon tells you instantly whether you are connected to the office Wi-Fi or ethernet.",
             ],
@@ -235,9 +235,9 @@ export const module1Lessons: Lesson[] = [
           {
             type: "list",
             items: [
-              "The left panel (Navigation pane) shows your computer's folder structure — Home is at the top (its Quick access section shows your pinned folders, such as Desktop, Documents, and Downloads), followed by OneDrive, This PC (your local drives), and any mapped network drives. At Harborline Builders, the shared network drive for patient documents appears here as a mapped drive with a drive letter (like Z: or P:).",
+              "The left panel (Navigation pane) shows your computer's folder structure — Home is at the top (its Quick access section shows your pinned folders, such as Desktop, Documents, and Downloads), followed by OneDrive, This PC (your local drives), and any mapped network drives. At Harborline Builders, the shared network drive for customer documents appears here as a mapped drive with a drive letter (like Z: or P:).",
               "The right panel shows the contents of whatever folder is selected in the left panel — files and subfolders appear here. You can change the view (icons, list, or details) with View on the command bar at the top of the window. The Details view (showing file name, date modified, type, and size in columns) is the most useful view for office file management because it shows the information you need to identify the right file quickly.",
-              "The address bar at the top of File Explorer shows your current location in the folder hierarchy — for example: 'This PC > Documents > Patient Files > 2025.' You can click any segment of the address bar to jump directly to that folder, or type a new path and press Enter to navigate there directly.",
+              "The address bar at the top of File Explorer shows your current location in the folder hierarchy — for example: 'This PC > Documents > Customer Files > 2025.' You can click any segment of the address bar to jump directly to that folder, or type a new path and press Enter to navigate there directly.",
               "Back and Forward buttons (left arrows at the top) work just like a web browser — press Back to return to the previous folder you were viewing. This is useful when you navigate deep into a folder structure and need to return without clicking through the left panel again.",
             ],
           },
@@ -265,7 +265,7 @@ export const module1Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "At Harborline Builders, the network drive contains patient records protected by HIPAA. Browsing folders that contain patient data as a matter of curiosity — rather than for a specific work task — is a potential HIPAA violation even if you do not open any files. Access only the folders your role requires. If you accidentally navigate into a restricted folder, close it immediately and note the incident in case it needs to be reported. Your access to the network drive is logged, and IT can see which folders were opened and by whom.",
+            text: "At Harborline Builders, the network drive contains customer records protected by HIPAA. Browsing folders that contain customer data as a matter of curiosity — rather than for a specific work task — is a potential HIPAA violation even if you do not open any files. Access only the folders your role requires. If you accidentally navigate into a restricted folder, close it immediately and note the incident in case it needs to be reported. Your access to the network drive is logged, and IT can see which folders were opened and by whom.",
           },
         ],
       },
@@ -283,7 +283,7 @@ export const module1Lessons: Lesson[] = [
         blocks: [
           {
             type: "knowledge-check",
-            question: "You need to switch quickly from your email to a patient record in the EHR system without using the mouse. What is the fastest keyboard shortcut?",
+            question: "You need to switch quickly from your email to a customer record in JobTrack system without using the mouse. What is the fastest keyboard shortcut?",
             options: [
               "Ctrl+Tab — it cycles through open browser tabs",
               "Alt+Tab — it cycles through all open windows",
@@ -353,7 +353,7 @@ export const module1Lessons: Lesson[] = [
               "Installing software typically involves downloading an installer file (.exe or .msi) from the vendor's official website and running it. Double-click the downloaded file, follow the installation wizard's prompts (usually just clicking Next and then Install), and wait for completion. Always download software only from the vendor's official website or from a source your IT department has approved — downloading from unofficial sites is a major security risk.",
               "Uninstalling software is done through Settings > Apps > Installed apps — find the program you want to remove, select More (…) next to it, and select Uninstall. Do not simply delete the program's shortcut from your desktop — that only removes the shortcut, not the program itself. Proper uninstallation removes all associated files and registry entries.",
               "Running programs as Administrator is sometimes required for installation — if an installer prompts 'Do you want to allow this app to make changes to your device,' this is the User Account Control (UAC) dialog and clicking Yes is normal for legitimate software installers. If you are uncertain whether a prompt is legitimate, cancel and confirm with IT before proceeding.",
-              "Some enterprise software — including EHR systems and billing software used in medical offices — may require your IT administrator to install it, because it needs elevated permissions. If an installation fails with a permissions error, stop and contact IT rather than attempting workarounds.",
+              "Some enterprise software — including JobTrack systems and billing software used in construction offices — may require your IT administrator to install it, because it needs elevated permissions. If an installation fails with a permissions error, stop and contact IT rather than attempting workarounds.",
             ],
           },
         ],
@@ -363,12 +363,12 @@ export const module1Lessons: Lesson[] = [
         blocks: [
           {
             type: "paragraph",
-            text: "Software updates are not optional extras — they include critical security patches that protect the clinic from cyberattacks. Here is how to manage updates responsibly in an office setting:",
+            text: "Software updates are not optional extras — they include critical security patches that protect the office from cyberattacks. Here is how to manage updates responsibly in an office setting:",
           },
           {
             type: "list",
             items: [
-              "Windows Update (Settings > Windows Update) downloads and installs security patches, feature updates, and driver updates for Windows itself. In a managed office environment, IT usually controls when Windows Updates are installed to minimize disruption. If you see a pending update notification, check with your supervisor before restarting, because a restart might interrupt a long-running clinical process.",
+              "Windows Update (Settings > Windows Update) downloads and installs security patches, feature updates, and driver updates for Windows itself. In a managed office environment, IT usually controls when Windows Updates are installed to minimize disruption. If you see a pending update notification, check with your supervisor before restarting, because a restart might interrupt a long-running job process.",
               "Application updates should be installed promptly when they include security fixes. Many apps, including Microsoft 365 apps and web browsers such as Edge and Chrome, download their updates in the background and finish installing when you close and reopen them. When an app asks you to restart it to finish updating, do so at a natural break in your work.",
               "Restart counts as maintenance — many updates do not fully apply until the computer is restarted. At Harborline Builders, restart your workstation at the start or end of each shift rather than leaving it on indefinitely. A computer that has not been restarted in weeks may have pending updates causing performance issues.",
             ],
@@ -431,7 +431,7 @@ export const module1Lessons: Lesson[] = [
         blocks: [
           {
             type: "knowledge-check",
-            question: "Microsoft Word becomes unresponsive in the middle of an important patient letter. What is the correct first step?",
+            question: "Microsoft Word becomes unresponsive in the middle of an important customer letter. What is the correct first step?",
             options: [
               "Immediately press Ctrl+Alt+Delete and shut down the computer",
               "Wait up to 60 seconds to see if Word recovers, then use Task Manager to end the task if it does not",
@@ -484,7 +484,7 @@ export const module1Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "A colleague at Harborline Builders is having trouble reading the small text on the clinic's billing software. Another staff member cannot hear the hold music when transferring patients. A third has a workstation that has not been updated in months. You know where to find display settings, sound settings, and Windows Update — and you help all three in under 10 minutes. That is the value of knowing your way around Windows Settings.",
+            text: "A colleague at Harborline Builders is having trouble reading the small text on the office's billing software. Another staff member cannot hear the hold music when transferring customers. A third has a workstation that has not been updated in months. You know where to find display settings, sound settings, and Windows Update — and you help all three in under 10 minutes. That is the value of knowing your way around Windows Settings.",
           },
         ],
       },
@@ -517,7 +517,7 @@ export const module1Lessons: Lesson[] = [
             type: "list",
             items: [
               "Text size can be increased independently of the full display scale — in Accessibility > Text size, drag the slider and select Apply to make text larger without changing icon sizes or screen resolution. This is helpful for staff who find the default font size hard to read without needing a full display scale increase.",
-              "Magnifier is a built-in tool that zooms in on any part of the screen — press Windows key + Plus (+) to activate it and Windows key + Esc to close it. Useful for reading small-print sections of PDFs or zooming into a chart in the EHR system without changing any permanent settings.",
+              "Magnifier is a built-in tool that zooms in on any part of the screen — press Windows key + Plus (+) to activate it and Windows key + Esc to close it. Useful for reading small-print sections of PDFs or zooming into a chart in JobTrack system without changing any permanent settings.",
               "Contrast themes make text and interface elements much easier to distinguish for users with low vision — go to Accessibility > Contrast themes, choose a theme, and select Apply. To go back to the normal colors, choose None and select Apply. Knowing how to undo a contrast theme helps when a coworker turns one on by accident.",
               "Mouse pointer settings in Accessibility > Mouse pointer and touch let you increase the pointer size and change its color to make it easier to track on large monitors — especially useful for staff working on high-resolution displays where the default cursor can be difficult to locate quickly.",
             ],
@@ -544,14 +544,14 @@ export const module1Lessons: Lesson[] = [
         blocks: [
           {
             type: "paragraph",
-            text: "Windows Update downloads and installs security patches, feature improvements, and hardware driver updates. In a medical office, keeping systems updated is not just good practice — it is a component of HIPAA security compliance:",
+            text: "Windows Update downloads and installs security patches, feature improvements, and hardware driver updates. In a construction office, keeping systems updated is not just good practice — it is a component of HIPAA security compliance:",
           },
           {
             type: "list",
             items: [
-              "Security updates are released by Microsoft on the second Tuesday of every month (called Patch Tuesday) and address newly discovered vulnerabilities that attackers could exploit. A computer that is months or years behind on updates has known, documented vulnerabilities that hackers actively target. At Harborline Builders, unpatched computers are a liability to patient data security.",
+              "Security updates are released by Microsoft on the second Tuesday of every month (called Patch Tuesday) and address newly discovered vulnerabilities that attackers could exploit. A computer that is months or years behind on updates has known, documented vulnerabilities that hackers actively target. At Harborline Builders, unpatched computers are a liability to customer data security.",
               "Feature updates (new versions of Windows 11, typically released once per year) add new features. These take longer to install than security patches and may require a restart. In a managed IT environment, IT usually tests and schedules feature updates — do not install them independently if your office has an IT policy, as they can temporarily disrupt workflow.",
-              "To check for and install updates: Settings > Windows Update > Check for updates. If updates are found, select Download & install. When updates require a restart, select Schedule the restart and pick a time outside clinic hours — never force a restart mid-shift without completing and saving your current work.",
+              "To check for and install updates: Settings > Windows Update > Check for updates. If updates are found, select Download & install. When updates require a restart, select Schedule the restart and pick a time outside office hours — never force a restart mid-shift without completing and saving your current work.",
               "Updates should not stay paused — on the Windows Update page, Pause updates stops updates for a set period, and when the pause limit is reached Windows makes you install the latest updates before you can pause again. If updates are paused or managed on your workstation, ask your IT department why; it may be an intentional policy.",
             ],
           },
@@ -572,7 +572,7 @@ export const module1Lessons: Lesson[] = [
         blocks: [
           {
             type: "tip",
-            text: "AI Task: Ask ChatGPT — 'I work at a medical office and want to set up my Windows workstation ergonomically. What display, text size, and mouse settings should I adjust for comfortable 8-hour work days? Give me specific settings and where to find them in Windows 11.' Apply the recommendations to your own workstation and note which ones made the biggest difference.",
+            text: "AI Task: Ask ChatGPT — 'I work at a construction office and want to set up my Windows workstation ergonomically. What display, text size, and mouse settings should I adjust for comfortable 8-hour work days? Give me specific settings and where to find them in Windows 11.' Apply the recommendations to your own workstation and note which ones made the biggest difference.",
           },
         ],
       },
@@ -581,10 +581,10 @@ export const module1Lessons: Lesson[] = [
         blocks: [
           {
             type: "knowledge-check",
-            question: "Windows Update requires a restart to finish installing security patches. The clinic opens in 30 minutes. What should you do?",
+            question: "Windows Update requires a restart to finish installing security patches. The office opens in 30 minutes. What should you do?",
             options: [
-              "Click 'Restart Now' immediately so updates finish before patients arrive",
-              "Use 'Schedule the restart' to set the restart for after clinic hours",
+              "Click 'Restart Now' immediately so updates finish before customers arrive",
+              "Use 'Schedule the restart' to set the restart for after office hours",
               "Cancel the update — security patches are optional",
               "Unplug the computer to prevent the restart",
             ],
@@ -610,7 +610,7 @@ export const module1Lessons: Lesson[] = [
           "Open Settings › System › Display and set Scale (under Scale & layout) to the most comfortable size for your monitor. If you are using 100% and text looks small, try 125%. Record what you changed and why.",
           "Open Settings › System › Sound and check that the correct output device (speakers or headset) and input device (microphone) are selected. Test the microphone: select > next to it, then under Input settings select Start test, speak, and select Stop test. Record which devices are set.",
           "Open Settings › Accessibility › Text size, increase the text size a little (for example, to 110%), and select Apply. Note whether this improves readability, then adjust to your preferred setting.",
-          "Open Settings › Windows Update and select Check for updates. Record whether any updates are available and their type (for example, a security update or a driver). If updates are available, follow your supervisor's guidance: in the Challenge Lab, install them and use Schedule the restart to restart after clinic hours.",
+          "Open Settings › Windows Update and select Check for updates. Record whether any updates are available and their type (for example, a security update or a driver). If updates are available, follow your supervisor's guidance: in the Challenge Lab, install them and use Schedule the restart to restart after office hours.",
         ],
       },
       {

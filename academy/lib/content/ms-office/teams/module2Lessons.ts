@@ -32,7 +32,7 @@ export const teamsModule2Lessons: Lesson[] = [
           {
             type: "scenario",
             role: "You are the front office assistant at Harborline Builders.",
-            text: "The label printer at check-in is jammed again. Room 3 is low on gloves and exam table paper, and the afternoon patients start at 2:00. Maria is waiting to hear whether you can take the noon shift. Three problems, three different groups of people.",
+            text: "The label printer at check-in is jammed again. Room 3 is low on gloves and rosin paper, and the afternoon customers start at 2:00. Maria is waiting to hear whether you can take the noon shift. Three problems, three different groups of people.",
             task: "Start the right chat for each problem, with exactly the people who can solve it.",
           },
           {
@@ -70,14 +70,14 @@ export const teamsModule2Lessons: Lesson[] = [
           {
             type: "worked-example",
             title: "Setting up the Room 3 restock",
-            task: "Get gloves and exam table paper into Room 3 before 2:00 PM.",
+            task: "Get gloves and rosin paper into Room 3 before 2:00 PM.",
             steps: [
-              { move: "New message › To: Marcus Bell and Tasha Greene.", why: "Marcus and Tasha work in the clinical area and can check the room. Adding the whole front office would only add noise." },
+              { move: "New message › To: Marcus Bell and Tasha Greene.", why: "Marcus and Tasha work in the shop and can check the room. Adding the whole front office would only add noise." },
               { move: "Select the down arrow at the far right of To and type the Group name “Room 3 Restock.”", why: "The name tells everyone what the chat is for, and it is easy to find in the list and in Search later." },
-              { move: "Send: “Room 3 needs gloves and exam table paper before the 2:00 PM patients.”", why: "One message says what is needed, where, and by when. Nobody has to ask a follow-up question." },
+              { move: "Send: “Room 3 needs gloves and rosin paper before the 2:00 PM customers.”", why: "One message says what is needed, where, and by when. Nobody has to ask a follow-up question." },
               { move: "When Omar offers to carry the boxes, add him with View and add participants › Add people, and choose not to include the history.", why: "Omar only needs to know what to carry now. The earlier back-and-forth would not help him." },
             ],
-            result: "Four people, one named chat, and the room is stocked before the afternoon patients arrive.",
+            result: "Four people, one named chat, and the room is stocked before the afternoon customers arrive.",
             takeaway: "Invite only the people who can act, name the chat after its purpose, and add people with the history they actually need.",
           },
         ],
@@ -116,7 +116,7 @@ export const teamsModule2Lessons: Lesson[] = [
         blocks: [
           {
             type: "knowledge-check",
-            question: "Omar is joining the Friday Coverage group chat so he can help decide who calls which patients. The earlier messages list the times already covered. What should you do when you add him?",
+            question: "Omar is joining the Friday Coverage group chat so he can help decide who calls which customers. The earlier messages list the times already covered. What should you do when you add him?",
             options: ["Start a new chat without Maria and Jen", "Add him and include the chat history", "Add him and don't include any history", "Forward every earlier message to him one at a time"],
             correctIndex: 1,
             explanation: "He needs the earlier messages to make the decision, so include the history when you add him.",
@@ -146,7 +146,7 @@ export const teamsModule2Lessons: Lesson[] = [
     challenge: [
       {
         type: "paragraph",
-        text: "Priya Shah is out Friday afternoon and her patients need to be rescheduled. Organize the conversation in the Challenge Lab below:",
+        text: "Priya Shah is out Friday afternoon and her customers need to be rescheduled. Organize the conversation in the Challenge Lab below:",
       },
       {
         type: "list",
@@ -172,12 +172,12 @@ export const teamsModule2Lessons: Lesson[] = [
     slug: "write-clear-messages",
     title: "Write Clear Messages: Formatting, @Mentions, and Delivery Options",
     description:
-      "Write chat messages that people can act on: use formatting and lists, @mention the right person, mark urgent information as Important, and share only the patient information someone needs.",
+      "Write chat messages that people can act on: use formatting and lists, @mention the right person, mark urgent information as Important, and share only the customer information someone needs.",
     objectives: [
       "Use Format to add bold text and bulleted or numbered lists, and Shift+Enter for a new line",
       "@mention a person so they get a notification",
       "Mark a message as Important with Set delivery options",
-      "Apply the minimum necessary rule to messages about patients",
+      "Apply the minimum necessary rule to messages about customers",
     ],
     duration: "18 min",
     slides: slides("write-clear-messages", [
@@ -185,7 +185,7 @@ export const teamsModule2Lessons: Lesson[] = [
       "Format: bold, lists, and new lines",
       "@mentions get the right person's attention",
       "Set delivery options: mark a message Important",
-      "Minimum necessary: only the patient information someone needs",
+      "Minimum necessary: only the customer information someone needs",
       "Before you press Enter: a five-second checklist",
     ]),
     sections: [
@@ -195,8 +195,8 @@ export const teamsModule2Lessons: Lesson[] = [
           {
             type: "scenario",
             role: "You are the front office assistant at Harborline Builders.",
-            text: "Kevin asked what to bring to the billing meeting. Maria wants confirmation of the noon shift. The fire alarm test is at 3:00 PM and somebody needs to warn the waiting room. Tasha needs to know the 10:30 patient is ready for vitals. Each of these takes one short message, if it is written well.",
-            task: "Write messages that are easy to read, reach the right person, and share no more patient information than needed.",
+            text: "Kevin asked what to bring to the billing meeting. Maria wants confirmation of the noon shift. The fire alarm test is at 3:00 PM and somebody needs to warn the showroom. Tasha needs to know the 10:30 customer is ready for vitals. Each of these takes one short message, if it is written well.",
+            task: "Write messages that are easy to read, reach the right person, and share no more customer information than needed.",
           },
           {
             type: "paragraph",
@@ -209,7 +209,7 @@ export const teamsModule2Lessons: Lesson[] = [
             rows: [
               ["“ok”", "“Yes, I'll cover the check-in window from 12:00 to 1:00 PM.”"],
               ["“the thing is broken again”", "“The label printer at check-in is jammed again. Could you take a look?”"],
-              ["“can u check rm”", "“Can you check whether Room 3 has gloves before the 2:00 PM patients?”"],
+              ["“can u check rm”", "“Can you check whether Room 3 has gloves before the 2:00 PM customers?”"],
             ],
           },
         ],
@@ -260,10 +260,10 @@ export const teamsModule2Lessons: Lesson[] = [
           {
             type: "worked-example",
             title: "Warning about the fire alarm test",
-            task: "Make sure Maria knows to warn the waiting room before the 3:00 PM fire alarm test.",
+            task: "Make sure Maria knows to warn the showroom before the 3:00 PM fire alarm test.",
             steps: [
-              { move: "Open the chat with Maria and select Actions and apps (+) › Set delivery options › Important.", why: "This is time-sensitive and affects patients. The IMPORTANT! label makes it stand out from routine messages." },
-              { move: "Type: “The fire alarm test is at 3:00 PM today. Please warn patients in the waiting room.”", why: "It says what happens, when, and what you need Maria to do." },
+              { move: "Open the chat with Maria and select Actions and apps (+) › Set delivery options › Important.", why: "This is time-sensitive and affects customers. The IMPORTANT! label makes it stand out from routine messages." },
+              { move: "Type: “The fire alarm test is at 3:00 PM today. Please warn customers in the showroom.”", why: "It says what happens, when, and what you need Maria to do." },
               { move: "Press Enter.", why: "Done in one message. No follow-up needed." },
             ],
             result: "Maria sees a clearly marked message with the time and the action.",
@@ -272,20 +272,20 @@ export const teamsModule2Lessons: Lesson[] = [
         ],
       },
       {
-        heading: "Patient information: minimum necessary",
+        heading: "Customer information: minimum necessary",
         blocks: [
           {
             type: "callout",
             variant: "warning",
-            text: "HIPAA's minimum necessary standard means sharing only the patient information someone needs to do their job. In Teams at Harborline, that usually means no patient names with health details, no dates of birth, and no diagnoses. Refer to patients the way the office allows, such as by appointment time and room. Clinical details belong in the EHR.",
+            text: "HIPAA's minimum necessary standard means sharing only the customer information someone needs to do their job. In Teams at Harborline, that usually means no customer names with health details, no dates of birth, and no diagnoses. Refer to customers the way the office allows, such as by appointment time and room. Clinical details belong in JobTrack.",
           },
           {
             type: "table",
             caption: "Rewrite to the minimum necessary",
             columns: ["Too much", "Minimum necessary"],
             rows: [
-              ["“Mrs. [name], DOB [date], is here for her diabetes follow-up and is in Room 2.”", "“The 10:30 patient is checked in and ready for vitals in Room 2.”"],
-              ["“Can you call [name] about his positive test result?”", "“There is a callback in the EHR task list for you.”"],
+              ["“Mrs. [name], DOB [date], is here for her diabetes follow-up and is in Room 2.”", "“The 10:30 customer is checked in and ready for vitals in Room 2.”"],
+              ["“Can you call [name] about his positive test result?”", "“There is a callback in JobTrack task list for you.”"],
             ],
           },
           {
@@ -298,13 +298,13 @@ export const teamsModule2Lessons: Lesson[] = [
               { id: "no", label: "Rewrite it first" },
             ],
             items: [
-              { id: "a", text: "The 10:30 patient is ready for vitals in Room 2.", bucket: "ok" },
-              { id: "b", text: "[Patient name] is here about her pregnancy test results.", bucket: "no" },
+              { id: "a", text: "The 10:30 customer is ready for vitals in Room 2.", bucket: "ok" },
+              { id: "b", text: "[Customer name] is here about her pregnancy test results.", bucket: "no" },
               { id: "c", text: "Room 3 needs gloves before 2:00 PM.", bucket: "ok" },
-              { id: "d", text: "Here is [patient name]'s date of birth and insurance number for the claim.", bucket: "no" },
-              { id: "e", text: "There is a new callback in the EHR task list for you.", bucket: "ok" },
+              { id: "d", text: "Here is [customer name]'s date of birth and insurance number for the claim.", bucket: "no" },
+              { id: "e", text: "There is a new callback in JobTrack task list for you.", bucket: "ok" },
             ],
-            explanation: "Messages about schedules, rooms, and supplies are fine. Anything that ties a patient's identity to health or insurance details stays in the EHR.",
+            explanation: "Messages about schedules, rooms, and supplies are fine. Anything that ties a customer's identity to health or insurance details stays in JobTrack.",
           },
         ],
       },
@@ -344,11 +344,11 @@ export const teamsModule2Lessons: Lesson[] = [
         type: "list",
         ordered: true,
         items: [
-          "In your chat with Kevin Patel, send “Three copays were collected at check-out today, not at check-in.” with “not at check-in” in bold.",
+          "In your chat with Kevin Patel, send “Three trip fees were collected at check-out today, not at check-in.” with “not at check-in” in bold.",
           "In your chat with Maria Santos, send a numbered list with the heading “Before the huddle:” and the items “Print the schedule” and “Check the voicemail.”",
           "In the Billing Questions channel, reply to Kevin's reminder and @mention him: “@Kevin Patel Thanks, I updated the check-in checklist.”",
           "Mark a message to Tasha Greene as Important and send: “Room 2 is out of gloves. I'm bringing a new box now.”",
-          "In a Word document or on paper, rewrite this message to the minimum necessary: “[Patient name], born in 1958, is in Room 4 waiting for her mammogram results.”",
+          "In a Word document or on paper, rewrite this message to the minimum necessary: “[Customer name], born in 1958, is in Room 4 waiting for her mammogram results.”",
         ],
       },
       {
@@ -416,7 +416,7 @@ export const teamsModule2Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "Deleting a message is not a privacy fix. If you sent patient information to the wrong person, delete the message and then tell your supervisor or privacy officer, following Harborline's policy. Someone may have already read it or received a notification with a preview.",
+            text: "Deleting a message is not a privacy fix. If you sent customer information to the wrong person, delete the message and then tell your supervisor or privacy officer, following Harborline's policy. Someone may have already read it or received a notification with a preview.",
           },
           {
             type: "worked-example",
@@ -425,7 +425,7 @@ export const teamsModule2Lessons: Lesson[] = [
             steps: [
               { move: "In the chat with Tasha, point to the message › More options (…) › Delete.", why: "The message is not for Tasha, and leaving it would confuse her." },
               { move: "Post the message where it belongs.", why: "Deleting fixes the wrong chat; you still need to say it in the right place." },
-              { move: "If the wrong message had contained patient details, report it as well.", why: "A notification preview may already have shown the content. Reporting it is part of the fix." },
+              { move: "If the wrong message had contained customer details, report it as well.", why: "A notification preview may already have shown the content. Reporting it is part of the fix." },
             ],
             result: "Tasha's chat is clean and the message is where it belongs.",
             takeaway: "Edit fixes words; Delete removes a message from the chat; neither one erases what someone may already have seen.",
@@ -458,7 +458,7 @@ export const teamsModule2Lessons: Lesson[] = [
             prompt: "Drag each tool onto the job it does.",
             items: [
               { id: "a", text: "Everyone in the chat should always see the shift times at the top", match: "Pin for everyone" },
-              { id: "b", text: "You want your own bookmark to Kevin's copay reminder", match: "Save this message" },
+              { id: "b", text: "You want your own bookmark to Kevin's trip fee reminder", match: "Save this message" },
               { id: "c", text: "You read a question but cannot answer it until after lunch", match: "Mark as unread" },
               { id: "d", text: "You typed 1:00 instead of 12:00 in a message you sent", match: "Edit" },
               { id: "e", text: "You need to acknowledge a message without writing back", match: "Reaction" },
@@ -537,7 +537,7 @@ export const teamsModule2Lessons: Lesson[] = [
       "Where chat files go: Microsoft Teams Chat Files in your OneDrive",
       "Who can open a file you shared in chat",
       "The Shared tab, Forward, and Copy link",
-      "Files and patient information",
+      "Files and customer information",
     ]),
     sections: [
       {
@@ -593,9 +593,9 @@ export const teamsModule2Lessons: Lesson[] = [
             ],
             items: [
               { id: "a", text: "Your draft of a reminder script, for Maria to review", bucket: "chat" },
-              { id: "b", text: "The final New Patient Intake Packet everyone uses", bucket: "channel" },
+              { id: "b", text: "The final New Customer Intake Packet everyone uses", bucket: "channel" },
               { id: "c", text: "A spreadsheet of wait times for the three people planning holiday coverage", bucket: "chat" },
-              { id: "d", text: "The copay quick reference for the whole front office", bucket: "channel" },
+              { id: "d", text: "The trip fee quick reference for the whole front office", bucket: "channel" },
             ],
             explanation: "Drafts and files for a few people fit in a chat. Files the team uses and needs to keep belong in the team's channel.",
           },
@@ -623,7 +623,7 @@ export const teamsModule2Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "Before you attach a file, check its contents. Files with patient information belong only in the locations Harborline approves and only with people who need them. Never upload patient lists or forms to a group chat that includes people who do not need them, or to any chat with someone outside Harborline.",
+            text: "Before you attach a file, check its contents. Files with customer information belong only in the locations Harborline approves and only with people who need them. Never upload customer lists or forms to a group chat that includes people who do not need them, or to any chat with someone outside Harborline.",
           },
         ],
       },

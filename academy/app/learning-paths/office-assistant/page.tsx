@@ -88,7 +88,7 @@ export default function OfficeAssistantPage() {
             <li>Office Assistant</li>
             <li>Administrative Assistant</li>
             <li>Front Desk Coordinator</li>
-            <li>Medical Office Assistant</li>
+            <li>Construction Office Assistant</li>
           </ul>
         </div>
       </div>

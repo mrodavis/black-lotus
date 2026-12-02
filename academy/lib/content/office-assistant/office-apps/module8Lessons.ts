@@ -27,8 +27,8 @@ export const module8Lessons: Lesson[] = [
         blocks: [
           {
             type: "scenario",
-            role: "You maintain the patient contact list at Harborline Builders.",
-            text: "The list is a spreadsheet with one row per appointment. A patient who has visited eleven times appears in eleven rows, with her address typed eleven times. She moves. Someone updates four of the rows. The practice now holds two addresses for one patient and no way to tell which is current.",
+            role: "You maintain the customer contact list at Harborline Builders.",
+            text: "The list is a spreadsheet with one row per appointment. A customer who has visited eleven times appears in eleven rows, with her address typed eleven times. She moves. Someone updates four of the rows. The practice now holds two addresses for one customer and no way to tell which is current.",
             task: "Understand why storing a fact once is the central idea of database design.",
           },
           {
@@ -37,7 +37,7 @@ export const module8Lessons: Lesson[] = [
           },
           {
             type: "paragraph",
-            text: "In the scenario above, a database would hold one Patients table with one row per patient, and one Appointments table with one row per appointment, linked by a patient ID. The address exists in exactly one place. Changing it changes it everywhere, because everywhere is one row.",
+            text: "In the scenario above, a database would hold one Customers table with one row per customer, and one Appointments table with one row per appointment, linked by a customer ID. The address exists in exactly one place. Changing it changes it everywhere, because everywhere is one row.",
           },
           {
             type: "key-terms",
@@ -45,12 +45,12 @@ export const module8Lessons: Lesson[] = [
               {
                 term: "Table",
                 definition:
-                  "A collection of records about one kind of thing — patients, appointments, providers. One table per kind of thing.",
+                  "A collection of records about one kind of thing — customers, appointments, estimators. One table per kind of thing.",
               },
               {
                 term: "Record (row)",
                 definition:
-                  "One instance: one patient, one appointment.",
+                  "One instance: one customer, one appointment.",
               },
               {
                 term: "Field (column)",
@@ -109,27 +109,27 @@ export const module8Lessons: Lesson[] = [
           {
             type: "worked-example",
             title: "Splitting one flat list into proper tables",
-            task: "Turn the appointment spreadsheet — patient name, address, phone, appointment date, provider, reason — into a sound table design.",
+            task: "Turn the appointment spreadsheet — customer name, address, phone, appointment date, estimator, reason — into a sound table design.",
             steps: [
               {
                 move: "List the distinct kinds of thing the data describes.",
-                why: "There are three: patients, providers, and appointments. Each becomes a table. Identifying the nouns is the whole of basic database design, and doing it before touching Access saves rebuilding later.",
+                why: "There are three: customers, estimators, and appointments. Each becomes a table. Identifying the nouns is the whole of basic database design, and doing it before touching Access saves rebuilding later.",
               },
               {
                 move: "Give each table a primary key that will never change.",
-                why: "PatientID, ProviderID, AppointmentID — usually auto-numbered. A name is a poor key because names repeat and people change them; a phone number is worse because it changes often. A key's only job is to identify, so it should carry no other meaning.",
+                why: "CustomerID, EstimatorID, AppointmentID — usually auto-numbered. A name is a poor key because names repeat and people change them; a phone number is worse because it changes often. A key's only job is to identify, so it should carry no other meaning.",
               },
               {
                 move: "Move each fact to the table it actually belongs to.",
-                why: "The address describes the patient, not the appointment, so it belongs in Patients. This is the step that eliminates the eleven copies. If a fact is about the patient, it goes in the patient's row — once.",
+                why: "The address describes the customer, not the appointment, so it belongs in Customers. This is the step that eliminates the eleven copies. If a fact is about the customer, it goes in the customer's row — once.",
               },
               {
                 move: "Link Appointments to the other tables with foreign keys.",
-                why: "Appointments holds PatientID and ProviderID rather than repeating names and addresses. One appointment row is then a small row of dates and references, and the patient's details are reached through the link.",
+                why: "Appointments holds CustomerID and EstimatorID rather than repeating names and addresses. One appointment row is then a small row of dates and references, and the customer's details are reached through the link.",
               },
               {
                 move: "Check that every field holds exactly one fact.",
-                why: "A field holding 'Jane Okafor' should be two fields, and one holding '123 Main St, Brooklyn NY 11201' should be several. Combined fields cannot be sorted or filtered reliably — you cannot sort by surname if the surname is buried in a full-name field.",
+                why: "A field holding 'Jane Okafor' should be two fields, and one holding '123 Main St, Freeport NY 11201' should be several. Combined fields cannot be sorted or filtered reliably — you cannot sort by surname if the surname is buried in a full-name field.",
               },
             ],
             result:
@@ -140,7 +140,7 @@ export const module8Lessons: Lesson[] = [
           {
             type: "knowledge-check",
             question:
-              "In a patient database, why is a patient's phone number a poor choice for a primary key?",
+              "In a customer database, why is a customer's phone number a poor choice for a primary key?",
             options: [
               "Phone numbers are too long to index efficiently",
               "Phone numbers change, and may be shared or missing — a key must be unique, stable, and always present",
@@ -149,7 +149,7 @@ export const module8Lessons: Lesson[] = [
             ],
             correctIndex: 1,
             explanation:
-              "A primary key must uniquely identify a record, never be empty, and ideally never change. Phone numbers fail all three: people change them, family members share them, and some patients have none on file. An auto-numbered ID has no meaning and therefore no reason to change.",
+              "A primary key must uniquely identify a record, never be empty, and ideally never change. Phone numbers fail all three: people change them, family members share them, and some customers have none on file. An auto-numbered ID has no meaning and therefore no reason to change.",
             optionRationales: [
               "Length is not the issue. Access indexes text fields perfectly well.",
               "Correct. Keys must be unique, stable, and always present, and phone numbers are none of these.",
@@ -169,7 +169,7 @@ export const module8Lessons: Lesson[] = [
         type: "list",
         ordered: true,
         items: [
-          "A clinic tracks: patient name, patient address, insurance carrier, policy number, appointment date, provider name, provider specialty, visit reason, and copay collected. List the distinct kinds of thing this describes.",
+          "An office tracks: customer name, customer address, insurance carrier, policy number, appointment date, estimator name, estimator specialty, visit reason, and trip fee collected. List the distinct kinds of thing this describes.",
           "Design a table for each, naming its fields and choosing a primary key. Mark which fields are foreign keys.",
           "Identify every field in the original flat list that would have been typed repeatedly, and say which table now stores it once.",
           "Find two fields in the original list that hold more than one fact, and split them.",
@@ -344,7 +344,7 @@ export const module8Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "Store an identifier that is never calculated with — a phone number, a ZIP code, a patient ID — as Short Text, not Number. A Number field strips leading zeros, so ZIP code 07030 becomes 7030. The test is simple: if you would never add two of these values together, it is text.",
+            text: "Store an identifier that is never calculated with — a phone number, a ZIP code, a customer ID — as Short Text, not Number. A Number field strips leading zeros, so ZIP code 07030 becomes 7030. The test is simple: if you would never add two of these values together, it is text.",
           },
           {
             type: "worked-example",

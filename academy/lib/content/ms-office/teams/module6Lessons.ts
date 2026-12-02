@@ -32,7 +32,7 @@ export const teamsModule6Lessons: Lesson[] = [
           {
             type: "scenario",
             role: "You are the front office assistant at Harborline Builders.",
-            text: "The check-in label printer is jammed again. You and Luis in IT have traded nine chat messages (“Is the light blinking?” “Which light?”) while patients wait in line. A two-minute call would have fixed it.",
+            text: "The check-in label printer is jammed again. You and Luis in IT have traded nine chat messages (“Is the light blinking?” “Which light?”) while customers wait in line. A two-minute call would have fixed it.",
             task: "Know when to call instead of typing, place the call quickly, and confirm what you agreed in writing afterward.",
           },
           {
@@ -72,10 +72,10 @@ export const teamsModule6Lessons: Lesson[] = [
           {
             type: "worked-example",
             title: "Fixing the printer with one call",
-            task: "Get the label printer working before the next patient reaches the window.",
+            task: "Get the label printer working before the next customer reaches the window.",
             steps: [
               { move: "In Calls, type Luis and select Luis Ortega to call him.", why: "Showing and talking is faster than describing lights in a chat." },
-              { move: "Mute while Luis checks the printer log on his end.", why: "Your microphone would pick up the waiting room. Mute until you need to talk." },
+              { move: "Mute while Luis checks the printer log on his end.", why: "Your microphone would pick up the showroom. Mute until you need to talk." },
               { move: "When it works, unmute, thank him, and hang up with Leave.", why: "Short calls end when the problem is solved." },
               { move: "Send a chat: “Printer fixed: Luis cleared the jam and replaced the roller.”", why: "A written note tells anyone who checks later what happened. Calls leave no record unless you write one." },
             ],
@@ -92,7 +92,7 @@ export const teamsModule6Lessons: Lesson[] = [
               { id: "msg", label: "Send a message" },
             ],
             items: [
-              { id: "a", text: "The printer is jammed and patients are waiting", bucket: "call" },
+              { id: "a", text: "The printer is jammed and customers are waiting", bucket: "call" },
               { id: "b", text: "Asking Kevin to update a spreadsheet by Friday", bucket: "msg" },
               { id: "c", text: "Tasha needs to see the supply shelf to know what to order", bucket: "call" },
               { id: "d", text: "Maria is in Do not disturb and the question is not urgent", bucket: "msg" },
@@ -134,8 +134,8 @@ export const teamsModule6Lessons: Lesson[] = [
         ordered: true,
         items: [
           "Start an audio call with Kevin Patel from your chat with him.",
-          "Mute yourself while Kevin looks up the copay rule, then hang up.",
-          "Send Kevin a written summary: “Confirmed: copays are collected at check-in.”",
+          "Mute yourself while Kevin looks up the trip fee rule, then hang up.",
+          "Send Kevin a written summary: “Confirmed: trip fees are collected at check-in.”",
           "In Calls, call Omar Haddad.",
           "Hang up.",
         ],
@@ -177,7 +177,7 @@ export const teamsModule6Lessons: Lesson[] = [
           {
             type: "scenario",
             role: "You are the front office assistant at Harborline Builders.",
-            text: "The flu clinic is Saturday. Tasks live on sticky notes, in three chats, and in Maria's head. You also need Maria to approve a $38 replacement roller for the label printer, and last time the request got lost in her email.",
+            text: "The estimate day is Saturday. Tasks live on sticky notes, in three chats, and in Maria's head. You also need Maria to approve a $38 replacement roller for the label printer, and last time the request got lost in her email.",
             task: "Use Planner to track who is doing what, and Approvals to make a request that cannot get lost.",
           },
           {
@@ -205,10 +205,10 @@ export const teamsModule6Lessons: Lesson[] = [
           },
           {
             type: "worked-example",
-            title: "Tracking the flu clinic tasks",
+            title: "Tracking the estimate day tasks",
             task: "Turn sticky notes into tasks with an owner and a due date.",
             steps: [
-              { move: "Add “Order flu clinic signage,” due Friday, assigned to yourself.", why: "A task with one owner and a date gets done; “someone should order signs” does not." },
+              { move: "Add “Order estimate day signage,” due Friday, assigned to yourself.", why: "A task with one owner and a date gets done; “someone should order signs” does not." },
               { move: "Add “Confirm volunteer list,” due Thursday, assigned to Tasha.", why: "Tasha sees it in her own Planner, so nobody has to remind her in chat." },
               { move: "Mark “Restock intake clipboards” complete.", why: "Checking it off tells Maria it is done without another message." },
             ],
@@ -259,7 +259,7 @@ export const teamsModule6Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "AI can be wrong. Check Copilot's answers and the sources it shows before you rely on them or send them to anyone. Use only the AI tools your organization approves, and never paste patient information into an AI tool unless Harborline has approved that tool for patient information.",
+            text: "AI can be wrong. Check Copilot's answers and the sources it shows before you rely on them or send them to anyone. Use only the AI tools your organization approves, and never paste customer information into an AI tool unless Harborline has approved that tool for customer information.",
           },
         ],
       },
@@ -276,12 +276,12 @@ export const teamsModule6Lessons: Lesson[] = [
           },
           {
             type: "knowledge-check",
-            question: "Which is the most responsible way to use Copilot in Teams at a medical office?",
-            options: ["Paste patient notes in to get a quick summary", "Use it only if your organization provides it, check its answers, and keep patient information out unless the tool is approved for it", "Send its drafts without reading them", "Use a personal AI app instead when Copilot is not available"],
+            question: "Which is the most responsible way to use Copilot in Teams at a construction office?",
+            options: ["Paste customer notes in to get a quick summary", "Use it only if your organization provides it, check its answers, and keep customer information out unless the tool is approved for it", "Send its drafts without reading them", "Use a personal AI app instead when Copilot is not available"],
             correctIndex: 1,
-            explanation: "Approved tools, human review, and no patient information unless approved.",
+            explanation: "Approved tools, human review, and no customer information unless approved.",
             optionRationales: [
-              "Patient information goes only into tools the practice has approved for it.",
+              "Customer information goes only into tools the practice has approved for it.",
               "Correct.",
               "AI drafts can contain mistakes; read before you send.",
               "Personal AI apps are not approved work tools.",
@@ -300,8 +300,8 @@ export const teamsModule6Lessons: Lesson[] = [
         ordered: true,
         items: [
           "Pin Planner and Approvals to the app bar.",
-          "In Planner, add “Print flu clinic sign-in sheets,” due Friday, October 23, assigned to Omar Haddad.",
-          "Mark “Update the copay log” complete.",
+          "In Planner, add “Print estimate day sign-in sheets,” due Friday, October 23, assigned to Omar Haddad.",
+          "Mark “Update the trip fee log” complete.",
           "In Approvals, send Renee Walker a request named “Headset for check-in window 2” with the details “Jabra Evolve2 40 headset, $89.”",
         ],
       },
@@ -346,7 +346,7 @@ export const teamsModule6Lessons: Lesson[] = [
           {
             type: "scenario",
             role: "You are the front office assistant at Harborline Builders.",
-            text: "Last year the flu clinic supply list was built from 23 chat replies (“also gloves,” “we have gloves,” “need more bandages”), and two boxes of the wrong supplies were ordered. This year Maria sent the list as a Loop component.",
+            text: "Last year the estimate day supply list was built from 23 chat replies (“also gloves,” “we have gloves,” “need more bandages”), and two boxes of the wrong supplies were ordered. This year Maria sent the list as a Loop component.",
             task: "Add to a shared Loop list and send your own Loop components so a group works on one up-to-date list.",
           },
           {
@@ -376,7 +376,7 @@ export const teamsModule6Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "Treat a Loop component like any shared file: everyone in the chat can see and change it, and the link can be shared. Keep patient information out of Loop components in chats unless Harborline has approved it.",
+            text: "Treat a Loop component like any shared file: everyone in the chat can see and change it, and the link can be shared. Keep customer information out of Loop components in chats unless Harborline has approved it.",
           },
           {
             type: "drag-drop",
@@ -389,7 +389,7 @@ export const teamsModule6Lessons: Lesson[] = [
             ],
             items: [
               { id: "a", text: "A supply list several people will add to", bucket: "loop" },
-              { id: "b", text: "Telling Tasha the 10:30 patient is ready", bucket: "msg" },
+              { id: "b", text: "Telling Tasha the 10:30 customer is ready", bucket: "msg" },
               { id: "c", text: "A table of Friday's reschedule calls and who is calling each", bucket: "loop" },
               { id: "d", text: "Thanking Luis for fixing the printer", bucket: "msg" },
               { id: "e", text: "Collecting everyone's lunch order", bucket: "loop" },
@@ -429,7 +429,7 @@ export const teamsModule6Lessons: Lesson[] = [
         type: "list",
         ordered: true,
         items: [
-          "Add “Ice packs” to Maria's flu clinic supplies checklist.",
+          "Add “Ice packs” to Maria's estimate day supplies checklist.",
           "Reply to Maria's checklist message: “Added ice packs. Everything else is in the supply closet.”",
           "In your chat with Tasha Greene, send a Checklist Loop component with the message “Room 2 restock list.”",
         ],
@@ -452,7 +452,7 @@ export const teamsModule6Lessons: Lesson[] = [
       "Open a message in Immersive Reader and use its reading tools",
       "Change the Teams theme and zoom level, and use keyboard shortcuts",
       "Turn on live captions and set noise suppression so others can hear you",
-      "Use the Teams mobile app safely, keeping patient information private",
+      "Use the Teams mobile app safely, keeping customer information private",
     ],
     duration: "15 min",
     slides: slides("accessibility-and-mobile", [
@@ -521,7 +521,7 @@ export const teamsModule6Lessons: Lesson[] = [
             prompt: "Drag the tool that helps each coworker.",
             items: [
               { id: "a", text: "Omar finds long posts hard to read", match: "Immersive Reader" },
-              { id: "b", text: "Tasha can't hear the huddle over the waiting room", match: "Live captions" },
+              { id: "b", text: "Tasha can't hear the huddle over the showroom", match: "Live captions" },
               { id: "c", text: "Screen glare makes text hard to see", match: "Theme or zoom" },
               { id: "d", text: "Kevin prefers not to use a mouse", match: "Keyboard shortcuts" },
               { id: "e", text: "The meeting can hear the front desk behind you", match: "Noise suppression" },
@@ -540,7 +540,7 @@ export const teamsModule6Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "A phone is easy to lose and easy for others to see. Lock your phone, do not open patient information in public places, and remember that notifications can show message previews on your lock screen.",
+            text: "A phone is easy to lose and easy for others to see. Lock your phone, do not open customer information in public places, and remember that notifications can show message previews on your lock screen.",
           },
         ],
       },

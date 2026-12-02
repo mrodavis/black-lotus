@@ -18,7 +18,7 @@ const SIZES = {
   lg: "h-16 w-16 rounded-[18px] text-xl",
 } as const;
 
-/* Letters from a title: "Medical Billing and Coding" -> "MBC" */
+/* Letters from a title: "Billing and Coding" -> "MBC" */
 export function monogram(title: string, max = 3) {
   const paren = title.match(/\(([A-Z0-9]{2,5})\)/);
   if (paren) return paren[1];

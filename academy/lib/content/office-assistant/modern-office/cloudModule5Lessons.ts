@@ -21,7 +21,7 @@ export const cloudModule5Lessons: Lesson[] = [
           {
             type: "scenario",
             role: "You are the first person staff ask when something breaks at Harborline Builders.",
-            text: "A colleague says 'the internet is down.' The EHR will not load, but Outlook is receiving mail and a colleague's phone loads pages fine on the office wireless. Something is wrong, and 'the internet' is too vague to act on.",
+            text: "A colleague says 'the internet is down.' JobTrack will not load, but Outlook is receiving mail and a colleague's phone loads pages fine on the office wireless. Something is wrong, and 'the internet' is too vague to act on.",
             task: "Understand the steps well enough to isolate which one is failing.",
           },
           {
@@ -63,7 +63,7 @@ export const cloudModule5Lessons: Lesson[] = [
           {
             type: "worked-example",
             title: "Diagnosing 'the internet is down'",
-            task: "The EHR will not load. Outlook works. A phone on the same wireless loads pages fine.",
+            task: "JobTrack will not load. Outlook works. A phone on the same wireless loads pages fine.",
             steps: [
               {
                 move: "Note what does work, not only what does not.",
@@ -71,7 +71,7 @@ export const cloudModule5Lessons: Lesson[] = [
               },
               {
                 move: "Check whether another device reaches the same service.",
-                why: "The phone loading pages confirms general connectivity but does not test the EHR specifically. Try the EHR on the phone: if it fails there too, the problem is the EHR service rather than the workstation.",
+                why: "The phone loading pages confirms general connectivity but does not test JobTrack specifically. Try JobTrack on the phone: if it fails there too, the problem is JobTrack service rather than the workstation.",
               },
               {
                 move: "Try the service by IP address if you have it, or try a different site.",
@@ -83,11 +83,11 @@ export const cloudModule5Lessons: Lesson[] = [
               },
               {
                 move: "Report it precisely.",
-                why: "'The EHR times out from all workstations while other sites load normally, and the vendor status page shows an incident' is actionable. 'The internet is down' sends someone to check the router, which you already know is fine.",
+                why: "'JobTrack times out from all workstations while other sites load normally, and the vendor status page shows an incident' is actionable. 'The internet is down' sends someone to check the router, which you already know is fine.",
               },
             ],
             result:
-              "The failure is isolated to the EHR service, with evidence, before anyone touches the network.",
+              "The failure is isolated to JobTrack service, with evidence, before anyone touches the network.",
             takeaway:
               "Establish what works before investigating what does not. Each working thing eliminates whole categories of cause.",
           },
@@ -189,7 +189,7 @@ export const cloudModule5Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "The two offices are connected across the internet using a VPN, which encrypts traffic so it crosses public infrastructure safely. This gives the practice a private link at a fraction of the cost of a dedicated line — and for traffic that may include patient information, the encryption is a requirement rather than an optimization.",
+            text: "The two offices are connected across the internet using a VPN, which encrypts traffic so it crosses public infrastructure safely. This gives the practice a private link at a fraction of the cost of a dedicated line — and for traffic that may include customer information, the encryption is a requirement rather than an optimization.",
           },
           {
             type: "knowledge-check",
