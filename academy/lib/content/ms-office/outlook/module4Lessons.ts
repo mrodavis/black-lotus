@@ -106,7 +106,7 @@ export const outlookModule4Lessons: Lesson[] = [
             title: "Pick the view",
             prompt: "Match each question to the calendar view that answers it fastest.",
             items: [
-              { id: "v1", text: "Day", match: "What does Raj Patel's afternoon look like, hour by hour?" },
+              { id: "v1", text: "Day", match: "What does Anita Patel's afternoon look like, hour by hour?" },
               { id: "v2", text: "Work week", match: "Which weekday this week has the fewest meetings?" },
               { id: "v3", text: "Week", match: "Is anything scheduled for Saturday's estimate day?" },
               { id: "v4", text: "Month", match: "Which days are staff out later this month?" },
@@ -218,7 +218,7 @@ export const outlookModule4Lessons: Lesson[] = [
           {
             type: "scenario",
             role: "You are the Harborline front desk coordinator.",
-            text: "Three invitations are waiting: a required safety training from Denise, a vendor lunch you may not be able to attend, and a billing review that lands in the middle of your front desk shift. Raj Patel also wants a short estimate day planning meeting with Denise on Thursday afternoon.",
+            text: "Three invitations are waiting: a required safety training from Denise, a vendor lunch you may not be able to attend, and a billing review that lands in the middle of your front desk shift. Anita Patel also wants a short estimate day planning meeting with Denise on Thursday afternoon.",
             task: "Answer each invitation in a way that helps the organizer plan, then book the planning meeting at a time that works for everyone.",
           },
           {
@@ -548,8 +548,8 @@ export const outlookModule4Lessons: Lesson[] = [
           {
             type: "scenario",
             role: "You are the Harborline front desk coordinator.",
-            text: "Omar covers the front desk when you're away and needs to know where you are. Denise manages your meetings while you're at a training. Raj Patel shared her calendar so you can book around her office hours. The billing service you call every Thursday is three hours behind you.",
-            task: "Give each person exactly the access they need, open Raj Patel's calendar, and show the billing service's time next to yours.",
+            text: "Omar covers the front desk when you're away and needs to know where you are. Denise manages your meetings while you're at a training. Anita Patel shared her calendar so you can book around her office hours. The billing service you call every Thursday is three hours behind you.",
+            task: "Give each person exactly the access they need, open Anita Patel's calendar, and show the billing service's time next to yours.",
           },
           {
             type: "paragraph",
@@ -576,7 +576,7 @@ export const outlookModule4Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "Event titles are visible to anyone who can view titles. Keep customer names and health details out of event titles and locations; use something like \"New customer intake\" instead of a customer's name.",
+            text: "Event titles are visible to anyone who can view titles. Keep customer names and private details out of event titles and locations; use something like \"New customer intake\" instead of a customer's name.",
           },
         ],
       },

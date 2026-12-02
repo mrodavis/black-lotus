@@ -35,15 +35,15 @@ export const teamsModule2Sims: Record<string, SimDefinition[]> = {
       app: "teams",
       title: "Start one-on-one and group chats",
       scenario:
-        "The label printer at check-in is jammed again, Room 3 needs supplies before the afternoon customers, and Maria is waiting for an answer about lunch coverage. Start the right conversations with the right people.",
+        "The label printer at the front desk is jammed again, Room 3 needs supplies before the afternoon customers, and Maria is waiting for an answer about lunch coverage. Start the right conversations with the right people.",
       fileName: "Microsoft Teams",
       minutes: 5,
       initial: doc(harborline()),
       tasks: [
         {
-          instruction: "Start a new chat with Luis Ortega and send: “Hi Luis, the label printer at check-in is jammed again. Could you take a look?”",
+          instruction: "Start a new chat with Luis Ortega and send: “Hi Luis, the label printer at the front desk is jammed again. Could you take a look?”",
           hint: "Select New message (the pencil) at the top of the chat list. In To, type Luis and select Luis Ortega. Type the message and press Enter.",
-          steps: [typeAll("newchat:p-luis", "Hi Luis, the label printer at check-in is jammed again. Could you take a look?", ["label printer", "jammed"])],
+          steps: [typeAll("newchat:p-luis", "Hi Luis, the label printer at the front desk is jammed again. Could you take a look?", ["label printer", "jammed"])],
         },
         {
           instruction: "Start a group chat with Marcus Bell and Tasha Greene named “Room 3 Restock.” Send: “Room 3 needs gloves and rosin paper before the 2:00 PM customers.”",
@@ -63,9 +63,9 @@ export const teamsModule2Sims: Record<string, SimDefinition[]> = {
           steps: [cmd("chat.pin", undefined, "chat:chat-p-marcus-p-tasha", "Pin the Room 3 Restock chat.")],
         },
         {
-          instruction: "Open your chat with Maria Santos and send: “Sounds good. I'll be at the check-in window at noon.”",
+          instruction: "Open your chat with Maria Santos and send: “Sounds good. I'll be at the front desk at noon.”",
           hint: "Chat › Maria Santos. Type the message and press Enter.",
-          steps: [typeAll("chat:c-maria", "Sounds good. I'll be at the check-in window at noon.", ["check-in window", "noon"])],
+          steps: [typeAll("chat:c-maria", "Sounds good. I'll be at the front desk at noon.", ["front desk", "noon"])],
         },
       ],
     },
@@ -75,7 +75,7 @@ export const teamsModule2Sims: Record<string, SimDefinition[]> = {
       role: "challenge",
       title: "Challenge Lab: Organize Friday coverage",
       scenario:
-        "Priya Shah is out Friday afternoon and her customers need to be called and rescheduled. Pull the right people into one conversation, bring in your manager, and send a quick update to the practice administrator. Print or save your results page when you finish.",
+        "Priya Shah is out Friday afternoon and her customers need to be called and rescheduled. Pull the right people into one conversation, bring in your manager, and send a quick update to the office manager. Print or save your results page when you finish.",
       fileName: "Microsoft Teams",
       minutes: 5,
       initial: doc(harborline()),
@@ -121,14 +121,14 @@ export const teamsModule2Sims: Record<string, SimDefinition[]> = {
       initial: doc(harborline()),
       tasks: [
         {
-          instruction: "In your chat with Maria Santos, send “The 12:00 to 1:00 PM check-in shift is covered.” with “12:00 to 1:00 PM” in bold.",
+          instruction: "In your chat with Maria Santos, send “The 12:00 to 1:00 PM front desk shift is covered.” with “12:00 to 1:00 PM” in bold.",
           hint: "Chat › Maria Santos. Type The, press Ctrl+B (or select Format › Bold), type 12:00 to 1:00 PM, press Ctrl+B again to turn bold off, finish the sentence, and press Enter.",
-          steps: [typeAll("chat:c-maria", "The **12:00 to 1:00 PM** check-in shift is covered.", ["**12:00 to 1:00 pm**", "covered"])],
+          steps: [typeAll("chat:c-maria", "The **12:00 to 1:00 PM** front desk shift is covered.", ["**12:00 to 1:00 pm**", "covered"])],
         },
         {
-          instruction: "In your chat with Kevin Patel, send “Bring these to the billing meeting:” followed by a bulleted list: “TripFee log” and “Refund requests.”",
-          hint: "Chat › Kevin Patel. Type the first line, press Shift+Enter for a new line, select Format › Bulleted list, type TripFee log, Shift+Enter, Refund requests, then press Enter to send.",
-          steps: [typeAll("chat:c-kevin", "Bring these to the billing meeting:\n- TripFee log\n- Refund requests", ["billing meeting", "- trip fee log", "- refund requests"])],
+          instruction: "In your chat with Kevin Patel, send “Bring these to the billing meeting:” followed by a bulleted list: “Deposit log” and “Refund requests.”",
+          hint: "Chat › Kevin Patel. Type the first line, press Shift+Enter for a new line, select Format › Bulleted list, type Deposit log, Shift+Enter, Refund requests, then press Enter to send.",
+          steps: [typeAll("chat:c-kevin", "Bring these to the billing meeting:\n- Deposit log\n- Refund requests", ["billing meeting", "- deposit log", "- refund requests"])],
         },
         {
           instruction: "In the Scheduling channel, reply to Maria's post about Priya Shah. @mention Omar Haddad: “@Omar Haddad I'll take the 2:00 to 4:00 PM calls.”",
@@ -144,9 +144,9 @@ export const teamsModule2Sims: Record<string, SimDefinition[]> = {
           ],
         },
         {
-          instruction: "Tasha needs to know the 10:30 customer is ready for her. Send her only what she needs: “The 10:30 customer is checked in and ready for vitals in Room 2.”",
-          hint: "Chat › Tasha Greene. Type the message (no customer name or health details) and press Enter.",
-          steps: [typeAll("chat:c-tasha", "The 10:30 customer is checked in and ready for vitals in Room 2.", ["10:30", "room 2"])],
+          instruction: "Tasha needs to know the 10:30 customer is ready for her. Send her only what she needs: “The 10:30 customer is here and waiting in Room 2.”",
+          hint: "Chat › Tasha Greene. Type the message (no customer name or private details) and press Enter.",
+          steps: [typeAll("chat:c-tasha", "The 10:30 customer is here and waiting in Room 2.", ["10:30", "room 2"])],
         },
       ],
     },
@@ -162,9 +162,9 @@ export const teamsModule2Sims: Record<string, SimDefinition[]> = {
       initial: doc(harborline()),
       tasks: [
         {
-          instruction: "In your chat with Kevin Patel, send “Three trip fees were collected at check-out today, not at check-in.” with “not at check-in” in bold.",
-          hint: "Chat › Kevin Patel. Type up to the bold words, press Ctrl+B (or Format › Bold), type not at check-in, press Ctrl+B again to turn bold off, type the period, and press Enter.",
-          steps: [typeAll("chat:c-kevin", "Three trip fees were collected at check-out today, **not at check-in**.", ["**not at check-in**", "trip fees"])],
+          instruction: "In your chat with Kevin Patel, send “Three deposits were collected at the end of the job, not at signing.” with “not at signing” in bold.",
+          hint: "Chat › Kevin Patel. Type up to the bold words, press Ctrl+B (or Format › Bold), type not at signing, press Ctrl+B again to turn bold off, type the period, and press Enter.",
+          steps: [typeAll("chat:c-kevin", "Three deposits were collected at the end of the job, **not at signing**.", ["**not at signing**", "deposits"])],
         },
         {
           instruction: "In your chat with Maria Santos, send a numbered list with the heading “Before the huddle:” and the items “Print the schedule” and “Check the voicemail.”",
@@ -172,9 +172,9 @@ export const teamsModule2Sims: Record<string, SimDefinition[]> = {
           steps: [typeAll("chat:c-maria", "Before the huddle:\n1. Print the schedule\n2. Check the voicemail", ["before the huddle", "1. print the schedule", "2. check the voicemail"])],
         },
         {
-          instruction: "In the Billing Questions channel, reply to Kevin's reminder and @mention him: “@Kevin Patel Thanks, I updated the check-in checklist.”",
+          instruction: "In the Billing Questions channel, reply to Kevin's reminder and @mention him: “@Kevin Patel Thanks, I updated the front desk checklist.”",
           hint: "Front Office › Billing Questions › Reply under Kevin's post. Type @Kev and pick Kevin Patel.",
-          steps: [typeAll("reply:m-b1", "@Kevin Patel Thanks, I updated the check-in checklist.", ["@kevin patel", "check-in checklist"])],
+          steps: [typeAll("reply:m-b1", "@Kevin Patel Thanks, I updated the front desk checklist.", ["@kevin patel", "front desk checklist"])],
         },
         {
           instruction: "Mark a message to Tasha Greene as Important and send: “Room 2 is out of gloves. I'm bringing a new box now.”",
@@ -200,9 +200,9 @@ export const teamsModule2Sims: Record<string, SimDefinition[]> = {
       initial: doc(busyChats(harborline())),
       tasks: [
         {
-          instruction: "React to Maria's message about covering the check-in window with a Like.",
+          instruction: "React to Maria's message about covering the front desk with a Like.",
           hint: "Chat › Maria Santos. Point to her message and select 👍 Like in the reaction bar.",
-          steps: [cmd("msg.react", "Like", "msg:m-ma1", "React to Maria's message about the check-in window.")],
+          steps: [cmd("msg.react", "Like", "msg:m-ma1", "React to Maria's message about the front desk.")],
         },
         {
           instruction: "In Front Desk Lunch Orders, react to Jen's message with the Check mark reaction.",
@@ -225,12 +225,12 @@ export const teamsModule2Sims: Record<string, SimDefinition[]> = {
           steps: [cmd("msg.delete", undefined, "msg:m-ta2", "Delete your message in the chat with Tasha.")],
         },
         {
-          instruction: "Pin Maria's message about the check-in window for everyone in the chat.",
+          instruction: "Pin Maria's message about the front desk for everyone in the chat.",
           hint: "Chat › Maria Santos. Point to her message › More options (…) › Pin for everyone.",
-          steps: [cmd("msg.pin", undefined, "msg:m-ma1", "Pin Maria's message about the check-in window.")],
+          steps: [cmd("msg.pin", undefined, "msg:m-ma1", "Pin Maria's message about the front desk.")],
         },
         {
-          instruction: "Save Kevin's message about the trip fee quick reference so you can find it later.",
+          instruction: "Save Kevin's message about the deposit quick reference so you can find it later.",
           hint: "Chat › Kevin Patel. Point to his message › More options (…) › Save this message.",
           steps: [cmd("msg.save", undefined, "msg:m-ke1", "Save Kevin's message.")],
         },
@@ -268,7 +268,7 @@ export const teamsModule2Sims: Record<string, SimDefinition[]> = {
           steps: [cmd("msg.markUnread", undefined, "msg:m-ke1", "Mark Kevin's message as unread.")],
         },
         {
-          instruction: "Save Maria's message about the check-in window.",
+          instruction: "Save Maria's message about the front desk.",
           hint: "Chat › Maria Santos › point to her message › More options (…) › Save this message.",
           steps: [cmd("msg.save", undefined, "msg:m-ma1", "Save Maria's message.")],
         },
@@ -310,12 +310,12 @@ export const teamsModule2Sims: Record<string, SimDefinition[]> = {
           steps: [cmd("files.open", "holiday-coverage-schedule-xlsx", "file:holiday-coverage-schedule-xlsx", "Open the schedule from the Microsoft Teams Chat Files folder.")],
         },
         {
-          instruction: "Forward Kevin's message about the trip fee quick reference to Jen Cole.",
+          instruction: "Forward Kevin's message about the deposit quick reference to Jen Cole.",
           hint: "Close the file. Chat › Kevin Patel. Point to his message › More options (…) › Forward. In To, type Jen Cole, and select Forward.",
           steps: [typeAll("forward:m-ke1", "To: Jen Cole\nMessage: ", ["to: jen cole"])],
         },
         {
-          instruction: "Copy a link to Maria's message about the check-in window.",
+          instruction: "Copy a link to Maria's message about the front desk.",
           hint: "Chat › Maria Santos. Point to her message › More options (…) › Copy link.",
           steps: [cmd("msg.copyLink", undefined, "msg:m-ma1", "Copy the link to Maria's message.")],
         },
@@ -355,7 +355,7 @@ export const teamsModule2Sims: Record<string, SimDefinition[]> = {
           steps: [cmd("files.open", "lobby-wait-times-october-xlsx", "file:lobby-wait-times-october-xlsx", "Open the file from the Microsoft Teams Chat Files folder.")],
         },
         {
-          instruction: "Forward Maria's message about the check-in window to Omar Haddad with the note “FYI for Friday.”",
+          instruction: "Forward Maria's message about the front desk to Omar Haddad with the note “FYI for Friday.”",
           hint: "Close the file. Chat › Maria Santos › point to her message › More options (…) › Forward. To: Omar Haddad, add the note, and select Forward.",
           steps: [typeAll("forward:m-ma1", "To: Omar Haddad\nMessage: FYI for Friday.", ["to: omar haddad", "fyi for friday"])],
         },

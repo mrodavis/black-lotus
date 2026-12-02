@@ -304,8 +304,8 @@ export const onedriveModule5Lessons: Lesson[] = [
         blocks: [
           {
             type: "scenario",
-            role: "You are setting up a replacement PC at the check-in window.",
-            text: "When the old check-in computer died, everything on its desktop died with it: the lunch order form, the holiday signup sheet, a dozen screenshots. Maria wants the new PC set up so that never happens again.",
+            role: "You are setting up a replacement PC at the front desk.",
+            text: "When the old front desk computer died, everything on its desktop died with it: the lunch order form, the holiday signup sheet, a dozen screenshots. Maria wants the new PC set up so that never happens again.",
             task: "Back up the Desktop and Documents folders to OneDrive so they survive a broken computer.",
           },
           {

@@ -106,7 +106,7 @@ export const teamsModule4Lessons: Lesson[] = [
               { id: "b", text: "A draft letter you want Maria to look at first", bucket: "chat" },
               { id: "c", text: "The final estimator schedule the front office uses", bucket: "channel" },
               { id: "d", text: "Your personal checklist of tasks for this week", bucket: "od" },
-              { id: "e", text: "The trip fee quick reference everyone follows", bucket: "channel" },
+              { id: "e", text: "The deposit quick reference everyone follows", bucket: "channel" },
               { id: "f", text: "A spreadsheet for the three people planning holiday coverage", bucket: "chat" },
             ],
             explanation: "Your own work stays in your OneDrive. Files for a few people can go in their chat. Files the whole team relies on, and that must stay after you leave, belong in the team's channel.",
@@ -114,7 +114,7 @@ export const teamsModule4Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "Harborline's rule for files with customer information: keep them only in locations the practice approves and share them only with people who need them. Never move customer files into a personal OneDrive or a personal email account, and never upload them to a channel that includes people who do not need them.",
+            text: "Harborline's rule for files with customer information: keep them only in locations the company approves and share them only with people who need them. Never move customer files into a personal OneDrive or a personal email account, and never upload them to a channel that includes people who do not need them.",
           },
         ],
       },
@@ -153,7 +153,7 @@ export const teamsModule4Lessons: Lesson[] = [
           "Open Committee Work and upload “Estimate Day Flyer.pdf” from your device.",
           "Move “New Hire Checklist.docx” into Committee Work.",
           "Rename “Reminder Call Script.docx” to “Reminder Call Script - Draft 2.docx.”",
-          "Open “TripFee Quick Reference.pdf” from the Billing Questions channel's Shared tab.",
+          "Open “Deposit Quick Reference.pdf” from the Billing Questions channel's Shared tab.",
         ],
       },
       {
@@ -193,7 +193,7 @@ export const teamsModule4Lessons: Lesson[] = [
           {
             type: "scenario",
             role: "You are the front office assistant at Harborline Builders.",
-            text: "Jen Cole, the temporary receptionist, needs to read her new-hire checklist. The whole office should be able to read the procedures, but not change them. Maria needs to edit your reminder call script. Last month a coworker sent a link that let anyone in the organization edit the trip fee sheet, and someone changed a price by mistake.",
+            text: "Jen Cole, the temporary receptionist, needs to read her new-hire checklist. The whole office should be able to read the procedures, but not change them. Maria needs to edit your reminder call script. Last month a coworker sent a link that let anyone in the organization edit the deposit sheet, and someone changed a price by mistake.",
             task: "Give each person exactly the access they need, and no more.",
           },
           {
@@ -220,8 +220,8 @@ export const teamsModule4Lessons: Lesson[] = [
             caption: "Who the link works for",
             columns: ["Link setting", "Works for", "Use it for"],
             rows: [
-              ["Anyone", "Anyone who has the link, including people outside the practice", "Public flyers only; never customer information (your organization may turn this off)"],
-              ["People in your organization", "Anyone signed in to a Harborline account", "Procedures and forms everyone at the practice may read"],
+              ["Anyone", "Anyone who has the link, including people outside the company", "Public flyers only; never customer information (your organization may turn this off)"],
+              ["People in your organization", "Anyone signed in to a Harborline account", "Procedures and forms everyone at the company may read"],
               ["People with existing access", "Only people who already have access", "Reminding a coworker where a file is, without giving anyone new access"],
               ["People you choose", "Only the people you name", "Anything sensitive, and most files you share with one or two people"],
             ],
@@ -254,7 +254,7 @@ export const teamsModule4Lessons: Lesson[] = [
             task: "Let the whole office read Front Desk Procedures.docx without being able to change it.",
             steps: [
               { move: "Point to Front Desk Procedures.docx › More options (…) › Share.", why: "Share opens the link settings for this one file." },
-              { move: "Open the link settings, choose People in Harborline Builders, and change the permission to Can view. Select Apply.", why: "Everyone at the practice needs to read it; nobody but the owner should change it. That is how the trip fee price mistake happened." },
+              { move: "Open the link settings, choose People in Harborline Builders, and change the permission to Can view. Select Apply.", why: "Everyone at the company needs to read it; nobody but the owner should change it. That is how the deposit price mistake happened." },
               { move: "Select Copy link and paste it into the Front Office General channel.", why: "The team gets one link to the one real file, read-only." },
             ],
             result: "Everyone can read the procedures; only you and the people you choose can change them.",
@@ -280,7 +280,7 @@ export const teamsModule4Lessons: Lesson[] = [
           },
           {
             type: "knowledge-check",
-            question: "Jen needs to read the trip fee quick reference but must not change it. What permission do you give her?",
+            question: "Jen needs to read the deposit quick reference but must not change it. What permission do you give her?",
             options: ["Can edit", "Can view", "Owner", "No permission; email her a copy"],
             correctIndex: 1,
             explanation: "Can view lets her open and read the file without changing it.",
@@ -300,7 +300,7 @@ export const teamsModule4Lessons: Lesson[] = [
         items: [
           "Share “Front Desk Procedures.docx” with Omar Haddad and Jen Cole, using People you choose and Can view, and send it.",
           "Copy a link to “Reminder Call Script.docx” that works only for people who already have access.",
-          "From the Billing Questions channel's Shared tab, share “TripFee Quick Reference.pdf” with Jen Cole, view only, and send it.",
+          "From the Billing Questions channel's Shared tab, share “Deposit Quick Reference.pdf” with Jen Cole, view only, and send it.",
           "In a Word document or on paper, explain in two or three sentences why you would never share a file with customer information using an Anyone link.",
         ],
       },
@@ -367,11 +367,11 @@ export const teamsModule4Lessons: Lesson[] = [
           {
             type: "worked-example",
             title: "Reviewing step 3",
-            task: "Check step 3 of the team procedures against the new trip fee rule.",
+            task: "Check step 3 of the team procedures against the new deposit rule.",
             steps: [
               { move: "Open Front Desk Procedures - Team.docx from the General channel's Shared tab.", why: "Opening the shared file, not a downloaded copy, means everyone sees the same document." },
               { move: "Notice Maria's and Omar's initials at the top of the file.", why: "They are editing too. Avoid rewriting the paragraph someone else is working on right now." },
-              { move: "Open Comments and add: “@Maria Santos Step 3 now matches the new trip fee rule.”", why: "Maria owns the document. The @mention notifies her, and the comment stays with step 3." },
+              { move: "Open Comments and add: “@Maria Santos Step 3 now matches the new deposit rule.”", why: "Maria owns the document. The @mention notifies her, and the comment stays with step 3." },
               { move: "Reply to Maria's post: “Reviewed. I left a comment on step 3.”", why: "The rest of the team can see the review is done without opening the file." },
             ],
             result: "One document with everyone's input, and no copies to combine.",

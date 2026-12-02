@@ -18,7 +18,7 @@ function coauthoring(d: TeamsDoc): TeamsDoc {
         modifiedBy: "Maria Santos",
         editors: ["p-maria", "p-omar"],
         comments: [{ from: "p-omar", text: "I added the new phone script to step 5." }],
-        preview: "1. Greet every customer within 30 seconds.\n2. Confirm the appointment and insurance.\n3. Collect the trip fee at check-in.\n4. Offer the privacy notice to new customers.\n5. Use the reminder call script for no-shows.",
+        preview: "1. Greet every customer within 30 seconds.\n2. Confirm the appointment and job address.\n3. Collect the deposit at signing.\n4. Offer the privacy notice to new customers.\n5. Use the reminder call script for no-shows.",
       },
     ],
     teams: d.teams.map((t) =>
@@ -113,10 +113,10 @@ export const teamsModule4Sims: Record<string, SimDefinition[]> = {
           steps: [typeAll("rename:f-script", "Reminder Call Script - Draft 2.docx", ["reminder call script - draft 2"])],
         },
         {
-          instruction: "Open “TripFee Quick Reference.pdf” from the Billing Questions channel's Shared tab.",
-          hint: "Chat › Front Office › Billing Questions › Shared › TripFee Quick Reference.pdf.",
+          instruction: "Open “Deposit Quick Reference.pdf” from the Billing Questions channel's Shared tab.",
+          hint: "Chat › Front Office › Billing Questions › Shared › Deposit Quick Reference.pdf.",
           judgeFree: true,
-          steps: [cmd("files.open", "f-trip fee", "file:f-trip fee", "Open TripFee Quick Reference.pdf from the Billing Questions channel.")],
+          steps: [cmd("files.open", "f-tripfee", "file:f-tripfee", "Open Deposit Quick Reference.pdf from the Billing Questions channel.")],
         },
       ],
     },
@@ -141,7 +141,7 @@ export const teamsModule4Sims: Record<string, SimDefinition[]> = {
         {
           instruction: "Copy a link to “Front Desk Procedures.docx” that works for people in Harborline Builders and lets them view only.",
           hint: "Point to Front Desk Procedures.docx › More options (…) › Share › link settings › People in Harborline Builders › Can view › Apply › Copy link.",
-          steps: [typeAll("share:f-proc", "People: \nLink: People in Harborline Builders\nPermission: Can view\nMessage: \nAction: Copy link", ["link: people in harborline medical associates", "permission: can view", "action: copy link"])],
+          steps: [typeAll("share:f-proc", "People: \nLink: People in Harborline Builders\nPermission: Can view\nMessage: \nAction: Copy link", ["link: people in harborline builders", "permission: can view", "action: copy link"])],
         },
         {
           instruction: "Share “Reminder Call Script.docx” with Maria Santos so she can edit it, and send it.",
@@ -177,9 +177,9 @@ export const teamsModule4Sims: Record<string, SimDefinition[]> = {
           steps: [typeAll("share:f-script", "People: \nLink: People with existing access\nPermission: Can edit\nMessage: \nAction: Copy link", ["link: people with existing access", "action: copy link"])],
         },
         {
-          instruction: "From the Billing Questions channel's Shared tab, share “TripFee Quick Reference.pdf” with Jen Cole, view only, and send it.",
+          instruction: "From the Billing Questions channel's Shared tab, share “Deposit Quick Reference.pdf” with Jen Cole, view only, and send it.",
           hint: "Chat › Front Office › Billing Questions › Shared › point to the file › More options (…) › Share. Add Jen Cole, set Can view, Apply, and Send.",
-          steps: [typeAll("share:f-trip fee", "People: Jen Cole\nLink: People you choose\nPermission: Can view\nMessage: \nAction: Send", ["people: jen cole", "permission: can view", "action: send"])],
+          steps: [typeAll("share:f-tripfee", "People: Jen Cole\nLink: People you choose\nPermission: Can view\nMessage: \nAction: Send", ["people: jen cole", "permission: can view", "action: send"])],
         },
       ],
     },
@@ -203,9 +203,9 @@ export const teamsModule4Sims: Record<string, SimDefinition[]> = {
           steps: [cmd("files.open", "f-team", "file:f-team", "Open Front Desk Procedures - Team.docx.")],
         },
         {
-          instruction: "Open Comments and add a comment: “@Maria Santos Step 3 now matches the new trip fee rule.”",
+          instruction: "Open Comments and add a comment: “@Maria Santos Step 3 now matches the new deposit rule.”",
           hint: "Select Comments at the top of the file. Type the comment, starting with @Maria Santos, and select Post.",
-          steps: [typeAll("comment:f-team", "@Maria Santos Step 3 now matches the new trip fee rule.", ["@maria santos", "step 3"])],
+          steps: [typeAll("comment:f-team", "@Maria Santos Step 3 now matches the new deposit rule.", ["@maria santos", "step 3"])],
         },
         {
           instruction: "Open the file in the Word desktop app.",

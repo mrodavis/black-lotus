@@ -62,7 +62,7 @@ export default function OutlookPage() {
           so you can follow along on either one.
         </p>
         <p className="text-gray-800 leading-relaxed">
-          Certification: Microsoft does not offer an Outlook exam in its Microsoft 365 Apps series. The Microsoft Office Subcontractor Outlook exam
+          Certification: Microsoft does not offer an Outlook exam in its Microsoft 365 Apps series. The Microsoft Office Specialist Outlook exam
           that Certiport currently lists is Outlook Associate (Office 2019), exam MO-400, which is based on classic Outlook.
         </p>
       </div>

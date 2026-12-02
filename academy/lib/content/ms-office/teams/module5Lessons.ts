@@ -33,7 +33,7 @@ export const teamsModule5Lessons: Lesson[] = [
           {
             type: "scenario",
             role: "You are the front office assistant at Harborline Builders.",
-            text: "Maria asks you to set up a planning meeting for Saturday's estimate day. Last time, the invitation said only “Flu stuff,” two people came without the supply counts, and the meeting ran 40 minutes over.",
+            text: "Maria asks you to set up a planning meeting for Saturday's estimate day. Last time, the invitation said only “Saturday stuff,” two people came without the supply counts, and the meeting ran 40 minutes over.",
             task: "Schedule meetings with a clear title, the right people, the right time, and an agenda, and answer the invitations you receive.",
           },
           {
@@ -200,7 +200,7 @@ export const teamsModule5Lessons: Lesson[] = [
           {
             type: "scenario",
             role: "You are the front office assistant at Harborline Builders.",
-            text: "The Front Office Huddle starts in one minute. You are at the check-in desk with customers in the background, a phone ringing, and the November schedule open on your screen next to JobTrack. Last week someone joined unmuted and the whole huddle heard a customer give their date of birth at the window.",
+            text: "The Front Office Huddle starts in one minute. You are at the front desk with customers in the background, a phone ringing, and the November schedule open on your screen next to JobTrack. Last week someone joined unmuted and the whole huddle heard a customer give their date of birth at the window.",
             task: "Join the meeting ready: the right camera and microphone settings, a blurred background, and only the right window shared.",
           },
           {
@@ -429,7 +429,7 @@ export const teamsModule5Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "Only record when you have a business reason and people know about it. At Harborline, do not record meetings where customer information will be discussed unless the practice has approved it, and never record a meeting with outside partners without telling them first.",
+            text: "Only record when you have a business reason and people know about it. At Harborline, do not record meetings where customer information will be discussed unless the company has approved it, and never record a meeting with outside partners without telling them first.",
           },
           {
             type: "paragraph",
@@ -563,7 +563,7 @@ export const teamsModule5Lessons: Lesson[] = [
             title: "Following up on the huddle",
             task: "Make sure Friday's coverage decisions do not get lost.",
             steps: [
-              { move: "During the huddle, turn on live captions and add “Alex covers check-in 12:00 to 1:00 on Friday” in Notes.", why: "Captions help in a noisy room, and the note captures the decision at the moment it is made." },
+              { move: "During the huddle, turn on live captions and add “Alex covers the front desk 12:00 to 1:00 on Friday” in Notes.", why: "Captions help in a noisy room, and the note captures the decision at the moment it is made." },
               { move: "After you leave, open the Front Office Huddle meeting chat.", why: "Everyone who was invited can see the meeting chat, so it is the natural place for the follow-up." },
               { move: "Post “Action items:” with a bulleted list of who does what.", why: "A short list with names makes each person's task clear and easy to find later." },
             ],

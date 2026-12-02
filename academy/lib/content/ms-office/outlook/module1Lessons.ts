@@ -14,7 +14,7 @@ export const outlookModule1Lessons: Lesson[] = [
       "Name the versions of Outlook you will meet at work and at school: new Outlook for Windows, classic Outlook, Outlook on the web, and the Outlook mobile app",
       "Tell new Outlook from classic Outlook in a few seconds by looking for the Settings button and the File tab",
       "Explain why this course teaches new Outlook first and when you still need the classic Outlook steps",
-      "Describe the Microsoft Office Subcontractor (MOS) exam that currently covers Outlook",
+      "Describe the Microsoft Office Specialist (MOS) exam that currently covers Outlook",
     ],
     duration: "12 min",
     videoUrl: "https://www.youtube.com/embed/kG9Sj5IVA5U",
@@ -154,7 +154,7 @@ export const outlookModule1Lessons: Lesson[] = [
         blocks: [
           {
             type: "paragraph",
-            text: "Microsoft Office Subcontractor (MOS) certifications are run by Certiport. The Microsoft 365 Apps series of MOS exams covers Word, Excel and PowerPoint, but it has no Outlook exam. The Outlook exam Certiport currently lists is Outlook Associate (Office 2019), exam MO-400, and Microsoft's exam page shows no retirement date for it.",
+            text: "Microsoft Office Specialist (MOS) certifications are run by Certiport. The Microsoft 365 Apps series of MOS exams covers Word, Excel and PowerPoint, but it has no Outlook exam. The Outlook exam Certiport currently lists is Outlook Associate (Office 2019), exam MO-400, and Microsoft's exam page shows no retirement date for it.",
           },
           {
             type: "callout",
@@ -199,7 +199,7 @@ export const outlookModule1Lessons: Lesson[] = [
           },
           {
             type: "knowledge-check",
-            question: "Which Microsoft Office Subcontractor exam currently covers Outlook?",
+            question: "Which Microsoft Office Specialist exam currently covers Outlook?",
             options: [
               "An Outlook exam in the Microsoft 365 Apps series",
               "Outlook Associate (Office 2019), exam MO-400",
@@ -429,7 +429,7 @@ export const outlookModule1Lessons: Lesson[] = [
           {
             type: "scenario",
             role: "You are covering the Harborline front desk inbox this week.",
-            text: "Denise's rule is simple: the Inbox holds only messages that still need action. On Monday morning there are a work order confirmation, a handout to print, two newsletters, a fridge temperature log the practice must keep, and an IT notice that is already out of date.",
+            text: "Denise's rule is simple: the Inbox holds only messages that still need action. On Monday morning there are a work order confirmation, a handout to print, two newsletters, a paint room temperature log the company must keep, and an IT notice that is already out of date.",
             task: "Read each message once and decide right away: act, keep, or let it go.",
           },
           {
@@ -458,14 +458,14 @@ export const outlookModule1Lessons: Lesson[] = [
               { id: "go", label: "Let go: Delete" },
             ],
             items: [
-              { id: "a1", text: "Raj Patel asks you to print 50 estimate day handouts for Saturday", bucket: "act" },
-              { id: "a2", text: "October paint room temperature log (practice must keep it)", bucket: "keep" },
+              { id: "a1", text: "Anita Patel asks you to print 50 estimate day handouts for Saturday", bucket: "act" },
+              { id: "a2", text: "October paint room temperature log (the company must keep it)", bucket: "keep" },
               { id: "a3", text: "IT notice about badge readers that were replaced last week", bucket: "go" },
               { id: "a4", text: "Electrical subcontractor asks you to confirm you received a work order", bucket: "act" },
               { id: "a5", text: "Shipping confirmation for a supply order that already arrived", bucket: "keep" },
               { id: "a6", text: "Expired webinar invitation from a newsletter", bucket: "go" },
             ],
-            explanation: "Messages that still need you stay in the Inbox. Records and confirmations the practice may need later are archived or filed. Anything with no future value is deleted. When you aren't sure whether a message is a record, archive it instead of deleting it.",
+            explanation: "Messages that still need you stay in the Inbox. Records and confirmations the company may need later are archived or filed. Anything with no future value is deleted. When you aren't sure whether a message is a record, archive it instead of deleting it.",
           },
         ],
       },

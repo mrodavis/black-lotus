@@ -6,7 +6,7 @@ import { cells, colCells, column, DATE, fmtOnly, grid, MONEY, serial, TITLE } fr
  *
  * Module 3 (Excel Essentials) and Module 4 (Excel Advanced) of the Office
  * Assistant Program, set at Harborline Builders with Renee Alvarez as
- * the practice manager. The workbooks are deliberately different from the
+ * the office manager. The workbooks are deliberately different from the
  * ms-office Excel sims. All people and vendors are fictional.
  */
 
@@ -244,7 +244,7 @@ const m3Sims: Record<string, SimDefinition[]> = {
       app: "excel",
       title: "Find the glove count in a long supply list",
       scenario:
-        "Renee Alvarez, the practice manager at Harborline Builders, asks how many boxes of medium exam gloves are in the conference room cabinets. The supply room workbook has 40 rows, so move around it with the Name Box and the keyboard instead of scrolling.",
+        "Renee Alvarez, the office manager at Harborline Builders, asks how many boxes of medium exam gloves are in the conference room cabinets. The supply room workbook has 40 rows, so move around it with the Name Box and the keyboard instead of scrolling.",
       fileName: "Supply Room Inventory.xlsx",
       minutes: 5,
       initial: {

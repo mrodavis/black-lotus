@@ -622,7 +622,7 @@ alt: "Final result after modifying a theme",
          {
            type: "scenario",
            role: "You maintain the standard deck at Harborline Builders.",
-           text: "The practice logo must appear on every slide of a forty-slide deck. Pasted onto each slide by hand, it lands in forty slightly different positions and takes twenty minutes. Placed on the Slide Master, it appears once on every slide, in exactly the same place, in about fifteen seconds.",
+           text: "The company logo must appear on every slide of a forty-slide deck. Pasted onto each slide by hand, it lands in forty slightly different positions and takes twenty minutes. Placed on the Slide Master, it appears once on every slide, in exactly the same place, in about fifteen seconds.",
            task: "Use the master for anything that should appear on every slide.",
          },
          {
@@ -662,7 +662,7 @@ alt: "Final result after modifying a theme",
          },
          {
            type: "worked-example",
-           title: "Putting the practice logo on every slide",
+           title: "Putting the company logo on every slide",
            task: "Add the logo to a forty-slide deck so it sits identically on every slide and stays there as slides are added.",
            steps: [
              {

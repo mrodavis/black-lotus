@@ -13,7 +13,7 @@ export const outlookModule2Sims: Record<string, SimDefinition[]> = {
       app: "outlook-new",
       title: "Write four clear messages",
       scenario:
-        "Billing needs to know the signed contracts are scanned, Omar needs a high-importance heads-up about Saturday, Priya and Luis need to coordinate the fridge log, and three estimate day volunteers need a reminder without seeing each other's addresses.",
+        "Billing needs to know the signed contracts are scanned, Omar needs a high-importance heads-up about Saturday, Priya and Luis need to coordinate the paint room log, and three estimate day volunteers need a reminder without seeing each other's addresses.",
       fileName: "Inbox",
       minutes: 8,
       initial: harborline(
@@ -54,20 +54,20 @@ export const outlookModule2Sims: Record<string, SimDefinition[]> = {
         },
         {
           instruction:
-            'Send a message to Priya Nair with the subject "Paint room log binder". In the text, @mention Luis Ortega so he is added to the message: "@Luis Ortega can you bring the fridge log binder to Priya before noon?"',
+            'Send a message to Priya Nair with the subject "Paint room log binder". In the text, @mention Luis Ortega so he is added to the message: "@Luis Ortega can you bring the paint room log binder to Priya before noon?"',
           hint: "New mail, type Priya in To and the subject. In the message text, type @Lu and pick Luis Ortega from the list. Outlook adds him to the To line. Finish the sentence and select Send.",
           steps: [
             OPEN.email,
             { action: { kind: "type", target: "compose.to", value: recipients(PRIYA.email, LUIS.email) } },
             { action: { kind: "type", target: "compose.subject", value: "Paint room log binder" } },
-            mentions("compose.body", "@Luis Ortega can you bring the fridge log binder to Priya before noon?", ["@Luis Ortega", "fridge log binder"]),
+            mentions("compose.body", "@Luis Ortega can you bring the paint room log binder to Priya before noon?", ["@Luis Ortega", "paint room log binder"]),
             sendStep,
           ],
         },
         {
           instruction:
             'Remind the three estimate day volunteers without showing their addresses to each other: send a message To yourself with the "Estimate Day Volunteers" contact list in Bcc, the subject "Estimate day reminder: Saturday 8:00 AM", and the text "Thank you for volunteering. Please arrive at 8:00 AM."',
-          hint: "New mail, then select Bcc at the right end of the To line (or Options tab › Show Bcc). Put your own address in To, type Flu in Bcc and pick the list, then add the subject and text and select Send.",
+          hint: "New mail, then select Bcc at the right end of the To line (or Options tab › Show Bcc). Put your own address in To, type Estimate in Bcc and pick the list, then add the subject and text and select Send.",
           steps: [
             OPEN.email,
             { action: { kind: "command", id: "compose.bcc" } },
@@ -88,14 +88,14 @@ export const outlookModule2Sims: Record<string, SimDefinition[]> = {
       app: "outlook-new",
       title: "Reply, reply all, or forward?",
       scenario:
-        "Four messages need an answer. One went to the whole staff but asks for direct replies, one is a small team thread where everyone needs your update, one belongs with Raj Patel, and one has a subject line nobody will be able to search for later.",
+        "Four messages need an answer. One went to the whole staff but asks for direct replies, one is a small team thread where everyone needs your update, one belongs with Anita Patel, and one has a subject line nobody will be able to search for later.",
       fileName: "Inbox",
       minutes: 7,
       initial: harborline([
         msg("m1", DENISE, "Who can cover Saturday's estimate day?", "Hi everyone,\n\nWho can cover the estimate day on Saturday morning? Please reply to me directly, not to the whole list.\n\nDenise", "2026-10-20T08:50", { to: [ME, OMAR, PRIYA, LUIS, KEISHA, HILL] }),
         msg("m2", PRIYA, "Room 3 supply check", "Luis and Taylor,\n\nRoom 3 is low on gloves and rosin paper. Whoever restocks it, please reply all so we don't both do it.\n\nPriya", "2026-10-20T08:30", { to: [ME, LUIS] }),
-        msg("m3", IMAGING, "Appointment confirmation: panel upgrade", "Hello,\n\nThe referred customer is scheduled for a panel upgrade on Thursday at 10:30 AM at Riverside Electric.\n\nRiverside Electric Scheduling", "2026-10-20T08:12", { to: [ME], external: true, attachments: [{ name: "Panel Upgrade Confirmation.pdf", size: "96 KB" }] }),
-        msg("m4", KEISHA, "Question", "Hi Taylor,\n\nDo you know where the trip fee amount is listed for Metro Property Management visits?\n\nKeisha", "2026-10-19T15:40", { to: [ME] }),
+        msg("m3", IMAGING, "Appointment confirmation: panel upgrade", "Hello,\n\nOur crew is scheduled for the panel upgrade on Thursday at 10:30 AM at the customer's home.\n\nRiverside Electric Scheduling", "2026-10-20T08:12", { to: [ME], external: true, attachments: [{ name: "Panel Upgrade Confirmation.pdf", size: "96 KB" }] }),
+        msg("m4", KEISHA, "Question", "Hi Taylor,\n\nDo you know where the trip fee amount is listed for Metro Property Management jobs?\n\nKeisha", "2026-10-19T15:40", { to: [ME] }),
       ]),
       tasks: [
         {
@@ -117,21 +117,21 @@ export const outlookModule2Sims: Record<string, SimDefinition[]> = {
           ],
         },
         {
-          instruction: 'Forward Riverside Electric\'s "Appointment confirmation: panel upgrade" to Anita Patel with the note "Raj Patel, Riverside Electric confirmed the panel upgrade for Thursday at 10:30 AM. The confirmation is attached."',
-          hint: "Select the message, then Forward. Type Raj Patel in To, type the note above the original message, and select Send. The attachment goes with the forward.",
+          instruction: 'Forward Riverside Electric\'s "Appointment confirmation: panel upgrade" to Anita Patel with the note "Anita, Riverside Electric confirmed the panel upgrade for Thursday at 10:30 AM. The confirmation is attached."',
+          hint: "Select the message, then Forward. Type Anita Patel in To, type the note above the original message, and select Send. The attachment goes with the forward.",
           steps: [
             { action: { kind: "command", id: "mail.forward" }, requires: { selection: "msg:m3" }, selectHint: "Select the Riverside Electric message first." },
             { action: { kind: "type", target: "compose.to", value: recipients(PATEL.email) } },
-            mentions("compose.body", "Raj Patel, Riverside Electric confirmed the panel upgrade for Thursday at 10:30 AM. The confirmation is attached.", ["Thursday", "10:30 AM"]),
+            mentions("compose.body", "Anita, Riverside Electric confirmed the panel upgrade for Thursday at 10:30 AM. The confirmation is attached.", ["Thursday", "10:30 AM"]),
             sendStep,
           ],
         },
         {
-          instruction: 'Keisha\'s subject is just "Question". Reply to her, change the subject to "RE: TripFee amount for Metro Property Management visits", and type "The trip fee is printed on the front of the signed contract."',
+          instruction: 'Keisha\'s subject is just "Question". Reply to her, change the subject to "RE: Trip fee amount for Metro Property Management jobs", and type "The trip fee is printed on the front of the signed contract."',
           hint: "Select the message › Reply. Click in the subject line, replace it, type the text, and select Send.",
           steps: [
             { action: { kind: "command", id: "mail.reply" }, requires: { selection: "msg:m4" }, selectHint: "Select Keisha Grant's message \"Question\" first." },
-            { action: { kind: "type", target: "compose.subject", value: "RE: TripFee amount for Metro Property Management visits" } },
+            { action: { kind: "type", target: "compose.subject", value: "RE: Trip fee amount for Metro Property Management jobs" } },
             mentions("compose.body", "The trip fee is printed on the front of the signed contract.", ["trip fee", "signed contract"]),
             sendStep,
           ],

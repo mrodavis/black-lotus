@@ -26,7 +26,7 @@ export const outlookModule5Lessons: Lesson[] = [
           {
             type: "scenario",
             role: "You keep the Harborline front desk's outside contacts.",
-            text: "Every day the front desk calls the electrical subcontractor, the lab, the supply company and three insurance carriers. Phone numbers are on sticky notes, and when a scheduler changes, nobody updates them. A wrong number costs a customer a missed work order.",
+            text: "Every day the front desk calls the electrical subcontractor, the building inspector, the supply company and three insurance carriers. Phone numbers are on sticky notes, and when a scheduler changes, nobody updates them. A wrong number costs a customer a missed work order.",
             task: "Move those numbers into Outlook contacts that anyone at the desk can use, and keep them current.",
           },
           {
@@ -48,7 +48,7 @@ export const outlookModule5Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "Contacts are for business contacts. Don't store customer information in Outlook contacts; customer demographics belong in the company's JobTrack or practice management system.",
+            text: "Contacts are for business contacts. Don't store customer information in Outlook contacts; customer details belong in JobTrack, the company's job management system.",
           },
         ],
       },
@@ -117,13 +117,13 @@ export const outlookModule5Lessons: Lesson[] = [
           {
             type: "knowledge-check",
             question: "Which of these belongs in an Outlook contact at a construction office?",
-            options: ["A customer's diagnosis", "A vendor's direct phone line", "A customer's insurance ID", "A coworker's home address without permission"],
+            options: ["A customer's alarm code", "A vendor's direct phone line", "A customer's card number", "A coworker's home address without permission"],
             correctIndex: 1,
             explanation: "Contacts are for business contacts like vendors and partner offices. Customer information belongs in the company's systems.",
             optionRationales: [
-              "Customer health information doesn't belong in Outlook contacts.",
+              "Customer alarm codes don't belong in Outlook contacts.",
               "Correct.",
-              "Customer insurance details belong in the practice management system.",
+              "Customer payment details belong in the job management system.",
               "Personal details need a business reason and permission.",
             ],
           },
@@ -139,7 +139,7 @@ export const outlookModule5Lessons: Lesson[] = [
         type: "list",
         ordered: true,
         items: [
-          "List five outside offices a front desk calls often (for example an electrical subcontractor, a lab, a supply company, an insurance plan and a pharmacy). Use made-up names and example.com-style addresses.",
+          "List five outside offices a front desk calls often (for example an electrical subcontractor, the building department, a supply company, an insurance carrier and a dumpster rental company). Use made-up names and example.com-style addresses.",
           "In your own Outlook (new Outlook or Outlook on the web), add at least three of them as contacts with a name, email, phone, company and a useful note. Edit one, then take a screenshot of People.",
           "On a school computer, do this in the Challenge Lab below instead of your own mailbox.",
         ],
@@ -319,7 +319,7 @@ export const outlookModule5Lessons: Lesson[] = [
           {
             type: "scenario",
             role: "You run the Harborline front desk on a busy Tuesday.",
-            text: "Your follow-ups are everywhere: a sticky note to restock brochures, a flagged permit approval message, a promise to Raj Patel to confirm volunteers, and a call to Metro Property Management you keep putting off.",
+            text: "Your follow-ups are everywhere: a sticky note to restock brochures, a flagged permit approval message, a promise to Anita Patel to confirm volunteers, and a call to Metro Property Management you keep putting off.",
             task: "Put every follow-up in To Do, decide what happens today, and mark things done as you finish them.",
           },
           {

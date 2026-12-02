@@ -103,7 +103,7 @@ export const excelModule4Sims: Record<string, SimDefinition[]> = {
           ],
         },
         {
-          instruction: "In D9, calculate the total after a 10% discount. With 10% off, the practice pays 90% of D8.",
+          instruction: "In D9, calculate the total after a 10% discount. With 10% off, the company pays 90% of D8.",
           hint: "Click D9 and type =D8*90% (or =D8*(1-10%)), then press Enter.",
           steps: [
             {

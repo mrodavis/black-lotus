@@ -281,7 +281,7 @@ const IOT_WEB: Record<string, WebPage> = {
           ["LMA-FRONT-01", "Litware", "Computer", "Main network"],
           ["LMA-EXAM-02", "Litware", "Computer", "Main network"],
           ["Check-in Printer", "Fabrikam", "Printer", "Main network"],
-          ["Practice manager's laptop", "Litware", "Computer", "Main network"],
+          ["Office manager's laptop", "Litware", "Computer", "Main network"],
           ["Denise Okafor's phone", "Contoso", "Phone", "Main network"],
           ["Lobby TV", "Fabrikam", "Smart TV", "Main network"],
           ["Paint Room Monitor", "Contoso Sensors", "Temperature sensor", "IoT network"],

@@ -26,7 +26,7 @@ export const outlookModule3Lessons: Lesson[] = [
           {
             type: "scenario",
             role: "You are organizing the Harborline front desk mailbox.",
-            text: "The Inbox has 140 messages: work order confirmations, insurance notices from three plans, vendor invoices, newsletters, and a few messages that actually need you today. Denise asks for a system so that anyone covering the desk can find a work order in seconds.",
+            text: "The Inbox has 140 messages: work order confirmations, insurance notices from three carriers, vendor invoices, newsletters, and a few messages that actually need you today. Denise asks for a system so that anyone covering the desk can find a work order in seconds.",
             task: "Build a short list of folders that matches the work, and keep the Inbox for messages that still need action.",
           },
           {
@@ -39,7 +39,7 @@ export const outlookModule3Lessons: Lesson[] = [
             columns: ["Folder", "What goes in it"],
             rows: [
               ["Work Orders", "Work order requests and confirmations from other offices"],
-              ["Insurance & Billing › Metro Property Management", "Claim and permit approval messages, one subfolder per busy plan"],
+              ["Insurance & Billing › Metro Property Management", "Claim and permit approval messages, one subfolder per busy sender"],
               ["Vendors", "Quotes, orders and invoices"],
               ["Staff & Internal", "Schedules and procedures from coworkers"],
               ["Newsletters", "Subscriptions you read later (a rule can fill this for you)"],
@@ -87,7 +87,7 @@ export const outlookModule3Lessons: Lesson[] = [
               { id: "m1", text: "Electrical subcontractor: \"Work order received, we will call the customer\"", bucket: "ref" },
               { id: "m2", text: "Metro Property Management: \"Claim 48213 processed\"", bucket: "ins" },
               { id: "m3", text: "BrightPath: \"Invoice BP-20817\"", bucket: "ven" },
-              { id: "m4", text: "Raj Patel: \"Please call the customer back today\"", bucket: "inbox" },
+              { id: "m4", text: "Anita Patel: \"Please call the customer back today\"", bucket: "inbox" },
               { id: "m5", text: "Metro Property Management: \"Permit approval needed\" (you must act)", bucket: "inbox" },
             ],
             explanation: "File messages that are finished. A message that still needs action stays in the Inbox until you have done it, even if it belongs in a folder later.",
@@ -104,7 +104,7 @@ export const outlookModule3Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "Folders don't change who can see a message, and they don't replace your practice's records rules. Keep email about customer care, claims and work orders in the practice mailbox, never in personal email or a USB drive.",
+            text: "Folders don't change who can see a message, and they don't replace your company's records rules. Keep email about customer care, claims and work orders in the company mailbox, never in personal email or a USB drive.",
           },
           {
             type: "worked-example",
@@ -364,7 +364,7 @@ export const outlookModule3Lessons: Lesson[] = [
           {
             type: "image",
             src: `${IMG}/rules-settings.png`,
-            alt: "Settings, Mail, Rules in new Outlook with a rule named Metro claims: condition From claims@metrohealthplan.example.com, action Move to Insurance & Billing, and the Run rule now button",
+            alt: "Settings, Mail, Rules in new Outlook with a rule named Metro claims: condition From claims@metropm.example.com, action Move to Insurance & Billing, and the Run rule now button",
             caption: "Settings › Mail › Rules. The play button runs a rule on messages already in your Inbox.",
           },
           {
@@ -384,7 +384,7 @@ export const outlookModule3Lessons: Lesson[] = [
             items: [
               { id: "r1", text: "Open Settings › Mail › Rules" },
               { id: "r2", text: "Select Add new rule and name it" },
-              { id: "r3", text: "Add a condition: From claims@metrohealthplan.example.com" },
+              { id: "r3", text: "Add a condition: From claims@metropm.example.com" },
               { id: "r4", text: "Add an action: Move to Insurance & Billing" },
               { id: "r5", text: "Select Save" },
               { id: "r6", text: "Select Run rule now to file the messages you already have" },
@@ -531,7 +531,7 @@ export const outlookModule3Lessons: Lesson[] = [
               { id: "s1", text: "from:keisha hasattachment:yes", match: "Keisha's messages that have files attached" },
               { id: "s2", text: "48213", match: "Anything about claim number 48213" },
               { id: "s3", text: "subject:work order", match: "Messages with \"work order\" in the subject" },
-              { id: "s4", text: "fridge log", match: "Luis's archived temperature log" },
+              { id: "s4", text: "paint room log", match: "Luis's archived temperature log" },
             ],
             explanation: "Plain words search everywhere. Operators narrow the search to one sender, the subject, or messages with attachments.",
           },
@@ -551,7 +551,7 @@ export const outlookModule3Lessons: Lesson[] = [
           },
           {
             type: "tip",
-            text: "Never search by a customer's full name and date of birth on a shared screen where others can see the results. Use claim numbers or account numbers when you can.",
+            text: "Never search by a customer's full name and address on a shared screen where others can see the results. Use claim numbers or account numbers when you can.",
           },
         ],
       },
@@ -675,11 +675,11 @@ export const outlookModule3Lessons: Lesson[] = [
               { id: "other", label: "Other" },
             ],
             items: [
-              { id: "f1", text: "Lab services: results portal notices", bucket: "focused" },
+              { id: "f1", text: "Inspection services: results portal notices", bucket: "focused" },
               { id: "f2", text: "A contractor office newsletter", bucket: "other" },
               { id: "f3", text: "The office manager", bucket: "focused" },
               { id: "f4", text: "A vendor's daily promotions", bucket: "other" },
-              { id: "f5", text: "An insurance plan's claim notices", bucket: "focused" },
+              { id: "f5", text: "An insurance carrier's claim notices", bucket: "focused" },
             ],
             explanation: "Anything that affects customers, claims or the schedule belongs in Focused. Marketing and newsletters belong in Other.",
           },

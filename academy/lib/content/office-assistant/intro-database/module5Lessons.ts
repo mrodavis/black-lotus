@@ -120,7 +120,7 @@ export const module5Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "Last Tuesday, the workstation used as the shared drive host at Harborline Builders failed to boot after a power outage. The Access database file — containing 18 months of customer appointment records — was stored only on that machine's local hard drive. IT recovered the drive three days later, but the six hours of customer records entered on the day of the failure were corrupted and unreadable. The practice manager is now asking what backup system should have been in place to prevent this. This lesson answers that question.",
+            text: "Last Tuesday, the workstation used as the shared drive host at Harborline Builders failed to boot after a power outage. The Access database file — containing 18 months of customer appointment records — was stored only on that machine's local hard drive. IT recovered the drive three days later, but the six hours of customer records entered on the day of the failure were corrupted and unreadable. The office manager is now asking what backup system should have been in place to prevent this. This lesson answers that question.",
           },
         ],
       },
@@ -225,7 +225,7 @@ export const module5Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "The practice manager at Harborline Builders prints a question from a compliance checklist and sets it on your desk: 'How long must customer job files be retained under federal law? What about billing records? When can we delete them?' The database is growing — five years of records, thousands of customer entries — and the manager wants to know when it is safe to archive or delete old data. This lesson gives you the framework to answer her question.",
+            text: "The office manager at Harborline Builders prints a question from a compliance checklist and sets it on your desk: 'How long must customer job files be retained under federal law? What about billing records? When can we delete them?' The database is growing — five years of records, thousands of customer entries — and the manager wants to know when it is safe to archive or delete old data. This lesson gives you the framework to answer her question.",
           },
         ],
       },
@@ -333,7 +333,7 @@ export const module5Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "After five modules of learning, you have been asked to summarize your recommendations for the practice manager at Harborline Builders in a 'Data Management Plan' — a practical document describing what tools they will use, what data will be managed where, who is responsible for what, and how data quality will be maintained. This lesson walks through the thinking behind a complete, practical system.",
+            text: "After five modules of learning, you have been asked to summarize your recommendations for the office manager at Harborline Builders in a 'Data Management Plan' — a practical document describing what tools they will use, what data will be managed where, who is responsible for what, and how data quality will be maintained. This lesson walks through the thinking behind a complete, practical system.",
           },
         ],
       },
@@ -349,7 +349,7 @@ export const module5Lessons: Lesson[] = [
             items: [
               "List every type of data the practice manages: Customer demographics, insurance information, appointment scheduling, clinical notes, billing and claims, estimator schedules, payroll, vendor invoices, equipment logs, compliance records. Each type has different access requirements, retention rules, and volume characteristics.",
               "Identify where each type currently lives: Is it in a spreadsheet? A dedicated JobTrack system? Paper files? Email? Sticky notes? Many construction offices have data scattered across all of these. The inventory reveals the gaps and redundancies.",
-              "Note who accesses each type and how often: Front desk staff access appointment scheduling dozens of times per day. The practice manager looks at financial summaries monthly. The billing coordinator runs reports weekly. Access frequency informs tool choice — heavily accessed data needs a more efficient tool than data reviewed once a year.",
+              "Note who accesses each type and how often: Front desk staff access appointment scheduling dozens of times per day. The office manager looks at financial summaries monthly. The billing coordinator runs reports weekly. Access frequency informs tool choice — heavily accessed data needs a more efficient tool than data reviewed once a year.",
             ],
           },
         ],
@@ -401,9 +401,9 @@ export const module5Lessons: Lesson[] = [
             type: "list",
             items: [
               "Data entry staff: Front desk personnel who enter customer registrations, schedule appointments, and update records through forms. They should access the database only through the forms designed for their tasks — not directly through Datasheet View.",
-              "Report consumers: Practice managers and billing coordinators who run saved queries and open saved reports. They need read access to the database but should not have the ability to modify table design.",
+              "Report consumers: Office managers and billing coordinators who run saved queries and open saved reports. They need read access to the database but should not have the ability to modify table design.",
               "Database administrator: One designated person (or a small team) who manages the database structure — creating new tables, modifying field definitions, building new queries, and performing backups. In a small practice, this may be the office manager with additional training.",
-              "Compliance officer: The person responsible for ensuring the retention schedule is followed, destruction is documented, and the system meets HIPAA requirements. In a small practice, this is often the practice manager.",
+              "Compliance officer: The person responsible for ensuring the retention schedule is followed, destruction is documented, and the system meets HIPAA requirements. In a small practice, this is often the office manager.",
             ],
           },
         ],
@@ -420,7 +420,7 @@ export const module5Lessons: Lesson[] = [
             items: [
               "Daily: Verify that the automated backup ran (or perform it manually). Confirm the morning appointment schedule loaded correctly. Address any error reports from the previous day.",
               "Weekly: Run the standard weekly reports (estimator schedules, outstanding billing). Review any validation error logs if the system tracks them. Check that all appointment records have a CustomerID (run the Is Null query).",
-              "Monthly: Run the monthly summary report and distribute to the practice manager. Review data quality — spot-check 20 random records for missing or inconsistent values. Archive monthly backups to long-term storage.",
+              "Monthly: Run the monthly summary report and distribute to the office manager. Review data quality — spot-check 20 random records for missing or inconsistent values. Archive monthly backups to long-term storage.",
               "Annually: Review the retention schedule and identify records eligible for archiving or destruction. Review the database structure with the database administrator — are new fields needed? Are any tables no longer relevant? Update the staff data entry training materials if procedures have changed.",
             ],
           },

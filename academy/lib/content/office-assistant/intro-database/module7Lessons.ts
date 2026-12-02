@@ -23,7 +23,7 @@ export const module7Lessons: Lesson[] = [
           {
             type: "scenario",
             role: "You produce management reports at Harborline Builders.",
-            text: "The practice manager wants supply spending shown as departments down the side and months across the top — the shape of a spreadsheet cross-tab. She also wants last year's records moved out of the active table into an archive, because the active table has grown slow.",
+            text: "The office manager wants supply spending shown as departments down the side and months across the top — the shape of a spreadsheet cross-tab. She also wants last year's records moved out of the active table into an archive, because the active table has grown slow.",
             task: "Learn the query types that summarize across two dimensions, and the ones that modify data.",
           },
           {

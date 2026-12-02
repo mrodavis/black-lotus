@@ -242,9 +242,9 @@ export const excelSims: Record<string, SimDefinition[]> = {
     {
       id: "db-excel-sort-filter-1",
       app: "excel",
-      title: "Answer the practice manager's questions",
+      title: "Answer the office manager's questions",
       scenario:
-        "The practice manager needs answers from the May appointment table before her 2 PM meeting: the schedule in date order, Karen Walsh's new customers, the BlueCross customers, and the second half of the month. Sort and filter the table to answer each one.",
+        "The office manager needs answers from the May appointment table before her 2 PM meeting: the schedule in date order, Karen Walsh's new customers, the BlueCross customers, and the second half of the month. Sort and filter the table to answer each one.",
       fileName: "May Appointments.xlsx",
       minutes: 6,
       initial: {
@@ -551,7 +551,7 @@ export const excelSims: Record<string, SimDefinition[]> = {
       app: "excel",
       title: "Build the monthly appointment report",
       scenario:
-        "Every first Monday the practice manager wants a one-page summary of last month's appointments: how many each estimator saw, shown as a table and a chart. Build it from the Appointments table with a PivotTable instead of counting by hand.",
+        "Every first Monday the office manager wants a one-page summary of last month's appointments: how many each estimator saw, shown as a table and a chart. Build it from the Appointments table with a PivotTable instead of counting by hand.",
       fileName: "May Appointment Report.xlsx",
       minutes: 6,
       initial: {
@@ -621,7 +621,7 @@ export const excelSims: Record<string, SimDefinition[]> = {
           steps: [{ action: { kind: "type", target: "chart:c1.title", value: "Appointments by Estimator - May 2026" }, requires: { sheet: "Monthly Report" } }],
         },
         {
-          instruction: "Insert a slicer for VisitType so the practice manager can filter the report by visit type.",
+          instruction: "Insert a slicer for VisitType so the office manager can filter the report by visit type.",
           hint: "Click a cell in the PivotTable. PivotTable Analyze tab › Filter group › Insert Slicer. Choose VisitType, OK.",
           steps: [{ action: { kind: "dialog", id: "insertSlicer", values: { field: "VisitType" } }, requires: { sheet: "Monthly Report" } }],
         },

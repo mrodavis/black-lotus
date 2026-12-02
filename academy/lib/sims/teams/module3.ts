@@ -21,14 +21,14 @@ export const teamsModule3Sims: Record<string, SimDefinition[]> = {
           steps: [cmd("team.join", "t-pec", "discover", "Join the team from New items › Join team.")],
         },
         {
-          instruction: "In the team's General channel, reply to Maria's welcome post: “Hi everyone, I'm Alex from the front office. I'd like to help with check-in ideas.”",
+          instruction: "In the team's General channel, reply to Maria's welcome post: “Hi everyone, I'm Alex from the front office. I'd like to help with showroom ideas.”",
           hint: "Customer Experience Committee › General. Under Maria's post, select Reply, type, and press Enter.",
-          steps: [typeAll("reply:m-p1", "Hi everyone, I'm Alex from the front office. I'd like to help with check-in ideas.", ["alex", "check-in ideas"])],
+          steps: [typeAll("reply:m-p1", "Hi everyone, I'm Alex from the front office. I'd like to help with showroom ideas.", ["alex", "showroom ideas"])],
         },
         {
-          instruction: "In the team's Ideas channel, start a post with the subject “Wait-time sign” and the message “A sign at check-in could show the current wait for each estimator.”",
+          instruction: "In the team's Ideas channel, start a post with the subject “Wait-time sign” and the message “A sign in the showroom could show the current wait for each estimator.”",
           hint: "Customer Experience Committee › Ideas › Start a post. Type the subject in Add a subject, type the message, and select Post (or press Enter).",
-          steps: [typeAll("channel:ch-pec-ideas", "Subject: Wait-time sign\nA sign at check-in could show the current wait for each estimator.", ["subject: wait-time sign", "current wait"])],
+          steps: [typeAll("channel:ch-pec-ideas", "Subject: Wait-time sign\nA sign in the showroom could show the current wait for each estimator.", ["subject: wait-time sign", "current wait"])],
         },
         {
           instruction: "React to Omar's idea about texting customers with a Like.",
@@ -64,9 +64,9 @@ export const teamsModule3Sims: Record<string, SimDefinition[]> = {
           steps: [typeAll("reply:m-p1", "Hi all, Alex here from the front desk.", ["alex"])],
         },
         {
-          instruction: "In the Ideas channel, start a post with the subject “Clipboard station” and the message “A self-serve clipboard station would shorten the check-in line.”",
+          instruction: "In the Ideas channel, start a post with the subject “Clipboard station” and the message “A self-serve clipboard station would shorten the line at the front desk.”",
           hint: "Ideas › Start a post › Add a subject, then the message › Post.",
-          steps: [typeAll("channel:ch-pec-ideas", "Subject: Clipboard station\nA self-serve clipboard station would shorten the check-in line.", ["subject: clipboard station", "check-in line"])],
+          steps: [typeAll("channel:ch-pec-ideas", "Subject: Clipboard station\nA self-serve clipboard station would shorten the line at the front desk.", ["subject: clipboard station", "front desk"])],
         },
         {
           instruction: "Reply to Omar's idea in the Ideas channel: “Great idea. Reminder texts could include a running-late notice.”",
@@ -89,9 +89,9 @@ export const teamsModule3Sims: Record<string, SimDefinition[]> = {
       initial: doc(harborline({ start: { view: "chat", conv: "ch-fo-gen", tab: "posts" } })),
       tasks: [
         {
-          instruction: "In the Front Office General channel, start a post with the subject “Printer fixed” and the message “The check-in label printer is working again. Luis replaced the roller.”",
+          instruction: "In the Front Office General channel, start a post with the subject “Printer fixed” and the message “The label printer is working again. Luis replaced the roller.”",
           hint: "Front Office › General › Start a post. Type the subject in Add a subject, then the message, and select Post.",
-          steps: [typeAll("channel:ch-fo-gen", "Subject: Printer fixed\nThe check-in label printer is working again. Luis replaced the roller.", ["subject: printer fixed", "label printer"])],
+          steps: [typeAll("channel:ch-fo-gen", "Subject: Printer fixed\nThe label printer is working again. Luis replaced the roller.", ["subject: printer fixed", "label printer"])],
         },
         {
           instruction: "In the Scheduling channel, reply to Maria's post about Priya Shah and @mention Omar Haddad: “@Omar Haddad I'll call the 2:30 and 3:00 customers.”",
@@ -99,9 +99,9 @@ export const teamsModule3Sims: Record<string, SimDefinition[]> = {
           steps: [typeAll("reply:m-s1", "@Omar Haddad I'll call the 2:30 and 3:00 customers.", ["@omar haddad", "2:30", "3:00"])],
         },
         {
-          instruction: "In the Front Office General channel, post an announcement with the headline “Estimate Day Saturday” and the message “Staff free estimates are 9:00 AM to noon in Room 5.”",
+          instruction: "In the Front Office General channel, post an announcement with the headline “Estimate Day Saturday” and the message “Walk-in estimates are 9:00 AM to noon in Room 5.”",
           hint: "Front Office › General › Start a post. Change Post type to Announcement, type the headline, then the message, and select Post.",
-          steps: [typeAll("channel:ch-fo-gen", "Headline: Estimate Day Saturday\nStaff free estimates are 9:00 AM to noon in Room 5.", ["headline: estimate day saturday", "room 5"])],
+          steps: [typeAll("channel:ch-fo-gen", "Headline: Estimate Day Saturday\nWalk-in estimates are 9:00 AM to noon in Room 5.", ["headline: estimate day saturday", "room 5"])],
         },
         {
           instruction: "Acknowledge Omar's post about the updated intake packet with a Like.",
@@ -127,9 +127,9 @@ export const teamsModule3Sims: Record<string, SimDefinition[]> = {
       initial: doc(harborline({ start: { view: "chat", conv: "ch-billing", tab: "posts" } })),
       tasks: [
         {
-          instruction: "In the Billing Questions channel, start a post with the subject “Card reader” and the message “The card reader at window 2 is offline. Use window 1 for trip fees today.”",
+          instruction: "In the Billing Questions channel, start a post with the subject “Card reader” and the message “The card reader at window 2 is offline. Use window 1 for deposits today.”",
           hint: "Front Office › Billing Questions › Start a post › Add a subject, then the message › Post.",
-          steps: [typeAll("channel:ch-billing", "Subject: Card reader\nThe card reader at window 2 is offline. Use window 1 for trip fees today.", ["subject: card reader", "window 1"])],
+          steps: [typeAll("channel:ch-billing", "Subject: Card reader\nThe card reader at window 2 is offline. Use window 1 for deposits today.", ["subject: card reader", "window 1"])],
         },
         {
           instruction: "In the Scheduling channel, reply to Omar's post about the intake packet and @mention him: “@Omar Haddad The packet looks complete. Thanks!”",
@@ -137,9 +137,9 @@ export const teamsModule3Sims: Record<string, SimDefinition[]> = {
           steps: [typeAll("reply:m-s2", "@Omar Haddad The packet looks complete. Thanks!", ["@omar haddad", "packet"])],
         },
         {
-          instruction: "In the Front Office General channel, post an announcement with the headline “New Check-In Hours” and the message “Check-in opens at 7:30 AM starting Monday.”",
+          instruction: "In the Front Office General channel, post an announcement with the headline “New Showroom Hours” and the message “The showroom opens at 7:30 AM starting Monday.”",
           hint: "Front Office › General › Start a post › Post type: Announcement › headline, then message › Post.",
-          steps: [typeAll("channel:ch-fo-gen", "Headline: New Check-In Hours\nCheck-in opens at 7:30 AM starting Monday.", ["headline: new check-in hours", "7:30"])],
+          steps: [typeAll("channel:ch-fo-gen", "Headline: New Showroom Hours\nThe showroom opens at 7:30 AM starting Monday.", ["headline: new showroom hours", "7:30"])],
         },
         {
           instruction: "Turn off notifications for the Staff Events channel.",
@@ -218,18 +218,18 @@ export const teamsModule3Sims: Record<string, SimDefinition[]> = {
         {
           instruction: "Pin “Estimate Day Flyer.pdf” to the top.",
           hint: "Point to Estimate Day Flyer.pdf › More options (…) › Pin to top.",
-          steps: [cmd("files.pin", undefined, "file:flu-office-flyer-pdf", "Pin Estimate Day Flyer.pdf.")],
+          steps: [cmd("files.pin", undefined, "file:estimate-day-flyer-pdf", "Pin Estimate Day Flyer.pdf.")],
         },
         {
           instruction: "Copy a link to “Estimate Day Flyer.pdf.”",
           hint: "Point to Estimate Day Flyer.pdf › More options (…) › Copy link.",
-          steps: [cmd("files.copyLink", undefined, "file:flu-office-flyer-pdf", "Copy the link to Estimate Day Flyer.pdf.")],
+          steps: [cmd("files.copyLink", undefined, "file:estimate-day-flyer-pdf", "Copy the link to Estimate Day Flyer.pdf.")],
         },
         {
-          instruction: "Open “TripFee Quick Reference.pdf” on the Billing Questions channel's Shared tab.",
-          hint: "Front Office › Billing Questions › Shared › TripFee Quick Reference.pdf.",
+          instruction: "Open “Deposit Quick Reference.pdf” on the Billing Questions channel's Shared tab.",
+          hint: "Front Office › Billing Questions › Shared › Deposit Quick Reference.pdf.",
           judgeFree: true,
-          steps: [cmd("files.open", "f-trip fee", "file:f-trip fee", "Open TripFee Quick Reference.pdf.")],
+          steps: [cmd("files.open", "f-tripfee", "file:f-tripfee", "Open Deposit Quick Reference.pdf.")],
         },
         {
           instruction: "Close the file. Add a Lists tab to the Billing Questions channel.",

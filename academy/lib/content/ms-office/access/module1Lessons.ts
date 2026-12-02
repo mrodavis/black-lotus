@@ -21,7 +21,7 @@ export const accessModule1Lessons: Lesson[] = [
           {
             type: "scenario",
             role: "You maintain records at Harborline Builders.",
-            text: "The customer contact list is a spreadsheet with one row per appointment. A customer who has visited eleven times appears in eleven rows, with her address typed eleven times. She moves. Someone updates four rows. The practice now holds two addresses for one customer and no way to tell which is current.",
+            text: "The customer contact list is a spreadsheet with one row per appointment. A customer who has visited eleven times appears in eleven rows, with her address typed eleven times. She moves. Someone updates four rows. The company now holds two addresses for one customer and no way to tell which is current.",
             task: "Understand the problem Access solves, so you know when reaching for it is worth the extra effort.",
           },
           {

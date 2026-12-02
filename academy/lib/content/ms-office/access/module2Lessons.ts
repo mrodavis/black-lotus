@@ -201,7 +201,7 @@ export const accessModule2Lessons: Lesson[] = [
             rows: [
               ["One-to-many", "One record relates to many in the other table", "One customer, many appointments"],
               ["One-to-one", "One record relates to exactly one", "A customer and a rarely-used detail record"],
-              ["Many-to-many", "Records on both sides relate to many", "Customers and insurance plans — requires a junction table"],
+              ["Many-to-many", "Records on both sides relate to many", "Jobs and crew members: requires a junction table"],
             ],
           },
           {

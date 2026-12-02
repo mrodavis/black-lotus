@@ -32,7 +32,7 @@ export const onedriveModule1Lessons: Lesson[] = [
           {
             type: "scenario",
             role: "You are a front office assistant at Harborline Builders.",
-            text: "Last month the computer at the second check-in window stopped starting. Everything saved on its desktop, including the only copy of the new-customer phone script, was gone. Harborline has now moved everyone to Microsoft 365, and your office manager, Maria Santos, has a new rule: work files are saved to OneDrive or the shared team library, not to one computer's desktop or a USB drive.",
+            text: "Last month the computer at the second front desk station stopped starting. Everything saved on its desktop, including the only copy of the new-customer phone script, was gone. Harborline has now moved everyone to Microsoft 365, and your office manager, Maria Santos, has a new rule: work files are saved to OneDrive or the shared team library, not to one computer's desktop or a USB drive.",
             task: "Understand what OneDrive is, what it protects you from, and which of your files belong in it.",
           },
           {
@@ -60,7 +60,7 @@ export const onedriveModule1Lessons: Lesson[] = [
             caption: "OneDrive features and what they mean at the front desk",
             columns: ["Feature", "What it does", "Front desk example"],
             rows: [
-              ["Access anywhere", "Your files open on any device where you sign in", "Open the phone script at any check-in window, not only the one where you wrote it"],
+              ["Access anywhere", "Your files open on any device where you sign in", "Open the phone script at any front desk computer, not only the one where you wrote it"],
               ["Share with a link", "People open the one real file instead of an email copy", "Maria edits the staff schedule you started, and everyone sees the same version"],
               ["Version history", "Earlier versions of a file are kept so you can go back", "Someone typed over the November schedule; restore yesterday's version"],
               ["Recycle bin", "Deleted files can be restored for a period of time", "You deleted the wrong flyer; restore it in seconds"],
@@ -137,7 +137,7 @@ export const onedriveModule1Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "Harborline's rule (and the rule at most construction offices): customer information (PHI) goes only in locations your organization approved, such as your work OneDrive or the company's SharePoint library, and it is shared only with the specific people who need it. Never put customer information in a personal OneDrive, and never share it with an Anyone link. An Anyone link works for whoever gets it, including people outside the practice.",
+            text: "Harborline's rule (and the rule at most construction offices): customer information goes only in locations your organization approved, such as your work OneDrive or the company's SharePoint library, and it is shared only with the specific people who need it. Never put customer information in a personal OneDrive, and never share it with an Anyone link. An Anyone link works for whoever gets it, including people outside the company.",
           },
           {
             type: "paragraph",
@@ -150,7 +150,7 @@ export const onedriveModule1Lessons: Lesson[] = [
         blocks: [
           {
             type: "knowledge-check",
-            question: "The computer at a check-in window fails. Which files can you still open from another computer?",
+            question: "The computer at the front desk fails. Which files can you still open from another computer?",
             options: [
               "Files saved on that computer's desktop",
               "Files saved in your OneDrive",
@@ -173,15 +173,15 @@ export const onedriveModule1Lessons: Lesson[] = [
               "Agree, as long as the link has an expiration date",
               "Agree, because only the person you send it to will know the link",
               "Decline: customer information is shared only with the specific people who need it, never with an Anyone link",
-              "Decline, and email the packet as an attachment to everyone on the care team instead",
+              "Decline, and email the packet as an attachment to everyone on the project team instead",
             ],
             correctIndex: 2,
             explanation: "An Anyone link works for whoever has it, so it can be forwarded, guessed from a shared screen, or opened by the wrong person. Customer information is shared only with named people, from an approved location.",
             optionRationales: [
               "An expiration date limits how long the link works, but anyone who gets it before then can open the file.",
               "Links get forwarded and pasted. An Anyone link does not check who is opening it.",
-              "Correct. Share PHI only with the specific people who need it, from an approved work location.",
-              "Emailing copies to everyone spreads extra copies of PHI. Share the one file with the named people who need it.",
+              "Correct. Share customer information only with the specific people who need it, from an approved work location.",
+              "Emailing copies to everyone spreads extra copies of customer information. Share the one file with the named people who need it.",
             ],
           },
         ],
@@ -234,7 +234,7 @@ export const onedriveModule1Lessons: Lesson[] = [
         blocks: [
           {
             type: "scenario",
-            role: "You are covering the check-in window at Harborline Builders.",
+            role: "You are covering the front desk at Harborline Builders.",
             text: "A customer is waiting while you look for the Office Phone List. You know it is in OneDrive somewhere, but you are on a computer you have never used, and every click feels like a guess.",
             task: "Learn the OneDrive layout well enough to find any file in a few seconds, on any computer.",
           },
@@ -478,7 +478,7 @@ export const onedriveModule1Lessons: Lesson[] = [
               { id: "e", text: "A customer's scanned signed contract", bucket: "work" },
               { id: "f", text: "Your car insurance card", bucket: "personal" },
             ],
-            explanation: "Anything about the practice, its staff, or its customers stays in the work account. Your own documents and photos go in your personal account.",
+            explanation: "Anything about the company, its staff, or its customers stays in the work account. Your own documents and photos go in your personal account.",
           },
           {
             type: "worked-example",

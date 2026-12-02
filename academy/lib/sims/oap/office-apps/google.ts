@@ -5,7 +5,7 @@ import { googleDoc, type GPerson, type GRun } from "@/components/sim/apps/google
  * office-apps sims that run in the Google Workspace engine. Keys are "<moduleSlug>::<lessonSlug>".
  *
  * Module 7 (Google Docs, Sheets and Slides). Set at Harborline Builders
- * Associates, with Renee Alvarez as the practice manager. All people and
+ * Associates, with Renee Alvarez as the office manager. All people and
  * addresses are fictional.
  */
 
@@ -108,7 +108,7 @@ export const googleSims: Record<string, SimDefinition[]> = {
       app: "google",
       title: "Set up the welcome letter in a shared Drive folder",
       scenario:
-        "Renee Alvarez, the practice manager, asked you to draft the new customer welcome letter in the team's shared Front Desk folder so the practice owns it. Organize the folder, open the draft, name it clearly, and give it real heading styles before anyone reviews it.",
+        "Renee Alvarez, the office manager, asked you to draft the new customer welcome letter in the team's shared Front Desk folder so the practice owns it. Organize the folder, open the draft, name it clearly, and give it real heading styles before anyone reviews it.",
       fileName: "My Drive - Google Drive",
       minutes: 6,
       initial: googleDoc({

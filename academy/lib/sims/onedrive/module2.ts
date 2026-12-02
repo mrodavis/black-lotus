@@ -14,14 +14,14 @@ export const onedriveModule2Sims: Record<string, SimDefinition[]> = {
       initial: work({
         computer: [
           { name: "Work Order Tracking Log.xlsx", size: "38 KB", modified: "10/19/2026 4:02 PM" },
-          { name: "Work order Fax Cover Sheet.docx", size: "21 KB", modified: "10/16/2026 9:15 AM" },
+          { name: "Work Order Fax Cover Sheet.docx", size: "21 KB", modified: "10/16/2026 9:15 AM" },
           { name: "Lunch Order.docx", size: "12 KB", modified: "10/20/2026 11:30 AM" },
           { name: "Riverside Electric Fax Numbers.pdf", size: "64 KB", modified: "10/2/2026 2:47 PM" },
           {
             name: "Home Show Materials",
             folder: true,
             children: [
-              { name: "Blood Pressure Handout.pdf", size: "210 KB" },
+              { name: "Home Safety Checklist.pdf", size: "210 KB" },
               { name: "Home Show Sign-In Sheet.docx", size: "18 KB" },
               { name: "Table Banner.png", size: "1.4 MB" },
             ],
@@ -41,9 +41,9 @@ export const onedriveModule2Sims: Record<string, SimDefinition[]> = {
           steps: [go("new1")],
         },
         {
-          instruction: "Upload “Work Order Tracking Log.xlsx” and “Work order Fax Cover Sheet.docx” into Work Orders in one step.",
-          hint: "Create or upload › Files upload. Click Work Order Tracking Log.xlsx, hold Ctrl and click Work order Fax Cover Sheet.docx, then select Open.",
-          steps: [dlg("od.upload", { folder: "new1", file: "Work order Fax Cover Sheet.docx; Work Order Tracking Log.xlsx" })],
+          instruction: "Upload “Work Order Tracking Log.xlsx” and “Work Order Fax Cover Sheet.docx” into Work Orders in one step.",
+          hint: "Create or upload › Files upload. Click Work Order Tracking Log.xlsx, hold Ctrl and click Work Order Fax Cover Sheet.docx, then select Open.",
+          steps: [dlg("od.upload", { folder: "new1", file: "Work Order Fax Cover Sheet.docx; Work Order Tracking Log.xlsx" })],
         },
         {
           instruction: "In Work Orders, create a new Word document.",
@@ -51,9 +51,9 @@ export const onedriveModule2Sims: Record<string, SimDefinition[]> = {
           steps: [dlg("od.newFile", { folder: "new1", kind: "Word document" })],
         },
         {
-          instruction: "Rename “Document.docx” to “Work order Phone Log.docx”.",
-          hint: "Select the Document.docx row, select Rename in the command bar, type Work order Phone Log, then select Rename.",
-          steps: [on("new4", "od.rename", { name: "Work order Phone Log.docx" }, "Rename the new Document.docx file.")],
+          instruction: "Rename “Document.docx” to “Work Order Phone Log.docx”.",
+          hint: "Select the Document.docx row, select Rename in the command bar, type Work Order Phone Log, then select Rename.",
+          steps: [on("new4", "od.rename", { name: "Work Order Phone Log.docx" }, "Rename the new Document.docx file.")],
         },
         {
           instruction: "Go back to My files and upload the whole “Home Show Materials” folder there.",
@@ -79,7 +79,7 @@ export const onedriveModule2Sims: Record<string, SimDefinition[]> = {
           F("root-scan", "scan0042.pdf", "root", { modified: "October 19", size: "412 KB" }),
           F("root-release", "Job Files Release Form.pdf", "root", { modified: "October 15", size: "92 KB" }),
           F("root-financial", "Financial Policy Form.pdf", "root", { modified: "October 15", size: "88 KB" }),
-          F("root-telehealth", "Telehealth Consent Form.pdf", "root", { modified: "October 15", size: "79 KB" }),
+          F("root-telehealth", "Photo Release Form.pdf", "root", { modified: "October 15", size: "79 KB" }),
           F("root-flyercopy", "Copy of Estimate Day Flyer.docx", "root", { modified: "October 18", size: "220 KB" }),
         ],
       }),
@@ -90,7 +90,7 @@ export const onedriveModule2Sims: Record<string, SimDefinition[]> = {
           steps: [on("root-scan", "od.rename", { name: "Northwind Supply Invoice - October.pdf" }, "Select scan0042.pdf first.")],
         },
         {
-          instruction: "Move “Job Files Release Form”, “Financial Policy Form”, and “Telehealth Consent Form” into the Customer Forms folder in one step.",
+          instruction: "Move “Job Files Release Form”, “Financial Policy Form”, and “Photo Release Form” into the Customer Forms folder in one step.",
           hint: "Select the round check box on each of the three forms, select Move to, select Customer Forms, then Move here. (You can also drag the selected files onto Customer Forms.)",
           steps: [dlg("od.move", { file: "root-financial,root-release,root-telehealth", folder: "f-forms" })],
         },
@@ -132,7 +132,7 @@ export const onedriveModule2Sims: Record<string, SimDefinition[]> = {
         items: [
           ...baseItems(),
           D("sh-procedures", "Front Desk Procedures", undefined, { owner: P.maria.email, modifiedBy: P.maria.email, modified: "October 15", sharedVia: "Shared by link", sync: "cloud" }),
-          F("sh-proc-checkin", "Check-In Steps.docx", "sh-procedures", { owner: P.maria.email, modifiedBy: P.maria.email, modified: "October 15" }),
+          F("sh-proc-checkin", "Showroom Steps.docx", "sh-procedures", { owner: P.maria.email, modifiedBy: P.maria.email, modified: "October 15" }),
           F("sh-proc-closing", "Closing Checklist.docx", "sh-procedures", { owner: P.maria.email, modifiedBy: P.maria.email, modified: "October 10" }),
           F("sh-billing", "Billing Codes Quick Reference.xlsx", undefined, { owner: P.kevin.email, modifiedBy: P.kevin.email, modified: "October 13", sharedVia: "Teams chat with Kevin Patel", sync: "cloud" }),
         ],

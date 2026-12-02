@@ -7,7 +7,7 @@ import { TODAY, cmd, doc, harborline, select, typeAll, withMention } from "./har
 const EVENTS: TeamsEvent[] = [
   { id: "e-huddle", title: "Front Office Huddle", day: TODAY, start: "9:45 AM", end: "10:00 AM", organizer: "p-maria", attendees: ["me", "p-omar", "p-jen", "p-tasha"], participants: ["p-maria", "p-omar"], response: "Accepted", details: "1. Today's schedule\n2. Friday coverage\n3. Questions" },
   { id: "e-orient", title: "New Staff Orientation", day: "2026-10-22", start: "10:00 AM", end: "11:00 AM", organizer: "p-renee", attendees: ["me", "p-jen"], details: "Badges, Teams, and privacy basics." },
-  { id: "e-lunch", title: "Lunch coverage", day: TODAY, start: "12:00 PM", end: "1:00 PM", organizer: "me", attendees: [], online: false, location: "Check-in window", youOrganize: true },
+  { id: "e-lunch", title: "Lunch coverage", day: TODAY, start: "12:00 PM", end: "1:00 PM", organizer: "me", attendees: [], online: false, location: "Front desk", youOrganize: true },
 ];
 
 export const teamsModule1Sims: Record<string, SimDefinition[]> = {
@@ -195,7 +195,7 @@ export const teamsModule1Sims: Record<string, SimDefinition[]> = {
       app: "teams",
       title: "Let people know when you are available",
       scenario:
-        "You are covering the check-in window this morning and have privacy training after that. Set your status and a status message so coworkers know when to expect an answer and who to call for something urgent.",
+        "You are covering the front desk this morning and have privacy training after that. Set your status and a status message so coworkers know when to expect an answer and who to call for something urgent.",
       fileName: "Microsoft Teams",
       minutes: 4,
       initial: doc(harborline({ events: EVENTS })),
@@ -206,9 +206,9 @@ export const teamsModule1Sims: Record<string, SimDefinition[]> = {
           steps: [cmd("status.set", "Busy", "status", "Change your status from your picture at the top right.")],
         },
         {
-          instruction: "Set the status message “Covering the check-in window until 1:00 PM. For urgent schedule changes, call ext. 210.” Clear it after Today.",
+          instruction: "Set the status message “Covering the front desk until 1:00 PM. For urgent schedule changes, call ext. 210.” Clear it after Today.",
           hint: "Select your picture › Set status message. Type the message, choose Today under Clear status message after, and select Done.",
-          steps: [typeAll("status", "Status message: Covering the check-in window until 1:00 PM. For urgent schedule changes, call ext. 210.\nClear after: Today\nShow when people message me: Yes", ["check-in window", "ext. 210", "clear after: today"])],
+          steps: [typeAll("status", "Status message: Covering the front desk until 1:00 PM. For urgent schedule changes, call ext. 210.\nClear after: Today\nShow when people message me: Yes", ["front desk", "ext. 210", "clear after: today"])],
         },
         {
           instruction: "Privacy training is starting. Set your status to Do not disturb.",
@@ -221,7 +221,7 @@ export const teamsModule1Sims: Record<string, SimDefinition[]> = {
           steps: [cmd("status.set", "Reset status", "status", "Reset your status from your picture at the top right.")],
         },
         {
-          instruction: "Your check-in shift is over. Clear your status message.",
+          instruction: "Your front desk shift is over. Clear your status message.",
           hint: "Your picture › Edit status message › Clear status message.",
           steps: [cmd("status.clearMessage", undefined, "status", "Clear the status message from your picture at the top right.")],
         },
@@ -233,7 +233,7 @@ export const teamsModule1Sims: Record<string, SimDefinition[]> = {
       role: "challenge",
       title: "Challenge Lab: Status for a lunch break",
       scenario:
-        "You are stepping away for lunch and Omar is covering the check-in window. Set up your status so nobody waits on you, then put everything back when you return. Print or save your results page when you finish.",
+        "You are stepping away for lunch and Omar is covering the front desk. Set up your status so nobody waits on you, then put everything back when you return. Print or save your results page when you finish.",
       fileName: "Microsoft Teams",
       minutes: 4,
       initial: doc(harborline({ events: EVENTS })),
@@ -244,9 +244,9 @@ export const teamsModule1Sims: Record<string, SimDefinition[]> = {
           steps: [cmd("status.set", "Be right back", "status", "Change your status from your picture at the top right.")],
         },
         {
-          instruction: "Set the status message “At lunch until 1:00 PM. Omar Haddad is covering check-in.” Show it when people message you, and clear it after 1 hour.",
+          instruction: "Set the status message “At lunch until 1:00 PM. Omar Haddad is covering the front desk.” Show it when people message you, and clear it after 1 hour.",
           hint: "Your picture › Set status message. Type the message, keep Show when people message me checked, choose 1 hour, and select Done.",
-          steps: [typeAll("status", "Status message: At lunch until 1:00 PM. Omar Haddad is covering check-in.\nClear after: 1 hour\nShow when people message me: Yes", ["at lunch", "omar", "clear after: 1 hour", "show when people message me: yes"])],
+          steps: [typeAll("status", "Status message: At lunch until 1:00 PM. Omar Haddad is covering the front desk.\nClear after: 1 hour\nShow when people message me: Yes", ["at lunch", "omar", "clear after: 1 hour", "show when people message me: yes"])],
         },
         {
           instruction: "You are back. Set your status to Available.",

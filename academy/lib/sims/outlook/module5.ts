@@ -20,7 +20,7 @@ const STAFF_CONTACTS: OlContact[] = [
   { id: "c4", name: LUIS.name, email: LUIS.email, company: "Harborline Builders", jobTitle: "Lead Carpenter" },
   { id: "c5", name: PRIYA.name, email: PRIYA.email, company: "Harborline Builders", jobTitle: "Crew Lead" },
   { id: "c6", name: OMAR.name, email: OMAR.email, company: "Harborline Builders", jobTitle: "Front Desk Associate" },
-  { id: "c7", name: KEISHA.name, email: KEISHA.email, company: "Harborline Builders", jobTitle: "Billing Subcontractor" },
+  { id: "c7", name: KEISHA.name, email: KEISHA.email, company: "Harborline Builders", jobTitle: "Billing Clerk" },
 ];
 
 const TASKS: OlTask[] = [
@@ -36,7 +36,7 @@ export const outlookModule5Sims: Record<string, SimDefinition[]> = {
       app: "outlook-new",
       title: "Keep the front desk contacts current",
       scenario:
-        "The front desk calls the same outside offices every day. A new scheduler started at Riverside Electric, BrightPath changed its phone number, the lab's results team keeps emailing you, and a courier service the practice stopped using is still in the list.",
+        "The front desk calls the same outside offices every day. A new scheduler started at Riverside Electric, BrightPath changed its phone number, the inspection office keeps emailing you, and a courier service the company stopped using is still in the list.",
       fileName: "People",
       minutes: 8,
       initial: harborline(
@@ -68,14 +68,14 @@ export const outlookModule5Sims: Record<string, SimDefinition[]> = {
         },
         {
           instruction: "Add Northside Inspection Services to your contacts straight from their message, with the phone number (555) 019-4400 from the message.",
-          hint: "Go to Mail and select the Northside Lab message. Select the sender's name, then More options (…) › Add to contacts. Type the phone number and select Save.",
+          hint: "Go to Mail and select the Northside Inspection Services message. Select the sender's name, then More options (…) › Add to contacts. Type the phone number and select Save.",
           steps: [
             { action: { kind: "command", id: "people.addSender", value: LAB.email }, requires: { selection: "msg:m1" }, selectHint: "Go to Mail and select the Northside Inspection Services message first." },
             { action: { kind: "dialog", id: "contact.save", values: { email: LAB.email, phone: "(555) 019-4400" } } },
           ],
         },
         {
-          instruction: 'The practice no longer uses Valley Courier. Delete the "Valley Courier" contact.',
+          instruction: 'The company no longer uses Valley Courier. Delete the "Valley Courier" contact.',
           hint: "Go back to People, select Valley Courier, select Delete (or right-click it › Delete), and select Delete again to confirm.",
           steps: [{ action: { kind: "command", id: "item.delete" }, requires: { selection: "contact:c4" }, selectHint: "Select the Valley Courier contact first." }],
         },
@@ -106,7 +106,7 @@ export const outlookModule5Sims: Record<string, SimDefinition[]> = {
       ),
       tasks: [
         {
-          instruction: 'Add a contact for "Northside Inspection Services" with the email results@northsidelab.example.com, phone (555) 019-4400, and company Northside Inspection Services.',
+          instruction: 'Add a contact for "Northside Inspection Services" with the email results@northsideinspect.example.com, phone (555) 019-4400, and company Northside Inspection Services.',
           hint: "People › New contact. Type Northside in First name and Inspection Services in Last name (or the whole name in First name), then the email, phone and company, and select Save.",
           steps: [NEW_CONTACT, { action: { kind: "dialog", id: "contact.save", values: { email: LAB.email, phone: "(555) 019-4400", company: "Northside Inspection Services" } } }],
         },
@@ -138,7 +138,7 @@ export const outlookModule5Sims: Record<string, SimDefinition[]> = {
       app: "outlook-new",
       title: "Contact lists for the office team",
       scenario:
-        "You email the same groups of coworkers every week. Saturday's office needs its own list, Keisha now joins the front desk team meetings, and an old holiday party list is cluttering People.",
+        "You email the same groups of coworkers every week. Saturday's estimate day needs its own list, Keisha now joins the front desk team meetings, and an old holiday party list is cluttering People.",
       fileName: "People",
       minutes: 7,
       initial: harborline([], {
@@ -211,12 +211,12 @@ export const outlookModule5Sims: Record<string, SimDefinition[]> = {
           steps: [{ action: { kind: "command", id: "people.addToList", value: "Front Desk Team" }, requires: { selection: "contact:c4" }, selectHint: "Select Luis Ortega's contact first." }],
         },
         {
-          instruction: 'Send a message to the "Billing Questions" list with the subject "TripFee questions this week".',
+          instruction: 'Send a message to the "Billing Questions" list with the subject "Trip fee questions this week".',
           hint: "New mail › To: Billing Questions › subject › Send.",
           steps: [
             NEW_MAIL,
             { action: { kind: "type", target: "compose.to", value: recipients("Billing Questions") } },
-            { action: { kind: "type", target: "compose.subject", value: "TripFee questions this week" } },
+            { action: { kind: "type", target: "compose.subject", value: "Trip fee questions this week" } },
             { action: { kind: "command", id: "compose.send" }, alt: [{ kind: "command", id: "compose.requestSend" }] },
           ],
         },
@@ -268,7 +268,7 @@ export const outlookModule5Sims: Record<string, SimDefinition[]> = {
           steps: [{ action: { kind: "command", id: "todo.myDay" }, requires: { selection: "task:t3" }, selectHint: 'Select "Confirm Saturday estimate day volunteers" first.' }],
         },
         {
-          instruction: 'Open the Flagged email list and mark "Permit approval needed: panel upgrade" complete. You sent the authorization this morning.',
+          instruction: 'Open the Flagged email list and mark "Permit approval needed: panel upgrade" complete. You sent the permit application this morning.',
           hint: "Select Flagged email in the To Do list pane, then select the circle next to the message.",
           steps: [
             {
@@ -296,14 +296,14 @@ export const outlookModule5Sims: Record<string, SimDefinition[]> = {
       minutes: 8,
       initial: harborline(
         [
-          msg("m1", KEISHA, "TripFee list for October", "Can you check the trip fee list against the schedule before Thursday?", "2026-10-20T08:30", { to: [ME] }),
+          msg("m1", KEISHA, "Trip fee list for October", "Can you check the trip fee list against the schedule before Thursday?", "2026-10-20T08:30", { to: [ME] }),
           msg("m2", PATEL, "Estimate day handout", "Please print 50 copies of the handout for Saturday.", "2026-10-20T07:55", { to: [ME] }),
         ],
         { tasks: TASKS },
       ),
       tasks: [
         {
-          instruction: "Flag Keisha's message \"TripFee list for October\" for tomorrow.",
+          instruction: "Flag Keisha's message \"Trip fee list for October\" for tomorrow.",
           hint: "Select the message › Home tab › the arrow next to Flag / Unflag, and choose tomorrow (or right-click › Flag).",
           steps: [{ action: { kind: "command", id: "item.followUp", value: "Tomorrow" }, requires: { selection: "msg:m1" }, selectHint: "Select Keisha's message first." }],
         },

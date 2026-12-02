@@ -85,8 +85,8 @@ export const teamsModule1Lessons: Lesson[] = [
             ],
             items: [
               { id: "a", text: "Asking Maria privately whether you can swap Friday shifts", bucket: "chat" },
-              { id: "b", text: "Telling the front office that the trip fee reference sheet was updated", bucket: "channel" },
-              { id: "c", text: "A 15-minute talk with the whole front desk about a new check-in process", bucket: "meeting" },
+              { id: "b", text: "Telling the front office that the deposit reference sheet was updated", bucket: "channel" },
+              { id: "c", text: "A 15-minute talk with the whole front desk about a new front desk process", bucket: "meeting" },
               { id: "d", text: "Letting everyone on the team know Priya Shah is out Friday afternoon", bucket: "channel" },
               { id: "e", text: "Asking Tasha if she has a minute to help with the label printer", bucket: "chat" },
               { id: "f", text: "A video call with IT to walk through a new phone system", bucket: "meeting" },
@@ -126,7 +126,7 @@ export const teamsModule1Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "Harborline's rule: customer details (names with health information, dates of birth, diagnoses, insurance numbers) belong in JobTrack, not in Teams channels or group chats. In Teams, refer to a customer the way the office allows (for example, by appointment time and room) and share only what the person you are messaging needs to do their job. Never post customer information in a channel, in a team with guests from outside Harborline, or in a chat with someone who does not need it.",
+            text: "Harborline's rule: customer details (names with home addresses, alarm or gate codes, card numbers) belong in JobTrack, not in Teams channels or group chats. In Teams, refer to a customer the way the office allows (for example, by appointment time and room) and share only what the person you are messaging needs to do their job. Never post customer information in a channel, in a team with guests from outside Harborline, or in a chat with someone who does not need it.",
           },
           {
             type: "worked-example",
@@ -400,7 +400,7 @@ export const teamsModule1Lessons: Lesson[] = [
         blocks: [
           {
             type: "scenario",
-            role: "You are covering the check-in window at Harborline Builders.",
+            role: "You are covering the front desk at Harborline Builders.",
             text: "Twice this morning, Kevin messaged you a billing question while you were checking in a line of customers, then walked over to ask why you had not answered. Your Teams status said Available the whole time, so as far as Kevin could tell, you were ignoring him.",
             task: "Use your status and a status message so coworkers know when you can answer and who to ask in the meantime.",
           },
@@ -465,11 +465,11 @@ export const teamsModule1Lessons: Lesson[] = [
           },
           {
             type: "worked-example",
-            title: "Writing a status message for a check-in shift",
-            task: "Let coworkers know you are at the check-in window and who to call for something urgent.",
+            title: "Writing a status message for a front desk shift",
+            task: "Let coworkers know you are at the front desk and who to call for something urgent.",
             steps: [
               { move: "Set your status to Busy.", why: "You can still glance at messages, but people should not expect an instant reply." },
-              { move: "Type: “Covering the check-in window until 1:00 PM. For urgent schedule changes, call ext. 210.”", why: "It says what you are doing, when it ends, and gives a backup for anything urgent. That is everything someone needs to decide whether to wait." },
+              { move: "Type: “Covering the front desk until 1:00 PM. For urgent schedule changes, call ext. 210.”", why: "It says what you are doing, when it ends, and gives a backup for anything urgent. That is everything someone needs to decide whether to wait." },
               { move: "Choose Today under Clear status message after, and select Done.", why: "The message disappears on its own, so you do not leave an out-of-date note for tomorrow." },
             ],
             result: "Kevin sees the note the moment he starts typing and calls ext. 210 for the urgent question instead of walking over.",
@@ -501,12 +501,12 @@ export const teamsModule1Lessons: Lesson[] = [
           {
             type: "knowledge-check",
             question: "Which status message is the most useful and appropriate?",
-            options: ["“Busy.”", "“With a customer about her inspection results until 2.”", "“At the check-in window until 1:00 PM. For urgent questions, call ext. 210.”", "“Don't message me.”"],
+            options: ["“Busy.”", "“With Mrs. Gomez about her kitchen remodel until 2.”", "“At the front desk until 1:00 PM. For urgent questions, call ext. 210.”", "“Don't message me.”"],
             correctIndex: 2,
             explanation: "It tells people what you are doing, until when, and who to contact instead, without any customer information.",
             optionRationales: [
               "Your status already says Busy. The message should add detail.",
-              "It includes customer health information that does not belong in a status message.",
+              "It names a customer and her project, which does not belong in a status message.",
               "Correct.",
               "It is unprofessional and gives no alternative.",
             ],
@@ -517,14 +517,14 @@ export const teamsModule1Lessons: Lesson[] = [
     challenge: [
       {
         type: "paragraph",
-        text: "You are stepping away for lunch and Omar Haddad is covering check-in. Complete these steps in the Challenge Lab below:",
+        text: "You are stepping away for lunch and Omar Haddad is covering the front desk. Complete these steps in the Challenge Lab below:",
       },
       {
         type: "list",
         ordered: true,
         items: [
           "Set your status to Be right back.",
-          "Set the status message “At lunch until 1:00 PM. Omar Haddad is covering check-in.” Show it when people message you, and clear it after 1 hour.",
+          "Set the status message “At lunch until 1:00 PM. Omar Haddad is covering the front desk.” Show it when people message you, and clear it after 1 hour.",
           "When you are back, set your status to Available.",
           "Clear your status message.",
         ],

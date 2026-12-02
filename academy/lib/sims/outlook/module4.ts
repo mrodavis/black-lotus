@@ -13,7 +13,7 @@ const WEEK: OlEvent[] = [
 ];
 
 const NEXT_WEEK: OlEvent[] = [
-  { id: "e1", title: "Vendor demo: check-in kiosk", start: "2026-10-28T14:00", end: "2026-10-28T15:00", meeting: true, organizer: ME, required: [OMAR, DENISE], location: "Front desk" },
+  { id: "e1", title: "Vendor demo: showroom kiosk", start: "2026-10-28T14:00", end: "2026-10-28T15:00", meeting: true, organizer: ME, required: [OMAR, DENISE], location: "Front desk" },
   { id: "e2", title: "Billing workflow check-in", start: "2026-10-27T09:00", end: "2026-10-27T09:30", meeting: true, organizer: ME, required: [KEISHA], location: "Billing office" },
   { id: "e3", title: "Estimator schedule review", start: "2026-10-27T12:00", end: "2026-10-27T12:30", meeting: true, organizer: DENISE, required: [ME, PATEL, HILL], location: "Conference room", response: "Accepted" },
 ];
@@ -140,7 +140,7 @@ export const outlookModule4Sims: Record<string, SimDefinition[]> = {
       app: "outlook-new",
       title: "Answer invitations and book a meeting",
       scenario:
-        "Three meeting invitations are waiting, and Raj Patel asked you to set up a short estimate day planning meeting with her and Denise on Thursday afternoon. Answer each invitation the right way, then use the Scheduling Assistant to find a time that works for everyone.",
+        "Three meeting invitations are waiting, and Anita Patel asked you to set up a short estimate day planning meeting with her and Denise on Thursday afternoon. Answer each invitation the right way, then use the Scheduling Assistant to find a time that works for everyone.",
       fileName: "Inbox",
       minutes: 8,
       initial: harborline(
@@ -189,8 +189,8 @@ export const outlookModule4Sims: Record<string, SimDefinition[]> = {
         },
         {
           instruction:
-            'Set up a 30-minute meeting named "Estimate day planning" in the "Break room" with Raj Patel and Denise on Thursday, October 22. Use the Scheduling Assistant to find the first half hour after 1:00 PM when both of them are free, then send it.',
-          hint: "Calendar › New event. Add Anita Patel and Denise Carter under Invite attendees, set the date to 10/22/2026, then open Scheduling Assistant: Raj Patel is busy until 3:00 PM and Denise is busy from 3:30 PM, so choose 3:00 PM to 3:30 PM. Go back to the event, add the title and location, and select Send.",
+            'Set up a 30-minute meeting named "Estimate day planning" in the "Break room" with Anita Patel and Denise on Thursday, October 22. Use the Scheduling Assistant to find the first half hour after 1:00 PM when both of them are free, then send it.',
+          hint: "Calendar › New event. Add Anita Patel and Denise Carter under Invite attendees, set the date to 10/22/2026, then open Scheduling Assistant: Anita Patel is busy until 3:00 PM and Denise is busy from 3:30 PM, so choose 3:00 PM to 3:30 PM. Go back to the event, add the title and location, and select Send.",
           steps: [
             NEW_EVENT,
             { action: { kind: "type", target: "event.required", value: recipients(PATEL.email, DENISE.email) } },
@@ -233,7 +233,7 @@ export const outlookModule4Sims: Record<string, SimDefinition[]> = {
       ),
       tasks: [
         {
-          instruction: 'Accept Raj Patel\'s invitation "Estimate day volunteer briefing".',
+          instruction: 'Accept Anita Patel\'s invitation "Estimate day volunteer briefing".',
           hint: "Select the invitation › Accept.",
           steps: [{ action: { kind: "command", id: "invite.respond", value: ACCEPT }, requires: { selection: "msg:m1" }, selectHint: 'Select "Estimate day volunteer briefing" first.' }],
         },
@@ -303,14 +303,14 @@ export const outlookModule4Sims: Record<string, SimDefinition[]> = {
           ],
         },
         {
-          instruction: 'The vendor canceled. Cancel the meeting "Vendor demo: check-in kiosk" on Wednesday so Omar and Denise get a cancellation.',
+          instruction: 'The vendor canceled. Cancel the meeting "Vendor demo: showroom kiosk" on Wednesday so Omar and Denise get a cancellation.',
           hint: "Right-click the meeting and select Cancel (or open it and select Cancel), then send the cancellation.",
           steps: [
             {
               action: { kind: "command", id: "event.cancelMeeting" },
               alt: [{ kind: "command", id: "item.delete" }],
               requires: { selection: "evt:e1" },
-              selectHint: 'Select "Vendor demo: check-in kiosk" on Wednesday, October 28 first.',
+              selectHint: 'Select "Vendor demo: showroom kiosk" on Wednesday, October 28 first.',
             },
           ],
         },
@@ -344,9 +344,9 @@ export const outlookModule4Sims: Record<string, SimDefinition[]> = {
           ],
         },
         {
-          instruction: 'Denise will join "Vendor demo: check-in kiosk" from another site. Turn on Teams meeting for it and send the update.',
+          instruction: 'Denise will join "Vendor demo: showroom kiosk" from another site. Turn on Teams meeting for it and send the update.',
           hint: "Double-click the meeting on Wednesday, October 28, turn on Teams meeting, and select Send.",
-          steps: [{ action: { kind: "dialog", id: "event.save", values: { teams: true } }, requires: { selection: "evt:e1" }, selectHint: 'Select "Vendor demo: check-in kiosk" first.' }],
+          steps: [{ action: { kind: "dialog", id: "event.save", values: { teams: true } }, requires: { selection: "evt:e1" }, selectHint: 'Select "Vendor demo: showroom kiosk" first.' }],
         },
         {
           instruction: 'Keisha no longer needs "Billing workflow check-in". Cancel it so she gets a cancellation.',
@@ -370,7 +370,7 @@ export const outlookModule4Sims: Record<string, SimDefinition[]> = {
       app: "outlook-new",
       title: "Share calendars and add a second time zone",
       scenario:
-        "Omar covers the front desk when you are out and needs to see where you are, Denise manages your calendar while you are at training, and Raj Patel has shared her calendar with you. The billing service you call every week is on Pacific time.",
+        "Omar covers the front desk when you are out and needs to see where you are, Denise manages your calendar while you are at training, and Anita Patel has shared her calendar with you. The billing service you call every week is on Pacific time.",
       fileName: "Calendar",
       minutes: 6,
       initial: harborline(
@@ -394,9 +394,9 @@ export const outlookModule4Sims: Record<string, SimDefinition[]> = {
           steps: [{ action: { kind: "dialog", id: "shareCalendar", values: { person: [DENISE.email, "Denise Carter"], permission: "Delegate" } } }],
         },
         {
-          instruction: "Accept Raj Patel's shared calendar so it appears in your calendar list.",
-          hint: "Go to Mail, select the sharing invitation from Raj Patel, and select Accept.",
-          steps: [{ action: { kind: "command", id: "share.accept" }, requires: { selection: "msg:m1" }, selectHint: "Go to Mail and select Raj Patel's sharing invitation first." }],
+          instruction: "Accept Anita Patel's shared calendar so it appears in your calendar list.",
+          hint: "Go to Mail, select the sharing invitation from Anita Patel, and select Accept.",
+          steps: [{ action: { kind: "command", id: "share.accept" }, requires: { selection: "msg:m1" }, selectHint: "Go to Mail and select Anita Patel's sharing invitation first." }],
         },
         {
           instruction: 'Add Pacific Time as a second time zone labeled "Billing service" so you can see their hours next to yours.',
@@ -440,9 +440,9 @@ export const outlookModule4Sims: Record<string, SimDefinition[]> = {
           steps: [{ action: { kind: "command", id: "share.accept" }, requires: { selection: "msg:m1" }, selectHint: "Go to Mail and select Denise's sharing invitation first." }],
         },
         {
-          instruction: 'Add Central Time as a second time zone labeled "Electrical subcontractor".',
-          hint: "View tab › Calendar settings › Add time zone › (UTC-06:00) Central Time (US & Canada) › label Electrical subcontractor › Save.",
-          steps: [{ action: { kind: "dialog", id: "settings.addTimeZone", values: { zone: "(UTC-06:00) Central Time (US & Canada)", label: "Electrical subcontractor" } } }],
+          instruction: 'Add Central Time as a second time zone labeled "Cabinet supplier".',
+          hint: "View tab › Calendar settings › Add time zone › (UTC-06:00) Central Time (US & Canada) › label Cabinet supplier › Save.",
+          steps: [{ action: { kind: "dialog", id: "settings.addTimeZone", values: { zone: "(UTC-06:00) Central Time (US & Canada)", label: "Cabinet supplier" } } }],
         },
       ],
     },

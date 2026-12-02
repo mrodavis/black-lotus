@@ -198,7 +198,7 @@ export const excelModule8Sims: Record<string, SimDefinition[]> = {
     {
       id: "excel-m8-data-types-1",
       app: "excel",
-      title: "Add facts about the practice locations",
+      title: "Add facts about the company locations",
       scenario:
         "For the facilities report you need the population of each city where Harborline has a site, and a quick chart of visits by site. Linked data types and Analyze Data can do both, as long as you check what they return.",
       fileName: "Facilities Report.xlsx",
@@ -294,7 +294,7 @@ export const excelModule8Sims: Record<string, SimDefinition[]> = {
       app: "excel",
       title: "Make the quarterly summary readable",
       scenario:
-        "The Q3 supply summary is correct but hard to scan. Add a status column that does the real work, then one icon, with alt text, to point the practice manager at it.",
+        "The Q3 supply summary is correct but hard to scan. Add a status column that does the real work, then one icon, with alt text, to point the office manager at it.",
       fileName: "Q3 Supply Summary.xlsx",
       minutes: 4,
       initial: {

@@ -14,7 +14,7 @@ export const DOMAIN = "harborlinebuilders.example";
 export const PEOPLE: TeamsDoc["people"] = [
   { id: "p-maria", name: "Maria Santos", title: "Office Manager", email: `msantos@${DOMAIN}`, presence: "Available" },
   { id: "p-shah", name: "Priya Shah", title: "Estimator", email: `pshah@${DOMAIN}`, presence: "Busy" },
-  { id: "p-kevin", name: "Kevin Patel", title: "Billing Subcontractor", email: `kpatel@${DOMAIN}`, presence: "Available" },
+  { id: "p-kevin", name: "Kevin Patel", title: "Billing Clerk", email: `kpatel@${DOMAIN}`, presence: "Available" },
   { id: "p-tasha", name: "Tasha Greene", title: "Crew Lead", email: `tgreene@${DOMAIN}`, presence: "Available" },
   { id: "p-luis", name: "Luis Ortega", title: "IT Coordinator", email: `lortega@${DOMAIN}`, presence: "Be right back" },
   { id: "p-renee", name: "Renee Walker", title: "Practice Administrator", email: `rwalker@${DOMAIN}`, presence: "Do not disturb" },
@@ -46,7 +46,7 @@ export const FRONT_OFFICE: TeamsTeam = {
     {
       id: "ch-billing",
       name: "Billing Questions",
-      posts: [{ id: "m-b1", from: "p-kevin", time: "Yesterday", text: "Reminder: trip fees are collected at check-in, not check-out. The trip fee quick reference is in the Shared tab.", replies: [] }],
+      posts: [{ id: "m-b1", from: "p-kevin", time: "Yesterday", text: "Reminder: deposits are collected at signing, not at the end of the job. The deposit quick reference is in the Shared tab.", replies: [] }],
     },
   ],
 };
@@ -70,7 +70,7 @@ export const DISCOVER: TeamsTeam[] = [
     description: "Ideas that make visits smoother: wait times, signage, reminders.",
     members: 9,
     channels: [
-      { id: "ch-pec-gen", name: "General", posts: [{ id: "m-p1", from: "p-maria", time: "Oct 12", text: "Welcome! New members, please introduce yourself in a reply to this post.", replies: [{ id: "m-p1r1", from: "p-tasha", time: "Oct 13", text: "Hi all, Tasha from clinical. Glad to help with check-in ideas." }] }] },
+      { id: "ch-pec-gen", name: "General", posts: [{ id: "m-p1", from: "p-maria", time: "Oct 12", text: "Welcome! New members, please introduce yourself in a reply to this post.", replies: [{ id: "m-p1r1", from: "p-tasha", time: "Oct 13", text: "Hi all, Tasha from the field team. Glad to help with showroom ideas." }] }] },
       { id: "ch-pec-ideas", name: "Ideas", posts: [{ id: "m-p2", from: "p-omar", time: "Oct 15", text: "Could we text customers when the estimator is running late?", replies: [] }] },
     ],
   },
@@ -100,12 +100,12 @@ export function harborline(extra: Partial<TeamsDoc> = {}): TeamsDoc {
         id: "c-maria",
         members: ["p-maria"],
         messages: [
-          { id: "m-ma1", from: "p-maria", time: "8:30 AM", text: "Good morning, Alex! Can you cover the check-in window from 12:00 to 1:00 today while Omar is at lunch?" },
+          { id: "m-ma1", from: "p-maria", time: "8:30 AM", text: "Good morning, Alex! Can you cover the front desk from 12:00 to 1:00 today while Omar is at lunch?" },
           { id: "m-ma2", from: "me", time: "8:34 AM", text: "Yes, I can do that." },
         ],
       },
       { id: "c-tasha", members: ["p-tasha"], messages: [{ id: "m-ta1", from: "p-tasha", time: "Yesterday", text: "Thanks for restocking the intake clipboards!" }] },
-      { id: "c-kevin", members: ["p-kevin"], messages: [{ id: "m-ke1", from: "p-kevin", time: "Mon", text: "The trip fee quick reference is updated in Billing Questions." }] },
+      { id: "c-kevin", members: ["p-kevin"], messages: [{ id: "m-ke1", from: "p-kevin", time: "Mon", text: "The deposit quick reference is updated in Billing Questions." }] },
       {
         id: "c-lunch",
         title: "Front Desk Lunch Orders",
@@ -116,13 +116,13 @@ export function harborline(extra: Partial<TeamsDoc> = {}): TeamsDoc {
     ],
     teams: [FRONT_OFFICE, ALL_STAFF],
     files: [
-      { id: "f-proc", name: "Front Desk Procedures.docx", folder: "root", modified: "Oct 14", modifiedBy: "Alex Morgan", sharing: "Private", preview: "1. Greet every customer within 30 seconds.\n2. Confirm the appointment and insurance.\n3. Collect the trip fee at check-in." },
+      { id: "f-proc", name: "Front Desk Procedures.docx", folder: "root", modified: "Oct 14", modifiedBy: "Alex Morgan", sharing: "Private", preview: "1. Greet every customer within 30 seconds.\n2. Confirm the appointment and job address.\n3. Collect the deposit at signing." },
       { id: "f-hire", name: "New Hire Checklist.docx", folder: "root", modified: "Oct 9", modifiedBy: "Alex Morgan", sharing: "Private", preview: "Badge, email account, Teams sign-in, JobTrack training, privacy training." },
       { id: "f-script", name: "Reminder Call Script.docx", folder: "root", modified: "Oct 2", modifiedBy: "Alex Morgan", sharing: "Private", preview: "Hello, this is Harborline Builders calling to confirm an appointment..." },
       { id: "teams-chat-files", name: "Microsoft Teams Chat Files", folder: "root", isFolder: true, modified: "Oct 20", modifiedBy: "Alex Morgan", sharing: "Private" },
       { id: "f-sched", name: "Estimator Schedule - November.xlsx", folder: "ch:ch-sched", modified: "Yesterday", modifiedBy: "Maria Santos", preview: "Estimator, Date, Morning, Afternoon, Notes" },
       { id: "f-intake", name: "New Customer Intake Packet.pdf", folder: "ch:ch-sched", modified: "Today", modifiedBy: "Omar Haddad", preview: "Welcome letter, registration form, privacy notice acknowledgment, signed contract copy." },
-      { id: "f-trip fee", name: "TripFee Quick Reference.pdf", folder: "ch:ch-billing", modified: "Mon", modifiedBy: "Kevin Patel", preview: "Collect trip fees at check-in. Accept card, cash, or check." },
+      { id: "f-tripfee", name: "Deposit Quick Reference.pdf", folder: "ch:ch-billing", modified: "Mon", modifiedBy: "Kevin Patel", preview: "Collect deposits at signing. Accept card, cash, or check." },
       { id: "f-phones", name: "Front Desk Phone List.xlsx", folder: "ch:ch-fo-gen", modified: "Oct 1", modifiedBy: "Maria Santos" },
     ],
     localFiles: [

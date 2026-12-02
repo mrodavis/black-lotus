@@ -32,7 +32,7 @@ export const teamsModule2Lessons: Lesson[] = [
           {
             type: "scenario",
             role: "You are the front office assistant at Harborline Builders.",
-            text: "The label printer at check-in is jammed again. Room 3 is low on gloves and rosin paper, and the afternoon customers start at 2:00. Maria is waiting to hear whether you can take the noon shift. Three problems, three different groups of people.",
+            text: "The label printer at the front desk is jammed again. Room 3 is low on gloves and rosin paper, and the afternoon customers start at 2:00. Maria is waiting to hear whether you can take the noon shift. Three problems, three different groups of people.",
             task: "Start the right chat for each problem, with exactly the people who can solve it.",
           },
           {
@@ -129,7 +129,7 @@ export const teamsModule2Lessons: Lesson[] = [
           },
           {
             type: "knowledge-check",
-            question: "Which is the best name for a group chat about covering the check-in window while Omar is on vacation?",
+            question: "Which is the best name for a group chat about covering the front desk while Omar is on vacation?",
             options: ["Chat", "Omar, Jen, Tasha", "Check-in Coverage: Omar's Vacation", "URGENT!!!"],
             correctIndex: 2,
             explanation: "A good name says what the chat is for, so anyone can find it and know why they are in it.",
@@ -195,7 +195,7 @@ export const teamsModule2Lessons: Lesson[] = [
           {
             type: "scenario",
             role: "You are the front office assistant at Harborline Builders.",
-            text: "Kevin asked what to bring to the billing meeting. Maria wants confirmation of the noon shift. The fire alarm test is at 3:00 PM and somebody needs to warn the showroom. Tasha needs to know the 10:30 customer is ready for vitals. Each of these takes one short message, if it is written well.",
+            text: "Kevin asked what to bring to the billing meeting. Maria wants confirmation of the noon shift. The fire alarm test is at 3:00 PM and somebody needs to warn the showroom. Tasha needs to know the 10:30 customer is waiting for her. Each of these takes one short message, if it is written well.",
             task: "Write messages that are easy to read, reach the right person, and share no more customer information than needed.",
           },
           {
@@ -207,8 +207,8 @@ export const teamsModule2Lessons: Lesson[] = [
             caption: "Rewrite for clarity",
             columns: ["Unclear", "Clear"],
             rows: [
-              ["“ok”", "“Yes, I'll cover the check-in window from 12:00 to 1:00 PM.”"],
-              ["“the thing is broken again”", "“The label printer at check-in is jammed again. Could you take a look?”"],
+              ["“ok”", "“Yes, I'll cover the front desk from 12:00 to 1:00 PM.”"],
+              ["“the thing is broken again”", "“The label printer at the front desk is jammed again. Could you take a look?”"],
               ["“can u check rm”", "“Can you check whether Room 3 has gloves before the 2:00 PM customers?”"],
             ],
           },
@@ -277,15 +277,15 @@ export const teamsModule2Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "HIPAA's minimum necessary standard means sharing only the customer information someone needs to do their job. In Teams at Harborline, that usually means no customer names with health details, no dates of birth, and no diagnoses. Refer to customers the way the office allows, such as by appointment time and room. Clinical details belong in JobTrack.",
+            text: "Share only the customer information someone needs to do their job. In Teams at Harborline, that usually means no customer names with home addresses, no alarm or gate codes, and no card numbers. Refer to customers the way the office allows, such as by appointment time and room. Job details belong in JobTrack.",
           },
           {
             type: "table",
             caption: "Rewrite to the minimum necessary",
             columns: ["Too much", "Minimum necessary"],
             rows: [
-              ["“Mrs. [name], DOB [date], is here for her diabetes follow-up and is in Room 2.”", "“The 10:30 customer is checked in and ready for vitals in Room 2.”"],
-              ["“Can you call [name] about his positive test result?”", "“There is a callback in JobTrack task list for you.”"],
+              ["“Mrs. [name] from [street address] is here about her roof leak and is in Room 2.”", "“The 10:30 customer is here and waiting in Room 2.”"],
+              ["“Can you call [name]? His alarm code is [code] for the crew tomorrow.”", "“There is a callback in the JobTrack task list for you.”"],
             ],
           },
           {
@@ -298,13 +298,13 @@ export const teamsModule2Lessons: Lesson[] = [
               { id: "no", label: "Rewrite it first" },
             ],
             items: [
-              { id: "a", text: "The 10:30 customer is ready for vitals in Room 2.", bucket: "ok" },
+              { id: "a", text: "The 10:30 customer is waiting in Room 2.", bucket: "ok" },
               { id: "b", text: "[Customer name] is here about her pregnancy test results.", bucket: "no" },
               { id: "c", text: "Room 3 needs gloves before 2:00 PM.", bucket: "ok" },
-              { id: "d", text: "Here is [customer name]'s date of birth and insurance number for the claim.", bucket: "no" },
+              { id: "d", text: "Here is [customer name]'s alarm code and card number for the deposit.", bucket: "no" },
               { id: "e", text: "There is a new callback in JobTrack task list for you.", bucket: "ok" },
             ],
-            explanation: "Messages about schedules, rooms, and supplies are fine. Anything that ties a customer's identity to health or insurance details stays in JobTrack.",
+            explanation: "Messages about schedules, rooms, and supplies are fine. Anything that ties a customer's identity to codes, card numbers, or home details stays in JobTrack.",
           },
         ],
       },
@@ -344,9 +344,9 @@ export const teamsModule2Lessons: Lesson[] = [
         type: "list",
         ordered: true,
         items: [
-          "In your chat with Kevin Patel, send “Three trip fees were collected at check-out today, not at check-in.” with “not at check-in” in bold.",
+          "In your chat with Kevin Patel, send “Three deposits were collected at the end of the job, not at signing.” with “not at signing” in bold.",
           "In your chat with Maria Santos, send a numbered list with the heading “Before the huddle:” and the items “Print the schedule” and “Check the voicemail.”",
-          "In the Billing Questions channel, reply to Kevin's reminder and @mention him: “@Kevin Patel Thanks, I updated the check-in checklist.”",
+          "In the Billing Questions channel, reply to Kevin's reminder and @mention him: “@Kevin Patel Thanks, I updated the front desk checklist.”",
           "Mark a message to Tasha Greene as Important and send: “Room 2 is out of gloves. I'm bringing a new box now.”",
           "In a Word document or on paper, rewrite this message to the minimum necessary: “[Customer name], born in 1958, is in Room 4 waiting for her mammogram results.”",
         ],
@@ -458,7 +458,7 @@ export const teamsModule2Lessons: Lesson[] = [
             prompt: "Drag each tool onto the job it does.",
             items: [
               { id: "a", text: "Everyone in the chat should always see the shift times at the top", match: "Pin for everyone" },
-              { id: "b", text: "You want your own bookmark to Kevin's trip fee reminder", match: "Save this message" },
+              { id: "b", text: "You want your own bookmark to Kevin's deposit reminder", match: "Save this message" },
               { id: "c", text: "You read a question but cannot answer it until after lunch", match: "Mark as unread" },
               { id: "d", text: "You typed 1:00 instead of 12:00 in a message you sent", match: "Edit" },
               { id: "e", text: "You need to acknowledge a message without writing back", match: "Reaction" },
@@ -507,7 +507,7 @@ export const teamsModule2Lessons: Lesson[] = [
           "In Front Desk Lunch Orders, reply to Omar's message so it is quoted: “Got it, chicken wrap for Omar.”",
           "Edit your message in Maria's chat to say “Yes, I can cover the window from 12:00 to 1:00.”",
           "Mark Kevin's message as unread so you remember to come back to it.",
-          "Save Maria's message about the check-in window.",
+          "Save Maria's message about the front desk.",
         ],
       },
       {
@@ -595,7 +595,7 @@ export const teamsModule2Lessons: Lesson[] = [
               { id: "a", text: "Your draft of a reminder script, for Maria to review", bucket: "chat" },
               { id: "b", text: "The final New Customer Intake Packet everyone uses", bucket: "channel" },
               { id: "c", text: "A spreadsheet of wait times for the three people planning holiday coverage", bucket: "chat" },
-              { id: "d", text: "The trip fee quick reference for the whole front office", bucket: "channel" },
+              { id: "d", text: "The deposit quick reference for the whole front office", bucket: "channel" },
             ],
             explanation: "Drafts and files for a few people fit in a chat. Files the team uses and needs to keep belong in the team's channel.",
           },
@@ -666,7 +666,7 @@ export const teamsModule2Lessons: Lesson[] = [
           "In your chat with Maria Santos, attach “Reminder Call Script.docx” from your cloud files and send: “Here is the updated reminder call script for your review.”",
           "In the Holiday Coverage chat, upload “Lobby Wait Times - October.xlsx” from your device and send: “October wait times, for our planning.”",
           "Open “Lobby Wait Times - October.xlsx” from the Microsoft Teams Chat Files folder in OneDrive.",
-          "Forward Maria's message about the check-in window to Omar Haddad with the note “FYI for Friday.”",
+          "Forward Maria's message about the front desk to Omar Haddad with the note “FYI for Friday.”",
         ],
       },
       {

@@ -36,7 +36,7 @@ LESSON 1 – DOING MORE WITH PIVOTTABLES
            {
              type: "scenario",
              role: "You build the spending dashboard at Harborline Builders.",
-             text: "The practice manager needs to look at one department at a time. Explaining the PivotTable field list means explaining Rows, Columns, Values, and Filters. Adding a slicer means saying 'click the department you want.'",
+             text: "The office manager needs to look at one department at a time. Explaining the PivotTable field list means explaining Rows, Columns, Values, and Filters. Adding a slicer means saying 'click the department you want.'",
              task: "Add controls that let a non-Excel user explore the data without instruction.",
            },
            {

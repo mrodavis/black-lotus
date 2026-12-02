@@ -207,7 +207,7 @@ export const module9Lessons: Lesson[] = [
           {
             type: "scenario",
             role: "You are asked to advise on equipment at Harborline Builders.",
-            text: "The practice manager asks whether to replace the aging desktop workstations with laptops, tablets, or thin clients running everything from the cloud. Each option reflects a different stage of the same fifty-year trend, and knowing that trend is what makes the recommendation more than a guess.",
+            text: "The office manager asks whether to replace the aging desktop workstations with laptops, tablets, or thin clients running everything from the cloud. Each option reflects a different stage of the same fifty-year trend, and knowing that trend is what makes the recommendation more than a guess.",
             task: "Understand the direction computing has moved, so you can reason about what comes next rather than only what exists now.",
           },
           {
@@ -222,7 +222,7 @@ export const module9Lessons: Lesson[] = [
               [
                 "1940s-50s",
                 "Mainframes filling a room, using vacuum tubes",
-                "Governments and large institutions; operated by subcontractors",
+                "Governments and large institutions; operated by specialists",
               ],
               [
                 "1960s-70s",
@@ -280,7 +280,7 @@ export const module9Lessons: Lesson[] = [
           {
             type: "worked-example",
             title: "Evaluating a new technology",
-            task: "The practice manager asks whether Harborline should adopt smart-watch notifications so field staff see alerts without checking a workstation.",
+            task: "The office manager asks whether Harborline should adopt smart-watch notifications so field staff see alerts without checking a workstation.",
             steps: [
               {
                 move: "Ask what problem it solves, specifically.",
@@ -338,7 +338,7 @@ export const module9Lessons: Lesson[] = [
         items: [
           "List every computing device you used yesterday, including ones you would not normally call computers. For each, note what it connects to.",
           "Pick one technology released in the last three years. Answer the four evaluation questions from the worked example for it.",
-          "Write a recommendation to the practice manager on whether Harborline should replace desktops with laptops, tablets, or thin clients. Name the trade-off in each option.",
+          "Write a recommendation to the office manager on whether Harborline should replace desktops with laptops, tablets, or thin clients. Name the trade-off in each option.",
           "Describe one task in a construction office that is done the same way it was twenty years ago, and explain why technology has not changed it.",
         ],
       },

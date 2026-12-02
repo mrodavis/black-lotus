@@ -32,7 +32,7 @@ export const teamsModule6Lessons: Lesson[] = [
           {
             type: "scenario",
             role: "You are the front office assistant at Harborline Builders.",
-            text: "The check-in label printer is jammed again. You and Luis in IT have traded nine chat messages (“Is the light blinking?” “Which light?”) while customers wait in line. A two-minute call would have fixed it.",
+            text: "The label printer is jammed again. You and Luis in IT have traded nine chat messages (“Is the light blinking?” “Which light?”) while customers wait in line. A two-minute call would have fixed it.",
             task: "Know when to call instead of typing, place the call quickly, and confirm what you agreed in writing afterward.",
           },
           {
@@ -134,8 +134,8 @@ export const teamsModule6Lessons: Lesson[] = [
         ordered: true,
         items: [
           "Start an audio call with Kevin Patel from your chat with him.",
-          "Mute yourself while Kevin looks up the trip fee rule, then hang up.",
-          "Send Kevin a written summary: “Confirmed: trip fees are collected at check-in.”",
+          "Mute yourself while Kevin looks up the deposit rule, then hang up.",
+          "Send Kevin a written summary: “Confirmed: deposits are collected at signing.”",
           "In Calls, call Omar Haddad.",
           "Hang up.",
         ],
@@ -281,7 +281,7 @@ export const teamsModule6Lessons: Lesson[] = [
             correctIndex: 1,
             explanation: "Approved tools, human review, and no customer information unless approved.",
             optionRationales: [
-              "Customer information goes only into tools the practice has approved for it.",
+              "Customer information goes only into tools the company has approved for it.",
               "Correct.",
               "AI drafts can contain mistakes; read before you send.",
               "Personal AI apps are not approved work tools.",
@@ -301,8 +301,8 @@ export const teamsModule6Lessons: Lesson[] = [
         items: [
           "Pin Planner and Approvals to the app bar.",
           "In Planner, add “Print estimate day sign-in sheets,” due Friday, October 23, assigned to Omar Haddad.",
-          "Mark “Update the trip fee log” complete.",
-          "In Approvals, send Renee Walker a request named “Headset for check-in window 2” with the details “Jabra Evolve2 40 headset, $89.”",
+          "Mark “Update the deposit log” complete.",
+          "In Approvals, send Renee Walker a request named “Headset for front desk 2” with the details “Jabra Evolve2 40 headset, $89.”",
         ],
       },
       {
@@ -429,8 +429,8 @@ export const teamsModule6Lessons: Lesson[] = [
         type: "list",
         ordered: true,
         items: [
-          "Add “Ice packs” to Maria's estimate day supplies checklist.",
-          "Reply to Maria's checklist message: “Added ice packs. Everything else is in the supply closet.”",
+          "Add “Water bottles” to Maria's estimate day supplies checklist.",
+          "Reply to Maria's checklist message: “Added water bottles. Everything else is in the supply closet.”",
           "In your chat with Tasha Greene, send a Checklist Loop component with the message “Room 2 restock list.”",
         ],
       },
@@ -470,7 +470,7 @@ export const teamsModule6Lessons: Lesson[] = [
           {
             type: "scenario",
             role: "You are the front office assistant at Harborline Builders.",
-            text: "Renee posted a long list of new privacy steps for check-in. Omar, who has dyslexia, says long posts are hard to get through. The afternoon sun makes your screen hard to read, and the front desk is too loud to hear the huddle clearly.",
+            text: "Renee posted a long list of new privacy steps for the front desk. Omar, who has dyslexia, says long posts are hard to get through. The afternoon sun makes your screen hard to read, and the front desk is too loud to hear the huddle clearly.",
             task: "Use the tools built into Teams so everyone, including you, can read, hear, and take part.",
           },
           {

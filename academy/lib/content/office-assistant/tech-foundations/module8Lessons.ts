@@ -453,7 +453,7 @@ export const module8Lessons: Lesson[] = [
         ],
         items: [
           { id: "m1", text: "'Microsoft 365' <no-reply@microsoft365-mailbox-renewal.net>: 'Your mailbox is full. Sign in within 12 hours to keep receiving email.'", bucket: "phish" },
-          { id: "m2", text: "Your practice manager, from her usual work address, to all staff: 'Reminder: staff meeting Thursday at 8:00 AM in the break room.' No links or attachments.", bucket: "legit" },
+          { id: "m2", text: "Your office manager, from her usual work address, to all staff: 'Reminder: staff meeting Thursday at 8:00 AM in the break room.' No links or attachments.", bucket: "legit" },
           { id: "m3", text: "A text claiming to be from a delivery company: 'Your package is on hold. Pay a $1.99 redelivery fee at the link below.'", bucket: "phish" },
           { id: "m4", text: "'Karen Walsh,' writing from a personal email address: 'I'm stuck in a meeting. Buy five gift cards for the staff and send me the codes. Don't call.'", bucket: "phish" },
           { id: "m5", text: "A password reset email that arrives seconds after you selected Forgot password yourself on the vendor's real website.", bucket: "legit" },

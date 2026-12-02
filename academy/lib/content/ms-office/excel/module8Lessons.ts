@@ -329,7 +329,7 @@ LESSON 3 – ICONS, DRAWING TOOLS, AND MODERN COLLABORATION
         {
           type: "scenario",
           role: "You are preparing the quarterly supply summary for a meeting.",
-          text: "The numbers are correct and the sheet is a wall of gray. Three icons and a status column would let the practice manager find the two categories that need attention in about four seconds.",
+          text: "The numbers are correct and the sheet is a wall of gray. Three icons and a status column would let the office manager find the two categories that need attention in about four seconds.",
           task: "Add visual signals that speed up reading, without decorating for its own sake.",
         },
         {

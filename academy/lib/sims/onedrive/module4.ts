@@ -132,7 +132,7 @@ export const onedriveModule4Sims: Record<string, SimDefinition[]> = {
           F("bin-vendors", "Vendor Contacts.xlsx", "root", { deleted: { on: "Yesterday at 5:42 PM", by: "Alex Morgan" } }),
           F("bin-video", "Front Desk Training Video.mp4", "f-training", { size: "84 MB", deleted: { on: "Yesterday at 5:42 PM", by: "Alex Morgan" } }),
           D("bin-photos", "Home Show Photos", "root", { deleted: { on: "Yesterday at 5:43 PM", by: "Alex Morgan" } }),
-          F("bin-photo1", "Blood Pressure Table.jpg", "bin-photos", { size: "2.9 MB" }),
+          F("bin-photo1", "Booth Display.jpg", "bin-photos", { size: "2.9 MB" }),
           F("bin-photo2", "Volunteer Team.jpg", "bin-photos", { size: "3.4 MB" }),
           F("bin-faxcopy", "Old Fax Cover Sheet (copy).docx", "root", { deleted: { on: "October 17", by: "Alex Morgan" } }),
         ],

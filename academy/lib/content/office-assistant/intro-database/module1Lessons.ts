@@ -127,7 +127,7 @@ export const module1Lessons: Lesson[] = [
       {
         type: "callout",
         variant: "success",
-        text: "Deliverable: Submit your Data Quality Assessment PDF to your instructor. It will be evaluated on whether your identified problems are realistic, whether your consequences are accurate, and whether your recommendations are specific and actionable. This is the kind of analysis a practice manager would ask a trusted office assistant to perform.",
+        text: "Deliverable: Submit your Data Quality Assessment PDF to your instructor. It will be evaluated on whether your identified problems are realistic, whether your consequences are accurate, and whether your recommendations are specific and actionable. This is the kind of analysis a office manager would ask a trusted office assistant to perform.",
       },
     ],
   },
@@ -206,7 +206,7 @@ export const module1Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "Understanding which records you are authorized to access, create, modify, and delete is as important as understanding the records themselves. Your role at Harborline Builders defines your data access scope. Accessing billing records if you are a scheduling coordinator, or accessing clinical notes if you are a billing subcontractor, may be outside your authorized scope even if the systems technically allow it. Always stay within your authorized data scope — and if you are ever uncertain whether you are authorized to access a particular record, ask your supervisor before accessing it.",
+            text: "Understanding which records you are authorized to access, create, modify, and delete is as important as understanding the records themselves. Your role at Harborline Builders defines your data access scope. Accessing billing records if you are a scheduling coordinator, or accessing clinical notes if you are a billing clerk, may be outside your authorized scope even if the systems technically allow it. Always stay within your authorized data scope — and if you are ever uncertain whether you are authorized to access a particular record, ask your supervisor before accessing it.",
           },
         ],
       },
@@ -476,7 +476,7 @@ export const module1Lessons: Lesson[] = [
         blocks: [
           {
             type: "tip",
-            text: "AI Task: Ask ChatGPT — 'For each of the following scenarios in a construction office, recommend Excel or Microsoft Access and explain why in 2–3 sentences: (1) A monthly expense report for the practice manager. (2) A database tracking 2,000 customers, their appointments, and insurance information. (3) A one-time analysis of which estimators saw the most customers last quarter. (4) A system where three front desk staff simultaneously enter customer registrations. (5) A simple list of vendor phone numbers for reference.' Review the recommendations and compare them to your own intuition.",
+            text: "AI Task: Ask ChatGPT — 'For each of the following scenarios in a construction office, recommend Excel or Microsoft Access and explain why in 2–3 sentences: (1) A monthly expense report for the office manager. (2) A database tracking 2,000 customers, their appointments, and insurance information. (3) A one-time analysis of which estimators saw the most customers last quarter. (4) A system where three front desk staff simultaneously enter customer registrations. (5) A simple list of vendor phone numbers for reference.' Review the recommendations and compare them to your own intuition.",
           },
         ],
       },
@@ -508,7 +508,7 @@ export const module1Lessons: Lesson[] = [
         items: [
           "For each of the following scenarios, write a recommendation (Excel or Access) and a 3-sentence justification: (A) A list of 50 vendor phone numbers and contact names for the front desk reference binder. (B) A customer appointment database that tracks 1,500 customers across 4 estimators with 80 appointments per day. (C) A one-time quarterly billing summary showing total revenue by insurance payer.",
           "For scenario B, sketch the table structure you would recommend (on paper or in Word): which tables, what fields, and how they relate.",
-          "Write a one-paragraph recommendation memo to your supervisor explaining which scenarios require Access and which can stay in Excel — with clear, non-technical reasoning a practice manager would find persuasive.",
+          "Write a one-paragraph recommendation memo to your supervisor explaining which scenarios require Access and which can stay in Excel — with clear, non-technical reasoning a office manager would find persuasive.",
           "Save as 'ToolSelectionAnalysis_[YourName].docx'.",
         ],
       },

@@ -163,7 +163,7 @@ export const onedriveModule6Lessons: Lesson[] = [
         blocks: [
           {
             type: "scenario",
-            role: "You send the monthly supply report to the practice administrator.",
+            role: "You send the monthly supply report to the office manager.",
             text: "Last month you attached the supply report to an email for Renee. She forwarded it to Kevin, who made changes and sent it back, while Maria edited her own copy. By the end of the week there were five versions and nobody knew which was right.",
             task: "Send links to the one real file, with the right permission, and know when a copy is actually what you want.",
           },
@@ -298,7 +298,7 @@ export const onedriveModule6Lessons: Lesson[] = [
         blocks: [
           {
             type: "scenario",
-            role: "You are finishing the Check-In Procedures in Word.",
+            role: "You are finishing the Showroom Procedures in Word.",
             text: "You need a feature that is only in the desktop version of Word, so you open the file in the app. Halfway through, you notice AutoSave in the corner is off. If the computer restarts for an update, your last hour of work could be gone.",
             task: "Open the file in the app, turn AutoSave on, and know how to get back to an earlier version.",
           },

@@ -116,7 +116,7 @@ export const onedriveModule3Lessons: Lesson[] = [
             title: "Sending a work order packet to Riverside Electric",
             task: "Riverside Electric's scheduler needs to read the work order packet for an upcoming customer appointment.",
             steps: [
-              { move: "Confirm Harborline shares with Riverside Electric this way.", why: "Practices share customer information with outside organizations only under agreements and processes they have approved. If you aren't sure, ask your supervisor before sharing." },
+              { move: "Confirm Harborline shares with Riverside Electric this way.", why: "Companies share customer information with outside organizations only under agreements and processes they have approved. If you aren't sure, ask your supervisor before sharing." },
               { move: "Select the packet and select Share. Type scheduling@riversideelectric.example.", why: "Sharing with the named person means only that person can open the file. OneDrive warns you that the address is outside your organization, which is your cue to double-check it." },
               { move: "Set the permission to Can view.", why: "The scheduler needs to read the packet, not change it. Least access is the rule for customer information." },
               { move: "Add a short message and select Send.", why: "The message tells them what it is without repeating any customer details in the email." },
@@ -362,7 +362,7 @@ export const onedriveModule3Lessons: Lesson[] = [
         blocks: [
           {
             type: "scenario",
-            role: "You are updating the Check-In Procedures with the front desk team.",
+            role: "You are updating the Showroom Procedures with the front desk team.",
             text: "In the past, updating the procedures meant emailing a document around, collecting three edited copies, and spending an afternoon combining them. Now the document is in OneDrive, shared with the team. Maria is editing the insurance section right now, Kevin left a question in a comment, and Tasha finished her part.",
             task: "Work in the same document at the same time, answer comments, and pull Maria into a question without leaving the file.",
           },

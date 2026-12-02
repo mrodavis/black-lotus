@@ -16,7 +16,7 @@ function northbeam(extra: Partial<TeamsDoc>): TeamsDoc {
       { id: "p-dana", name: "Dana Whitfield", title: "Operations Manager", presence: "Available" },
       { id: "p-luis", name: "Luis Ortega", title: "Dispatch Coordinator", presence: "Busy" },
       { id: "p-sam", name: "Sam Okoro", title: "Warehouse Lead", presence: "Available" },
-      { id: "p-mei", name: "Mei Chen", title: "Billing Subcontractor", presence: "Away" },
+      { id: "p-mei", name: "Mei Chen", title: "Billing Clerk", presence: "Away" },
       { id: "p-priya", name: "Priya Raman", title: "Account Manager, Crestline Office Supply", presence: "Available" },
     ],
     chats: [

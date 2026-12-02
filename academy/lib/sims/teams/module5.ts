@@ -20,7 +20,7 @@ const SCHEDULING_EVENTS: TeamsEvent[] = [
   { id: "e-demo", title: "Vendor demo: Phone headsets", day: "2026-10-22", start: "1:00 PM", end: "1:30 PM", organizer: "p-luis", attendees: ["me"], details: "Optional demo of new headsets." },
   {
     id: "e-riverside",
-    title: "Riverside Electric Work order Process",
+    title: "Riverside Electric Work Order Process",
     day: TODAY,
     start: "11:00 AM",
     end: "11:30 AM",
@@ -266,7 +266,7 @@ export const teamsModule5Sims: Record<string, SimDefinition[]> = {
       app: "teams",
       title: "Join the huddle and take part",
       scenario:
-        "The Front Office Huddle starts in a minute. You are at the busy check-in desk, so blur your background and join muted. Then take part the way a professional does: raise your hand, use the meeting chat, react, and share only the window Maria asks for.",
+        "The Front Office Huddle starts in a minute. You are at the busy front desk, so blur your background and join muted. Then take part the way a professional does: raise your hand, use the meeting chat, react, and share only the window Maria asks for.",
       fileName: "Microsoft Teams",
       minutes: 6,
       initial: doc(huddleLive(harborline({ start: { view: "calendar" } }))),
@@ -499,9 +499,9 @@ export const teamsModule5Sims: Record<string, SimDefinition[]> = {
           steps: [cmd("files.open", "f-rec", "file:f-rec", "Open the recording from the meeting chat.")],
         },
         {
-          instruction: "Close the recording. In the same meeting chat, reply to Kevin: “Thanks, Kevin. I'll update the trip fee log by Friday.”",
+          instruction: "Close the recording. In the same meeting chat, reply to Kevin: “Thanks, Kevin. I'll update the deposit log by Friday.”",
           hint: "Select Close. Point to Kevin's message › More options (…) › Reply. Type and press Enter.",
-          steps: [typeAll("reply:m-bw1", "Thanks, Kevin. I'll update the trip fee log by Friday.", ["trip fee log"])],
+          steps: [typeAll("reply:m-bw1", "Thanks, Kevin. I'll update the deposit log by Friday.", ["deposit log"])],
         },
         {
           instruction: "Join the Front Office Huddle from your calendar with your camera on.",
@@ -517,9 +517,9 @@ export const teamsModule5Sims: Record<string, SimDefinition[]> = {
           steps: [cmd("meeting.captions", "on", "meeting:e-huddle", "Turn on captions from the meeting controls.")],
         },
         {
-          instruction: "Open Notes and add: “Alex covers check-in 12:00 to 1:00 on Friday.”",
+          instruction: "Open Notes and add: “Alex covers the front desk 12:00 to 1:00 on Friday.”",
           hint: "Select Notes in the meeting controls, type the note, and press Enter.",
-          steps: [typeAll("notes:e-huddle", "Alex covers check-in 12:00 to 1:00 on Friday.", ["12:00 to 1:00", "friday"])],
+          steps: [typeAll("notes:e-huddle", "Alex covers the front desk 12:00 to 1:00 on Friday.", ["12:00 to 1:00", "friday"])],
         },
         {
           instruction: "Leave the meeting.",

@@ -28,7 +28,7 @@ export const module8Lessons: Lesson[] = [
           {
             type: "scenario",
             role: "You maintain the customer contact list at Harborline Builders.",
-            text: "The list is a spreadsheet with one row per appointment. A customer who has visited eleven times appears in eleven rows, with her address typed eleven times. She moves. Someone updates four of the rows. The practice now holds two addresses for one customer and no way to tell which is current.",
+            text: "The list is a spreadsheet with one row per appointment. A customer who has visited eleven times appears in eleven rows, with her address typed eleven times. She moves. Someone updates four of the rows. The company now holds two addresses for one customer and no way to tell which is current.",
             task: "Understand why storing a fact once is the central idea of database design.",
           },
           {

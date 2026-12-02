@@ -95,7 +95,7 @@ export const onedriveModule2Lessons: Lesson[] = [
           {
             type: "worked-example",
             title: "Uploading two work order files into the new folder",
-            task: "Put Work Order Tracking Log.xlsx and Work order Fax Cover Sheet.docx from your computer into the Work Orders folder.",
+            task: "Put Work Order Tracking Log.xlsx and Work Order Fax Cover Sheet.docx from your computer into the Work Orders folder.",
             steps: [
               { move: "Open the Work Orders folder first.", why: "Uploads land in the folder you have open. Uploading from My files and moving later is extra work." },
               { move: "Select Create or upload, then Files upload.", why: "Files upload opens your computer's file picker, the same Open window you use everywhere in Windows." },
@@ -148,7 +148,7 @@ export const onedriveModule2Lessons: Lesson[] = [
           {
             type: "knowledge-check",
             question: "Which file name will OneDrive refuse?",
-            options: ["Work order Log - Riverside.xlsx", "Work order Log (Riverside).xlsx", "Work order Log: Riverside.xlsx", "WorkOrder_Log_Riverside.xlsx"],
+            options: ["Work Order Log - Riverside.xlsx", "Work Order Log (Riverside).xlsx", "Work Order Log: Riverside.xlsx", "WorkOrder_Log_Riverside.xlsx"],
             correctIndex: 2,
             explanation: "A colon (:) is one of the characters OneDrive doesn't allow, along with \" * < > ? / \\ |. Hyphens, parentheses, and underscores are fine.",
             optionRationales: [
@@ -253,7 +253,7 @@ export const onedriveModule2Lessons: Lesson[] = [
           {
             type: "worked-example",
             title: "Moving three forms in one step",
-            task: "Move Job Files Release Form, Financial Policy Form, and Telehealth Consent Form from My files into Customer Forms.",
+            task: "Move Job Files Release Form, Financial Policy Form, and Photo Release Form from My files into Customer Forms.",
             steps: [
               { move: "Select the round check box on each of the three rows.", why: "Selecting all three first means one Move instead of three." },
               { move: "Select Move to in the command bar.", why: "Move to opens a panel where you choose a destination folder, which is more precise than dragging in a long list." },
@@ -358,7 +358,7 @@ export const onedriveModule2Lessons: Lesson[] = [
         blocks: [
           {
             type: "scenario",
-            role: "You start every shift at the Harborline check-in desk.",
+            role: "You start every shift at the Harborline front desk.",
             text: "Every morning you open the same three files: the New Customer Intake Form, the Office Phone List, and the Front Desk Procedures folder that Maria shares with the team. Every morning you click through folders to reach them, while customers wait.",
             task: "Set up OneDrive so your everyday files are one click away, and learn the fastest way to find anything else.",
           },

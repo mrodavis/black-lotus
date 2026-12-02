@@ -107,7 +107,7 @@ export const outlookModule1Sims: Record<string, SimDefinition[]> = {
       initial: harborline(
         [
           ...morningMail().map((m) => (m.id === "m1" ? { ...m, read: true } : m.id === "m4" ? { ...m, other: false } : m)),
-          msg("m8", LUIS, "Paint room temperature log", "Taylor, the paint room log for October is attached. No action needed; please keep it on file.\n\nLuis", "2026-10-19T09:10", { to: [ME], read: true, attachments: [{ name: "Fridge Log October.xlsx", size: "38 KB" }] }),
+          msg("m8", LUIS, "Paint room temperature log", "Taylor, the paint room log for October is attached. No action needed; please keep it on file.\n\nLuis", "2026-10-19T09:10", { to: [ME], read: true, attachments: [{ name: "Paint Room Log October.xlsx", size: "38 KB" }] }),
           msg("m9", NEWS, "Webinar replay: front desk scripts", "The replay of last week's webinar is now available.", "2026-10-16T06:00", { to: [ME], folder: "deleted", read: true, external: true }),
           msg("m10", DENISE, "Holiday schedule draft", "Here is the draft holiday schedule. Please look it over and tell me if your dates are right.\n\nDenise", "2026-10-15T12:00", { to: [ME], folder: "deleted", read: true }),
         ],
@@ -138,7 +138,7 @@ export const outlookModule1Sims: Record<string, SimDefinition[]> = {
           ],
         },
         {
-          instruction: 'The message "Paint room temperature log" needs no action, but the practice must keep it. Archive it.',
+          instruction: 'The message "Paint room temperature log" needs no action, but the company must keep it. Archive it.',
           hint: "Select the message, then Home tab › Archive (or right-click › Archive).",
           steps: [
             {

@@ -894,7 +894,7 @@ sections: [
        {
          type: "scenario",
          role: "You update the orientation deck at Harborline Builders.",
-         text: "The practice changes its name. The old name appears on thirty-one of forty slides, including several inside diagrams. Slide by slide, this is half an hour and a guarantee of missing two.",
+         text: "The company changes its name. The old name appears on thirty-one of forty slides, including several inside diagrams. Slide by slide, this is half an hour and a guarantee of missing two.",
          task: "Replace throughout the deck in one action, then verify the result.",
        },
        {

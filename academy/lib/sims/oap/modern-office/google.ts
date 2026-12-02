@@ -25,7 +25,7 @@ const CHECKLIST_FULL: WordPara[] = [
   { id: "p1", style: "Title", text: "Front Desk Opening Checklist" },
   { id: "p2", text: "Complete these steps in order before the first customer arrives." },
   step("p3", "Unlock the front door at 7:45 AM."),
-  step("p4", "Turn on the check-in kiosk and the lobby TV."),
+  step("p4", "Turn on the showroom kiosk and the lobby TV."),
   step("p5", "Check the voicemail and the fax tray."),
   step("p6", "Print the day's schedule for each estimator."),
   step("p7", "Count the cash drawer with a second staff member."),
@@ -39,7 +39,7 @@ const POLICY: WordPara[] = [
   { id: "p2", text: "This policy covers photos taken anywhere in the office, including the lobby, hallways, and conference rooms." },
   { id: "p3", runs: [{ text: "Staff " }, { id: "r2", text: "may post" }, { text: " photos of customers on their personal social media accounts." }] },
   { id: "p4", style: "Heading 1", text: "Who Can Approve Photos" },
-  { id: "p5", text: "The practice manager or the operations director must approve every photo before the practice uses it." },
+  { id: "p5", text: "The office manager or the operations director must approve every photo before the practice uses it." },
   { id: "p6", style: "Heading 1", text: "Storing Photos" },
   { id: "p7", text: "Store approved photos only in the Marketing shared folder. Never keep customer photos on a personal phone." },
 ];

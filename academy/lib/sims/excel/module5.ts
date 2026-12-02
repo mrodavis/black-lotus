@@ -516,7 +516,7 @@ export const excelModule5Sims: Record<string, SimDefinition[]> = {
       app: "excel",
       title: "Subtotal supply spending by department",
       scenario:
-        "The practice manager wants four numbers, one per department, and the details behind each. Sort first so each department is one block, then let Subtotal build the outline.",
+        "The office manager wants four numbers, one per department, and the details behind each. Sort first so each department is one block, then let Subtotal build the outline.",
       fileName: "Department Spending.xlsx",
       minutes: 5,
       initial: {

@@ -14,7 +14,7 @@ export const onedriveModule1Sims: Record<string, SimDefinition[]> = {
       app: "onedrive",
       title: "Take a first look at your work OneDrive",
       scenario:
-        "It is your first morning using OneDrive at Harborline Builders. Maria Santos asked you to find the insurance checklist the front desk uses and to get to know where things are before customers arrive.",
+        "It is your first morning using OneDrive at Harborline Builders. Maria Santos asked you to find the permit checklist the office uses and to get to know where things are before customers arrive.",
       fileName: "OneDrive",
       minutes: 4,
       initial: work({
@@ -61,7 +61,7 @@ export const onedriveModule1Sims: Record<string, SimDefinition[]> = {
       app: "onedrive",
       title: "Find files fast on an unfamiliar computer",
       scenario:
-        "You are covering the check-in window at Harborline, and a customer needs the number for the billing office. Find the Office Phone List with Search, check who updated it, then learn the other ways to browse your files.",
+        "You are covering the front desk at Harborline, and a customer needs the number for the billing office. Find the Office Phone List with Search, check who updated it, then learn the other ways to browse your files.",
       fileName: "OneDrive",
       minutes: 5,
       initial: work({

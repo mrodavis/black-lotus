@@ -210,7 +210,7 @@ export const cloudModule2Lessons: Lesson[] = [
         ordered: true,
         items: [
           "Classify each as IaaS, PaaS, or SaaS: Google Docs, Amazon EC2, Microsoft 365, Azure App Service, Dropbox, a hosted JobTrack.",
-          "For the three vendor proposals in the scenario, identify each model and say what the practice would need to staff for in each case.",
+          "For the three vendor proposals in the scenario, identify each model and say what the company would need to staff for in each case.",
           "Draw the responsibility table for a SaaS JobTrack, marking each layer as practice or vendor.",
           "List four things a practice must do to secure a SaaS application, given that the vendor secures the infrastructure.",
         ],

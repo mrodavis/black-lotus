@@ -373,7 +373,7 @@ export const module2Lessons: Lesson[] = [
         items: [
           "Create a Word document with a title page (Page 1): 'Harborline Builders — Front Desk Operations Manual' centered on the page with the date below. Enable 'Different First Page' so no header or footer appears on page 1.",
           "On pages 2 onward, insert a header with 'Harborline Builders — Confidential' left-aligned and the document title right-aligned. Insert a footer with 'Page X of Y' centered. Confirm the header and footer do not appear on page 1.",
-          "Build at least 4 sections with Heading 1 titles and at least 2 subsections each with Heading 2 titles. Sections should cover: Customer Check-In Procedures, Telephone Communication Standards, Records Management, and Appointment Scheduling. Write 2–3 sentences of body text under each subsection (content can be realistic but brief).",
+          "Build at least 4 sections with Heading 1 titles and at least 2 subsections each with Heading 2 titles. Sections should cover: Customer Showroom Procedures, Telephone Communication Standards, Records Management, and Appointment Scheduling. Write 2–3 sentences of body text under each subsection (content can be realistic but brief).",
           "Insert an automatic Table of Contents on page 2 (after the title page) showing 2 levels of headings. After inserting the TOC, add a sentence to one section, then update the TOC to confirm it reflects the change.",
           "Add at least two footnotes in the Records Management section citing HIPAA regulations (e.g., 45 CFR §164.502 for customer privacy and 45 CFR §164.530 for administrative requirements). Save as 'Front Desk Operations Manual – Harborline Builders.docx.'",
         ],

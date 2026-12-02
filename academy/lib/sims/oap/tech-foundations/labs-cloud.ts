@@ -19,7 +19,7 @@ const DOMAIN = "harborlinebuilders.example";
 const ME = { name: "Alex Morgan", email: `amorgan@${DOMAIN}`, title: "Front Office Assistant" };
 const TASHA = { name: "Tasha Greene", email: `tgreene@${DOMAIN}`, title: "Crew Lead" };
 const MARIA = { name: "Maria Santos", email: `msantos@${DOMAIN}`, title: "Office Manager" };
-const KEVIN = { name: "Kevin Patel", email: `kpatel@${DOMAIN}`, title: "Billing Subcontractor" };
+const KEVIN = { name: "Kevin Patel", email: `kpatel@${DOMAIN}`, title: "Billing Clerk" };
 
 const file = (id: string, name: string, parent: string, extra: Partial<OdItem> = {}): OdItem => ({
   id,
@@ -78,7 +78,7 @@ function harborlineTeams(extra: Partial<TeamsDoc>): TeamsDoc {
     people: [
       { id: "p-tasha", name: "Tasha Greene", title: "Crew Lead", presence: "Available" },
       { id: "p-maria", name: "Maria Santos", title: "Office Manager", presence: "Available" },
-      { id: "p-kevin", name: "Kevin Patel", title: "Billing Subcontractor", presence: "Busy" },
+      { id: "p-kevin", name: "Kevin Patel", title: "Billing Clerk", presence: "Busy" },
     ],
     chats: [
       {

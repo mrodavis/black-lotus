@@ -2,10 +2,10 @@ import type { SimDefinition } from "@/types/sim";
 import { baseItems, D, F, go, on, openFile, P, work } from "./harborline";
 
 const CHECKIN_TEXT = [
-  "Check-In Procedures",
+  "Showroom Procedures",
   "Greet every customer within one minute of arrival.",
-  "Ask the customer to confirm their full name and date of birth.",
-  "Ask for the signed contract and a photo ID, and scan both sides of the card.",
+  "Ask the customer to confirm their full name and project.",
+  "Ask for the signed contract and a photo ID, and scan both.",
   "Confirm the customer's phone number and address.",
   "Collect the trip fee before the visit.",
 ];
@@ -80,7 +80,7 @@ export const onedriveModule6Sims: Record<string, SimDefinition[]> = {
           ...baseItems(),
           F("root-report", "Monthly Supply Report.xlsx", "root", { modified: "October 20", size: "58 KB" }),
           D("root-photos", "Home Show Photos", "root", { modified: "October 12" }),
-          F("photo-1", "Blood Pressure Table.jpg", "root-photos", { size: "2.9 MB" }),
+          F("photo-1", "Booth Display.jpg", "root-photos", { size: "2.9 MB" }),
           F("photo-2", "Volunteer Team.jpg", "root-photos", { size: "3.4 MB" }),
         ],
       }),
@@ -115,13 +115,13 @@ export const onedriveModule6Sims: Record<string, SimDefinition[]> = {
       app: "onedrive",
       title: "Open in the app and keep AutoSave on",
       scenario:
-        "You need the desktop version of Word to finish the Check-In Procedures. Open it in the app, make sure AutoSave is on, leave Kevin a question, and put back yesterday's wording that someone replaced.",
+        "You need the desktop version of Word to finish the Showroom Procedures. Open it in the app, make sure AutoSave is on, leave Kevin a question, and put back yesterday's wording that someone replaced.",
       fileName: "OneDrive",
       minutes: 5,
       initial: work({
         items: [
           ...baseItems(),
-          F("doc-checkin", "Check-In Procedures.docx", "root", {
+          F("doc-checkin", "Showroom Procedures.docx", "root", {
             modified: "Today at 8:15 AM",
             modifiedBy: P.omar.email,
             version: "3.0",
@@ -136,8 +136,8 @@ export const onedriveModule6Sims: Record<string, SimDefinition[]> = {
       }),
       tasks: [
         {
-          instruction: "Open “Check-In Procedures.docx” in the Word app.",
-          hint: "Right-click Check-In Procedures.docx › Open › Open in app.",
+          instruction: "Open “Showroom Procedures.docx” in the Word app.",
+          hint: "Right-click Showroom Procedures.docx › Open › Open in app.",
           steps: [{ action: { kind: "command", id: "od.openApp", value: "doc-checkin" } }],
         },
         {
@@ -148,7 +148,7 @@ export const onedriveModule6Sims: Record<string, SimDefinition[]> = {
         {
           instruction: "Restore yesterday's version 2.0 from Word's title bar.",
           hint: "Select the file name in the title bar › Version History. Next to 2.0, select the ellipses (…) › Restore.",
-          steps: [on("doc-checkin", "od.restoreVersion", { version: "ck2" }, "Open Version History for Check-In Procedures.")],
+          steps: [on("doc-checkin", "od.restoreVersion", { version: "ck2" }, "Open Version History for Showroom Procedures.")],
         },
         {
           instruction: "Add a comment on “Collect the trip fee before the visit.” that @mentions Kevin Patel and asks if the card reader is fixed.",

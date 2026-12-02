@@ -987,7 +987,7 @@ export const labsWindowsSims: Record<string, SimDefinition[]> = {
         me: { name: "Maya Torres", title: "Front Desk Assistant", email: "maya.torres@harborlinebuilders.example", presence: "Available" },
         people: [
           { id: "p-rosa", name: "Rosa Delgado", title: "Office Manager", presence: "Available" },
-          { id: "p-ken", name: "Ken Watanabe", title: "Billing Subcontractor", presence: "Busy" },
+          { id: "p-ken", name: "Ken Watanabe", title: "Billing Clerk", presence: "Busy" },
         ],
         chats: [
           { id: "c-rosa", members: ["p-rosa"], messages: [{ id: "m-r1", from: "p-rosa", time: "9:40 AM", text: "Please test your headset and practice sharing a window before the staff meeting." }] },

@@ -27,7 +27,7 @@ export const module10Lessons: Lesson[] = [
           {
             type: "scenario",
             role: "You are asked to evaluate software at Harborline Builders.",
-            text: "A vendor demonstrates a scheduling app. It looks excellent. Before the practice commits, someone needs to ask where the data is stored, who supports it, what happens when the vendor is acquired, and whether it will still work after the next operating system update. Nobody at the practice currently asks those questions.",
+            text: "A vendor demonstrates a scheduling app. It looks excellent. Before the practice commits, someone needs to ask where the data is stored, who supports it, what happens when the vendor is acquired, and whether it will still work after the next operating system update. Nobody at the company currently asks those questions.",
             task: "Understand how software is built and maintained well enough to evaluate it responsibly.",
           },
           {
@@ -445,7 +445,7 @@ export const module10Lessons: Lesson[] = [
               { id: "d1", text: "Front desk workstation with JobTrack open", bucket: "clin" },
               { id: "d2", text: "Conference room workstation", bucket: "clin" },
               { id: "d3", text: "Check-in printer", bucket: "clin" },
-              { id: "d4", text: "The practice manager's laptop that moves between rooms", bucket: "staff" },
+              { id: "d4", text: "The office manager's laptop that moves between rooms", bucket: "staff" },
               { id: "d5", text: "An estimator's work tablet", bucket: "staff" },
               { id: "d6", text: "A customer's phone in the showroom", bucket: "guest" },
               { id: "d7", text: "A visiting sales rep's laptop", bucket: "guest" },
@@ -478,7 +478,7 @@ export const module10Lessons: Lesson[] = [
               "Bandwidth management is a genuine benefit but a secondary one. The primary reason is security.",
               "Correct. Untrusted devices are contained so they cannot reach job systems.",
               "Wired and wireless devices routinely share a network. That is not a technical constraint.",
-              "Segmentation does not change what the practice pays for its connection.",
+              "Segmentation does not change what the company pays for its connection.",
             ],
           },
         ],

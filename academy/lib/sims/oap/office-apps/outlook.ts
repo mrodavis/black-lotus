@@ -150,20 +150,20 @@ export const outlookSims: Record<string, SimDefinition[]> = {
           msg("m3", MONICA, "Estimate day reminder", "Please send the estimate day reminder to the Estimate Day Customers group today. Do not let customers see each other's addresses.", "2026-10-20T08:15", { to: [ME], read: true }),
         ],
         {
-          files: [{ name: "Work order Request Form.docx", size: "44 KB" }, { name: "Work order Request Form OLD.docx", size: "40 KB" }, { name: "Scan0042.pdf", size: "220 KB" }],
+          files: [{ name: "Work Order Request Form.docx", size: "44 KB" }, { name: "Work Order Request Form OLD.docx", size: "40 KB" }, { name: "Scan0042.pdf", size: "220 KB" }],
           groups: [{ id: "g1", name: "Estimate Day Customers", members: [MARIA.email, CARLOS.email, "james.whitfield@example.net", "ana.silva@example.net"] }],
         },
       ),
       tasks: [
         {
           instruction:
-            'Create a new message to Sarah Nguyen. Attach "Work order Request Form.docx", use the subject "Work order Follow-Up: Records Request for James Whitfield", and begin with "Dear Sarah Nguyen, I am writing to request the job files for James Whitfield before his November 12 procedure." Then send it.',
-          hint: "Home tab › New Email (Ctrl+N) › Message tab › Attach File › Browse This PC... › Work order Request Form.docx › Insert. Fill in To, Subject, and the text, then click Send.",
+            'Create a new message to Sarah Nguyen. Attach "Work Order Request Form.docx", use the subject "Work Order Follow-Up: Records Request for James Whitfield", and begin with "Dear Sarah Nguyen, I am writing to request the job files for James Whitfield before his November 12 procedure." Then send it.',
+          hint: "Home tab › New Email (Ctrl+N) › Message tab › Attach File › Browse This PC... › Work Order Request Form.docx › Insert. Fill in To, Subject, and the text, then click Send.",
           steps: [
             OPEN.email,
-            { action: { kind: "dialog", id: "attachFile", values: { file: "Work order Request Form.docx" } } },
+            { action: { kind: "dialog", id: "attachFile", values: { file: "Work Order Request Form.docx" } } },
             { action: { kind: "type", target: "compose.to", value: recipients(NGUYEN.email) } },
-            { action: { kind: "type", target: "compose.subject", value: "Work order Follow-Up: Records Request for James Whitfield" } },
+            { action: { kind: "type", target: "compose.subject", value: "Work Order Follow-Up: Records Request for James Whitfield" } },
             mentions("compose.body", "Dear Sarah Nguyen, I am writing to request the job files for James Whitfield before his November 12 procedure.", ["Dear Sarah Nguyen", "job files", "November 12"]),
             { action: { kind: "command", id: "compose.send" } },
           ],

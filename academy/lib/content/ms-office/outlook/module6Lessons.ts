@@ -235,7 +235,7 @@ export const outlookModule6Lessons: Lesson[] = [
             items: [
               "Everyone sees the same messages, so read, flag and file with the team in mind: a flag tells teammates something still needs action.",
               "Agree on simple rules, such as \"whoever replies files the message\" or a category for each person.",
-              "Customer messages in a shared mailbox follow the same privacy rules as any practice email: answer only what's needed and keep health details out of subject lines.",
+              "Customer messages in a shared mailbox follow the same privacy rules as any work email: answer only what's needed and keep private details out of subject lines.",
             ],
           },
           {
@@ -315,7 +315,7 @@ export const outlookModule6Lessons: Lesson[] = [
           },
           {
             type: "paragraph",
-            text: "Phishing messages pretend to come from someone you trust to get you to click a link, open an attachment, or type a password. Construction offices are common targets because they handle health and payment information, and front desk staff open messages from strangers all day.",
+            text: "Phishing messages pretend to come from someone you trust to get you to click a link, open an attachment, or type a password. Construction offices are common targets because they handle payment information and large deposits, and front desk staff open messages from strangers all day.",
           },
           {
             type: "table",
@@ -449,12 +449,12 @@ export const outlookModule6Lessons: Lesson[] = [
           {
             type: "scenario",
             role: "You send internal reports and notices from the Harborline front desk.",
-            text: "Keisha needs the October billing report, which lists customer account balances. The new staff parking map goes to the front desk team, including Omar, who uses a screen reader. Raj Patel must see a Friday schedule change.",
-            task: "Protect the report, make the map usable for everyone, and confirm Raj Patel reads the change.",
+            text: "Keisha needs the October billing report, which lists customer account balances. The new staff parking map goes to the front desk team, including Omar, who uses a screen reader. Anita Patel must see a Friday schedule change.",
+            task: "Protect the report, make the map usable for everyone, and confirm Anita Patel reads the change.",
           },
           {
             type: "paragraph",
-            text: "Under the HIPAA Privacy Rule, health care estimators may email customers and others about health information, but they must use reasonable safeguards. Email isn't forbidden; carelessness is. Your practice decides which tools to use. Follow its policy, send only the minimum information needed, and double-check every recipient.",
+            text: "No law bans emailing customer information, but New York's SHIELD Act expects any business that holds New Yorkers' private information, such as account or card numbers, to use reasonable safeguards. Email isn't forbidden; carelessness is. Your company decides which tools to use. Follow its policy, send only the minimum information needed, and double-check every recipient.",
           },
           {
             type: "list",
@@ -529,11 +529,11 @@ export const outlookModule6Lessons: Lesson[] = [
         blocks: [
           {
             type: "knowledge-check",
-            question: "Does the HIPAA Privacy Rule forbid sending health information by email?",
-            options: ["Yes, always", "No, but estimators must use reasonable safeguards and follow their policies", "Only on weekends", "Only for attachments"],
+            question: "Does New York's SHIELD Act forbid emailing customer information?",
+            options: ["Yes, always", "No, but businesses must use reasonable safeguards and follow their policies", "Only on weekends", "Only for attachments"],
             correctIndex: 1,
-            explanation: "HHS says email is allowed with reasonable safeguards. Follow your practice's policy on encryption and what to send.",
-            optionRationales: ["Email isn't forbidden.", "Correct.", "Days of the week don't matter.", "The rule isn't about attachments specifically."],
+            explanation: "The law expects reasonable safeguards, not a ban on email. Follow your company's policy on encryption and what to send.",
+            optionRationales: ["Email isn't forbidden.", "Correct.", "Days of the week don't matter.", "The law isn't about attachments specifically."],
           },
           {
             type: "knowledge-check",

@@ -413,7 +413,7 @@ export const excelModule1Lessons: Lesson[] = [
   objectives: [
     "Create workbooks from blank files and from templates",
     "Open, pin, and manage recent workbooks",
-    "Recognize the risks of opening workbooks from outside the practice",
+    "Recognize the risks of opening workbooks from outside the company",
     "Explain what CSV files lose compared with .xlsx",
   ],
   duration: "12 min",
@@ -434,7 +434,7 @@ export const excelModule1Lessons: Lesson[] = [
          {
            type: "scenario",
            role: "You process vendor invoices at Harborline Builders.",
-           text: "A supplier emails a price list as an .xlsm file. Excel opens it in Protected View with a yellow bar offering to enable content. Clicking that button on a file from outside the practice is one of the most common ways an organization gets compromised.",
+           text: "A supplier emails a price list as an .xlsm file. Excel opens it in Protected View with a yellow bar offering to enable content. Clicking that button on a file from outside the company is one of the most common ways an organization gets compromised.",
            task: "Know what Protected View is protecting you from, and what the different file types mean.",
          },
          {
@@ -668,7 +668,7 @@ export const excelModule1Lessons: Lesson[] = [
        blocks: [
          {
            type: "scenario",
-           role: "You report supply spending to the practice manager at Harborline Builders.",
+           role: "You report supply spending to the office manager at Harborline Builders.",
            text: "You email the quarterly summary as an .xlsx. It also contains a hidden sheet with staff salary assumptions, a filtered-out set of rows, and the vendor's confidential pricing. All of it travels with the file, and the recipient can unhide it in two clicks.",
            task: "Understand what actually leaves with a workbook, and choose a format that shares only what you intend.",
          },
@@ -683,7 +683,7 @@ export const excelModule1Lessons: Lesson[] = [
          {
            type: "worked-example",
            title: "Sending a quarterly summary safely",
-           task: "Share the supply spending summary with the practice manager without exposing hidden sheets, source pricing, or underlying formulas.",
+           task: "Share the supply spending summary with the office manager without exposing hidden sheets, source pricing, or underlying formulas.",
            steps: [
              {
                move: "Run File > Info > Check for Issues > Inspect Document.",

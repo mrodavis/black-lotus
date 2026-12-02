@@ -187,7 +187,7 @@ ORDER BY LastName ASC;`,
           {
             type: "scenario",
             role: "You support reporting at Harborline Builders.",
-            text: "The practice manager wants supply usage by month. You build a query for January. Then February. By June you have six nearly identical queries in the Navigation Pane, differing only in a date, and each one is a thing that can fall out of date independently of the others.",
+            text: "The office manager wants supply usage by month. You build a query for January. Then February. By June you have six nearly identical queries in the Navigation Pane, differing only in a date, and each one is a thing that can fall out of date independently of the others.",
             task: "Build one query that asks which month you want, rather than one query per month.",
           },
           {

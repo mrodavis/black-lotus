@@ -27,7 +27,7 @@ function syncItems(): OdItem[] {
   return [
     ...baseItems().map((i) => (i.id === "f-training" ? { ...i, sync: "local" as const } : i)),
     F("training-video1", "Phone System Training.mp4", "f-training", { size: "212 MB", sync: "local", modified: "September 12" }),
-    F("training-video2", "HIPAA Basics Training.mp4", "f-training", { size: "348 MB", sync: "local", modified: "September 12" }),
+    F("training-video2", "OSHA Fall Protection Training.mp4", "f-training", { size: "348 MB", sync: "local", modified: "September 12" }),
   ];
 }
 
@@ -177,9 +177,9 @@ export const onedriveModule5Sims: Record<string, SimDefinition[]> = {
     {
       id: "onedrive-m5-backup-1",
       app: "onedrive",
-      title: "Back up the check-in PC's folders",
+      title: "Back up the front desk PC's folders",
       scenario:
-        "The new check-in computer at Harborline has files on its desktop and in Documents. Back those two folders up to OneDrive (leave Pictures alone), then confirm the desktop is now in OneDrive.",
+        "The new front desk computer at Harborline has files on its desktop and in Documents. Back those two folders up to OneDrive (leave Pictures alone), then confirm the desktop is now in OneDrive.",
       fileName: "File Explorer",
       minutes: 4,
       initial: work({ surface: "explorer", items: baseItems(), pc: pcBase() }),

@@ -17,10 +17,10 @@ export default function CertificationPage() {
         </p>
       </div>
 
-      {/* Microsoft Office Subcontractor */}
+      {/* Microsoft Office Specialist */}
       <div className="mb-12">
         <SectionHeader
-          title="Microsoft Office Subcontractor (MOS)"
+          title="Microsoft Office Specialist (MOS)"
           description="Industry-standard certification for Microsoft Office proficiency."
         />
 

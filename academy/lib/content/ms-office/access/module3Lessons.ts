@@ -20,7 +20,7 @@ export const accessModule3Lessons: Lesson[] = [
         blocks: [
           {
             type: "scenario",
-            role: "You answer questions from the practice manager at Harborline Builders.",
+            role: "You answer questions from the office manager at Harborline Builders.",
             text: "'Which supplies are below reorder level?' 'Which customers saw Denise Okafor last month?' 'What did we spend by category?' Each is a question about data you already hold. Scrolling the tables to answer them by eye is slow and gets a different answer each time.",
             task: "Build queries that answer a question correctly every time they run.",
           },

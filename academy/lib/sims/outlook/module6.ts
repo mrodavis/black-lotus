@@ -204,8 +204,8 @@ export const outlookModule6Sims: Record<string, SimDefinition[]> = {
       initial: harborline([
         msg("m1", FAKE_IT, "Action required: your mailbox is full", "Your mailbox has exceeded its limit. Verify your password within 24 hours or your account will be closed: [Verify now](http://harborline-help.example.net/verify)", "2026-10-20T08:50", { to: [ME], external: true }),
         msg("m2", PROMO, "You've been selected for a FREE gift card", "Claim your reward today. Limited time only!", "2026-10-20T08:10", { to: [ME], external: true }),
-        msg("m3", BLAST, "Huge savings on exam gloves!!!", "Third message this week. Order now.", "2026-10-20T07:30", { to: [ME], external: true }),
-        msg("m4", IMAGING, "Appointment confirmation: Rewiring job", "We have scheduled the referred customer for Friday at 1:15 PM.", "2026-10-19T16:40", { to: [ME], external: true, folder: "junk" }),
+        msg("m3", BLAST, "Huge savings on work gloves!!!", "Third message this week. Order now.", "2026-10-20T07:30", { to: [ME], external: true }),
+        msg("m4", IMAGING, "Appointment confirmation: Rewiring job", "We have scheduled the rewiring job for Friday at 1:15 PM.", "2026-10-19T16:40", { to: [ME], external: true, folder: "junk" }),
         msg("m5", DENISE, "Front desk coverage this week", "Thanks for covering the front desk inbox this week.", "2026-10-20T07:00", { to: [ME] }),
       ]),
       tasks: [
@@ -263,9 +263,9 @@ export const outlookModule6Sims: Record<string, SimDefinition[]> = {
           steps: [{ action: { kind: "command", id: "junk.blockAddress", value: BLAST.email }, alt: [{ kind: "command", id: "home.junk", value: "Block Sender" }] }],
         },
         {
-          instruction: "Raj Patel's message went to Junk Email. Mark it as not junk.",
+          instruction: "Anita Patel's message went to Junk Email. Mark it as not junk.",
           hint: "Junk Email › select the message › Not junk.",
-          steps: [{ action: { kind: "command", id: "home.junk", value: "Not Junk" }, requires: { selection: "msg:m4" }, selectHint: "Open Junk Email and select Raj Patel's message first." }],
+          steps: [{ action: { kind: "command", id: "home.junk", value: "Not Junk" }, requires: { selection: "msg:m4" }, selectHint: "Open Junk Email and select Anita Patel's message first." }],
         },
       ],
     },
@@ -277,7 +277,7 @@ export const outlookModule6Sims: Record<string, SimDefinition[]> = {
       app: "outlook-new",
       title: "Protect sensitive mail and make it accessible",
       scenario:
-        "Keisha needs the October billing report, which lists customer account balances. Denise wants the new staff parking map sent to the front desk team, including Omar, who uses a screen reader. And Raj Patel asked you to confirm she reads the schedule change.",
+        "Keisha needs the October billing report, which lists customer account balances. Denise wants the new staff parking map sent to the front desk team, including Omar, who uses a screen reader. And Anita Patel asked you to confirm she reads the schedule change.",
       fileName: "Inbox",
       minutes: 9,
       initial: harborline(morningMail().slice(0, 3), {
@@ -317,8 +317,8 @@ export const outlookModule6Sims: Record<string, SimDefinition[]> = {
           ],
         },
         {
-          instruction: 'Send Raj Patel a message with the subject "Estimate day schedule change Friday" and request a read receipt.',
-          hint: "New mail › Options tab › Request a read receipt. Then To: Raj Patel, the subject, and Send.",
+          instruction: 'Send Anita Patel a message with the subject "Estimate day schedule change Friday" and request a read receipt.',
+          hint: "New mail › Options tab › Request a read receipt. Then To: Anita Patel, the subject, and Send.",
           steps: [
             NEW_MAIL,
             { action: { kind: "command", id: "options.readReceipt" } },
@@ -372,7 +372,7 @@ export const outlookModule6Sims: Record<string, SimDefinition[]> = {
           ],
         },
         {
-          instruction: 'Send Raj Patel a message with the subject "Paint room check moved to 4:00 PM", marked high importance, with a read receipt requested.',
+          instruction: 'Send Anita Patel a message with the subject "Paint room check moved to 4:00 PM", marked high importance, with a read receipt requested.',
           hint: "New mail › Options tab › High importance and Request a read receipt › To › subject › Send.",
           steps: [
             NEW_MAIL,
@@ -402,12 +402,12 @@ export const outlookModule6Sims: Record<string, SimDefinition[]> = {
             "m1",
             DENISE,
             "RE: Saturday estimate day plan (11 messages)",
-            "Final plan after everyone's replies:\n\n- Doors open at 8:00 AM; staff arrive by 7:30 AM.\n- Luis and Priya give the vaccines; Omar runs check-in.\n- Taylor brings the sign-in sheets and handouts.\n- Raj Patel is on call by phone.\n- Parking: staff use the Elm Street lot.\n\nDenise",
+            "Final plan after everyone's replies:\n\n- Doors open at 8:00 AM; staff arrive by 7:30 AM.\n- Luis and Priya write the estimates; Omar runs the sign-in table.\n- Taylor brings the sign-in sheets and handouts.\n- Anita Patel is on call by phone.\n- Parking: staff use the Elm Street lot.\n\nDenise",
             "2026-10-20T08:45",
             {
               to: [ME, OMAR, PRIYA],
               summary:
-                "Denise confirmed the estimate day plan: staff arrive by 7:30 AM and doors open at 8:00 AM. Luis and Priya give vaccines, Omar runs check-in, and you bring the sign-in sheets and handouts. Raj Patel is on call, and staff park in the Elm Street lot.",
+                "Denise confirmed the estimate day plan: staff arrive by 7:30 AM and doors open at 8:00 AM. Luis and Priya write estimates, Omar runs the sign-in table, and you bring the sign-in sheets and handouts. Anita Patel is on call, and staff park in the Elm Street lot.",
             },
           ),
           ...morningMail().slice(1, 4),
@@ -415,7 +415,7 @@ export const outlookModule6Sims: Record<string, SimDefinition[]> = {
         {
           copilot: true,
           copilotDraft:
-            "Hi everyone,\n\nA quick reminder about Saturday's estimate day: please arrive by 7:30 AM so we're ready when doors open at 8:00 AM. Staff parking is in the Elm Street lot.\n\nThank you for helping our customers stay healthy this season!\n\nTaylor",
+            "Hi everyone,\n\nA quick reminder about Saturday's estimate day: please arrive by 7:30 AM so we're ready when doors open at 8:00 AM. Staff parking is in the Elm Street lot.\n\nThank you for helping our customers get ready for winter!\n\nTaylor",
         },
       ),
       tasks: [

@@ -79,7 +79,7 @@ export const outlookSlides: Record<string, { src: string; alt: string }[]> = {
     { src: "/images/ms-office/outlook/module-3/folders-archive/slide-03.jpg", alt: "Steps to create folders and subfolders" },
     { src: "/images/ms-office/outlook/module-3/folders-archive/slide-04.jpg", alt: "Ways to move messages: Move to, drag, and moving several at once" },
     { src: "/images/ms-office/outlook/module-3/folders-archive/slide-05.jpg", alt: "Favorites keep busy folders at the top; Archive keeps finished mail searchable" },
-    { src: "/images/ms-office/outlook/module-3/folders-archive/slide-06.jpg", alt: "Takeaway: keep practice email in the practice mailbox" },
+    { src: "/images/ms-office/outlook/module-3/folders-archive/slide-06.jpg", alt: "Takeaway: keep work email in the company mailbox" },
     { src: "/images/ms-office/outlook/module-3/folders-archive/slide-07.jpg", alt: "Knowledge check on subfolders and what stays in the Inbox" },
   ],
   "module-3/categories-flags": [
@@ -210,12 +210,12 @@ export const outlookSlides: Record<string, { src: string; alt: string }[]> = {
   ],
   "module-6/protect-accessible": [
     { src: "/images/ms-office/outlook/module-6/protect-accessible/slide-01.jpg", alt: "Title slide: Protected and accessible messages" },
-    { src: "/images/ms-office/outlook/module-6/protect-accessible/slide-02.jpg", alt: "Health information in email: safeguards, policy, minimum necessary, recipients" },
+    { src: "/images/ms-office/outlook/module-6/protect-accessible/slide-02.jpg", alt: "Customer information in email: safeguards, policy, minimum necessary, recipients" },
     { src: "/images/ms-office/outlook/module-6/protect-accessible/slide-03.jpg", alt: "Sensitivity labels compared with encryption" },
     { src: "/images/ms-office/outlook/module-6/protect-accessible/slide-04.jpg", alt: "Accessible message checklist: alt text, link text, structure, color" },
     { src: "/images/ms-office/outlook/module-6/protect-accessible/slide-05.jpg", alt: "Check accessibility and use read receipts with care" },
     { src: "/images/ms-office/outlook/module-6/protect-accessible/slide-06.jpg", alt: "Takeaway: protect what's sensitive and send only what's needed" },
-    { src: "/images/ms-office/outlook/module-6/protect-accessible/slide-07.jpg", alt: "Knowledge check on HIPAA email and sensitivity labels" },
+    { src: "/images/ms-office/outlook/module-6/protect-accessible/slide-07.jpg", alt: "Knowledge check on customer information in email and sensitivity labels" },
   ],
   "module-6/copilot-mobile": [
     { src: "/images/ms-office/outlook/module-6/copilot-mobile/slide-01.jpg", alt: "Title slide: Copilot and other devices" },

@@ -145,7 +145,7 @@ export const module2Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "The practice manager at Harborline Builders needs three things from the appointment spreadsheet before her 2 PM meeting: all appointments for Karen Walsh this month sorted by date, all customers with a BlueCross insurance plan, and the number of new customer appointments in April. Without knowing how to sort, filter, and use basic Excel functions, each of these takes 10 minutes of manual scanning. With the right skills, all three take under 60 seconds.",
+            text: "The office manager at Harborline Builders needs three things from the appointment spreadsheet before her 2 PM meeting: all appointments for Karen Walsh this month sorted by date, all customers with a BlueCross insurance plan, and the number of new customer appointments in April. Without knowing how to sort, filter, and use basic Excel functions, each of these takes 10 minutes of manual scanning. With the right skills, all three take under 60 seconds.",
           },
         ],
       },
@@ -218,7 +218,7 @@ export const module2Lessons: Lesson[] = [
         blocks: [
           {
             type: "tip",
-            text: "AI Task: Ask ChatGPT — 'Create a step-by-step guide for a construction office assistant on how to use Excel's sort and filter features to answer these specific questions from a practice manager: (1) How many new customer appointments did each estimator have this month? (2) Which customers have a BlueCross insurance plan and an appointment next week? (3) What is the chronological order of all appointments on May 20? Provide exact steps for each question.' Follow each set of steps on your practice spreadsheet.",
+            text: "AI Task: Ask ChatGPT — 'Create a step-by-step guide for a construction office assistant on how to use Excel's sort and filter features to answer these specific questions from a office manager: (1) How many new customer appointments did each estimator have this month? (2) Which customers have a BlueCross insurance plan and an appointment next week? (3) What is the chronological order of all appointments on May 20? Provide exact steps for each question.' Follow each set of steps on your practice spreadsheet.",
           },
         ],
       },
@@ -257,7 +257,7 @@ export const module2Lessons: Lesson[] = [
       {
         type: "callout",
         variant: "success",
-        text: "Deliverable: Submit your four screenshots to your instructor. These exercises confirm you can answer the most common practice manager data questions in under 60 seconds — a key productivity skill for any data-facing role in a construction office.",
+        text: "Deliverable: Submit your four screenshots to your instructor. These exercises confirm you can answer the most common office manager data questions in under 60 seconds — a key productivity skill for any data-facing role in a construction office.",
       },
     ],
   },
@@ -420,7 +420,7 @@ export const module2Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "The practice manager at Harborline Builders needs a monthly appointment report every first Monday. It should show: total appointments by estimator, total appointments by visit type, a breakdown by insurance plan, and a line chart of daily appointment volume for the month. She does not want to see raw data — she wants a clean, readable one-page summary she can bring to the estimators' meeting. This lesson teaches you to build exactly that.",
+            text: "The office manager at Harborline Builders needs a monthly appointment report every first Monday. It should show: total appointments by estimator, total appointments by visit type, a breakdown by insurance plan, and a line chart of daily appointment volume for the month. She does not want to see raw data — she wants a clean, readable one-page summary she can bring to the estimators' meeting. This lesson teaches you to build exactly that.",
           },
         ],
       },
@@ -532,7 +532,7 @@ export const module2Lessons: Lesson[] = [
       {
         type: "callout",
         variant: "success",
-        text: "Deliverable: Submit your Excel workbook (all sheets), your four screenshots, and your print preview screenshot to your instructor. The monthly report will be evaluated for correct PivotTable data, a professional chart with title, and a print-ready layout. This is the exact deliverable a practice manager would expect on the first Monday of every month.",
+        text: "Deliverable: Submit your Excel workbook (all sheets), your four screenshots, and your print preview screenshot to your instructor. The monthly report will be evaluated for correct PivotTable data, a professional chart with title, and a print-ready layout. This is the exact deliverable a office manager would expect on the first Monday of every month.",
       },
     ],
   },

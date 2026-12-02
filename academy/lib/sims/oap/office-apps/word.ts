@@ -83,7 +83,7 @@ export const wordSims: Record<string, SimDefinition[]> = {
       app: "word",
       title: "Find your way around Word on your first morning",
       scenario:
-        "It is your first morning at Harborline Builders. Renee Alvarez, the practice manager, left a task list open on your computer. Work through it: start a new document, look at it in each view, and save it in the two formats the office uses.",
+        "It is your first morning at Harborline Builders. Renee Alvarez, the office manager, left a task list open on your computer. Work through it: start a new document, look at it in each view, and save it in the two formats the office uses.",
       fileName: "Morning Task List.docx",
       minutes: 5,
       initial: {
@@ -985,10 +985,10 @@ export const wordSims: Record<string, SimDefinition[]> = {
           { id: "p3", kind: "pageBreak" },
           { id: "p4", text: "" },
           { id: "p5", kind: "pageBreak" },
-          { id: "p6", style: "Heading 1", text: "Customer Check-In Procedures" },
+          { id: "p6", style: "Heading 1", text: "Customer Showroom Procedures" },
           { id: "p7", text: "Greet each customer within 30 seconds of arrival, confirm their name and date of birth, and check that their address and insurance are current." },
           { id: "p8", style: "Heading 2", text: "Verifying Insurance" },
-          { id: "p9", text: "Verify coverage in the practice management system before the customer is roomed. If coverage is inactive, ask the customer to speak with billing." },
+          { id: "p9", text: "Verify coverage in the job management system before the customer is roomed. If coverage is inactive, ask the customer to speak with billing." },
           { id: "p10", style: "Heading 1", text: "Phone Calls" },
           { id: "p11", text: "Answer by the third ring with the company name and your first name. Never leave test results or a diagnosis in a voicemail." },
           { id: "p12", style: "Heading 1", text: "Records Management" },
@@ -1130,7 +1130,7 @@ export const wordSims: Record<string, SimDefinition[]> = {
             id: "p12",
             runs: [
               { text: "Questions about this policy go to the " },
-              { text: "practice manager", del: true },
+              { text: "office manager", del: true },
               { text: "compliance officer", ins: true },
               { text: ", Victor Osei, at extension 215." },
             ],

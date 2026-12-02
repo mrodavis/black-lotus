@@ -9,7 +9,7 @@ export const excelModule7Sims: Record<string, SimDefinition[]> = {
       app: "excel",
       title: "Make the spending PivotTable easy to explore",
       scenario:
-        "The practice manager wants to look at one department or vendor at a time without learning the PivotTable field list. Add a report filter, a slicer, a percentage view and a PivotChart.",
+        "The office manager wants to look at one department or vendor at a time without learning the PivotTable field list. Add a report filter, a slicer, a percentage view and a PivotChart.",
       fileName: "Spending Dashboard.xlsx",
       minutes: 6,
       initial: {

@@ -77,7 +77,7 @@ export const introDatabaseModules: IntroDatabaseModule[] = [
       "How to define relationships between tables using primary and foreign keys",
     ],
     scenario:
-      "The practice manager at Harborline Builders decides that customer and billing data has grown too complex for spreadsheets and needs to move to a proper database. You are asked to help set up the initial tables in Microsoft Access for customer records and appointment tracking, and to link them together so that each appointment record automatically connects to the correct customer.",
+      "The office manager at Harborline Builders decides that customer and billing data has grown too complex for spreadsheets and needs to move to a proper database. You are asked to help set up the initial tables in Microsoft Access for customer records and appointment tracking, and to link them together so that each appointment record automatically connects to the correct customer.",
   },
   {
     moduleNumber: 4,
@@ -96,7 +96,7 @@ export const introDatabaseModules: IntroDatabaseModule[] = [
       "How to export Access data to Excel or PDF for distribution",
     ],
     scenario:
-      "The billing manager at Harborline Builders needs three things: a query that shows all customers who had appointments in April but have not yet been billed, a data entry form for front desk staff that prevents data errors during customer registration, and a monthly appointment report formatted for the practice manager's review. You will build all three.",
+      "The billing manager at Harborline Builders needs three things: a query that shows all customers who had appointments in April but have not yet been billed, a data entry form for front desk staff that prevents data errors during customer registration, and a monthly appointment report formatted for the office manager's review. You will build all three.",
   },
   {
     moduleNumber: 5,
@@ -115,7 +115,7 @@ export const introDatabaseModules: IntroDatabaseModule[] = [
       "How to build a complete, practical data management system for an office",
     ],
     scenario:
-      "After six months of using the new database system at Harborline Builders, three problems have emerged: staff keep entering dates in different formats, a database file was lost when a workstation crashed, and the practice manager needs to know how long to keep billing records before archiving them. This module gives you the tools and knowledge to solve all three.",
+      "After six months of using the new database system at Harborline Builders, three problems have emerged: staff keep entering dates in different formats, a database file was lost when a workstation crashed, and the office manager needs to know how long to keep billing records before archiving them. This module gives you the tools and knowledge to solve all three.",
   },
 
   {
@@ -155,7 +155,7 @@ export const introDatabaseModules: IntroDatabaseModule[] = [
       "Place group and report totals in the correct sections",
     ],
     scenario:
-      "The practice manager wants supply spending shown as departments down the side and months across the top, and last year's records moved into an archive because the active table has grown slow. Both jobs need query types that go beyond SELECT — and one of them permanently deletes data.",
+      "The office manager wants supply spending shown as departments down the side and months across the top, and last year's records moved into an archive because the active table has grown slow. Both jobs need query types that go beyond SELECT — and one of them permanently deletes data.",
   },
 
   {

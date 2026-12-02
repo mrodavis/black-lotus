@@ -55,31 +55,31 @@ export const onedriveModule3Sims: Record<string, SimDefinition[]> = {
         items: [
           ...baseItems(),
           D("f-workorders", "Work Orders", "root", { modified: "October 20" }),
-          F("ref-packet", "Work order Packet - Customer 10482.pdf", "f-workorders", { modified: "October 20", size: "1.6 MB" }),
-          F("ref-letter", "Work order Letter - Customer 10482.docx", "f-workorders", { modified: "October 20", size: "34 KB", text: ["Work order Letter", "Customer 10482 is referred for a panel upgrade of the left knee.", "Clinical notes are attached."] }),
-          F("ref-labs", "Lab Results Summary - Customer 20931.pdf", "f-workorders", { modified: "October 17", size: "220 KB", links: [{ id: "l-anyone", scope: "Anyone", perm: "Can view" }] }),
+          F("ref-packet", "Work Order Packet - Customer 10482.pdf", "f-workorders", { modified: "October 20", size: "1.6 MB" }),
+          F("ref-letter", "Work Order Letter - Customer 10482.docx", "f-workorders", { modified: "October 20", size: "34 KB", text: ["Work Order Letter", "Customer 10482 needs a 200-amp panel upgrade.", "Site photos are attached."] }),
+          F("ref-labs", "Inspection Results Summary - Customer 20931.pdf", "f-workorders", { modified: "October 17", size: "220 KB", links: [{ id: "l-anyone", scope: "Anyone", perm: "Can view" }] }),
         ],
       }),
       tasks: [
         {
-          instruction: "Share “Work order Packet - Customer 10482.pdf” with only scheduling@riversideelectric.example, view-only.",
+          instruction: "Share “Work Order Packet - Customer 10482.pdf” with only scheduling@riversideelectric.example, view-only.",
           hint: "Select the work order packet › Share. Type scheduling@riversideelectric.example and press Enter, choose Can view, then Send.",
-          steps: [on("ref-packet", "od.share", { people: P.riverside.email, permission: "Can view" }, "Share Work order Packet - Customer 10482.pdf.")],
+          steps: [on("ref-packet", "od.share", { people: P.riverside.email, permission: "Can view" }, "Share Work Order Packet - Customer 10482.pdf.")],
         },
         {
-          instruction: "Share “Work order Letter - Customer 10482.docx” with Priya Shah so she can edit it.",
+          instruction: "Share “Work Order Letter - Customer 10482.docx” with Priya Shah so she can edit it.",
           hint: "Select the work order letter › Share. Add Priya Shah, keep Can edit, then Send.",
-          steps: [on("ref-letter", "od.share", { people: P.shah.email, permission: "Can edit" }, "Share Work order Letter - Customer 10482.docx.")],
+          steps: [on("ref-letter", "od.share", { people: P.shah.email, permission: "Can edit" }, "Share Work Order Letter - Customer 10482.docx.")],
         },
         {
-          instruction: "Remove the Anyone link from “Lab Results Summary - Customer 20931.pdf”.",
+          instruction: "Remove the Anyone link from “Inspection Results Summary - Customer 20931.pdf”.",
           hint: "Right-click the inspection results summary › Manage access › Links tab. Select Remove link (trash can), then Remove.",
           steps: [on("ref-labs", "od.removeLink", { link: "l-anyone" }, "Open Manage access for the inspection results summary.")],
         },
         {
           instruction: "Copy a view-only link to the inspection results summary that works only for Priya Shah.",
           hint: "Select the inspection results summary › Share. Type Priya Shah in the box (don't select Send). Select the gear, choose People you choose, set Can view, Apply, then Copy.",
-          steps: [on("ref-labs", "od.link", { scope: "People you choose", permission: "Can view", people: P.shah.email }, "Copy a link to Lab Results Summary - Customer 20931.pdf.")],
+          steps: [on("ref-labs", "od.link", { scope: "People you choose", permission: "Can view", people: P.shah.email }, "Copy a link to Inspection Results Summary - Customer 20931.pdf.")],
         },
       ],
     },
@@ -140,23 +140,23 @@ export const onedriveModule3Sims: Record<string, SimDefinition[]> = {
     {
       id: "onedrive-m3-coauthoring-1",
       app: "onedrive",
-      title: "Co-author the check-in procedures",
+      title: "Co-author the showroom procedures",
       scenario:
-        "The front desk team is updating the Check-In Procedures together. Maria is editing right now, Kevin left a question in a comment, and Tasha finished her part. Work in the document with them instead of trading copies by email.",
+        "The front desk team is updating the Showroom Procedures together. Maria is editing right now, Kevin left a question in a comment, and Tasha finished her part. Work in the document with them instead of trading copies by email.",
       fileName: "OneDrive",
       minutes: 6,
       initial: work({
         items: [
           ...baseItems(),
-          F("doc-checkin", "Check-In Procedures.docx", "root", {
+          F("doc-checkin", "Showroom Procedures.docx", "root", {
             modified: "A few minutes ago",
             modifiedBy: P.maria.email,
             access: [{ email: P.maria.email, perm: "Can edit" }, { email: P.kevin.email, perm: "Can edit" }, { email: P.tasha.email, perm: "Can edit" }],
             text: [
-              "Check-In Procedures",
+              "Showroom Procedures",
               "Greet every customer within one minute of arrival.",
-              "Ask the customer to confirm their full name and date of birth.",
-              "Ask for the signed contract and a photo ID, and scan both sides of the card.",
+              "Ask the customer to confirm their full name and project.",
+              "Ask for the signed contract and a photo ID, and scan both.",
               "Confirm the customer's phone number and address.",
               "Collect the trip fee before the visit.",
             ],
@@ -170,8 +170,8 @@ export const onedriveModule3Sims: Record<string, SimDefinition[]> = {
       }),
       tasks: [
         {
-          instruction: "Open “Check-In Procedures.docx” in Word for the web.",
-          hint: "Select the file name Check-In Procedures.docx.",
+          instruction: "Open “Showroom Procedures.docx” in Word for the web.",
+          hint: "Select the file name Showroom Procedures.docx.",
           steps: [openFile("doc-checkin")],
         },
         {

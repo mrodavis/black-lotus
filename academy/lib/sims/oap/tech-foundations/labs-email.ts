@@ -12,7 +12,7 @@ import { DENISE, KEISHA, METRO, NEWS, OMAR, PATEL, harborline } from "@/lib/sims
 
 const ME = person("Jordan Rivera", "jordan.rivera@harborline.example");
 const REYES = person("Carlos Reyes", "carlos.reyes@example.net");
-const CLAIMS = METRO; // claims@metrohealthplan.example.com
+const CLAIMS = METRO; // claims@metropm.example.com
 const VENDOR = person("BrightPath Building Supply", "orders@brightpathsupply.example.com");
 const CLINICAL = person("Harborline Field Staff", "clinical@harborline.example");
 const RIVERSIDE = person("Riverside Family Practice", "records@riversidefamily.example.com");
@@ -97,7 +97,7 @@ export const labsEmailSims: Record<string, SimDefinition[]> = {
         },
         {
           instruction:
-            'Insurance follow-up: email Metro Property Management Claims (claims@metrohealthplan.example.com) about claim "BR-4892", which hasn\'t been processed. Put the claim number in the subject and ask for a status update in the message.',
+            'Insurance follow-up: email Metro Property Management Claims (claims@metropm.example.com) about claim "BR-4892", which hasn\'t been processed. Put the claim number in the subject and ask for a status update in the message.',
           hint: "New mail › To › a specific subject such as Status Request: Claim BR-4892 › state your purpose in the first sentence › Send.",
           steps: [NEW_MAIL, { action: { kind: "type", target: "compose.to", value: recipients(CLAIMS.email) } }, subjectHas("BR-4892"), bodyHas("status update"), SEND],
         },
@@ -138,7 +138,7 @@ export const labsEmailSims: Record<string, SimDefinition[]> = {
           msg("m1", CLAIMS, "Claim 48213 processed", "Claim 48213 has been processed.", "2026-10-20T08:20", { to: [ME], external: true }),
           msg("m2", PATEL, "Call back the electrical subcontractor", "Please call Riverside Electric back today about Thursday's panel upgrade slot.", "2026-10-20T08:05", { to: [ME] }),
           msg("m3", NEWS, "This week: 5 ways to shorten customer wait times", "Contractor Office Weekly.", "2026-10-20T06:00", { to: [ME], external: true }),
-          msg("m4", KEISHA, "TripFee list for October", "Can you check the trip fee list against the schedule this week?", "2026-10-19T15:00", { to: [ME] }),
+          msg("m4", KEISHA, "Trip fee list for October", "Can you check the trip fee list against the schedule this week?", "2026-10-19T15:00", { to: [ME] }),
           msg("m5", CLAIMS, "Claim 48190 needs more information", "Claim 48190 is pending.", "2026-10-19T13:10", { to: [ME], external: true }),
         ],
         {
@@ -160,7 +160,7 @@ export const labsEmailSims: Record<string, SimDefinition[]> = {
         { instruction: 'Create a folder named "Work Orders".', hint: "Create new folder › Work Orders › Enter.", steps: [root("Work Orders")] },
         { instruction: 'Create a folder named "@Action".', hint: "Create new folder › @Action › Enter. The @ sign sorts it near the top.", steps: [root("@Action")] },
         {
-          instruction: 'Create a rule named "Metro claims": messages from claims@metrohealthplan.example.com move to the Metro Property Management folder.',
+          instruction: 'Create a rule named "Metro claims": messages from claims@metropm.example.com move to the Metro Property Management folder.',
           hint: "Settings › Mail › Rules › Add new rule. Name it, choose From and type the address, choose Move to › Metro Property Management, and select Save.",
           steps: [
             {
@@ -178,7 +178,7 @@ export const labsEmailSims: Record<string, SimDefinition[]> = {
           steps: [{ action: { kind: "dialog", id: "createRuleQuick", values: { folder: "Reference" } }, requires: { selection: "msg:m3" }, selectHint: "Select the Contractor Office Weekly message first." }],
         },
         {
-          instruction: 'Flag Raj Patel\'s "Call back the electrical subcontractor" for today and Keisha\'s "TripFee list for October" for this week.',
+          instruction: 'Flag Raj Patel\'s "Call back the electrical subcontractor" for today and Keisha\'s "Trip fee list for October" for this week.',
           hint: "Select each message › the arrow next to Flag / Unflag (or right-click › Flag) and choose today for Raj Patel's message and this week for Keisha's.",
           steps: [
             { action: { kind: "command", id: "item.followUp", value: "Today" }, requires: { selection: "msg:m2" }, selectHint: "Select Raj Patel's message first." },

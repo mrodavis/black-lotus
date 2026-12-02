@@ -154,7 +154,7 @@ export const excelModule1Sims: Record<string, SimDefinition[]> = {
           steps: [{ action: { kind: "command", id: "file.versionHistory" } }],
         },
         {
-          instruction: "Share the workbook with the practice manager, dana.whitfield@harborlinebuilders.example, so she can edit it.",
+          instruction: "Share the workbook with the office manager, dana.whitfield@harborlinebuilders.example, so she can edit it.",
           hint: "File tab › Share. Type her address under Invite people, leave the permission at Can edit, and click Send.",
           steps: [{ action: { kind: "dialog", id: "file.share", values: { email: "dana.whitfield@harborlinebuilders.example", permission: "Can edit" } } }],
         },
@@ -303,7 +303,7 @@ export const excelModule1Sims: Record<string, SimDefinition[]> = {
       app: "excel",
       title: "Send the quarterly supply summary safely",
       scenario:
-        "The practice manager wants the Q3 supply spending summary. The workbook also holds your working notes and the detailed orders, so you will inspect it, export only the summary, and share it the right way.",
+        "The office manager wants the Q3 supply spending summary. The workbook also holds your working notes and the detailed orders, so you will inspect it, export only the summary, and share it the right way.",
       fileName: "Q3 Supply Summary.xlsx",
       minutes: 5,
       initial: {

@@ -216,7 +216,7 @@ const module3: Record<string, SimDefinition[]> = {
       app: "access",
       title: "Create your first Access database",
       scenario:
-        "The practice manager wants to see whether Access can fix the shared-spreadsheet problems. You create a new database for Harborline Builders and start its first table.",
+        "The office manager wants to see whether Access can fix the shared-spreadsheet problems. You create a new database for Harborline Builders and start its first table.",
       fileName: "Harborline_Jobs.accdb",
       minutes: 6,
       initial: accessDoc({ noDb: true, tables: [] }),
@@ -893,7 +893,7 @@ const module4: Record<string, SimDefinition[]> = {
       app: "access",
       title: "Send appointment data three ways",
       scenario:
-        "Three people need the September appointments: the office manager wants Excel for a chart, the billing contractor needs a CSV file for her billing software, and the practice manager wants the summary report as a PDF.",
+        "Three people need the September appointments: the office manager wants Excel for a chart, the billing contractor needs a CSV file for her billing software, and the office manager wants the summary report as a PDF.",
       fileName: "Harborline_Practice.accdb",
       minutes: 7,
       initial: accessDoc({
@@ -1061,7 +1061,7 @@ const module5: Record<string, SimDefinition[]> = {
       app: "access",
       title: "Back up and protect the database",
       scenario:
-        "Last week a power outage corrupted six hours of appointment entries, and there was no backup. You set up the protections the practice manager asked for: dated backups in a second location, a compact and repair, a password, and compacting on close.",
+        "Last week a power outage corrupted six hours of appointment entries, and there was no backup. You set up the protections the office manager asked for: dated backups in a second location, a compact and repair, a password, and compacting on close.",
       fileName: "Harborline_Appointments.accdb",
       minutes: 6,
       initial: accessDoc({ tables: [customers(), appointments(), estimators()], relationships: apptRelationships(), saved: { location: "S:\\Harborline Shared" } }),
@@ -1310,7 +1310,7 @@ const module6: Record<string, SimDefinition[]> = {
       app: "access",
       title: "One query for every date range",
       scenario:
-        "The practice manager asks for supply orders by month, and the Navigation Pane already holds six nearly identical monthly queries. You replace them with one query that asks for the dates and calculates each order's total cost.",
+        "The office manager asks for supply orders by month, and the Navigation Pane already holds six nearly identical monthly queries. You replace them with one query that asks for the dates and calculates each order's total cost.",
       fileName: "Harborline_Supplies.accdb",
       minutes: 8,
       initial: accessDoc({ tables: [supplies()] }),
@@ -1354,7 +1354,7 @@ const module6: Record<string, SimDefinition[]> = {
       app: "access",
       title: "Total supply spending by category",
       scenario:
-        "The practice manager wants to know how many supply items each category has and what they are worth. A totals query answers both questions from current data every time it runs.",
+        "The office manager wants to know how many supply items each category has and what they are worth. A totals query answers both questions from current data every time it runs.",
       fileName: "Harborline_Supplies.accdb",
       minutes: 6,
       initial: accessDoc({ tables: [supplies()] }),
@@ -1455,7 +1455,7 @@ const module7: Record<string, SimDefinition[]> = {
       app: "access",
       title: "Summarize spending and update prices",
       scenario:
-        "The practice manager wants supply spending laid out with departments down the side and months across the top. Then the medical supplier announces a 5 percent price increase that has to go into the price list.",
+        "The office manager wants supply spending laid out with departments down the side and months across the top. Then the medical supplier announces a 5 percent price increase that has to go into the price list.",
       fileName: "Harborline_Supplies.accdb",
       minutes: 8,
       initial: accessDoc({ tables: [deptOrders(), supplies()] }),

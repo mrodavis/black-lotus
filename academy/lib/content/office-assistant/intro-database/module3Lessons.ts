@@ -14,7 +14,7 @@ export const module3Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "The practice manager at Harborline Builders has seen the reports you built in Excel and is impressed. But she is frustrated: when two staff members open the appointment spreadsheet at the same time, one person's changes get overwritten by the other's. Sorting and filtering take too long on 1,500 rows. And there is no way to prevent staff from entering 'N/A' in the Date of Birth field. She asks you to explore whether Microsoft Access could solve these problems. This lesson gets you started.",
+            text: "The office manager at Harborline Builders has seen the reports you built in Excel and is impressed. But she is frustrated: when two staff members open the appointment spreadsheet at the same time, one person's changes get overwritten by the other's. Sorting and filtering take too long on 1,500 rows. And there is no way to prevent staff from entering 'N/A' in the Date of Birth field. She asks you to explore whether Microsoft Access could solve these problems. This lesson gets you started.",
           },
         ],
       },

@@ -89,7 +89,7 @@ export const pptModule4Sims: Record<string, SimDefinition[]> = {
           { id: "s2", layout: "Title and Content", title: "Quarter Highlights", body: ["Jobs up 9% over Q2", "Portal sign-ups: 1,240", "Two new estimators started"], notes: "Spend no more than two minutes here." },
           { id: "s3", layout: "Title and Content", title: "Budget Snapshot", body: ["Revenue on target", "Staffing costs 3% over plan", "Equipment purchase deferred to Q1"] },
           { id: "s4", layout: "Title and Content", title: "Customer Satisfaction", body: ["Overall rating: 4.6 out of 5", "Top comment: friendly front desk", "Top concern: parking"], notes: "Updated with the final survey numbers on Oct 18." },
-          { id: "s5", layout: "Title and Content", title: "Decisions Needed", body: ["Approve Saturday hours pilot", "Approve second billing subcontractor"] },
+          { id: "s5", layout: "Title and Content", title: "Decisions Needed", body: ["Approve Saturday hours pilot", "Approve second billing clerk"] },
           { id: "s6", layout: "Title Only", title: "Questions" },
         ],
       },

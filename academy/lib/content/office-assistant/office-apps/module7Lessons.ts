@@ -26,7 +26,7 @@ export const module7Lessons: Lesson[] = [
           {
             type: "scenario",
             role: "You handle correspondence at Harborline Builders.",
-            text: "The practice manager asks you to draft the new customer welcome letter so that three people can comment on it before Friday. She also asks for the finished version as a formatted PDF on practice letterhead. One of those jobs suits Google Docs. The other suits Word. Choosing wrongly means either a week of emailed attachments or a letter whose letterhead shifts on the page.",
+            text: "The office manager asks you to draft the new customer welcome letter so that three people can comment on it before Friday. She also asks for the finished version as a formatted PDF on practice letterhead. One of those jobs suits Google Docs. The other suits Word. Choosing wrongly means either a week of emailed attachments or a letter whose letterhead shifts on the page.",
             task: "Learn Docs well enough to know when it is the better tool and when it is not.",
           },
           {

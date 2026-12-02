@@ -26,7 +26,7 @@ export const outlookModule2Lessons: Lesson[] = [
           {
             type: "scenario",
             role: "You are the front desk coordinator at Harborline Builders.",
-            text: "Keisha in billing is waiting to hear that the new customers' signed contracts are scanned. Denise wants a copy of anything that goes to billing. Omar needs a heads-up about Saturday's estimate day, and three volunteers from outside the practice need a reminder. Four messages, four different audiences.",
+            text: "Keisha in billing is waiting to hear that the new customers' signed contracts are scanned. Denise wants a copy of anything that goes to billing. Omar needs a heads-up about Saturday's estimate day, and three volunteers from outside the company need a reminder. Four messages, four different audiences.",
             task: "Write each message so the right people get it, the subject says what it is, and the reader knows what to do after the first sentence.",
           },
           {
@@ -66,7 +66,7 @@ export const outlookModule2Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "When you email a group of customers or outside volunteers, put their addresses in Bcc, not To or Cc. Showing a list of customer email addresses to every customer on the list is a privacy problem, and in a construction office it can be a HIPAA incident.",
+            text: "When you email a group of customers or outside volunteers, put their addresses in Bcc, not To or Cc. Showing a list of customer email addresses to every customer on the list is a privacy problem, and it tells every customer who else hired the company.",
           },
           {
             type: "drag-drop",
@@ -79,7 +79,7 @@ export const outlookModule2Lessons: Lesson[] = [
               { id: "bcc", label: "Bcc" },
             ],
             items: [
-              { id: "r1", text: "The billing subcontractor you are asking to process a claim", bucket: "to" },
+              { id: "r1", text: "The billing clerk you are asking to process a claim", bucket: "to" },
               { id: "r2", text: "Your supervisor, who asked to be kept informed", bucket: "cc" },
               { id: "r3", text: "Twelve customers getting an estimate day reminder", bucket: "bcc" },
               { id: "r4", text: "The vendor who must send you a price quote", bucket: "to" },
@@ -97,11 +97,11 @@ export const outlookModule2Lessons: Lesson[] = [
             type: "list",
             items: [
               "Make the subject specific enough to find later: \"Contracts scanned: 3 new customers\" beats \"Update.\" Put the key fact first.",
-              "Open with a greeting that fits the reader: \"Hi Keisha,\" for a coworker, \"Dear Grace Lee,\" for an outside estimator you haven't met.",
+              "Open with a greeting that fits the reader: \"Hi Keisha,\" for a coworker, \"Dear Grace Lee,\" for an outside contact you haven't met.",
               "State the purpose in the first sentence. \"I scanned the signed contracts for this afternoon's three new customers\" tells Keisha everything before she reads further.",
               "Keep paragraphs to two or three sentences. Use a numbered list for steps and a bulleted list for items.",
               "End with what happens next (\"Let me know if any are missing.\") and your signature. You will set up signatures in Lesson 4.",
-              "Never put customer names, dates of birth or diagnoses in a subject line. Subjects show in notifications and message lists where others can see them.",
+              "Never put customer names, addresses or alarm codes in a subject line. Subjects show in notifications and message lists where others can see them.",
             ],
           },
           {
@@ -160,14 +160,14 @@ export const outlookModule2Lessons: Lesson[] = [
           {
             type: "knowledge-check",
             question: "Which subject line is best for a message to billing?",
-            options: ["Question", "URGENT!!!", "Contracts scanned: 3 new customers", "Maria Gonzalez DOB 4/12 signed contract"],
+            options: ["Question", "URGENT!!!", "Contracts scanned: 3 new customers", "Maria Gonzalez 14 Elm St gate code 4412"],
             correctIndex: 2,
             explanation: "A specific subject without customer details tells the reader what the message is and is easy to search for.",
             optionRationales: [
               "\"Question\" says nothing about the content and is impossible to search for.",
               "All capitals and exclamation points read as shouting and don't say what the message is about.",
               "Correct. Specific, searchable, and free of customer information.",
-              "Customer names and birth dates should never be in a subject line.",
+              "Customer names and addresses should never be in a subject line.",
             ],
           },
           {
@@ -196,7 +196,7 @@ export const outlookModule2Lessons: Lesson[] = [
         ordered: true,
         items: [
           "To billing (keisha.grant@harborline.example), Cc your supervisor: tell Keisha that two customers' signed contracts were unreadable and need to be rescanned when the customers arrive.",
-          "To a referring office (scheduling@riversideelectric.example.com): confirm you received their fax and ask for the appointment time in writing.",
+          "To a partner office (scheduling@riversideelectric.example.com): confirm you received their fax and ask for the appointment time in writing.",
           "To five customers, without showing their addresses to each other: remind them that the office is closed Monday for a staff training day. Write which line each address goes on.",
           "For each message, label the To, Cc and Bcc lines, the subject, the greeting, the purpose sentence and the closing.",
         ],
@@ -231,7 +231,7 @@ export const outlookModule2Lessons: Lesson[] = [
           {
             type: "scenario",
             role: "You are answering the morning's messages at the Harborline front desk.",
-            text: "Denise asked six people who can cover Saturday's estimate day and said to reply to her only. Priya asked you and Luis to reply all so you don't both restock Room 3. An electrical subcontractor confirmed a panel upgrade that Raj Patel ordered. Keisha's message is titled just \"Question.\"",
+            text: "Denise asked six people who can cover Saturday's estimate day and said to reply to her only. Priya asked you and Luis to reply all so you don't both restock Room 3. An electrical subcontractor confirmed a panel upgrade that Anita Patel ordered. Keisha's message is titled just \"Question.\"",
             task: "Pick the right response for each message, and leave each thread easier to follow than you found it.",
           },
           {
@@ -241,7 +241,7 @@ export const outlookModule2Lessons: Lesson[] = [
             rows: [
               ["Reply", "Only the person who sent the message", "Your answer matters only to the sender, such as volunteering for a shift"],
               ["Reply all", "The sender and everyone on To and Cc", "Everyone on the thread needs your update, such as \"I restocked Room 3\""],
-              ["Forward", "People you add; the original and its attachments go along", "Someone who wasn't on the message needs it, such as Raj Patel and the panel upgrade confirmation"],
+              ["Forward", "People you add; the original and its attachments go along", "Someone who wasn't on the message needs it, such as Anita Patel and the panel upgrade confirmation"],
             ],
           },
           {
@@ -275,7 +275,7 @@ export const outlookModule2Lessons: Lesson[] = [
             items: [
               { id: "q1", text: "The office manager asks the whole staff who can work Saturday, and says reply to her only", bucket: "reply" },
               { id: "q2", text: "Three crew leads are deciding together who restocks the supply closet", bucket: "all" },
-              { id: "q3", text: "A lab result notice should go to the ordering estimator, who wasn't on it", bucket: "fwd" },
+              { id: "q3", text: "An inspection notice should go to the project manager, who wasn't on it", bucket: "fwd" },
               { id: "q4", text: "Everyone was invited to a lunch and you just want to say thanks", bucket: "reply" },
               { id: "q5", text: "A vendor's delivery date changed and the whole team planning the move needs to know", bucket: "all" },
             ],
@@ -289,9 +289,9 @@ export const outlookModule2Lessons: Lesson[] = [
           {
             type: "list",
             items: [
-              "Change a vague subject when you reply. Click in the subject line and replace \"Question\" with \"RE: TripFee amount for Metro Property Management visits\". Your reply and future replies are easier to find.",
+              "Change a vague subject when you reply. Click in the subject line and replace \"Question\" with \"RE: Trip fee amount for Metro Property Management jobs\". Your reply and future replies are easier to find.",
               "Type your answer above the original message. The original stays below for context.",
-              "When you forward, add a sentence that tells the new reader why they are getting it: \"Raj Patel, Riverside Electric confirmed the panel upgrade for Thursday at 10:30 AM.\"",
+              "When you forward, add a sentence that tells the new reader why they are getting it: \"Anita, Riverside Electric confirmed the panel upgrade for Thursday at 10:30 AM.\"",
               "Forwarding includes the attachments. Replying does not, so if the other person needs the file back, attach it.",
             ],
           },
@@ -303,14 +303,14 @@ export const outlookModule2Lessons: Lesson[] = [
           {
             type: "worked-example",
             title: "Forwarding a work order confirmation to an estimator",
-            task: "Riverside Electric confirmed a panel upgrade that Raj Patel ordered. Get the confirmation to her.",
+            task: "Riverside Electric confirmed a panel upgrade that Anita Patel ordered. Get the confirmation to her.",
             steps: [
-              { move: "Select the message and choose Forward.", why: "Raj Patel wasn't on the original, so Reply would only go back to the electrical subcontractor." },
-              { move: "Type Raj Patel in To and pick her from the suggestions.", why: "Picking from the suggestions uses her internal address, so it can't go to the wrong Raj Patel." },
+              { move: "Select the message and choose Forward.", why: "Anita Patel wasn't on the original, so Reply would only go back to the electrical subcontractor." },
+              { move: "Type Anita Patel in To and pick her from the suggestions.", why: "Picking from the suggestions uses her internal address, so it can't go to the wrong Anita Patel." },
               { move: "Write one sentence with the date and time above the original.", why: "She can act without opening the attachment." },
               { move: "Scroll the thread, then Send.", why: "A quick check that nothing else is in the thread. The PDF goes along automatically." },
             ],
-            result: "Raj Patel gets the confirmation with a one-line summary and the attachment.",
+            result: "Anita Patel gets the confirmation with a one-line summary and the attachment.",
           },
         ],
       },
@@ -356,7 +356,7 @@ export const outlookModule2Lessons: Lesson[] = [
         ordered: true,
         items: [
           "Do the practice simulation in this lesson until every task is done on the first try.",
-          "For each of these, write whether you would Reply, Reply all or Forward, and why: (a) the office manager asks the whole staff to confirm they read the new HIPAA policy; (b) two coworkers and you are deciding who opens on Saturday; (c) a lab notice belongs to the crew lead practitioner; (d) a coworker thanked everyone for a birthday card; (e) a vendor's message to you should go to billing.",
+          "For each of these, write whether you would Reply, Reply all or Forward, and why: (a) the office manager asks the whole staff to confirm they read the new privacy policy; (b) two coworkers and you are deciding who opens on Saturday; (c) an inspection notice belongs to the project manager; (d) a coworker thanked everyone for a birthday card; (e) a vendor's message to you should go to billing.",
           "Write the reply or forward text for (b) and (c), including the subject line you would use.",
         ],
       },
@@ -593,7 +593,7 @@ export const outlookModule2Lessons: Lesson[] = [
           },
           {
             type: "paragraph",
-            text: "Many healthcare organizations add a short confidentiality notice to every signature, telling a reader who got the message by mistake to notify the sender and delete it. Use the exact wording your practice gives you; don't write your own.",
+            text: "Many companies add a short confidentiality notice to every signature, telling a reader who got the message by mistake to notify the sender and delete it. Use the exact wording your practice gives you; don't write your own.",
           },
           {
             type: "drag-drop",
@@ -635,7 +635,7 @@ export const outlookModule2Lessons: Lesson[] = [
             explanation: "Keep personal contact information out of work email. Use the company's number.",
             optionRationales: [
               "Your title tells readers what you do.",
-              "The practice number is how people should reach you.",
+              "The company number is how people should reach you.",
               "Correct. Personal numbers don't belong in a work signature.",
               "Many practices require one.",
             ],
