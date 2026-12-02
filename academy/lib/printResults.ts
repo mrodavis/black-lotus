@@ -63,8 +63,8 @@ export function resultsHtml(card: ResultsCard, when = new Date()): string {
   return `<!doctype html><html lang="en"><head><meta charset="utf-8"><title>${esc(card.kind)} results: ${esc(card.title)}</title>
 <style>
 body{font-family:"Segoe UI",-apple-system,BlinkMacSystemFont,Roboto,Arial,sans-serif;color:#111827;margin:0;padding:40px;background:#fff}
-.card{max-width:720px;margin:0 auto;border:2px solid #1e3a8a;border-radius:14px;padding:32px}
-.brand{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#1e3a8a;font-weight:700}
+.card{max-width:720px;margin:0 auto;border:2px solid #B8892B;border-radius:14px;padding:32px}
+.brand{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#8A6418;font-weight:700}
 h1{font-size:24px;margin:6px 0 4px}
 .kind{font-size:14px;color:#4b5563;margin-bottom:20px}
 .meta{display:grid;grid-template-columns:120px 1fr;gap:6px 12px;font-size:14px;margin-bottom:20px}
@@ -76,10 +76,10 @@ td.mark{width:18px;text-align:center}
 td.ok{color:#059669} td.warn{color:#d97706}
 td.val{white-space:nowrap;color:#4b5563;text-align:right}
 .note{font-size:12px;color:#6b7280;margin-top:18px}
-.btn{margin:24px auto 0;display:block;background:#1e3a8a;color:#fff;border:0;border-radius:8px;padding:10px 18px;font-size:14px;font-weight:600;cursor:pointer}
+.btn{margin:24px auto 0;display:block;background:#0A090C;color:#E0B453;border:0;border-radius:8px;padding:10px 18px;font-size:14px;font-weight:600;cursor:pointer}
 @media print{body{padding:0}.btn{display:none}}
 </style></head><body><div class="card">
-<div class="brand">BEOC Digital</div>
+<div class="brand">Black Lotus Academy</div>
 <h1>${esc(card.title)}</h1>
 <div class="kind">${esc(card.kind)} results</div>
 <div class="meta"><b>Student</b><span>${esc(card.studentName || "(no name entered)")}</span><b>Completed</b><span>${esc(stamp)}</span></div>
