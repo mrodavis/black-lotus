@@ -6,6 +6,13 @@ import LessonImage from "./LessonImage";
 import DragDrop from "./DragDrop";
 import { isWithheldImage } from "@/lib/withheld-images";
 
+/** Renders **bold** spans inside lesson text; everything else stays plain text. */
+function Inline({ text }: { text: string }) {
+  const parts = text.split(/\*\*(.+?)\*\*/g);
+  if (parts.length === 1) return <>{text}</>;
+  return <>{parts.map((part, i) => (i % 2 === 1 ? <strong key={i} className="font-semibold text-gray-900">{part}</strong> : part))}</>;
+}
+
 /**
  * Renders one ContentBlock.
  *
@@ -17,7 +24,7 @@ import { isWithheldImage } from "@/lib/withheld-images";
 export function Block({ block }: { block: ContentBlock }) {
   switch (block.type) {
     case "paragraph":
-      return <p className="text-gray-700 leading-relaxed">{block.text}</p>;
+      return <p className="text-gray-700 leading-relaxed"><Inline text={block.text} /></p>;
 
     case "image":
       if (isWithheldImage(block.src)) return null;
@@ -31,7 +38,7 @@ export function Block({ block }: { block: ContentBlock }) {
         >
           {block.items?.map((item, i) => (
             <li key={i} className="leading-relaxed pl-1">
-              {item}
+              <Inline text={item} />
             </li>
           ))}
         </ol>
@@ -39,7 +46,7 @@ export function Block({ block }: { block: ContentBlock }) {
         <ul className="list-disc pl-6 space-y-3 text-gray-700 marker:text-primary-500">
           {block.items?.map((item, i) => (
             <li key={i} className="leading-relaxed pl-1">
-              {item}
+              <Inline text={item} />
             </li>
           ))}
         </ul>
@@ -63,7 +70,7 @@ export function Block({ block }: { block: ContentBlock }) {
               Microsoft 365 & Office 2024
             </span>
           )}
-          {block.text}
+          <Inline text={block.text} />
         </div>
       );
     }
@@ -72,7 +79,7 @@ export function Block({ block }: { block: ContentBlock }) {
       return (
         <div className="bg-green-50 border-l-4 border-green-400 p-4 rounded-xl text-gray-800 leading-relaxed">
           {!/^[A-Z][\w ]{1,18}:/.test(block.text) && <span className="font-semibold text-green-800"><T en="Tip: " es="Consejo: " /></span>}
-          {block.text}
+          <Inline text={block.text} />
         </div>
       );
 
