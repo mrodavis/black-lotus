@@ -113,6 +113,17 @@ export const foundations: CatalogItem[] = [
     status: "open",
   },
   {
+    code: "WS",
+    title: "Workspace Simulator",
+    es: "Simulador de Oficina",
+    description:
+      "Run Harborline's front office in real working software: a job board, a CRM and an inbox, with six graded scenarios and feedback on every step.",
+    esDescription:
+      "Maneja la oficina de Harborline en software de trabajo real: un tablero de trabajos, un CRM y una bandeja de entrada, con seis escenarios calificados y comentarios en cada paso.",
+    href: "/workspace-simulator",
+    status: "open",
+  },
+  {
     code: "TYP",
     title: "Typing Lab",
     es: "Laboratorio de Mecanografía",

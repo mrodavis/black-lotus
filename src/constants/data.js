@@ -167,6 +167,7 @@ export const academyFoundations = [
   { code: "OAP",  path: "/learning-paths/office-assistant", title: "Office Administrative Professional", es: "Profesional Administrativo de Oficina" },
   { code: "CR",   path: "/learning-paths/programs/career-readiness", title: "Career Readiness", es: "Preparación Profesional" },
   { code: "ENT",  path: "/learning-paths/programs/entrepreneurship-lab", title: "Entrepreneurship Lab", es: "Laboratorio de Emprendimiento" },
+  { code: "WS",   path: "/workspace-simulator", title: "Workspace Simulator", es: "Simulador de Oficina" },
 ];
 
 // The Lotus Path, from the business plan's ranking system.

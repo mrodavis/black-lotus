@@ -80,6 +80,25 @@ export default function OfficeAssistantPage() {
         ))}
       </div>
 
+      <Link
+        href="/workspace-simulator"
+        className="card-hover mb-12 flex flex-col gap-4 rounded-[22px] border border-ink-line bg-white p-6 sm:flex-row sm:items-center sm:justify-between sm:p-8"
+      >
+        <div>
+          <p className="text-[13px] font-semibold text-primary-700"><T en="Hands-on practice" es="Práctica real" /></p>
+          <h2 className="mt-1 text-2xl font-bold text-ink">Workspace Simulator</h2>
+          <p className="mt-2 max-w-2xl leading-relaxed text-ink-soft">
+            <T
+              en="Put the lessons to work at Harborline Builders in real office software: a job board, a CRM and an inbox, with graded scenarios."
+              es="Pon en práctica las lecciones en Harborline Builders con software de oficina real: un tablero de trabajos, un CRM y una bandeja de entrada, con escenarios calificados."
+            />
+          </p>
+        </div>
+        <span className="shrink-0 rounded-xl bg-primary-600 px-5 py-3 text-center font-semibold text-white">
+          <T en="Open the simulator guide" es="Abrir la guía del simulador" />
+        </span>
+      </Link>
+
       <div className="mb-12 grid gap-6 lg:grid-cols-[1.4fr_1fr]">
         <div className="rounded-[22px] border border-ink-line bg-white p-8">
           <h2 className="mb-6 text-2xl font-bold text-ink"><T en="A good order to take them" es="Un buen orden para tomarlos" /></h2>
