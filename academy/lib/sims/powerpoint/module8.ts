@@ -14,7 +14,7 @@ export const pptModule8Sims: Record<string, SimDefinition[]> = {
         active: "s1",
         theme: "Slice",
         slides: [
-          { id: "s1", layout: "Title Slide", title: "Community Health Partnership", subtitle: "Lakeside Medical Associates and Brookview Family Services" },
+          { id: "s1", layout: "Title Slide", title: "Community Health Partnership", subtitle: "Harborline Builders and Brookview Family Services" },
           { id: "s2", layout: "Title and Content", title: "Important Program Goals", body: ["Increase flu vacinations by 15%", "Reach 500 families this winter", "Share resources with partner clinics"], spell: [{ word: "vacinations", suggestions: ["vaccinations", "vacations"] }] },
           { id: "s3", layout: "Title and Content", title: "Outreach Results", body: ["Events held: 12", "Families reached: 430", "Vaccines given: 610"], notes: "Internal: confirm these numbers with Brookview before sending.", comments: [{ author: "Marcus Bell", text: "Is the families number final?" }] },
           { id: "s4", layout: "Title and Content", title: "Next Steps", body: ["Schedule the Febuary planning meeting", "Confirm the volunteer roster"], spell: [{ word: "Febuary", suggestions: ["February"] }], comments: [{ author: "Marcus Bell", text: "Can we lock in the meeting date before this goes out?" }] },
@@ -74,14 +74,14 @@ export const pptModule8Sims: Record<string, SimDefinition[]> = {
       id: "ppt-m8-presenting-1",
       app: "powerpoint",
       title: "Answer questions without fighting the software",
-      scenario: "You present the Q4 update at the Lakeside Medical Associates staff meeting. Keep a backup slide hidden for the wait time question you expect, and practice the controls that let you respond to the room.",
+      scenario: "You present the Q4 update at the Harborline Builders staff meeting. Keep a backup slide hidden for the wait time question you expect, and practice the controls that let you respond to the room.",
       fileName: "Staff Meeting - Q4 Update.pptx",
       minutes: 6,
       initial: {
         active: "s1",
         theme: "Integral",
         slides: [
-          { id: "s1", layout: "Title Slide", title: "Q4 Update", subtitle: "Staff Meeting · Lakeside Medical Associates", notes: "Thank everyone for covering during the flu clinic weeks." },
+          { id: "s1", layout: "Title Slide", title: "Q4 Update", subtitle: "Staff Meeting · Harborline Builders", notes: "Thank everyone for covering during the flu clinic weeks." },
           { id: "s2", layout: "Title and Content", title: "Where We Are", body: ["Visits up 9% this quarter", "Two new providers started"], notes: "Keep this to one minute." },
           { id: "s3", layout: "Title and Content", title: "Patient Survey Results", body: ["Overall rating: 4.6 out of 5", "Most praised: the front desk", "Top concern: wait times"] },
           { id: "s4", layout: "Title and Content", title: "What We're Changing", body: ["Text alerts when providers run late", "A second check-in kiosk"] },
@@ -138,14 +138,14 @@ export const pptModule8Sims: Record<string, SimDefinition[]> = {
       id: "ppt-m8-presenting-2",
       app: "powerpoint",
       title: "Set up the self-running waiting room show",
-      scenario: "The waiting room TV at Lakeside Medical Associates runs a loop of patient announcements with nobody at the keyboard. Set it up as a kiosk show that advances on its own.",
+      scenario: "The waiting room TV at Harborline Builders runs a loop of patient announcements with nobody at the keyboard. Set it up as a kiosk show that advances on its own.",
       fileName: "Waiting Room Loop.pptx",
       minutes: 5,
       initial: {
         active: "s1",
         theme: "Ion",
         slides: [
-          { id: "s1", layout: "Title Slide", title: "Welcome to Lakeside Medical Associates", subtitle: "Please check in at the kiosk or front desk" },
+          { id: "s1", layout: "Title Slide", title: "Welcome to Harborline Builders", subtitle: "Please check in at the kiosk or front desk" },
           { id: "s2", layout: "Title and Content", title: "Flu Shots Every Tuesday", body: ["Walk-ins welcome, 8:00 AM to 12:00 PM", "Ask about our family flu clinic"] },
           { id: "s3", layout: "Title and Content", title: "Try the Patient Portal", body: ["See results and message your care team", "Sign up at the front desk"] },
           { id: "s4", layout: "Title and Content", title: "Holiday Hours", body: ["Closed November 26 and 27", "Closed December 25"] },
@@ -206,7 +206,7 @@ export const pptModule8Sims: Record<string, SimDefinition[]> = {
         theme: "Facet",
         saved: { name: "New Hire Orientation.pptx", location: "OneDrive - Personal", autosave: true },
         slides: [
-          { id: "s1", layout: "Title Slide", title: "New Hire Orientation", subtitle: "Lakeside Medical Associates" },
+          { id: "s1", layout: "Title Slide", title: "New Hire Orientation", subtitle: "Harborline Builders" },
           { id: "s2", layout: "Title and Content", title: "Your First Week", body: ["Badge and parking permit", "HIPAA training", "Meet your team lead"] },
           { id: "s3", layout: "Title and Content", title: "How We Work", body: ["Patients first", "Ask before you guess", "Document as you go"] },
           { id: "s4", layout: "Title Only", title: "Welcome to the Team" },
@@ -214,9 +214,9 @@ export const pptModule8Sims: Record<string, SimDefinition[]> = {
       },
       tasks: [
         {
-          instruction: "Share the presentation with jordan.reyes@lakeside.example, who will update it next quarter, with permission to edit.",
+          instruction: "Share the presentation with jordan.reyes@harborline.example, who will update it next quarter, with permission to edit.",
           hint: "File › Share. Type the email address, keep Can edit, then click Send.",
-          steps: [{ action: { kind: "dialog", id: "file.share", values: { email: "jordan.reyes@lakeside.example", permission: "Can edit" } } }],
+          steps: [{ action: { kind: "dialog", id: "file.share", values: { email: "jordan.reyes@harborline.example", permission: "Can edit" } } }],
         },
         {
           instruction: "Share it with partners@brookview.example as view-only, with the message “Please review before Friday.”",

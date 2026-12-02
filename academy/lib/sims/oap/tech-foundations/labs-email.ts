@@ -1,20 +1,20 @@
 import type { SimDefinition, SimStep } from "@/types/sim";
 import { autoRepliesStep, msg, person, recipients, signaturesStep } from "@/components/sim/apps/outlook/simkit";
-import { DENISE, KEISHA, METRO, NEWS, OMAR, PATEL, lakeside } from "@/lib/sims/outlook/fixtures";
+import { DENISE, KEISHA, METRO, NEWS, OMAR, PATEL, harborline } from "@/lib/sims/outlook/fixtures";
 
 /**
  * Challenge Labs (role: "challenge") for Tech Foundations module 4 (email),
  * keyed "module-4::lesson-slug". Each lab mirrors its lesson's Challenge
  * steps, in order, for students on school computers without a real mailbox.
- * New Outlook for Windows ("outlook-new"); Lakeside Medical Associates
+ * New Outlook for Windows ("outlook-new"); Harborline Builders
  * scenario; fictional people and example.com addresses only.
  */
 
-const ME = person("Jordan Rivera", "jordan.rivera@lakesidemed.example.com");
+const ME = person("Jordan Rivera", "jordan.rivera@harborline.example");
 const REYES = person("Carlos Reyes", "carlos.reyes@example.net");
 const CLAIMS = METRO; // claims@metrohealthplan.example.com
-const VENDOR = person("BrightPath Medical Supply", "orders@brightpathsupply.example.com");
-const CLINICAL = person("Lakeside Clinical Staff", "clinical@lakesidemed.example.com");
+const VENDOR = person("BrightPath Building Supply", "orders@brightpathsupply.example.com");
+const CLINICAL = person("Harborline Clinical Staff", "clinical@harborline.example");
 const RIVERSIDE = person("Riverside Family Practice", "records@riversidefamily.example.com");
 
 const NEW_MAIL: Pick<SimStep, "action" | "alt"> = { action: { kind: "command", id: "mail.newEmail" }, alt: [{ kind: "command", id: "item.new" }] };
@@ -23,9 +23,9 @@ const subjectHas = (...pieces: string[]): SimStep => ({ action: { kind: "type", 
 const bodyHas = (...pieces: string[]): SimStep => ({ action: { kind: "type", target: "compose.body", value: pieces, match: "all" } });
 const root = (name: string): SimStep => ({ action: { kind: "dialog", id: "newFolder", values: { name, parent: [ME.email, ""] } } });
 
-/** The Jordan Rivera mailbox at Lakeside (the Tech Foundations office assistant). */
-const box = (messages: Parameters<typeof lakeside>[0], extra: Parameters<typeof lakeside>[1] = {}) =>
-  lakeside(messages, { account: ME, directory: [DENISE, PATEL, KEISHA, OMAR, CLINICAL], ...extra });
+/** The Jordan Rivera mailbox at Harborline (the Tech Foundations office assistant). */
+const box = (messages: Parameters<typeof harborline>[0], extra: Parameters<typeof harborline>[1] = {}) =>
+  harborline(messages, { account: ME, directory: [DENISE, PATEL, KEISHA, OMAR, CLINICAL], ...extra });
 
 export const labsEmailSims: Record<string, SimDefinition[]> = {
   "module-4::email-fundamentals": [
@@ -38,11 +38,11 @@ export const labsEmailSims: Record<string, SimDefinition[]> = {
         "Do the lesson Challenge in a working copy of new Outlook: create your signature, build four folders, and send yourself a test message. When you finish, enter your name and print or save your results page to submit with your paragraph.",
       fileName: "Inbox",
       minutes: 9,
-      initial: box([msg("m1", DENISE, "Welcome to Lakeside", "Hi Jordan,\n\nWelcome! Please set up your signature and folders today.\n\nDenise", "2026-10-20T08:00", { to: [ME] })]),
+      initial: box([msg("m1", DENISE, "Welcome to Harborline", "Hi Jordan,\n\nWelcome! Please set up your signature and folders today.\n\nDenise", "2026-10-20T08:00", { to: [ME] })]),
       tasks: [
         {
           instruction:
-            'Create a signature named "Standard" with your full name, "Office Assistant", "Lakeside Medical Associates", "(555) 010-2400", and the notice "This email may contain confidential information. If you are not the intended recipient, please notify the sender and delete it." Use it for new messages.',
+            'Create a signature named "Standard" with your full name, "Office Assistant", "Harborline Builders", "(555) 010-2400", and the notice "This email may contain confidential information. If you are not the intended recipient, please notify the sender and delete it." Use it for new messages.',
           hint: "Settings (gear) › Accounts › Signatures › New signature. Name it Standard, type each part on its own line, then under Select default signatures choose it for New messages, and select Save.",
           steps: [
             signaturesStep(
@@ -50,12 +50,12 @@ export const labsEmailSims: Record<string, SimDefinition[]> = {
                 sigs: [
                   {
                     name: "Standard",
-                    text: "Jordan Rivera | Office Assistant | Lakeside Medical Associates | (555) 010-2400 | This email may contain confidential information. If you are not the intended recipient, please notify the sender and delete it.",
+                    text: "Jordan Rivera | Office Assistant | Harborline Builders | (555) 010-2400 | This email may contain confidential information. If you are not the intended recipient, please notify the sender and delete it.",
                   },
                 ],
                 defNew: "Standard",
               },
-              ["[Standard]", "Office Assistant", "Lakeside Medical Associates", "(555) 010-2400", "confidential information", "New messages: Standard"],
+              ["[Standard]", "Office Assistant", "Harborline Builders", "(555) 010-2400", "confidential information", "New messages: Standard"],
             ),
           ],
         },
@@ -64,7 +64,7 @@ export const labsEmailSims: Record<string, SimDefinition[]> = {
         { instruction: 'Create a folder named "Staff Communications".', hint: "Create new folder › type Staff Communications › Enter.", steps: [root("Staff Communications")] },
         { instruction: 'Create a folder named "Vendors".', hint: "Create new folder › type Vendors › Enter.", steps: [root("Vendors")] },
         {
-          instruction: 'Send yourself a test message (jordan.rivera@lakesidemed.example.com) with the subject "Signature Test" followed by your name, and check that your signature appears.',
+          instruction: 'Send yourself a test message (jordan.rivera@harborline.example) with the subject "Signature Test" followed by your name, and check that your signature appears.',
           hint: "New mail › To: your own address › subject Signature Test - your name › Send. Open the message when it arrives in your Inbox.",
           steps: [NEW_MAIL, { action: { kind: "type", target: "compose.to", value: recipients(ME.email) } }, subjectHas("Signature Test"), SEND],
         },
@@ -97,26 +97,26 @@ export const labsEmailSims: Record<string, SimDefinition[]> = {
         },
         {
           instruction:
-            'Insurance follow-up: email Metro Health Plan Claims (claims@metrohealthplan.example.com) about claim "BR-4892", which hasn\'t been processed. Put the claim number in the subject and ask for a status update in the message.',
+            'Insurance follow-up: email Metro Property Management Claims (claims@metrohealthplan.example.com) about claim "BR-4892", which hasn\'t been processed. Put the claim number in the subject and ask for a status update in the message.',
           hint: "New mail › To › a specific subject such as Status Request: Claim BR-4892 › state your purpose in the first sentence › Send.",
           steps: [NEW_MAIL, { action: { kind: "type", target: "compose.to", value: recipients(CLAIMS.email) } }, subjectHas("BR-4892"), bodyHas("status update"), SEND],
         },
         {
           instruction:
-            'Vendor inquiry: email BrightPath Medical Supply (orders@brightpathsupply.example.com) asking for a price quote for "500" units of exam table paper and "100" boxes of medium nitrile gloves. Use "Quote" in the subject.',
+            'Vendor inquiry: email BrightPath Building Supply (orders@brightpathsupply.example.com) asking for a price quote for "500" units of exam table paper and "100" boxes of medium nitrile gloves. Use "Quote" in the subject.',
           hint: "New mail › To › subject such as Quote Request: Exam Table Paper and Gloves › list the items › Send.",
           steps: [NEW_MAIL, { action: { kind: "type", target: "compose.to", value: recipients(VENDOR.email) } }, subjectHas("Quote"), bodyHas("500", "100", "nitrile"), SEND],
         },
         {
           instruction:
-            'Internal memo: email the clinical staff (clinical@lakesidemed.example.com) that Tuesday\'s schedule changed because a provider is out, and that patients have been notified. Use "Schedule" in the subject.',
+            'Internal memo: email the clinical staff (clinical@harborline.example) that Tuesday\'s schedule changed because a provider is out, and that patients have been notified. Use "Schedule" in the subject.',
           hint: "New mail › To › subject such as Schedule Update: Tuesday › two or three friendly sentences › Send.",
           steps: [NEW_MAIL, { action: { kind: "type", target: "compose.to", value: recipients(CLINICAL.email) } }, subjectHas("Schedule"), bodyHas("notified"), SEND],
         },
         {
           instruction:
             'Referring office: email Riverside Family Practice (records@riversidefamily.example.com) to request records for a patient\'s upcoming procedure, within "14 days". Use "Records Request" in the subject and leave patient details for your practice\'s secure method.',
-          hint: "New mail › To › subject Records Request › explain what you need and by when, and say you will send patient details through the practice's secure method › Send.",
+          hint: "New mail › To › subject Records Request › explain what you need and by when, and say you will send patient details through the company's secure method › Send.",
           steps: [NEW_MAIL, { action: { kind: "type", target: "compose.to", value: recipients(RIVERSIDE.email) } }, subjectHas("Records Request"), bodyHas("14 days"), SEND],
         },
       ],
@@ -153,21 +153,21 @@ export const labsEmailSims: Record<string, SimDefinition[]> = {
       tasks: [
         { instruction: 'Create a folder named "Insurance & Billing".', hint: "Right-click your email address › Create new folder (or Create new folder at the bottom of the list) › type the name › Enter.", steps: [root("Insurance & Billing")] },
         {
-          instruction: 'Inside Insurance & Billing, create a subfolder named "Metro Health Plan".',
-          hint: "Right-click Insurance & Billing › Create new subfolder › type Metro Health Plan › Enter.",
-          steps: [{ action: { kind: "dialog", id: "newFolder", values: { name: "Metro Health Plan", parent: "Insurance & Billing" } } }],
+          instruction: 'Inside Insurance & Billing, create a subfolder named "Metro Property Management".',
+          hint: "Right-click Insurance & Billing › Create new subfolder › type Metro Property Management › Enter.",
+          steps: [{ action: { kind: "dialog", id: "newFolder", values: { name: "Metro Property Management", parent: "Insurance & Billing" } } }],
         },
         { instruction: 'Create a folder named "Referrals".', hint: "Create new folder › Referrals › Enter.", steps: [root("Referrals")] },
         { instruction: 'Create a folder named "@Action".', hint: "Create new folder › @Action › Enter. The @ sign sorts it near the top.", steps: [root("@Action")] },
         {
-          instruction: 'Create a rule named "Metro claims": messages from claims@metrohealthplan.example.com move to the Metro Health Plan folder.',
-          hint: "Settings › Mail › Rules › Add new rule. Name it, choose From and type the address, choose Move to › Metro Health Plan, and select Save.",
+          instruction: 'Create a rule named "Metro claims": messages from claims@metrohealthplan.example.com move to the Metro Property Management folder.',
+          hint: "Settings › Mail › Rules › Add new rule. Name it, choose From and type the address, choose Move to › Metro Property Management, and select Save.",
           steps: [
             {
               action: {
                 kind: "dialog",
                 id: "newRule",
-                values: { name: "Metro claims", condition: "From", conditionValue: [CLAIMS.email, CLAIMS.name], action: "Move to", actionValue: "Metro Health Plan" },
+                values: { name: "Metro claims", condition: "From", conditionValue: [CLAIMS.email, CLAIMS.name], action: "Move to", actionValue: "Metro Property Management" },
               },
             },
           ],
@@ -178,10 +178,10 @@ export const labsEmailSims: Record<string, SimDefinition[]> = {
           steps: [{ action: { kind: "dialog", id: "createRuleQuick", values: { folder: "Reference" } }, requires: { selection: "msg:m3" }, selectHint: "Select the Healthcare Admin Weekly message first." }],
         },
         {
-          instruction: 'Flag Dr. Patel\'s "Call back the imaging center" for today and Keisha\'s "Copay list for October" for this week.',
-          hint: "Select each message › the arrow next to Flag / Unflag (or right-click › Flag) and choose today for Dr. Patel's message and this week for Keisha's.",
+          instruction: 'Flag Raj Patel\'s "Call back the imaging center" for today and Keisha\'s "Copay list for October" for this week.',
+          hint: "Select each message › the arrow next to Flag / Unflag (or right-click › Flag) and choose today for Raj Patel's message and this week for Keisha's.",
           steps: [
-            { action: { kind: "command", id: "item.followUp", value: "Today" }, requires: { selection: "msg:m2" }, selectHint: "Select Dr. Patel's message first." },
+            { action: { kind: "command", id: "item.followUp", value: "Today" }, requires: { selection: "msg:m2" }, selectHint: "Select Raj Patel's message first." },
             { action: { kind: "command", id: "item.followUp", value: "This Week" }, requires: { selection: "msg:m4" }, selectHint: "Select Keisha's message next." },
           ],
         },

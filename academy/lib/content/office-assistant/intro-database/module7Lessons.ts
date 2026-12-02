@@ -22,7 +22,7 @@ export const module7Lessons: Lesson[] = [
         blocks: [
           {
             type: "scenario",
-            role: "You produce management reports at Lakeside Medical Associates.",
+            role: "You produce management reports at Harborline Builders.",
             text: "The practice manager wants supply spending shown as departments down the side and months across the top — the shape of a spreadsheet cross-tab. She also wants last year's records moved out of the active table into an archive, because the active table has grown slow.",
             task: "Learn the query types that summarize across two dimensions, and the ones that modify data.",
           },
@@ -165,7 +165,7 @@ export const module7Lessons: Lesson[] = [
         blocks: [
           {
             type: "scenario",
-            role: "You produce the quarterly supply report at Lakeside Medical Associates.",
+            role: "You produce the quarterly supply report at Harborline Builders.",
             text: "Your first attempt is 340 rows printed in entry order across eleven pages, with column headings only on page one. It contains every fact the manager asked for and answers none of her questions, because nothing is organized.",
             task: "Use grouping, sorting, and totals so the report answers questions instead of listing data.",
           },

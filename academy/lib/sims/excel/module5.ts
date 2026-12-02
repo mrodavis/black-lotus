@@ -8,7 +8,7 @@ import { cells, colCells, column, DATE, grid, MONEY, serial, TITLE } from "./hel
 /** Q3 supply spending, 20 rows: Date, Item, Category, Vendor, Amount. */
 const SPENDING: [number, string, string, string, number][] = [
   [serial(7, 1), "Nitrile gloves (M)", "Medical", "McKesson", 217.5],
-  [serial(7, 3), "Specimen cups", "Lab", "Cardinal Health", 224],
+  [serial(7, 3), "Specimen cups", "Lab", "Northside Lumber", 224],
   [serial(7, 7), "Copy paper, case", "Office", "Staples Business", 257.94],
   [serial(7, 9), "Exam table paper", "Medical", "Medline Industries", 222],
   [serial(7, 14), "Disinfecting wipes", "Cleaning", "Henry Schein", 131.25],
@@ -18,10 +18,10 @@ const SPENDING: [number, string, string, string, number][] = [
   [serial(8, 4), "Gauze pads 4x4", "Medical", "McKesson", 176.4],
   [serial(8, 6), "Blood collection tubes", "Lab", "Medline Industries", 312.6],
   [serial(8, 11), "Hand sanitizer 1 L", "Cleaning", "Henry Schein", 100.8],
-  [serial(8, 15), "Alcohol prep pads", "Medical", "Cardinal Health", 88],
+  [serial(8, 15), "Alcohol prep pads", "Medical", "Northside Lumber", 88],
   [serial(8, 20), "Sharps container", "Medical", "Medline Industries", 66],
   [serial(8, 26), "Printer labels", "Office", "Staples Business", 42.5],
-  [serial(9, 2), "Pipette tips", "Lab", "Cardinal Health", 96.75],
+  [serial(9, 2), "Pipette tips", "Lab", "Northside Lumber", 96.75],
   [serial(9, 8), "Floor cleaner", "Cleaning", "Henry Schein", 58.4],
   [serial(9, 12), "Tongue depressors", "Medical", "McKesson", 54],
   [serial(9, 17), "Glucose test strips", "Lab", "Medline Industries", 189.9],
@@ -230,7 +230,7 @@ export const excelModule5Sims: Record<string, SimDefinition[]> = {
             colWidths: { A: 130 },
             cells: (() => {
               const providers = [
-                "Dr. Amara Okafor", "Dr. Luis Reyes", "Dr. Hannah Kim", "Dr. Priya Shah", "Dr. Marcus Bell", "Dr. Elena Petrova", "Dr. Samuel Osei", "Dr. Rachel Stein",
+                "Amara Okafor", "Dr. Luis Reyes", "Dr. Hannah Kim", "Priya Shah", "Dr. Marcus Bell", "Dr. Elena Petrova", "Dr. Samuel Osei", "Dr. Rachel Stein",
                 "NP Jordan Lee", "NP Tasha Grant", "NP Victor Ramos", "PA Noelle Park", "PA Brian Walsh", "Dr. Farah Aziz", "Dr. Owen Burke", "Dr. Lucia Moreno",
               ];
               const months = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
@@ -535,12 +535,12 @@ export const excelModule5Sims: Record<string, SimDefinition[]> = {
                 ["Family Medicine", "Exam table paper", "Medline Industries", 222],
                 ["Radiology", "Lead apron cleaner", "Henry Schein", 64.5],
                 ["Pediatrics", "Tongue depressors", "McKesson", 54],
-                ["Family Medicine", "Alcohol prep pads", "Cardinal Health", 88],
-                ["Cardiology", "Holter monitor batteries", "Cardinal Health", 118.4],
+                ["Family Medicine", "Alcohol prep pads", "Northside Lumber", 88],
+                ["Cardiology", "Holter monitor batteries", "Northside Lumber", 118.4],
                 ["Radiology", "Ultrasound gel", "Medline Industries", 76.8],
                 ["Family Medicine", "Patient gowns", "Medline Industries", 260],
                 ["Pediatrics", "Infant scale liners", "Medline Industries", 42.75],
-                ["Cardiology", "Defibrillator pads", "Cardinal Health", 189],
+                ["Cardiology", "Defibrillator pads", "Northside Lumber", 189],
                 ["Family Medicine", "Gauze pads 4x4", "McKesson", 176.4],
                 ["Pediatrics", "Vaccine cooler packs", "Henry Schein", 98.25],
                 ["Radiology", "Positioning sponges", "Henry Schein", 133],
@@ -656,7 +656,7 @@ export const excelModule5Sims: Record<string, SimDefinition[]> = {
       app: "excel",
       title: "Flag stock levels at a glance",
       scenario:
-        "You monitor stock levels at Lakeside. Highlighting low items by hand goes stale within a week, so set up rules that follow the numbers as they change.",
+        "You monitor stock levels at Harborline. Highlighting low items by hand goes stale within a week, so set up rules that follow the numbers as they change.",
       fileName: "Stock Levels.xlsx",
       minutes: 5,
       initial: { active: "Stock", sheets: [{ name: "Stock", colWidths: STOCK_WIDTHS, cells: stockCells() }] },

@@ -20,7 +20,7 @@ export const accessModule2Lessons: Lesson[] = [
         blocks: [
           {
             type: "scenario",
-            role: "You build a supply inventory database at Lakeside Medical Associates.",
+            role: "You build a supply inventory database at Harborline Builders.",
             text: "You set every field to Short Text because it accepts anything. Six months later the quantity field contains '12', 'twelve', '12 boxes', and 'approx 12'. Nothing can be summed, sorted, or reported on, and the database cannot answer the one question it was built for.",
             task: "Choose types that reject wrong data at the moment of entry.",
           },
@@ -125,7 +125,7 @@ export const accessModule2Lessons: Lesson[] = [
         type: "list",
         ordered: true,
         items: [
-          "Create a database named 'Lakeside Supplies'. Build a table in Design view with fields for item name, category, quantity on hand, unit cost, reorder level, and last ordered date. Choose a deliberate type for each and set an AutoNumber primary key.",
+          "Create a database named 'Harborline Supplies'. Build a table in Design view with fields for item name, category, quantity on hand, unit cost, reorder level, and last ordered date. Choose a deliberate type for each and set an AutoNumber primary key.",
           "Set Required on item name and quantity, a Default Value on category, and a Validation Rule preventing negative quantities. Write Validation Text for it.",
           "Try to save a record with a blank item name and one with a quantity of -5. Record exactly what Access does in each case.",
           "Enter six valid records, then explain in two sentences which property you think prevents the most errors in practice.",
@@ -186,7 +186,7 @@ export const accessModule2Lessons: Lesson[] = [
         blocks: [
           {
             type: "scenario",
-            role: "You finish the appointment database at Lakeside Medical Associates.",
+            role: "You finish the appointment database at Harborline Builders.",
             text: "Your tables are well designed but unconnected. Nothing stops someone entering an appointment for PatientID 4471 when no such patient exists, and nothing warns anyone deleting a patient who still has twelve appointments on file. Those appointments become orphans pointing at nobody.",
             task: "Define relationships so Access enforces the links your design assumes.",
           },

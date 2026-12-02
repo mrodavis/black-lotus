@@ -25,7 +25,7 @@ export const excelModule1Lessons: Lesson[] = [
        blocks: [
          {
            type: "scenario",
-           role: "You are taking over supply tracking at Lakeside Medical Associates.",
+           role: "You are taking over supply tracking at Harborline Builders.",
            text: "Your predecessor left a workbook with four sheets and about 900 rows. Your supervisor asks a simple question: what did we spend on medical supplies last quarter? You can see all the numbers. You just have no way to make the file answer the question.",
            task: "Learn how a worksheet is addressed and navigated, because every Excel skill after this depends on referring to cells precisely.",
          },
@@ -300,7 +300,7 @@ export const excelModule1Lessons: Lesson[] = [
        blocks: [
          {
            type: "scenario",
-           role: "You maintain the supply budget at Lakeside Medical Associates.",
+           role: "You maintain the supply budget at Harborline Builders.",
            text: "You sort a 900-row sheet, but you select only one column instead of the whole range. Every name is now attached to the wrong number and you cannot tell which row was which. You saved ten minutes ago. Ctrl+Z has already been exhausted.",
            task: "Understand what cloud storage gives you beyond access from anywhere — specifically, the ability to go back.",
          },
@@ -433,7 +433,7 @@ export const excelModule1Lessons: Lesson[] = [
        blocks: [
          {
            type: "scenario",
-           role: "You process vendor invoices at Lakeside Medical Associates.",
+           role: "You process vendor invoices at Harborline Builders.",
            text: "A supplier emails a price list as an .xlsm file. Excel opens it in Protected View with a yellow bar offering to enable content. Clicking that button on a file from outside the practice is one of the most common ways an organization gets compromised.",
            task: "Know what Protected View is protecting you from, and what the different file types mean.",
          },
@@ -668,7 +668,7 @@ export const excelModule1Lessons: Lesson[] = [
        blocks: [
          {
            type: "scenario",
-           role: "You report supply spending to the practice manager at Lakeside Medical Associates.",
+           role: "You report supply spending to the practice manager at Harborline Builders.",
            text: "You email the quarterly summary as an .xlsx. It also contains a hidden sheet with staff salary assumptions, a filtered-out set of rows, and the vendor's confidential pricing. All of it travels with the file, and the recipient can unhide it in two clicks.",
            task: "Understand what actually leaves with a workbook, and choose a format that shares only what you intend.",
          },

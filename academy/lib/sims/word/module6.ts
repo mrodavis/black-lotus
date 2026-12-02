@@ -126,7 +126,7 @@ export const wordModule6Sims: Record<string, SimDefinition[]> = {
           { id: "p10", text: "After-hours provider\t(718) 555-0199" },
           { id: "p11", style: "Heading 1", text: "References" },
           { id: "p12", text: "Morales, T. (2025). Protecting patient information at check-in. Journal of Community Health Practice, 12(2), 44-51." },
-          { id: "p13", text: "Lakeside Medical Associates. (2026). Front desk privacy procedures (Rev. 3). Internal policy manual." },
+          { id: "p13", text: "Harborline Builders. (2026). Front desk privacy procedures (Rev. 3). Internal policy manual." },
           { id: "p14", text: "National Health Education Institute. (2025). Privacy at the front desk: A practical guide for medical office staff." },
         ],
       },
@@ -301,7 +301,7 @@ export const wordModule6Sims: Record<string, SimDefinition[]> = {
       initial: {
         paragraphs: [
           { id: "p1", style: "Title", text: "2026 Annual Report" },
-          { id: "p2", style: "Subtitle", text: "Lakeside Medical Associates · Prepared for the board of directors" },
+          { id: "p2", style: "Subtitle", text: "Harborline Builders · Prepared for the board of directors" },
           { id: "p3", style: "Heading 1", text: "A Year in Review" },
           { id: "p4", text: "We cared for 6,240 patients this year, opened Saturday hours, and added a behavioral health provider. Patient satisfaction rose to 94 percent." },
           { id: "p5", text: "" },
@@ -409,9 +409,9 @@ export const wordModule6Sims: Record<string, SimDefinition[]> = {
       minutes: 5,
       initial: {
         paragraphs: [
-          { id: "p1", style: "Title", text: "Lakeside Community Newsletter" },
+          { id: "p1", style: "Title", text: "Harborline Community Newsletter" },
           { id: "p2", style: "Subtitle", text: "Winter 2026" },
-          { id: "p3", style: "Heading 1", text: "A Note from Dr. Ortiz" },
+          { id: "p3", style: "Heading 1", text: "A Note from Luis Ortiz" },
           {
             id: "p4",
             text: "Winter brings colds, flu, and busy schedules. The best thing you can do for your family this season is to get a flu shot, wash your hands often, and stay home when you are sick. Our team is here six days a week if you need us.",

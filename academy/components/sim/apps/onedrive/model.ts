@@ -163,7 +163,7 @@ export function permVerb(p: OdPerm): string {
   return p === "Can edit" ? "can edit" : p === "Can review" ? "can review" : p === "Can't download" ? "can view, but can't download" : "can view";
 }
 
-/** The sentence OneDrive shows for a link: "People in Lakeside Medical Associates with the link can edit". */
+/** The sentence OneDrive shows for a link: "People in Harborline Builders with the link can edit". */
 export function linkSentence(doc: OneDriveDoc, l: { scope: OdScope; perm: OdPerm; people?: string[] }): string {
   const v = permVerb(l.perm);
   switch (l.scope) {

@@ -20,7 +20,7 @@ export const cloudModule7Lessons: Lesson[] = [
         blocks: [
           {
             type: "scenario",
-            role: "You draft patient communications at Lakeside Medical Associates.",
+            role: "You draft patient communications at Harborline Builders.",
             text: "You type 'write a letter about missed appointments' and get four bland paragraphs that could belong to any organization, at a reading level most of your patients would struggle with, in a tone that sounds faintly like a debt collector. The tool was not wrong; it had nothing to work with.",
             task: "Learn to supply the context that turns a generic response into a usable draft.",
           },
@@ -155,7 +155,7 @@ export const cloudModule7Lessons: Lesson[] = [
         blocks: [
           {
             type: "scenario",
-            role: "You prepare a policy summary at Lakeside Medical Associates.",
+            role: "You prepare a policy summary at Harborline Builders.",
             text: "You ask an AI tool to summarize the HIPAA requirements for records retention. The answer is well organized, appropriately hedged, and cites a specific section of the regulation with a specific retention period. The section number does not exist. Nothing in the response looked wrong.",
             task: "Build a verification habit strong enough that plausible errors do not reach anyone.",
           },

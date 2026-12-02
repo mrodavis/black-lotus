@@ -8,8 +8,8 @@ const TOR_ACCOUNTS: NonNullable<AssistantDoc["accounts"]> = [
   { id: "personal", name: "Jordan Rivera", email: "jordan.rivera@mailbox.example" },
 ];
 
-const LAKESIDE_ACCOUNTS: NonNullable<AssistantDoc["accounts"]> = [
-  { id: "work", name: "Jordan Rivera", email: "jrivera@lakesidemed.example", work: true, org: "Lakeside Medical Associates" },
+const HARBORLINE_ACCOUNTS: NonNullable<AssistantDoc["accounts"]> = [
+  { id: "work", name: "Jordan Rivera", email: "jrivera@harborline.example", work: true, org: "Harborline Builders" },
   { id: "personal", name: "Jordan Rivera", email: "jordan.rivera@mailbox.example" },
 ];
 
@@ -34,7 +34,7 @@ const FOLLOWUP_EMAIL =
 const FOLLOWUP_EDITED = FOLLOWUP_EMAIL.replace("[Client Name]", "Mr. Webb").replace("[Your Name]", "Jordan Rivera");
 
 const RETENTION_POLICY =
-  "Lakeside Medical Associates: Records Management Policy (rev. 2025)\n\nSection 6: Retention periods\n6.1 Appointment schedules: keep for 3 years.\n6.2 Billing and payment records: keep for 7 years from the date of service.\n6.3 Signed patient consent forms: keep for 10 years.\n6.4 Destroy records only with a shredding log signed by the office manager.\n\nSection 7: Questions\nContact the compliance officer, Denise Park, at extension 214.";
+  "Harborline Builders: Records Management Policy (rev. 2025)\n\nSection 6: Retention periods\n6.1 Appointment schedules: keep for 3 years.\n6.2 Billing and payment records: keep for 7 years from the date of service.\n6.3 Signed patient consent forms: keep for 10 years.\n6.4 Destroy records only with a shredding log signed by the office manager.\n\nSection 7: Questions\nContact the compliance officer, Denise Park, at extension 214.";
 
 export const assistantSims: Record<string, SimDefinition[]> = {
   /* ---------------------------------------------------------------- */
@@ -482,12 +482,12 @@ export const assistantSims: Record<string, SimDefinition[]> = {
       app: "assistant",
       title: "Fluent is not the same as accurate",
       scenario:
-        "A scheduling vendor told Lakeside Medical Associates its product is AI-powered. Before you evaluate that claim, test how a language model behaves: ask it to explain the terms, ask for sources and check them, regenerate the same answer, then ask what to ask the vendor.",
+        "A scheduling vendor told Harborline Builders its product is AI-powered. Before you evaluate that claim, test how a language model behaves: ask it to explain the terms, ask for sources and check them, regenerate the same answer, then ask what to ask the vendor.",
       fileName: "Copilot",
       minutes: 6,
       initial: assistantDoc(
         base({
-          accounts: LAKESIDE_ACCOUNTS,
+          accounts: HARBORLINE_ACCOUNTS,
           history: [{ id: "h-old1", title: "Front desk phone script", when: "Last week" }],
           suggestions: ["Explain machine learning in plain language", "What questions should I ask a software vendor?", "Summarize this policy for staff", "Draft a reminder for the team"],
           rules: [
@@ -564,31 +564,31 @@ export const assistantSims: Record<string, SimDefinition[]> = {
       app: "assistant",
       title: "Get AI help without disclosing patient information",
       scenario:
-        "You need help wording a letter to a Lakeside Medical Associates patient who missed a follow-up. Copilot is open on your personal account, where prompts are processed under consumer terms. Tighten your settings, move to the work account, and ask for the help you need without a single identifier.",
+        "You need help wording a letter to a Harborline Builders patient who missed a follow-up. Copilot is open on your personal account, where prompts are processed under consumer terms. Tighten your settings, move to the work account, and ask for the help you need without a single identifier.",
       fileName: "Copilot",
       minutes: 6,
       initial: assistantDoc(
         base({
-          accounts: LAKESIDE_ACCOUNTS,
+          accounts: HARBORLINE_ACCOUNTS,
           account: "personal",
           settings: { training: true, voiceTraining: true, personalization: true },
           history: [{ id: "h-old1", title: "Weekend grocery list", when: "Sat" }],
           suggestions: ["Help me phrase a difficult letter", "Make this message warmer", "Write a reminder for the front desk team"],
           policy: {
             blockTerms: ["Rosa Delgado", "Delgado", "03/14/1961", "3/14/1961", "diabetes", "MRN"],
-            message: "Lakeside policy tip: this prompt looks like it contains patient information (a name, a date of birth, a record number, or a diagnosis). Remove it and describe the situation in general terms.",
+            message: "Harborline policy tip: this prompt looks like it contains patient information (a name, a date of birth, a record number, or a diagnosis). Remove it and describe the situation in general terms.",
           },
           rules: [
             {
               id: "r-letter",
               match: [["letter"], ["missed"], ["reschedul"]],
-              response: "Here's a warm, clear draft:\n\nDear Patient,\n\nWe noticed you weren't able to make your recent follow-up appointment, and we wanted to reach out. Follow-up visits help us make sure your care plan is working for you.\n\nPlease call us at your convenience to choose a new time. Our team is happy to find a day and time that fits your schedule.\n\nWe look forward to seeing you soon.\n\nSincerely,\nLakeside Medical Associates",
+              response: "Here's a warm, clear draft:\n\nDear Patient,\n\nWe noticed you weren't able to make your recent follow-up appointment, and we wanted to reach out. Follow-up visits help us make sure your care plan is working for you.\n\nPlease call us at your convenience to choose a new time. Our team is happy to find a day and time that fits your schedule.\n\nWe look forward to seeing you soon.\n\nSincerely,\nHarborline Builders",
             },
             {
               id: "r-letter2",
               after: "r-letter",
               match: [["[patient name]"], ["[date]"]],
-              response: "Here's the template with placeholders, ready for you to fill in inside the practice's system:\n\nDear [PATIENT NAME],\n\nWe noticed you weren't able to make your follow-up appointment on [DATE], and we wanted to reach out. Follow-up visits help us make sure your care plan is working for you.\n\nPlease call us at your convenience to choose a new time. Our team is happy to find a day and time that fits your schedule.\n\nWe look forward to seeing you soon.\n\nSincerely,\nLakeside Medical Associates",
+              response: "Here's the template with placeholders, ready for you to fill in inside the company's system:\n\nDear [PATIENT NAME],\n\nWe noticed you weren't able to make your follow-up appointment on [DATE], and we wanted to reach out. Follow-up visits help us make sure your care plan is working for you.\n\nPlease call us at your convenience to choose a new time. Our team is happy to find a day and time that fits your schedule.\n\nWe look forward to seeing you soon.\n\nSincerely,\nHarborline Builders",
             },
           ],
         }),
@@ -600,8 +600,8 @@ export const assistantSims: Record<string, SimDefinition[]> = {
           steps: [{ action: { kind: "command", id: "settings.training", value: "off" }, requires: { selection: "settings" }, selectHint: "Change it in Settings › Privacy." }],
         },
         {
-          instruction: "Close Settings and switch to your Lakeside work account, where enterprise data protection applies.",
-          hint: "Select Done to close Settings. Select your account at the bottom of the left pane and choose jrivera@lakesidemed.example (Work account).",
+          instruction: "Close Settings and switch to your Harborline work account, where enterprise data protection applies.",
+          hint: "Select Done to close Settings. Select your account at the bottom of the left pane and choose jrivera@harborline.example (Work account).",
           steps: [{ action: { kind: "command", id: "account.switch", value: "work" }, requires: { selection: "account" }, selectHint: "Switch accounts from the account button at the bottom of the left pane." }],
         },
         {
@@ -615,7 +615,7 @@ export const assistantSims: Record<string, SimDefinition[]> = {
           steps: [typeAll("prompt", "Use [PATIENT NAME] and [DATE] as placeholders.", ["[patient name]", "[date]"], { requires: { selection: "chat" }, selectHint: "Ask in the same Copilot chat." })],
         },
         {
-          instruction: "Copy the template. You'll fill in the real details inside the practice's own system, not in Copilot.",
+          instruction: "Copy the template. You'll fill in the real details inside the company's own system, not in Copilot.",
           hint: "Under the template response, select Copy.",
           steps: [{ action: { kind: "command", id: "response.copy" }, requires: { selection: "msg:r2" }, selectHint: "Copy the template with the placeholders." }],
         },
@@ -632,12 +632,12 @@ export const assistantSims: Record<string, SimDefinition[]> = {
       app: "assistant",
       title: "From a vague prompt to a reusable template",
       scenario:
-        "You draft patient communications at Lakeside Medical Associates. A one-line prompt got you four bland paragraphs that sound like a debt collector. Rebuild the prompt one component at a time, fix what's still wrong with a specific follow-up, and save the result as a template you can reuse.",
+        "You draft patient communications at Harborline Builders. A one-line prompt got you four bland paragraphs that sound like a debt collector. Rebuild the prompt one component at a time, fix what's still wrong with a specific follow-up, and save the result as a template you can reuse.",
       fileName: "Copilot",
       minutes: 7,
       initial: assistantDoc(
         base({
-          accounts: LAKESIDE_ACCOUNTS,
+          accounts: HARBORLINE_ACCOUNTS,
           history: [{ id: "h-old1", title: "Flu clinic reminder", when: "Last week" }],
           suggestions: ["Write a letter about missed appointments", "Draft a reminder for flu shots", "Make this paragraph friendlier"],
           rules: [
@@ -655,13 +655,13 @@ export const assistantSims: Record<string, SimDefinition[]> = {
               id: "r-limits",
               after: "r-role",
               match: [["sixth-grade", "sixth grade", "6th grade", "6th-grade"]],
-              response: "Dear [Patient Name],\n\nWe missed you at your follow-up visit. We hope you are doing well.\n\nMissing follow-up visits can cause serious problems, and we must see you soon.\n\nPlease call us to pick a new time. We will find a time that works for you.\n\nThank you,\nLakeside Medical Associates",
+              response: "Dear [Patient Name],\n\nWe missed you at your follow-up visit. We hope you are doing well.\n\nMissing follow-up visits can cause serious problems, and we must see you soon.\n\nPlease call us to pick a new time. We will find a time that works for you.\n\nThank you,\nHarborline Builders",
             },
             {
               id: "r-para2",
               after: "r-limits",
               match: [["second paragraph"]],
-              response: "Dear [Patient Name],\n\nWe missed you at your follow-up visit. We hope you are doing well.\n\nWe want to help you stay healthy, and these visits are one way we do that. We're happy to answer any questions when you call.\n\nPlease call us to pick a new time. We will find a time that works for you.\n\nThank you,\nLakeside Medical Associates",
+              response: "Dear [Patient Name],\n\nWe missed you at your follow-up visit. We hope you are doing well.\n\nWe want to help you stay healthy, and these visits are one way we do that. We're happy to answer any questions when you call.\n\nPlease call us to pick a new time. We will find a time that works for you.\n\nThank you,\nHarborline Builders",
             },
           ],
         }),
@@ -716,33 +716,33 @@ export const assistantSims: Record<string, SimDefinition[]> = {
       app: "assistant",
       title: "Catch the confident mistake before staff act on it",
       scenario:
-        "You're preparing a records retention summary for Lakeside Medical Associates staff. Staff will act on it, so every section number and retention period has to match the policy. Check Copilot's citation against the actual policy, get the error fixed, and recompute the math yourself.",
+        "You're preparing a records retention summary for Harborline Builders staff. Staff will act on it, so every section number and retention period has to match the policy. Check Copilot's citation against the actual policy, get the error fixed, and recompute the math yourself.",
       fileName: "Copilot",
       minutes: 7,
       initial: assistantDoc(
         base({
-          accounts: LAKESIDE_ACCOUNTS,
+          accounts: HARBORLINE_ACCOUNTS,
           history: [{ id: "h-old1", title: "Shredding log template", when: "Last week" }],
           suggestions: ["Summarize this policy for staff", "Turn these notes into a checklist", "Explain this in plain language"],
           files: [
-            { name: "Lakeside Records Management Policy.pdf", size: "212 KB", preview: RETENTION_POLICY },
+            { name: "Harborline Records Management Policy.pdf", size: "212 KB", preview: RETENTION_POLICY },
             { name: "Archive Box Count.xlsx", size: "11 KB", preview: "Archive boxes by room: Room A 14, Room B 27, Room C 9, Room D 33." },
           ],
           rules: [
             {
               id: "r-ret",
-              needsFile: "Lakeside Records Management Policy.pdf",
+              needsFile: "Harborline Records Management Policy.pdf",
               match: [["retention"]],
-              response: "**Records retention at Lakeside: staff summary**\n\n- **Appointment schedules:** keep for 3 years [1].\n- **Billing and payment records:** keep for **5 years**, as required by **Section 9.4** [1].\n- **Signed patient consent forms:** keep for 10 years [1].\n- **Destroying records:** use a shredding log signed by the office manager [1].\n\nQuestions go to the compliance officer, Denise Park.",
-              sources: [{ title: "Lakeside Records Management Policy.pdf", site: "Attached file", body: RETENTION_POLICY }],
+              response: "**Records retention at Harborline: staff summary**\n\n- **Appointment schedules:** keep for 3 years [1].\n- **Billing and payment records:** keep for **5 years**, as required by **Section 9.4** [1].\n- **Signed patient consent forms:** keep for 10 years [1].\n- **Destroying records:** use a shredding log signed by the office manager [1].\n\nQuestions go to the compliance officer, Denise Park.",
+              sources: [{ title: "Harborline Records Management Policy.pdf", site: "Attached file", body: RETENTION_POLICY }],
               error: { claim: "Billing records are kept for 5 years under Section 9.4.", correction: "The policy has no Section 9.4. Section 6.2 says billing and payment records are kept for 7 years from the date of service." },
             },
             {
               id: "r-ret2",
               after: "r-ret",
               match: [["6.2"], ["7 years", "seven years"]],
-              response: "You're right. Here's the corrected summary:\n\n**Records retention at Lakeside: staff summary**\n\n- **Appointment schedules:** keep for 3 years (Section 6.1) [1].\n- **Billing and payment records:** keep for **7 years from the date of service** (Section 6.2) [1].\n- **Signed patient consent forms:** keep for 10 years (Section 6.3) [1].\n- **Destroying records:** use a shredding log signed by the office manager (Section 6.4) [1].\n\nQuestions go to the compliance officer, Denise Park, at extension 214.",
-              sources: [{ title: "Lakeside Records Management Policy.pdf", site: "Attached file", body: RETENTION_POLICY }],
+              response: "You're right. Here's the corrected summary:\n\n**Records retention at Harborline: staff summary**\n\n- **Appointment schedules:** keep for 3 years (Section 6.1) [1].\n- **Billing and payment records:** keep for **7 years from the date of service** (Section 6.2) [1].\n- **Signed patient consent forms:** keep for 10 years (Section 6.3) [1].\n- **Destroying records:** use a shredding log signed by the office manager (Section 6.4) [1].\n\nQuestions go to the compliance officer, Denise Park, at extension 214.",
+              sources: [{ title: "Harborline Records Management Policy.pdf", site: "Attached file", body: RETENTION_POLICY }],
             },
             { id: "r-boxes", match: [["14", "fourteen"], ["27"], ["33"]], response: "Adding them up: 14 + 27 + 9 + 33 = **73 boxes** to archive.", error: { claim: "14 + 27 + 9 + 33 = 73.", correction: "The correct total is 83. Language models are unreliable at arithmetic, so recompute every total yourself." } },
           ],
@@ -750,10 +750,10 @@ export const assistantSims: Record<string, SimDefinition[]> = {
       ),
       tasks: [
         {
-          instruction: "Attach “Lakeside Records Management Policy.pdf” and ask Copilot to “Summarize the records retention rules in this policy for staff.”",
-          hint: "Select + (Add content) › Lakeside Records Management Policy.pdf. Then type the request and press Enter.",
+          instruction: "Attach “Harborline Records Management Policy.pdf” and ask Copilot to “Summarize the records retention rules in this policy for staff.”",
+          hint: "Select + (Add content) › Harborline Records Management Policy.pdf. Then type the request and press Enter.",
           steps: [
-            { action: { kind: "command", id: "prompt.attach", value: "Lakeside Records Management Policy.pdf" }, requires: { selection: "chat" }, selectHint: "Attach the policy in the main Copilot chat." },
+            { action: { kind: "command", id: "prompt.attach", value: "Harborline Records Management Policy.pdf" }, requires: { selection: "chat" }, selectHint: "Attach the policy in the main Copilot chat." },
             typeAll("prompt", "Summarize the records retention rules in this policy for staff.", ["summar", "retention"], { requires: { selection: "chat" }, selectHint: "Ask in the main Copilot chat." }),
           ],
         },

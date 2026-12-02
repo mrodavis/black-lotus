@@ -3,7 +3,7 @@ import type { PptSlide, SimDefinition } from "@/types/sim";
 /** PowerPoint Module 1: Getting Started. Keys are `${moduleSlug}::${lessonSlug}`. */
 
 const briefing: PptSlide[] = [
-  { id: "s1", layout: "Title Slide", title: "October All-Staff Briefing", subtitle: "Lakeside Medical Associates" },
+  { id: "s1", layout: "Title Slide", title: "October All-Staff Briefing", subtitle: "Harborline Builders" },
   { id: "s2", layout: "Title and Content", title: "What's New This Month", body: ["Patient portal goes live October 27", "Flu shot clinic every Tuesday", "Parking garage level 2 reopens"] },
   { id: "s3", layout: "Title and Content", title: "Flu Shot Clinic", body: ["Tuesdays, 8:00 AM to 12:00 PM", "Walk-ins welcome", "Staff flu shots are free"] },
   { id: "s4", layout: "Two Content", title: "Front Desk Reminders", body: ["Verify insurance at every visit", "Scan a photo ID"], body2: ["Confirm the phone number", "Offer portal sign-up"] },
@@ -11,7 +11,7 @@ const briefing: PptSlide[] = [
 ];
 
 const orientation: PptSlide[] = [
-  { id: "s1", layout: "Title Slide", title: "New Staff Orientation", subtitle: "Lakeside Medical Associates" },
+  { id: "s1", layout: "Title Slide", title: "New Staff Orientation", subtitle: "Harborline Builders" },
   { id: "s2", layout: "Title and Content", title: "Your First Day", body: ["Badge photo at 8:30 AM", "Meet your supervisor", "Tour the clinic"] },
   { id: "s3", layout: "Title and Content", title: "Our Clinic Hours", body: ["Monday to Friday: 8:00 AM to 6:00 PM", "Saturday: 9:00 AM to 1:00 PM", "Closed Sundays and holidays"] },
   { id: "s4", layout: "Title and Content", title: "Old Parking Rules", body: ["Park on Maple Street", "Get a permit from the front desk"] },
@@ -24,7 +24,7 @@ export const pptModule1Sims: Record<string, SimDefinition[]> = {
       id: "ppt-m1-getting-started-1",
       app: "powerpoint",
       title: "Find your way around the staff briefing",
-      scenario: "You prepare the monthly all-staff briefing at Lakeside Medical Associates. Before you start editing, get comfortable moving between views and setting up your workspace.",
+      scenario: "You prepare the monthly all-staff briefing at Harborline Builders. Before you start editing, get comfortable moving between views and setting up your workspace.",
       fileName: "October All-Staff Briefing.pptx",
       minutes: 5,
       initial: { active: "s1", slides: briefing },
@@ -88,7 +88,7 @@ export const pptModule1Sims: Record<string, SimDefinition[]> = {
       initial: {
         active: "s1",
         slides: [
-          { id: "s1", layout: "Title Slide", title: "Q3 Staff Meeting", subtitle: "Lakeside Medical Associates · October 2026" },
+          { id: "s1", layout: "Title Slide", title: "Q3 Staff Meeting", subtitle: "Harborline Builders · October 2026" },
           { id: "s2", layout: "Title and Content", title: "Quarter at a Glance", body: ["Patient visits up 9%", "Average wait time: 14 minutes", "Portal sign-ups: 1,240"] },
           { id: "s3", layout: "Title and Content", title: "Coming in Q4", body: ["Flu season staffing plan", "New check-in kiosks", "Holiday schedule"] },
           { id: "s4", layout: "Title Only", title: "Thank You" },
@@ -106,9 +106,9 @@ export const pptModule1Sims: Record<string, SimDefinition[]> = {
           steps: [{ action: { kind: "command", id: "qat.autosave" } }],
         },
         {
-          instruction: "Share the presentation with dwhitfield@lakeside.example so she can view it but not edit it.",
+          instruction: "Share the presentation with dwhitfield@harborline.example so she can view it but not edit it.",
           hint: "File › Share. Type the email address, change the permission to Can view, then click Send.",
-          steps: [{ action: { kind: "dialog", id: "file.share", values: { email: "dwhitfield@lakeside.example", permission: "Can view" } } }],
+          steps: [{ action: { kind: "dialog", id: "file.share", values: { email: "dwhitfield@harborline.example", permission: "Can view" } } }],
         },
         {
           instruction: "Copy a sharing link that you can paste into the meeting invitation.",
@@ -137,7 +137,7 @@ export const pptModule1Sims: Record<string, SimDefinition[]> = {
       id: "ppt-m1-creating-opening-1",
       app: "powerpoint",
       title: "Start from a template, then convert an old deck",
-      scenario: "You produce the monthly briefing at Lakeside Medical Associates. Start this month's deck from a theme template instead of rebuilding it, then bring an old front desk deck up to the current file format.",
+      scenario: "You produce the monthly briefing at Harborline Builders. Start this month's deck from a theme template instead of rebuilding it, then bring an old front desk deck up to the current file format.",
       fileName: "Presentation1.pptx",
       minutes: 5,
       initial: { active: "s1", slides: [{ id: "s1", layout: "Title Slide" }] },
@@ -153,9 +153,9 @@ export const pptModule1Sims: Record<string, SimDefinition[]> = {
           steps: [{ action: { kind: "type", target: "s1.title", value: "November All-Staff Briefing" } }],
         },
         {
-          instruction: "Type the subtitle “Lakeside Medical Associates”.",
+          instruction: "Type the subtitle “Harborline Builders”.",
           hint: "Click “Click to add subtitle”, type the subtitle, then click outside the placeholder.",
-          steps: [{ action: { kind: "type", target: "s1.subtitle", value: "Lakeside Medical Associates" } }],
+          steps: [{ action: { kind: "type", target: "s1.subtitle", value: "Harborline Builders" } }],
         },
         {
           instruction: "Add a new slide with the Title and Content layout.",
@@ -200,7 +200,7 @@ export const pptModule1Sims: Record<string, SimDefinition[]> = {
       initial: {
         active: "s1",
         slides: [
-          { id: "s1", layout: "Title Slide", title: "Welcome to Lakeside Medical Associates", subtitle: "New Hire Orientation" },
+          { id: "s1", layout: "Title Slide", title: "Welcome to Harborline Builders", subtitle: "New Hire Orientation" },
           { id: "s2", layout: "Title and Content", title: "Your First Days", body: ["Pick up your badge at the front desk", "Complete HIPAA training", "Meet your team lead"] },
           { id: "s3", layout: "Title and Content", title: "Where to Find Help", body: ["Employee handbook on the intranet", "HR office, room 210", "IT Help Desk: ext. 4100"] },
           { id: "s4", layout: "Title Only", title: "We're Glad You're Here" },
@@ -252,7 +252,7 @@ export const pptModule1Sims: Record<string, SimDefinition[]> = {
       id: "ppt-m1-slide-basics-1",
       app: "powerpoint",
       title: "Add and arrange the orientation slides",
-      scenario: "You are building the new staff orientation deck at Lakeside Medical Associates. Use layouts so every title lands in the same place, and put the slides in a sensible order.",
+      scenario: "You are building the new staff orientation deck at Harborline Builders. Use layouts so every title lands in the same place, and put the slides in a sensible order.",
       fileName: "New Staff Orientation.pptx",
       minutes: 6,
       initial: { active: "s1", slides: orientation },
@@ -305,7 +305,7 @@ export const pptModule1Sims: Record<string, SimDefinition[]> = {
         active: "s1",
         size: "4:3",
         slides: [
-          { id: "s1", layout: "Title Slide", title: "New Staff Orientation", subtitle: "Lakeside Medical Associates" },
+          { id: "s1", layout: "Title Slide", title: "New Staff Orientation", subtitle: "Harborline Builders" },
           { id: "s2", layout: "Title and Content", title: "Your First Day", titleProps: { size: 54, color: "#C00000", font: "Georgia" }, body: ["Badge photo at 8:30 AM", "Meet your supervisor", "Tour the clinic"] },
           { id: "s3", layout: "Title and Content", title: "Our Clinic Hours", body: ["Monday to Friday: 8:00 AM to 6:00 PM", "Saturday: 9:00 AM to 1:00 PM"] },
           { id: "s4", layout: "Title Only", title: "Who to Call" },

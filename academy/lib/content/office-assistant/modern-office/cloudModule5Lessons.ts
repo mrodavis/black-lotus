@@ -20,7 +20,7 @@ export const cloudModule5Lessons: Lesson[] = [
         blocks: [
           {
             type: "scenario",
-            role: "You are the first person staff ask when something breaks at Lakeside Medical Associates.",
+            role: "You are the first person staff ask when something breaks at Harborline Builders.",
             text: "A colleague says 'the internet is down.' The EHR will not load, but Outlook is receiving mail and a colleague's phone loads pages fine on the office wireless. Something is wrong, and 'the internet' is too vague to act on.",
             task: "Understand the steps well enough to isolate which one is failing.",
           },
@@ -149,7 +149,7 @@ export const cloudModule5Lessons: Lesson[] = [
         blocks: [
           {
             type: "scenario",
-            role: "Lakeside Medical Associates operates two locations.",
+            role: "Harborline Builders operates two locations.",
             text: "Each office has its own local network of workstations, printers, and wireless. The two offices need to share systems, and both need the internet. Three different kinds of connection are involved, and calling all of them 'the network' makes every conversation about them confusing.",
             task: "Distinguish the scales of network so you can describe where a problem or a requirement sits.",
           },
@@ -194,7 +194,7 @@ export const cloudModule5Lessons: Lesson[] = [
           {
             type: "knowledge-check",
             question:
-              "Two Lakeside offices are connected over the internet using a VPN. What does the VPN provide?",
+              "Two Harborline offices are connected over the internet using a VPN. What does the VPN provide?",
             options: [
               "A faster connection than the internet alone",
               "An encrypted tunnel across public infrastructure, so the two LANs can exchange traffic privately",
@@ -226,7 +226,7 @@ export const cloudModule5Lessons: Lesson[] = [
           "Draw the network of a place you know. Show the modem, router, switch, access points, and every connected device, and label which are wired and which wireless.",
           "Mark the boundary between the LAN and the WAN on your diagram, and explain what crosses it.",
           "For each device, state whether wired or wireless is the better choice and why.",
-          "Explain in three sentences why the two Lakeside offices need a VPN rather than simply connecting over the internet.",
+          "Explain in three sentences why the two Harborline offices need a VPN rather than simply connecting over the internet.",
         ],
       },
     ],

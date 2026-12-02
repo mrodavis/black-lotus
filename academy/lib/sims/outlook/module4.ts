@@ -1,7 +1,7 @@
 import type { SimDefinition, SimStep } from "@/types/sim";
 import type { OlEvent } from "@/components/sim/apps/outlook/types";
 import { ACCEPT, TENTATIVE, msg, recipients } from "@/components/sim/apps/outlook/simkit";
-import { BRIGHT, DENISE, HILL, KEISHA, ME, OMAR, PATEL, PRIYA, lakeside } from "./fixtures";
+import { BRIGHT, DENISE, HILL, KEISHA, ME, OMAR, PATEL, PRIYA, harborline } from "./fixtures";
 
 /* Module 4: Calendar and Meetings (new Outlook for Windows). "Today" is Tuesday, October 20, 2026. */
 
@@ -33,10 +33,10 @@ export const outlookModule4Sims: Record<string, SimDefinition[]> = {
       app: "outlook-new",
       title: "Set up the front desk week",
       scenario:
-        "Denise wants the front desk calendar to show what is really happening this week: the Saturday flu clinic setup, Dr. Hill's day out, and a delivery that moved. Get the calendar right so anyone who checks it can trust it.",
+        "Denise wants the front desk calendar to show what is really happening this week: the Saturday flu clinic setup, Tom Hill's day out, and a delivery that moved. Get the calendar right so anyone who checks it can trust it.",
       fileName: "Calendar",
       minutes: 7,
-      initial: lakeside([], { module: "calendar", calView: "Work Week", calDate: "2026-10-20", events: WEEK }),
+      initial: harborline([], { module: "calendar", calView: "Work Week", calDate: "2026-10-20", events: WEEK }),
       tasks: [
         {
           instruction: "Switch the calendar to Month view so you can see the whole month at once.",
@@ -52,11 +52,11 @@ export const outlookModule4Sims: Record<string, SimDefinition[]> = {
           ],
         },
         {
-          instruction: 'Dr. Hill is out on Friday, October 23. Add an all-day event named "Dr. Hill out of office" that shows as Out of office.',
+          instruction: 'Tom Hill is out on Friday, October 23. Add an all-day event named "Tom Hill out of office" that shows as Out of office.',
           hint: "New event › title › date 10/23/2026 › turn on All day › Event tab › Show as (the Busy button) › Out of office › Save.",
           steps: [
             NEW_EVENT,
-            { action: { kind: "dialog", id: "event.save", values: { title: "Dr. Hill out of office", startDate: "10/23/2026", allDay: true, showAs: "Out of Office" } } },
+            { action: { kind: "dialog", id: "event.save", values: { title: "Tom Hill out of office", startDate: "10/23/2026", allDay: true, showAs: "Out of Office" } } },
           ],
         },
         {
@@ -87,7 +87,7 @@ export const outlookModule4Sims: Record<string, SimDefinition[]> = {
         "Do the lesson Challenge in a working copy of new Outlook: put three real-looking items on the front desk calendar and fix one that changed. When you finish, enter your name and print or save your results page to submit.",
       fileName: "Calendar",
       minutes: 8,
-      initial: lakeside([], { module: "calendar", calView: "Work Week", calDate: "2026-10-26", now: "2026-10-23T16:00", events: NEXT_WEEK.slice(1) }),
+      initial: harborline([], { module: "calendar", calView: "Work Week", calDate: "2026-10-26", now: "2026-10-23T16:00", events: NEXT_WEEK.slice(1) }),
       tasks: [
         {
           instruction: 'Create an event named "Insurance verification calls" on Monday, October 26 from 9:00 AM to 10:00 AM in the "Front desk" with a reminder 15 minutes before.',
@@ -140,10 +140,10 @@ export const outlookModule4Sims: Record<string, SimDefinition[]> = {
       app: "outlook-new",
       title: "Answer invitations and book a meeting",
       scenario:
-        "Three meeting invitations are waiting, and Dr. Patel asked you to set up a short flu clinic planning meeting with her and Denise on Thursday afternoon. Answer each invitation the right way, then use the Scheduling Assistant to find a time that works for everyone.",
+        "Three meeting invitations are waiting, and Raj Patel asked you to set up a short flu clinic planning meeting with her and Denise on Thursday afternoon. Answer each invitation the right way, then use the Scheduling Assistant to find a time that works for everyone.",
       fileName: "Inbox",
       minutes: 8,
-      initial: lakeside(
+      initial: harborline(
         [
           msg("m1", DENISE, "Quarterly safety training", "All front desk staff, please attend the quarterly safety training.", "2026-10-20T08:20", {
             to: [ME],
@@ -189,8 +189,8 @@ export const outlookModule4Sims: Record<string, SimDefinition[]> = {
         },
         {
           instruction:
-            'Set up a 30-minute meeting named "Flu clinic planning" in the "Break room" with Dr. Patel and Denise on Thursday, October 22. Use the Scheduling Assistant to find the first half hour after 1:00 PM when both of them are free, then send it.',
-          hint: "Calendar › New event. Add Dr. Anita Patel and Denise Carter under Invite attendees, set the date to 10/22/2026, then open Scheduling Assistant: Dr. Patel is busy until 3:00 PM and Denise is busy from 3:30 PM, so choose 3:00 PM to 3:30 PM. Go back to the event, add the title and location, and select Send.",
+            'Set up a 30-minute meeting named "Flu clinic planning" in the "Break room" with Raj Patel and Denise on Thursday, October 22. Use the Scheduling Assistant to find the first half hour after 1:00 PM when both of them are free, then send it.',
+          hint: "Calendar › New event. Add Anita Patel and Denise Carter under Invite attendees, set the date to 10/22/2026, then open Scheduling Assistant: Raj Patel is busy until 3:00 PM and Denise is busy from 3:30 PM, so choose 3:00 PM to 3:30 PM. Go back to the event, add the title and location, and select Send.",
           steps: [
             NEW_EVENT,
             { action: { kind: "type", target: "event.required", value: recipients(PATEL.email, DENISE.email) } },
@@ -208,7 +208,7 @@ export const outlookModule4Sims: Record<string, SimDefinition[]> = {
         "Do the lesson Challenge in a working copy of new Outlook: answer two invitations, propose a better time for a third, and book a meeting with the Scheduling Assistant. When you finish, enter your name and print or save your results page to submit.",
       fileName: "Inbox",
       minutes: 9,
-      initial: lakeside(
+      initial: harborline(
         [
           msg("m1", PATEL, "Flu clinic volunteer briefing", "A short briefing for everyone working Saturday's flu clinic.", "2026-10-20T08:30", {
             to: [ME],
@@ -233,12 +233,12 @@ export const outlookModule4Sims: Record<string, SimDefinition[]> = {
       ),
       tasks: [
         {
-          instruction: 'Accept Dr. Patel\'s invitation "Flu clinic volunteer briefing".',
+          instruction: 'Accept Raj Patel\'s invitation "Flu clinic volunteer briefing".',
           hint: "Select the invitation › Accept.",
           steps: [{ action: { kind: "command", id: "invite.respond", value: ACCEPT }, requires: { selection: "msg:m1" }, selectHint: 'Select "Flu clinic volunteer briefing" first.' }],
         },
         {
-          instruction: 'Respond Tentative to Dr. Hill\'s "Lunch talk: new referral portal".',
+          instruction: 'Respond Tentative to Tom Hill\'s "Lunch talk: new referral portal".',
           hint: "Select the invitation › Tentative.",
           steps: [{ action: { kind: "command", id: "invite.respond", value: TENTATIVE }, requires: { selection: "msg:m2" }, selectHint: 'Select "Lunch talk: new referral portal" first.' }],
         },
@@ -273,7 +273,7 @@ export const outlookModule4Sims: Record<string, SimDefinition[]> = {
         "Next week the front desk starts a short Monday huddle, Keisha is working from home on Tuesday, and the kiosk vendor canceled their demo. Update the calendar so everyone gets the right invitations and updates.",
       fileName: "Calendar",
       minutes: 7,
-      initial: lakeside([], { module: "calendar", calView: "Work Week", calDate: "2026-10-26", now: "2026-10-23T15:00", events: NEXT_WEEK }),
+      initial: harborline([], { module: "calendar", calView: "Work Week", calDate: "2026-10-26", now: "2026-10-23T15:00", events: NEXT_WEEK }),
       tasks: [
         {
           instruction:
@@ -325,7 +325,7 @@ export const outlookModule4Sims: Record<string, SimDefinition[]> = {
         "Do the lesson Challenge in a working copy of new Outlook: set up a recurring Teams meeting, add Teams to an existing meeting, and cancel one you organized. When you finish, enter your name and print or save your results page to submit.",
       fileName: "Calendar",
       minutes: 7,
-      initial: lakeside([], { module: "calendar", calView: "Work Week", calDate: "2026-10-26", now: "2026-10-23T15:00", events: NEXT_WEEK }),
+      initial: harborline([], { module: "calendar", calView: "Work Week", calDate: "2026-10-26", now: "2026-10-23T15:00", events: NEXT_WEEK }),
       tasks: [
         {
           instruction:
@@ -370,14 +370,14 @@ export const outlookModule4Sims: Record<string, SimDefinition[]> = {
       app: "outlook-new",
       title: "Share calendars and add a second time zone",
       scenario:
-        "Omar covers the front desk when you are out and needs to see where you are, Denise manages your calendar while you are at training, and Dr. Patel has shared her calendar with you. The billing service you call every week is on Pacific time.",
+        "Omar covers the front desk when you are out and needs to see where you are, Denise manages your calendar while you are at training, and Raj Patel has shared her calendar with you. The billing service you call every week is on Pacific time.",
       fileName: "Calendar",
       minutes: 6,
-      initial: lakeside(
+      initial: harborline(
         [
-          msg("m1", PATEL, "Dr. Anita Patel has shared a calendar with you", "Dr. Anita Patel has shared her calendar with you. Accept to add it to your calendar list.", "2026-10-20T08:10", {
+          msg("m1", PATEL, "Anita Patel has shared a calendar with you", "Anita Patel has shared her calendar with you. Accept to add it to your calendar list.", "2026-10-20T08:10", {
             to: [ME],
-            shareInvite: { owner: PATEL, permission: "Can view all details", calendar: "Dr. Anita Patel" },
+            shareInvite: { owner: PATEL, permission: "Can view all details", calendar: "Anita Patel" },
           }),
         ],
         { module: "calendar", calView: "Work Week", calDate: "2026-10-20", events: WEEK },
@@ -385,7 +385,7 @@ export const outlookModule4Sims: Record<string, SimDefinition[]> = {
       tasks: [
         {
           instruction: "Share your calendar with Omar Haddad so he can see the titles and locations of your events, but not the details.",
-          hint: "Calendar › Home tab › Share calendar. Type Omar's address (omar.haddad@lakesidemed.example.com), choose Can view titles and locations, and select Share.",
+          hint: "Calendar › Home tab › Share calendar. Type Omar's address (omar.haddad@harborline.example), choose Can view titles and locations, and select Share.",
           steps: [{ action: { kind: "dialog", id: "shareCalendar", values: { person: [OMAR.email, "Omar Haddad"], permission: "Can view titles and locations" } } }],
         },
         {
@@ -394,9 +394,9 @@ export const outlookModule4Sims: Record<string, SimDefinition[]> = {
           steps: [{ action: { kind: "dialog", id: "shareCalendar", values: { person: [DENISE.email, "Denise Carter"], permission: "Delegate" } } }],
         },
         {
-          instruction: "Accept Dr. Patel's shared calendar so it appears in your calendar list.",
-          hint: "Go to Mail, select the sharing invitation from Dr. Patel, and select Accept.",
-          steps: [{ action: { kind: "command", id: "share.accept" }, requires: { selection: "msg:m1" }, selectHint: "Go to Mail and select Dr. Patel's sharing invitation first." }],
+          instruction: "Accept Raj Patel's shared calendar so it appears in your calendar list.",
+          hint: "Go to Mail, select the sharing invitation from Raj Patel, and select Accept.",
+          steps: [{ action: { kind: "command", id: "share.accept" }, requires: { selection: "msg:m1" }, selectHint: "Go to Mail and select Raj Patel's sharing invitation first." }],
         },
         {
           instruction: 'Add Pacific Time as a second time zone labeled "Billing service" so you can see their hours next to yours.',
@@ -414,7 +414,7 @@ export const outlookModule4Sims: Record<string, SimDefinition[]> = {
         "Do the lesson Challenge in a working copy of new Outlook: share your calendar at two different permission levels, accept a shared calendar, and add a second time zone. When you finish, enter your name and print or save your results page to submit.",
       fileName: "Calendar",
       minutes: 6,
-      initial: lakeside(
+      initial: harborline(
         [
           msg("m1", DENISE, "Denise Carter has shared a calendar with you", "Denise Carter has shared the Front Desk Schedule calendar with you.", "2026-10-20T08:00", {
             to: [ME],

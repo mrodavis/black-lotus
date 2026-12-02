@@ -30,7 +30,7 @@ sections: [
      blocks: [
        {
          type: "scenario",
-         role: "You design the annual staff briefing at Lakeside Medical Associates.",
+         role: "You design the annual staff briefing at Harborline Builders.",
          text: "You pick a theme with pale gray text on a white background. It looks refined on your monitor. Projected in a room where the lights must stay on, the text is close to invisible from the fourth row.",
          task: "Evaluate a theme by whether it survives a real projector in a real room.",
        },
@@ -289,17 +289,17 @@ url: "/practice/powerpoint/module-3/modifying/Powerpoint_ModifyingThemes_Practic
 sections: [
 
   {
-     heading: "Build the practice's theme once",
+     heading: "Build the company's theme once",
      blocks: [
        {
          type: "scenario",
-         role: "You standardize presentations across Lakeside Medical Associates.",
+         role: "You standardize presentations across Harborline Builders.",
          text: "Five staff produce decks and all five look different. Patients and partners see materials that do not appear to come from the same organization. Everyone is choosing colors from scratch each time, because there is nothing to choose from.",
-         task: "Define the practice's colors and fonts once as a saved theme, so consistency is the easy path.",
+         task: "Define the company's colors and fonts once as a saved theme, so consistency is the easy path.",
        },
        {
          type: "paragraph",
-         text: "Theme colors, fonts, and effects can each be changed independently from the Design tab's Variants dropdown. Set the practice's palette and typefaces, then Save Current Theme. The theme appears in your theme gallery in PowerPoint, Word, and Excel; share the saved .thmx file so colleagues get it too.",
+         text: "Theme colors, fonts, and effects can each be changed independently from the Design tab's Variants dropdown. Set the company's palette and typefaces, then Save Current Theme. The theme appears in your theme gallery in PowerPoint, Word, and Excel; share the saved .thmx file so colleagues get it too.",
        },
        {
          type: "paragraph",
@@ -621,7 +621,7 @@ alt: "Final result after modifying a theme",
        blocks: [
          {
            type: "scenario",
-           role: "You maintain the standard deck at Lakeside Medical Associates.",
+           role: "You maintain the standard deck at Harborline Builders.",
            text: "The practice logo must appear on every slide of a forty-slide deck. Pasted onto each slide by hand, it lands in forty slightly different positions and takes twenty minutes. Placed on the Slide Master, it appears once on every slide, in exactly the same place, in about fifteen seconds.",
            task: "Use the master for anything that should appear on every slide.",
          },

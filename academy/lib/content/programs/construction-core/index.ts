@@ -47,7 +47,7 @@ export const constructionCore: Program = {
     "Framing crew member",
   ],
   credentialNote:
-    "This track is free, self-paced preparation for entry-level construction work. It is not an apprenticeship and does not issue any license, card or certificate. Most carpenters learn the trade through a registered apprenticeship, union or open shop, that combines paid on-the-job training with classroom hours. In New York City, many job sites also require a Site Safety Training (SST) card from a DOB-registered provider, and most contractors want to see an OSHA 10 or OSHA 30 card. Use this track to walk into that training, or your first day on site, already knowing the basics. Building codes and site rules change and vary by town; the plans, your foreman and the local building department are always the authority.",
+    "This track is free, self-paced preparation for entry-level construction work. It is not an apprenticeship and does not issue any license, card or certificate. Many carpenters learn the trade through a registered apprenticeship, union or open shop, that combines paid on-the-job training with classroom hours. In New York City, many job sites also require a Site Safety Training (SST) card from a DOB-registered provider, and most contractors want to see an OSHA 10 or OSHA 30 card. Use this track to walk into that training, or your first day on site, already knowing the basics. Building codes and site rules change and vary by town; the plans, your foreman and the local building department are always the authority.",
   relatedCertifications: [
     {
       name: "OSHA 10 or OSHA 30 Construction card",

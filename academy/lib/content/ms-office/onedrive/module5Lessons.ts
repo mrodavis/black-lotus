@@ -30,13 +30,13 @@ export const onedriveModule5Lessons: Lesson[] = [
         blocks: [
           {
             type: "scenario",
-            role: "You work at the front desk computer at Lakeside.",
+            role: "You work at the front desk computer at Harborline.",
             text: "You have been opening OneDrive in a browser all morning. Maria points to the cloud icon at the bottom right of your screen: the OneDrive sync app is already set up on this computer. Your OneDrive is right there in File Explorer, and anything you save into it is in OneDrive everywhere.",
             task: "Use OneDrive from File Explorer, check that files are synced, and pause syncing when the network is busy.",
           },
           {
             type: "paragraph",
-            text: "The OneDrive sync app comes with Windows 11. Once you sign in, it adds a folder to File Explorer named for your account: OneDrive - Lakeside Medical Associates for a work account, or OneDrive - Personal. That folder is your OneDrive. Files you save there upload automatically, and changes made on another device download automatically. You can also save into it from any app with File › Save As and the OneDrive location.",
+            text: "The OneDrive sync app comes with Windows 11. Once you sign in, it adds a folder to File Explorer named for your account: OneDrive - Harborline Builders for a work account, or OneDrive - Personal. That folder is your OneDrive. Files you save there upload automatically, and changes made on another device download automatically. You can also save into it from any app with File › Save As and the OneDrive location.",
           },
           {
             type: "table",
@@ -97,7 +97,7 @@ export const onedriveModule5Lessons: Lesson[] = [
         blocks: [
           {
             type: "knowledge-check",
-            question: "You save a file into the OneDrive - Lakeside Medical Associates folder in File Explorer. Where is it?",
+            question: "You save a file into the OneDrive - Harborline Builders folder in File Explorer. Where is it?",
             options: ["Only on this computer", "In your OneDrive, available on the web and your other devices", "In the team's SharePoint library", "In your email"],
             correctIndex: 1,
             explanation: "That folder is your OneDrive. The sync app uploads what you save there.",

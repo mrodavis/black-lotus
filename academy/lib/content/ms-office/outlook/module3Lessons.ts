@@ -25,7 +25,7 @@ export const outlookModule3Lessons: Lesson[] = [
         blocks: [
           {
             type: "scenario",
-            role: "You are organizing the Lakeside front desk mailbox.",
+            role: "You are organizing the Harborline front desk mailbox.",
             text: "The Inbox has 140 messages: referral confirmations, insurance notices from three plans, vendor invoices, newsletters, and a few messages that actually need you today. Denise asks for a system so that anyone covering the desk can find a referral in seconds.",
             task: "Build a short list of folders that matches the work, and keep the Inbox for messages that still need action.",
           },
@@ -39,7 +39,7 @@ export const outlookModule3Lessons: Lesson[] = [
             columns: ["Folder", "What goes in it"],
             rows: [
               ["Referrals", "Referral requests and confirmations from other offices"],
-              ["Insurance & Billing › Metro Health Plan", "Claim and prior authorization messages, one subfolder per busy plan"],
+              ["Insurance & Billing › Metro Property Management", "Claim and prior authorization messages, one subfolder per busy plan"],
               ["Vendors", "Quotes, orders and invoices"],
               ["Staff & Internal", "Schedules and procedures from coworkers"],
               ["Newsletters", "Subscriptions you read later (a rule can fill this for you)"],
@@ -85,10 +85,10 @@ export const outlookModule3Lessons: Lesson[] = [
             ],
             items: [
               { id: "m1", text: "Imaging center: \"Referral received, we will call the patient\"", bucket: "ref" },
-              { id: "m2", text: "Metro Health Plan: \"Claim 48213 processed\"", bucket: "ins" },
+              { id: "m2", text: "Metro Property Management: \"Claim 48213 processed\"", bucket: "ins" },
               { id: "m3", text: "BrightPath: \"Invoice BP-20817\"", bucket: "ven" },
-              { id: "m4", text: "Dr. Patel: \"Please call the patient back today\"", bucket: "inbox" },
-              { id: "m5", text: "Metro Health Plan: \"Prior authorization needed\" (you must act)", bucket: "inbox" },
+              { id: "m4", text: "Raj Patel: \"Please call the patient back today\"", bucket: "inbox" },
+              { id: "m5", text: "Metro Property Management: \"Prior authorization needed\" (you must act)", bucket: "inbox" },
             ],
             explanation: "File messages that are finished. A message that still needs action stays in the Inbox until you have done it, even if it belongs in a folder later.",
           },
@@ -109,9 +109,9 @@ export const outlookModule3Lessons: Lesson[] = [
           {
             type: "worked-example",
             title: "Setting up for the next person on the desk",
-            task: "Make the Lakeside mailbox easy for whoever covers the front desk tomorrow.",
+            task: "Make the Harborline mailbox easy for whoever covers the front desk tomorrow.",
             steps: [
-              { move: "Create Referrals under the Inbox, and Metro Health Plan under Insurance & Billing.", why: "Folders named for the work answer the questions people actually ask." },
+              { move: "Create Referrals under the Inbox, and Metro Property Management under Insurance & Billing.", why: "Folders named for the work answer the questions people actually ask." },
               { move: "Ctrl+click both Metro claim messages and move them together.", why: "Moving in batches is faster and keeps related messages together." },
               { move: "Add Referrals to Favorites.", why: "Referrals are checked many times a day; Favorites keeps the folder at the top." },
               { move: "Archive the newsletter you already read.", why: "It's finished but harmless to keep. The Inbox now shows only work left to do." },
@@ -161,7 +161,7 @@ export const outlookModule3Lessons: Lesson[] = [
         type: "list",
         ordered: true,
         items: [
-          "Write a folder plan for Lakeside Medical Associates with five to eight folders (subfolders count). For each folder, write one sentence about what goes in it.",
+          "Write a folder plan for Harborline Builders with five to eight folders (subfolders count). For each folder, write one sentence about what goes in it.",
           "In your own Outlook (new Outlook or Outlook on the web), create at least three of the folders, including one subfolder, and add one folder to Favorites. Take a screenshot of the folder pane.",
           "On a school computer, do this in the Challenge Lab below instead of your own mailbox.",
         ],
@@ -195,7 +195,7 @@ export const outlookModule3Lessons: Lesson[] = [
         blocks: [
           {
             type: "scenario",
-            role: "You are working the Lakeside front desk inbox.",
+            role: "You are working the Harborline front desk inbox.",
             text: "Keisha's copay questions and a vendor invoice both need billing's attention, but they live in different places. A prior authorization needs a follow-up tomorrow. Denise's procedure list should never scroll out of sight. Next week's meeting agenda is noise until next week.",
             task: "Use categories, flags, pins and snooze so each message shows up when and where you need it.",
           },
@@ -304,7 +304,7 @@ export const outlookModule3Lessons: Lesson[] = [
         type: "list",
         ordered: true,
         items: [
-          "Write a list of four categories for Lakeside (for example Billing, Referrals, Patients, Vendors), each with a color and one sentence on when to use it.",
+          "Write a list of four categories for Harborline (for example Billing, Referrals, Patients, Vendors), each with a color and one sentence on when to use it.",
           "Write three rules of thumb for flags (for example, \"Flag only what I will do within a week\").",
           "Complete the practice simulation in this lesson until every task is done on the first try, then print or save your results.",
         ],
@@ -338,8 +338,8 @@ export const outlookModule3Lessons: Lesson[] = [
         blocks: [
           {
             type: "scenario",
-            role: "You manage the Lakeside front desk inbox.",
-            text: "Every Monday a newsletter arrives. Every day Metro Health Plan sends claim notices, and BrightPath sends a promotion. You file them by hand every time.",
+            role: "You manage the Harborline front desk inbox.",
+            text: "Every Monday a newsletter arrives. Every day Metro Property Management sends claim notices, and BrightPath sends a promotion. You file them by hand every time.",
             task: "Turn the filing you do by hand into rules, and use Sweep to clear the backlog.",
           },
           {
@@ -461,7 +461,7 @@ export const outlookModule3Lessons: Lesson[] = [
         type: "list",
         ordered: true,
         items: [
-          "Write a table of three rules for the Lakeside front desk. For each rule, give the name, the condition, the action, and whether it should stop processing more rules.",
+          "Write a table of three rules for the Harborline front desk. For each rule, give the name, the condition, the action, and whether it should stop processing more rules.",
           "In your own Outlook, create one of the rules and run it. On a school computer, do this in the Challenge Lab below.",
           "Write two sentences explaining when you would use Sweep instead of a rule.",
         ],
@@ -495,7 +495,7 @@ export const outlookModule3Lessons: Lesson[] = [
         blocks: [
           {
             type: "scenario",
-            role: "You are answering the phones at the Lakeside front desk.",
+            role: "You are answering the phones at the Harborline front desk.",
             text: "A patient calls about claim 48213. Keisha wants to know which spreadsheets she sent you this month. Luis can't find the vaccine fridge log he emailed weeks ago, which someone archived.",
             task: "Find each message in under a minute, without scrolling.",
           },
@@ -625,7 +625,7 @@ export const outlookModule3Lessons: Lesson[] = [
         blocks: [
           {
             type: "scenario",
-            role: "You process billing mail at the Lakeside front desk.",
+            role: "You process billing mail at the Harborline front desk.",
             text: "Each time you finish with a billing message you do the same three clicks: mark it read, open Move to, choose Insurance & Billing. You do it thirty times a day.",
             task: "Turn those clicks into one quick step, and set up Focused Inbox so billing and lab notices don't get lost under newsletters.",
           },
@@ -716,7 +716,7 @@ export const outlookModule3Lessons: Lesson[] = [
         type: "list",
         ordered: true,
         items: [
-          "Write two quick steps you would create at Lakeside. For each, give a name, the actions in order, and when you would use it.",
+          "Write two quick steps you would create at Harborline. For each, give a name, the actions in order, and when you would use it.",
           "Complete the practice simulation in this lesson until every task is done on the first try, and print or save your results.",
           "Write two sentences on why you should check the Other tab every day.",
         ],

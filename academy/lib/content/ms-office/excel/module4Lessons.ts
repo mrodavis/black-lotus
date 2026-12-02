@@ -35,7 +35,7 @@ export const excelModule4Lessons: Lesson[] = [
        blocks: [
          {
            type: "scenario",
-           role: "You calculate supply costs with tax at Lakeside Medical Associates.",
+           role: "You calculate supply costs with tax at Harborline Builders.",
            text: "You want 8% tax on each line's item cost (C2) plus shipping (D2), which needs =(C2+D2)*0.08, but you type =C2+D2*0.08. Excel multiplies first, so that formula takes 8% of the shipping and adds it to the item cost, which is not the tax at all. Copy it down the sheet and every line is wrong, which is exactly the kind of error that slips through when nobody checks the math.",
            task: "Know the order Excel evaluates in, and use parentheses so intent is never ambiguous.",
          },
@@ -411,7 +411,7 @@ export const excelModule4Lessons: Lesson[] = [
        blocks: [
          {
            type: "scenario",
-           role: "You apply a tax rate across the supply sheet at Lakeside Medical Associates.",
+           role: "You apply a tax rate across the supply sheet at Harborline Builders.",
            text: "The rate is in F1. You write =E2*F1 in the first row and fill down. Row 3 becomes =E3*F2, row 4 becomes =E4*F3 — the reference slid down with the formula, off the rate and into empty cells. Every row below the first is now wrong, and most show a plausible-looking zero.",
            task: "Control which parts of a reference move when a formula is copied.",
          },
@@ -838,7 +838,7 @@ export const excelModule4Lessons: Lesson[] = [
        blocks: [
          {
            type: "scenario",
-           role: "You total supply costs at Lakeside Medical Associates.",
+           role: "You total supply costs at Harborline Builders.",
            text: "You write =E2+E3+E4+E5+E6 to total five items. A sixth item is added on a new row inside that range, and the total silently ignores it. The number looks entirely reasonable, so the omission is never questioned.",
            task: "Use range-based functions, which absorb inserted rows instead of ignoring them.",
          },

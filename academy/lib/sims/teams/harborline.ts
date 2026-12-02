@@ -2,18 +2,18 @@ import type { SimStep, SimValue } from "@/types/sim";
 import { teamsDoc, typeAll, type TeamsDoc, type TeamsTeam } from "@/components/sim/apps/teams/types";
 
 /*
- * Shared fixtures for the Microsoft Teams course: Lakeside Medical
+ * Shared fixtures for the Microsoft Teams course: Harborline Builders
  * Associates (fictional), the same staff as the OneDrive and Outlook
- * courses, and a work Teams account. Sims build on `lakeside({ ... })`.
+ * courses, and a work Teams account. Sims build on `harborline({ ... })`.
  * No real patients: messages refer to "the 10:30 patient", never a name.
  */
 
 export const TODAY = "2026-10-21";
-export const DOMAIN = "lakesidemedical.example";
+export const DOMAIN = "harborlinebuilders.example";
 
 export const PEOPLE: TeamsDoc["people"] = [
   { id: "p-maria", name: "Maria Santos", title: "Office Manager", email: `msantos@${DOMAIN}`, presence: "Available" },
-  { id: "p-shah", name: "Dr. Priya Shah", title: "Physician", email: `pshah@${DOMAIN}`, presence: "Busy" },
+  { id: "p-shah", name: "Priya Shah", title: "Physician", email: `pshah@${DOMAIN}`, presence: "Busy" },
   { id: "p-kevin", name: "Kevin Patel", title: "Billing Specialist", email: `kpatel@${DOMAIN}`, presence: "Available" },
   { id: "p-tasha", name: "Tasha Greene", title: "Medical Assistant", email: `tgreene@${DOMAIN}`, presence: "Available" },
   { id: "p-luis", name: "Luis Ortega", title: "IT Coordinator", email: `lortega@${DOMAIN}`, presence: "Be right back" },
@@ -39,7 +39,7 @@ export const FRONT_OFFICE: TeamsTeam = {
       id: "ch-sched",
       name: "Scheduling",
       posts: [
-        { id: "m-s1", from: "p-maria", time: "8:41 AM", text: "Dr. Shah is out Friday afternoon. Please move her 1:00 to 4:00 PM appointments to Monday or to Dr. Bell's open slots.", replies: [{ id: "m-s1r1", from: "p-omar", time: "8:55 AM", text: "I'll start on the 1:00 and 1:30 calls." }] },
+        { id: "m-s1", from: "p-maria", time: "8:41 AM", text: "Priya Shah is out Friday afternoon. Please move her 1:00 to 4:00 PM appointments to Monday or to Dr. Bell's open slots.", replies: [{ id: "m-s1r1", from: "p-omar", time: "8:55 AM", text: "I'll start on the 1:00 and 1:30 calls." }] },
         { id: "m-s2", from: "p-omar", time: "9:01 AM", text: "The new-patient intake packet is updated in the Shared tab. Let me know if anything is missing.", replies: [] },
       ],
     },
@@ -53,10 +53,10 @@ export const FRONT_OFFICE: TeamsTeam = {
 
 export const ALL_STAFF: TeamsTeam = {
   id: "t-staff",
-  name: "Lakeside All Staff",
+  name: "Harborline All Staff",
   color: "#8764b8",
   channels: [
-    { id: "ch-all-gen", name: "General", posts: [{ id: "m-a1", from: "p-renee", time: "Oct 14", text: "Welcome to Lakeside All Staff. Announcements, safety updates, and staff events are posted here.", replies: [] }] },
+    { id: "ch-all-gen", name: "General", posts: [{ id: "m-a1", from: "p-renee", time: "Oct 14", text: "Welcome to Harborline All Staff. Announcements, safety updates, and staff events are posted here.", replies: [] }] },
     { id: "ch-safety", name: "Safety and Compliance", posts: [{ id: "m-c1", from: "p-renee", time: "Oct 16", subject: "Annual privacy training", text: "Annual privacy and security training is open in the learning portal. Complete it before your next review.", replies: [] }] },
     { id: "ch-events", name: "Staff Events", unread: true, posts: [{ id: "m-e1", from: "p-jen", time: "9:10 AM", text: "Potluck sign-up sheet is up! Bring a dish if you can.", replies: [] }] },
   ],
@@ -87,10 +87,10 @@ export const DEVICES: TeamsDoc["devices"] = {
   noise: "Auto",
 };
 
-/** The base Lakeside Teams account. Override any part with `extra`. */
-export function lakeside(extra: Partial<TeamsDoc> = {}): TeamsDoc {
+/** The base Harborline Teams account. Override any part with `extra`. */
+export function harborline(extra: Partial<TeamsDoc> = {}): TeamsDoc {
   return {
-    org: "Lakeside Medical Associates",
+    org: "Harborline Builders",
     today: TODAY,
     now: "9:20 AM",
     me: { name: "Alex Morgan", title: "Front Office Assistant", email: `amorgan@${DOMAIN}`, presence: "Available" },
@@ -118,7 +118,7 @@ export function lakeside(extra: Partial<TeamsDoc> = {}): TeamsDoc {
     files: [
       { id: "f-proc", name: "Front Desk Procedures.docx", folder: "root", modified: "Oct 14", modifiedBy: "Alex Morgan", sharing: "Private", preview: "1. Greet every patient within 30 seconds.\n2. Confirm the appointment and insurance.\n3. Collect the copay at check-in." },
       { id: "f-hire", name: "New Hire Checklist.docx", folder: "root", modified: "Oct 9", modifiedBy: "Alex Morgan", sharing: "Private", preview: "Badge, email account, Teams sign-in, EHR training, privacy training." },
-      { id: "f-script", name: "Reminder Call Script.docx", folder: "root", modified: "Oct 2", modifiedBy: "Alex Morgan", sharing: "Private", preview: "Hello, this is Lakeside Medical Associates calling to confirm an appointment..." },
+      { id: "f-script", name: "Reminder Call Script.docx", folder: "root", modified: "Oct 2", modifiedBy: "Alex Morgan", sharing: "Private", preview: "Hello, this is Harborline Builders calling to confirm an appointment..." },
       { id: "teams-chat-files", name: "Microsoft Teams Chat Files", folder: "root", isFolder: true, modified: "Oct 20", modifiedBy: "Alex Morgan", sharing: "Private" },
       { id: "f-sched", name: "Provider Schedule - November.xlsx", folder: "ch:ch-sched", modified: "Yesterday", modifiedBy: "Maria Santos", preview: "Provider, Date, Morning, Afternoon, Notes" },
       { id: "f-intake", name: "New Patient Intake Packet.pdf", folder: "ch:ch-sched", modified: "Today", modifiedBy: "Omar Haddad", preview: "Welcome letter, registration form, privacy notice acknowledgment, insurance card copy." },

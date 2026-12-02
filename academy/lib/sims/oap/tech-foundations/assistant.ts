@@ -16,18 +16,18 @@ export const assistantSims: Record<string, SimDefinition[]> = {
       app: "assistant",
       title: "Use AI for a HIPAA reference card, safely",
       scenario:
-        "The lesson's AI Assist task, in a practice copy of Microsoft 365 Copilot Chat signed in with your Lakeside Medical Associates work account. A coworker suggests pasting Ms. Ellis's intake note into the prompt so the card \"looks realistic.\" Don't. Ask without patient details, check every rule the AI writes against the lesson, get the mistake fixed, and only then copy the card.",
+        "The lesson's AI Assist task, in a practice copy of Microsoft 365 Copilot Chat signed in with your Harborline Builders work account. A coworker suggests pasting Ms. Ellis's intake note into the prompt so the card \"looks realistic.\" Don't. Ask without patient details, check every rule the AI writes against the lesson, get the mistake fixed, and only then copy the card.",
       fileName: "Copilot",
       minutes: 5,
       initial: assistantDoc({
-        accounts: [{ id: "work", name: "Jordan Rivera", email: "jrivera@lakesidemed.example", work: true, org: "Lakeside Medical Associates" }],
+        accounts: [{ id: "work", name: "Jordan Rivera", email: "jrivera@harborline.example", work: true, org: "Harborline Builders" }],
         account: "work",
         thread: [],
         suggestions: ["Create a quick reference card for front desk staff", "Explain HIPAA's minimum necessary standard", "Draft a reminder about locking screens"],
         history: [{ id: "h-old1", title: "Flu clinic sign-up sheet", when: "Mon" }],
         policy: {
           blockTerms: ["Ellis", "MRN", "04/22/1958", "4/22/1958"],
-          message: "Lakeside policy tip: this prompt looks like it contains patient information (a name, a date of birth, or a record number). Remove it and describe what you need in general terms.",
+          message: "Harborline policy tip: this prompt looks like it contains patient information (a name, a date of birth, or a record number). Remove it and describe what you need in general terms.",
         },
         rules: [
           {

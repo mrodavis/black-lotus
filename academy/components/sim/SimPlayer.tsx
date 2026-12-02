@@ -431,7 +431,7 @@ export default function SimPlayer({ sim, app }: { sim: SimDefinition; app: AppMo
               </div>
             )}
           </div>
-          <span className="flex h-6 w-6 items-center justify-center rounded-full bg-white/25 text-[10px] font-semibold" title="BEOC Student">BS</span>
+          <span className="flex h-6 w-6 items-center justify-center rounded-full bg-white/25 text-[10px] font-semibold" title="Academy Student">BS</span>
           <span className="hidden gap-3 px-2 text-[13px] sm:flex" aria-hidden="true">
             <span>—</span>
             <span>▢</span>

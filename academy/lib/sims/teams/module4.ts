@@ -1,6 +1,6 @@
 import type { SimDefinition } from "@/types/sim";
 import type { TeamsDoc } from "@/components/sim/apps/teams/types";
-import { cmd, doc, lakeside, select, typeAll } from "./lakeside";
+import { cmd, doc, harborline, select, typeAll } from "./harborline";
 
 /* Module 4: Files and Collaboration */
 
@@ -46,7 +46,7 @@ export const teamsModule4Sims: Record<string, SimDefinition[]> = {
         "Your OneDrive is filling up with files from your first weeks. See where Teams put the files you shared in chat, give your training files a folder, and find a team file on a channel's Shared tab.",
       fileName: "Microsoft Teams",
       minutes: 6,
-      initial: doc(lakeside({ start: { view: "onedrive", folder: "root" } })),
+      initial: doc(harborline({ start: { view: "onedrive", folder: "root" } })),
       tasks: [
         {
           instruction: "In OneDrive, open the folder “Microsoft Teams Chat Files.”",
@@ -90,7 +90,7 @@ export const teamsModule4Sims: Record<string, SimDefinition[]> = {
         "Organize your work files in OneDrive and find a team file in its channel. Print or save your results page when you finish.",
       fileName: "Microsoft Teams",
       minutes: 5,
-      initial: doc(lakeside({ start: { view: "onedrive", folder: "root" } })),
+      initial: doc(harborline({ start: { view: "onedrive", folder: "root" } })),
       tasks: [
         {
           instruction: "In OneDrive › My files, create a folder named “Committee Work.”",
@@ -131,7 +131,7 @@ export const teamsModule4Sims: Record<string, SimDefinition[]> = {
         "Jen Cole needs to read her new-hire checklist, the whole office should be able to read the procedures, and Maria needs to edit your reminder call script. Give each person exactly the access they need, and no more.",
       fileName: "Microsoft Teams",
       minutes: 6,
-      initial: doc(lakeside({ start: { view: "onedrive", folder: "root" } })),
+      initial: doc(harborline({ start: { view: "onedrive", folder: "root" } })),
       tasks: [
         {
           instruction: "Share “New Hire Checklist.docx” with Jen Cole only, so she can view but not edit it. Add the message “Here is your checklist.” and send it.",
@@ -139,14 +139,14 @@ export const teamsModule4Sims: Record<string, SimDefinition[]> = {
           steps: [typeAll("share:f-hire", "People: Jen Cole\nLink: People you choose\nPermission: Can view\nMessage: Here is your checklist.\nAction: Send", ["people: jen cole", "link: people you choose", "permission: can view", "action: send"])],
         },
         {
-          instruction: "Copy a link to “Front Desk Procedures.docx” that works for people in Lakeside Medical Associates and lets them view only.",
-          hint: "Point to Front Desk Procedures.docx › More options (…) › Share › link settings › People in Lakeside Medical Associates › Can view › Apply › Copy link.",
-          steps: [typeAll("share:f-proc", "People: \nLink: People in Lakeside Medical Associates\nPermission: Can view\nMessage: \nAction: Copy link", ["link: people in lakeside medical associates", "permission: can view", "action: copy link"])],
+          instruction: "Copy a link to “Front Desk Procedures.docx” that works for people in Harborline Builders and lets them view only.",
+          hint: "Point to Front Desk Procedures.docx › More options (…) › Share › link settings › People in Harborline Builders › Can view › Apply › Copy link.",
+          steps: [typeAll("share:f-proc", "People: \nLink: People in Harborline Builders\nPermission: Can view\nMessage: \nAction: Copy link", ["link: people in harborline medical associates", "permission: can view", "action: copy link"])],
         },
         {
           instruction: "Share “Reminder Call Script.docx” with Maria Santos so she can edit it, and send it.",
           hint: "Point to Reminder Call Script.docx › More options (…) › Share. Add Maria Santos, check that the link settings say Can edit, and select Send.",
-          steps: [typeAll("share:f-script", "People: Maria Santos\nLink: People in Lakeside Medical Associates\nPermission: Can edit\nMessage: \nAction: Send", ["people: maria santos", "permission: can edit", "action: send"])],
+          steps: [typeAll("share:f-script", "People: Maria Santos\nLink: People in Harborline Builders\nPermission: Can edit\nMessage: \nAction: Send", ["people: maria santos", "permission: can edit", "action: send"])],
         },
         {
           instruction: "From the Scheduling channel's Shared tab, share “Provider Schedule - November.xlsx” with Tasha Greene, view only.",
@@ -164,7 +164,7 @@ export const teamsModule4Sims: Record<string, SimDefinition[]> = {
         "Share three files, each with the narrowest access that still lets people do their work. Print or save your results page when you finish.",
       fileName: "Microsoft Teams",
       minutes: 5,
-      initial: doc(lakeside({ start: { view: "onedrive", folder: "root" } })),
+      initial: doc(harborline({ start: { view: "onedrive", folder: "root" } })),
       tasks: [
         {
           instruction: "Share “Front Desk Procedures.docx” with Omar Haddad and Jen Cole, using People you choose and Can view, and send it.",
@@ -194,7 +194,7 @@ export const teamsModule4Sims: Record<string, SimDefinition[]> = {
         "Maria shared the team copy of the front desk procedures and asked everyone to review step 3. Open it in Teams, see who else is working in it, leave a comment for Maria, and answer her post.",
       fileName: "Microsoft Teams",
       minutes: 5,
-      initial: doc(coauthoring(lakeside({ start: { view: "chat", conv: "ch-fo-gen", tab: "posts" } }))),
+      initial: doc(coauthoring(harborline({ start: { view: "chat", conv: "ch-fo-gen", tab: "posts" } }))),
       tasks: [
         {
           instruction: "Open “Front Desk Procedures - Team.docx” from the Front Office General channel's Shared tab.",
@@ -234,7 +234,7 @@ export const teamsModule4Sims: Record<string, SimDefinition[]> = {
         "Review the team's procedures with your coworkers, in the one shared copy. Print or save your results page when you finish.",
       fileName: "Microsoft Teams",
       minutes: 5,
-      initial: doc(coauthoring(lakeside({ start: { view: "chat", conv: "ch-fo-gen", tab: "posts" } }))),
+      initial: doc(coauthoring(harborline({ start: { view: "chat", conv: "ch-fo-gen", tab: "posts" } }))),
       tasks: [
         {
           instruction: "Open “Front Desk Procedures - Team.docx” from the General channel's Shared tab.",

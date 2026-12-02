@@ -1,5 +1,5 @@
 import type { SimDefinition } from "@/types/sim";
-import { baseItems, D, F, go, on, openFile, P, work } from "./lakeside";
+import { baseItems, D, F, go, on, openFile, P, work } from "./harborline";
 
 const CHECKIN_TEXT = [
   "Check-In Procedures",
@@ -33,7 +33,7 @@ export const onedriveModule6Sims: Record<string, SimDefinition[]> = {
           F("lib-proc", "Front Desk Procedures.docx", "lib-ch-frontdesk", { owner: P.maria.email, modifiedBy: P.maria.email, modified: "October 19" }),
           F("lib-cover", "Holiday Coverage Calendar.xlsx", "lib-ch-frontdesk", { owner: P.maria.email, modifiedBy: P.tasha.email, modified: "October 18" }),
         ],
-        libraries: [{ id: "frontdesk", name: "Lakeside Front Desk", kind: "Team" }],
+        libraries: [{ id: "frontdesk", name: "Harborline Front Desk", kind: "Team" }],
         meetings: [{ id: "m-huddle", title: "Monday Staff Huddle", when: "Monday 8:00 AM", files: ["mt-agenda", "rec-huddle"] }],
       }),
       tasks: [
@@ -48,8 +48,8 @@ export const onedriveModule6Sims: Record<string, SimDefinition[]> = {
           steps: [go("meeting:m-huddle")],
         },
         {
-          instruction: "Open the Lakeside Front Desk team library.",
-          hint: "Under Quick access in the left pane, select Lakeside Front Desk.",
+          instruction: "Open the Harborline Front Desk team library.",
+          hint: "Under Quick access in the left pane, select Harborline Front Desk.",
           steps: [go("lib:frontdesk")],
         },
         {
@@ -96,8 +96,8 @@ export const onedriveModule6Sims: Record<string, SimDefinition[]> = {
           steps: [on("root-report", "od.share", { people: `${P.kevin.email}; ${P.maria.email}`, permission: "Can edit" }, "Share Monthly Supply Report.xlsx.")],
         },
         {
-          instruction: "Copy a link to “Flu Clinic Flyer.docx” that anyone at Lakeside can view, to paste into a Teams post.",
-          hint: "Select the flyer › Copy link › gear. Choose People in Lakeside Medical Associates and Can view, Apply, then Copy.",
+          instruction: "Copy a link to “Flu Clinic Flyer.docx” that anyone at Harborline can view, to paste into a Teams post.",
+          hint: "Select the flyer › Copy link › gear. Choose People in Harborline Builders and Can view, Apply, then Copy.",
           steps: [on("root-flyer", "od.link", { scope: "Organization", permission: "Can view" }, "Copy a link to Flu Clinic Flyer.docx.")],
         },
         {
@@ -129,7 +129,7 @@ export const onedriveModule6Sims: Record<string, SimDefinition[]> = {
             text: [...CHECKIN_TEXT.slice(0, 5), "Ask for payment."],
             versions: [
               { id: "ck2", label: "2.0", modified: "Yesterday at 3:30 PM", by: P.maria.email, size: "34 KB", text: CHECKIN_TEXT },
-              { id: "ck1", label: "1.0", modified: "October 14 at 9:00 AM", by: "amorgan@lakesidemedical.example", size: "28 KB", text: CHECKIN_TEXT.slice(0, 3) },
+              { id: "ck1", label: "1.0", modified: "October 14 at 9:00 AM", by: "amorgan@harborlinebuilders.example", size: "28 KB", text: CHECKIN_TEXT.slice(0, 3) },
             ],
           }),
         ],

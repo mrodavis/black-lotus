@@ -30,13 +30,13 @@ export const wordModule5Sims: Record<string, SimDefinition[]> = {
       app: "word",
       title: "Build the provider schedule as a real table",
       scenario:
-        "The weekly provider schedule at Lakeside Medical Associates was lined up with tabs and spaces, and it falls apart every time a name gets longer. Rebuild it as a table, and turn the exam room list into one too.",
+        "The weekly provider schedule at Harborline Builders was lined up with tabs and spaces, and it falls apart every time a name gets longer. Rebuild it as a table, and turn the exam room list into one too.",
       fileName: "Weekly Provider Schedule.docx",
       minutes: 6,
       initial: {
         paragraphs: [
           { id: "p1", style: "Title", text: "Weekly Provider Schedule" },
-          { id: "p2", style: "Subtitle", text: "Week of November 2, 2026 · Lakeside Medical Associates" },
+          { id: "p2", style: "Subtitle", text: "Week of November 2, 2026 · Harborline Builders" },
           { id: "p3", style: "Heading 1", text: "Clinic Hours by Provider" },
           { id: "p4", style: "Heading 1", text: "Exam Room Assignments" },
           { id: "p5", text: "Room, Provider, Medical Assistant" },
@@ -228,7 +228,7 @@ export const wordModule5Sims: Record<string, SimDefinition[]> = {
       initial: {
         paragraphs: [
           { id: "p1", style: "Title", text: "Q3 Operations Report" },
-          { id: "p2", style: "Subtitle", text: "Lakeside Medical Associates · Prepared October 2026" },
+          { id: "p2", style: "Subtitle", text: "Harborline Builders · Prepared October 2026" },
           { id: "p3", style: "Heading 1", text: "Supply Spending, April to September" },
           { id: "p4", text: "Supply spending rose through the summer as the practice prepared for flu season. The chart shows the monthly total in dollars." },
           {
@@ -351,7 +351,7 @@ export const wordModule5Sims: Record<string, SimDefinition[]> = {
           ],
         },
         paragraphs: [
-          { id: "p1", bold: true, size: 14, color: "#1F4E79", spaceAfter: 0, text: "Lakeside Medical Associates" },
+          { id: "p1", bold: true, size: 14, color: "#1F4E79", spaceAfter: 0, text: "Harborline Builders" },
           { id: "p2", size: 9, color: "#595959", text: "418 Harbor Street, Suite 200 · Brooklyn, NY 11201 · (718) 555-0142" },
           { id: "p3", text: "October 20, 2026" },
           { id: "p4", runs: [{ id: "r1", text: "[Address block]" }] },
@@ -366,7 +366,7 @@ export const wordModule5Sims: Record<string, SimDefinition[]> = {
           },
           { id: "p7", text: "Annual visits help us catch problems early, keep your vaccines up to date, and review your medications with you." },
           { id: "p8", text: "Sincerely," },
-          { id: "p9", text: "The Care Team at Lakeside Medical Associates" },
+          { id: "p9", text: "The Care Team at Harborline Builders" },
         ],
       },
       tasks: [

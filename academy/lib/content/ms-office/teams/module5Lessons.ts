@@ -32,7 +32,7 @@ export const teamsModule5Lessons: Lesson[] = [
         blocks: [
           {
             type: "scenario",
-            role: "You are the front office assistant at Lakeside Medical Associates.",
+            role: "You are the front office assistant at Harborline Builders.",
             text: "Maria asks you to set up a planning meeting for Saturday's flu clinic. Last time, the invitation said only “Flu stuff,” two people came without the supply counts, and the meeting ran 40 minutes over.",
             task: "Schedule meetings with a clear title, the right people, the right time, and an agenda, and answer the invitations you receive.",
           },
@@ -199,7 +199,7 @@ export const teamsModule5Lessons: Lesson[] = [
         blocks: [
           {
             type: "scenario",
-            role: "You are the front office assistant at Lakeside Medical Associates.",
+            role: "You are the front office assistant at Harborline Builders.",
             text: "The Front Office Huddle starts in one minute. You are at the check-in desk with patients in the background, a phone ringing, and the November schedule open on your screen next to the EHR. Last week someone joined unmuted and the whole huddle heard a patient give their date of birth at the window.",
             task: "Join the meeting ready: the right camera and microphone settings, a blurred background, and only the right window shared.",
           },
@@ -277,7 +277,7 @@ export const teamsModule5Lessons: Lesson[] = [
           },
           {
             type: "table",
-            caption: "Meeting etiquette at Lakeside",
+            caption: "Meeting etiquette at Harborline",
             columns: ["Do", "Don't"],
             rows: [
               ["Join on time and muted", "Join unmuted from a busy front desk"],
@@ -365,7 +365,7 @@ export const teamsModule5Lessons: Lesson[] = [
         blocks: [
           {
             type: "scenario",
-            role: "You are the front office assistant at Lakeside Medical Associates.",
+            role: "You are the front office assistant at Harborline Builders.",
             text: "You organize today's Front Desk Coverage Review. Dana Brooks from Riverside Imaging, an outside partner, is joining to explain their referral process, Omar is presenting the schedule, and Maria wants it recorded for the evening staff. Last month someone else's review ran 20 minutes over and a vendor sat in the lobby the whole time because nobody noticed.",
             task: "Use the host controls so the right people get in, the right people present, everyone knows about the recording, and the meeting ends on time.",
           },
@@ -429,7 +429,7 @@ export const teamsModule5Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "Only record when you have a business reason and people know about it. At Lakeside, do not record meetings where patient information will be discussed unless the practice has approved it, and never record a meeting with outside partners without telling them first.",
+            text: "Only record when you have a business reason and people know about it. At Harborline, do not record meetings where patient information will be discussed unless the practice has approved it, and never record a meeting with outside partners without telling them first.",
           },
           {
             type: "paragraph",
@@ -530,7 +530,7 @@ export const teamsModule5Lessons: Lesson[] = [
         blocks: [
           {
             type: "scenario",
-            role: "You are the front office assistant at Lakeside Medical Associates.",
+            role: "You are the front office assistant at Harborline Builders.",
             text: "You missed the second half of yesterday's Billing Workflow Check-in to help a patient at the window. Today's huddle is in the middle of the noisy front office, where you can barely hear Maria through your earbuds. By Friday, nobody will remember who agreed to cover what.",
             task: "Use captions to follow along, catch up from a recording, and send a follow-up that records the decisions.",
           },

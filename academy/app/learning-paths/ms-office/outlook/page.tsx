@@ -93,7 +93,7 @@ export default function OutlookPage() {
         <ul className="space-y-2 text-gray-700">
           <li>• Nothing to install: every lesson has practice simulations you can do on a school computer</li>
           <li>• Optional: the new Outlook for Windows, classic Outlook, or Outlook on the web with a work or school account</li>
-          <li>• Never practice with real patient information. Use the fictional Lakeside Medical Associates examples</li>
+          <li>• Never practice with real patient information. Use the fictional Harborline Builders examples</li>
         </ul>
       </div>
     </div>

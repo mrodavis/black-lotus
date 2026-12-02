@@ -5,7 +5,7 @@ import { cells, colCells, DATE, fmtOnly, grid, MONEY, serial, TITLE } from "@/li
  * intro-database sims that run in the Excel engine. Keys are "<moduleSlug>::<lessonSlug>".
  *
  * Module 2 (Excel as a Data Tool) of Introduction to Databases, set at
- * Lakeside Medical Associates. The appointment data here is its own and is
+ * Harborline Builders. The appointment data here is its own and is
  * not shared with the ms-office Excel sims. All patients and staff are
  * fictional.
  */
@@ -110,7 +110,7 @@ export const excelSims: Record<string, SimDefinition[]> = {
       app: "excel",
       title: "Repair the shared appointment sheet",
       scenario:
-        "Three staff members have added to the May appointment sheet at Lakeside Medical Associates, and sorting and filtering no longer work. Fix the structural errors one rule at a time, then turn the clean range into a named Excel Table.",
+        "Three staff members have added to the May appointment sheet at Harborline Builders, and sorting and filtering no longer work. Fix the structural errors one rule at a time, then turn the clean range into a named Excel Table.",
       fileName: "May Appointments.xlsx",
       minutes: 7,
       initial: {
@@ -682,12 +682,12 @@ export const excelSims: Record<string, SimDefinition[]> = {
           ],
         },
         {
-          instruction: "Add the header \"Lakeside Medical Associates - Monthly Appointment Summary\".",
+          instruction: "Add the header \"Harborline Builders - Monthly Appointment Summary\".",
           hint: "Page Layout tab › Page Setup group launcher (the small arrow) › Header/Footer tab. Type the text in Header, then OK. (Or Insert tab › Text group › Header & Footer, type in the header area and click a cell.)",
           steps: [
             {
-              action: { kind: "dialog", id: "pageSetupSheet", values: { header: "Lakeside Medical Associates - Monthly Appointment Summary" } },
-              alt: [{ kind: "type", target: "header", value: "Lakeside Medical Associates - Monthly Appointment Summary" }],
+              action: { kind: "dialog", id: "pageSetupSheet", values: { header: "Harborline Builders - Monthly Appointment Summary" } },
+              alt: [{ kind: "type", target: "header", value: "Harborline Builders - Monthly Appointment Summary" }],
               requires: { sheet: "Monthly Report" },
             },
           ],
@@ -704,9 +704,9 @@ export const excelSims: Record<string, SimDefinition[]> = {
           ],
         },
         {
-          instruction: "Preview the report and print 2 copies on the Front Desk HP LaserJet.",
-          hint: "File tab › Print (Ctrl+P). Check the preview, set Copies to 2, choose Front Desk HP LaserJet as the printer, then click Print.",
-          steps: [{ action: { kind: "dialog", id: "file.print", values: { copies: 2, printer: "Front Desk HP LaserJet" } } }],
+          instruction: "Preview the report and print 2 copies on the Office HP LaserJet.",
+          hint: "File tab › Print (Ctrl+P). Check the preview, set Copies to 2, choose Office HP LaserJet as the printer, then click Print.",
+          steps: [{ action: { kind: "dialog", id: "file.print", values: { copies: 2, printer: "Office HP LaserJet" } } }],
         },
       ],
     },

@@ -31,7 +31,7 @@ export const teamsModule6Lessons: Lesson[] = [
         blocks: [
           {
             type: "scenario",
-            role: "You are the front office assistant at Lakeside Medical Associates.",
+            role: "You are the front office assistant at Harborline Builders.",
             text: "The check-in label printer is jammed again. You and Luis in IT have traded nine chat messages (“Is the light blinking?” “Which light?”) while patients wait in line. A two-minute call would have fixed it.",
             task: "Know when to call instead of typing, place the call quickly, and confirm what you agreed in writing afterward.",
           },
@@ -176,7 +176,7 @@ export const teamsModule6Lessons: Lesson[] = [
         blocks: [
           {
             type: "scenario",
-            role: "You are the front office assistant at Lakeside Medical Associates.",
+            role: "You are the front office assistant at Harborline Builders.",
             text: "The flu clinic is Saturday. Tasks live on sticky notes, in three chats, and in Maria's head. You also need Maria to approve a $38 replacement roller for the label printer, and last time the request got lost in her email.",
             task: "Use Planner to track who is doing what, and Approvals to make a request that cannot get lost.",
           },
@@ -227,7 +227,7 @@ export const teamsModule6Lessons: Lesson[] = [
           {
             type: "table",
             caption: "Other apps you may see in Teams",
-            columns: ["App", "Use it for", "Lakeside example"],
+            columns: ["App", "Use it for", "Harborline example"],
             rows: [
               ["Lists", "Tracking information in rows and columns that a team updates", "Supply requests or equipment issues"],
               ["Forms", "Surveys, quizzes, and sign-up forms", "Staff lunch preferences or training sign-ups"],
@@ -259,7 +259,7 @@ export const teamsModule6Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "AI can be wrong. Check Copilot's answers and the sources it shows before you rely on them or send them to anyone. Use only the AI tools your organization approves, and never paste patient information into an AI tool unless Lakeside has approved that tool for patient information.",
+            text: "AI can be wrong. Check Copilot's answers and the sources it shows before you rely on them or send them to anyone. Use only the AI tools your organization approves, and never paste patient information into an AI tool unless Harborline has approved that tool for patient information.",
           },
         ],
       },
@@ -345,7 +345,7 @@ export const teamsModule6Lessons: Lesson[] = [
         blocks: [
           {
             type: "scenario",
-            role: "You are the front office assistant at Lakeside Medical Associates.",
+            role: "You are the front office assistant at Harborline Builders.",
             text: "Last year the flu clinic supply list was built from 23 chat replies (“also gloves,” “we have gloves,” “need more bandages”), and two boxes of the wrong supplies were ordered. This year Maria sent the list as a Loop component.",
             task: "Add to a shared Loop list and send your own Loop components so a group works on one up-to-date list.",
           },
@@ -376,7 +376,7 @@ export const teamsModule6Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "Treat a Loop component like any shared file: everyone in the chat can see and change it, and the link can be shared. Keep patient information out of Loop components in chats unless Lakeside has approved it.",
+            text: "Treat a Loop component like any shared file: everyone in the chat can see and change it, and the link can be shared. Keep patient information out of Loop components in chats unless Harborline has approved it.",
           },
           {
             type: "drag-drop",
@@ -469,7 +469,7 @@ export const teamsModule6Lessons: Lesson[] = [
         blocks: [
           {
             type: "scenario",
-            role: "You are the front office assistant at Lakeside Medical Associates.",
+            role: "You are the front office assistant at Harborline Builders.",
             text: "Renee posted a long list of new privacy steps for check-in. Omar, who has dyslexia, says long posts are hard to get through. The afternoon sun makes your screen hard to read, and the front desk is too loud to hear the huddle clearly.",
             task: "Use the tools built into Teams so everyone, including you, can read, hear, and take part.",
           },
@@ -535,7 +535,7 @@ export const teamsModule6Lessons: Lesson[] = [
         blocks: [
           {
             type: "paragraph",
-            text: "The Teams mobile app for iPhone and Android uses the same work account, so your chats, channels, meetings, and files are the same as on your computer. It is handy for checking a schedule change or joining a meeting away from your desk. Your organization may require you to install it a certain way or may not allow work apps on personal phones; follow Lakeside's mobile device policy.",
+            text: "The Teams mobile app for iPhone and Android uses the same work account, so your chats, channels, meetings, and files are the same as on your computer. It is handy for checking a schedule change or joining a meeting away from your desk. Your organization may require you to install it a certain way or may not allow work apps on personal phones; follow Harborline's mobile device policy.",
           },
           {
             type: "callout",

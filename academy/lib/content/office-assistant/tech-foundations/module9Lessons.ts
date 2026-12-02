@@ -25,7 +25,7 @@ export const module9Lessons: Lesson[] = [
         blocks: [
           {
             type: "scenario",
-            role: "You support staff technology at Lakeside Medical Associates.",
+            role: "You support staff technology at Harborline Builders.",
             text: "A colleague asks why email arrives unencrypted by default, why phishing works so well, and why the practice needs so many security add-ons for something that 'just works.' The honest answer is historical: the network was built by a small group of researchers who trusted each other, and security was not among its original requirements.",
             task: "Learn the sequence well enough to explain why today's internet behaves the way it does.",
           },
@@ -206,7 +206,7 @@ export const module9Lessons: Lesson[] = [
         blocks: [
           {
             type: "scenario",
-            role: "You are asked to advise on equipment at Lakeside Medical Associates.",
+            role: "You are asked to advise on equipment at Harborline Builders.",
             text: "The practice manager asks whether to replace the aging desktop workstations with laptops, tablets, or thin clients running everything from the cloud. Each option reflects a different stage of the same fifty-year trend, and knowing that trend is what makes the recommendation more than a guess.",
             task: "Understand the direction computing has moved, so you can reason about what comes next rather than only what exists now.",
           },
@@ -280,7 +280,7 @@ export const module9Lessons: Lesson[] = [
           {
             type: "worked-example",
             title: "Evaluating a new technology",
-            task: "The practice manager asks whether Lakeside should adopt smart-watch notifications so clinical staff see alerts without checking a workstation.",
+            task: "The practice manager asks whether Harborline should adopt smart-watch notifications so clinical staff see alerts without checking a workstation.",
             steps: [
               {
                 move: "Ask what problem it solves, specifically.",
@@ -296,7 +296,7 @@ export const module9Lessons: Lesson[] = [
               },
               {
                 move: "Ask who supports it when it fails.",
-                why: "Every device needs configuration, updates, and a person to call. A pilot with two users reveals the support burden cheaply; a practice-wide rollout discovers it expensively.",
+                why: "Every device needs configuration, updates, and a person to call. A pilot with two users reveals the support burden cheaply; a company-wide rollout discovers it expensively.",
               },
             ],
             result:
@@ -338,7 +338,7 @@ export const module9Lessons: Lesson[] = [
         items: [
           "List every computing device you used yesterday, including ones you would not normally call computers. For each, note what it connects to.",
           "Pick one technology released in the last three years. Answer the four evaluation questions from the worked example for it.",
-          "Write a recommendation to the practice manager on whether Lakeside should replace desktops with laptops, tablets, or thin clients. Name the trade-off in each option.",
+          "Write a recommendation to the practice manager on whether Harborline should replace desktops with laptops, tablets, or thin clients. Name the trade-off in each option.",
           "Describe one task in a medical office that is done the same way it was twenty years ago, and explain why technology has not changed it.",
         ],
       },

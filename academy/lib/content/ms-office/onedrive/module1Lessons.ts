@@ -31,8 +31,8 @@ export const onedriveModule1Lessons: Lesson[] = [
         blocks: [
           {
             type: "scenario",
-            role: "You are a front office assistant at Lakeside Medical Associates.",
-            text: "Last month the computer at the second check-in window stopped starting. Everything saved on its desktop, including the only copy of the new-patient phone script, was gone. Lakeside has now moved everyone to Microsoft 365, and your office manager, Maria Santos, has a new rule: work files are saved to OneDrive or the shared team library, not to one computer's desktop or a USB drive.",
+            role: "You are a front office assistant at Harborline Builders.",
+            text: "Last month the computer at the second check-in window stopped starting. Everything saved on its desktop, including the only copy of the new-patient phone script, was gone. Harborline has now moved everyone to Microsoft 365, and your office manager, Maria Santos, has a new rule: work files are saved to OneDrive or the shared team library, not to one computer's desktop or a USB drive.",
             task: "Understand what OneDrive is, what it protects you from, and which of your files belong in it.",
           },
           {
@@ -44,7 +44,7 @@ export const onedriveModule1Lessons: Lesson[] = [
             terms: [
               { term: "Cloud storage", definition: "Saving files on internet servers so you can reach them from any device you sign in on." },
               { term: "OneDrive", definition: "Microsoft's cloud storage. Each person has their own OneDrive." },
-              { term: "Work or school account", definition: "The account your employer or school gives you (for example, amorgan@lakesidemedical.example). The organization manages it." },
+              { term: "Work or school account", definition: "The account your employer or school gives you (for example, amorgan@harborlinebuilders.example). The organization manages it." },
               { term: "Microsoft account", definition: "A personal account you create yourself (often an Outlook.com address). It comes with a personal OneDrive." },
               { term: "Sync", definition: "Keeping the copy on your PC and the copy in OneDrive the same, automatically." },
               { term: "SharePoint", definition: "Microsoft's shared storage for teams and whole organizations. Files in a Teams channel are stored in SharePoint." },
@@ -94,7 +94,7 @@ export const onedriveModule1Lessons: Lesson[] = [
             type: "drag-drop",
             mode: "sort",
             title: "OneDrive or the team library?",
-            prompt: "Drag each file to where it belongs at Lakeside.",
+            prompt: "Drag each file to where it belongs at Harborline.",
             buckets: [
               { id: "od", label: "Your OneDrive" },
               { id: "team", label: "Shared team library (SharePoint or Teams)" },
@@ -137,7 +137,7 @@ export const onedriveModule1Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "Lakeside's rule (and the rule at most medical offices): patient information (PHI) goes only in locations your organization approved, such as your work OneDrive or the practice's SharePoint library, and it is shared only with the specific people who need it. Never put patient information in a personal OneDrive, and never share it with an Anyone link. An Anyone link works for whoever gets it, including people outside the practice.",
+            text: "Harborline's rule (and the rule at most medical offices): patient information (PHI) goes only in locations your organization approved, such as your work OneDrive or the company's SharePoint library, and it is shared only with the specific people who need it. Never put patient information in a personal OneDrive, and never share it with an Anyone link. An Anyone link works for whoever gets it, including people outside the practice.",
           },
           {
             type: "paragraph",
@@ -234,7 +234,7 @@ export const onedriveModule1Lessons: Lesson[] = [
         blocks: [
           {
             type: "scenario",
-            role: "You are covering the check-in window at Lakeside Medical Associates.",
+            role: "You are covering the check-in window at Harborline Builders.",
             text: "A patient is waiting while you look for the Office Phone List. You know it is in OneDrive somewhere, but you are on a computer you have never used, and every click feels like a guess.",
             task: "Learn the OneDrive layout well enough to find any file in a few seconds, on any computer.",
           },
@@ -242,7 +242,7 @@ export const onedriveModule1Lessons: Lesson[] = [
             type: "list",
             ordered: true,
             items: [
-              "Open a browser and go to onedrive.com. Sign in with your work or school account (at Lakeside, your lakesidemedical.example address).",
+              "Open a browser and go to onedrive.com. Sign in with your work or school account (at Harborline, your harborlinebuilders.example address).",
               "Or go to microsoft365.com, sign in, select the app launcher (the grid of dots at the top left), and select OneDrive.",
               "Your OneDrive opens. A work or school OneDrive shows your name at the top of the left pane.",
             ],
@@ -411,8 +411,8 @@ export const onedriveModule1Lessons: Lesson[] = [
         blocks: [
           {
             type: "scenario",
-            role: "You use OneDrive at Lakeside and at home.",
-            text: "At home you open your personal OneDrive to print your child's school form and notice a file you don't remember saving there: Lakeside Staff Schedule - copy.xlsx. Months ago you saved it there to look at on the weekend. It lists every staff member's phone number and shifts, and it doesn't belong in your personal account.",
+            role: "You use OneDrive at Harborline and at home.",
+            text: "At home you open your personal OneDrive to print your child's school form and notice a file you don't remember saving there: Harborline Staff Schedule - copy.xlsx. Months ago you saved it there to look at on the weekend. It lists every staff member's phone number and shifts, and it doesn't belong in your personal account.",
             task: "Learn to tell the two OneDrives apart and keep work files where they belong.",
           },
           {
@@ -424,10 +424,10 @@ export const onedriveModule1Lessons: Lesson[] = [
             caption: "How to tell which OneDrive you are in",
             columns: ["Clue", "Work or school", "Personal"],
             rows: [
-              ["The account you signed in with", "Your work address (amorgan@lakesidemedical.example)", "Your own address (for example, an Outlook.com address)"],
+              ["The account you signed in with", "Your work address (amorgan@harborlinebuilders.example)", "Your own address (for example, an Outlook.com address)"],
               ["The web address", "Usually ends in -my.sharepoint.com", "onedrive.live.com"],
               ["The button at the top of the left pane", "Create or upload", "Add new"],
-              ["File Explorer folder name", "OneDrive - Lakeside Medical Associates", "OneDrive - Personal"],
+              ["File Explorer folder name", "OneDrive - Harborline Builders", "OneDrive - Personal"],
             ],
           },
         ],
@@ -471,7 +471,7 @@ export const onedriveModule1Lessons: Lesson[] = [
               { id: "personal", label: "Personal OneDrive" },
             ],
             items: [
-              { id: "a", text: "Lakeside staff schedule with phone numbers", bucket: "work" },
+              { id: "a", text: "Harborline staff schedule with phone numbers", bucket: "work" },
               { id: "b", text: "Your own resume", bucket: "personal" },
               { id: "c", text: "Insurance verification checklist for the front desk", bucket: "work" },
               { id: "d", text: "Photos from your family's vacation", bucket: "personal" },
@@ -483,7 +483,7 @@ export const onedriveModule1Lessons: Lesson[] = [
           {
             type: "worked-example",
             title: "Cleaning a work file out of your personal OneDrive",
-            task: "Remove Lakeside Staff Schedule - copy.xlsx from your personal OneDrive.",
+            task: "Remove Harborline Staff Schedule - copy.xlsx from your personal OneDrive.",
             steps: [
               { move: "Check that the original is in your work OneDrive or the team library.", why: "You are deleting a copy, not the only copy. Confirm the real file is safe first." },
               { move: "In your personal OneDrive, select the file and select Delete, then confirm.", why: "Delete moves it to the personal Recycle bin, where it would still sit for 30 days." },
@@ -500,8 +500,8 @@ export const onedriveModule1Lessons: Lesson[] = [
         blocks: [
           {
             type: "knowledge-check",
-            question: "In File Explorer you see two OneDrive folders: OneDrive - Personal and OneDrive - Lakeside Medical Associates. Where should you save the new appointment reminder template you made for work?",
-            options: ["OneDrive - Personal", "OneDrive - Lakeside Medical Associates", "Either one; they sync to the same place", "The Desktop, so it is easy to find"],
+            question: "In File Explorer you see two OneDrive folders: OneDrive - Personal and OneDrive - Harborline Builders. Where should you save the new appointment reminder template you made for work?",
+            options: ["OneDrive - Personal", "OneDrive - Harborline Builders", "Either one; they sync to the same place", "The Desktop, so it is easy to find"],
             correctIndex: 1,
             explanation: "The folder named for your organization is your work OneDrive. Work files go there.",
             optionRationales: [

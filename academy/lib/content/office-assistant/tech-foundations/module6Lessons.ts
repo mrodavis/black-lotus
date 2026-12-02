@@ -15,7 +15,7 @@ export const module6Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "It is 8:55 AM at Lakeside Medical Associates — five minutes before the first patient arrives. The waiting room printer jams mid-print on intake forms. The scanner at the front desk says it cannot connect to the network. And someone printed 200 copies of the wrong version of a document to the shared copier. You are the only staff member currently available. This lesson gives you the skills to handle all three situations calmly and independently.",
+            text: "It is 8:55 AM at Harborline Builders — five minutes before the first patient arrives. The waiting room printer jams mid-print on intake forms. The scanner at the front desk says it cannot connect to the network. And someone printed 200 copies of the wrong version of a document to the shared copier. You are the only staff member currently available. This lesson gives you the skills to handle all three situations calmly and independently.",
           },
         ],
       },
@@ -30,7 +30,7 @@ export const module6Lessons: Lesson[] = [
             type: "list",
             items: [
               "The print queue is the list of pending print jobs waiting to reach the printer — open it from Settings > Bluetooth & devices > Printers & scanners: select the printer, then Open print queue. A job stays in the queue only while it is waiting or printing; finished jobs disappear. If the printer is not printing, check the queue first. A stalled or paused job at the top of the queue blocks all subsequent jobs. Right-click a stalled job and select Cancel to remove it and allow the queue to resume.",
-              "Default printer settings — every Windows computer has a default printer that receives print jobs when you click Print without specifying a printer. At Lakeside Medical Associates, your default printer should be set to the correct local printer, not a cloud printer or a printer in another room. Change it in Settings > Bluetooth & devices > Printers & scanners: first turn off Let Windows manage my default printer (under Printer preferences; when it is on, Windows picks the printer you used most recently), then select the correct printer and select Set as default.",
+              "Default printer settings — every Windows computer has a default printer that receives print jobs when you click Print without specifying a printer. At Harborline Builders, your default printer should be set to the correct local printer, not a cloud printer or a printer in another room. Change it in Settings > Bluetooth & devices > Printers & scanners: first turn off Let Windows manage my default printer (under Printer preferences; when it is on, Windows picks the printer you used most recently), then select the correct printer and select Set as default.",
               "Print dialog options every professional should know: Copies (how many), Pages (all, current, or a page range), Print One Sided vs. Duplex (both sides — saves paper), and Orientation (portrait or landscape). Always preview before printing a multi-page document with complex formatting. Use Ctrl+P to open the print dialog from any application.",
               "Managing paper — different printers accept different paper sizes and types. Most office printers use 8.5×11 inch standard copy paper (letter size), 20 lb weight. When loading paper, align it properly in the tray — paper that is not square causes paper jams. Do not overfill the tray beyond the maximum fill line. When refilling, check that the paper guides are touching the paper edges without squeezing — loose guides allow paper to skew and jam.",
             ],
@@ -67,7 +67,7 @@ export const module6Lessons: Lesson[] = [
             items: [
               "Document feeder vs. flatbed scanning — most office multifunction printers have both. The automatic document feeder (ADF) accepts a stack of pages and scans each one automatically — use it for multi-page documents where the original condition does not matter. The flatbed (the glass surface) scans one page at a time but handles fragile, wrinkled, or bound documents that cannot go through the ADF. Always use the flatbed for original insurance cards, passports, and any document that cannot be damaged.",
               "Scan resolution for medical offices — 200–300 DPI (dots per inch) produces a clear, readable scan of most documents at a manageable file size. Higher resolutions (600+ DPI) are for detailed graphics or when text must be very small. Scanning at 600 DPI creates files 4× larger than 300 DPI for no practical improvement in readability for standard documents. Set the scanner's default to 300 DPI PDF output (on the multifunction printer or in its scanning software) for consistent, efficient document handling. The free Windows Scan app is simpler: it saves JPEG, PNG, TIFF, or Bitmap files, by default to Pictures › Scans.",
-              "Scan-to-email routes the scanned file directly to an email address without a computer — set up on the printer's touchscreen by entering a scan destination email address. At Lakeside Medical Associates, scan-to-email is typically configured to send scanned documents to a shared email inbox or directly to your workstation email. If scan-to-email stops working, the most common causes are an expired email password (update it in the printer's network settings) or a change in the email server settings (notify IT).",
+              "Scan-to-email routes the scanned file directly to an email address without a computer — set up on the printer's touchscreen by entering a scan destination email address. At Harborline Builders, scan-to-email is typically configured to send scanned documents to a shared email inbox or directly to your workstation email. If scan-to-email stops working, the most common causes are an expired email password (update it in the printer's network settings) or a change in the email server settings (notify IT).",
               "Scan-to-folder sends the scanned file directly to a network folder — a common and efficient setup in medical offices where scanned patient documents should go directly to a specific folder on the network drive. This avoids the email attachment workflow entirely. If your printer supports it, ask IT to configure scan-to-folder destinations for the most common document types you handle.",
             ],
           },
@@ -140,7 +140,7 @@ export const module6Lessons: Lesson[] = [
           "Open Settings › Bluetooth & devices › Printers & scanners and list the printers and scanners installed. Identify the default printer (it says Default under its name). In the Challenge Lab, the default is the wrong printer: turn off Let Windows manage my default printer and set Front Desk Printer as the default.",
           "Open a one-page Word document and print it with Ctrl+P. Then open the print queue (select the printer › Open print queue) and find your job while it is waiting or printing.",
           "Scan one sample document and check where it saved and its file size. With the Windows Scan app, choose the scanner, the Source (Flatbed or Feeder), and the File type; scans save to Pictures › Scans. If your scanner's own software offers PDF at 300 DPI, use that. Note the file size.",
-          "Write a 5-step Paper Jam Resolution Procedure for Lakeside Medical Associates, formatted as a numbered list that could be laminated and attached to the printer. Save it as 'LMA_PaperJamProcedure_YYYY-MM.docx' (use the current year and month).",
+          "Write a 5-step Paper Jam Resolution Procedure for Harborline Builders, formatted as a numbered list that could be laminated and attached to the printer. Save it as 'LMA_PaperJamProcedure_YYYY-MM.docx' (use the current year and month).",
         ],
       },
       {
@@ -165,7 +165,7 @@ export const module6Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "After three months working at Lakeside Medical Associates, a front desk staff member develops persistent neck pain and headaches. An occupational health assessment reveals that their monitor is positioned too low, their chair height is incorrect, and their keyboard is at a height that causes wrist flexion during typing. These are all preventable with correct setup — and correcting them requires no special equipment, only knowledge. This lesson gives you that knowledge before problems develop.",
+            text: "After three months working at Harborline Builders, a front desk staff member develops persistent neck pain and headaches. An occupational health assessment reveals that their monitor is positioned too low, their chair height is incorrect, and their keyboard is at a height that causes wrist flexion during typing. These are all preventable with correct setup — and correcting them requires no special equipment, only knowledge. This lesson gives you that knowledge before problems develop.",
           },
         ],
       },
@@ -291,7 +291,7 @@ export const module6Lessons: Lesson[] = [
           "Based on the measurements, identify the adjustments needed. Make at least two ergonomic adjustments (chair height, monitor height or tilt, keyboard position), then measure again.",
           "Sit at the adjusted workstation for 10 minutes and type a paragraph. Write 2 to 3 sentences describing how the adjusted position feels compared with the previous setup.",
           "Adjust the display so you can read from 20 to 40 inches away instead of leaning in: in Settings › System › Display, use the recommended Display resolution and set Scale (for example, 125%); if a second monitor is connected but dark, select Detect and choose Extend these displays; if text is still small, raise Settings › Accessibility › Text size.",
-          "Create a 10-item Workstation Ergonomics Checklist for Lakeside Medical Associates new hires, formatted for printing. Save it as 'LMA_ErgonomicsChecklist_YYYY-MM.docx' (use the current year and month).",
+          "Create a 10-item Workstation Ergonomics Checklist for Harborline Builders new hires, formatted for printing. Save it as 'LMA_ErgonomicsChecklist_YYYY-MM.docx' (use the current year and month).",
         ],
       },
       {
@@ -316,7 +316,7 @@ export const module6Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "At 2 PM on a Friday at Lakeside Medical Associates, three things happen simultaneously: a workstation's monitor goes dark, the wireless keyboard stops responding, and the copier displays an error code. IT is off-site and will not be available until Monday. You need to resolve as much as possible independently — this lesson gives you the systematic approach to do exactly that.",
+            text: "At 2 PM on a Friday at Harborline Builders, three things happen simultaneously: a workstation's monitor goes dark, the wireless keyboard stops responding, and the copier displays an error code. IT is off-site and will not be available until Monday. You need to resolve as much as possible independently — this lesson gives you the systematic approach to do exactly that.",
           },
         ],
       },
@@ -395,7 +395,7 @@ export const module6Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "Opening computer cases, replacing internal components, modifying hardware configurations, or attempting to repair office equipment beyond basic cable management and jam clearing is outside the scope of a front desk professional's role at Lakeside Medical Associates. Unauthorized hardware modifications can void warranties, create safety hazards (high-voltage components in printers and computers can cause electrical shock), and create liability. Know where your troubleshooting responsibility ends and IT's begins — that line is 'cable swap and restart.'",
+            text: "Opening computer cases, replacing internal components, modifying hardware configurations, or attempting to repair office equipment beyond basic cable management and jam clearing is outside the scope of a front desk professional's role at Harborline Builders. Unauthorized hardware modifications can void warranties, create safety hazards (high-voltage components in printers and computers can cause electrical shock), and create liability. Know where your troubleshooting responsibility ends and IT's begins — that line is 'cable swap and restart.'",
           },
         ],
       },
@@ -442,7 +442,7 @@ export const module6Lessons: Lesson[] = [
           "Scenario 1, keyboard. Own computer: unplug the keyboard's USB cable, note what happens, reconnect it to a different USB port, and confirm it types again. Challenge Lab: check the keyboard's status in Settings › Bluetooth & devices, open Device Manager, read the keyboard's error code, uninstall the device, restart, and confirm it shows as connected. Document each step and what happened.",
           "Scenario 2, monitor. Own computer: turn the monitor off with its power button, note what the screen shows, and turn it back on; then disconnect the video cable briefly at the monitor end, note what the computer shows, and reconnect. Challenge Lab: detect the dark second monitor in Settings › System › Display and set Extend these displays. Document each step and observation.",
           "Based on your two scenarios, write a Hardware Incident Report as if you were reporting to IT: device, symptom, steps taken, result, and recommendation (resolved or needs IT follow-up).",
-          "Create a one-page Hardware Troubleshooting Quick Reference Card for Lakeside Medical Associates covering the 4 device types from this lesson (monitor, wired keyboard/mouse, wireless keyboard/mouse, USB device). Format it for printing and save it as 'LMA_HardwareTroubleshooting_YYYY-MM.docx' (use the current year and month).",
+          "Create a one-page Hardware Troubleshooting Quick Reference Card for Harborline Builders covering the 4 device types from this lesson (monitor, wired keyboard/mouse, wireless keyboard/mouse, USB device). Format it for printing and save it as 'LMA_HardwareTroubleshooting_YYYY-MM.docx' (use the current year and month).",
         ],
       },
       {
@@ -467,7 +467,7 @@ export const module6Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "Lakeside Medical Associates holds a weekly all-staff meeting on Microsoft Teams, a monthly billing review with the insurance liaison on Zoom, and periodic telehealth visits where the front desk coordinates the setup and waiting room experience for patients. All three require you to be competent with video conferencing software — not just knowing how to join, but knowing how to present professionally, troubleshoot audio and video problems, and maintain the clinic's professionalism on screen.",
+            text: "Harborline Builders holds a weekly all-staff meeting on Microsoft Teams, a monthly billing review with the insurance liaison on Zoom, and periodic telehealth visits where the front desk coordinates the setup and waiting room experience for patients. All three require you to be competent with video conferencing software — not just knowing how to join, but knowing how to present professionally, troubleshoot audio and video problems, and maintain the clinic's professionalism on screen.",
           },
         ],
       },
@@ -530,7 +530,7 @@ export const module6Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "Video calls that involve patient care discussions — such as telehealth appointments or case consultations — must meet HIPAA requirements. During the COVID-19 public health emergency, HHS temporarily allowed everyday video apps such as FaceTime for telehealth, but that flexibility ended in 2023 (with a transition period through August 9, 2023). Patient video visits now belong on a platform the practice has approved, from a vendor that signs a HIPAA business associate agreement (BAA) with the practice. Lakeside Medical Associates uses an approved telehealth platform for patient-facing video sessions. For internal staff meetings, standard Teams or Zoom is acceptable. Always confirm which platform is appropriate for the type of meeting before scheduling.",
+            text: "Video calls that involve patient care discussions — such as telehealth appointments or case consultations — must meet HIPAA requirements. During the COVID-19 public health emergency, HHS temporarily allowed everyday video apps such as FaceTime for telehealth, but that flexibility ended in 2023 (with a transition period through August 9, 2023). Patient video visits now belong on a platform the practice has approved, from a vendor that signs a HIPAA business associate agreement (BAA) with the practice. Harborline Builders uses an approved telehealth platform for patient-facing video sessions. For internal staff meetings, standard Teams or Zoom is acceptable. Always confirm which platform is appropriate for the type of meeting before scheduling.",
           },
         ],
       },
@@ -577,7 +577,7 @@ export const module6Lessons: Lesson[] = [
           "In Teams, select Settings and more (…) › Settings › Devices. Choose your speaker and microphone (a headset if you have one) and select Make a test call. Note the result.",
           "Schedule a practice meeting with only yourself (in the Teams calendar, select New event, add a title, keep Teams meeting turned on, and select Save). Open it, select Join, and on the pre-join screen check your video preview: camera at eye level, facing a light source, nothing confidential or PHI in the frame. Blur your background.",
           "Join the meeting and practice screen sharing by sharing a single Word document window, not your entire screen. Then stop sharing and leave.",
-          "Write a 5-item Video Meeting Conduct Guide for Lakeside Medical Associates staff covering the five most important professional behaviors before and during video calls. Save it as 'LMA_VideoMeetingGuide_YYYY-MM.docx' (use the current year and month).",
+          "Write a 5-item Video Meeting Conduct Guide for Harborline Builders staff covering the five most important professional behaviors before and during video calls. Save it as 'LMA_VideoMeetingGuide_YYYY-MM.docx' (use the current year and month).",
         ],
       },
       {

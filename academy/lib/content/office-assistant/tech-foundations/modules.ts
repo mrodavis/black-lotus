@@ -41,7 +41,7 @@ export const techFoundationsModules: TechFoundationsModule[] = [
       "How to adjust system settings and keep Windows updated",
     ],
     scenario:
-      "It is your first day at Lakeside Medical Associates. Your supervisor asks you to check the printer settings, adjust your display brightness, run Windows Update, and open three programs at once for your first shift. Before you can do any of it, you need to understand how Windows works from the ground up.",
+      "It is your first day at Harborline Builders. Your supervisor asks you to check the printer settings, adjust your display brightness, run Windows Update, and open three programs at once for your first shift. Before you can do any of it, you need to understand how Windows works from the ground up.",
   },
   {
     moduleNumber: 2,
@@ -60,7 +60,7 @@ export const techFoundationsModules: TechFoundationsModule[] = [
       "How to apply professional file organization habits in an office setting",
     ],
     scenario:
-      "Lakeside Medical Associates has a shared network drive for all patient documents, staff memos, and billing records. You need to organize a folder for a new provider joining the practice, move last month's reports into an archive folder, and find a patient file from six months ago — all in your first hour.",
+      "Harborline Builders has a shared network drive for all patient documents, staff memos, and billing records. You need to organize a folder for a new provider joining the practice, move last month's reports into an archive folder, and find a patient file from six months ago — all in your first hour.",
   },
   {
     moduleNumber: 3,
@@ -79,7 +79,7 @@ export const techFoundationsModules: TechFoundationsModule[] = [
       "How to practice safe browsing habits that protect the office network",
     ],
     scenario:
-      "Your supervisor at Lakeside Medical Associates asks you to research the current flu vaccine guidelines from the CDC, find the phone number for the county health department, and verify the office address on Google Maps — all while managing five browser tabs without slowing down your computer.",
+      "Your supervisor at Harborline Builders asks you to research the current flu vaccine guidelines from the CDC, find the phone number for the county health department, and verify the office address on Google Maps — all while managing five browser tabs without slowing down your computer.",
   },
   {
     moduleNumber: 4,
@@ -98,7 +98,7 @@ export const techFoundationsModules: TechFoundationsModule[] = [
       "How to apply email etiquette rules that protect your professional reputation",
     ],
     scenario:
-      "As the front desk assistant at Lakeside Medical Associates, you are responsible for the main clinic inbox. Each morning you receive 30–50 emails from patients, insurance companies, referring physicians, and vendors. You need to respond professionally, route messages to the right people, and keep the inbox organized so nothing falls through the cracks.",
+      "As the front desk assistant at Harborline Builders, you are responsible for the main clinic inbox. Each morning you receive 30–50 emails from patients, insurance companies, referring physicians, and vendors. You need to respond professionally, route messages to the right people, and keep the inbox organized so nothing falls through the cracks.",
   },
   {
     moduleNumber: 5,
@@ -117,7 +117,7 @@ export const techFoundationsModules: TechFoundationsModule[] = [
       "How to build typing speed and reduce errors through deliberate practice",
     ],
     scenario:
-      "Your supervisor at Lakeside Medical Associates notices that data entry tasks that should take 15 minutes are taking 45. Every appointment booking, patient record update, and billing entry requires fast, accurate typing. This module gives you the keyboard foundation to handle the clinic's data load without slowing down the team.",
+      "Your supervisor at Harborline Builders notices that data entry tasks that should take 15 minutes are taking 45. Every appointment booking, patient record update, and billing entry requires fast, accurate typing. This module gives you the keyboard foundation to handle the clinic's data load without slowing down the team.",
   },
   {
     moduleNumber: 6,
@@ -136,7 +136,7 @@ export const techFoundationsModules: TechFoundationsModule[] = [
       "How to set up and use video conferencing hardware professionally",
     ],
     scenario:
-      "At Lakeside Medical Associates, you are the go-to person when equipment stops working. A paper jam in the waiting room printer, a scanner that will not connect, a monitor that went dark — these happen every week, and your supervisor expects you to resolve them without calling IT for every minor issue.",
+      "At Harborline Builders, you are the go-to person when equipment stops working. A paper jam in the waiting room printer, a scanner that will not connect, a monitor that went dark — these happen every week, and your supervisor expects you to resolve them without calling IT for every minor issue.",
   },
   {
     moduleNumber: 7,
@@ -155,7 +155,7 @@ export const techFoundationsModules: TechFoundationsModule[] = [
       "How to apply cloud security practices that protect patient data and office files",
     ],
     scenario:
-      "Lakeside Medical Associates has moved to Microsoft 365. Your supervisor expects you to store all documents in OneDrive, share meeting notes with the team through Teams, and co-author the weekly schedule with two other staff members simultaneously — all without creating duplicate files or losing any version history.",
+      "Harborline Builders has moved to Microsoft 365. Your supervisor expects you to store all documents in OneDrive, share meeting notes with the team through Teams, and co-author the weekly schedule with two other staff members simultaneously — all without creating duplicate files or losing any version history.",
   },
   {
     moduleNumber: 8,
@@ -174,7 +174,7 @@ export const techFoundationsModules: TechFoundationsModule[] = [
       "How to handle patient data securely in compliance with HIPAA requirements",
     ],
     scenario:
-      "Lakeside Medical Associates was nearly the victim of a phishing attack last year — a staff member almost clicked a fake invoice link that would have exposed patient records. Your supervisor has made cybersecurity awareness a priority for every new hire. This module ensures you can recognize threats, protect your accounts, and handle PHI in a way that keeps the practice safe.",
+      "Harborline Builders was nearly the victim of a phishing attack last year — a staff member almost clicked a fake invoice link that would have exposed patient records. Your supervisor has made cybersecurity awareness a priority for every new hire. This module ensures you can recognize threats, protect your accounts, and handle PHI in a way that keeps the practice safe.",
   },
 
   {
@@ -194,7 +194,7 @@ export const techFoundationsModules: TechFoundationsModule[] = [
       "A four-question framework for evaluating any new technology before adopting it",
     ],
     scenario:
-      "A colleague at Lakeside asks why email arrives unencrypted, why phishing works so well, and why the practice needs so many security add-ons for something that is supposed to just work. The honest answer is historical: the network was built by researchers who trusted each other, and security was never among its original requirements.",
+      "A colleague at Harborline asks why email arrives unencrypted, why phishing works so well, and why the practice needs so many security add-ons for something that is supposed to just work. The honest answer is historical: the network was built by researchers who trusted each other, and security was never among its original requirements.",
   },
 
   {
@@ -214,6 +214,6 @@ export const techFoundationsModules: TechFoundationsModule[] = [
       "How to design a segmented SOHO network for a small medical practice",
     ],
     scenario:
-      "Lakeside Medical Associates is opening a second location needing eight workstations, staff and patient wireless, four IoT devices, and a link to the main office. The vendor has quoted a single flat network for everyone — a design that would put a patient's phone on the same network as the workstation holding patient records.",
+      "Harborline Builders is opening a second location needing eight workstations, staff and patient wireless, four IoT devices, and a link to the main office. The vendor has quoted a single flat network for everyone — a design that would put a patient's phone on the same network as the workstation holding patient records.",
   },
 ];

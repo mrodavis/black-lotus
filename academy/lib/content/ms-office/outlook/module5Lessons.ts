@@ -25,7 +25,7 @@ export const outlookModule5Lessons: Lesson[] = [
         blocks: [
           {
             type: "scenario",
-            role: "You keep the Lakeside front desk's outside contacts.",
+            role: "You keep the Harborline front desk's outside contacts.",
             text: "Every day the front desk calls the imaging center, the lab, the supply company and three insurance plans. Phone numbers are on sticky notes, and when a scheduler changes, nobody updates them. A wrong number costs a patient a missed referral.",
             task: "Move those numbers into Outlook contacts that anyone at the desk can use, and keep them current.",
           },
@@ -48,7 +48,7 @@ export const outlookModule5Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "Contacts are for business contacts. Don't store patient information in Outlook contacts; patient demographics belong in the practice's EHR or practice management system.",
+            text: "Contacts are for business contacts. Don't store patient information in Outlook contacts; patient demographics belong in the company's EHR or practice management system.",
           },
         ],
       },
@@ -119,7 +119,7 @@ export const outlookModule5Lessons: Lesson[] = [
             question: "Which of these belongs in an Outlook contact at a medical office?",
             options: ["A patient's diagnosis", "A vendor's direct phone line", "A patient's insurance ID", "A coworker's home address without permission"],
             correctIndex: 1,
-            explanation: "Contacts are for business contacts like vendors and partner offices. Patient information belongs in the practice's systems.",
+            explanation: "Contacts are for business contacts like vendors and partner offices. Patient information belongs in the company's systems.",
             optionRationales: [
               "Patient health information doesn't belong in Outlook contacts.",
               "Correct.",
@@ -173,7 +173,7 @@ export const outlookModule5Lessons: Lesson[] = [
         blocks: [
           {
             type: "scenario",
-            role: "You send the weekly clinic reminders at Lakeside.",
+            role: "You send the weekly clinic reminders at Harborline.",
             text: "Every Thursday you type the same three or four names to remind the Saturday clinic staff, and last month you forgot Priya. Keisha now joins the front desk team meetings, and an old holiday party list keeps appearing when you type.",
             task: "Set up contact lists so one name reaches the right people every time, and clean up the old one.",
           },
@@ -318,8 +318,8 @@ export const outlookModule5Lessons: Lesson[] = [
         blocks: [
           {
             type: "scenario",
-            role: "You run the Lakeside front desk on a busy Tuesday.",
-            text: "Your follow-ups are everywhere: a sticky note to restock brochures, a flagged prior authorization message, a promise to Dr. Patel to confirm volunteers, and a call to Metro Health Plan you keep putting off.",
+            role: "You run the Harborline front desk on a busy Tuesday.",
+            text: "Your follow-ups are everywhere: a sticky note to restock brochures, a flagged prior authorization message, a promise to Raj Patel to confirm volunteers, and a call to Metro Property Management you keep putting off.",
             task: "Put every follow-up in To Do, decide what happens today, and mark things done as you finish them.",
           },
           {

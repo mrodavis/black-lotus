@@ -12,7 +12,10 @@ import { Lesson } from "@/types/lesson";
  *   reporting company, the right to dispute, and a free report if requested
  *   within 60 days.
  * - NY Correction Law Article 23-A (nyc.gov/site/cchr/law/new-york-correction-law.page):
- *   section 752 two exceptions (direct relationship; unreasonable risk);
+ *   section 750: private employers with ten or more employees, and public
+ *   employers; section 752 two exceptions (direct relationship; unreasonable
+ *   risk to property or the safety or welfare of specific individuals or the
+ *   general public);
  *   section 753 eight factors; section 754 written reasons within 30 days
  *   of a request.
  * - NYC Commission on Human Rights, Fair Chance Act FAQs: employers with
@@ -34,6 +37,9 @@ import { Lesson } from "@/types/lesson";
  * - NYS DOL Federal Bonding Program: free fidelity bonds, $5,000 up to
  *   $25,000, six or twelve months, for people with records and other groups;
  *   requires a job offer; 24 to 48 hours.
+ * - NY Executive Law 296(16): no NY employer may ask about or act on
+ *   non-pending arrests that ended in the person's favor, youthful offender
+ *   adjudications, or sealed records, with limited exceptions.
  * - NYS DOL minimum wage: $17.00 NYC, Long Island and Westchester; $16.00
  *   rest of state; no general increase on January 1, 2027.
  */
@@ -184,7 +190,7 @@ export const cr3: Lesson[] = [
           },
           {
             type: "paragraph",
-            text: "New York Correction Law Article 23-A sets the statewide rule: an employer may not deny you a job because of a past conviction unless there is a direct relationship between the offense and the specific job, or hiring you would involve an unreasonable risk to property or to the safety of specific people. Deciding that, employers must weigh eight factors.",
+            text: "New York Correction Law Article 23-A sets the statewide rule for public employers and for private employers with ten or more employees: they may not deny you a job because of a past conviction unless there is a direct relationship between the offense and the specific job, or hiring you would involve an unreasonable risk to property or to the safety or welfare of specific people or the general public. Deciding that, employers must weigh eight factors. (In New York City, the Fair Chance Act applies these factors to employers with four or more employees.)",
           },
           {
             type: "table",
@@ -203,7 +209,7 @@ export const cr3: Lesson[] = [
           },
           {
             type: "paragraph",
-            text: "A blanket \"we don't hire people with records\" ignores that individual weighing. If you are turned down because of a conviction, you can ask in writing for the reasons, and the employer must give you a written statement within 30 days of your request.",
+            text: "For a covered employer, a blanket \"we don't hire people with records\" ignores that individual weighing. If you are turned down because of a conviction, you can ask in writing for the reasons, and the employer must give you a written statement within 30 days of your request.",
           },
           {
             type: "callout",
@@ -212,7 +218,7 @@ export const cr3: Lesson[] = [
           },
           {
             type: "knowledge-check",
-            question: "Under Article 23-A, when can a New York employer deny a job because of a conviction?",
+            question: "Under Article 23-A, when can a covered New York employer deny a job because of a conviction?",
             options: [
               "Any time they want",
               "Only if there's a direct relationship to the job or an unreasonable risk, after weighing the eight factors",
@@ -249,7 +255,7 @@ export const cr3: Lesson[] = [
           },
           {
             type: "paragraph",
-            text: "Some records can never be considered by NYC employers: arrests that didn't lead to a conviction and aren't pending, adjournments in contemplation of dismissal (ACDs), sealed convictions, convictions for violations such as disorderly conduct, and youthful offender outcomes. A few jobs are exempt, such as police and peace officer jobs and positions where a law requires a background check or bars certain records.",
+            text: "Some records can never be considered by NYC employers: arrests that didn't lead to a conviction and aren't pending, adjournments in contemplation of dismissal (ACDs), sealed convictions, convictions for violations such as disorderly conduct, and youthful offender outcomes. A few jobs are exempt, such as police and peace officer jobs and positions where a law requires a background check or bars certain records. Outside the city, New York's Human Rights Law also bars employers statewide from asking about or using arrests that ended in your favor, youthful offender outcomes, and sealed records, with limited exceptions.",
           },
           {
             type: "paragraph",
@@ -354,7 +360,7 @@ export const cr3: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "Don't argue the case, blame others, or give a long story. It's not what the employer is deciding. Short and steady tells them you've moved forward.",
+            text: "Don't argue the case, blame others, or give a long story. It's not what the employer is deciding. Short and steady tells them you've moved forward. And before you disclose anything, find out whether the conviction has been sealed: in New York, employers generally can't ask about sealed records, and you don't have to bring them up.",
           },
           {
             type: "knowledge-check",
@@ -669,7 +675,7 @@ export const cr4: Lesson[] = [
             caption: "Basics to know (New York, December 2026)",
             columns: ["Topic", "The rule"],
             rows: [
-              ["Minimum wage", "$17.00 an hour in New York City, Long Island and Westchester; $16.00 in the rest of the state"],
+              ["Minimum wage", "$17.00 an hour in New York City, Long Island and Westchester; $16.00 in the rest of the state. It can change, so check dol.ny.gov for the current rate."],
               ["Overtime", "Most hourly workers get 1.5 times their regular rate for hours over 40 in a workweek"],
               ["Pay stubs", "Required with every payment, showing hours, rates and deductions"],
               ["Sick leave", "New York workers earn at least 1 hour of sick leave for every 30 hours worked, paid at most employers"],

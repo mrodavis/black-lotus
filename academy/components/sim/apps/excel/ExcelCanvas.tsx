@@ -2713,7 +2713,7 @@ function OptionsDialog({ doc, start, onCommit }: { doc: ExcelBook; start: string
             ) : (
               <div className="flex flex-col gap-2 text-gray-600">
                 <p className="font-semibold text-gray-800">{cat}</p>
-                {cat === "General" && <p>User name: BEOC Student</p>}
+                {cat === "General" && <p>User name: Academy Student</p>}
                 {cat === "Proofing" && <p>Ignore words in UPPERCASE: On</p>}
                 {cat === "Save" && <p>Save AutoRecover information every 10 minutes: On</p>}
                 {!["General", "Proofing", "Save"].includes(cat) && <p>No changes needed here for this course.</p>}
@@ -2831,7 +2831,7 @@ function ExcelPane({ doc, sheet, pane, findTerm, act, onCommit, onSelect }: { do
       <div className="space-y-2">
         {list.map(([ref, c]) => (
           <button key={ref} type="button" onClick={() => onSelect(ref)} className="block w-full rounded border border-gray-300 p-2 text-left hover:bg-[#e5f1fb]">
-            <span className="block text-[11px] text-gray-500">{ref} · BEOC Student</span>
+            <span className="block text-[11px] text-gray-500">{ref} · Academy Student</span>
             {String(c.comment)}
           </button>
         ))}

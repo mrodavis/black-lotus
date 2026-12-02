@@ -1431,7 +1431,7 @@ export function applyPpt(input: PptDeck, c: SimCommit, ui: SimUi): { doc: PptDec
         return { doc: deck };
       }
       case "newComment":
-        if (slide) sx(slide).comments = [...(sx(slide).comments ?? []), { author: "BEOC Student", text: String(val.text ?? "") }];
+        if (slide) sx(slide).comments = [...(sx(slide).comments ?? []), { author: "Academy Student", text: String(val.text ?? "") }];
         deck.pane = "Comments";
         return { doc: deck };
       case "link": {
@@ -2573,7 +2573,7 @@ export function applyPpt(input: PptDeck, c: SimCommit, ui: SimUi): { doc: PptDec
       if (!slide || !sv.trim()) return { doc: deck };
       const list = (sx(slide).comments ?? []) as CommentX[];
       const i = Math.min(Number(deck.flags?.commentFocus ?? 0), list.length - 1);
-      if (i >= 0) list[i] = { ...list[i], replies: [...(list[i].replies ?? []), { author: "BEOC Student", text: sv }] };
+      if (i >= 0) list[i] = { ...list[i], replies: [...(list[i].replies ?? []), { author: "Academy Student", text: sv }] };
       deck.pane = "Comments";
       return { doc: deck };
     }

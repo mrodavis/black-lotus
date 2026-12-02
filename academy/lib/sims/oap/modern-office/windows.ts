@@ -52,7 +52,7 @@ const click = (id: string): SimStep => ({ action: { kind: "click", target: `web:
 const ONEDRIVE_WEB: SimStep = { action: { kind: "command", id: "edge.nav", value: ["onedrive.live.com", "onedrive.com"] } };
 
 const TOR = { name: "Jordan Rivera", email: "jordan.rivera@tortech.com", org: "TOR Tech" };
-const LMA = { name: "Dana Brooks", email: "dana.brooks@lakesidemedical.org", org: "Lakeside Medical Associates" };
+const LMA = { name: "Dana Brooks", email: "dana.brooks@harborlineical.org", org: "Harborline Builders" };
 
 /* ------------------------------------------------------------------ */
 /* Sims                                                                */
@@ -355,7 +355,7 @@ export const windowsSims: Record<string, SimDefinition[]> = {
       app: "windows",
       title: "Spec a front desk workstation on a budget",
       scenario:
-        "Lakeside Medical Associates is replacing four front desk workstations with a budget of $1,000 each, including a monitor and support. They run an EHR, Office, and a browser with a dozen tabs, all day, for five years. Start from the workload, not the price list: check the current machine, then shop the vendor's site.",
+        "Harborline Builders is replacing four front desk workstations with a budget of $1,000 each, including a monitor and support. They run an EHR, Office, and a browser with a dozen tabs, all day, for five years. Start from the workload, not the price list: check the current machine, then shop the vendor's site.",
       fileName: "Windows",
       minutes: 6,
       initial: winDoc({
@@ -447,7 +447,7 @@ export const windowsSims: Record<string, SimDefinition[]> = {
       app: "windows",
       title: "Move the closet server's files to the cloud",
       scenario:
-        "Lakeside Medical Associates is retiring the server in the closet. Copy the shared folders from the old server drive to OneDrive, turn on backup for your own Documents folder, and confirm the files are reachable from the web on any device.",
+        "Harborline Builders is retiring the server in the closet. Copy the shared folders from the old server drive to OneDrive, turn on backup for your own Documents folder, and confirm the files are reachable from the web on any device.",
       fileName: "Windows",
       minutes: 5,
       initial: winDoc({
@@ -463,7 +463,7 @@ export const windowsSims: Record<string, SimDefinition[]> = {
           },
           documents: [D("Front Desk"), F("Supply Order.xlsx")],
           onedrive: [F("Getting Started.docx", "10/19/2026 4:00 PM", "28 KB", { sync: "cloud" })],
-          onedriveLabel: "OneDrive - Lakeside Medical",
+          onedriveLabel: "OneDrive - Harborline Builders",
         }),
         windows: [{ id: "explorer", app: "explorer", loc: "This PC", view: "details" }],
         focus: "explorer",
@@ -476,12 +476,12 @@ export const windowsSims: Record<string, SimDefinition[]> = {
         },
         {
           instruction: "Copy the Policies folder to OneDrive.",
-          hint: "Select Policies › Copy (Ctrl+C), select OneDrive - Lakeside Medical in the navigation pane › Paste (Ctrl+V). Dragging to OneDrive from the server also copies.",
+          hint: "Select Policies › Copy (Ctrl+C), select OneDrive - Harborline Builders in the navigation pane › Paste (Ctrl+V). Dragging to OneDrive from the server also copies.",
           steps: [cp("Practice Server (S:)/Policies", "OneDrive", "Select the Policies folder on the server first.")],
         },
         {
           instruction: "Copy the Forms folder to OneDrive too.",
-          hint: "Select Forms on the server › Copy, open OneDrive - Lakeside Medical › Paste.",
+          hint: "Select Forms on the server › Copy, open OneDrive - Harborline Builders › Paste.",
           steps: [cp("Practice Server (S:)/Forms", "OneDrive", "Select the Forms folder on the server first.")],
         },
         {
@@ -504,15 +504,15 @@ export const windowsSims: Record<string, SimDefinition[]> = {
       app: "windows",
       title: "Who manages what: IaaS, PaaS, and SaaS",
       scenario:
-        "You review cloud proposals at Lakeside Medical Associates. Classify each product by service model, then do the jobs that stay with the practice: patching the operating system on a rented IaaS server, and controlling who has access in a SaaS app.",
+        "You review cloud proposals at Harborline Builders. Classify each product by service model, then do the jobs that stay with the practice: patching the operating system on a rented IaaS server, and controlling who has access in a SaaS app.",
       fileName: "Windows",
       minutes: 6,
       initial: winDoc({
         user: LMA,
         web: {
-          "training.lakesidemedical.org/cloud-models": {
+          "training.harborlineical.org/cloud-models": {
             title: "Cloud service models worksheet",
-            site: "Lakeside Training",
+            site: "Harborline Training",
             color: "#0f766e",
             blocks: [
               { t: "h1", text: "Classify each product" },
@@ -570,9 +570,9 @@ export const windowsSims: Record<string, SimDefinition[]> = {
       }),
       tasks: [
         {
-          instruction: "Open the worksheet at \"training.lakesidemedical.org/cloud-models\".",
+          instruction: "Open the worksheet at \"training.harborlineical.org/cloud-models\".",
           hint: "Type the address in Edge's address bar and press Enter.",
-          steps: [cmd("edge.nav", "training.lakesidemedical.org/cloud-models")],
+          steps: [cmd("edge.nav", "training.harborlineical.org/cloud-models")],
         },
         {
           instruction: "Classify Google Docs, Amazon EC2, Azure App Service, and Microsoft 365, then submit the worksheet.",
@@ -605,15 +605,15 @@ export const windowsSims: Record<string, SimDefinition[]> = {
       app: "windows",
       title: "Snap windows and use virtual desktops",
       scenario:
-        "At the Lakeside Medical front desk you move between Outlook, the EHR in Edge, and a spreadsheet all day. Set up snapping and a second desktop so switching costs nothing, then lock up when you step away.",
+        "At the Harborline Builders front desk you move between Outlook, the EHR in Edge, and a spreadsheet all day. Set up snapping and a second desktop so switching costs nothing, then lock up when you step away.",
       fileName: "Windows",
       minutes: 5,
       initial: winDoc({
         user: LMA,
-        web: { "ehr.lakesidemedical.org": { title: "Lakeside EHR | Schedule", site: "Lakeside EHR", color: "#0f766e", blocks: [{ t: "h1", text: "Today's schedule" }, { t: "table", head: ["Time", "Patient", "Provider"], rows: [["9:00 AM", "Appointment 1", "Dr. Patel"], ["9:30 AM", "Appointment 2", "Dr. Kim"]] }] } },
+        web: { "ehr.harborlineical.org": { title: "Harborline EHR | Schedule", site: "Harborline EHR", color: "#0f766e", blocks: [{ t: "h1", text: "Today's schedule" }, { t: "table", head: ["Time", "Patient", "Provider"], rows: [["9:00 AM", "Appointment 1", "Raj Patel"], ["9:30 AM", "Appointment 2", "Dr. Kim"]] }] } },
         fs: pc({ documents: [F("Daily Schedule.xlsx")] }),
         windows: [
-          { id: "edge", app: "edge", tabs: [{ id: "t1", url: "ehr.lakesidemedical.org" }], tab: "t1" },
+          { id: "edge", app: "edge", tabs: [{ id: "t1", url: "ehr.harborlineical.org" }], tab: "t1" },
           { id: "outlook", app: "outlook" },
         ],
         focus: "outlook",
@@ -664,7 +664,7 @@ export const windowsSims: Record<string, SimDefinition[]> = {
       app: "windows",
       title: "Fix the shared drive's naming mess",
       scenario:
-        "You inherited the shared drive at Lakeside Medical Associates. Names like \"letter final v2\" make files impossible to find, so people save new copies instead. Reorganize the Front Desk folder with year-first dates and clear names.",
+        "You inherited the shared drive at Harborline Builders. Names like \"letter final v2\" make files impossible to find, so people save new copies instead. Reorganize the Front Desk folder with year-first dates and clear names.",
       fileName: "Windows",
       minutes: 6,
       initial: winDoc({
@@ -734,7 +734,7 @@ export const windowsSims: Record<string, SimDefinition[]> = {
       app: "windows",
       title: "Organize Google Drive and recover an earlier version",
       scenario:
-        "You work across two Lakeside Medical locations, so your working documents live in the practice's Google Workspace Drive instead of being emailed back and forth. Organize the Drive, then use version history to recover the staff meeting notes someone overwrote.",
+        "You work across two Harborline Builders locations, so your working documents live in the company's Google Workspace Drive instead of being emailed back and forth. Organize the Drive, then use version history to recover the staff meeting notes someone overwrote.",
       fileName: "Windows",
       minutes: 6,
       initial: winDoc({
@@ -798,7 +798,7 @@ export const windowsSims: Record<string, SimDefinition[]> = {
       app: "windows",
       title: "Share the draft policy safely",
       scenario:
-        "You manage shared documents at Lakeside Medical Associates. Months ago someone shared the draft privacy policy as \"anyone with the link can edit\" for a contractor who has since left. Share it the right way for this review round, then close the old access.",
+        "You manage shared documents at Harborline Builders. Months ago someone shared the draft privacy policy as \"anyone with the link can edit\" for a contractor who has since left. Share it the right way for this review round, then close the old access.",
       fileName: "Windows",
       minutes: 7,
       initial: winDoc({
@@ -823,14 +823,14 @@ export const windowsSims: Record<string, SimDefinition[]> = {
       }),
       tasks: [
         {
-          instruction: "Share \"Draft Privacy Policy\" with priya.shah@lakesidemedical.org as a Commenter.",
+          instruction: "Share \"Draft Privacy Policy\" with priya.shah@harborlineical.org as a Commenter.",
           hint: "Select the file › Share (or right-click › Share), type the email, set the role to Commenter, then Send.",
-          steps: [onSel(cmd("share.send", "priya.shah@lakesidemedical.org:comment"), "file:Google Drive/Draft Privacy Policy", "Open the Share window for Draft Privacy Policy first.")],
+          steps: [onSel(cmd("share.send", "priya.shah@harborlineical.org:comment"), "file:Google Drive/Draft Privacy Policy", "Open the Share window for Draft Privacy Policy first.")],
         },
         {
-          instruction: "Share it with luis.ortega@lakesidemedical.org as a Commenter too.",
+          instruction: "Share it with luis.ortega@harborlineical.org as a Commenter too.",
           hint: "In the Share window, type the email, set Commenter, then Send.",
-          steps: [onSel(cmd("share.send", "luis.ortega@lakesidemedical.org:comment"), "file:Google Drive/Draft Privacy Policy", "Open the Share window for Draft Privacy Policy first.")],
+          steps: [onSel(cmd("share.send", "luis.ortega@harborlineical.org:comment"), "file:Google Drive/Draft Privacy Policy", "Open the Share window for Draft Privacy Policy first.")],
         },
         {
           instruction: "Give the outside consultant, r.adams@complianceworks.com, Viewer access.",
@@ -872,16 +872,16 @@ export const windowsSims: Record<string, SimDefinition[]> = {
       app: "windows",
       title: "Diagnose \"the internet is down\"",
       scenario:
-        "A Lakeside colleague says the internet is down: the EHR won't load, but Outlook still receives mail. Walk the request steps (DNS lookup, connection, request) with Command Prompt and Edge to find which one is failing, then check the vendor's status page.",
+        "A Harborline colleague says the internet is down: the EHR won't load, but Outlook still receives mail. Walk the request steps (DNS lookup, connection, request) with Command Prompt and Edge to find which one is failing, then check the vendor's status page.",
       fileName: "Windows",
       minutes: 6,
       initial: winDoc({
         user: LMA,
-        net: { type: "ethernet", ip: "192.168.1.42", gateway: "192.168.1.1", dns: "192.168.1.1", nxdomain: ["ehr.lakesidemedical.org"], hosts: { "status.contosohealth.com": "198.51.100.77" } },
+        net: { type: "ethernet", ip: "192.168.1.42", gateway: "192.168.1.1", dns: "192.168.1.1", nxdomain: ["ehr.harborlineical.org"], hosts: { "status.contosohealth.com": "198.51.100.77" } },
         web: {
           "203.0.113.50": {
-            title: "Lakeside EHR | Sign in",
-            site: "Lakeside EHR",
+            title: "Harborline EHR | Sign in",
+            site: "Harborline EHR",
             color: "#0f766e",
             blocks: [{ t: "h1", text: "Sign in" }, { t: "p", text: "The EHR server is up. Reaching it by IP address works, so the problem is the name lookup (DNS)." }],
           },
@@ -897,7 +897,7 @@ export const windowsSims: Record<string, SimDefinition[]> = {
           },
         },
         fs: pc({ documents: [D("Front Desk")] }),
-        windows: [{ id: "edge", app: "edge", tabs: [{ id: "t1", url: "ehr.lakesidemedical.org" }], tab: "t1" }],
+        windows: [{ id: "edge", app: "edge", tabs: [{ id: "t1", url: "ehr.harborlineical.org" }], tab: "t1" }],
         focus: "edge",
       }),
       tasks: [
@@ -907,9 +907,9 @@ export const windowsSims: Record<string, SimDefinition[]> = {
           steps: [cmd("cmd.run", "ping google.com")],
         },
         {
-          instruction: "Run \"nslookup ehr.lakesidemedical.org\" to test the DNS lookup for the EHR.",
-          hint: "Type nslookup ehr.lakesidemedical.org and press Enter. Non-existent domain means DNS can't find it.",
-          steps: [cmd("cmd.run", "nslookup ehr.lakesidemedical.org")],
+          instruction: "Run \"nslookup ehr.harborlineical.org\" to test the DNS lookup for the EHR.",
+          hint: "Type nslookup ehr.harborlineical.org and press Enter. Non-existent domain means DNS can't find it.",
+          steps: [cmd("cmd.run", "nslookup ehr.harborlineical.org")],
         },
         {
           instruction: "Run \"tracert google.com\" and look for the hop with the largest delay.",
@@ -941,12 +941,12 @@ export const windowsSims: Record<string, SimDefinition[]> = {
       app: "windows",
       title: "Connect the second office to the main office",
       scenario:
-        "Lakeside Medical Associates has two offices. Each has its own LAN, and the two share systems over the internet through a VPN. From the second location, check your LAN connection, show that the main office server can't be reached until the VPN is up, then connect and confirm.",
+        "Harborline Builders has two offices. Each has its own LAN, and the two share systems over the internet through a VPN. From the second location, check your LAN connection, show that the main office server can't be reached until the VPN is up, then connect and confirm.",
       fileName: "Windows",
       minutes: 6,
       initial: winDoc({
         user: LMA,
-        net: { type: "ethernet", ip: "192.168.20.31", gateway: "192.168.20.1", dns: "192.168.20.1", publicIp: "198.51.100.140", vpns: [{ name: "Lakeside Main Office", server: "vpn.lakesidemedical.org" }], hosts: { "files.lakeside.local": "10.20.0.15" } },
+        net: { type: "ethernet", ip: "192.168.20.31", gateway: "192.168.20.1", dns: "192.168.20.1", publicIp: "198.51.100.140", vpns: [{ name: "Harborline Main Office", server: "vpn.harborlineical.org" }], hosts: { "files.harborline.local": "10.20.0.15" } },
         web: {
           "192.168.20.1": {
             title: "Contoso Router | Status",
@@ -983,9 +983,9 @@ export const windowsSims: Record<string, SimDefinition[]> = {
           steps: [cmd("cmd.run", "ping 10.20.0.15")],
         },
         {
-          instruction: "Connect the \"Lakeside Main Office\" VPN.",
-          hint: "Settings › Network & internet › VPN › Connect next to Lakeside Main Office.",
-          steps: [cmd("net.vpn", "Lakeside Main Office")],
+          instruction: "Connect the \"Harborline Main Office\" VPN.",
+          hint: "Settings › Network & internet › VPN › Connect next to Harborline Main Office.",
+          steps: [cmd("net.vpn", "Harborline Main Office")],
         },
         {
           instruction: "Ping 10.20.0.15 again to confirm the main office server now responds.",

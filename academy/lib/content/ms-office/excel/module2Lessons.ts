@@ -31,7 +31,7 @@ export const excelModule2Lessons: Lesson[] = [
         blocks: [
           {
             type: "scenario",
-            role: "You are entering supply orders at Lakeside Medical Associates.",
+            role: "You are entering supply orders at Harborline Builders.",
             text: "You type a catalog number as 03-4521 and Excel displays a date. You type another as 1/2 and get January 2nd. Your totals column will not sum, because half its values are text that merely looks numeric.",
             task: "Understand how Excel interprets what you type, so your data behaves as data.",
           },
@@ -243,7 +243,7 @@ export const excelModule2Lessons: Lesson[] = [
        blocks: [
          {
            type: "scenario",
-           role: "You inherit the supply tracker at Lakeside Medical Associates.",
+           role: "You inherit the supply tracker at Harborline Builders.",
            text: "Your predecessor merged cells across the top of each section to make headings look centered. Now sorting throws an error, filtering behaves unpredictably, and selecting a column selects far more than you asked for.",
            task: "Learn the layout tools that make a sheet readable without damaging its structure.",
          },
@@ -613,7 +613,7 @@ export const excelModule2Lessons: Lesson[] = [
        blocks: [
          {
            type: "scenario",
-           role: "You prepare the monthly budget review at Lakeside Medical Associates.",
+           role: "You prepare the monthly budget review at Harborline Builders.",
            text: "You shade the over-budget rows red. The report is printed in black and white for the board meeting, where every row is now identical gray. The one thing the report existed to communicate is invisible.",
            task: "Format so the meaning survives printing, photocopying, and colorblind readers.",
          },
@@ -968,7 +968,7 @@ export const excelModule2Lessons: Lesson[] = [
        blocks: [
          {
            type: "scenario",
-           role: "You reconcile invoices at Lakeside Medical Associates.",
+           role: "You reconcile invoices at Harborline Builders.",
            text: "A column of costs displays as whole dollars and the total is off by four dollars against the vendor statement. Nothing looks wrong. The cells actually contain cents, and the display is rounding each one for you while the total sums the real values.",
            task: "Separate what a cell displays from what it stores, because formulas always use the stored value.",
          },
@@ -1271,7 +1271,7 @@ export const excelModule2Lessons: Lesson[] = [
        blocks: [
          {
            type: "scenario",
-           role: "You maintain the supply budget at Lakeside Medical Associates.",
+           role: "You maintain the supply budget at Harborline Builders.",
            text: "The totals row contains typed numbers your predecessor calculated by hand. A price correction arrives for one item. The item's cost updates, the totals do not, and the workbook now quietly disagrees with itself — with nothing on screen indicating a problem.",
            task: "Build formulas that recalculate, so the workbook can never fall out of step with its own data.",
          },

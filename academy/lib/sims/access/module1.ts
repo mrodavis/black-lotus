@@ -4,7 +4,7 @@ import { cell, cmd, colSel, designField, fld, openIn, openObj, saveAs, saveObj, 
 
 /*
  * Microsoft Office (INFO3033), Access Module 1: Getting started and design.
- * Lakeside Medical Associates; every person and number is fictional.
+ * Harborline Builders; every person and number is fictional.
  */
 
 /** The flat appointment spreadsheet, imported as-is: provider names retyped on every row. */
@@ -68,12 +68,12 @@ export const accessModule1Sims: Record<string, SimDefinition[]> = {
           steps: [cmd("tab.close")],
         },
         {
-          instruction: "Open the Contact Details form and add a contact: Company Lakeside Medical Associates, Last Name Reyes, First Name Monica, Business Phone (718) 555-0150.",
+          instruction: "Open the Contact Details form and add a contact: Company Harborline Builders, Last Name Reyes, First Name Monica, Business Phone (718) 555-0150.",
           hint: "Double-click Contact Details in the Navigation Pane. Type each value in its box and press Tab to move on.",
           anyOrder: true,
           steps: [
             openObj("form", "Contact Details"),
-            cell("Contacts", "r1", "Company", "Lakeside Medical Associates"),
+            cell("Contacts", "r1", "Company", "Harborline Builders"),
             cell("Contacts", "r1", "Last Name", "Reyes"),
             cell("Contacts", "r1", "First Name", "Monica"),
             cell("Contacts", "r1", "Business Phone", "(718) 555-0150"),
@@ -95,7 +95,7 @@ export const accessModule1Sims: Record<string, SimDefinition[]> = {
       title: "Give each kind of thing its own table",
       scenario:
         "The appointment records were imported from a spreadsheet as one flat table, so every provider's name and specialty is retyped on each row, and one row already says Internal Med. You start rebuilding the design with separate tables and stable keys.",
-      fileName: "Lakeside_Appointments.accdb",
+      fileName: "Harborline_Appointments.accdb",
       minutes: 8,
       initial: accessDoc({
         tables: [records, phoneKeyedPatients()],

@@ -52,7 +52,7 @@ function SaveFileDialog({ title, defaultName, ext, folder, onSave, onCancel }: {
     { path: "C:\\Users\\Student\\Documents", label: "Documents" },
     { path: "C:\\Users\\Student\\Documents\\Backups", label: "Documents\\Backups" },
     { path: "C:\\Users\\Student\\OneDrive - BEOC\\Documents", label: "OneDrive - BEOC" },
-    { path: "S:\\Lakeside Shared", label: "Lakeside Shared (S:)" },
+    { path: "S:\\Harborline Shared", label: "Harborline Shared (S:)" },
   ];
   return (
     <Win title={title} width={520} onClose={onCancel} footer={<><Btn primary onClick={() => onSave(name, loc)}>Save</Btn><Btn onClick={onCancel}>Cancel</Btn></>}>
@@ -327,7 +327,7 @@ function FileTab({ doc, fileName, startPage, onCommit, onClose }: { doc: AccessD
             <h2 className="mb-4 text-2xl font-light">Print</h2>
             <div className="flex max-w-xl flex-col gap-4">
               {[
-                { t: "Quick Print", d: "Send the object directly to the default printer without making changes.", go: () => commitClose({ kind: "dialog", id: "file.print", values: { printer: "BEOC-Lab-Printer on 14BP", range: "All", copies: 1 } }) },
+                { t: "Quick Print", d: "Send the object directly to the default printer without making changes.", go: () => commitClose({ kind: "dialog", id: "file.print", values: { printer: "Academy-Lab-Printer", range: "All", copies: 1 } }) },
                 { t: "Print", d: "Select a printer, number of copies, and other printing options before printing.", go: () => setPrintDlg(true) },
                 { t: "Print Preview", d: "Preview and make changes to pages before printing.", go: () => commitClose(cmd("view.switch", "Print Preview")) },
               ].map((x) => (
@@ -343,7 +343,7 @@ function FileTab({ doc, fileName, startPage, onCommit, onClose }: { doc: AccessD
           <section className="text-[12px]">
             <h2 className="mb-4 text-2xl font-light">Account</h2>
             <p className="font-semibold">User Information</p>
-            <p>BEOC Student · student@beoc.example</p>
+            <p>Academy Student · student@blacklotus.example</p>
             <p className="mt-4 font-semibold">Product Information</p>
             <p>Microsoft 365 Apps (training simulation) · Access</p>
           </section>
@@ -444,14 +444,14 @@ function FileTab({ doc, fileName, startPage, onCommit, onClose }: { doc: AccessD
 }
 
 export function PrintDialog({ onOk, onCancel }: { onOk: (v: Record<string, SimValue>) => void; onCancel: () => void }) {
-  const [printer, setPrinter] = useState("BEOC-Lab-Printer on 14BP");
+  const [printer, setPrinter] = useState("Academy-Lab-Printer");
   const [range, setRange] = useState("All");
   const [copies, setCopies] = useState(1);
   return (
     <Win title="Print" width={440} onClose={onCancel} footer={<><Btn primary onClick={() => onOk({ printer, range, copies })}>OK</Btn><Btn onClick={onCancel}>Cancel</Btn></>}>
       <fieldset className="mb-2 border border-gray-300 p-2">
         <legend className="px-1">Printer</legend>
-        <label className="flex items-center gap-2">Name: <Combo ariaLabel="Printer Name" value={printer} options={["BEOC-Lab-Printer on 14BP", "Microsoft Print to PDF", "Front Desk HP LaserJet"]} onChange={setPrinter} width={260} /></label>
+        <label className="flex items-center gap-2">Name: <Combo ariaLabel="Printer Name" value={printer} options={["Academy-Lab-Printer", "Microsoft Print to PDF", "Office HP LaserJet"]} onChange={setPrinter} width={260} /></label>
       </fieldset>
       <div className="flex gap-2">
         <fieldset className="flex-1 border border-gray-300 p-2">

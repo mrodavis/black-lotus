@@ -1,6 +1,6 @@
 import type { SimDefinition } from "@/types/sim";
 import type { TeamsEvent } from "@/components/sim/apps/teams/types";
-import { TODAY, cmd, doc, lakeside, select, typeAll, withMention } from "./lakeside";
+import { TODAY, cmd, doc, harborline, select, typeAll, withMention } from "./harborline";
 
 /* Module 1: Getting Started with Microsoft Teams */
 
@@ -17,10 +17,10 @@ export const teamsModule1Sims: Record<string, SimDefinition[]> = {
       app: "teams",
       title: "Your first look around Teams",
       scenario:
-        "It is your first morning as a front office assistant at Lakeside Medical Associates, and the office runs on Microsoft Teams. Find the message waiting for you, answer it in the right place, and learn where chats, channels, your calendar, and your files live.",
+        "It is your first morning as a front office assistant at Harborline Builders, and the office runs on Microsoft Teams. Find the message waiting for you, answer it in the right place, and learn where chats, channels, your calendar, and your files live.",
       fileName: "Microsoft Teams",
       minutes: 5,
-      initial: doc(withMention(lakeside({ events: EVENTS, start: { view: "chat", conv: "c-maria" } }))),
+      initial: doc(withMention(harborline({ events: EVENTS, start: { view: "chat", conv: "c-maria" } }))),
       tasks: [
         {
           instruction: "Open your Activity feed and open Maria Santos's @mention.",
@@ -38,8 +38,8 @@ export const teamsModule1Sims: Record<string, SimDefinition[]> = {
           steps: [select("chat:c-tasha")],
         },
         {
-          instruction: "Open the General channel of the Lakeside All Staff team.",
-          hint: "In Chat, scroll to Teams and channels. Under Lakeside All Staff, select General.",
+          instruction: "Open the General channel of the Harborline All Staff team.",
+          hint: "In Chat, scroll to Teams and channels. Under Harborline All Staff, select General.",
           steps: [select("channel:ch-all-gen")],
         },
         {
@@ -61,10 +61,10 @@ export const teamsModule1Sims: Record<string, SimDefinition[]> = {
       role: "challenge",
       title: "Challenge Lab: Teams orientation checklist",
       scenario:
-        "Maria Santos gave every new hire the same orientation checklist for Teams. Work through it in Lakeside's Teams. When you finish, print or save your results page and submit it.",
+        "Maria Santos gave every new hire the same orientation checklist for Teams. Work through it in Harborline's Teams. When you finish, print or save your results page and submit it.",
       fileName: "Microsoft Teams",
       minutes: 6,
-      initial: doc(withMention(lakeside({ events: EVENTS, start: { view: "chat", conv: "c-tasha" } }))),
+      initial: doc(withMention(harborline({ events: EVENTS, start: { view: "chat", conv: "c-tasha" } }))),
       tasks: [
         {
           instruction: "Open Activity and open the newest notification.",
@@ -105,7 +105,7 @@ export const teamsModule1Sims: Record<string, SimDefinition[]> = {
         "Maria asked you to get comfortable with the Teams window before your first busy morning. Use Search, find channels, put the conversations you use most in Favorites, and try both ways Teams can arrange chats and channels.",
       fileName: "Microsoft Teams",
       minutes: 5,
-      initial: doc(lakeside({ events: EVENTS })),
+      initial: doc(harborline({ events: EVENTS })),
       tasks: [
         {
           instruction: "Use Search to find Kevin Patel and open your chat with him.",
@@ -113,8 +113,8 @@ export const teamsModule1Sims: Record<string, SimDefinition[]> = {
           steps: [select("chat:c-kevin")],
         },
         {
-          instruction: "Open the Safety and Compliance channel in the Lakeside All Staff team.",
-          hint: "In Chat, under Teams and channels › Lakeside All Staff, select Safety and Compliance.",
+          instruction: "Open the Safety and Compliance channel in the Harborline All Staff team.",
+          hint: "In Chat, under Teams and channels › Harborline All Staff, select Safety and Compliance.",
           steps: [select("channel:ch-safety")],
         },
         {
@@ -153,7 +153,7 @@ export const teamsModule1Sims: Record<string, SimDefinition[]> = {
         "Set up Teams the way an organized front office assistant would: the conversations you use every day within reach, a noisy chat quieted, and a quick way to find any channel. Print or save your results page when you finish.",
       fileName: "Microsoft Teams",
       minutes: 5,
-      initial: doc(lakeside({ events: EVENTS })),
+      initial: doc(harborline({ events: EVENTS })),
       tasks: [
         {
           instruction: "Pin the Scheduling channel.",
@@ -198,7 +198,7 @@ export const teamsModule1Sims: Record<string, SimDefinition[]> = {
         "You are covering the check-in window this morning and have privacy training after that. Set your status and a status message so coworkers know when to expect an answer and who to call for something urgent.",
       fileName: "Microsoft Teams",
       minutes: 4,
-      initial: doc(lakeside({ events: EVENTS })),
+      initial: doc(harborline({ events: EVENTS })),
       tasks: [
         {
           instruction: "Set your status to Busy.",
@@ -236,7 +236,7 @@ export const teamsModule1Sims: Record<string, SimDefinition[]> = {
         "You are stepping away for lunch and Omar is covering the check-in window. Set up your status so nobody waits on you, then put everything back when you return. Print or save your results page when you finish.",
       fileName: "Microsoft Teams",
       minutes: 4,
-      initial: doc(lakeside({ events: EVENTS })),
+      initial: doc(harborline({ events: EVENTS })),
       tasks: [
         {
           instruction: "Set your status to Be right back.",
@@ -271,7 +271,7 @@ export const teamsModule1Sims: Record<string, SimDefinition[]> = {
         "Your first week in Teams is noisy: the lunch chat pings all morning and every staff-event post pops up a banner. Keep the alerts that matter for your job, quiet the rest, and get your new headset ready for calls.",
       fileName: "Microsoft Teams",
       minutes: 5,
-      initial: doc(lakeside({ events: EVENTS })),
+      initial: doc(harborline({ events: EVENTS })),
       tasks: [
         {
           instruction: "Mute the group chat “Front Desk Lunch Orders.”",
@@ -280,7 +280,7 @@ export const teamsModule1Sims: Record<string, SimDefinition[]> = {
         },
         {
           instruction: "Turn off notifications for the Staff Events channel.",
-          hint: "Point to Staff Events (under Lakeside All Staff) › More options (…) › Channel notifications › Off.",
+          hint: "Point to Staff Events (under Harborline All Staff) › More options (…) › Channel notifications › Off.",
           steps: [cmd("channel.notifications", "Off", "channel:ch-events", "Change the notifications for the Staff Events channel.")],
         },
         {
@@ -315,10 +315,10 @@ export const teamsModule1Sims: Record<string, SimDefinition[]> = {
       role: "challenge",
       title: "Challenge Lab: A notification plan for the front desk",
       scenario:
-        "Put your notification plan into practice in Lakeside's Teams: quiet what you do not need, keep what you do, and make sure your headset works before your first call. Print or save your results page when you finish.",
+        "Put your notification plan into practice in Harborline's Teams: quiet what you do not need, keep what you do, and make sure your headset works before your first call. Print or save your results page when you finish.",
       fileName: "Microsoft Teams",
       minutes: 5,
-      initial: doc(lakeside({ events: EVENTS })),
+      initial: doc(harborline({ events: EVENTS })),
       tasks: [
         {
           instruction: "Turn off notifications for the Staff Events channel.",

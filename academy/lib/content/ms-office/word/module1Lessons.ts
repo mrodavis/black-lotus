@@ -20,8 +20,8 @@ export const wordModule1Lessons: Lesson[] = [
         blocks: [
           {
             type: "scenario",
-            role: "You are a new administrative assistant at Lakeside Medical Associates.",
-            text: "Your supervisor forwards a referral letter and asks you to 'clean it up and add our letterhead before it goes out at four.' You open Word and face a screen with roughly two hundred commands. You know what the letter should look like. The only thing standing between you and finishing is knowing where things live.",
+            role: "You are a new administrative assistant at Harborline Builders.",
+            text: "Your supervisor forwards a customer estimate letter and asks you to 'clean it up and add our letterhead before it goes out at four.' You open Word and face a screen with roughly two hundred commands. You know what the letter should look like. The only thing standing between you and finishing is knowing where things live.",
             task: "Learn the map of the Word window well enough that you spend your time on the writing, not on the hunting.",
           },
           {
@@ -272,7 +272,7 @@ export const wordModule1Lessons: Lesson[] = [
           {
             type: "worked-example",
             title: "Adding a non-breaking space without knowing where it lives",
-            task: "Your referral letter breaks the line between 'Dr.' and 'Okafor,' leaving the title stranded at the end of a line. You need a non-breaking space, which keeps two words together. You have no idea which tab that is on.",
+            task: "Your estimate letter breaks the line between 'Ms.' and 'Okafor,' leaving the title stranded at the end of a line. You need a non-breaking space, which keeps two words together. You have no idea which tab that is on.",
             steps: [
               {
                 move: "Predict the tab before searching.",
@@ -355,7 +355,7 @@ export const wordModule1Lessons: Lesson[] = [
     "Explain what OneDrive does and how it differs from saving to the C: drive",
     "Save a document to OneDrive and open it again from a different device",
     "Describe what AutoSave requires in order to work",
-    "Judge when a clinical or personal document should not go into a personal OneDrive account",
+    "Judge when a customer or personal document should not go into a personal OneDrive account",
   ],
   videoUrl: "https://www.youtube.com/embed/79quunztnwk",
   duration: "2 min",
@@ -367,8 +367,8 @@ export const wordModule1Lessons: Lesson[] = [
        blocks: [
          {
            type: "scenario",
-           role: "You are covering the front desk at Lakeside Medical Associates.",
-           text: "You spent Tuesday afternoon building a new patient intake packet on the front-desk computer. On Wednesday that machine will not boot, and IT says the drive is being replaced. Your supervisor asks for the packet. If you saved it to the desktop, it is gone. If you saved it to OneDrive, you open it on any other machine in the building and carry on.",
+           role: "You are covering the office at Harborline Builders.",
+           text: "You spent Tuesday afternoon building a new customer welcome packet on the office computer. On Wednesday that machine will not boot, and IT says the drive is being replaced. Your supervisor asks for the packet. If you saved it to the desktop, it is gone. If you saved it to OneDrive, you open it on any other machine in the building and carry on.",
            task: "Understand where your files physically live, so that a failed hard drive is an inconvenience rather than a lost week.",
          },
          {
@@ -399,9 +399,9 @@ export const wordModule1Lessons: Lesson[] = [
                "Co-authoring and AutoSave only work on cloud-stored files.",
              ],
              [
-               "Anything containing patient information",
-               "The practice's approved system only",
-               "Protected health information belongs in systems your employer has assessed. Never a personal OneDrive.",
+               "Anything containing customer personal information",
+               "The company's approved system only",
+               "Customer personal and payment information belongs in systems your employer has approved. Never a personal OneDrive.",
              ],
              [
                "Large video or scratch file",
@@ -413,7 +413,7 @@ export const wordModule1Lessons: Lesson[] = [
          {
            type: "callout",
            variant: "warning",
-           text: "A personal OneDrive account is not an approved place for protected health information. At a real practice, patient data belongs only in systems your employer has vetted and covered under a business associate agreement. When you are unsure whether a document counts, ask your supervisor before saving it anywhere — that question is never the wrong thing to ask.",
+           text: "A personal OneDrive account is not an approved place for customer information. At a real company, customer addresses, phone numbers and payment details belong only in systems your employer has approved. When you are unsure whether a document counts, ask your supervisor before saving it anywhere — that question is never the wrong thing to ask.",
          },
        ],
      },
@@ -546,13 +546,13 @@ export const wordModule1Lessons: Lesson[] = [
       blocks: [
         {
           type: "scenario",
-          role: "You are preparing correspondence at Lakeside Medical Associates.",
-          text: "You need to send fourteen referral letters this week. The first time, you build one from a blank page: margins, letterhead, address block, closing. It takes twenty minutes. If you start the next thirteen from blank pages too, you will spend four hours and produce fourteen letters that do not quite match each other.",
+          role: "You are preparing correspondence at Harborline Builders.",
+          text: "You need to send fourteen estimate letters this week. The first time, you build one from a blank page: margins, letterhead, address block, closing. It takes twenty minutes. If you start the next thirteen from blank pages too, you will spend four hours and produce fourteen letters that do not quite match each other.",
           task: "Learn when to start from blank, when to start from a template, and how to stop re-solving a problem you already solved.",
         },
         {
           type: "paragraph",
-          text: "A blank document is the right choice when the format is genuinely new or so simple that setup costs nothing. A template is the right choice the second time you produce the same kind of document. Templates carry margins, fonts, styles, and boilerplate, which means every letter that leaves the practice looks like it came from the same organization — and consistency is most of what 'professional' means in document design.",
+          text: "A blank document is the right choice when the format is genuinely new or so simple that setup costs nothing. A template is the right choice the second time you produce the same kind of document. Templates carry margins, fonts, styles, and boilerplate, which means every letter that leaves the company looks like it came from the same organization — and consistency is most of what 'professional' means in document design.",
         },
         {
           type: "paragraph",
@@ -784,8 +784,8 @@ export const wordModule1Lessons: Lesson[] = [
          blocks: [
            {
              type: "scenario",
-             role: "You handle outgoing correspondence at Lakeside Medical Associates.",
-             text: "Your supervisor asks you to adapt last month's insurance appeal letter for a new patient. You open it, replace the names and dates, and press Ctrl+S. You have just destroyed the original letter — the one the practice may need if the first appeal is questioned. The keystroke was automatic. The decision behind it was never made.",
+             role: "You handle outgoing correspondence at Harborline Builders.",
+             text: "Your supervisor asks you to adapt last month's payment reminder letter for a new customer. You open it, replace the names and dates, and press Ctrl+S. You have just destroyed the original letter — the one the company may need if the first reminder is questioned. The keystroke was automatic. The decision behind it was never made.",
              task: "Build the habit of asking one question before saving: am I updating this file, or creating a new one from it?",
            },
            {
@@ -985,7 +985,7 @@ export const wordModule1Lessons: Lesson[] = [
           {
             type: "worked-example",
             title: "Adapting an existing letter safely",
-            task: "Turn last month's insurance appeal letter into this month's, keeping the original intact and sending the new one in a format the insurer cannot alter.",
+            task: "Turn last month's payment reminder letter into this month's, keeping the original intact and sending the new one in a format the customer cannot alter.",
             steps: [
               {
                 move: "Open the original, then immediately File > Save As with a new name (File > Save a Copy if the letter is in OneDrive with AutoSave on).",
@@ -997,7 +997,7 @@ export const wordModule1Lessons: Lesson[] = [
               },
               {
                 move: "Edit the content, then check for anything left from the source document.",
-                why: "Reused letters are where the wrong patient name reaches an insurer. Read the whole letter, not just the parts you changed — Ctrl+F for last month's surname is a fast way to catch a reference you missed in a paragraph you did not touch.",
+                why: "Reused letters are where the wrong customer name reaches the wrong house. Read the whole letter, not just the parts you changed — Ctrl+F for last month's surname is a fast way to catch a reference you missed in a paragraph you did not touch.",
               },
               {
                 move: "File > Export > Create PDF/XPS to produce the version you send.",

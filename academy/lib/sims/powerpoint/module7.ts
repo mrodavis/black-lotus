@@ -16,7 +16,7 @@ export const pptModule7Sims: Record<string, SimDefinition[]> = {
       initial: {
         active: "s1",
         slides: [
-          { id: "s1", layout: "Title Slide", title: "Billing Team Update", subtitle: "Lakeside Medical Associates" },
+          { id: "s1", layout: "Title Slide", title: "Billing Team Update", subtitle: "Harborline Builders" },
           { id: "s2", layout: "Title and Content", title: "This Quarter", body: ["Claims denials down 6%", "Average days to payment: 24"] },
           { id: "s3", layout: "Title and Content", title: "Claims Workflow", body: ["Code the visit", "Scrub the claim", "Submit and track"] },
         ],
@@ -76,7 +76,7 @@ export const pptModule7Sims: Record<string, SimDefinition[]> = {
       id: "ppt-m7-charts-1",
       app: "powerpoint",
       title: "Chart the regional collections for the room",
-      scenario: "You present first-quarter collections to the Lakeside Medical Associates leadership team. Build a simple column chart that someone can read from six meters away.",
+      scenario: "You present first-quarter collections to the Harborline Builders leadership team. Build a simple column chart that someone can read from six meters away.",
       fileName: "Collections Review.pptx",
       minutes: 7,
       initial: {
@@ -149,7 +149,7 @@ export const pptModule7Sims: Record<string, SimDefinition[]> = {
       initial: {
         active: "s1",
         slides: [
-          { id: "s1", layout: "Title Slide", title: "New Hire Onboarding", subtitle: "Lakeside Medical Associates" },
+          { id: "s1", layout: "Title Slide", title: "New Hire Onboarding", subtitle: "Harborline Builders" },
           { id: "s2", layout: "Title and Content", title: "Welcome Aboard", body: ["Your first two weeks are mapped out for you", "Ask questions early and often"] },
           { id: "s3", layout: "Title and Content", title: "Onboarding Process", body: ["Accept the offer", "Complete HR paperwork", "Attend orientation", "Shadow a team member"] },
           { id: "s4", layout: "Title Only", title: "Who's Who on Your Team" },

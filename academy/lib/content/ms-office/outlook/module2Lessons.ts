@@ -25,7 +25,7 @@ export const outlookModule2Lessons: Lesson[] = [
         blocks: [
           {
             type: "scenario",
-            role: "You are the front desk coordinator at Lakeside Medical Associates.",
+            role: "You are the front desk coordinator at Harborline Builders.",
             text: "Keisha in billing is waiting to hear that the new patients' insurance cards are scanned. Denise wants a copy of anything that goes to billing. Omar needs a heads-up about Saturday's flu clinic, and three volunteers from outside the practice need a reminder. Four messages, four different audiences.",
             task: "Write each message so the right people get it, the subject says what it is, and the reader knows what to do after the first sentence.",
           },
@@ -52,7 +52,7 @@ export const outlookModule2Lessons: Lesson[] = [
           {
             type: "table",
             caption: "Choosing the right line for each recipient",
-            columns: ["Line", "Use it for", "Example at Lakeside"],
+            columns: ["Line", "Use it for", "Example at Harborline"],
             rows: [
               ["To", "The people who need to act or answer", "Keisha, who files the insurance cards"],
               ["Cc", "People who should know, but don't need to act", "Denise, who wants a copy of billing messages"],
@@ -189,13 +189,13 @@ export const outlookModule2Lessons: Lesson[] = [
     challenge: [
       {
         type: "paragraph",
-        text: "Write three professional messages for Lakeside Medical Associates. You can write them in Outlook (send them to yourself), in the practice simulation, or in a Word document laid out like an email.",
+        text: "Write three professional messages for Harborline Builders. You can write them in Outlook (send them to yourself), in the practice simulation, or in a Word document laid out like an email.",
       },
       {
         type: "list",
         ordered: true,
         items: [
-          "To billing (keisha.grant@lakesidemed.example.com), Cc your supervisor: tell Keisha that two patients' insurance cards were unreadable and need to be rescanned when the patients arrive.",
+          "To billing (keisha.grant@harborline.example), Cc your supervisor: tell Keisha that two patients' insurance cards were unreadable and need to be rescanned when the patients arrive.",
           "To a referring office (scheduling@riversideimaging.example.com): confirm you received their fax and ask for the appointment time in writing.",
           "To five patients, without showing their addresses to each other: remind them that the office is closed Monday for a staff training day. Write which line each address goes on.",
           "For each message, label the To, Cc and Bcc lines, the subject, the greeting, the purpose sentence and the closing.",
@@ -230,8 +230,8 @@ export const outlookModule2Lessons: Lesson[] = [
         blocks: [
           {
             type: "scenario",
-            role: "You are answering the morning's messages at the Lakeside front desk.",
-            text: "Denise asked six people who can cover Saturday's flu clinic and said to reply to her only. Priya asked you and Luis to reply all so you don't both restock Room 3. An imaging center confirmed an MRI that Dr. Patel ordered. Keisha's message is titled just \"Question.\"",
+            role: "You are answering the morning's messages at the Harborline front desk.",
+            text: "Denise asked six people who can cover Saturday's flu clinic and said to reply to her only. Priya asked you and Luis to reply all so you don't both restock Room 3. An imaging center confirmed an MRI that Raj Patel ordered. Keisha's message is titled just \"Question.\"",
             task: "Pick the right response for each message, and leave each thread easier to follow than you found it.",
           },
           {
@@ -241,7 +241,7 @@ export const outlookModule2Lessons: Lesson[] = [
             rows: [
               ["Reply", "Only the person who sent the message", "Your answer matters only to the sender, such as volunteering for a shift"],
               ["Reply all", "The sender and everyone on To and Cc", "Everyone on the thread needs your update, such as \"I restocked Room 3\""],
-              ["Forward", "People you add; the original and its attachments go along", "Someone who wasn't on the message needs it, such as Dr. Patel and the MRI confirmation"],
+              ["Forward", "People you add; the original and its attachments go along", "Someone who wasn't on the message needs it, such as Raj Patel and the MRI confirmation"],
             ],
           },
           {
@@ -289,9 +289,9 @@ export const outlookModule2Lessons: Lesson[] = [
           {
             type: "list",
             items: [
-              "Change a vague subject when you reply. Click in the subject line and replace \"Question\" with \"RE: Copay amount for Metro Health Plan visits\". Your reply and future replies are easier to find.",
+              "Change a vague subject when you reply. Click in the subject line and replace \"Question\" with \"RE: Copay amount for Metro Property Management visits\". Your reply and future replies are easier to find.",
               "Type your answer above the original message. The original stays below for context.",
-              "When you forward, add a sentence that tells the new reader why they are getting it: \"Dr. Patel, Riverside Imaging confirmed the MRI for Thursday at 10:30 AM.\"",
+              "When you forward, add a sentence that tells the new reader why they are getting it: \"Raj Patel, Riverside Imaging confirmed the MRI for Thursday at 10:30 AM.\"",
               "Forwarding includes the attachments. Replying does not, so if the other person needs the file back, attach it.",
             ],
           },
@@ -303,14 +303,14 @@ export const outlookModule2Lessons: Lesson[] = [
           {
             type: "worked-example",
             title: "Forwarding an imaging confirmation to a physician",
-            task: "Riverside Imaging confirmed an MRI that Dr. Patel ordered. Get the confirmation to her.",
+            task: "Riverside Imaging confirmed an MRI that Raj Patel ordered. Get the confirmation to her.",
             steps: [
-              { move: "Select the message and choose Forward.", why: "Dr. Patel wasn't on the original, so Reply would only go back to the imaging center." },
-              { move: "Type Dr. Patel in To and pick her from the suggestions.", why: "Picking from the suggestions uses her internal address, so it can't go to the wrong Dr. Patel." },
+              { move: "Select the message and choose Forward.", why: "Raj Patel wasn't on the original, so Reply would only go back to the imaging center." },
+              { move: "Type Raj Patel in To and pick her from the suggestions.", why: "Picking from the suggestions uses her internal address, so it can't go to the wrong Raj Patel." },
               { move: "Write one sentence with the date and time above the original.", why: "She can act without opening the attachment." },
               { move: "Scroll the thread, then Send.", why: "A quick check that nothing else is in the thread. The PDF goes along automatically." },
             ],
-            result: "Dr. Patel gets the confirmation with a one-line summary and the attachment.",
+            result: "Raj Patel gets the confirmation with a one-line summary and the attachment.",
           },
         ],
       },
@@ -389,7 +389,7 @@ export const outlookModule2Lessons: Lesson[] = [
         blocks: [
           {
             type: "scenario",
-            role: "You handle files for the Lakeside front desk.",
+            role: "You handle files for the Harborline front desk.",
             text: "Omar needs to add his name to the flu clinic volunteer schedule, which lives in OneDrive. A supply vendor needs a copy of your quote request. And the draft you started to billing has \"Scan0042.pdf\" attached, which turns out to be the wrong patient's card.",
             task: "Send each file the right way, and fix the wrong attachment before it leaves the office.",
           },
@@ -501,7 +501,7 @@ export const outlookModule2Lessons: Lesson[] = [
           "Create a short Word document named \"Volunteer Sign-up Practice.docx\" and save it to your OneDrive (school account) if you have one. If you can't use OneDrive on your computer, skip to step 4.",
           "In Outlook, send yourself a message that shares the document as a link. Change the link permission to view only.",
           "Send yourself a second message with the same document attached as a copy.",
-          "Whether or not you did steps 1 through 3, write a short note explaining the difference between the two messages, and when you would use each at Lakeside.",
+          "Whether or not you did steps 1 through 3, write a short note explaining the difference between the two messages, and when you would use each at Harborline.",
           "Complete the practice simulation in this lesson.",
         ],
       },
@@ -534,8 +534,8 @@ export const outlookModule2Lessons: Lesson[] = [
         blocks: [
           {
             type: "scenario",
-            role: "You are setting up your mailbox at Lakeside Medical Associates.",
-            text: "Denise wants every front desk message to end with the same signature: your name, your title, the practice name and the front desk number. For quick replies to coworkers, a full signature block on every two-line message is too much.",
+            role: "You are setting up your mailbox at Harborline Builders.",
+            text: "Denise wants every front desk message to end with the same signature: your name, your title, the company name and the front desk number. For quick replies to coworkers, a full signature block on every two-line message is too much.",
             task: "Make a full signature for new messages and a short one for replies, and know how to swap them when a reply goes outside the office.",
           },
           {
@@ -553,7 +553,7 @@ export const outlookModule2Lessons: Lesson[] = [
           {
             type: "image",
             src: `${IMG}/signatures-settings.png`,
-            alt: "Settings, Accounts, Signatures in new Outlook: a signature named Front Desk with the text Taylor Brooks, Front Desk Coordinator, Lakeside Medical Associates and a phone number, and Select default signatures with a choice for new messages and one for replies and forwards",
+            alt: "Settings, Accounts, Signatures in new Outlook: a signature named Front Desk with the text Taylor Brooks, Front Desk Coordinator, Harborline Builders and a phone number, and Select default signatures with a choice for new messages and one for replies and forwards",
             caption: "Settings › Accounts › Signatures",
           },
           {
@@ -603,9 +603,9 @@ export const outlookModule2Lessons: Lesson[] = [
             items: [
               { id: "s1", text: "Taylor Brooks" },
               { id: "s2", text: "Front Desk Coordinator" },
-              { id: "s3", text: "Lakeside Medical Associates" },
+              { id: "s3", text: "Harborline Builders" },
               { id: "s4", text: "(555) 010-2400" },
-              { id: "s5", text: "The practice's confidentiality notice" },
+              { id: "s5", text: "The company's confidentiality notice" },
             ],
             explanation: "Name first, then title, organization and contact number. A required confidentiality notice usually goes last, in smaller text.",
           },
@@ -630,9 +630,9 @@ export const outlookModule2Lessons: Lesson[] = [
           {
             type: "knowledge-check",
             question: "Which item does NOT belong in a work signature?",
-            options: ["Job title", "Practice phone number", "Your personal cell phone number", "The practice's confidentiality notice"],
+            options: ["Job title", "Practice phone number", "Your personal cell phone number", "The company's confidentiality notice"],
             correctIndex: 2,
-            explanation: "Keep personal contact information out of work email. Use the practice's number.",
+            explanation: "Keep personal contact information out of work email. Use the company's number.",
             optionRationales: [
               "Your title tells readers what you do.",
               "The practice number is how people should reach you.",
@@ -652,7 +652,7 @@ export const outlookModule2Lessons: Lesson[] = [
         type: "list",
         ordered: true,
         items: [
-          "In your own Outlook (new Outlook or Outlook on the web with your school account), create a full signature with your name, \"Office Assistant\", \"Lakeside Medical Associates\" and \"(555) 010-2400\", and set it for new messages.",
+          "In your own Outlook (new Outlook or Outlook on the web with your school account), create a full signature with your name, \"Office Assistant\", \"Harborline Builders\" and \"(555) 010-2400\", and set it for new messages.",
           "Create a short signature (name and practice) for replies and forwards.",
           "Send yourself a test message and check that the full signature appears.",
           "On a school computer, do this in the Challenge Lab below.",
@@ -687,8 +687,8 @@ export const outlookModule2Lessons: Lesson[] = [
         blocks: [
           {
             type: "scenario",
-            role: "You are wrapping up at the Lakeside front desk at 5:40 PM.",
-            text: "You answer Omar's request for the Saturday checklist, but he is off until tomorrow and you don't want him to feel he has to answer tonight. You also just sent \"Lunch order for Friday\" to Dr. Hill instead of Luis, and you notice the mistake the moment you select Send.",
+            role: "You are wrapping up at the Harborline front desk at 5:40 PM.",
+            text: "You answer Omar's request for the Saturday checklist, but he is off until tomorrow and you don't want him to feel he has to answer tonight. You also just sent \"Lunch order for Friday\" to Tom Hill instead of Luis, and you notice the mistake the moment you select Send.",
             task: "Set up Outlook so you can catch mistakes, send at a good time, and pull back the message that went to the wrong person.",
           },
           {
@@ -816,7 +816,7 @@ export const outlookModule2Lessons: Lesson[] = [
           "In your own new Outlook or Outlook on the web, turn on Undo send (10 seconds). Send yourself a message and use Undo.",
           "Write a message to yourself and schedule it for tomorrow morning. Find it in Drafts and take a screenshot.",
           "On a school computer, do these steps in the Challenge Lab below.",
-          "Write three sentences explaining why recall can't be relied on to fix a message sent to the wrong person, and what you would do instead at Lakeside.",
+          "Write three sentences explaining why recall can't be relied on to fix a message sent to the wrong person, and what you would do instead at Harborline.",
         ],
       },
       {

@@ -15,7 +15,7 @@ export const module3Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "The internet is down at Lakeside Medical Associates — and your supervisor asks you to check whether it is a local Wi-Fi problem, an issue with the office's router, or the internet provider's outage. Without understanding how the internet works, these all sound like the same thing. With a basic understanding of internet infrastructure, you know exactly what to check first and what to report to IT.",
+            text: "The internet is down at Harborline Builders — and your supervisor asks you to check whether it is a local Wi-Fi problem, an issue with the office's router, or the internet provider's outage. Without understanding how the internet works, these all sound like the same thing. With a basic understanding of internet infrastructure, you know exactly what to check first and what to report to IT.",
           },
         ],
       },
@@ -125,7 +125,7 @@ export const module3Lessons: Lesson[] = [
     challenge: [
       {
         type: "paragraph",
-        text: "Build a simple Internet Troubleshooting Checklist for Lakeside Medical Associates.",
+        text: "Build a simple Internet Troubleshooting Checklist for Harborline Builders.",
       },
       {
         type: "callout",
@@ -138,7 +138,7 @@ export const module3Lessons: Lesson[] = [
         items: [
           "Check the computer's IP address: search for cmd, open Command Prompt, type ipconfig, and press Enter. Record the IPv4 Address and note whether it starts with 192.168 (a common private, local-network address) or something else.",
           "Test the connection in a web browser by going to three different websites, including a government health site such as cdc.gov or cms.gov. Note which ones load and which do not.",
-          "In a Word document, write a 5-step Internet Connectivity Troubleshooting Checklist for Lakeside Medical Associates, one sentence per step, written clearly enough for a non-technical new hire to follow.",
+          "In a Word document, write a 5-step Internet Connectivity Troubleshooting Checklist for Harborline Builders, one sentence per step, written clearly enough for a non-technical new hire to follow.",
           "Save the checklist as 'LMA_InternetTroubleshooting_YYYY-MM.docx' (use the current year and month) and export it as a PDF.",
         ],
       },
@@ -164,7 +164,7 @@ export const module3Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "Your supervisor at Lakeside Medical Associates asks you to find the current coding guidelines from CMS (Centers for Medicare & Medicaid Services), bookmark the page for the whole team, open the practice's insurance portal in a separate tab, and clear the browser history from last week that is slowing down the browser. All of this happens in your first 10 minutes online. Knowing your browser inside and out makes these tasks take seconds instead of minutes.",
+            text: "Your supervisor at Harborline Builders asks you to find the current coding guidelines from CMS (Centers for Medicare & Medicaid Services), bookmark the page for the whole team, open the company's insurance portal in a separate tab, and clear the browser history from last week that is slowing down the browser. All of this happens in your first 10 minutes online. Knowing your browser inside and out makes these tasks take seconds instead of minutes.",
           },
         ],
       },
@@ -260,7 +260,7 @@ export const module3Lessons: Lesson[] = [
     challenge: [
       {
         type: "paragraph",
-        text: "Build a professional favorites (bookmarks) library for Lakeside Medical Associates and practice advanced search techniques.",
+        text: "Build a professional favorites (bookmarks) library for Harborline Builders and practice advanced search techniques.",
       },
       {
         type: "callout",
@@ -271,7 +271,7 @@ export const module3Lessons: Lesson[] = [
         type: "list",
         ordered: true,
         items: [
-          "Create four favorites folders: Government & Regulatory, Insurance Portals, Medical References, and Practice Tools. (On your own computer you can put all four inside one folder named Lakeside Medical References.)",
+          "Create four favorites folders: Government & Regulatory, Insurance Portals, Medical References, and Practice Tools. (On your own computer you can put all four inside one folder named Harborline Builders References.)",
           "Save authoritative websites into the folders, for example cdc.gov in Government & Regulatory and medlineplus.gov in Medical References. On your own computer, save at least two sites in each folder.",
           "Search for 'HIPAA Privacy Rule summary site:hhs.gov', open the official HHS summary page, and save it in Government & Regulatory. Write one sentence on why this is a more reliable source than a general search result.",
           "Export your favorites to an HTML file you could share with a colleague: in Edge, Favorites › More options (…) › Export favorites. Give the file a professional name, such as LMA_Favorites.",
@@ -394,7 +394,7 @@ export const module3Lessons: Lesson[] = [
     challenge: [
       {
         type: "paragraph",
-        text: "Practice URL analysis and build a Safe Browsing Quick Reference for your workstation. Contoso Health Plan is a made-up insurer whose real website is contoso.com.",
+        text: "Practice URL analysis and build a Safe Browsing Quick Reference for your workstation. Contoso Property Group is a made-up insurer whose real website is contoso.com.",
       },
       {
         type: "list",
@@ -402,7 +402,7 @@ export const module3Lessons: Lesson[] = [
         items: [
           "Analyze these five web addresses and decide which are legitimate and which are suspicious. Write one sentence explaining your reasoning for each: (1) https://www.cms.gov/ (2) https://cms-medicare-update.net/login (3) https://providers.contoso.com/login (4) https://contoso-provider-portal.com/update-credentials (5) https://oig.hhs.gov/. Check your answers with the sorting activity below.",
           "Inspect the two suspicious links in the Challenge Lab below (on any computer, because you should never open suspicious links on a real computer to test them): view the site information, report the fake page to Microsoft, heed the Microsoft Defender SmartScreen warning, and reach the real sites by typing their addresses.",
-          "In a Word document, write a 5-point Safe Browsing Checklist for Lakeside Medical Associates front desk staff. Each point should be one actionable sentence.",
+          "In a Word document, write a 5-point Safe Browsing Checklist for Harborline Builders front desk staff. Each point should be one actionable sentence.",
           "Save the checklist as 'LMA_SafeBrowsing_YYYY-MM.docx' (use the current year and month) and export it as a PDF.",
         ],
       },

@@ -1,5 +1,5 @@
 import type { SimDefinition } from "@/types/sim";
-import { baseItems, D, dlg, F, go, on, P, work } from "./lakeside";
+import { baseItems, D, dlg, F, go, on, P, work } from "./harborline";
 
 export const onedriveModule2Sims: Record<string, SimDefinition[]> = {
   "module-2::uploading-and-creating": [
@@ -8,7 +8,7 @@ export const onedriveModule2Sims: Record<string, SimDefinition[]> = {
       app: "onedrive",
       title: "Set up a Referrals folder",
       scenario:
-        "Referral paperwork at Lakeside is scattered across email, a USB drive, and printouts. Maria asked you to give it one home in OneDrive and to bring in the Health Fair materials a volunteer handed you.",
+        "Referral paperwork at Harborline is scattered across email, a USB drive, and printouts. Maria asked you to give it one home in OneDrive and to bring in the Health Fair materials a volunteer handed you.",
       fileName: "OneDrive",
       minutes: 6,
       initial: work({

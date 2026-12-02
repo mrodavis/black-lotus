@@ -55,7 +55,7 @@ export const module6Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "It is your first morning managing communications at Lakeside Medical Associates. The practice's main inbox receives 40–60 emails per day — appointment requests, insurance authorizations, referral letters, supply invoices, and staff messages all arriving in the same place. Before you can manage any of it effectively, you need to know where everything lives in Outlook, how to configure your view for maximum efficiency, and how to set up a professional signature that represents the practice correctly on every email you send. This lesson gets you set up before the first message needs a response.",
+            text: "It is your first morning managing communications at Harborline Builders. The company's main inbox receives 40–60 emails per day — appointment requests, insurance authorizations, referral letters, supply invoices, and staff messages all arriving in the same place. Before you can manage any of it effectively, you need to know where everything lives in Outlook, how to configure your view for maximum efficiency, and how to set up a professional signature that represents the practice correctly on every email you send. This lesson gets you set up before the first message needs a response.",
           },
           {
             type: "callout",
@@ -87,13 +87,13 @@ export const module6Lessons: Lesson[] = [
         blocks: [
           {
             type: "paragraph",
-            text: "Your email signature is an automatic professional footer appended to every message you send — it is the digital equivalent of a business card. A correctly configured signature at Lakeside Medical Associates communicates professionalism, provides the recipient with all necessary contact information, and ensures consistent branding across all communications:",
+            text: "Your email signature is an automatic professional footer appended to every message you send — it is the digital equivalent of a business card. A correctly configured signature at Harborline Builders communicates professionalism, provides the recipient with all necessary contact information, and ensures consistent branding across all communications:",
           },
           {
             type: "list",
             items: [
-              "To create a signature in classic Outlook: go to File > Options > Mail > Signatures, or in a new email, click Message > Signature > Signatures. Click 'New,' give the signature a name (e.g., 'Lakeside Medical – Full Signature'), and type your signature content in the editor below. Format it with font choices that match the practice's professional standards. In the new Outlook, go to Settings (the gear) > Accounts > Signatures, select New signature, and choose the defaults under Select default signatures.",
-              "A complete professional signature for Lakeside Medical Associates includes: your full name (bold, 11pt), your title (normal, 11pt), the practice name ('Lakeside Medical Associates,' normal or bold, 11pt), the practice address (123 Lakeview Drive, Suite 200, Lakeside, CA 90210), main phone number (555-234-5678), direct phone number if applicable, fax number if applicable, and the practice website or email. Optionally include a HIPAA confidentiality notice as one or two small-font sentences below the contact block.",
+              "To create a signature in classic Outlook: go to File > Options > Mail > Signatures, or in a new email, click Message > Signature > Signatures. Click 'New,' give the signature a name (e.g., 'Harborline Builders – Full Signature'), and type your signature content in the editor below. Format it with font choices that match the company's professional standards. In the new Outlook, go to Settings (the gear) > Accounts > Signatures, select New signature, and choose the defaults under Select default signatures.",
+              "A complete professional signature for Harborline Builders includes: your full name (bold, 11pt), your title (normal, 11pt), the company name ('Harborline Builders,' normal or bold, 11pt), the practice address (123 Lakeview Drive, Suite 200, Harborline, CA 90210), main phone number (555-234-5678), direct phone number if applicable, fax number if applicable, and the practice website or email. Optionally include a HIPAA confidentiality notice as one or two small-font sentences below the contact block.",
               "Set the signature to append automatically: in the Signatures dialog, under 'Choose default signature,' select your email account, choose your created signature from the 'New messages' dropdown, and optionally from the 'Replies/forwards' dropdown. Setting both ensures every outgoing message carries the signature without needing to insert it manually. For patient communications, use the full signature. For internal staff emails, a shorter version with just name and title is more appropriate — create two signature variations.",
               "The confidentiality notice (optional but common in medical offices) is a legal disclaimer appended below the contact block: 'This email and any attachments are confidential and intended solely for the addressee. If you have received this email in error, please notify the sender immediately and permanently delete all copies. Unauthorized use, disclosure, or distribution of this information may violate applicable laws.' Many medical offices include this notice on all outgoing emails as a standard HIPAA best practice.",
             ],
@@ -133,7 +133,7 @@ export const module6Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "At Lakeside Medical Associates, your Outlook account is the practice's official communication channel — not your personal email. Never use your Outlook account for personal correspondence, online shopping, or personal subscriptions. Never forward patient emails, referral letters, or insurance documents to your personal email account. Your Outlook account is monitored by the practice's IT administrator and all email is retained per HIPAA record-keeping requirements. Every email you send from your Outlook account is a practice communication with legal standing. Write every email as if your supervisor and the practice's compliance officer will read it — because in an audit, they might.",
+            text: "At Harborline Builders, your Outlook account is the company's official communication channel — not your personal email. Never use your Outlook account for personal correspondence, online shopping, or personal subscriptions. Never forward patient emails, referral letters, or insurance documents to your personal email account. Your Outlook account is monitored by the company's IT administrator and all email is retained per HIPAA record-keeping requirements. Every email you send from your Outlook account is a practice communication with legal standing. Write every email as if your supervisor and the company's compliance officer will read it — because in an audit, they might.",
           },
         ],
       },
@@ -142,7 +142,7 @@ export const module6Lessons: Lesson[] = [
         blocks: [
           {
             type: "tip",
-            text: "AI Task: Ask ChatGPT — 'Design a professional email signature for a medical office assistant at Lakeside Medical Associates. Include: name placeholder, title (Office Assistant), practice name, address (123 Lakeview Drive, Suite 200, Lakeside, CA 90210), phone (555-234-5678), fax (555-234-5679), and a HIPAA confidentiality notice of 2 sentences maximum. Also create a shorter version for internal emails with just name, title, and direct phone. Format both in plain text so I can paste them into Outlook's signature editor.' Set up both signatures in Outlook immediately after completing this lesson.",
+            text: "AI Task: Ask ChatGPT — 'Design a professional email signature for a medical office assistant at Harborline Builders. Include: name placeholder, title (Office Assistant), practice name, address (123 Lakeview Drive, Suite 200, Harborline, CA 90210), phone (555-234-5678), fax (555-234-5679), and a HIPAA confidentiality notice of 2 sentences maximum. Also create a shorter version for internal emails with just name, title, and direct phone. Format both in plain text so I can paste them into Outlook's signature editor.' Set up both signatures in Outlook immediately after completing this lesson.",
           },
         ],
       },
@@ -169,15 +169,15 @@ export const module6Lessons: Lesson[] = [
     challenge: [
       {
         type: "paragraph",
-        text: "Configure your Outlook window professionally and create two signature variations for Lakeside Medical Associates — a full external signature and a short internal signature. The steps below are for classic Outlook; if you use the new Outlook, use the new-Outlook locations given in the lesson.",
+        text: "Configure your Outlook window professionally and create two signature variations for Harborline Builders — a full external signature and a short internal signature. The steps below are for classic Outlook; if you use the new Outlook, use the new-Outlook locations given in the lesson.",
       },
       {
         type: "list",
         ordered: true,
         items: [
           "Configure the Reading Pane to display on the right side (View > Reading Pane > Right). Enable Focused Inbox (View > Show Focused Inbox). Open Outlook Today by clicking on your mailbox name in the Folder Pane and take a screenshot showing the three-panel layout (email, calendar, tasks). In the new Outlook, open My Day instead and take the screenshot of it.",
-          "Create a full external email signature named 'Lakeside Medical – External.' Include: your name (bold), 'Office Assistant,' 'Lakeside Medical Associates,' the address, phone, fax, and a 2-sentence HIPAA confidentiality notice. Format using Calibri 11pt black for name and title, Calibri 10pt gray for address and notice.",
-          "Create a shorter internal email signature named 'Lakeside Medical – Internal.' Include only: your name, 'Office Assistant,' and your direct phone number. No address, no confidentiality notice.",
+          "Create a full external email signature named 'Harborline Builders – External.' Include: your name (bold), 'Office Assistant,' 'Harborline Builders,' the address, phone, fax, and a 2-sentence HIPAA confidentiality notice. Format using Calibri 11pt black for name and title, Calibri 10pt gray for address and notice.",
+          "Create a shorter internal email signature named 'Harborline Builders – Internal.' Include only: your name, 'Office Assistant,' and your direct phone number. No address, no confidentiality notice.",
           "Set the External signature as the default for New Messages and the Internal signature as the default for Replies/Forwards. Open a new blank email and confirm the External signature appears automatically. Then reply to a sent message (or test email) and confirm the Internal signature appears.",
           "Take screenshots of both signatures as they appear in the Outlook signature editor and submit with your challenge confirmation.",
         ],
@@ -185,7 +185,7 @@ export const module6Lessons: Lesson[] = [
       {
         type: "callout",
         variant: "success",
-        text: "Deliverable: Submit three screenshots to your instructor — (1) Outlook Today (or My Day) view, (2) the External signature in the signature editor, and (3) the Internal signature in the signature editor — plus a written confirmation that both signatures appear correctly as defaults in new messages and replies. This configuration represents the professional Outlook setup standard at Lakeside Medical Associates.",
+        text: "Deliverable: Submit three screenshots to your instructor — (1) Outlook Today (or My Day) view, (2) the External signature in the signature editor, and (3) the Internal signature in the signature editor — plus a written confirmation that both signatures appear correctly as defaults in new messages and replies. This configuration represents the professional Outlook setup standard at Harborline Builders.",
       },
     ],
   },
@@ -244,7 +244,7 @@ export const module6Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "It is 9:00 AM at Lakeside Medical Associates and 23 new emails arrived overnight. Six are appointment requests from patients that need to be confirmed and moved to the Appointments folder. Four are insurance authorization responses that need to be forwarded to the billing coordinator and filed. Three are supply invoices that need the office manager's attention flagged with a reminder for Friday. Two are from providers on clinical matters that need immediate action. And eight are newsletters and vendor announcements that can be deleted. Without a systematic approach, this inbox will control your day instead of you controlling it. This lesson gives you that system.",
+            text: "It is 9:00 AM at Harborline Builders and 23 new emails arrived overnight. Six are appointment requests from patients that need to be confirmed and moved to the Appointments folder. Four are insurance authorization responses that need to be forwarded to the billing coordinator and filed. Three are supply invoices that need the office manager's attention flagged with a reminder for Friday. Two are from providers on clinical matters that need immediate action. And eight are newsletters and vendor announcements that can be deleted. Without a systematic approach, this inbox will control your day instead of you controlling it. This lesson gives you that system.",
           },
         ],
       },
@@ -253,7 +253,7 @@ export const module6Lessons: Lesson[] = [
         blocks: [
           {
             type: "paragraph",
-            text: "Composing email in Outlook is the most visible professional skill in any office role — every email you send reflects your competence and the practice's professionalism. These composition principles apply to every outgoing email at Lakeside Medical Associates:",
+            text: "Composing email in Outlook is the most visible professional skill in any office role — every email you send reflects your competence and the company's professionalism. These composition principles apply to every outgoing email at Harborline Builders:",
           },
           {
             type: "list",
@@ -277,7 +277,7 @@ export const module6Lessons: Lesson[] = [
           {
             type: "list",
             items: [
-              "Creating folders for a medical office inbox: right-click your Inbox in the Folder Pane and choose 'New Folder.' Build a folder structure that mirrors the practice's main workflow categories — Appointments (incoming request and confirmation emails), Insurance (auth requests, responses, EOBs), Referrals (incoming and outgoing referral correspondence), Billing (invoices, statements, payment confirmations), Providers (clinical communications from/to providers), Staff (internal staff messages), and Vendors (supply orders and invoices). Never file everything in subfolders of subfolders — 2 levels of hierarchy is the professional maximum for an inbox folder structure.",
+              "Creating folders for a medical office inbox: right-click your Inbox in the Folder Pane and choose 'New Folder.' Build a folder structure that mirrors the company's main workflow categories — Appointments (incoming request and confirmation emails), Insurance (auth requests, responses, EOBs), Referrals (incoming and outgoing referral correspondence), Billing (invoices, statements, payment confirmations), Providers (clinical communications from/to providers), Staff (internal staff messages), and Vendors (supply orders and invoices). Never file everything in subfolders of subfolders — 2 levels of hierarchy is the professional maximum for an inbox folder structure.",
               "Quick Steps are one-click multi-action automations for your most frequent email processing tasks — in classic Outlook, click Home > Quick Steps > Create New (in the new Outlook, open the Quick steps drop-down on the Home tab and choose Manage quick steps). Define a name and a sequence of actions: for example, the 'File Insurance Auth' Quick Step would Mark as Read, Move to 'Insurance' folder, and Flag for Follow-up with a 3-day reminder — all in one click. Quick Steps appear in the Ribbon for rapid access. Create Quick Steps for your 4–5 most frequent email processing actions to save significant time across a busy inbox day.",
               "Rules automatically process incoming messages without any manual action — in classic Outlook, click Home > Rules > Manage Rules & Alerts > New Rule (in the new Outlook, right-click a message, point to Rules, choose Create rule, then More options). The most common rule types for a medical office: automatically move emails from specific senders (the insurance company's email domain) to specific folders, automatically flag emails with specific subjects ('URGENT' or 'Authorization Needed') with High Importance, automatically forward emails matching specific keywords to a specific recipient, and automatically delete emails matching spam patterns before they reach the inbox. Rules run in the order listed — place more specific rules above more general ones to prevent conflicts.",
             ],
@@ -295,7 +295,7 @@ export const module6Lessons: Lesson[] = [
             type: "list",
             items: [
               "Conversation View groups all emails with the same subject line into a single expandable thread — enable it via View > Show as Conversations. When you click a conversation in the message list, all related emails (sent and received) are grouped together. This prevents the situation where a patient sends 4 follow-up emails about the same appointment and they appear as 4 separate unrelated items in the inbox. Right-click a conversation and choose 'Ignore Conversation' to automatically move all current and future messages in that thread to Deleted Items — useful for email chains you have been CC'd on but no longer need to follow.",
-              "Flagging for follow-up marks an email with a reminder so it does not fall off your radar — right-click any message and choose Follow Up, then select a due date (Today, Tomorrow, This Week, Next Week) or Custom date. Flagged messages show a flag icon in the message list and appear in your task list (the To-Do List and Tasks in classic Outlook; Microsoft To Do and My Day in the new Outlook). At Lakeside Medical Associates, flag every email that requires an action you cannot complete immediately: insurance response needed in 3 days, patient call-back needed by tomorrow, supply order confirmation needed this week. Clearing flags immediately when actions are complete keeps your task list accurate.",
+              "Flagging for follow-up marks an email with a reminder so it does not fall off your radar — right-click any message and choose Follow Up, then select a due date (Today, Tomorrow, This Week, Next Week) or Custom date. Flagged messages show a flag icon in the message list and appear in your task list (the To-Do List and Tasks in classic Outlook; Microsoft To Do and My Day in the new Outlook). At Harborline Builders, flag every email that requires an action you cannot complete immediately: insurance response needed in 3 days, patient call-back needed by tomorrow, supply order confirmation needed this week. Clearing flags immediately when actions are complete keeps your task list accurate.",
               "Search is the fastest way to find any email — press Ctrl+E to activate the search bar in Outlook. Type keywords, sender names, or subject text. Use the Search tab that appears in the Ribbon to filter by date range (Within: this week, this month), sender, folder, or whether the email has attachments. For a medical office, saving frequent searches as Search Folders in classic Outlook (right-click on Search Folders in the Folder Pane > New Search Folder; the new Outlook supports only some Search Folder types) creates permanent filtered views — for example, a 'Flagged Insurance Emails' search folder that always shows all flagged emails in the Insurance folder, updated automatically.",
             ],
           },
@@ -308,7 +308,7 @@ export const module6Lessons: Lesson[] = [
             type: "image",
             src: "/images/office-assistant/office-apps/module-6/email-management-outlook/infographic.png",
             alt: "Professional Email Management Quick Reference — To/CC/BCC usage guide, subject line formula, folder structure template for medical offices, Quick Steps creation steps, Rule setup workflow, Conversation View controls, and Flag due date options",
-            caption: "Professional Email Management Quick Reference — the Lakeside Medical Associates inbox system",
+            caption: "Professional Email Management Quick Reference — the Harborline Builders inbox system",
           },
         ],
       },
@@ -318,7 +318,7 @@ export const module6Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "Email at Lakeside Medical Associates falls under the practice's records-retention policy. How long patient records must be kept is set by state law and practice policy, not by a single HIPAA rule (HIPAA's own six-year retention requirement covers the practice's HIPAA compliance documentation, such as its policies and privacy notices). Never permanently delete emails that contain patient information, clinical communications from providers, insurance authorization decisions, or billing correspondence. Instead of deleting, move to the appropriate archival folder. The practice's IT administrator may have Outlook configured with automatic retention policies — do not attempt to override them. If you receive a subpoena or legal hold notice, immediately preserve all related emails in a designated folder and notify your supervisor — do not delete anything while a legal matter is active.",
+            text: "Email at Harborline Builders falls under the company's records-retention policy. How long patient records must be kept is set by state law and practice policy, not by a single HIPAA rule (HIPAA's own six-year retention requirement covers the company's HIPAA compliance documentation, such as its policies and privacy notices). Never permanently delete emails that contain patient information, clinical communications from providers, insurance authorization decisions, or billing correspondence. Instead of deleting, move to the appropriate archival folder. The company's IT administrator may have Outlook configured with automatic retention policies — do not attempt to override them. If you receive a subpoena or legal hold notice, immediately preserve all related emails in a designated folder and notify your supervisor — do not delete anything while a legal matter is active.",
           },
         ],
       },
@@ -327,7 +327,7 @@ export const module6Lessons: Lesson[] = [
         blocks: [
           {
             type: "tip",
-            text: "AI Task: Ask ChatGPT — 'I manage the main email inbox for a small medical office (Lakeside Medical Associates) that receives 40–60 emails per day from patients, insurance companies, referring physicians, and vendors. Design a folder structure, list 5 Quick Steps I should create, and describe 4 automatic Rules I should set up to manage this inbox professionally. Also suggest how I should process the inbox at the start and end of each workday.' Use the response to set up your Outlook folder structure, Quick Steps, and Rules before your next work session.",
+            text: "AI Task: Ask ChatGPT — 'I manage the main email inbox for a small medical office (Harborline Builders) that receives 40–60 emails per day from patients, insurance companies, referring physicians, and vendors. Design a folder structure, list 5 Quick Steps I should create, and describe 4 automatic Rules I should set up to manage this inbox professionally. Also suggest how I should process the inbox at the start and end of each workday.' Use the response to set up your Outlook folder structure, Quick Steps, and Rules before your next work session.",
           },
         ],
       },
@@ -352,7 +352,7 @@ export const module6Lessons: Lesson[] = [
     challenge: [
       {
         type: "paragraph",
-        text: "Build a complete professional email management system in Outlook for Lakeside Medical Associates — including a folder structure, Quick Steps, an automatic Rule, and a flagged follow-up workflow based on a simulated inbox scenario.",
+        text: "Build a complete professional email management system in Outlook for Harborline Builders — including a folder structure, Quick Steps, an automatic Rule, and a flagged follow-up workflow based on a simulated inbox scenario.",
       },
       {
         type: "list",
@@ -361,14 +361,14 @@ export const module6Lessons: Lesson[] = [
           "Create the following folders under your Inbox: Appointments, Insurance, Referrals, Billing, Providers, Staff, and Vendors. Create one subfolder within Insurance named 'Pending Authorization.' Take a screenshot of the complete folder structure in the Folder Pane.",
           "Create 3 Quick Steps: (1) 'File as Appointment' — Mark as Read + Move to Appointments folder. (2) 'Forward to Billing Coordinator' — Forward to a fictional colleague email address + Move to Billing folder. (3) 'Flag for Friday' — Flag for follow-up due This Week + Mark as Read. Test each Quick Step on a test email.",
           "Create a Rule: automatically move any email where the Subject contains 'Authorization' OR 'Auth Request' to the Insurance > Pending Authorization subfolder. Test by creating a test email to yourself with 'Authorization' in the subject and verifying it routes correctly.",
-          "Compose a professional email to a fictional referring physician (Dr. Sarah Nguyen at Riverside Family Practice) as a referral follow-up letter — proper subject line, professional salutation, 2 body paragraphs requesting medical records, professional closing, and your Lakeside Medical external signature. Attach a fictional document named 'Referral Request Form.docx' (create a blank file if needed). Set importance to Normal (do not use High unless genuinely urgent).",
+          "Compose a professional email to a fictional referring physician (Dr. Sarah Nguyen at Riverside Family Practice) as a referral follow-up letter — proper subject line, professional salutation, 2 body paragraphs requesting medical records, professional closing, and your Harborline Builders external signature. Attach a fictional document named 'Referral Request Form.docx' (create a blank file if needed). Set importance to Normal (do not use High unless genuinely urgent).",
           "Enable Conversation View (View > Show as Conversations) and flag 3 existing emails in your inbox for follow-up on different dates (Today, Tomorrow, and Next Week). Confirm all 3 appear in your task list with their due dates (Tasks in classic Outlook; To Do in the new Outlook).",
         ],
       },
       {
         type: "callout",
         variant: "success",
-        text: "Deliverable: Submit screenshots of: (1) the complete folder structure in the Folder Pane, (2) the Quick Steps gallery showing your 3 Quick Steps, (3) the Rules dialog showing your Authorization routing rule, (4) the composed referral email before sending, and (5) your task list showing your 3 flagged emails with due dates. This inbox system represents a professional Outlook configuration ready for managing 40–60 emails per day at Lakeside Medical Associates.",
+        text: "Deliverable: Submit screenshots of: (1) the complete folder structure in the Folder Pane, (2) the Quick Steps gallery showing your 3 Quick Steps, (3) the Rules dialog showing your Authorization routing rule, (4) the composed referral email before sending, and (5) your task list showing your 3 flagged emails with due dates. This inbox system represents a professional Outlook configuration ready for managing 40–60 emails per day at Harborline Builders.",
       },
     ],
   },
@@ -472,15 +472,15 @@ export const module6Lessons: Lesson[] = [
         blocks: [
           {
             type: "paragraph",
-            text: "Recurring meetings, calendar sharing, and Out-of-Office replies are the advanced calendar management tools that maintain the practice's scheduling coordination over time:",
+            text: "Recurring meetings, calendar sharing, and Out-of-Office replies are the advanced calendar management tools that maintain the company's scheduling coordination over time:",
           },
           {
             type: "list",
             items: [
-              "Recurring meetings occur on a defined schedule automatically — when creating or editing a meeting, click Recurrence in the Meeting toolbar to open the Appointment Recurrence dialog. Choose the recurrence pattern: Daily (every day or every N days or every weekday), Weekly (on specific days, every N weeks), Monthly (on a specific date or a specific day-of-month like 'the first Tuesday'), or Yearly. Set the range: recurring indefinitely (no end date), ending after N occurrences, or ending by a specific date. For the Lakeside Medical Associates weekly supply order review (every Friday at 2:00 PM), create a weekly recurring appointment on Friday with no end date.",
+              "Recurring meetings occur on a defined schedule automatically — when creating or editing a meeting, click Recurrence in the Meeting toolbar to open the Appointment Recurrence dialog. Choose the recurrence pattern: Daily (every day or every N days or every weekday), Weekly (on specific days, every N weeks), Monthly (on a specific date or a specific day-of-month like 'the first Tuesday'), or Yearly. Set the range: recurring indefinitely (no end date), ending after N occurrences, or ending by a specific date. For the Harborline Builders weekly supply order review (every Friday at 2:00 PM), create a weekly recurring appointment on Friday with no end date.",
               "Sharing your calendar allows other staff members to view your schedule — right-click your Calendar in the Folder Pane and choose 'Share Calendar' or 'Share.' You can grant View-only access (colleagues can see your appointments but cannot edit), or Can Edit access (colleagues can add and modify appointments on your calendar). For the office assistant managing multiple providers' schedules, having view access to all provider calendars is essential for coordinating patient appointments without conflicts.",
               "Viewing multiple calendars in overlay mode stacks two or more calendars on top of each other with transparent coloring — click the arrow beside any additional calendar in the Folder Pane to overlay it on your primary calendar. You can see your calendar and the office manager's calendar together, with each person's appointments in a different color. This is how you find open times for joint meetings without needing to call each person.",
-              "Automatic Out-of-Office replies notify senders that you are unavailable — in classic Outlook, go to File > Automatic Replies (in the new Outlook, select View > View settings > Accounts > Automatic replies). Set a start and end date, compose different replies for Inside My Organization (the internal staff message) and Outside My Organization (the external message for patients and partners). The internal message can include who to contact in your absence (with name and phone number). The external message should be professional and brief: 'Thank you for contacting Lakeside Medical Associates. I am out of the office from [dates] and will respond upon my return on [date]. For urgent matters, please call (555) 234-5678.' Never leave an automatic reply running after you return — turn it off the morning you are back.",
+              "Automatic Out-of-Office replies notify senders that you are unavailable — in classic Outlook, go to File > Automatic Replies (in the new Outlook, select View > View settings > Accounts > Automatic replies). Set a start and end date, compose different replies for Inside My Organization (the internal staff message) and Outside My Organization (the external message for patients and partners). The internal message can include who to contact in your absence (with name and phone number). The external message should be professional and brief: 'Thank you for contacting Harborline Builders. I am out of the office from [dates] and will respond upon my return on [date]. For urgent matters, please call (555) 234-5678.' Never leave an automatic reply running after you return — turn it off the morning you are back.",
             ],
           },
         ],
@@ -492,7 +492,7 @@ export const module6Lessons: Lesson[] = [
             type: "image",
             src: "/images/office-assistant/office-apps/module-6/calendar-and-meetings-outlook/infographic.png",
             alt: "Calendar and Meeting Management Quick Reference — Appointment vs Meeting decision guide, Scheduling Assistant grid diagram, recurring meeting pattern options, calendar sharing permission levels, Out-of-Office setup steps, and meeting request best practices checklist",
-            caption: "Calendar and Meeting Management Quick Reference — scheduling coordination at Lakeside Medical Associates",
+            caption: "Calendar and Meeting Management Quick Reference — scheduling coordination at Harborline Builders",
           },
         ],
       },
@@ -502,7 +502,7 @@ export const module6Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "When scheduling meetings that include providers at Lakeside Medical Associates, always use the Scheduling Assistant to verify their availability before sending a meeting request — never assume a provider is available during a time not blocked on their calendar. Providers who receive meeting requests for times they are seeing patients must decline and reschedule, which wastes everyone's time. Additionally, any meeting involving patient-specific discussion (case conferences, billing reviews for specific patients) should have an access restriction in Outlook so only invited clinical staff can see the meeting details — not the general administrative staff. Mark these meetings as Private in the meeting dialog to limit calendar detail visibility to non-invited attendees who have view access to the calendar.",
+            text: "When scheduling meetings that include providers at Harborline Builders, always use the Scheduling Assistant to verify their availability before sending a meeting request — never assume a provider is available during a time not blocked on their calendar. Providers who receive meeting requests for times they are seeing patients must decline and reschedule, which wastes everyone's time. Additionally, any meeting involving patient-specific discussion (case conferences, billing reviews for specific patients) should have an access restriction in Outlook so only invited clinical staff can see the meeting details — not the general administrative staff. Mark these meetings as Private in the meeting dialog to limit calendar detail visibility to non-invited attendees who have view access to the calendar.",
           },
         ],
       },
@@ -536,14 +536,14 @@ export const module6Lessons: Lesson[] = [
     challenge: [
       {
         type: "paragraph",
-        text: "Complete a full scheduling workflow for Lakeside Medical Associates — creating appointments, sending meeting requests with the Scheduling Assistant, setting up recurring events, and configuring an out-of-office reply.",
+        text: "Complete a full scheduling workflow for Harborline Builders — creating appointments, sending meeting requests with the Scheduling Assistant, setting up recurring events, and configuring an out-of-office reply.",
       },
       {
         type: "list",
         ordered: true,
         items: [
           "Create a personal Appointment on today's date at 2:00 PM titled 'Submit Weekly Supply Order' with a reminder set for 30 minutes before. Change it to a recurring appointment (Weekly, every Friday, no end date).",
-          "Create a Meeting Request for next Tuesday at 10:00 AM titled 'Monthly Provider Staff Meeting.' Add three fictional required attendees (Dr. Patel, Dr. Chen, Dr. Okafor at made-up @lakesidemedical.com addresses) and the office manager as Optional. Include a professional meeting agenda in the body (use your AI-generated agenda). Set the location to 'Conference Room A.' Open the Scheduling Assistant tab and take a screenshot showing the attendee grid (even if showing no conflict, as these are fictional addresses).",
+          "Create a Meeting Request for next Tuesday at 10:00 AM titled 'Monthly Provider Staff Meeting.' Add three fictional required attendees (Raj Patel, Dr. Chen, Denise Okafor at made-up @harborlineical.com addresses) and the office manager as Optional. Include a professional meeting agenda in the body (use your AI-generated agenda). Set the location to 'Conference Room A.' Open the Scheduling Assistant tab and take a screenshot showing the attendee grid (even if showing no conflict, as these are fictional addresses).",
           "Create a second Meeting Request for the quarterly billing review: a 60-minute meeting next month's first Wednesday at 9:00 AM, required attendees are the office manager and billing coordinator, with the AI-generated agenda in the body.",
           "Set up a recurring Weekly meeting for the Friday supply check-in (15 minutes, every Friday, Recurring Weekly, starting this Friday) with yourself and a fictional nurse manager as attendees.",
           "Configure an Automatic Reply for a fictional 2-day absence next week (choose any 2 consecutive days). Write a professional internal message (different contact for urgent matters) and a professional external message (brief, with the office phone number). Take a screenshot of the Automatic Replies dialog showing both messages configured.",
@@ -552,7 +552,7 @@ export const module6Lessons: Lesson[] = [
       {
         type: "callout",
         variant: "success",
-        text: "Deliverable: Submit screenshots of: (1) the recurring Friday supply appointment in Calendar view, (2) the Provider Staff Meeting request with the Scheduling Assistant tab visible, (3) the Billing Review meeting request, (4) the Friday supply check-in recurring meeting confirmation, and (5) the Automatic Replies dialog with both internal and external messages. This scheduling setup represents a professional week of calendar management at Lakeside Medical Associates.",
+        text: "Deliverable: Submit screenshots of: (1) the recurring Friday supply appointment in Calendar view, (2) the Provider Staff Meeting request with the Scheduling Assistant tab visible, (3) the Billing Review meeting request, (4) the Friday supply check-in recurring meeting confirmation, and (5) the Automatic Replies dialog with both internal and external messages. This scheduling setup represents a professional week of calendar management at Harborline Builders.",
       },
     ],
   },
@@ -611,7 +611,7 @@ export const module6Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "Your supervisor at Lakeside Medical Associates asks you to produce a monthly operations package: an Excel dashboard showing expense data, a Word report that incorporates the expense table and a commentary narrative, a PowerPoint slide with the expense chart linked to the Excel file, and an Outlook email to the physician owner with both the Word report and PowerPoint attached — with a OneDrive link to the Excel dashboard for interactive review. This is a fully integrated Office workflow — and the ability to execute it smoothly is what separates an organized professional office assistant from someone who manages each application in isolation.",
+            text: "Your supervisor at Harborline Builders asks you to produce a monthly operations package: an Excel dashboard showing expense data, a Word report that incorporates the expense table and a commentary narrative, a PowerPoint slide with the expense chart linked to the Excel file, and an Outlook email to the physician owner with both the Word report and PowerPoint attached — with a OneDrive link to the Excel dashboard for interactive review. This is a fully integrated Office workflow — and the ability to execute it smoothly is what separates an organized professional office assistant from someone who manages each application in isolation.",
           },
         ],
       },
@@ -659,7 +659,7 @@ export const module6Lessons: Lesson[] = [
           {
             type: "list",
             items: [
-              "Co-authoring allows multiple people to edit the same Word, Excel, or PowerPoint file simultaneously when it is stored in OneDrive or SharePoint — save the file to OneDrive, share it with colleagues, and when multiple people have it open, you can see each other's cursors and changes appear in real time. This eliminates the 'last save wins' problem of multiple people editing local copies and merging conflicting changes. For the Lakeside Medical Associates monthly report, the office assistant and the office manager can both edit the Word document at the same time — no need to wait for one to finish before the other starts.",
+              "Co-authoring allows multiple people to edit the same Word, Excel, or PowerPoint file simultaneously when it is stored in OneDrive or SharePoint — save the file to OneDrive, share it with colleagues, and when multiple people have it open, you can see each other's cursors and changes appear in real time. This eliminates the 'last save wins' problem of multiple people editing local copies and merging conflicting changes. For the Harborline Builders monthly report, the office assistant and the office manager can both edit the Word document at the same time — no need to wait for one to finish before the other starts.",
               "The Office Clipboard holds up to 24 copied items from any Office application and makes them available to paste into any other Office application — open it via Home > Clipboard (click the small dialog launcher arrow in the Clipboard group). If you copy an Excel formula result, a Word paragraph, a PowerPoint slide title, and an Outlook email body in succession, all four items are available in the Clipboard panel for selective pasting in any order. This is faster than switching between applications repeatedly for individual copy-paste operations.",
               "Cross-platform compatibility with Google Docs and LibreOffice users requires understanding format limitations — .docx, .xlsx, and .pptx files open in Google Docs and LibreOffice but may lose some advanced formatting (tracked changes display, certain SmartArt types, advanced Excel formulas). PDF is the universally compatible format — any Office document exported as PDF displays identically on any device with any software. When sharing final documents with external partners who may not have Microsoft Office, always export as PDF unless the recipient specifically needs an editable file.",
             ],
@@ -673,7 +673,7 @@ export const module6Lessons: Lesson[] = [
             type: "image",
             src: "/images/office-assistant/office-apps/module-6/working-across-office-apps/infographic.png",
             alt: "Working Across Office Applications Quick Reference — attachment vs OneDrive link decision guide, Paste Special options for Excel-to-Word and Excel-to-PowerPoint integration, co-authoring requirements, Office Clipboard panel overview, and cross-platform compatibility format guide",
-            caption: "Working Across Office Applications Quick Reference — integrated Office workflows for Lakeside Medical Associates",
+            caption: "Working Across Office Applications Quick Reference — integrated Office workflows for Harborline Builders",
           },
         ],
       },
@@ -683,7 +683,7 @@ export const module6Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "When sharing OneDrive links with external parties — insurance companies, referring physicians, patient advocates — carefully verify the link permission before sending. A link set to 'Can Edit' allows the recipient to modify your files. A link set to 'Anyone with the link' makes the file accessible to anyone who receives the link, potentially including unauthorized parties. For Lakeside Medical Associates documents containing patient or financial information, always use 'Specific People' sharing (entering individual email addresses) rather than 'Anyone with the link,' and always use 'Can View' rather than 'Can Edit' for external recipients unless editing access is explicitly required and approved. Review and revoke external sharing permissions quarterly to ensure no links remain active beyond their intended use.",
+            text: "When sharing OneDrive links with external parties — insurance companies, referring physicians, patient advocates — carefully verify the link permission before sending. A link set to 'Can Edit' allows the recipient to modify your files. A link set to 'Anyone with the link' makes the file accessible to anyone who receives the link, potentially including unauthorized parties. For Harborline Builders documents containing patient or financial information, always use 'Specific People' sharing (entering individual email addresses) rather than 'Anyone with the link,' and always use 'Can View' rather than 'Can Edit' for external recipients unless editing access is explicitly required and approved. Review and revoke external sharing permissions quarterly to ensure no links remain active beyond their intended use.",
           },
         ],
       },
@@ -717,23 +717,23 @@ export const module6Lessons: Lesson[] = [
     challenge: [
       {
         type: "paragraph",
-        text: "Build the complete Lakeside Medical Associates monthly operations package — integrating Excel data, Word narrative, PowerPoint visualization, and Outlook email delivery in one connected workflow.",
+        text: "Build the complete Harborline Builders monthly operations package — integrating Excel data, Word narrative, PowerPoint visualization, and Outlook email delivery in one connected workflow.",
       },
       {
         type: "list",
         ordered: true,
         items: [
           "Open your Excel expense dashboard from Module 4 (or create a simple 10-row expense table with Department, Category, Amount columns). Ensure it has a summary table and a chart. Save to a location where you can reference it. This is your data source.",
-          "Create a new Word document titled 'Lakeside Medical Associates — Monthly Operations Report — May 2025.' Write an executive summary paragraph (3–4 sentences describing the month's overall expenses). Use Paste Special > Paste Link to insert the Excel summary table into the Word document below the paragraph. Write a 2-sentence analysis below the linked table. Save as 'Monthly Report – May 2025 – Lakeside Medical.docx.'",
-          "Open PowerPoint and create a 3-slide summary deck: (1) Title slide, (2) 'Monthly Expense Summary' slide with the Excel chart linked via Paste Special > Paste Link, (3) 'Key Observations' slide with 3 bullet points referencing the data. Update one value in the Excel source data, then open PowerPoint and confirm the linked chart updates. Save as 'Monthly Summary – May 2025 – Lakeside Medical.pptx.'",
-          "In Outlook, compose a professional email to a fictional physician owner (Dr. Rachel Kim at drkim@lakesidemedical.com). Subject: 'Monthly Operations Report — May 2025 — Action: Please Review Before June 1.' Body: 2 paragraphs summarizing the report and requesting review. Attach the Word report as a PDF (export it first). Attach the PowerPoint. Include a fictional OneDrive link in the email body: 'Interactive dashboard: [OneDrive link — see shared folder].' Use your full external Outlook signature.",
+          "Create a new Word document titled 'Harborline Builders — Monthly Operations Report — May 2025.' Write an executive summary paragraph (3–4 sentences describing the month's overall expenses). Use Paste Special > Paste Link to insert the Excel summary table into the Word document below the paragraph. Write a 2-sentence analysis below the linked table. Save as 'Monthly Report – May 2025 – Harborline Builders.docx.'",
+          "Open PowerPoint and create a 3-slide summary deck: (1) Title slide, (2) 'Monthly Expense Summary' slide with the Excel chart linked via Paste Special > Paste Link, (3) 'Key Observations' slide with 3 bullet points referencing the data. Update one value in the Excel source data, then open PowerPoint and confirm the linked chart updates. Save as 'Monthly Summary – May 2025 – Harborline Builders.pptx.'",
+          "In Outlook, compose a professional email to a fictional physician owner (Dr. Rachel Kim at drkim@harborlineical.com). Subject: 'Monthly Operations Report — May 2025 — Action: Please Review Before June 1.' Body: 2 paragraphs summarizing the report and requesting review. Attach the Word report as a PDF (export it first). Attach the PowerPoint. Include a fictional OneDrive link in the email body: 'Interactive dashboard: [OneDrive link — see shared folder].' Use your full external Outlook signature.",
           "Take screenshots of: the linked Excel table in the Word document, the linked Excel chart in PowerPoint, and the Outlook email composition window showing both attachments and the OneDrive link reference. Do NOT send the email — take the screenshot while composing.",
         ],
       },
       {
         type: "callout",
         variant: "success",
-        text: "Deliverable: Submit the Word document (.docx), the PowerPoint (.pptx), the PDF export of the Word report, and three screenshots (linked table in Word, linked chart in PowerPoint, Outlook email composition) to your instructor or course folder. Your work will be evaluated on: correctly linked Excel table in Word (Paste Link, not static paste), correctly linked Excel chart in PowerPoint (Paste Link), professional Outlook email with correct attachments and OneDrive link reference, and professional formatting throughout all three documents. This integrated package is what a complete monthly operations workflow looks like at Lakeside Medical Associates.",
+        text: "Deliverable: Submit the Word document (.docx), the PowerPoint (.pptx), the PDF export of the Word report, and three screenshots (linked table in Word, linked chart in PowerPoint, Outlook email composition) to your instructor or course folder. Your work will be evaluated on: correctly linked Excel table in Word (Paste Link, not static paste), correctly linked Excel chart in PowerPoint (Paste Link), professional Outlook email with correct attachments and OneDrive link reference, and professional formatting throughout all three documents. This integrated package is what a complete monthly operations workflow looks like at Harborline Builders.",
       },
     ],
   },
@@ -792,7 +792,7 @@ export const module6Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "The clinic director at Lakeside Medical Associates has asked for the monthly appointment activity report — including an Excel summary of appointment counts by provider, a formal Word report with narrative analysis, a PowerPoint summary for the upcoming board presentation, and a review meeting scheduled for next Thursday. Additionally, you need a one-click way to flag the director's replies to the report email and file them into a designated folder so no communication is missed. This six-step workflow uses every skill from Module 6 and every Office application in the course. Completing it successfully means you are ready for the full scope of an office assistant role at a professional medical practice.",
+            text: "The clinic director at Harborline Builders has asked for the monthly appointment activity report — including an Excel summary of appointment counts by provider, a formal Word report with narrative analysis, a PowerPoint summary for the upcoming board presentation, and a review meeting scheduled for next Thursday. Additionally, you need a one-click way to flag the director's replies to the report email and file them into a designated folder so no communication is missed. This six-step workflow uses every skill from Module 6 and every Office application in the course. Completing it successfully means you are ready for the full scope of an office assistant role at a professional medical practice.",
           },
         ],
       },
@@ -806,10 +806,10 @@ export const module6Lessons: Lesson[] = [
           {
             type: "list",
             items: [
-              "Step 1 — Excel Appointment Summary: create or use an existing appointment log with at least 20 rows and columns for Provider, Appointment Date, Appointment Type, and Revenue. On a separate summary tab, use COUNTIF to calculate total appointments per provider (Dr. Patel, Dr. Chen, Dr. Okafor) and SUMIF to calculate total revenue per provider. Create a column chart from the appointment counts. This is the data foundation everything else references.",
-              "Step 2 — Word Monthly Report: create a formal, multi-page Word report titled 'Lakeside Medical Associates — Monthly Appointment Activity Report — May 2025.' The report should include: an Executive Summary (1 paragraph), a Provider Activity section with the Excel summary table inserted via Paste Special > Paste Link, a Revenue Overview section with analysis of SUMIF totals, and an Appendix with a footnote citing the data source. Apply Heading styles throughout, add an automatic Table of Contents on page 2, include a header with the practice name and a footer with page numbers and date.",
+              "Step 1 — Excel Appointment Summary: create or use an existing appointment log with at least 20 rows and columns for Provider, Appointment Date, Appointment Type, and Revenue. On a separate summary tab, use COUNTIF to calculate total appointments per provider (Raj Patel, Dr. Chen, Denise Okafor) and SUMIF to calculate total revenue per provider. Create a column chart from the appointment counts. This is the data foundation everything else references.",
+              "Step 2 — Word Monthly Report: create a formal, multi-page Word report titled 'Harborline Builders — Monthly Appointment Activity Report — May 2025.' The report should include: an Executive Summary (1 paragraph), a Provider Activity section with the Excel summary table inserted via Paste Special > Paste Link, a Revenue Overview section with analysis of SUMIF totals, and an Appendix with a footnote citing the data source. Apply Heading styles throughout, add an automatic Table of Contents on page 2, include a header with the company name and a footer with page numbers and date.",
               "Step 3 — PowerPoint Summary: build a 3-slide deck: Title slide, 'Appointment Activity by Provider' slide with the Excel chart linked via Paste Special > Paste Link (so it updates if Excel data changes), and a 'Key Findings' slide with 3 bullet points. Apply a professional theme, add the Slide Master footer, ensure 6×6 compliance, and export as PDF.",
-              "Step 4 — Outlook Email: compose a professional email to the clinic director (fictional: Dr. Kim at drkim@lakesidemedical.com). Subject: 'May 2025 Appointment Activity Report — Please Review Before Thursday's Meeting.' Body: 2 professional paragraphs summarizing the attached report and inviting questions ahead of the review meeting. Attach the Word report as PDF. Attach the PowerPoint. Include a OneDrive sharing link reference for the Excel dashboard. Use your full external Outlook signature.",
+              "Step 4 — Outlook Email: compose a professional email to the clinic director (fictional: Dr. Kim at drkim@harborlineical.com). Subject: 'May 2025 Appointment Activity Report — Please Review Before Thursday's Meeting.' Body: 2 professional paragraphs summarizing the attached report and inviting questions ahead of the review meeting. Attach the Word report as PDF. Attach the PowerPoint. Include a OneDrive sharing link reference for the Excel dashboard. Use your full external Outlook signature.",
               "Step 5 — Calendar Meeting: in Outlook Calendar, create a Meeting Request for the report review meeting next Thursday at 10:00 AM, 45 minutes duration. Title: 'Monthly Activity Report Review — May 2025.' Required attendee: Dr. Kim. Use the Scheduling Assistant to confirm she has no known conflicts (this is fictional, but demonstrate the Scheduling Assistant interface). Include a 3-item meeting agenda in the body.",
               "Step 6 — Quick Step Automation: create a Quick Step named 'File Director Reply' that performs: Flag for Follow-up (Today) + Move to a new folder named 'Director Communications' + Mark as Read. When a reply from the clinic director arrives, select it and click the Quick Step: all three actions happen at once, so every reply is flagged for action and organized. A Quick Step runs only when you click it. To file the director's messages automatically as they arrive, you would create a Rule instead.",
             ],
@@ -821,7 +821,7 @@ export const module6Lessons: Lesson[] = [
         blocks: [
           {
             type: "paragraph",
-            text: "This integrated workflow produces deliverables that reflect directly on your professional competence at Lakeside Medical Associates. Before sending any element of this workflow, verify every item on this standards checklist:",
+            text: "This integrated workflow produces deliverables that reflect directly on your professional competence at Harborline Builders. Before sending any element of this workflow, verify every item on this standards checklist:",
           },
           {
             type: "list",
@@ -842,7 +842,7 @@ export const module6Lessons: Lesson[] = [
             type: "image",
             src: "/images/office-assistant/office-apps/module-6/outlook-integration-capstone/infographic.png",
             alt: "Integrated Office Workflow Quick Reference — six-step workflow diagram showing Excel → Word → PowerPoint → Outlook Email → Calendar → Quick Step sequence, with a quality checklist for each step and the key integration tools (Paste Special, linked chart, Scheduling Assistant, Quick Step) highlighted at each stage",
-            caption: "Integrated Office Workflow Quick Reference — the complete Lakeside Medical Associates monthly report cycle",
+            caption: "Integrated Office Workflow Quick Reference — the complete Harborline Builders monthly report cycle",
           },
         ],
       },
@@ -852,7 +852,7 @@ export const module6Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "The monthly appointment activity report contains financial data (revenue by provider) and patient-volume data that are confidential operational statistics at Lakeside Medical Associates. This report must not be shared outside of the leadership team (physician owner, clinic director, office manager) without explicit authorization. Do not leave the Word report, PowerPoint, or Excel file open on a shared computer when you step away. Lock your workstation (Windows key + L) any time you leave your desk. When sending via email, confirm the recipient's email address is correct before clicking Send — sending a financial operations report to a wrong address (even accidentally) constitutes a confidential information breach. Double-check every address in the To field before clicking Send on any document containing practice financial data.",
+            text: "The monthly appointment activity report contains financial data (revenue by provider) and patient-volume data that are confidential operational statistics at Harborline Builders. This report must not be shared outside of the leadership team (physician owner, clinic director, office manager) without explicit authorization. Do not leave the Word report, PowerPoint, or Excel file open on a shared computer when you step away. Lock your workstation (Windows key + L) any time you leave your desk. When sending via email, confirm the recipient's email address is correct before clicking Send — sending a financial operations report to a wrong address (even accidentally) constitutes a confidential information breach. Double-check every address in the To field before clicking Send on any document containing practice financial data.",
           },
         ],
       },
@@ -861,7 +861,7 @@ export const module6Lessons: Lesson[] = [
         blocks: [
           {
             type: "tip",
-            text: "AI Task: Ask ChatGPT — 'Write the complete content for a formal monthly appointment activity report for a small medical practice (Lakeside Medical Associates). The report covers May 2025 and includes: (1) a 3-sentence executive summary noting overall volume, top-performing provider, and revenue total, (2) a Provider Activity section with analysis text for 3 providers (Dr. Patel: 42 appointments, $18,500 revenue; Dr. Chen: 38 appointments, $16,200 revenue; Dr. Okafor: 29 appointments, $13,800 revenue), and (3) a Key Findings section with 3 bullet observations and 2 recommendations for June. Format appropriately for insertion into a professional Word document with Heading styles.' Use the generated content as the narrative body of your Word report for this capstone.",
+            text: "AI Task: Ask ChatGPT — 'Write the complete content for a formal monthly appointment activity report for a small medical practice (Harborline Builders). The report covers May 2025 and includes: (1) a 3-sentence executive summary noting overall volume, top-performing provider, and revenue total, (2) a Provider Activity section with analysis text for 3 providers (Raj Patel: 42 appointments, $18,500 revenue; Dr. Chen: 38 appointments, $16,200 revenue; Denise Okafor: 29 appointments, $13,800 revenue), and (3) a Key Findings section with 3 bullet observations and 2 recommendations for June. Format appropriately for insertion into a professional Word document with Heading styles.' Use the generated content as the narrative body of your Word report for this capstone.",
           },
         ],
       },
@@ -870,7 +870,7 @@ export const module6Lessons: Lesson[] = [
         blocks: [
           {
             type: "knowledge-check",
-            question: "In the Lakeside Medical Associates integrated workflow, which step must be completed BEFORE you can compose the Outlook email to the clinic director?",
+            question: "In the Harborline Builders integrated workflow, which step must be completed BEFORE you can compose the Outlook email to the clinic director?",
             options: [
               "The Calendar meeting must be scheduled first so you can reference the meeting date in the email",
               "The Quick Step must be set up first so you can file the director's replies with one click",
@@ -886,13 +886,13 @@ export const module6Lessons: Lesson[] = [
     challenge: [
       {
         type: "paragraph",
-        text: "Execute the complete six-step integrated Office workflow for Lakeside Medical Associates and submit all deliverables as a cohesive professional package. This is your final capstone for the entire Office Productivity Applications course.",
+        text: "Execute the complete six-step integrated Office workflow for Harborline Builders and submit all deliverables as a cohesive professional package. This is your final capstone for the entire Office Productivity Applications course.",
       },
       {
         type: "list",
         ordered: true,
         items: [
-          "Build the Excel appointment summary: create a 20-row appointment log, a summary sheet with COUNTIF and SUMIF formulas for 3 providers, and a column chart. Verify all formulas manually. Save as 'Appointment Summary – May 2025 – Lakeside Medical.xlsx.'",
+          "Build the Excel appointment summary: create a 20-row appointment log, a summary sheet with COUNTIF and SUMIF formulas for 3 providers, and a column chart. Verify all formulas manually. Save as 'Appointment Summary – May 2025 – Harborline Builders.xlsx.'",
           "Build the Word report: formal multi-page document with TOC, Executive Summary, Provider Activity section with linked Excel table, Revenue Overview, and a cited data source footnote. Apply all heading styles, header/footer with page numbers, spell-check, and export as PDF. Save .docx and PDF.",
           "Build the PowerPoint: 3 slides (Title, Chart, Key Findings) with linked Excel chart, professional theme, Slide Master footer, 6×6 compliance, and PDF export. Save .pptx and PDF.",
           "Compose the Outlook email to the clinic director — professional 2-paragraph body, Word PDF attached, PowerPoint attached, OneDrive link reference in body, full external signature. Take a screenshot of the complete composed email before sending — do NOT send.",
@@ -902,7 +902,7 @@ export const module6Lessons: Lesson[] = [
       {
         type: "callout",
         variant: "success",
-        text: "Final Deliverable: Submit to your instructor — (1) Excel workbook, (2) Word .docx, (3) Word PDF, (4) PowerPoint .pptx, (5) PowerPoint PDF, and (6) four screenshots (composed Outlook email, Calendar meeting with Scheduling Assistant, Quick Step gallery showing 'File Director Reply,' and the linked Excel table inside the Word document). Your complete capstone submission will be graded on: data accuracy in Excel, professional narrative quality in Word, correct linked chart in PowerPoint, professional Outlook email composition, proper Calendar meeting setup, and Quick Step automation configured. Completing this capstone at a passing grade means you are ready to serve as an Office Productivity specialist at Lakeside Medical Associates or any professional office environment that uses Microsoft 365.",
+        text: "Final Deliverable: Submit to your instructor — (1) Excel workbook, (2) Word .docx, (3) Word PDF, (4) PowerPoint .pptx, (5) PowerPoint PDF, and (6) four screenshots (composed Outlook email, Calendar meeting with Scheduling Assistant, Quick Step gallery showing 'File Director Reply,' and the linked Excel table inside the Word document). Your complete capstone submission will be graded on: data accuracy in Excel, professional narrative quality in Word, correct linked chart in PowerPoint, professional Outlook email composition, proper Calendar meeting setup, and Quick Step automation configured. Completing this capstone at a passing grade means you are ready to serve as an Office Productivity specialist at Harborline Builders or any professional office environment that uses Microsoft 365.",
       },
     ],
   },

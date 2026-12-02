@@ -26,7 +26,7 @@ export const module6Lessons: Lesson[] = [
         blocks: [
           {
             type: "scenario",
-            role: "You maintain the practice database at Lakeside Medical Associates.",
+            role: "You maintain the practice database at Harborline Builders.",
             text: "A query built by a previous employee returns the wrong patients, and its Design view grid spans four tables with criteria scattered across a dozen columns. Read as SQL it is eight lines, and the error — a filter on the wrong table — is visible in about twenty seconds.",
             task: "Learn to read SQL, because it is often the fastest way to understand what a query is doing.",
           },
@@ -186,7 +186,7 @@ ORDER BY LastName ASC;`,
         blocks: [
           {
             type: "scenario",
-            role: "You support reporting at Lakeside Medical Associates.",
+            role: "You support reporting at Harborline Builders.",
             text: "The practice manager wants supply usage by month. You build a query for January. Then February. By June you have six nearly identical queries in the Navigation Pane, differing only in a date, and each one is a thing that can fall out of date independently of the others.",
             task: "Build one query that asks which month you want, rather than one query per month.",
           },

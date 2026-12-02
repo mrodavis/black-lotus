@@ -15,7 +15,7 @@ export const module5Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "The front desk at Lakeside Medical Associates checks in 40 to 60 patients a day. Each check-in means typing a name, a date of birth, an insurance member ID, and visit details. Suppose a check-in takes about 60 words of typing. At 25 words per minute (WPM), that is about 2.4 minutes of typing; at 50 WPM, about 1.2 minutes. Across 50 check-ins, the difference is about an hour a day. Speed is only half of it: a hunt-and-peck typist looks down for every key and has to find their place on the screen again after each glance, which is exactly when digits get swapped. A touch typist keeps their eyes on the screen and the source document and catches mistakes as they happen.",
+            text: "The front desk at Harborline Builders checks in 40 to 60 patients a day. Each check-in means typing a name, a date of birth, an insurance member ID, and visit details. Suppose a check-in takes about 60 words of typing. At 25 words per minute (WPM), that is about 2.4 minutes of typing; at 50 WPM, about 1.2 minutes. Across 50 check-ins, the difference is about an hour a day. Speed is only half of it: a hunt-and-peck typist looks down for every key and has to find their place on the screen again after each glance, which is exactly when digits get swapped. A touch typist keeps their eyes on the screen and the source document and catches mistakes as they happen.",
           },
         ],
       },
@@ -86,7 +86,7 @@ export const module5Lessons: Lesson[] = [
             type: "list",
             items: [
               "Accuracy before speed. In the early stages, focus on pressing the correct key with the correct finger, not on going fast. Speed comes as accuracy becomes automatic, while practicing faster than you can type accurately builds the wrong habits. Aim for 95% accuracy or better before you push for speed; the Typing Lab's key lessons do not pass a drill below 95%.",
-              "Short, regular sessions work better than occasional long ones. Twenty minutes of focused practice on most days builds skill faster than one three-hour session a week. At Lakeside Medical Associates, new staff practice for a few minutes at the start of each shift.",
+              "Short, regular sessions work better than occasional long ones. Twenty minutes of focused practice on most days builds skill faster than one three-hour session a week. At Harborline Builders, new staff practice for a few minutes at the start of each shift.",
               "Practice in the Typing Lab. BEOC Digital's Typing Lab has 28 key lessons that start at the home row and add a few keys at a time, 1- to 5-minute timed tests with medical office passages, and workplace drills for data entry, the numeric keypad, and medical terms. It saves your progress in your browser, so you can see your improvement over time, and nothing you type is sent anywhere.",
               "Resist looking at the keyboard. This is the hardest discipline and the most important. Every glance down breaks the eye-to-screen flow that makes typing efficient. If you feel lost, stop, find the bumps on F and J by feel, and continue. The urge to look fades with practice.",
             ],
@@ -160,7 +160,7 @@ export const module5Lessons: Lesson[] = [
         items: [
           "Take a 1-minute timed test in the Typing Lab (Timed Tests, 1 min). This is your starting point. Enter your name and print or save the results page.",
           "Work through the home row key lessons in order, Lesson 1 (F and J) through Lesson 6 (Home row review). A drill passes at 95% accuracy. Do not skip ahead, and do not look down.",
-          "In Word or Notepad, type these entries five times each without looking at the keys: your name, the phrase 'Lakeside Medical Associates,' and the sentence 'Patient appointment confirmed for Tuesday at 10:30 AM.'",
+          "In Word or Notepad, type these entries five times each without looking at the keys: your name, the phrase 'Harborline Builders,' and the sentence 'Patient appointment confirmed for Tuesday at 10:30 AM.'",
           "Take another 1-minute timed test and print or save the results. Write a 2-sentence reflection on what changed and what you want to improve.",
         ],
       },
@@ -197,7 +197,7 @@ export const module5Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "The front desk at Lakeside Medical Associates moves between the EHR, Outlook, Word, and a web browser all day. Every trip from the keyboard to the mouse and back takes a second or two, and those seconds add up across hundreds of small edits, copies, and window switches. Keyboard shortcuts keep your hands on the keys and your eyes on the screen. This lesson teaches the shortcuts that matter most for the tasks you will actually perform every day.",
+            text: "The front desk at Harborline Builders moves between the EHR, Outlook, Word, and a web browser all day. Every trip from the keyboard to the mouse and back takes a second or two, and those seconds add up across hundreds of small edits, copies, and window switches. Keyboard shortcuts keep your hands on the keys and your eyes on the screen. This lesson teaches the shortcuts that matter most for the tasks you will actually perform every day.",
           },
         ],
       },
@@ -232,7 +232,7 @@ export const module5Lessons: Lesson[] = [
             items: [
               "Alt+Tab (Switch windows): hold Alt and press Tab to cycle through open windows; release Alt when the one you want is highlighted. It is the fastest way to move between the EHR, Outlook, and Word without touching the mouse.",
               "Windows logo key+D (Show desktop): hides all open windows to show the desktop. Press it again to bring them back.",
-              "Windows logo key+L (Lock): locks your computer immediately; your password is needed to get back in. Use it every time you leave your workstation, even briefly. At Lakeside Medical Associates, an unattended, unlocked screen showing a patient record is a privacy risk.",
+              "Windows logo key+L (Lock): locks your computer immediately; your password is needed to get back in. Use it every time you leave your workstation, even briefly. At Harborline Builders, an unattended, unlocked screen showing a patient record is a privacy risk.",
               "Ctrl+W (Close tab): closes the current tab in Microsoft Edge or Google Chrome without closing the whole browser. In many other programs, it closes the current document.",
               "Windows logo key+number (1-9): opens the app pinned to the taskbar in that position, or switches to it if it is already open. If Outlook is the first pinned app and Word the second, Windows+1 opens Outlook and Windows+2 opens Word.",
             ],
@@ -278,7 +278,7 @@ export const module5Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "Windows logo key+L should become the most automatic of all your keyboard habits at Lakeside Medical Associates. Every time you stand up from your workstation, to help a patient at the window, answer a phone across the room, or grab something from the printer, lock your screen first. A patient record left visible on an unlocked, unattended screen exposes protected health information even if no one happens to look. Make Windows+L as automatic as standing up.",
+            text: "Windows logo key+L should become the most automatic of all your keyboard habits at Harborline Builders. Every time you stand up from your workstation, to help a patient at the window, answer a phone across the room, or grab something from the printer, lock your screen first. A patient record left visible on an unlocked, unattended screen exposes protected health information even if no one happens to look. Make Windows+L as automatic as standing up.",
           },
         ],
       },
@@ -346,7 +346,7 @@ export const module5Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "A billing staff member at Lakeside Medical Associates submitted an insurance claim for patient John R. Martin, but the date of birth in his registration read January 12 instead of January 21. The insurance company denied the claim because the date did not match its records. The billing team had to find the mistake, correct the registration, and send a corrected claim, and the payment was delayed for weeks. The error took seconds to make and hours to fix. This lesson teaches the habits that stop errors like this before they are saved.",
+            text: "A billing staff member at Harborline Builders submitted an insurance claim for patient John R. Martin, but the date of birth in his registration read January 12 instead of January 21. The insurance company denied the claim because the date did not match its records. The billing team had to find the mistake, correct the registration, and send a corrected claim, and the payment was delayed for weeks. The error took seconds to make and hours to fix. This lesson teaches the habits that stop errors like this before they are saved.",
           },
         ],
       },
@@ -458,7 +458,7 @@ export const module5Lessons: Lesson[] = [
           "Open the Typing Lab's patient registration data entry drill. Enter all five records from the intake form and insurance card, using Tab to move between fields. Read every field back, then check each record.",
           "Look at the fields marked ✗ on your first check. For each one, write one sentence about what caused it (a swapped digit, a capital letter, a skipped field, a misread name).",
           "Enter your name on the results screen and print or save the results page.",
-          "Write a 3-step Data Entry Verification Protocol for Lakeside Medical Associates (one sentence per step) and save it as 'DataEntry_Protocol.docx'.",
+          "Write a 3-step Data Entry Verification Protocol for Harborline Builders (one sentence per step) and save it as 'DataEntry_Protocol.docx'.",
         ],
       },
       {
@@ -488,7 +488,7 @@ export const module5Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "Lakeside Medical Associates tracks how long each patient registration takes. When the office manager compared the front desk staff, the quickest registrations did not come from the people who typed in fast bursts and then went back to fix mistakes. They came from steady typists who rarely needed a correction. This lesson shows you how employers measure typing, and how to practice so that your speed and your accuracy both go up.",
+            text: "Harborline Builders tracks how long each patient registration takes. When the office manager compared the front desk staff, the quickest registrations did not come from the people who typed in fast bursts and then went back to fix mistakes. They came from steady typists who rarely needed a correction. This lesson shows you how employers measure typing, and how to practice so that your speed and your accuracy both go up.",
           },
         ],
       },
@@ -555,7 +555,7 @@ export const module5Lessons: Lesson[] = [
             items: [
               "Common medical terms to practice: hypertension, hyperlipidemia, gastroesophageal, myocardial infarction, electrocardiogram, pharmaceutical, immunization, ophthalmology, otolaryngology, endocrinology, orthopedic, neurological, cardiovascular, and gastrointestinal. These words appear constantly in notes, billing descriptions, and referral letters.",
               "Some abbreviations are too easy to misread. The Joint Commission, which accredits hospitals, keeps an official 'Do Not Use' list of abbreviations that have caused errors. For example, 'q.d.' (daily) has been mistaken for 'q.i.d.' (four times a day), so the list says to write 'daily' instead. Use only the abbreviations your office has approved, and read abbreviations back the way you read back numbers.",
-              "Let Word's AutoCorrect type long names for you. In Word for Microsoft 365, AutoCorrect can expand a short code into a full phrase, such as 'lma' into 'Lakeside Medical Associates'. Select File > Options > Proofing > AutoCorrect Options, type the code in the Replace box and the full text in the With box, then select Add. Choose codes that are not real words, so they never expand by accident.",
+              "Let Word's AutoCorrect type long names for you. In Word for Microsoft 365, AutoCorrect can expand a short code into a full phrase, such as 'lma' into 'Harborline Builders'. Select File > Options > Proofing > AutoCorrect Options, type the code in the Replace box and the full text in the With box, then select Add. Choose codes that are not real words, so they never expand by accident.",
             ],
           },
           {
@@ -626,7 +626,7 @@ export const module5Lessons: Lesson[] = [
         items: [
           "Take a 3-minute timed test in the Typing Lab. Enter your name and print or save the results page. (For extra practice, also try a 5-minute test, the length federal job postings use.)",
           "In the Typing Lab's medical terms drill, type all 14 terms three times each. Print or save the results page, which shows your time and the terms where you made errors.",
-          "Configure three AutoCorrect entries in Word for phrases you will type often (for example, 'lma' for 'Lakeside Medical Associates'). Take a screenshot of the AutoCorrect dialog box showing your entries.",
+          "Configure three AutoCorrect entries in Word for phrases you will type often (for example, 'lma' for 'Harborline Builders'). Take a screenshot of the AutoCorrect dialog box showing your entries.",
           "Write a personal 30-Day Typing Practice Plan: your daily practice time, which Typing Lab lessons, tests, and drills you will use, and your weekly net WPM and accuracy goals. Save it as 'MyTypingPracticePlan.docx'.",
         ],
       },

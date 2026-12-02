@@ -14,7 +14,7 @@ export const module2Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "The appointment tracking spreadsheet at Lakeside Medical Associates has 600 rows. The first 20 rows were entered by one staff member using consistent headers. The next 200 rows were added by a second person who spelled some column headers differently and occasionally merged two appointments into one cell. The last 380 rows are from a third person who added three new columns without headers. Sorting by date does not work, filtering by provider produces random results, and the whole file is a data management disaster. This lesson teaches you how to build the spreadsheet correctly from the start — and how to recognize and fix the most common structural errors.",
+            text: "The appointment tracking spreadsheet at Harborline Builders has 600 rows. The first 20 rows were entered by one staff member using consistent headers. The next 200 rows were added by a second person who spelled some column headers differently and occasionally merged two appointments into one cell. The last 380 rows are from a third person who added three new columns without headers. Sorting by date does not work, filtering by provider produces random results, and the whole file is a data management disaster. This lesson teaches you how to build the spreadsheet correctly from the start — and how to recognize and fix the most common structural errors.",
           },
         ],
       },
@@ -112,7 +112,7 @@ export const module2Lessons: Lesson[] = [
     challenge: [
       {
         type: "paragraph",
-        text: "Build and clean a properly structured Excel data table for Lakeside Medical Associates.",
+        text: "Build and clean a properly structured Excel data table for Harborline Builders.",
       },
       {
         type: "list",
@@ -145,7 +145,7 @@ export const module2Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "The practice manager at Lakeside Medical Associates needs three things from the appointment spreadsheet before her 2 PM meeting: all appointments for Dr. Walsh this month sorted by date, all patients with a BlueCross insurance plan, and the number of new patient appointments in April. Without knowing how to sort, filter, and use basic Excel functions, each of these takes 10 minutes of manual scanning. With the right skills, all three take under 60 seconds.",
+            text: "The practice manager at Harborline Builders needs three things from the appointment spreadsheet before her 2 PM meeting: all appointments for Dr. Walsh this month sorted by date, all patients with a BlueCross insurance plan, and the number of new patient appointments in April. Without knowing how to sort, filter, and use basic Excel functions, each of these takes 10 minutes of manual scanning. With the right skills, all three take under 60 seconds.",
           },
         ],
       },
@@ -275,7 +275,7 @@ export const module2Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "Your supervisor at Lakeside Medical Associates asks for a quick analysis before the monthly meeting: how many appointments did each provider have in May, what is the total billed amount for BlueCross patients, and which patient IDs appear in the billing sheet but not in the patient registration sheet. Three questions, three functions — COUNTIF, SUMIF, and VLOOKUP. This lesson teaches you all three and adds IFERROR to handle the inevitable mismatches gracefully.",
+            text: "Your supervisor at Harborline Builders asks for a quick analysis before the monthly meeting: how many appointments did each provider have in May, what is the total billed amount for BlueCross patients, and which patient IDs appear in the billing sheet but not in the patient registration sheet. Three questions, three functions — COUNTIF, SUMIF, and VLOOKUP. This lesson teaches you all three and adds IFERROR to handle the inevitable mismatches gracefully.",
           },
         ],
       },
@@ -420,7 +420,7 @@ export const module2Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "The practice manager at Lakeside Medical Associates needs a monthly appointment report every first Monday. It should show: total appointments by provider, total appointments by visit type, a breakdown by insurance plan, and a line chart of daily appointment volume for the month. She does not want to see raw data — she wants a clean, readable one-page summary she can bring to the providers' meeting. This lesson teaches you to build exactly that.",
+            text: "The practice manager at Harborline Builders needs a monthly appointment report every first Monday. It should show: total appointments by provider, total appointments by visit type, a breakdown by insurance plan, and a line chart of daily appointment volume for the month. She does not want to see raw data — she wants a clean, readable one-page summary she can bring to the providers' meeting. This lesson teaches you to build exactly that.",
           },
         ],
       },
@@ -517,7 +517,7 @@ export const module2Lessons: Lesson[] = [
     challenge: [
       {
         type: "paragraph",
-        text: "Build the complete monthly appointment summary report for Lakeside Medical Associates.",
+        text: "Build the complete monthly appointment summary report for Harborline Builders.",
       },
       {
         type: "list",
@@ -526,7 +526,7 @@ export const module2Lessons: Lesson[] = [
           "Create a new sheet called 'Monthly Report.' Build a PivotTable summarizing total appointments and total billed amount by ProviderID. Screenshot the completed PivotTable.",
           "Create a second PivotTable (or modify the first) to show appointment counts by InsurancePlan. Screenshot.",
           "Create a column chart from the Provider PivotTable showing appointment count per provider. Add a title: 'Appointments by Provider — May.' Screenshot the chart.",
-          "Set a print area covering both PivotTables and the chart. Format the print area to fit on one page with a header ('Lakeside Medical Associates — Monthly Appointment Summary') and footer (date + page number). Use Ctrl+P to preview and screenshot the print preview.",
+          "Set a print area covering both PivotTables and the chart. Format the print area to fit on one page with a header ('Harborline Builders — Monthly Appointment Summary') and footer (date + page number). Use Ctrl+P to preview and screenshot the print preview.",
         ],
       },
       {

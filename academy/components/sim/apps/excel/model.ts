@@ -2574,7 +2574,7 @@ export function resolveHeaderFooter(text: string, sheetName: string, fileName: s
     .replace(/&\[Pages\]/g, "1")
     .replace(/&\[Date\]/g, "10/20/2026")
     .replace(/&\[Time\]/g, "9:00 AM")
-    .replace(/&\[Path\]/g, "C:\\Users\\BEOC Student\\Documents\\")
+    .replace(/&\[Path\]/g, "C:\\Users\\Academy Student\\Documents\\")
     .replace(/&\[File\]/g, fileName)
     .replace(/&\[Tab\]/g, sheetName);
 }

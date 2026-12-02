@@ -106,7 +106,7 @@ export const m4: Lesson[] = [
             type: "key-terms",
             terms: [
               { term: "Load-bearing wall", definition: "A wall that carries weight from above. Openings in it need properly sized headers." },
-              { term: "Partition wall", definition: "A wall that only divides space and carries no structural load." },
+              { term: "Non-bearing partition", definition: "An interior wall that only divides space and carries no load from above." },
               { term: "Blocking", definition: "Short pieces between studs for backing, fire blocking or to stiffen the wall." },
               { term: "Splice", definition: "The joint where two pieces of plate meet end to end." },
             ],
@@ -256,7 +256,7 @@ export const m4: Lesson[] = [
               },
             ],
             result: "A square wall, sheathed, with matching diagonals.",
-            takeaway: "Tack the bottom, compare the diagonals, push toward the long one, then sheathe.",
+            takeaway: "Tack the bottom, compare the diagonals, move the top corner at the end of the long diagonal in toward the middle of the wall, then sheathe.",
           },
           {
             type: "callout",
@@ -289,7 +289,7 @@ export const m4: Lesson[] = [
               "The studs are the wrong size",
             ],
             correctIndex: 1,
-            explanation: "Unequal diagonals mean the wall isn't square. Push toward the corner of the longer diagonal until they match.",
+            explanation: "Unequal diagonals mean the wall isn't square. Slide the top plate so the top corner at the end of the longer diagonal moves in toward the middle of the wall, until the diagonals match.",
             optionRationales: [
               "Square only when both diagonals are equal.",
               "Correct.",

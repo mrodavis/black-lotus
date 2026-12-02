@@ -31,7 +31,7 @@ export const excelModule3Lessons: Lesson[] = [
       blocks: [
         {
           type: "scenario",
-          role: "You rebuild the supply tracker at Lakeside Medical Associates.",
+          role: "You rebuild the supply tracker at Harborline Builders.",
           text: "The current workbook has everything on one sheet: raw orders, a summary, notes, and three abandoned attempts at a chart, side by side. Nobody can tell which region is authoritative, and every sort risks scrambling something unrelated.",
           task: "Separate the workbook into sheets with distinct jobs, so each region has one purpose.",
         },
@@ -367,7 +367,7 @@ export const excelModule3Lessons: Lesson[] = [
        blocks: [
          {
            type: "scenario",
-           role: "You standardize vendor names in the supply tracker at Lakeside Medical Associates.",
+           role: "You standardize vendor names in the supply tracker at Harborline Builders.",
            text: "You replace 'Med' with 'Medical' across the sheet. 'MedSupply Co' becomes 'MedicalSupply Co', 'Medline' becomes 'Medicalline', and a formula referencing a defined name called MedRate breaks entirely. One click, several hundred cells.",
            task: "Constrain the search before running it, and know what Replace can reach.",
          },
@@ -596,7 +596,7 @@ export const excelModule3Lessons: Lesson[] = [
          blocks: [
            {
              type: "scenario",
-             role: "You prepare the quarterly supply report at Lakeside Medical Associates.",
+             role: "You prepare the quarterly supply report at Harborline Builders.",
              text: "Spell check reports no errors. The report goes to the board with a quantity entered as 1200 instead of 120, which inflates the supply forecast by nine thousand dollars. Every word in the workbook is spelled correctly.",
              task: "Use spell check for what it can do, and build separate checks for the errors that actually cost money.",
            },
@@ -801,7 +801,7 @@ export const excelModule3Lessons: Lesson[] = [
          blocks: [
            {
              type: "scenario",
-             role: "You print the supply report for a meeting at Lakeside Medical Associates.",
+             role: "You print the supply report for a meeting at Harborline Builders.",
              text: "You press print. Fourteen pages emerge: columns A through F on pages one to seven, columns G through J on pages eight to fourteen, with no headers on any page but the first. Nobody can reassemble it into anything readable.",
              task: "Configure the print setup so a spreadsheet becomes a document someone can read on paper.",
            },
@@ -1123,7 +1123,7 @@ export const excelModule3Lessons: Lesson[] = [
        blocks: [
          {
            type: "scenario",
-           role: "You forecast supply needs at Lakeside Medical Associates.",
+           role: "You forecast supply needs at Harborline Builders.",
            text: "One line in the budget is 40% above last year. You know why — a vendor contract ended and the replacement costs more. Six months later, nobody remembers, and the figure looks like an error to everyone reviewing it.",
            task: "Record the reasoning where the number lives, so the workbook explains itself.",
          },
@@ -1138,7 +1138,7 @@ export const excelModule3Lessons: Lesson[] = [
          {
            type: "callout",
            variant: "warning",
-           text: "Comments travel with the file. A frank remark about a colleague or a vendor is visible to everyone the workbook is ever sent to, and comments are among the most common things people forget to remove before sharing. Write every comment as though the subject will read it, and run Document Inspector before the file leaves the practice.",
+           text: "Comments travel with the file. A frank remark about a colleague or a vendor is visible to everyone the workbook is ever sent to, and comments are among the most common things people forget to remove before sharing. Write every comment as though the subject will read it, and run Document Inspector before the file leaves the company.",
          },
        ],
      },
@@ -1410,7 +1410,7 @@ export const excelModule3Lessons: Lesson[] = [
        blocks: [
          {
            type: "scenario",
-           role: "You built the supply tracker three staff members use daily at Lakeside Medical Associates.",
+           role: "You built the supply tracker three staff members use daily at Harborline Builders.",
            text: "Within a fortnight, two formula cells have been overwritten with typed numbers. Nobody did it deliberately — they tabbed into the wrong cell and typed. The tracker now reports figures that are simply wrong, and nothing on screen indicates it.",
            task: "Lock the calculated cells and leave the data entry cells open, so the tool survives daily use.",
          },
@@ -1585,7 +1585,7 @@ export const excelModule3Lessons: Lesson[] = [
             "Verify that all cells have the correct number format",
           ],
           correctIndex: 2,
-          explanation: "Document Inspector scans for hidden worksheets, hidden rows and columns, comments, personal metadata, and other content that would travel with the file unnoticed. Run it before any workbook leaves the practice.",
+          explanation: "Document Inspector scans for hidden worksheets, hidden rows and columns, comments, personal metadata, and other content that would travel with the file unnoticed. Run it before any workbook leaves the company.",
           optionRationales: [
             "Formula auditing is done with Formulas > Error Checking and the trace tools. Document Inspector looks for hidden content, not calculation errors.",
             "Spelling is handled by Review > Spelling. The Inspector does not read text for correctness.",

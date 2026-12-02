@@ -2,11 +2,11 @@ import type { SimDefinition } from "@/types/sim";
 import { accessDoc, type AccQuery } from "@/components/sim/apps/access/types";
 import { DATE_SAMPLES } from "@/components/sim/apps/access/dialogs";
 import { cell, cmd, ctl, dlg, fld, prop, saveAs, saveObj, table, tableOrSheet, typed, viewSwitch } from "@/components/sim/apps/access/simkit";
-import { supplies } from "./lakeside";
+import { supplies } from "./harborline";
 
 /*
  * Microsoft Office (INFO3033), Access Module 4: Forms and reports.
- * Lakeside Medical Associates; every person and number is fictional.
+ * Harborline Builders; every person and number is fictional.
  */
 
 const formSupplies = supplies();
@@ -38,7 +38,7 @@ export const accessModule4Sims: Record<string, SimDefinition[]> = {
       title: "Build a supply entry form",
       scenario:
         "Three staff share the supply database and have been typing straight into the table; two rows have already been overwritten. You build a form that shows one item at a time, in delivery-slip order, with a drop-down list for categories.",
-      fileName: "Lakeside Supplies.accdb",
+      fileName: "Harborline Supplies.accdb",
       minutes: 10,
       initial: accessDoc({ tables: [formSupplies, categories()] }),
       tasks: [
@@ -99,7 +99,7 @@ export const accessModule4Sims: Record<string, SimDefinition[]> = {
       title: "Produce the quarterly supply report",
       scenario:
         "The manager wants a supply report she can take into a meeting: grouped by category, sorted by item, with subtotals and a grand total, and each category on its own page so it can be handed to that department.",
-      fileName: "Lakeside Supplies.accdb",
+      fileName: "Harborline Supplies.accdb",
       minutes: 9,
       initial: accessDoc({ tables: [supplies()], queries: [supplyCosts()] }),
       tasks: [
@@ -126,9 +126,9 @@ export const accessModule4Sims: Record<string, SimDefinition[]> = {
           ],
         },
         {
-          instruction: "Add a label to the Report Header that reads Lakeside Medical Associates",
-          hint: "Report Design › Controls › Label, click an empty spot in the Report Header, type Lakeside Medical Associates, and press Enter.",
-          steps: [cmd("form.tool", "Label"), typed(`section:${REPORT}.Report Header`, "Lakeside Medical Associates")],
+          instruction: "Add a label to the Report Header that reads Harborline Builders",
+          hint: "Report Design › Controls › Label, click an empty spot in the Report Header, type Harborline Builders, and press Enter.",
+          steps: [cmd("form.tool", "Label"), typed(`section:${REPORT}.Report Header`, "Harborline Builders")],
         },
         {
           instruction: "Show today's date in the short format (like 10/20/2026) without the time.",

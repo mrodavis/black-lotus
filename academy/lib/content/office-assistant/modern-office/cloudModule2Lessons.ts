@@ -20,7 +20,7 @@ export const cloudModule2Lessons: Lesson[] = [
         blocks: [
           {
             type: "scenario",
-            role: "Lakeside Medical Associates is deciding where its systems should run.",
+            role: "Harborline Builders is deciding where its systems should run.",
             text: "The practice currently owns a server in a closet. It needs replacing, needs backups nobody has tested in a year, and stops the practice working entirely when it fails. A vendor proposes moving everything to the cloud. The manager wants to know what that actually means and what it would cost.",
             task: "Understand cloud computing precisely enough to explain the trade-off, not just the sales pitch.",
           },
@@ -101,7 +101,7 @@ export const cloudModule2Lessons: Lesson[] = [
         ordered: true,
         items: [
           "List five cloud services you personally use. For each, note what it replaced.",
-          "For Lakeside's server replacement, list four arguments for moving to the cloud and four for buying a new server.",
+          "For Harborline's server replacement, list four arguments for moving to the cloud and four for buying a new server.",
           "Estimate five-year costs both ways using real prices, stating your assumptions.",
           "Write a one-paragraph recommendation naming the deciding factor. It should not be cost alone.",
         ],
@@ -126,7 +126,7 @@ export const cloudModule2Lessons: Lesson[] = [
         blocks: [
           {
             type: "scenario",
-            role: "You review vendor proposals at Lakeside Medical Associates.",
+            role: "You review vendor proposals at Harborline Builders.",
             text: "Three vendors all describe their product as 'cloud-based.' One provides virtual servers the practice must configure and patch. One provides a platform for building an application. One provides a finished scheduling application accessed in a browser. Calling all three 'the cloud' obscures the only thing that matters: who is responsible for what.",
             task: "Distinguish the three service models by what the customer is left managing.",
           },
@@ -180,7 +180,7 @@ export const cloudModule2Lessons: Lesson[] = [
           {
             type: "knowledge-check",
             question:
-              "A practice uses a browser-based scheduling application. The vendor manages the servers, the operating system, and the application itself. What remains the practice's responsibility?",
+              "A practice uses a browser-based scheduling application. The vendor manages the servers, the operating system, and the application itself. What remains the company's responsibility?",
             options: [
               "Nothing — the vendor manages everything in a SaaS model",
               "Its data, and who has access to it — including whether accounts and sharing are configured correctly",

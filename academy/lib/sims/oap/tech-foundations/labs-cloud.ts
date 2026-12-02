@@ -12,10 +12,10 @@ import { winDoc, type WebPage, type WinItem, type WinRoot } from "@/components/s
  */
 
 /* ------------------------------------------------------------------ */
-/* Lakeside fixtures                                                   */
+/* Harborline fixtures                                                   */
 /* ------------------------------------------------------------------ */
 
-const DOMAIN = "lakesidemedical.example";
+const DOMAIN = "harborlinebuilders.example";
 const ME = { name: "Alex Morgan", email: `amorgan@${DOMAIN}`, title: "Front Office Assistant" };
 const TASHA = { name: "Tasha Greene", email: `tgreene@${DOMAIN}`, title: "Medical Assistant" };
 const MARIA = { name: "Maria Santos", email: `msantos@${DOMAIN}`, title: "Office Manager" };
@@ -52,7 +52,7 @@ const od = (o: Record<string, unknown>) =>
     surface: "web",
     account: "work",
     me: ME,
-    org: { name: "Lakeside Medical Associates", domain: DOMAIN },
+    org: { name: "Harborline Builders", domain: DOMAIN },
     people: [TASHA, MARIA, KEVIN],
     items: odItems(),
     view: { location: "root" },
@@ -69,9 +69,9 @@ const onItem = (item: string, id: string, values: Record<string, string | number
 
 const TODAY = "2026-10-21";
 
-function lakesideTeams(extra: Partial<TeamsDoc>): TeamsDoc {
+function harborlineTeams(extra: Partial<TeamsDoc>): TeamsDoc {
   return {
-    org: "Lakeside Medical Associates",
+    org: "Harborline Builders",
     today: TODAY,
     now: "10:02 AM",
     me: { name: ME.name, title: ME.title, email: ME.email, presence: "Available" },
@@ -90,7 +90,7 @@ function lakesideTeams(extra: Partial<TeamsDoc>): TeamsDoc {
     teams: [
       {
         id: "t-fd",
-        name: "Lakeside Front Desk",
+        name: "Harborline Front Desk",
         color: "#0f6cbd",
         channels: [
           { id: "ch-gen", name: "General", posts: [{ id: "m-g1", from: "p-maria", time: "Mon 8:05 AM", text: "Welcome to the Front Desk team. Shared files are on each channel's Shared tab.", replies: [] }] },
@@ -134,7 +134,7 @@ function winFs(onedrive: WinItem[]): WinRoot[] {
     { name: "Pictures", root: "pictures", folder: true, children: [] },
     { name: "Music", root: "music", folder: true, children: [] },
     { name: "Videos", root: "videos", folder: true, children: [] },
-    { name: "OneDrive", root: "onedrive", label: "OneDrive - Lakeside Medical Associates", folder: true, children: onedrive },
+    { name: "OneDrive", root: "onedrive", label: "OneDrive - Harborline Builders", folder: true, children: onedrive },
     { name: "Local Disk (C:)", root: "drive", folder: true, capacity: "476 GB", free: "289 GB", children: [] },
   ];
 }
@@ -192,7 +192,7 @@ const SIGNIN_PAGES: Record<string, WebPage> = {
     nav: MYACCOUNT_NAV,
     blocks: [
       { t: "h1", text: "Alex Morgan" },
-      { t: "p", text: "amorgan@lakesidemedical.example · Lakeside Medical Associates" },
+      { t: "p", text: "amorgan@harborlinebuilders.example · Harborline Builders" },
     ],
   },
   "mysignins.microsoft.com/activity": {
@@ -220,14 +220,14 @@ export const labsCloudSims: Record<string, SimDefinition[]> = {
       role: "challenge",
       title: "Challenge Lab: Explore OneDrive sync",
       scenario:
-        "Challenge Lab. Do this lesson's challenge on a practice PC at Lakeside Medical Associates: check sync status in File Explorer, create a practice folder and document, keep it on the device and then free up its space, and find it on the web.",
+        "Challenge Lab. Do this lesson's challenge on a practice PC at Harborline Builders: check sync status in File Explorer, create a practice folder and document, keep it on the device and then free up its space, and find it on the web.",
       fileName: "File Explorer",
       minutes: 6,
       initial: od({ surface: "explorer", pc: { name: "LMA-FRONT-02", location: "This PC", paused: null, backup: {} } }),
       tasks: [
         {
           instruction: "Open your OneDrive folder in File Explorer and look at the sync status icons in the Status column.",
-          hint: "In the navigation pane, select OneDrive - Lakeside Medical Associates.",
+          hint: "In the navigation pane, select OneDrive - Harborline Builders.",
           steps: [{ action: { kind: "command", id: "od.exp.nav", value: "onedrive" } }],
         },
         {
@@ -242,7 +242,7 @@ export const labsCloudSims: Record<string, SimDefinition[]> = {
         },
         {
           instruction: "Go back to your OneDrive folder and make LMA Cloud Practice always available on this device.",
-          hint: "Select OneDrive - Lakeside Medical Associates, right-click LMA Cloud Practice › Always keep on this device.",
+          hint: "Select OneDrive - Harborline Builders, right-click LMA Cloud Practice › Always keep on this device.",
           steps: [onItem("new1", "od.keep", {}, "Right-click the LMA Cloud Practice folder.")],
         },
         {
@@ -322,7 +322,7 @@ export const labsCloudSims: Record<string, SimDefinition[]> = {
         "Challenge Lab. School computers can't sign in to Teams, so do this lesson's challenge here: send a chat with an @mention, upload a file to a channel, schedule and join a test meeting after checking your camera and microphone, and blur your background.",
       fileName: "Microsoft Teams",
       minutes: 7,
-      initial: teamsDoc(lakesideTeams({ start: { view: "chat", conv: "c-tasha" } })),
+      initial: teamsDoc(harborlineTeams({ start: { view: "chat", conv: "c-tasha" } })),
       tasks: [
         {
           instruction: "In your chat with Tasha Greene, send a professional message that @mentions her and checks on a patient appointment.",
@@ -331,7 +331,7 @@ export const labsCloudSims: Record<string, SimDefinition[]> = {
         },
         {
           instruction: "Upload “LMA_FileManagementGuide.docx” to the Check-In channel's Shared tab.",
-          hint: "In Chat, under Teams and channels, select Lakeside Front Desk › Check-In. Select the Shared tab › Upload › Files, choose LMA_FileManagementGuide.docx, and select Open.",
+          hint: "In Chat, under Teams and channels, select Harborline Front Desk › Check-In. Select the Shared tab › Upload › Files, choose LMA_FileManagementGuide.docx, and select Open.",
           steps: [{ action: { kind: "command", id: "files.upload", value: "LMA_FileManagementGuide.docx" }, requires: { selection: "files:ch-fd" }, selectHint: "Upload it on the Check-In channel's Shared tab." }],
         },
         {
@@ -369,15 +369,15 @@ export const labsCloudSims: Record<string, SimDefinition[]> = {
       role: "challenge",
       title: "Challenge Lab: Audit your cloud account security",
       scenario:
-        "Challenge Lab. Do steps 1 to 3 of this lesson's challenge on a practice PC at Lakeside: check your sign-in methods and add the Microsoft Authenticator app, review recent sign-ins, and fix risky sharing on three OneDrive files. Write the checklist in step 4 in Word as usual.",
+        "Challenge Lab. Do steps 1 to 3 of this lesson's challenge on a practice PC at Harborline: check your sign-in methods and add the Microsoft Authenticator app, review recent sign-ins, and fix risky sharing on three OneDrive files. Write the checklist in step 4 in Word as usual.",
       fileName: "Windows",
       minutes: 7,
       initial: winDoc({
-        user: { name: ME.name, email: ME.email, org: "Lakeside Medical Associates" },
+        user: { name: ME.name, email: ME.email, org: "Harborline Builders" },
         web: SIGNIN_PAGES,
         fs: winFs([
           W("Staff Phone List.xlsx", { link: "anyone:edit" }),
-          W("Supply Order Log.xlsx", { shared: [{ email: "orders@northwindsupply.example", name: "Northwind Medical Supply", perm: "edit" }] }),
+          W("Supply Order Log.xlsx", { shared: [{ email: "orders@northwindsupply.example", name: "Northwind Building Supply", perm: "edit" }] }),
           W("Holiday Coverage Plan.docx", { shared: [{ email: MARIA.email, name: MARIA.name, perm: "edit" }, { email: `jcole@${DOMAIN}`, name: "Jen Cole", perm: "edit" }] }),
           W("Flu Clinic Flyer.docx"),
         ]),
@@ -402,11 +402,11 @@ export const labsCloudSims: Record<string, SimDefinition[]> = {
         },
         {
           instruction: "In File Explorer › OneDrive, remove the Anyone link from “Staff Phone List.xlsx”.",
-          hint: "Open File Explorer, select OneDrive - Lakeside Medical Associates, right-click Staff Phone List (File Explorer hides the .xlsx extension) › Manage access, then select Remove link.",
+          hint: "Open File Explorer, select OneDrive - Harborline Builders, right-click Staff Phone List (File Explorer hides the .xlsx extension) › Manage access, then select Remove link.",
           steps: [{ action: { kind: "command", id: "share.remove", value: "link" }, requires: { selection: "file:OneDrive/Staff Phone List.xlsx" }, selectHint: "Open Manage access for Staff Phone List.xlsx." }],
         },
         {
-          instruction: "Change Northwind Medical Supply's access to “Supply Order Log.xlsx” from Can edit to Can view.",
+          instruction: "Change Northwind Building Supply's access to “Supply Order Log.xlsx” from Can edit to Can view.",
           hint: "Right-click Supply Order Log.xlsx › Manage access. Change orders@northwindsupply.example to Can view.",
           steps: [{ action: { kind: "command", id: "share.perm", value: "orders@northwindsupply.example:view" }, requires: { selection: "file:OneDrive/Supply Order Log.xlsx" }, selectHint: "Open Manage access for Supply Order Log.xlsx." }],
         },

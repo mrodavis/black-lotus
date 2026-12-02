@@ -30,7 +30,7 @@ sections: [
      blocks: [
        {
          type: "scenario",
-         role: "You present to the board at Lakeside Medical Associates.",
+         role: "You present to the board at Harborline Builders.",
          text: "You give each slide a different transition — one spins, one checkerboards, one flips in three dimensions. The board remembers the effects and not a single figure. Each transition also adds a second and a half, which across forty slides is a minute of watching animation.",
          task: "Use one subtle transition throughout, or none at all.",
        },
@@ -400,7 +400,7 @@ alt: "Final slideshow with transitions applied",
        blocks: [
          {
            type: "scenario",
-           role: "You explain a four-stage process at Lakeside Medical Associates.",
+           role: "You explain a four-stage process at Harborline Builders.",
            text: "All four stages appear at once and the audience reads ahead to stage four while you are still on stage one. Revealing each stage as you reach it keeps everyone with you — which is the one thing animation genuinely does well.",
            task: "Use animation to control when information arrives, and leave it alone otherwise.",
          },
@@ -741,7 +741,7 @@ alt: "Final slideshow with transitions applied",
        blocks: [
          {
            type: "scenario",
-           role: "You build a self-running display for the waiting room at Lakeside Medical Associates.",
+           role: "You build a self-running display for the waiting room at Harborline Builders.",
            text: "You add background music to the first slide. It stops the moment the deck advances, because by default audio belongs to the slide it was inserted on.",
            task: "Configure audio playback so it behaves the way the presentation requires.",
          },
@@ -1009,7 +1009,7 @@ alt: "Final slideshow with transitions applied",
        blocks: [
          {
            type: "scenario",
-           role: "You present a training deck at Lakeside Medical Associates.",
+           role: "You present a training deck at Harborline Builders.",
            text: "Your video plays perfectly at your desk. On the conference room machine the slide shows a black rectangle, because the deck was linked to a file still sitting on your computer, and the guest network cannot reach the online copy either.",
            task: "Embed and optimize media so the deck is genuinely self-contained.",
          },

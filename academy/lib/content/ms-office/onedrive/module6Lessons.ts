@@ -30,7 +30,7 @@ export const onedriveModule6Lessons: Lesson[] = [
         blocks: [
           {
             type: "scenario",
-            role: "You use Teams and OneDrive every day at Lakeside.",
+            role: "You use Teams and OneDrive every day at Harborline.",
             text: "Kevin sent you a billing spreadsheet in a Teams chat last week. Maria posted the updated procedures in the Front Desk channel. And the Monday huddle was recorded. Today you need all three, and you only have OneDrive open.",
             task: "Know where Teams put each file and find it from OneDrive.",
           },
@@ -131,7 +131,7 @@ export const onedriveModule6Lessons: Lesson[] = [
           "Sign in at onedrive.com. In My files, look for a Microsoft Teams Chat Files folder or a Recordings folder. Write down what you find (it is fine if they don't exist yet).",
           "Open Browse files by › Meetings and People. Write one sentence about what each shows for your account.",
           "If Quick access lists any libraries, open one and write down its name.",
-          "Write two sentences: which of your files belong in your OneDrive, and which would belong in a team library if you worked at Lakeside.",
+          "Write two sentences: which of your files belong in your OneDrive, and which would belong in a team library if you worked at Harborline.",
         ],
       },
       { type: "callout", variant: "success", text: "Deliverable: Submit your notes to your instructor or course folder. If you cannot sign in, submit this lesson's practice simulation results page instead." },
@@ -342,7 +342,7 @@ export const onedriveModule6Lessons: Lesson[] = [
             ordered: true,
             items: [
               "In a new document, select File › Save As (or press Ctrl+S).",
-              "Choose OneDrive - Lakeside Medical Associates (or OneDrive - Personal for your own files).",
+              "Choose OneDrive - Harborline Builders (or OneDrive - Personal for your own files).",
               "Pick the folder, type a clear name, and select Save.",
               "AutoSave turns on, and the title bar shows that the file is saved to OneDrive.",
             ],

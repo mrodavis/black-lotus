@@ -171,7 +171,7 @@ const TABLE_STYLE_COLORS: Record<string, string> = {
   "Grid Table 6 Colorful - Accent 1": "#8EAADB",
 };
 
-export const PICTURE_FILES = ["clinic-front-desk.jpg", "lakeside-logo.png", "handwashing-poster.png", "team-photo.jpg", "flu-shot-clinic.jpg", "map-directions.png"];
+export const PICTURE_FILES = ["clinic-front-desk.jpg", "harborline-logo.png", "handwashing-poster.png", "team-photo.jpg", "flu-shot-clinic.jpg", "map-directions.png"];
 
 /**
  * The Ribbon for this document (no shared state between players): its custom

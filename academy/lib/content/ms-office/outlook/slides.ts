@@ -31,7 +31,7 @@ export const outlookSlides: Record<string, { src: string; alt: string }[]> = {
   "module-2/compose-message": [
     { src: "/images/ms-office/outlook/module-2/compose-message/slide-01.jpg", alt: "Title slide: Writing a new message" },
     { src: "/images/ms-office/outlook/module-2/compose-message/slide-02.jpg", alt: "Steps: New mail, recipients, add a subject, write and send" },
-    { src: "/images/ms-office/outlook/module-2/compose-message/slide-03.jpg", alt: "Table: when to use To, Cc and Bcc, with Lakeside examples" },
+    { src: "/images/ms-office/outlook/module-2/compose-message/slide-03.jpg", alt: "Table: when to use To, Cc and Bcc, with Harborline examples" },
     { src: "/images/ms-office/outlook/module-2/compose-message/slide-04.jpg", alt: "Vague subject lines compared with specific, searchable subject lines" },
     { src: "/images/ms-office/outlook/module-2/compose-message/slide-05.jpg", alt: "Four steps to rewrite a vague message into a professional one" },
     { src: "/images/ms-office/outlook/module-2/compose-message/slide-06.jpg", alt: "Cards: @mentions add people to To, high importance on the Options tab, drafts save as you go" },

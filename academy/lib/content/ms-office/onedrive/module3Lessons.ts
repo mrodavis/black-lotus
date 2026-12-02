@@ -31,7 +31,7 @@ export const onedriveModule3Lessons: Lesson[] = [
         blocks: [
           {
             type: "scenario",
-            role: "You handle file requests at the Lakeside front desk.",
+            role: "You handle file requests at the Harborline front desk.",
             text: "Before lunch, Maria wants to edit the flu clinic flyer, Kevin in billing needs to look at (not change) the November staff schedule, the whole office needs the phone list, and Riverside Imaging's scheduler needs a patient's referral packet. Attaching four files to four emails would create four copies. Sharing from OneDrive gives each person the right access to the one real file.",
             task: "Share each file with exactly the access each person needs, and handle the patient file safely.",
           },
@@ -68,10 +68,10 @@ export const onedriveModule3Lessons: Lesson[] = [
           {
             type: "table",
             caption: "Link settings › Share the link with",
-            columns: ["Option", "Who can open the link", "At Lakeside"],
+            columns: ["Option", "Who can open the link", "At Harborline"],
             rows: [
               ["Anyone", "Anyone who has the link, including people outside the organization. No sign-in needed", "Only for public material, like the flu clinic flyer. Never for patient information"],
-              ["People in Lakeside Medical Associates", "Anyone signed in with a Lakeside account", "Internal files the whole office may read"],
+              ["People in Harborline Builders", "Anyone signed in with a Harborline account", "Internal files the whole office may read"],
               ["People with existing access", "Only people who already have access. It doesn't change anyone's permissions", "Pointing a coworker to a file they can already open"],
               ["People you choose", "Only the names or emails you enter", "Anything sensitive, including patient files"],
             ],
@@ -87,16 +87,16 @@ export const onedriveModule3Lessons: Lesson[] = [
             prompt: "Drag each situation to the link setting that fits it best.",
             buckets: [
               { id: "anyone", label: "Anyone (view only, with an expiration date)" },
-              { id: "org", label: "People in Lakeside Medical Associates" },
+              { id: "org", label: "People in Harborline Builders" },
               { id: "choose", label: "People you choose" },
               { id: "existing", label: "People with existing access" },
             ],
             items: [
               { id: "a", text: "The public flu clinic flyer for a community partner's website", bucket: "anyone" },
-              { id: "b", text: "The office phone list every Lakeside employee may read", bucket: "org" },
+              { id: "b", text: "The office phone list every Harborline employee may read", bucket: "org" },
               { id: "c", text: "A patient's referral packet for one scheduler at Riverside Imaging", bucket: "choose" },
               { id: "d", text: "Reminding Maria where a file is that she can already edit", bucket: "existing" },
-              { id: "e", text: "A billing report only Kevin and Dr. Shah should see", bucket: "choose" },
+              { id: "e", text: "A billing report only Kevin and Priya Shah should see", bucket: "choose" },
             ],
             explanation: "Match the link to the smallest group that needs the file. Anyone links are for public material only. Patient information always goes to people you choose.",
           },
@@ -116,7 +116,7 @@ export const onedriveModule3Lessons: Lesson[] = [
             title: "Sending a referral packet to Riverside Imaging",
             task: "Riverside Imaging's scheduler needs to read the referral packet for an upcoming patient appointment.",
             steps: [
-              { move: "Confirm Lakeside shares with Riverside Imaging this way.", why: "Practices share patient information with outside organizations only under agreements and processes they have approved. If you aren't sure, ask your supervisor before sharing." },
+              { move: "Confirm Harborline shares with Riverside Imaging this way.", why: "Practices share patient information with outside organizations only under agreements and processes they have approved. If you aren't sure, ask your supervisor before sharing." },
               { move: "Select the packet and select Share. Type scheduling@riversideimaging.example.", why: "Sharing with the named person means only that person can open the file. OneDrive warns you that the address is outside your organization, which is your cue to double-check it." },
               { move: "Set the permission to Can view.", why: "The scheduler needs to read the packet, not change it. Least access is the rule for patient information." },
               { move: "Add a short message and select Send.", why: "The message tells them what it is without repeating any patient details in the email." },

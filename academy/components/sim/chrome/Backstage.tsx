@@ -49,7 +49,7 @@ export function Backstage({
   const [format, setFormat] = useState(spec.formats[0]);
   const [print, setPrint] = useState<Record<string, SimValue>>({
     copies: 1,
-    printer: "BEOC-Lab-Printer on 14BP",
+    printer: "Academy-Lab-Printer",
     range: app === "PowerPoint" ? "Print All Slides" : app === "Excel" ? "Print Active Sheets" : "Print All Pages",
     pages: "",
     sides: "Print One Sided",
@@ -213,7 +213,7 @@ export function Backstage({
                 <p>Title: Add a title</p>
                 <p>Tags: Add a tag</p>
                 <h3 className="mb-1 mt-3 text-[13px] font-semibold text-gray-900">Related People</h3>
-                <p>Author: BEOC Student</p>
+                <p>Author: Academy Student</p>
               </div>
             </div>
           </section>
@@ -297,7 +297,7 @@ export function Backstage({
                 </label>
               </div>
               <h3 className="mt-2 font-semibold">Printer</h3>
-              <PSelect value={print.printer} onChange={(v) => sel("printer", v)} options={["BEOC-Lab-Printer on 14BP", "Microsoft Print to PDF", "Front Desk HP LaserJet"]} />
+              <PSelect value={print.printer} onChange={(v) => sel("printer", v)} options={["Academy-Lab-Printer", "Microsoft Print to PDF", "Office HP LaserJet"]} />
               <h3 className="mt-2 font-semibold">Settings</h3>
               <PSelect
                 value={print.range}
@@ -413,7 +413,7 @@ export function Backstage({
           <section className="text-[12px]">
             <h2 className="mb-4 text-2xl font-light">Account</h2>
             <p className="font-semibold">User Information</p>
-            <p>BEOC Student · student@beoc.example</p>
+            <p>Academy Student · student@blacklotus.example</p>
             <p className="mt-4 font-semibold">Product Information</p>
             <p>Microsoft 365 (training simulation)</p>
           </section>
@@ -424,7 +424,7 @@ export function Backstage({
             <h2 className="mb-4 text-2xl font-light">{app} Options</h2>
             <div className="flex flex-col gap-2">
               {[
-                ["General", "User name: BEOC Student"],
+                ["General", "User name: Academy Student"],
                 ["Proofing", "Check spelling as you type: On"],
                 ["Save", "AutoRecover every 10 minutes: On"],
               ].map(([h, t]) => (

@@ -1,6 +1,6 @@
 import type { SimDefinition } from "@/types/sim";
 import type { TeamsChat, TeamsDoc } from "@/components/sim/apps/teams/types";
-import { cmd, doc, lakeside, typeAll } from "./lakeside";
+import { cmd, doc, harborline, typeAll } from "./harborline";
 
 /* Module 2: Chat */
 
@@ -38,7 +38,7 @@ export const teamsModule2Sims: Record<string, SimDefinition[]> = {
         "The label printer at check-in is jammed again, Room 3 needs supplies before the afternoon patients, and Maria is waiting for an answer about lunch coverage. Start the right conversations with the right people.",
       fileName: "Microsoft Teams",
       minutes: 5,
-      initial: doc(lakeside()),
+      initial: doc(harborline()),
       tasks: [
         {
           instruction: "Start a new chat with Luis Ortega and send: “Hi Luis, the label printer at check-in is jammed again. Could you take a look?”",
@@ -75,15 +75,15 @@ export const teamsModule2Sims: Record<string, SimDefinition[]> = {
       role: "challenge",
       title: "Challenge Lab: Organize Friday coverage",
       scenario:
-        "Dr. Shah is out Friday afternoon and her patients need to be called and rescheduled. Pull the right people into one conversation, bring in your manager, and send a quick update to the practice administrator. Print or save your results page when you finish.",
+        "Priya Shah is out Friday afternoon and her patients need to be called and rescheduled. Pull the right people into one conversation, bring in your manager, and send a quick update to the practice administrator. Print or save your results page when you finish.",
       fileName: "Microsoft Teams",
       minutes: 5,
-      initial: doc(lakeside()),
+      initial: doc(harborline()),
       tasks: [
         {
-          instruction: "Start a group chat with Omar Haddad and Jen Cole named “Friday Coverage.” Send: “Dr. Shah is out Friday afternoon. Can we split the reschedule calls?”",
+          instruction: "Start a group chat with Omar Haddad and Jen Cole named “Friday Coverage.” Send: “Priya Shah is out Friday afternoon. Can we split the reschedule calls?”",
           hint: "New message › To: Omar Haddad and Jen Cole › down arrow at the far right of To › Group name. Type the message and press Enter.",
-          steps: [typeAll("newchat:p-jen+p-omar", "Group name: Friday Coverage\nDr. Shah is out Friday afternoon. Can we split the reschedule calls?", ["group name: friday coverage", "reschedule calls"])],
+          steps: [typeAll("newchat:p-jen+p-omar", "Group name: Friday Coverage\nPriya Shah is out Friday afternoon. Can we split the reschedule calls?", ["group name: friday coverage", "reschedule calls"])],
         },
         {
           instruction: "Add Maria Santos to the Friday Coverage chat and include all chat history.",
@@ -118,7 +118,7 @@ export const teamsModule2Sims: Record<string, SimDefinition[]> = {
         "Today you need to confirm a shift, send Kevin a short list, claim reschedule calls in the Scheduling channel, warn Maria about a fire alarm test, and tell Tasha a patient is ready, without sharing more patient information than she needs.",
       fileName: "Microsoft Teams",
       minutes: 6,
-      initial: doc(lakeside()),
+      initial: doc(harborline()),
       tasks: [
         {
           instruction: "In your chat with Maria Santos, send “The 12:00 to 1:00 PM check-in shift is covered.” with “12:00 to 1:00 PM” in bold.",
@@ -131,7 +131,7 @@ export const teamsModule2Sims: Record<string, SimDefinition[]> = {
           steps: [typeAll("chat:c-kevin", "Bring these to the billing meeting:\n- Copay log\n- Refund requests", ["billing meeting", "- copay log", "- refund requests"])],
         },
         {
-          instruction: "In the Scheduling channel, reply to Maria's post about Dr. Shah. @mention Omar Haddad: “@Omar Haddad I'll take the 2:00 to 4:00 PM calls.”",
+          instruction: "In the Scheduling channel, reply to Maria's post about Priya Shah. @mention Omar Haddad: “@Omar Haddad I'll take the 2:00 to 4:00 PM calls.”",
           hint: "Front Office › Scheduling. Under Maria's post, select Reply. Type @Om and pick Omar Haddad from the list, type the rest, and press Enter.",
           steps: [typeAll("reply:m-s1", "@Omar Haddad I'll take the 2:00 to 4:00 PM calls.", ["@omar haddad", "2:00 to 4:00"])],
         },
@@ -159,7 +159,7 @@ export const teamsModule2Sims: Record<string, SimDefinition[]> = {
         "Send four clear, professional messages that each do one job. Print or save your results page when you finish.",
       fileName: "Microsoft Teams",
       minutes: 5,
-      initial: doc(lakeside()),
+      initial: doc(harborline()),
       tasks: [
         {
           instruction: "In your chat with Kevin Patel, send “Three copays were collected at check-out today, not at check-in.” with “not at check-in” in bold.",
@@ -197,7 +197,7 @@ export const teamsModule2Sims: Record<string, SimDefinition[]> = {
         "Your chats are filling up. Acknowledge messages without adding clutter, answer the right message, fix a mistake you sent, and keep the important messages where you can find them again.",
       fileName: "Microsoft Teams",
       minutes: 6,
-      initial: doc(busyChats(lakeside())),
+      initial: doc(busyChats(harborline())),
       tasks: [
         {
           instruction: "React to Maria's message about covering the check-in window with a Like.",
@@ -245,7 +245,7 @@ export const teamsModule2Sims: Record<string, SimDefinition[]> = {
         "Work through your chats the way a professional does: acknowledge, answer the right message, fix your own mistake, and flag what you will need later. Print or save your results page when you finish.",
       fileName: "Microsoft Teams",
       minutes: 5,
-      initial: doc(busyChats(lakeside())),
+      initial: doc(busyChats(harborline())),
       tasks: [
         {
           instruction: "React to Tasha's thank-you message with Heart.",
@@ -285,7 +285,7 @@ export const teamsModule2Sims: Record<string, SimDefinition[]> = {
         "Jen Cole, the temporary receptionist, starts today and needs the front desk procedures, and the Holiday Coverage chat is waiting for the draft schedule you saved on your computer. Share the files with the people who need them, then see where Teams keeps them.",
       fileName: "Microsoft Teams",
       minutes: 5,
-      initial: doc(LAB_CHATS(lakeside())),
+      initial: doc(LAB_CHATS(harborline())),
       tasks: [
         {
           instruction: "Start a chat with Jen Cole. Attach “Front Desk Procedures.docx” from your cloud files and send: “Here are the front desk procedures for your first day.”",
@@ -330,7 +330,7 @@ export const teamsModule2Sims: Record<string, SimDefinition[]> = {
         "Share two files and a message with the people who need them, and find where Teams keeps a file you shared in chat. Print or save your results page when you finish.",
       fileName: "Microsoft Teams",
       minutes: 5,
-      initial: doc(LAB_CHATS(lakeside())),
+      initial: doc(LAB_CHATS(harborline())),
       tasks: [
         {
           instruction: "In your chat with Maria Santos, attach “Reminder Call Script.docx” from your cloud files and send: “Here is the updated reminder call script for your review.”",

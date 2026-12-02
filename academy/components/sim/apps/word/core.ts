@@ -75,7 +75,7 @@ export const wordCore: AppCore<WordDoc> = {
       { name: "Fax cover sheet", color: "#70ad47" },
     ],
     recent: [
-      { name: "Referral Letter.docx", location: "OneDrive › Documents › Lakeside", when: "Yesterday" },
+      { name: "Referral Letter.docx", location: "OneDrive › Documents › Harborline", when: "Yesterday" },
       { name: "Patient Intake Form.docx", location: "This PC › Documents", when: "Mon" },
       { name: "Staff Memo - Flu Clinic.docx", location: "OneDrive › Documents", when: "Oct 12" },
       { name: "Billing Policy 2016.doc", location: "This PC › Documents › Policies", when: "Sep 30" },

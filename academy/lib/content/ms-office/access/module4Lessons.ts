@@ -20,7 +20,7 @@ export const accessModule4Lessons: Lesson[] = [
         blocks: [
           {
             type: "scenario",
-            role: "Three staff share the supply database at Lakeside Medical Associates.",
+            role: "Three staff share the supply database at Harborline Builders.",
             text: "They enter records directly into the table. Every field of every record is visible and editable at once, and within a fortnight two rows have been overwritten by someone who tabbed into the wrong line. A form would have shown one record at a time, in a sensible order, with the calculated fields not editable at all.",
             task: "Build a form that makes correct entry the path of least resistance.",
           },
@@ -174,7 +174,7 @@ export const accessModule4Lessons: Lesson[] = [
         blocks: [
           {
             type: "scenario",
-            role: "You produce the quarterly supply report at Lakeside Medical Associates.",
+            role: "You produce the quarterly supply report at Harborline Builders.",
             text: "Your first attempt is 340 rows in entry order across eleven pages, with column headings only on page one. It contains every fact the manager asked for and answers none of her questions, because nothing is organized and pages two onward are unlabeled columns of numbers.",
             task: "Use grouping, sorting, and totals to turn a list into something someone can use.",
           },

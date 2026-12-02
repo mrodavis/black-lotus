@@ -27,7 +27,7 @@ LESSON 1 – USING WORD FOR THE WEB (slug kept from "Word Online")
        blocks: [
          {
            type: "scenario",
-           role: "You are covering reception at Lakeside Medical Associates.",
+           role: "You are covering reception at Harborline Builders.",
            text: "You need to fix a typo in a handout while working at a shared workstation that does not have Office installed. Word for the web opens the file in a browser and the fix takes forty seconds. Later you try to run a mail merge in the same browser tab and find the command does not exist.",
            task: "Know what the browser version does well and where you need the desktop app.",
          },
@@ -249,8 +249,8 @@ LESSON 2 – CO-AUTHORING IN WORD
        blocks: [
          {
            type: "scenario",
-           role: "You are revising the intake form with a nurse manager at Lakeside Medical Associates.",
-           text: "Emailing versions back and forth produces 'Intake Form v3 FINAL (JM edits) revised.docx' and a genuine question about which copy is current. Two of the three changes made on Tuesday are in a file nobody opens again.",
+           role: "You are revising the job intake form with the office manager at Harborline Builders.",
+           text: "Emailing versions back and forth produces 'Job Intake Form v3 FINAL (JM edits) revised.docx' and a genuine question about which copy is current. Two of the three changes made on Tuesday are in a file nobody opens again.",
            task: "Work in one shared document so there is only ever one current version.",
          },
          {
@@ -447,8 +447,8 @@ LESSON 3 – RESEARCHING AND CITING SOURCES
        blocks: [
          {
            type: "scenario",
-           role: "You are drafting a patient education handout at Lakeside Medical Associates.",
-           text: "The handout says that a reading of 130/80 or higher is considered high blood pressure for most adults, and that home readings can be more reliable than a single office reading. Your supervisor asks where each claim came from. A browser search returns dozens of pages, and they range from a medical journal to a blog selling supplements.",
+           role: "You are drafting a customer safety handout at Harborline Builders.",
+           text: "The handout says that carbon monoxide alarms belong on every level of the home and outside sleeping areas, and that alarms wear out and need to be replaced on the manufacturer's schedule. Your supervisor asks where each claim came from. A browser search returns dozens of pages, and they range from a fire-safety organization to a blog selling alarms.",
            task: "Choose sources you can defend, then cite them so every claim in the handout can be traced.",
          },
          {
@@ -477,14 +477,14 @@ LESSON 3 – RESEARCHING AND CITING SOURCES
       blocks: [
         {
           type: "paragraph",
-          text: "A citation makes a claim traceable; it does not make it correct. Before a source goes into a document, ask four questions about it. A source that fails any of them needs a second look, and for health information that patients will rely on, the bar is high.",
+          text: "A citation makes a claim traceable; it does not make it correct. Before a source goes into a document, ask four questions about it. A source that fails any of them needs a second look, and for safety information that customers will rely on, the bar is high.",
         },
         {
           type: "table",
           caption: "Four questions for any source",
           columns: ["Question", "Look for", "Warning signs"],
           rows: [
-            ["Who published it?", "A named author or organization with relevant expertise: a medical school, a government health agency, a peer-reviewed journal", "No author or organization, or a seller of the product being discussed"],
+            ["Who published it?", "A named author or organization with relevant expertise: a government safety agency, a fire-safety or standards organization, the manufacturer's official instructions", "No author or organization, or a seller of the product being discussed"],
             ["When?", "A publication or review date recent enough for the topic", "No date, or guidance old enough to have been replaced"],
             ["What is the evidence?", "References to studies or data, and claims that match other reliable sources", "Promises of a cure, \"one simple trick,\" or claims nobody else makes"],
             ["Why does it exist?", "To inform or educate", "To sell, persuade, or collect your information"],
@@ -493,19 +493,19 @@ LESSON 3 – RESEARCHING AND CITING SOURCES
         {
           type: "worked-example",
           title: "Choosing between three search results",
-          task: "Find a source for the sentence about home blood pressure readings in the handout.",
+          task: "Find a source for the sentence about where carbon monoxide alarms belong.",
           steps: [
             {
               move: "Open each result and find the publisher and the date before you read the content.",
               why: "Who wrote something and when tells you how much weight it can carry. Reading first and checking later makes it easy to talk yourself into a source because it says what you hoped.",
             },
             {
-              move: "Keep the journal article: a named author, a 2024 review in a health journal, with references to studies.",
-              why: "It passes all four questions. A review article summarizes many studies, which is exactly the kind of support a general claim needs.",
+              move: "Keep the fire-safety organization's fact sheet: a named organization, reviewed in 2024, that points to the safety codes it is based on.",
+              why: "It passes all four questions. An organization that writes safety guidance and names its sources is exactly the kind of support a safety claim needs.",
             },
             {
-              move: "Skip the blog post promising to cure high blood pressure in seven days.",
-              why: "It fails on evidence and purpose: it sells a product and makes a claim no clinical source supports. Citing it would make the whole handout look careless.",
+              move: "Skip the blog post promising its alarm never needs replacing.",
+              why: "It fails on evidence and purpose: it sells a product and makes a claim no safety organization supports. Citing it would make the whole handout look careless.",
             },
             {
               move: "Write down what Word will need: author, title, year, and the website or journal name.",
@@ -513,12 +513,12 @@ LESSON 3 – RESEARCHING AND CITING SOURCES
             },
           ],
           result: "One defensible source per claim, with the details Word needs already in hand.",
-          takeaway: "Check who and when before what. Then have clinical staff review any claim about care before the handout goes to patients.",
+          takeaway: "Check who and when before what. Then have a project manager check any safety claim before the handout goes to customers.",
         },
         {
           type: "callout",
           variant: "info",
-          text: "If your school or employer's Microsoft 365 account includes Copilot, a Copilot button appears in the corner of your Word document. Copilot in Word can summarize a long document you have open or answer questions about it, which can speed up reading a source. It works within Word and your Microsoft 365 content, so it does not replace searching for sources, and its answers still need checking: confirm every fact in the original source and cite that source. If you do not see Copilot, your account does not include it or your organization has not turned it on. Never paste patient information into an AI tool your employer has not approved for it.",
+          text: "If your school or employer's Microsoft 365 account includes Copilot, a Copilot button appears in the corner of your Word document. Copilot in Word can summarize a long document you have open or answer questions about it, which can speed up reading a source. It works within Word and your Microsoft 365 content, so it does not replace searching for sources, and its answers still need checking: confirm every fact in the original source and cite that source. If you do not see Copilot, your account does not include it or your organization has not turned it on. Never paste customer information into an AI tool your employer has not approved for it.",
         },
       ],
     },
@@ -555,7 +555,7 @@ LESSON 3 – RESEARCHING AND CITING SOURCES
         {
           type: "image",
           src: "/images/word/citations/citations_create_source.png",
-          alt: "Create Source dialog filled in for a Web site source by Northshore Heart Health Council, 2025",
+          alt: "Create Source dialog filled in for a Web site source by Northshore Realty Council, 2025",
           caption: "Insert Citation > Add New Source opens the Create Source dialog.",
         },
         {
@@ -627,7 +627,7 @@ LESSON 3 – RESEARCHING AND CITING SOURCES
         {
           type: "callout",
           variant: "warning",
-          text: "Two cautions. In health writing a synonym can change the meaning: \"chronic\" and \"long-lasting\" are close, but \"hypertension\" and \"stress\" are not, so check each replacement. And swapping a source's words for synonyms is not paraphrasing. Quote a source's exact words in quotation marks, or restate the idea fully in your own words, and cite it either way.",
+          text: "Two cautions. In technical writing a synonym can change the meaning: \"waterproof\" and \"water-resistant\" sound close but promise very different things, so check each replacement. And swapping a source's words for synonyms is not paraphrasing. Quote a source's exact words in quotation marks, or restate the idea fully in your own words, and cite it either way.",
         },
       ],
     },
@@ -721,8 +721,8 @@ LESSON 4 – DICTATION & VOICE FEATURES
        blocks: [
          {
            type: "scenario",
-           role: "You are writing up notes at the front desk of Lakeside Medical Associates.",
-           text: "Dictation would let you produce the summary in a third of the time. The front desk is also within earshot of the waiting room, and the summary contains a patient's name and reason for visit.",
+           role: "You are writing up job notes in the office at Harborline Builders.",
+           text: "Dictation would let you produce the summary in a third of the time. The office is open to the customer pickup counter, and the summary contains a customer's name, address and alarm code.",
            task: "Use dictation where it genuinely helps, and recognize where speaking aloud is the wrong choice.",
          },
          {
@@ -736,7 +736,7 @@ LESSON 4 – DICTATION & VOICE FEATURES
          {
            type: "callout",
            variant: "warning",
-           text: "Two cautions in a clinical setting. First, dictation is audible: never dictate patient information anywhere it can be overheard, which rules out most reception areas. Second, speech recognition makes confident errors, and clinical terms and drug names are exactly where it errs most. Always read dictated text before saving or sending it.",
+           text: "Two cautions. First, dictation is audible: never dictate customer information anywhere it can be overheard, which rules out most front counters. Second, speech recognition makes confident errors, and trade terms, product names and numbers are exactly where it errs most. Always read dictated text before saving or sending it.",
          },
        ],
      },
@@ -907,13 +907,13 @@ LESSON 5 – ACCESSIBILITY FEATURES
        blocks: [
          {
            type: "scenario",
-           role: "You produce patient materials at Lakeside Medical Associates.",
-           text: "A patient with low vision requests the new patient handbook in a format their screen reader can use. You send the .docx. Their software reports 'image' fourteen times with no descriptions, finds no headings to navigate by, and reads a table as one continuous run of words. The document is technically delivered and practically unusable.",
+           role: "You produce customer materials at Harborline Builders.",
+           text: "A customer with low vision requests the new customer guide in a format their screen reader can use. You send the .docx. Their software reports 'image' fourteen times with no descriptions, finds no headings to navigate by, and reads a table as one continuous run of words. The document is technically delivered and practically unusable.",
            task: "Build accessibility in as you write, rather than retrofitting it under time pressure.",
          },
          {
            type: "paragraph",
-           text: "For an organization providing healthcare services, this is also a legal matter. Section 504 of the Rehabilitation Act and the Americans with Disabilities Act require that people with disabilities have meaningful access to services and information. A document that cannot be read by assistive technology is a barrier to access.",
+           text: "Many organizations also have legal obligations here: the Americans with Disabilities Act and related laws require meaningful access to services and information for people with disabilities. A document that cannot be read by assistive technology is a barrier to access, and a lost customer.",
          },
          {
            type: "paragraph",
@@ -958,14 +958,14 @@ LESSON 5 – ACCESSIBILITY FEATURES
          {
            type: "worked-example",
            title: "Writing alt text that is actually useful",
-           task: "Describe a bar chart showing appointment volume by month in a patient handbook.",
+           task: "Describe a bar chart showing jobs completed by month in a customer guide.",
            steps: [
              {
                move: "Ask what the image is doing in the document.",
                why: "Alt text conveys purpose, not appearance. 'Bar chart with blue bars' describes pixels. The reader needs the information the chart carries, which is why the answer depends on why you put it there.",
              },
              {
-               move: "State the finding: 'Bar chart showing appointment volume rising from 320 in January to 480 in June.'",
+               move: "State the finding: 'Bar chart showing jobs completed rising from 32 in January to 48 in June.'",
                why: "A sighted reader takes the trend from the chart in a second. Alt text should deliver that same trend, not force the reader to reconstruct it from a description of the axes.",
              },
              {

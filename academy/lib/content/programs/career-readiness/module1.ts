@@ -193,7 +193,7 @@ export const cr1: Lesson[] = [
           },
           {
             type: "paragraph",
-            text: "Every employer in the U.S. has to complete a Form I-9 for new hires, which checks identity and permission to work. You show either one document from List A, or one document from List B plus one from List C. The documents have to be originals and generally unexpired, and you show them within three business days of your first day of work.",
+            text: "Every employer in the U.S. has to complete a Form I-9 for new hires, which checks identity and permission to work. You show either one document from List A, or one document from List B plus one from List C. The documents have to be originals and generally unexpired, and you show them within three business days of your first day of work. If a document was lost, stolen or damaged, a receipt showing you applied for the replacement is accepted for 90 days. That rule doesn't cover an ID that simply expired.",
           },
           {
             type: "table",
@@ -510,7 +510,7 @@ export const cr2: Lesson[] = [
             items: [
               { id: "1", text: "The employer asks for your I-9 documents after hiring you", bucket: "ok" },
               { id: "2", text: "A \"recruiter\" wants $300 for a training kit before you start", bucket: "flag" },
-              { id: "3", text: "The foreman asks if you have your own boots and hard hat", bucket: "ok" },
+              { id: "3", text: "The foreman asks if you have your own work boots", bucket: "ok" },
               { id: "4", text: "They mail you a check and ask you to send part of it back", bucket: "flag" },
               { id: "5", text: "They ask for your SSN in a text before any interview", bucket: "flag" },
               { id: "6", text: "The office asks you to come in and fill out an application", bucket: "ok" },

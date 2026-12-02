@@ -25,7 +25,7 @@ export const powerpointModule1Lessons: Lesson[] = [
        blocks: [
          {
            type: "scenario",
-           role: "You prepare the monthly all-staff briefing at Lakeside Medical Associates.",
+           role: "You prepare the monthly all-staff briefing at Harborline Builders.",
            text: "Your first deck has fourteen slides carrying every word you plan to say. During the meeting the room reads ahead, stops listening, and you end up reading your own slides aloud to people who finished them a minute ago.",
            task: "Learn the tool, and learn what belongs on a slide versus what belongs in your mouth.",
          },
@@ -415,7 +415,7 @@ export const powerpointModule1Lessons: Lesson[] = [
        blocks: [
          {
            type: "scenario",
-           role: "You present at the quarterly staff meeting at Lakeside Medical Associates.",
+           role: "You present at the quarterly staff meeting at Harborline Builders.",
            text: "Your deck is on your desk computer. The meeting is in the conference room, on a different machine, and the guest network is refusing connections. You have four minutes and thirty people waiting.",
            task: "Store the deck so it is reachable from anywhere, and carry a fallback for when the network is not.",
          },
@@ -603,9 +603,9 @@ export const powerpointModule1Lessons: Lesson[] = [
        blocks: [
          {
            type: "scenario",
-           role: "You produce recurring briefings at Lakeside Medical Associates.",
+           role: "You produce recurring briefings at Harborline Builders.",
            text: "Every month you rebuild the same deck: the same title arrangement, the same colors, the same closing slide. Twenty minutes each time, spent re-making decisions you already made in January — and the decks still do not quite match each other.",
-           task: "Build the practice's design once as a template, then start every deck from it.",
+           task: "Build the company's design once as a template, then start every deck from it.",
          },
          {
            type: "paragraph",
@@ -854,7 +854,7 @@ sections: [
      blocks: [
        {
          type: "scenario",
-         role: "You distribute the orientation deck at Lakeside Medical Associates.",
+         role: "You distribute the orientation deck at Harborline Builders.",
          text: "You email the .pptx to twelve new hires. Three cannot open it, two see substituted fonts that break every slide layout, and one edits it and forwards their version to the rest.",
          task: "Match the distribution format to what recipients actually need to do with it.",
        },
@@ -1175,7 +1175,7 @@ sections: [
        blocks: [
          {
            type: "scenario",
-           role: "You build a twenty-slide orientation deck at Lakeside Medical Associates.",
+           role: "You build a twenty-slide orientation deck at Harborline Builders.",
            text: "You add text boxes wherever you need them rather than using layouts. Your titles land at slightly different heights on almost every slide. Watching the deck, the title jitters up and down from slide to slide, and the whole thing feels amateurish for reasons nobody can name.",
            task: "Use layouts and placeholders so alignment is structural rather than something you re-achieve each time.",
          },

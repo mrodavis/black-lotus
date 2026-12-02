@@ -46,7 +46,7 @@ export const modernOfficeModules: ModernOfficeModule[] = [
       "How to specify a workstation from the job it must do, within a budget",
     ],
     scenario:
-      "Before you can reason about where computing happens in the cloud, you need a clear picture of where it happens on the machine in front of you. The cloud is not magic — it is somebody else's computers, in a building, running the same components sitting on your desk. Lakeside is also replacing four workstations at $900 each, and someone has to specify them.",
+      "Before you can reason about where computing happens in the cloud, you need a clear picture of where it happens on the machine in front of you. The cloud is not magic — it is somebody else's computers, in a building, running the same components sitting on your desk. Harborline is also replacing four workstations at $900 each, and someone has to specify them.",
   },
   {
     moduleNumber: 2,
@@ -65,7 +65,7 @@ export const modernOfficeModules: ModernOfficeModule[] = [
       "The shared responsibility model, and why data is always the customer's responsibility",
     ],
     scenario:
-      "Lakeside owns a server in a closet. It needs replacing, its backups have not been tested in a year, and its failure stops the practice working. A vendor proposes moving everything to the cloud, and three other vendors all describe their products as 'cloud-based' while meaning three quite different things.",
+      "Harborline owns a server in a closet. It needs replacing, its backups have not been tested in a year, and its failure stops the practice working. A vendor proposes moving everything to the cloud, and three other vendors all describe their products as 'cloud-based' while meaning three quite different things.",
   },
   {
     moduleNumber: 3,
@@ -84,7 +84,7 @@ export const modernOfficeModules: ModernOfficeModule[] = [
       "A file naming convention that sorts and searches correctly",
     ],
     scenario:
-      "The shared drive at Lakeside holds 1,400 files across four levels of folders, with names like 'letter final v2.docx' and 'letter FINAL USE THIS.docx'. Nobody can find anything, so people save new copies instead of searching — which makes it worse every week.",
+      "The shared drive at Harborline holds 1,400 files across four levels of folders, with names like 'letter final v2.docx' and 'letter FINAL USE THIS.docx'. Nobody can find anything, so people save new copies instead of searching — which makes it worse every week.",
   },
   {
     moduleNumber: 4,
@@ -103,7 +103,7 @@ export const modernOfficeModules: ModernOfficeModule[] = [
       "How to audit and revoke access when it is no longer needed",
     ],
     scenario:
-      "Eighteen months ago someone at Lakeside shared a folder as 'anyone with the link can edit' so a temporary contractor could deliver a file. The contractor left a year ago, the link still works, it has been forwarded twice, and the folder now contains staff records nobody considered when the link was created.",
+      "Eighteen months ago someone at Harborline shared a folder as 'anyone with the link can edit' so a temporary contractor could deliver a file. The contractor left a year ago, the link still works, it has been forwarded twice, and the folder now contains staff records nobody considered when the link was created.",
   },
   {
     moduleNumber: 5,
@@ -141,7 +141,7 @@ export const modernOfficeModules: ModernOfficeModule[] = [
       "What happens to a prompt after you submit it, and what must never be put in one",
     ],
     scenario:
-      "A scheduling vendor tells Lakeside its product is 'AI-powered.' That could mean a language model, a statistical predictor, or a set of if-then rules written in 2015 — all marketed identically, all carrying different risks. Meanwhile a colleague has been pasting draft letters containing patient names into a free AI assistant to improve the wording.",
+      "A scheduling vendor tells Harborline its product is 'AI-powered.' That could mean a language model, a statistical predictor, or a set of if-then rules written in 2015 — all marketed identically, all carrying different risks. Meanwhile a colleague has been pasting draft letters containing patient names into a free AI assistant to improve the wording.",
   },
   {
     moduleNumber: 7,

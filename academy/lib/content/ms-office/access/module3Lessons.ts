@@ -20,8 +20,8 @@ export const accessModule3Lessons: Lesson[] = [
         blocks: [
           {
             type: "scenario",
-            role: "You answer questions from the practice manager at Lakeside Medical Associates.",
-            text: "'Which supplies are below reorder level?' 'Which patients saw Dr. Okafor last month?' 'What did we spend by category?' Each is a question about data you already hold. Scrolling the tables to answer them by eye is slow and gets a different answer each time.",
+            role: "You answer questions from the practice manager at Harborline Builders.",
+            text: "'Which supplies are below reorder level?' 'Which patients saw Denise Okafor last month?' 'What did we spend by category?' Each is a question about data you already hold. Scrolling the tables to answer them by eye is slow and gets a different answer each time.",
             task: "Build queries that answer a question correctly every time they run.",
           },
           {
@@ -196,7 +196,7 @@ ORDER BY Category ASC;`,
         blocks: [
           {
             type: "scenario",
-            role: "You maintain the supply database at Lakeside Medical Associates.",
+            role: "You maintain the supply database at Harborline Builders.",
             text: "Someone added a TotalCost column to the table and typed the values in. A unit price changes. The quantity changes. TotalCost does not, because it is a number someone typed six weeks ago. The table now contradicts itself, and nothing on screen indicates it.",
             task: "Compute derived values in queries so they cannot go stale.",
           },

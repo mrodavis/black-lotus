@@ -25,7 +25,7 @@ export const outlookModule4Lessons: Lesson[] = [
         blocks: [
           {
             type: "scenario",
-            role: "You keep the Lakeside Medical Associates front desk calendar.",
+            role: "You keep the Harborline Builders front desk calendar.",
             text: "Coworkers check your calendar before they ask you to cover a phone line or help with a patient. Last week a supply delivery moved and nobody updated the calendar, so the delivery driver waited at a locked back door for twenty minutes.",
             task: "Learn to keep the calendar accurate: the right view for the question, events with useful details, and quick updates when something changes.",
           },
@@ -106,7 +106,7 @@ export const outlookModule4Lessons: Lesson[] = [
             title: "Pick the view",
             prompt: "Match each question to the calendar view that answers it fastest.",
             items: [
-              { id: "v1", text: "Day", match: "What does Dr. Patel's afternoon look like, hour by hour?" },
+              { id: "v1", text: "Day", match: "What does Raj Patel's afternoon look like, hour by hour?" },
               { id: "v2", text: "Work week", match: "Which weekday this week has the fewest meetings?" },
               { id: "v3", text: "Week", match: "Is anything scheduled for Saturday's flu clinic?" },
               { id: "v4", text: "Month", match: "Which days are staff out later this month?" },
@@ -120,7 +120,7 @@ export const outlookModule4Lessons: Lesson[] = [
             steps: [
               { move: "Switch to Month view.", why: "Saturday's flu clinic and Friday's time off are easier to see across the whole month." },
               { move: "Create \"Flu clinic setup\" on Saturday, 7:00 to 8:00 AM, Front lobby, reminder 1 day before.", why: "A reminder the day before gives time to gather supplies." },
-              { move: "Add an all-day \"Dr. Hill out of office\" event on Friday that shows as Out of office.", why: "Coworkers checking the calendar see the day is blocked." },
+              { move: "Add an all-day \"Tom Hill out of office\" event on Friday that shows as Out of office.", why: "Coworkers checking the calendar see the day is blocked." },
               { move: "Drag the supply delivery to 1:00 PM.", why: "The calendar now matches the new delivery time." },
               { move: "Delete the postponed lunch and learn.", why: "An event that isn't happening only causes confusion." },
             ],
@@ -217,8 +217,8 @@ export const outlookModule4Lessons: Lesson[] = [
         blocks: [
           {
             type: "scenario",
-            role: "You are the Lakeside front desk coordinator.",
-            text: "Three invitations are waiting: a required safety training from Denise, a vendor lunch you may not be able to attend, and a billing review that lands in the middle of your front desk shift. Dr. Patel also wants a short flu clinic planning meeting with Denise on Thursday afternoon.",
+            role: "You are the Harborline front desk coordinator.",
+            text: "Three invitations are waiting: a required safety training from Denise, a vendor lunch you may not be able to attend, and a billing review that lands in the middle of your front desk shift. Raj Patel also wants a short flu clinic planning meeting with Denise on Thursday afternoon.",
             task: "Answer each invitation in a way that helps the organizer plan, then book the planning meeting at a time that works for everyone.",
           },
           {
@@ -279,7 +279,7 @@ export const outlookModule4Lessons: Lesson[] = [
           {
             type: "image",
             src: `${IMG}/scheduling-assistant.png`,
-            alt: "The Scheduling Assistant in new Outlook showing free and busy rows for Taylor Brooks, Dr. Anita Patel and Denise Carter on Thursday, with 3:00 to 3:30 PM open for everyone",
+            alt: "The Scheduling Assistant in new Outlook showing free and busy rows for Taylor Brooks, Anita Patel and Denise Carter on Thursday, with 3:00 to 3:30 PM open for everyone",
             caption: "Busy time is shaded. Look for a column where everyone is free.",
           },
           {
@@ -383,7 +383,7 @@ export const outlookModule4Lessons: Lesson[] = [
         blocks: [
           {
             type: "scenario",
-            role: "You organize meetings for the Lakeside front desk team.",
+            role: "You organize meetings for the Harborline front desk team.",
             text: "Starting next week, Denise wants a 15-minute huddle every Monday morning before the doors open. Keisha works from home on Tuesdays and needs to join your check-in online. The kiosk vendor just canceled Wednesday's demo.",
             task: "Set up the weekly huddle once, add a Teams link where it's needed, and cancel the demo so everyone knows.",
           },
@@ -547,9 +547,9 @@ export const outlookModule4Lessons: Lesson[] = [
         blocks: [
           {
             type: "scenario",
-            role: "You are the Lakeside front desk coordinator.",
-            text: "Omar covers the front desk when you're away and needs to know where you are. Denise manages your meetings while you're at a training. Dr. Patel shared her calendar so you can book around her clinic hours. The billing service you call every Thursday is three hours behind you.",
-            task: "Give each person exactly the access they need, open Dr. Patel's calendar, and show the billing service's time next to yours.",
+            role: "You are the Harborline front desk coordinator.",
+            text: "Omar covers the front desk when you're away and needs to know where you are. Denise manages your meetings while you're at a training. Raj Patel shared her calendar so you can book around her clinic hours. The billing service you call every Thursday is three hours behind you.",
+            task: "Give each person exactly the access they need, open Raj Patel's calendar, and show the billing service's time next to yours.",
           },
           {
             type: "paragraph",
@@ -678,7 +678,7 @@ export const outlookModule4Lessons: Lesson[] = [
         type: "list",
         ordered: true,
         items: [
-          "Write a short sharing plan for the Lakeside front desk: list three people from this module (for example Omar, Denise and Priya), the permission you would give each, and one sentence explaining why.",
+          "Write a short sharing plan for the Harborline front desk: list three people from this module (for example Omar, Denise and Priya), the permission you would give each, and one sentence explaining why.",
           "In your own Outlook (new Outlook or Outlook on the web), share your calendar with a classmate at Can view titles and locations and add a second time zone with a label. Take a screenshot of the calendar showing both time zones.",
           "On a school computer, do this in the Challenge Lab below instead of your own mailbox.",
         ],

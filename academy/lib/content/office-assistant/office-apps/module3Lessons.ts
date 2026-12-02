@@ -55,7 +55,7 @@ export const module3Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "Your first week at Lakeside Medical Associates includes a request from the office manager: 'Can you pull up the supply tracker, find the entry for exam gloves, and tell me how many boxes we have in stock?' The file she gives you is an Excel workbook with six worksheet tabs and over 300 rows of data. If you do not know how to navigate Excel's interface or use its keyboard shortcuts to jump around a large spreadsheet, this simple task could take embarrassing minutes. This lesson gets you comfortable in Excel before you are thrown into a real spreadsheet under pressure.",
+            text: "Your first week at Harborline Builders includes a request from the office manager: 'Can you pull up the supply tracker, find the entry for exam gloves, and tell me how many boxes we have in stock?' The file she gives you is an Excel workbook with six worksheet tabs and over 300 rows of data. If you do not know how to navigate Excel's interface or use its keyboard shortcuts to jump around a large spreadsheet, this simple task could take embarrassing minutes. This lesson gets you comfortable in Excel before you are thrown into a real spreadsheet under pressure.",
           },
         ],
       },
@@ -72,7 +72,7 @@ export const module3Lessons: Lesson[] = [
               "The Ribbon in Excel is organized into Home, Insert, Page Layout, Formulas, Data, Review, and View tabs — similar to Word's Ribbon but with Excel-specific command groups. The Formulas tab is particularly important and contains all of Excel's function categories. The Data tab is where you will find sorting, filtering, and data validation tools that are essential for managing lists and trackers.",
               "The Name Box is the small field at the far left of the formula bar that displays the address of the currently selected cell (e.g., A1, B12, or a range like A1:D10). You can type a cell address or range name directly into the Name Box and press Enter to navigate there instantly — this is the fastest way to jump to a specific cell in a large spreadsheet without scrolling.",
               "The Formula Bar is the wide field to the right of the Name Box that displays the content of the currently selected cell — either the value you see in the cell, or the full formula behind a calculated result. When you click a cell that shows '1,245' and the formula bar shows '=SUM(B2:B25)', you know the cell contains a formula, not a manually typed number. Always check the formula bar before editing a cell to confirm whether it contains a formula or static data.",
-              "Sheet tabs at the bottom of the Excel window represent individual worksheets within the same workbook file — a workbook can contain many sheets, each acting as a separate data table or view. Right-click a sheet tab to rename it, change its color, move it, copy it, or delete it. For a supply tracker at Lakeside Medical Associates, you might have tabs named 'Medical Supplies,' 'Office Supplies,' 'Cleaning Supplies,' and 'Summary.'",
+              "Sheet tabs at the bottom of the Excel window represent individual worksheets within the same workbook file — a workbook can contain many sheets, each acting as a separate data table or view. Right-click a sheet tab to rename it, change its color, move it, copy it, or delete it. For a supply tracker at Harborline Builders, you might have tabs named 'Medical Supplies,' 'Office Supplies,' 'Cleaning Supplies,' and 'Summary.'",
               "Column headers run across the top of the grid as letters (A, B, C … Z, AA, AB…) and row headers run down the left side as numbers (1, 2, 3…). Every cell is identified by its column letter and row number — the cell where column B meets row 7 is cell B7. Ranges are identified by the top-left and bottom-right cells separated by a colon — B2:D10 is the rectangular range from column B row 2 to column D row 10.",
             ],
           },
@@ -107,7 +107,7 @@ export const module3Lessons: Lesson[] = [
             type: "list",
             items: [
               "The .xlsx format is Excel's default and should be used for all working spreadsheets — it supports all formulas, formatting, multiple sheets, PivotTables, charts, and data validation. Always save your working files as .xlsx unless there is a specific reason to use another format. The older .xls format (Excel 97-2003) is rarely needed and should be avoided unless you are sharing with someone using an extremely outdated version of Excel.",
-              "The .csv (Comma-Separated Values) format is a plain text file containing only the data from one worksheet — no formatting, no formulas (values only), no multiple sheets. CSV files are the universal data exchange format used to import/export data between different software systems. If Lakeside Medical Associates needs to import patient data into a practice management system, that system will likely accept a .csv file. Saving as .csv strips all formatting and formulas, so always keep an .xlsx backup.",
+              "The .csv (Comma-Separated Values) format is a plain text file containing only the data from one worksheet — no formatting, no formulas (values only), no multiple sheets. CSV files are the universal data exchange format used to import/export data between different software systems. If Harborline Builders needs to import patient data into a practice management system, that system will likely accept a .csv file. Saving as .csv strips all formatting and formulas, so always keep an .xlsx backup.",
               "PDF format for Excel is used when you need to share a spreadsheet as a read-only, visually fixed document — for example, emailing a monthly expense report to a physician who does not need to edit the data. Use File > Export > Create PDF/XPS. In the export dialog, you can choose to export the active sheet, the entire workbook, or a specific print area.",
               "AutoSave (when using OneDrive or SharePoint) saves your file continuously in real time — the AutoSave toggle appears in the upper-left corner. Excel also has AutoRecover (File > Options > Save) that saves a backup every 10 minutes by default for locally saved files. Always save manually with Ctrl+S after major data entry sessions regardless of AutoSave status — it is a habit that protects your work.",
             ],
@@ -131,7 +131,7 @@ export const module3Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "Excel spreadsheets at Lakeside Medical Associates may contain patient data (appointment counts, billing totals, provider caseloads) that is subject to HIPAA protections. Never email a spreadsheet containing identifiable patient information to an unencrypted external email address. Never save spreadsheets with patient data to a personal cloud drive (Google Drive, Dropbox, personal OneDrive). Use only the practice's approved network storage. If you accidentally save a file containing patient data to an incorrect location, report it to your supervisor immediately — do not attempt to quietly move and delete it on your own, as a breach may have already occurred that requires formal reporting.",
+            text: "Excel spreadsheets at Harborline Builders may contain patient data (appointment counts, billing totals, provider caseloads) that is subject to HIPAA protections. Never email a spreadsheet containing identifiable patient information to an unencrypted external email address. Never save spreadsheets with patient data to a personal cloud drive (Google Drive, Dropbox, personal OneDrive). Use only the company's approved network storage. If you accidentally save a file containing patient data to an incorrect location, report it to your supervisor immediately — do not attempt to quietly move and delete it on your own, as a breach may have already occurred that requires formal reporting.",
           },
         ],
       },
@@ -165,7 +165,7 @@ export const module3Lessons: Lesson[] = [
     challenge: [
       {
         type: "paragraph",
-        text: "Explore the Excel interface hands-on by building and navigating a small practice spreadsheet for Lakeside Medical Associates. This orientation challenge builds familiarity with every major interface element before you start entering real data.",
+        text: "Explore the Excel interface hands-on by building and navigating a small practice spreadsheet for Harborline Builders. This orientation challenge builds familiarity with every major interface element before you start entering real data.",
       },
       {
         type: "list",
@@ -175,7 +175,7 @@ export const module3Lessons: Lesson[] = [
           "On the Medical Supplies sheet, type column headers in row 1: Item, Category, Quantity, Unit Cost, Total Cost, Reorder Level, Status. In the Name Box, type A1 and press Enter to confirm navigation. Then use Ctrl+End to find where your data ends after entering 5 rows of sample data.",
           "Freeze the header row (row 1) on the Medical Supplies sheet using View > Freeze Panes. Scroll down beyond row 1 to confirm the header stays visible. Then unfreeze and re-freeze using cell B2 as the selected cell to freeze both the header row and the first column simultaneously.",
           "Use Ctrl+F to search for a specific item you entered (e.g., 'Gloves'). Navigate to the cell using the Find dialog. Then use the Name Box to navigate directly to cell D7 without scrolling.",
-          "Save the workbook as 'Lakeside Medical Supply Tracker – Orientation.xlsx.' Then export the Medical Supplies sheet as a PDF using File > Export. Confirm both files are saved to your Documents folder.",
+          "Save the workbook as 'Harborline Builders Supply Tracker – Orientation.xlsx.' Then export the Medical Supplies sheet as a PDF using File > Export. Confirm both files are saved to your Documents folder.",
         ],
       },
       {
@@ -240,7 +240,7 @@ export const module3Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "You have been asked to enter this month's office supply purchase data into Lakeside Medical Associates' supply tracker — 25 rows of items including product names, quantities, unit costs, and purchase dates. If you enter dates as text instead of date values, date-based sorting will not work. If you enter costs without currency formatting, the spreadsheet will look unprofessional in the monthly report. If you format costs as numbers when they should be dates, calculations will fail. This lesson teaches you how to enter data correctly the first time, format it professionally, and use Excel's productivity features to work faster.",
+            text: "You have been asked to enter this month's office supply purchase data into Harborline Builders' supply tracker — 25 rows of items including product names, quantities, unit costs, and purchase dates. If you enter dates as text instead of date values, date-based sorting will not work. If you enter costs without currency formatting, the spreadsheet will look unprofessional in the monthly report. If you format costs as numbers when they should be dates, calculations will fail. This lesson teaches you how to enter data correctly the first time, format it professionally, and use Excel's productivity features to work faster.",
           },
         ],
       },
@@ -293,7 +293,7 @@ export const module3Lessons: Lesson[] = [
               "Currency format displays numbers with a dollar sign (or other currency symbol) and two decimal places — for example, 12.5 displays as $12.50. Use Accounting format for financial reports (aligns currency symbols and decimal points for cleaner column alignment) or Currency format for standalone cost values. The '$' (Accounting Number Format) button in the Number group applies Accounting format. To apply Currency format, press Ctrl+Shift+$ or use Ctrl+1 > Number > Currency.",
               "Percentage format multiplies the cell value by 100 and appends a percent sign — the value 0.15 displays as 15%. Always enter percentages as their decimal form (0.15) before applying percentage format, not as '15%' typed directly (Excel handles both, but the decimal form is more predictable). Apply via the '%' button in the Number group.",
               "Date format controls how a date serial number is displayed — 'MM/DD/YYYY' shows 05/05/2025, 'MMMM D, YYYY' shows May 5, 2025, and 'MMM-YY' shows May-25. Choose the format appropriate for your audience — internal trackers often use short dates (M/D/YY), while patient-facing documents use full written dates.",
-              "Conditional formatting automatically applies cell colors, font colors, or icons based on cell values — without you having to manually review each row. Select a range, click Home > Conditional Formatting > Highlight Cells Rules, and set your rule: for example, 'Less Than' 10 with a red fill highlights any quantity below the reorder threshold. This is how supply tracker status columns automatically turn red when stock is low at Lakeside Medical Associates — the formatting updates dynamically as values change.",
+              "Conditional formatting automatically applies cell colors, font colors, or icons based on cell values — without you having to manually review each row. Select a range, click Home > Conditional Formatting > Highlight Cells Rules, and set your rule: for example, 'Less Than' 10 with a red fill highlights any quantity below the reorder threshold. This is how supply tracker status columns automatically turn red when stock is low at Harborline Builders — the formatting updates dynamically as values change.",
               "Format as Table converts a plain data range into an Excel table with automatic alternating row colors, filter arrows in the header, and automatic formula expansion as you add rows — click anywhere in your data, press Ctrl+T, and click OK. Table formatting is the professional standard for data ranges that will be regularly updated, sorted, or filtered.",
             ],
           },
@@ -316,7 +316,7 @@ export const module3Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "Formatting errors in financial spreadsheets can create misleading information with real consequences. If a cost column is formatted to show no decimal places but the underlying data has decimals, the displayed total will look correct while the actual calculated total may differ significantly. Always use 'Show decimal places' (two places minimum for financial data) in any spreadsheet that feeds into financial reporting at Lakeside Medical Associates. Before sharing any financial data with the office manager or physician owner, have a second person verify that all totals match what would be expected — a formatting error that makes $1,234.50 appear as $1,234 may seem minor but can compound into significant discrepancies across a full year of reporting.",
+            text: "Formatting errors in financial spreadsheets can create misleading information with real consequences. If a cost column is formatted to show no decimal places but the underlying data has decimals, the displayed total will look correct while the actual calculated total may differ significantly. Always use 'Show decimal places' (two places minimum for financial data) in any spreadsheet that feeds into financial reporting at Harborline Builders. Before sharing any financial data with the office manager or physician owner, have a second person verify that all totals match what would be expected — a formatting error that makes $1,234.50 appear as $1,234 may seem minor but can compound into significant discrepancies across a full year of reporting.",
           },
         ],
       },
@@ -350,7 +350,7 @@ export const module3Lessons: Lesson[] = [
     challenge: [
       {
         type: "paragraph",
-        text: "Build a professionally formatted supply data entry sheet for Lakeside Medical Associates with 20 rows of realistic supply data, correct data types, number formatting, conditional formatting, and a table format. Every element must be done correctly — no text-formatted numbers, no manual color fills instead of conditional formatting.",
+        text: "Build a professionally formatted supply data entry sheet for Harborline Builders with 20 rows of realistic supply data, correct data types, number formatting, conditional formatting, and a table format. Every element must be done correctly — no text-formatted numbers, no manual color fills instead of conditional formatting.",
       },
       {
         type: "list",
@@ -425,7 +425,7 @@ export const module3Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "The office manager at Lakeside Medical Associates needs the supply tracker to automatically calculate total cost for each item (Quantity × Unit Cost), display a running total of all supply expenses, show the average cost per item, and flag any item with a quantity below the reorder level as 'LOW' in the Status column. All of this requires formulas — and writing a formula incorrectly produces wrong numbers that look correct, which is more dangerous than an obvious error. This lesson teaches you to write formulas with confidence and verify they are calculating correctly.",
+            text: "The office manager at Harborline Builders needs the supply tracker to automatically calculate total cost for each item (Quantity × Unit Cost), display a running total of all supply expenses, show the average cost per item, and flag any item with a quantity below the reorder level as 'LOW' in the Status column. All of this requires formulas — and writing a formula incorrectly produces wrong numbers that look correct, which is more dangerous than an obvious error. This lesson teaches you to write formulas with confidence and verify they are calculating correctly.",
           },
         ],
       },
@@ -502,7 +502,7 @@ export const module3Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "Formulas that produce wrong answers but no visible error codes are the most dangerous type of spreadsheet mistake — a Total Cost formula that multiplies the wrong columns may produce a plausible-looking number that is completely wrong. At Lakeside Medical Associates, incorrect cost calculations in the supply tracker could lead to over-ordering (wasting budget) or under-ordering (running out of critical medical supplies mid-shift). Always verify every new formula by manually calculating the expected result for at least 2–3 sample rows before using the spreadsheet for real decision-making. If you are uncertain about a formula, ask your supervisor to review it before the spreadsheet is used operationally.",
+            text: "Formulas that produce wrong answers but no visible error codes are the most dangerous type of spreadsheet mistake — a Total Cost formula that multiplies the wrong columns may produce a plausible-looking number that is completely wrong. At Harborline Builders, incorrect cost calculations in the supply tracker could lead to over-ordering (wasting budget) or under-ordering (running out of critical medical supplies mid-shift). Always verify every new formula by manually calculating the expected result for at least 2–3 sample rows before using the spreadsheet for real decision-making. If you are uncertain about a formula, ask your supervisor to review it before the spreadsheet is used operationally.",
           },
         ],
       },
@@ -536,7 +536,7 @@ export const module3Lessons: Lesson[] = [
     challenge: [
       {
         type: "paragraph",
-        text: "Add a complete formula layer to your Lakeside Medical Associates supply tracker — making it automatically calculate totals, identify low stock, and provide summary statistics. Every number in your summary section must come from a formula, not a manually typed value.",
+        text: "Add a complete formula layer to your Harborline Builders supply tracker — making it automatically calculate totals, identify low stock, and provide summary statistics. Every number in your summary section must come from a formula, not a manually typed value.",
       },
       {
         type: "list",
@@ -546,13 +546,13 @@ export const module3Lessons: Lesson[] = [
           "In the Status column (G), write a nested IF formula: =IF(C2=0,\"OUT\",IF(C2<=F2,\"LOW\",\"OK\")). Copy down all 20 rows. Verify that items with zero quantity show 'OUT,' items at or below reorder level show 'LOW,' and adequately stocked items show 'OK.'",
           "Create a summary section starting at row 23: add labels in column A for Grand Total Cost, Average Unit Cost, Minimum Quantity, Maximum Unit Cost, Total Items Tracked, and Items at LOW or OUT status. Write the corresponding formula in column B for each: =SUM(E2:E21), =AVERAGE(D2:D21), =MIN(C2:C21), =MAX(D2:D21), =COUNTA(A2:A21), and =COUNTIF(G2:G21,\"LOW\")+COUNTIF(G2:G21,\"OUT\").",
           "Add a 'Last Updated' field in your summary section using =TODAY() so the date updates automatically whenever the file is opened. Format it as a long date (MMMM D, YYYY).",
-          "Deliberately create a #DIV/0! error in a test cell by typing =B2/0, take a screenshot showing the error, then fix it using IFERROR. Delete the test cell and save the completed workbook as 'Supply Tracker with Formulas – Lakeside Medical.xlsx.'",
+          "Deliberately create a #DIV/0! error in a test cell by typing =B2/0, take a screenshot showing the error, then fix it using IFERROR. Delete the test cell and save the completed workbook as 'Supply Tracker with Formulas – Harborline Builders.xlsx.'",
         ],
       },
       {
         type: "callout",
         variant: "success",
-        text: "Deliverable: Submit your completed .xlsx workbook to your instructor or course folder. Your work will be evaluated on: correct Total Cost formulas (all 20 rows), correct nested IF Status formulas responding accurately to stock levels, all 6 summary statistics calculated with the correct functions, the TODAY() date field, and IFERROR demonstration (in screenshot). A passing grade means the supply tracker is operationally ready for real use at Lakeside Medical Associates.",
+        text: "Deliverable: Submit your completed .xlsx workbook to your instructor or course folder. Your work will be evaluated on: correct Total Cost formulas (all 20 rows), correct nested IF Status formulas responding accurately to stock levels, all 6 summary statistics calculated with the correct functions, the TODAY() date field, and IFERROR demonstration (in screenshot). A passing grade means the supply tracker is operationally ready for real use at Harborline Builders.",
       },
     ],
   },
@@ -611,7 +611,7 @@ export const module3Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "Your office manager at Lakeside Medical Associates needs three things from the supply tracker right now: (1) the list sorted alphabetically by Category, then by Item Name within each category; (2) only the items currently showing 'LOW' or 'OUT' status filtered and visible for the reorder meeting; and (3) a printed version of the filtered list to post on the supply room whiteboard. All three tasks require the sorting, filtering, and printing skills in this lesson — and they need to be done in the next 15 minutes before the meeting starts.",
+            text: "Your office manager at Harborline Builders needs three things from the supply tracker right now: (1) the list sorted alphabetically by Category, then by Item Name within each category; (2) only the items currently showing 'LOW' or 'OUT' status filtered and visible for the reorder meeting; and (3) a printed version of the filtered list to post on the supply room whiteboard. All three tasks require the sorting, filtering, and printing skills in this lesson — and they need to be done in the next 15 minutes before the meeting starts.",
           },
         ],
       },
@@ -738,7 +738,7 @@ export const module3Lessons: Lesson[] = [
     challenge: [
       {
         type: "paragraph",
-        text: "Apply sorting, filtering, and professional printing to your Lakeside Medical Associates supply tracker to produce a reorder report for the office manager. Your report must be printable, filtered to show only items needing action, and clearly formatted.",
+        text: "Apply sorting, filtering, and professional printing to your Harborline Builders supply tracker to produce a reorder report for the office manager. Your report must be printable, filtered to show only items needing action, and clearly formatted.",
       },
       {
         type: "list",
@@ -746,9 +746,9 @@ export const module3Lessons: Lesson[] = [
         items: [
           "Sort your supply tracker (20 rows) by two levels: first by Status (custom order: OUT first, then LOW, then OK), then by Category (A→Z) within each status group. Take a screenshot showing the Sort dialog with both levels configured, and another showing the sorted result.",
           "Apply an AutoFilter to show only rows where Status equals 'LOW' or 'OUT.' Take a screenshot of the filtered view showing only the items that need reordering, with the row count visible in the status bar (e.g., '5 of 20 records found').",
-          "While the filter is active, set the print area to include only the visible filtered data and the header row. Add a page header with 'Lakeside Medical Associates — Supply Reorder Report' and a footer with the date and 'Page 1 of 1.' Use Fit to Page to ensure all columns fit on one printed page.",
+          "While the filter is active, set the print area to include only the visible filtered data and the header row. Add a page header with 'Harborline Builders — Supply Reorder Report' and a footer with the date and 'Page 1 of 1.' Use Fit to Page to ensure all columns fit on one printed page.",
           "Open Print Preview (Ctrl+P) and take a screenshot showing the print preview of the filtered, page-fitted reorder report. Confirm the column headers are visible, all filtered rows are present, and the header and footer appear.",
-          "Clear all filters to restore the full 20-row dataset. Remove any duplicate rows if present using Data > Remove Duplicates. Save the final workbook as 'Supply Tracker – Complete – Lakeside Medical.xlsx.'",
+          "Clear all filters to restore the full 20-row dataset. Remove any duplicate rows if present using Data > Remove Duplicates. Save the final workbook as 'Supply Tracker – Complete – Harborline Builders.xlsx.'",
         ],
       },
       {
@@ -763,7 +763,7 @@ export const module3Lessons: Lesson[] = [
     slug: "excel-essentials-capstone",
     title: "Hands-On: Build an Office Supply Tracker",
     description:
-      "Apply every Excel Essentials skill in one complete project — design, build, and finalize a professional office supply tracker for Lakeside Medical Associates from scratch.",
+      "Apply every Excel Essentials skill in one complete project — design, build, and finalize a professional office supply tracker for Harborline Builders from scratch.",
     duration: "30 min",
     videoUrl: "https://www.youtube.com/embed/iroIA8_3soo",
 
@@ -813,7 +813,7 @@ export const module3Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "Your office manager at Lakeside Medical Associates has just promoted you from data entry to supply management. Your first project is to build the practice's supply tracker from scratch — the previous tracker was a messy, inconsistently formatted spreadsheet with no formulas, no conditional formatting, and no summary data. You have been given a list of 20 items currently in stock and asked to deliver a professional, fully functional tracker by end of day. Everything you learned in this module is required to make this happen.",
+            text: "Your office manager at Harborline Builders has just promoted you from data entry to supply management. Your first project is to build the company's supply tracker from scratch — the previous tracker was a messy, inconsistently formatted spreadsheet with no formulas, no conditional formatting, and no summary data. You have been given a list of 20 items currently in stock and asked to deliver a professional, fully functional tracker by end of day. Everything you learned in this module is required to make this happen.",
           },
         ],
       },
@@ -822,7 +822,7 @@ export const module3Lessons: Lesson[] = [
         blocks: [
           {
             type: "paragraph",
-            text: "Professional spreadsheet builders always plan their structure before typing a single cell — designing the columns, data types, and formula architecture in advance prevents rebuilds that waste time. For the Lakeside Medical Associates supply tracker, the design decisions are straightforward but important:",
+            text: "Professional spreadsheet builders always plan their structure before typing a single cell — designing the columns, data types, and formula architecture in advance prevents rebuilds that waste time. For the Harborline Builders supply tracker, the design decisions are straightforward but important:",
           },
           {
             type: "list",
@@ -887,7 +887,7 @@ export const module3Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "The supply tracker you build will be used to make real purchasing decisions at Lakeside Medical Associates — ordering too little of a critical supply (exam gloves, sterile gauze, blood draw supplies) because the tracker shows incorrect quantities could affect patient care. After building the tracker, physically verify at least 5 items by counting actual stock and comparing it to the tracker values. Document this verification with a date and your name in a note on the Summary sheet. A tracker that has never been physically verified against actual inventory is not trustworthy — and unverified data used for procurement decisions is a professional liability.",
+            text: "The supply tracker you build will be used to make real purchasing decisions at Harborline Builders — ordering too little of a critical supply (exam gloves, sterile gauze, blood draw supplies) because the tracker shows incorrect quantities could affect patient care. After building the tracker, physically verify at least 5 items by counting actual stock and comparing it to the tracker values. Document this verification with a date and your name in a note on the Summary sheet. A tracker that has never been physically verified against actual inventory is not trustworthy — and unverified data used for procurement decisions is a professional liability.",
           },
         ],
       },
@@ -921,7 +921,7 @@ export const module3Lessons: Lesson[] = [
     challenge: [
       {
         type: "paragraph",
-        text: "Build the complete Lakeside Medical Associates office supply tracker from scratch, incorporating every Excel Essentials skill from this module. Your finished tracker must be operationally ready — a real office could use it today.",
+        text: "Build the complete Harborline Builders office supply tracker from scratch, incorporating every Excel Essentials skill from this module. Your finished tracker must be operationally ready — a real office could use it today.",
       },
       {
         type: "list",
@@ -931,13 +931,13 @@ export const module3Lessons: Lesson[] = [
           "Write and copy down the Total Cost formula (=C2*D2) for all 20 rows. Write and copy down the nested IF Status formula (=IF(C2=0,\"OUT\",IF(C2<=F2,\"LOW\",\"OK\"))) for all 20 rows. Apply Currency formatting to Unit Cost and Total Cost. Verify all Status values are correct by checking 3 OUT items, 3 LOW items, and 3 OK items manually.",
           "Apply conditional formatting: red fill to the Quantity column when at or below Reorder Level (use formula rule =C2<=F2); green fill when above Reorder Level. Apply a separate conditional formatting rule to the Status column highlighting 'OUT' in red and 'LOW' in yellow. Convert the data range to an Excel Table, apply a professional table style, and enable the Totals Row showing SUM for Total Cost.",
           "Sort the tracker by Status (custom order: OUT first, then LOW, then OK), then by Category (A→Z). Filter to show only LOW and OUT items. Take a screenshot of the filtered reorder list, then clear the filter.",
-          "On the Summary sheet, build a 6-row dashboard using cross-sheet formulas: Total Items (COUNTA), Items OUT (COUNTIF), Items LOW (COUNTIF), Total Supply Value (SUM), Average Unit Cost (AVERAGE), Last Updated (TODAY()). Format all monetary values as Currency. Save the workbook as 'Supply Tracker – Lakeside Medical – Capstone.xlsx' and export the Supply Tracker sheet as PDF.",
+          "On the Summary sheet, build a 6-row dashboard using cross-sheet formulas: Total Items (COUNTA), Items OUT (COUNTIF), Items LOW (COUNTIF), Total Supply Value (SUM), Average Unit Cost (AVERAGE), Last Updated (TODAY()). Format all monetary values as Currency. Save the workbook as 'Supply Tracker – Harborline Builders – Capstone.xlsx' and export the Supply Tracker sheet as PDF.",
         ],
       },
       {
         type: "callout",
         variant: "success",
-        text: "Deliverable: Submit your .xlsx workbook (both sheets complete), a screenshot of the filtered reorder view, and the PDF export to your instructor or course folder. Your tracker will be evaluated on: correct formula operation (Total Cost and Status for all 20 rows), working conditional formatting, properly configured Excel Table with Totals Row, correct sorted order, accurate Summary sheet with cross-sheet formulas, and professional overall appearance. A perfect score on this capstone means this tracker is ready for real use at Lakeside Medical Associates today.",
+        text: "Deliverable: Submit your .xlsx workbook (both sheets complete), a screenshot of the filtered reorder view, and the PDF export to your instructor or course folder. Your tracker will be evaluated on: correct formula operation (Total Cost and Status for all 20 rows), working conditional formatting, properly configured Excel Table with Totals Row, correct sorted order, accurate Summary sheet with cross-sheet formulas, and professional overall appearance. A perfect score on this capstone means this tracker is ready for real use at Harborline Builders today.",
       },
     ],
   },

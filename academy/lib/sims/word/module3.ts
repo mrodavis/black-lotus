@@ -11,12 +11,12 @@ export const wordModule3Sims: Record<string, SimDefinition[]> = {
       app: "word",
       title: "Place the photos in the wellness newsletter",
       scenario:
-        "You are laying out the November wellness newsletter for Lakeside Medical Associates. Last month a photo jumped to page three every time someone added a sentence. This time, insert the pictures and set their wrapping and anchoring so they stay where they belong.",
-      fileName: "Lakeside Wellness News - November.docx",
+        "You are laying out the November wellness newsletter for Harborline Builders. Last month a photo jumped to page three every time someone added a sentence. This time, insert the pictures and set their wrapping and anchoring so they stay where they belong.",
+      fileName: "Harborline Wellness News - November.docx",
       minutes: 6,
       initial: {
         paragraphs: [
-          { id: "p1", style: "Title", text: "Lakeside Wellness News" },
+          { id: "p1", style: "Title", text: "Harborline Wellness News" },
           { id: "p2", style: "Subtitle", text: "November 2026 · For patients and families" },
           { id: "p3", style: "Heading 1", text: "Flu Shots Are Here" },
           {
@@ -126,10 +126,10 @@ export const wordModule3Sims: Record<string, SimDefinition[]> = {
       initial: {
         paragraphs: [
           { id: "p1", style: "Title", text: "Meet Your Care Team" },
-          { id: "p2", style: "Subtitle", text: "Lakeside Medical Associates · Staff Directory for New Patients" },
+          { id: "p2", style: "Subtitle", text: "Harborline Builders · Staff Directory for New Patients" },
           { id: "p3", style: "Heading 2", text: "Dr. Lena Ortiz, Primary Care" },
           { id: "img1", kind: "image", object: { label: "ortiz-headshot.jpg", glyph: "👩‍⚕️", wrap: "inline", width: 28 } },
-          { id: "p4", text: "Dr. Ortiz has cared for Brooklyn families for twelve years and leads our diabetes prevention program." },
+          { id: "p4", text: "Luis Ortiz has cared for Brooklyn families for twelve years and leads our diabetes prevention program." },
           { id: "p5", style: "Heading 2", text: "Marcus Bell, RN, Nurse Manager" },
           { id: "img2", kind: "image", object: { label: "bell-photo.jpg", glyph: "👨‍⚕️", wrap: "inline", width: 34 } },
           { id: "p6", text: "Marcus coordinates vaccines, referrals, and the follow-up calls patients get after a hospital stay." },
@@ -143,13 +143,13 @@ export const wordModule3Sims: Record<string, SimDefinition[]> = {
       },
       tasks: [
         {
-          instruction: "Crop Dr. Ortiz's photo to an Oval shape.",
+          instruction: "Crop Luis Ortiz's photo to an Oval shape.",
           hint: "Click the photo. Picture Format tab › Size group › Crop arrow › Crop to Shape › Oval.",
           steps: [
             {
               action: { kind: "command", id: "picture.crop", value: "Oval" },
               requires: { selection: "img1" },
-              selectHint: "Click Dr. Ortiz's photo first.",
+              selectHint: "Click Luis Ortiz's photo first.",
             },
           ],
         },
@@ -187,13 +187,13 @@ export const wordModule3Sims: Record<string, SimDefinition[]> = {
           ],
         },
         {
-          instruction: "Add a Blue picture border to Dr. Ortiz's photo.",
+          instruction: "Add a Blue picture border to Luis Ortiz's photo.",
           hint: "Click the photo. Picture Format tab › Picture Styles group › Picture Border arrow › Standard Colors › Blue.",
           steps: [
             {
               action: { kind: "command", id: "picture.border", value: "#0070C0" },
               requires: { selection: "img1" },
-              selectHint: "Click Dr. Ortiz's photo first.",
+              selectHint: "Click Luis Ortiz's photo first.",
             },
           ],
         },
@@ -218,13 +218,13 @@ export const wordModule3Sims: Record<string, SimDefinition[]> = {
       app: "word",
       title: "Draw the referral workflow",
       scenario:
-        "New staff at Lakeside Medical Associates keep asking which referral form goes where. You are turning the referral process into a simple diagram. A decision step is drawn as an ordinary box, and the last step is missing.",
+        "New staff at Harborline Builders keep asking which referral form goes where. You are turning the referral process into a simple diagram. A decision step is drawn as an ordinary box, and the last step is missing.",
       fileName: "Referral Workflow Diagram.docx",
       minutes: 6,
       initial: {
         paragraphs: [
           { id: "p1", style: "Title", text: "Referral Workflow" },
-          { id: "p2", text: "How a specialist referral moves through Lakeside Medical Associates. Each shape is one step; the diamond is a yes-or-no decision." },
+          { id: "p2", text: "How a specialist referral moves through Harborline Builders. Each shape is one step; the diamond is a yes-or-no decision." },
           { id: "shp1", kind: "shape", object: { label: "Rounded Rectangle", wrap: "topBottom", align: "center", width: 45, shapeFill: "#4472C4", text: "1. Provider orders the referral" } },
           { id: "shp2", kind: "shape", object: { label: "Rectangle", wrap: "topBottom", align: "center", width: 45, shapeFill: "#4472C4", text: "2. Is a prior authorization required?" } },
           { id: "shp3", kind: "shape", object: { label: "Rounded Rectangle", wrap: "topBottom", align: "center", width: 45, shapeFill: "#4472C4", text: "3. Request authorization from the insurer" } },
@@ -315,11 +315,11 @@ export const wordModule3Sims: Record<string, SimDefinition[]> = {
       title: "Add the after-hours callout to the visit sheet",
       scenario:
         "The patient visit sheet needs the after-hours number in a box that stands apart from the instructions, so a patient can find it at a glance on any part of the page. A text box is the right tool, as long as a screen reader can still describe it.",
-      fileName: "Your Visit at Lakeside.docx",
+      fileName: "Your Visit at Harborline.docx",
       minutes: 5,
       initial: {
         paragraphs: [
-          { id: "p1", style: "Title", text: "Your Visit at Lakeside" },
+          { id: "p1", style: "Title", text: "Your Visit at Harborline" },
           { id: "p2", style: "Heading 1", text: "Before Your Visit" },
           { id: "p3", text: "Bring your photo ID, your insurance card, and a list of every medication you take, including vitamins. Arrive 15 minutes early to complete any forms." },
           { id: "p4", style: "Heading 1", text: "During Your Visit" },

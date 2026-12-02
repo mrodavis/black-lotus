@@ -398,7 +398,7 @@ export default function NetworkDiagramBuilder() {
     const count = (z: Seg) => s.nodes.filter((n) => !EQUIPMENT.includes(n.kind) && n.kind !== "internet" && n.kind !== "office" && zoneAt(n.x, n.y) === z).map((n) => n.label);
     printResults({
       kind: "Network Diagram Builder",
-      title: "Lakeside second location network design",
+      title: "Harborline second location network design",
       studentName: name.trim(),
       summary: c.every((x) => x.ok) ? `All ${c.length} design checks passed` : `${c.filter((x) => x.ok).length} of ${c.length} design checks passed`,
       rows: [
@@ -419,7 +419,7 @@ export default function NetworkDiagramBuilder() {
       style={{ width: "min(1240px, calc(100vw - 2rem))", marginLeft: "calc((100% - min(1240px, calc(100vw - 2rem))) / 2)" }}
     >
       <div className="mb-1 text-[11px] font-semibold uppercase tracking-wider text-primary-700">Network Diagram Builder</div>
-      <h3 className="mb-1 text-xl font-bold text-gray-900">Design Lakeside&apos;s second location</h3>
+      <h3 className="mb-1 text-xl font-bold text-gray-900">Design Harborline&apos;s second location</h3>
       <p className="mb-3 text-sm text-gray-700">
         The brief: eight workstations, two printers, staff wireless, patient wireless in the waiting room, four IoT devices, and a link to the main office. Drag each part onto the board: equipment goes in the top band, and each device goes in the zone for its network segment. Then switch to <b>Connect</b> and drag from one part to another to run a cable (to an access point it becomes Wi-Fi; to Main office, a VPN). Set the router rules, then select <b>Check my design</b>.
       </p>

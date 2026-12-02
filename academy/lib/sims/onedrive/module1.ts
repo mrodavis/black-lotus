@@ -1,5 +1,5 @@
 import type { SimDefinition } from "@/types/sim";
-import { baseItems, D, dlg, F, go, on, openFile, P, personal, work } from "./lakeside";
+import { baseItems, D, dlg, F, go, on, openFile, P, personal, work } from "./harborline";
 
 const sharedWithMe = [
   D("sh-procedures", "Front Desk Procedures", undefined, { owner: P.maria.email, modifiedBy: P.maria.email, modified: "October 15", sharedVia: "Shared by link", sync: "cloud" }),
@@ -14,7 +14,7 @@ export const onedriveModule1Sims: Record<string, SimDefinition[]> = {
       app: "onedrive",
       title: "Take a first look at your work OneDrive",
       scenario:
-        "It is your first morning using OneDrive at Lakeside Medical Associates. Maria Santos asked you to find the insurance checklist the front desk uses and to get to know where things are before patients arrive.",
+        "It is your first morning using OneDrive at Harborline Builders. Maria Santos asked you to find the insurance checklist the front desk uses and to get to know where things are before patients arrive.",
       fileName: "OneDrive",
       minutes: 4,
       initial: work({
@@ -61,16 +61,16 @@ export const onedriveModule1Sims: Record<string, SimDefinition[]> = {
       app: "onedrive",
       title: "Find files fast on an unfamiliar computer",
       scenario:
-        "You are covering the check-in window at Lakeside, and a patient needs the number for the billing office. Find the Office Phone List with Search, check who updated it, then learn the other ways to browse your files.",
+        "You are covering the check-in window at Harborline, and a patient needs the number for the billing office. Find the Office Phone List with Search, check who updated it, then learn the other ways to browse your files.",
       fileName: "OneDrive",
       minutes: 5,
       initial: work({
         view: { location: "home" },
         items: [
-          ...baseItems().map((i) => (i.id === "root-phones" ? { ...i, modifiedBy: "msantos@lakesidemedical.example", modified: "Yesterday at 4:40 PM", access: [{ email: "msantos@lakesidemedical.example", perm: "Can edit" as const }] } : i)),
+          ...baseItems().map((i) => (i.id === "root-phones" ? { ...i, modifiedBy: "msantos@harborlinebuilders.example", modified: "Yesterday at 4:40 PM", access: [{ email: "msantos@harborlinebuilders.example", perm: "Can edit" as const }] } : i)),
           ...sharedWithMe,
-          F("root-holiday", "Holiday Coverage Plan.docx", "root", { modified: "October 19", access: [{ email: "msantos@lakesidemedical.example", perm: "Can edit" }] }),
-          F("mt-agenda", "Staff Huddle Agenda.docx", undefined, { owner: "msantos@lakesidemedical.example", modifiedBy: "msantos@lakesidemedical.example", modified: "Monday", meeting: "m-huddle", sharedVia: "Monday Staff Huddle" }),
+          F("root-holiday", "Holiday Coverage Plan.docx", "root", { modified: "October 19", access: [{ email: "msantos@harborlinebuilders.example", perm: "Can edit" }] }),
+          F("mt-agenda", "Staff Huddle Agenda.docx", undefined, { owner: "msantos@harborlinebuilders.example", modifiedBy: "msantos@harborlinebuilders.example", modified: "Monday", meeting: "m-huddle", sharedVia: "Monday Staff Huddle" }),
         ],
         meetings: [
           { id: "m-huddle", title: "Monday Staff Huddle", when: "Monday 8:00 AM", files: ["mt-agenda", "root-schedule"] },
@@ -101,7 +101,7 @@ export const onedriveModule1Sims: Record<string, SimDefinition[]> = {
         {
           instruction: "Use People to see the files you and Maria Santos share.",
           hint: "Under Browse files by in the left pane, select People, then select Maria Santos.",
-          steps: [go("person:msantos@lakesidemedical.example")],
+          steps: [go("person:msantos@harborlinebuilders.example")],
         },
         {
           instruction: "Use Meetings to open the files from the Monday Staff Huddle.",
@@ -118,7 +118,7 @@ export const onedriveModule1Sims: Record<string, SimDefinition[]> = {
       app: "onedrive",
       title: "Clean a work file out of your personal OneDrive",
       scenario:
-        "At home, you find a copy of the Lakeside staff schedule in your personal OneDrive. The original is safe in your work OneDrive, so remove this copy completely from your personal account.",
+        "At home, you find a copy of the Harborline staff schedule in your personal OneDrive. The original is safe in your work OneDrive, so remove this copy completely from your personal account.",
       fileName: "OneDrive - Personal",
       minutes: 4,
       initial: personal({
@@ -128,7 +128,7 @@ export const onedriveModule1Sims: Record<string, SimDefinition[]> = {
           { id: "p-vault", name: "Personal Vault", kind: "vault", parent: "root", modified: "" },
           F("p-resume", "Resume - Alex Morgan.docx", "p-docs", { modified: "September 3" }),
           F("p-school", "School Supply List.pdf", "p-docs", { modified: "August 20" }),
-          F("p-staffcopy", "Lakeside Staff Schedule - copy.xlsx", "p-docs", { modified: "June 7", size: "58 KB" }),
+          F("p-staffcopy", "Harborline Staff Schedule - copy.xlsx", "p-docs", { modified: "June 7", size: "58 KB" }),
           F("p-beach", "Beach Day.jpg", "p-pics", { modified: "July 4", size: "3.2 MB", taken: "July 4" }),
           F("p-party", "Birthday Party.jpg", "p-pics", { modified: "August 11", size: "2.8 MB", taken: "August 11" }),
         ],
@@ -140,9 +140,9 @@ export const onedriveModule1Sims: Record<string, SimDefinition[]> = {
           steps: [go("p-docs")],
         },
         {
-          instruction: "Delete “Lakeside Staff Schedule - copy.xlsx”.",
+          instruction: "Delete “Harborline Staff Schedule - copy.xlsx”.",
           hint: "Select the file's row, select Delete in the command bar, then select Delete to confirm. (Or right-click it › Delete.)",
-          steps: [on("p-staffcopy", "od.delete", {}, "Select Lakeside Staff Schedule - copy.xlsx first.")],
+          steps: [on("p-staffcopy", "od.delete", {}, "Select Harborline Staff Schedule - copy.xlsx first.")],
         },
         {
           instruction: "Open the Recycle bin.",
@@ -151,8 +151,8 @@ export const onedriveModule1Sims: Record<string, SimDefinition[]> = {
         },
         {
           instruction: "Permanently delete the staff schedule copy so no copy stays in your personal account.",
-          hint: "In the Recycle bin, select Lakeside Staff Schedule - copy.xlsx, select Delete, then confirm.",
-          steps: [on("p-staffcopy", "od.purge", {}, "Select Lakeside Staff Schedule - copy.xlsx in the Recycle bin first.")],
+          hint: "In the Recycle bin, select Harborline Staff Schedule - copy.xlsx, select Delete, then confirm.",
+          steps: [on("p-staffcopy", "od.purge", {}, "Select Harborline Staff Schedule - copy.xlsx in the Recycle bin first.")],
         },
         {
           instruction: "Open your photos.",

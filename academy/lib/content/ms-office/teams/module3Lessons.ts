@@ -32,7 +32,7 @@ export const teamsModule3Lessons: Lesson[] = [
         blocks: [
           {
             type: "scenario",
-            role: "You are the front office assistant at Lakeside Medical Associates.",
+            role: "You are the front office assistant at Harborline Builders.",
             text: "Maria asks you to join the Patient Experience Committee, a team of nine people from the front desk, clinical staff, and billing who meet monthly to make visits smoother. Between meetings, all of their ideas, decisions, and files live in the team's channels. If you post your ideas in a private chat with Maria, the rest of the committee never sees them.",
             task: "Join the team, find your way around its channels, and put each message where the team can use it.",
           },
@@ -194,8 +194,8 @@ export const teamsModule3Lessons: Lesson[] = [
         blocks: [
           {
             type: "scenario",
-            role: "You are the front office assistant at Lakeside Medical Associates.",
-            text: "The Scheduling channel had 40 new posts last week. Five of them were answers to Maria's question about Dr. Shah's Friday patients, posted as new posts instead of replies, so Maria could not tell which patients were already called. Two people called the same patient.",
+            role: "You are the front office assistant at Harborline Builders.",
+            text: "The Scheduling channel had 40 new posts last week. Five of them were answers to Maria's question about Priya Shah's Friday patients, posted as new posts instead of replies, so Maria could not tell which patients were already called. Two people called the same patient.",
             task: "Post and reply so the team can see at a glance what is new, what is answered, and who is doing what.",
           },
           {
@@ -222,7 +222,7 @@ export const teamsModule3Lessons: Lesson[] = [
               { id: "reply", label: "Reply to an existing post" },
             ],
             items: [
-              { id: "a", text: "“I'll call the 2:30 and 3:00 patients” (answering Maria's Dr. Shah post)", bucket: "reply" },
+              { id: "a", text: "“I'll call the 2:30 and 3:00 patients” (answering Maria's Priya Shah post)", bucket: "reply" },
               { id: "b", text: "The provider schedule for December is ready", bucket: "post" },
               { id: "c", text: "“The packet looks complete” (about Omar's intake packet post)", bucket: "reply" },
               { id: "d", text: "The phone system will be down for an update tonight", bucket: "post" },
@@ -265,7 +265,7 @@ export const teamsModule3Lessons: Lesson[] = [
           },
           {
             type: "table",
-            caption: "Channel etiquette at Lakeside",
+            caption: "Channel etiquette at Harborline",
             columns: ["Do", "Don't"],
             rows: [
               ["Give new posts a clear subject", "Post “Question” or “Help” as a subject"],
@@ -277,7 +277,7 @@ export const teamsModule3Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "Everyone on the team can read a standard channel, and some teams include guests from outside Lakeside. Never post patient names with health details, dates of birth, or insurance numbers in a channel.",
+            text: "Everyone on the team can read a standard channel, and some teams include guests from outside Harborline. Never post patient names with health details, dates of birth, or insurance numbers in a channel.",
           },
         ],
       },
@@ -286,7 +286,7 @@ export const teamsModule3Lessons: Lesson[] = [
         blocks: [
           {
             type: "knowledge-check",
-            question: "Maria posted asking who can call Dr. Shah's Friday patients. You can take two of the calls. What should you do?",
+            question: "Maria posted asking who can call Priya Shah's Friday patients. You can take two of the calls. What should you do?",
             options: ["Start a new post saying you'll take two calls", "Reply under Maria's post and @mention her or the person coordinating", "Send a private chat to every front desk worker", "Edit Maria's post"],
             correctIndex: 1,
             explanation: "A reply keeps the answer with the question, so everyone can see which calls are taken.",
@@ -359,7 +359,7 @@ export const teamsModule3Lessons: Lesson[] = [
         blocks: [
           {
             type: "scenario",
-            role: "You are the front office assistant at Lakeside Medical Associates.",
+            role: "You are the front office assistant at Harborline Builders.",
             text: "Omar asks for the provider schedule for the third time this week. It is in the Scheduling channel, but it was shared in a post two weeks ago and has scrolled out of sight. New hires keep using an old copy of the intake packet they saved to their desktops.",
             task: "Use the Shared tab so the team's files are easy to find, and keep the most-used ones at the top.",
           },
@@ -369,7 +369,7 @@ export const teamsModule3Lessons: Lesson[] = [
           },
           {
             type: "paragraph",
-            text: "Files you add to a channel are stored in the team's SharePoint site, in a folder for that channel. The team owns them: they stay when someone leaves Lakeside, and every member of the team can open them. That is the difference from chat files, which live in the sender's OneDrive (Module 2).",
+            text: "Files you add to a channel are stored in the team's SharePoint site, in a folder for that channel. The team owns them: they stay when someone leaves Harborline, and every member of the team can open them. That is the difference from chat files, which live in the sender's OneDrive (Module 2).",
           },
           {
             type: "table",

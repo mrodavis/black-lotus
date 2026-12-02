@@ -8,7 +8,7 @@ export const wordModule4Sims: Record<string, SimDefinition[]> = {
       app: "word",
       title: "Label every page of the referral packet",
       scenario:
-        "A referral packet from Lakeside Medical Associates arrived at a specialist's office unstapled and mixed in with other practices' pages. Add a header, the date, and page numbers so a loose page always shows where it came from, and keep the cover page clean.",
+        "A referral packet from Harborline Builders arrived at a specialist's office unstapled and mixed in with other practices' pages. Add a header, the date, and page numbers so a loose page always shows where it came from, and keep the cover page clean.",
       fileName: "Referral Packet - Ramirez.docx",
       minutes: 5,
       initial: {
@@ -34,7 +34,7 @@ export const wordModule4Sims: Record<string, SimDefinition[]> = {
           steps: [{ action: { kind: "command", id: "insert.header", value: "Blank" } }],
         },
         {
-          instruction: "In the header, type “Lakeside Medical Associates - Referral Packet for Rosa Ramirez”.",
+          instruction: "In the header, type “Harborline Builders - Referral Packet for Rosa Ramirez”.",
           hint: "Click [Type here] in the header (double-click the header area if you closed it), type the text, and press Enter.",
           steps: [
             {
@@ -42,7 +42,7 @@ export const wordModule4Sims: Record<string, SimDefinition[]> = {
                 kind: "type",
                 target: "header",
                 // The hyphen in the instruction; a dash, bar, middle dot or plain spaces between the two parts are fine too.
-                value: [" - ", " – ", " — ", " | ", " · ", "  "].map((sep) => `Lakeside Medical Associates${sep}Referral Packet for Rosa Ramirez`),
+                value: [" - ", " – ", " — ", " | ", " · ", "  "].map((sep) => `Harborline Builders${sep}Referral Packet for Rosa Ramirez`),
               },
             },
           ],
@@ -89,14 +89,14 @@ export const wordModule4Sims: Record<string, SimDefinition[]> = {
       app: "word",
       title: "Clean up the reviewed visitor policy",
       scenario:
-        "The visitor policy at Lakeside Medical Associates went through three reviewers, and the insurer needs it today. Hiding the markup only hides it from you, so make your one edit with tracking on, decide each change, and make sure no revisions or comments are left in the file.",
+        "The visitor policy at Harborline Builders went through three reviewers, and the insurer needs it today. Hiding the markup only hides it from you, so make your one edit with tracking on, decide each change, and make sure no revisions or comments are left in the file.",
       fileName: "Visitor Policy - Draft 3.docx",
       minutes: 6,
       initial: {
         markup: "simple",
         paragraphs: [
           { id: "p1", style: "Title", text: "Visitor Policy" },
-          { id: "p2", style: "Subtitle", text: "Lakeside Medical Associates · Draft 3 for insurer review" },
+          { id: "p2", style: "Subtitle", text: "Harborline Builders · Draft 3 for insurer review" },
           { id: "p3", style: "Heading 1", text: "Visiting Hours" },
           {
             id: "p4",
@@ -168,7 +168,7 @@ export const wordModule4Sims: Record<string, SimDefinition[]> = {
           steps: [{ action: { kind: "command", id: "review.deleteComment", value: "Delete All Comments in Document" } }],
         },
         {
-          instruction: "Inspect the document for hidden information before it leaves the practice.",
+          instruction: "Inspect the document for hidden information before it leaves the company.",
           hint: "File tab › Info › Check for Issues (under Inspect Document) › Inspect Document.",
           steps: [{ action: { kind: "command", id: "file.inspect", value: "Inspect Document" } }],
         },

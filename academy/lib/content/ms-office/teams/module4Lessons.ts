@@ -31,7 +31,7 @@ export const teamsModule4Lessons: Lesson[] = [
         blocks: [
           {
             type: "scenario",
-            role: "You are the front office assistant at Lakeside Medical Associates.",
+            role: "You are the front office assistant at Harborline Builders.",
             text: "Three weeks into the job, your OneDrive has eleven files with no folders, a Microsoft Teams Chat Files folder you never created, and two copies of the reminder call script. Maria asks for the latest version and you are not sure which one it is.",
             task: "Understand where Teams puts every file, and organize your own files so you can always find the right one.",
           },
@@ -114,7 +114,7 @@ export const teamsModule4Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "Lakeside's rule for files with patient information: keep them only in locations the practice approves and share them only with people who need them. Never move patient files into a personal OneDrive or a personal email account, and never upload them to a channel that includes people who do not need them.",
+            text: "Harborline's rule for files with patient information: keep them only in locations the practice approves and share them only with people who need them. Never move patient files into a personal OneDrive or a personal email account, and never upload them to a channel that includes people who do not need them.",
           },
         ],
       },
@@ -192,7 +192,7 @@ export const teamsModule4Lessons: Lesson[] = [
         blocks: [
           {
             type: "scenario",
-            role: "You are the front office assistant at Lakeside Medical Associates.",
+            role: "You are the front office assistant at Harborline Builders.",
             text: "Jen Cole, the temporary receptionist, needs to read her new-hire checklist. The whole office should be able to read the procedures, but not change them. Maria needs to edit your reminder call script. Last month a coworker sent a link that let anyone in the organization edit the copay sheet, and someone changed a price by mistake.",
             task: "Give each person exactly the access they need, and no more.",
           },
@@ -221,7 +221,7 @@ export const teamsModule4Lessons: Lesson[] = [
             columns: ["Link setting", "Works for", "Use it for"],
             rows: [
               ["Anyone", "Anyone who has the link, including people outside the practice", "Public flyers only; never patient information (your organization may turn this off)"],
-              ["People in your organization", "Anyone signed in to a Lakeside account", "Procedures and forms everyone at the practice may read"],
+              ["People in your organization", "Anyone signed in to a Harborline account", "Procedures and forms everyone at the practice may read"],
               ["People with existing access", "Only people who already have access", "Reminding a coworker where a file is, without giving anyone new access"],
               ["People you choose", "Only the people you name", "Anything sensitive, and most files you share with one or two people"],
             ],
@@ -237,7 +237,7 @@ export const teamsModule4Lessons: Lesson[] = [
             prompt: "Drag the best link setting onto each situation.",
             items: [
               { id: "a", text: "Jen must read her new-hire checklist", match: "People you choose, Can view" },
-              { id: "b", text: "Every Lakeside employee should be able to read the procedures", match: "People in your organization, Can view" },
+              { id: "b", text: "Every Harborline employee should be able to read the procedures", match: "People in your organization, Can view" },
               { id: "c", text: "Maria needs to edit your draft script", match: "People you choose, Can edit" },
               { id: "d", text: "Reminding Omar where the schedule is (he already has access)", match: "People with existing access" },
             ],
@@ -254,7 +254,7 @@ export const teamsModule4Lessons: Lesson[] = [
             task: "Let the whole office read Front Desk Procedures.docx without being able to change it.",
             steps: [
               { move: "Point to Front Desk Procedures.docx › More options (…) › Share.", why: "Share opens the link settings for this one file." },
-              { move: "Open the link settings, choose People in Lakeside Medical Associates, and change the permission to Can view. Select Apply.", why: "Everyone at the practice needs to read it; nobody but the owner should change it. That is how the copay price mistake happened." },
+              { move: "Open the link settings, choose People in Harborline Builders, and change the permission to Can view. Select Apply.", why: "Everyone at the practice needs to read it; nobody but the owner should change it. That is how the copay price mistake happened." },
               { move: "Select Copy link and paste it into the Front Office General channel.", why: "The team gets one link to the one real file, read-only." },
             ],
             result: "Everyone can read the procedures; only you and the people you choose can change them.",
@@ -263,7 +263,7 @@ export const teamsModule4Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "For anything that contains patient information: share only with the specific people who need it (People you choose), give view access unless editing is required, keep it in a location Lakeside approves, and never use an Anyone link.",
+            text: "For anything that contains patient information: share only with the specific people who need it (People you choose), give view access unless editing is required, keep it in a location Harborline approves, and never use an Anyone link.",
           },
         ],
       },
@@ -272,11 +272,11 @@ export const teamsModule4Lessons: Lesson[] = [
         blocks: [
           {
             type: "knowledge-check",
-            question: "Which link setting works for whoever has the link, even people outside Lakeside?",
+            question: "Which link setting works for whoever has the link, even people outside Harborline?",
             options: ["People you choose", "People in your organization", "People with existing access", "Anyone"],
             correctIndex: 3,
             explanation: "An Anyone link does not check who is opening it, so it can be forwarded to anyone. Never use it for patient information.",
-            optionRationales: ["This works only for the people you name.", "This works only for people signed in to Lakeside accounts.", "This works only for people who already had access.", "Correct."],
+            optionRationales: ["This works only for the people you name.", "This works only for people signed in to Harborline accounts.", "This works only for people who already had access.", "Correct."],
           },
           {
             type: "knowledge-check",
@@ -339,7 +339,7 @@ export const teamsModule4Lessons: Lesson[] = [
         blocks: [
           {
             type: "scenario",
-            role: "You are the front office assistant at Lakeside Medical Associates.",
+            role: "You are the front office assistant at Harborline Builders.",
             text: "Maria shared the team copy of the front desk procedures in the General channel and asked everyone to review step 3. Last year the same review happened by email: five people sent back five edited copies, and it took Maria an afternoon to combine them.",
             task: "Review the document in the one shared copy, with your coworkers, and leave clear comments instead of a sixth copy.",
           },

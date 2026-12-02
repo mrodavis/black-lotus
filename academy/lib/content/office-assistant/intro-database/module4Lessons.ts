@@ -14,7 +14,7 @@ export const module4Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "The billing manager at Lakeside Medical Associates pulls you aside with a problem: 'I need a list of all patients who had appointments in April 2025 but haven't been billed yet. I have to cross-reference the Appointments table and the Billing table by hand every month — it takes hours.' You recognize this immediately as a query problem. This lesson shows you how to build that query and many others like it.",
+            text: "The billing manager at Harborline Builders pulls you aside with a problem: 'I need a list of all patients who had appointments in April 2025 but haven't been billed yet. I have to cross-reference the Appointments table and the Billing table by hand every month — it takes hours.' You recognize this immediately as a query problem. This lesson shows you how to build that query and many others like it.",
           },
         ],
       },
@@ -142,7 +142,7 @@ export const module4Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "After the billing manager's query success, the front desk supervisor at Lakeside Medical Associates asks for help with a different problem: 'When new patients register, three different staff members enter their information directly into the table. Dates get typed in five different formats. Phone numbers have no consistent format. Can you make something easier for staff to use?' She is describing a Form — the Access object designed exactly for this purpose.",
+            text: "After the billing manager's query success, the front desk supervisor at Harborline Builders asks for help with a different problem: 'When new patients register, three different staff members enter their information directly into the table. Dates get typed in five different formats. Phone numbers have no consistent format. Can you make something easier for staff to use?' She is describing a Form — the Access object designed exactly for this purpose.",
           },
         ],
       },
@@ -266,7 +266,7 @@ export const module4Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "The practice manager at Lakeside Medical Associates reviews a monthly summary of appointments, grouped by provider and week, at the first staff meeting of each month. Currently, the office manager exports the Appointments table to Excel, manually formats it, adds subtotals, and prints it — a process that takes most of a Monday afternoon. You offer to build an Access report that generates this summary in under 30 seconds. The practice manager is immediately interested.",
+            text: "The practice manager at Harborline Builders reviews a monthly summary of appointments, grouped by provider and week, at the first staff meeting of each month. Currently, the office manager exports the Appointments table to Excel, manually formats it, adds subtotals, and prints it — a process that takes most of a Monday afternoon. You offer to build an Access report that generates this summary in under 30 seconds. The practice manager is immediately interested.",
           },
         ],
       },
@@ -318,7 +318,7 @@ export const module4Lessons: Lesson[] = [
             type: "list",
             items: [
               "Report sections: Access divides a report into sections — Report Header (appears once at the top), Page Header (repeats at the top of every page), Group Header (appears at the start of each provider group), Detail (repeats for every record), Group Footer (appears at the end of each provider group), Page Footer (repeats at the bottom of every page), and Report Footer (appears once at the end).",
-              "Adding a title: Click in the Report Header section and add a label control. Type the report title: 'Monthly Appointment Summary — Lakeside Medical Associates'. Increase the font size to 16pt and make it bold.",
+              "Adding a title: Click in the Report Header section and add a label control. Type the report title: 'Monthly Appointment Summary — Harborline Builders'. Increase the font size to 16pt and make it bold.",
               "Adding the report date: In the Page Footer section, use the Date() function to insert today's date automatically. On the Report Design tab, click Date and Time — Access inserts a text box with =Date() that displays the current date every time the report is printed.",
               "Adding subtotals to group footers: Click in the ProviderLastName Footer section and add a text box. In the Control Source property, type: =Count([AppointmentDate]). This counts appointments for each provider group and displays the count in the footer row. Label it 'Total Appointments:'.",
               "Adjusting column widths: If fields overlap or get cut off, drag the right edge of the field control to resize. Preview the report frequently with Print Preview to see exactly how it will look when printed.",
@@ -392,7 +392,7 @@ export const module4Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "The billing contractor for Lakeside Medical Associates does not have Microsoft Access and cannot open the database file directly. She needs a monthly export of all appointment records in a format she can open in her own billing software. At the same time, the office manager wants appointment data in Excel so she can create a custom chart. And the practice manager wants a formatted PDF summary for the monthly board meeting. Three different recipients, three different formats — this lesson covers all three.",
+            text: "The billing contractor for Harborline Builders does not have Microsoft Access and cannot open the database file directly. She needs a monthly export of all appointment records in a format she can open in her own billing software. At the same time, the office manager wants appointment data in Excel so she can create a custom chart. And the practice manager wants a formatted PDF summary for the monthly board meeting. Three different recipients, three different formats — this lesson covers all three.",
           },
         ],
       },

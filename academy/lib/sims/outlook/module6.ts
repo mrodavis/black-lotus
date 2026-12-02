@@ -1,7 +1,7 @@
 import type { SimDefinition, SimStep } from "@/types/sim";
 import type { OlFolder } from "@/components/sim/apps/outlook/types";
 import { autoRepliesStep, mentions, msg, person, recipients } from "@/components/sim/apps/outlook/simkit";
-import { DENISE, FRONTDESK, IMAGING, JAMES, KEISHA, MARIA, ME, NEWS, OMAR, PATEL, PRIYA, lakeside, morningMail } from "./fixtures";
+import { DENISE, FRONTDESK, IMAGING, JAMES, KEISHA, MARIA, ME, NEWS, OMAR, PATEL, PRIYA, harborline, morningMail } from "./fixtures";
 
 /* Module 6: Working Smarter and Safely (new Outlook for Windows). */
 
@@ -13,10 +13,10 @@ const FD_FOLDERS: OlFolder[] = [
   { id: "fd-inbox", name: "Inbox", mailbox: FRONTDESK.email },
   { id: "fd-sent", name: "Sent Items", mailbox: FRONTDESK.email },
 ];
-const FD_SHARED = [{ name: "Lakeside Front Desk", email: FRONTDESK.email }];
+const FD_SHARED = [{ name: "Harborline Front Desk", email: FRONTDESK.email }];
 
 /* ---------- junk and phishing ---------- */
-const FAKE_IT = person("Lakeside IT Support", "it-support@lakesidemed-help.example.net");
+const FAKE_IT = person("Harborline IT Support", "it-support@harborline-help.example.net");
 const PROMO = person("Deals Today", "offers@dealstoday.example.com");
 const BLAST = person("MedSupply Blast", "promo@medsupplyblast.example.com");
 
@@ -32,11 +32,11 @@ export const outlookModule6Sims: Record<string, SimDefinition[]> = {
         "You will be at a two-day certification class on Thursday and Friday. Coworkers need to know who covers the front desk, and outside offices need a polite answer that doesn't announce your absence to strangers.",
       fileName: "Inbox",
       minutes: 7,
-      initial: lakeside(morningMail().slice(0, 4)),
+      initial: harborline(morningMail().slice(0, 4)),
       tasks: [
         {
           instruction:
-            'Turn on automatic replies from 10/22/2026 8:00 AM to 10/23/2026 5:00 PM with this message for people inside Lakeside: "I am at a training class and back on Monday, October 26. For front desk help, contact Omar Haddad."',
+            'Turn on automatic replies from 10/22/2026 8:00 AM to 10/23/2026 5:00 PM with this message for people inside Harborline: "I am at a training class and back on Monday, October 26. For front desk help, contact Omar Haddad."',
           hint: "Settings (gear) › Accounts › Automatic replies. Turn on automatic replies, check Send replies only during a time period, set the start and end, type the message, and select Save.",
           steps: [
             autoRepliesStep(
@@ -69,7 +69,7 @@ export const outlookModule6Sims: Record<string, SimDefinition[]> = {
         "Do the lesson Challenge in a working copy of new Outlook: write and schedule automatic replies for a day off, with a separate message for outside senders. When you finish, enter your name and print or save your results page to submit.",
       fileName: "Inbox",
       minutes: 6,
-      initial: lakeside(morningMail().slice(0, 3)),
+      initial: harborline(morningMail().slice(0, 3)),
       tasks: [
         {
           instruction:
@@ -84,10 +84,10 @@ export const outlookModule6Sims: Record<string, SimDefinition[]> = {
         },
         {
           instruction:
-            'Add an outside message for everyone outside Lakeside, not only your contacts: "Thank you for contacting Lakeside Medical Associates. I will reply on Monday, November 2. For appointments, call (555) 010-2400."',
+            'Add an outside message for everyone outside Harborline, not only your contacts: "Thank you for contacting Harborline Builders. I will reply on Monday, November 2. For appointments, call (555) 010-2400."',
           hint: "Check Send replies outside your organization, leave Send replies only to contacts unchecked, type the message, and Save.",
           steps: [
-            mentions("autoReplies", "Outside (Anyone outside my organization): Thank you for contacting Lakeside Medical Associates. I will reply on Monday, November 2. For appointments, call (555) 010-2400.", [
+            mentions("autoReplies", "Outside (Anyone outside my organization): Thank you for contacting Harborline Builders. I will reply on Monday, November 2. For appointments, call (555) 010-2400.", [
               "Outside (Anyone outside my organization)",
               "(555) 010-2400",
             ]),
@@ -108,10 +108,10 @@ export const outlookModule6Sims: Record<string, SimDefinition[]> = {
       app: "outlook-new",
       title: "Answer mail from the front desk mailbox",
       scenario:
-        "Patients and partner offices write to frontdesk@lakesidemed.example.com, a shared mailbox the whole front desk team can open. You have permission to it, but it isn't in your folder pane yet. Patients should get replies from the front desk address, not your personal one.",
+        "Patients and partner offices write to frontdesk@harborline.example, a shared mailbox the whole front desk team can open. You have permission to it, but it isn't in your folder pane yet. Patients should get replies from the front desk address, not your personal one.",
       fileName: "Inbox",
       minutes: 7,
-      initial: lakeside(
+      initial: harborline(
         [
           ...morningMail().slice(0, 3),
           msg("s1", MARIA, "Question about my appointment time", "Hello, can you tell me what time my appointment is on Thursday? Thank you, Maria Gonzalez", "2026-10-20T08:25", { to: [FRONTDESK], folder: "fd-inbox", external: true }),
@@ -121,16 +121,16 @@ export const outlookModule6Sims: Record<string, SimDefinition[]> = {
       ),
       tasks: [
         {
-          instruction: "Add the Lakeside Front Desk shared mailbox (frontdesk@lakesidemed.example.com) to your folder pane.",
-          hint: "Right-click your account name (your email address at the top of the folder list) › Add shared folder or mailbox. Type frontdesk@lakesidemed.example.com and add it. It appears under Shared with me.",
-          steps: [{ action: { kind: "dialog", id: "addShared", values: { email: [FRONTDESK.email, "Lakeside Front Desk"] } } }],
+          instruction: "Add the Harborline Front Desk shared mailbox (frontdesk@harborline.example) to your folder pane.",
+          hint: "Right-click your account name (your email address at the top of the folder list) › Add shared folder or mailbox. Type frontdesk@harborline.example and add it. It appears under Shared with me.",
+          steps: [{ action: { kind: "dialog", id: "addShared", values: { email: [FRONTDESK.email, "Harborline Front Desk"] } } }],
         },
         {
           instruction:
             'Open the shared Inbox and reply to Maria Gonzalez from the front desk address with: "Your appointment is at 10:30 AM on Thursday. Please arrive 15 minutes early."',
-          hint: "Under Shared with me › Lakeside Front Desk › Inbox, select Maria's message and select Reply. If you don't see From, select Options › Show From. Choose frontdesk@lakesidemed.example.com in From, type the reply, and select Send.",
+          hint: "Under Shared with me › Harborline Front Desk › Inbox, select Maria's message and select Reply. If you don't see From, select Options › Show From. Choose frontdesk@harborline.example in From, type the reply, and select Send.",
           steps: [
-            { action: { kind: "command", id: "mail.reply" }, requires: { selection: "msg:s1" }, selectHint: "Open Shared with me › Lakeside Front Desk › Inbox and select Maria's message first." },
+            { action: { kind: "command", id: "mail.reply" }, requires: { selection: "msg:s1" }, selectHint: "Open Shared with me › Harborline Front Desk › Inbox and select Maria's message first." },
             { action: { kind: "command", id: "compose.fromAddress", value: FRONTDESK.email } },
             mentions("compose.body", "Your appointment is at 10:30 AM on Thursday. Please arrive 15 minutes early.", ["10:30 AM", "15 minutes early"]),
             SEND,
@@ -139,7 +139,7 @@ export const outlookModule6Sims: Record<string, SimDefinition[]> = {
         {
           instruction:
             'Send a new message from the front desk mailbox to Riverside Imaging Scheduling (scheduling@riversideimaging.example.com) with the subject "Fax line down until noon".',
-          hint: "New mail › Options › Show From (if From isn't showing) › From: frontdesk@lakesidemed.example.com › To › subject › Send.",
+          hint: "New mail › Options › Show From (if From isn't showing) › From: frontdesk@harborline.example › To › subject › Send.",
           steps: [
             NEW_MAIL,
             { action: { kind: "command", id: "compose.fromAddress", value: FRONTDESK.email } },
@@ -159,7 +159,7 @@ export const outlookModule6Sims: Record<string, SimDefinition[]> = {
         "Do the lesson Challenge in a working copy of new Outlook: open the front desk shared mailbox, answer a question from the shared address, and file it. When you finish, enter your name and print or save your results page to submit.",
       fileName: "Inbox",
       minutes: 6,
-      initial: lakeside(
+      initial: harborline(
         [
           ...morningMail().slice(0, 2),
           msg("s1", JAMES, "Parking at your office", "Is there parking near the office entrance?", "2026-10-20T07:50", { to: [FRONTDESK], folder: "fd-inbox", external: true }),
@@ -169,13 +169,13 @@ export const outlookModule6Sims: Record<string, SimDefinition[]> = {
       ),
       tasks: [
         {
-          instruction: "Add the front desk shared mailbox, frontdesk@lakesidemed.example.com.",
+          instruction: "Add the front desk shared mailbox, frontdesk@harborline.example.",
           hint: "Right-click your account name in the folder pane › Add shared folder or mailbox › type the address and add it.",
-          steps: [{ action: { kind: "dialog", id: "addShared", values: { email: [FRONTDESK.email, "Lakeside Front Desk"] } } }],
+          steps: [{ action: { kind: "dialog", id: "addShared", values: { email: [FRONTDESK.email, "Harborline Front Desk"] } } }],
         },
         {
           instruction: 'Reply to James Whitfield\'s parking question from the front desk address: "Yes. Free parking is available in the lot next to the main entrance."',
-          hint: "Shared with me › Lakeside Front Desk › Inbox › select the message › Reply › From: frontdesk@lakesidemed.example.com › type › Send.",
+          hint: "Shared with me › Harborline Front Desk › Inbox › select the message › Reply › From: frontdesk@harborline.example › type › Send.",
           steps: [
             { action: { kind: "command", id: "mail.reply" }, requires: { selection: "msg:s1" }, selectHint: "Select James's message in the shared Inbox first." },
             { action: { kind: "command", id: "compose.fromAddress", value: FRONTDESK.email } },
@@ -201,8 +201,8 @@ export const outlookModule6Sims: Record<string, SimDefinition[]> = {
         "Monday's Inbox has a message that claims to be from IT and asks for your password, a flood of promotions, and an imaging confirmation that landed in Junk Email by mistake. Handle each one the safe way.",
       fileName: "Inbox",
       minutes: 7,
-      initial: lakeside([
-        msg("m1", FAKE_IT, "Action required: your mailbox is full", "Your mailbox has exceeded its limit. Verify your password within 24 hours or your account will be closed: [Verify now](http://lakesidemed-help.example.net/verify)", "2026-10-20T08:50", { to: [ME], external: true }),
+      initial: harborline([
+        msg("m1", FAKE_IT, "Action required: your mailbox is full", "Your mailbox has exceeded its limit. Verify your password within 24 hours or your account will be closed: [Verify now](http://harborline-help.example.net/verify)", "2026-10-20T08:50", { to: [ME], external: true }),
         msg("m2", PROMO, "You've been selected for a FREE gift card", "Claim your reward today. Limited time only!", "2026-10-20T08:10", { to: [ME], external: true }),
         msg("m3", BLAST, "Huge savings on exam gloves!!!", "Third message this week. Order now.", "2026-10-20T07:30", { to: [ME], external: true }),
         msg("m4", IMAGING, "Appointment confirmation: CT referral", "We have scheduled the referred patient for Friday at 1:15 PM.", "2026-10-19T16:40", { to: [ME], external: true, folder: "junk" }),
@@ -210,7 +210,7 @@ export const outlookModule6Sims: Record<string, SimDefinition[]> = {
       ]),
       tasks: [
         {
-          instruction: 'The "mailbox is full" message comes from an outside address that only looks like Lakeside\'s. Don\'t click the link. Report it as phishing.',
+          instruction: 'The "mailbox is full" message comes from an outside address that only looks like Harborline\'s. Don\'t click the link. Report it as phishing.',
           hint: "Select the message, then Home tab › Report › Report phishing (or right-click it › Report › Report phishing).",
           steps: [{ action: { kind: "command", id: "home.report", value: "Report phishing" }, requires: { selection: "msg:m1" }, selectHint: 'Select "Action required: your mailbox is full" first.' }],
         },
@@ -245,8 +245,8 @@ export const outlookModule6Sims: Record<string, SimDefinition[]> = {
         "Do the lesson Challenge in a working copy of new Outlook: decide which messages are phishing, junk or real, and handle each one safely. When you finish, enter your name and print or save your results page to submit.",
       fileName: "Inbox",
       minutes: 6,
-      initial: lakeside([
-        msg("m1", person("Lakeside Payroll", "payroll@lakesidemed-pay.example.net"), "Update your direct deposit today", "Your direct deposit will stop unless you sign in and confirm your bank details: [Sign in](http://lakesidemed-pay.example.net/login)", "2026-10-20T09:00", { to: [ME], external: true }),
+      initial: harborline([
+        msg("m1", person("Harborline Payroll", "payroll@harborline-pay.example.net"), "Update your direct deposit today", "Your direct deposit will stop unless you sign in and confirm your bank details: [Sign in](http://harborline-pay.example.net/login)", "2026-10-20T09:00", { to: [ME], external: true }),
         msg("m2", NEWS, "This week: 5 ways to shorten patient wait times", "Healthcare Admin Weekly. Tips for front desk teams.", "2026-10-20T06:00", { to: [ME], external: true }),
         msg("m3", BLAST, "Last chance: glove sale", "Order now.", "2026-10-20T07:30", { to: [ME], external: true }),
         msg("m4", PATEL, "Flu clinic staffing", "Can you confirm staffing for Saturday?", "2026-10-19T17:10", { to: [ME], folder: "junk" }),
@@ -263,9 +263,9 @@ export const outlookModule6Sims: Record<string, SimDefinition[]> = {
           steps: [{ action: { kind: "command", id: "junk.blockAddress", value: BLAST.email }, alt: [{ kind: "command", id: "home.junk", value: "Block Sender" }] }],
         },
         {
-          instruction: "Dr. Patel's message went to Junk Email. Mark it as not junk.",
+          instruction: "Raj Patel's message went to Junk Email. Mark it as not junk.",
           hint: "Junk Email › select the message › Not junk.",
-          steps: [{ action: { kind: "command", id: "home.junk", value: "Not Junk" }, requires: { selection: "msg:m4" }, selectHint: "Open Junk Email and select Dr. Patel's message first." }],
+          steps: [{ action: { kind: "command", id: "home.junk", value: "Not Junk" }, requires: { selection: "msg:m4" }, selectHint: "Open Junk Email and select Raj Patel's message first." }],
         },
       ],
     },
@@ -277,10 +277,10 @@ export const outlookModule6Sims: Record<string, SimDefinition[]> = {
       app: "outlook-new",
       title: "Protect sensitive mail and make it accessible",
       scenario:
-        "Keisha needs the October billing report, which lists patient account balances. Denise wants the new staff parking map sent to the front desk team, including Omar, who uses a screen reader. And Dr. Patel asked you to confirm she reads the schedule change.",
+        "Keisha needs the October billing report, which lists patient account balances. Denise wants the new staff parking map sent to the front desk team, including Omar, who uses a screen reader. And Raj Patel asked you to confirm she reads the schedule change.",
       fileName: "Inbox",
       minutes: 9,
-      initial: lakeside(morningMail().slice(0, 3), {
+      initial: harborline(morningMail().slice(0, 3), {
         sensitivityLabels: LABELS,
         files: [
           { name: "Billing Report October.xlsx", size: "96 KB" },
@@ -317,8 +317,8 @@ export const outlookModule6Sims: Record<string, SimDefinition[]> = {
           ],
         },
         {
-          instruction: 'Send Dr. Patel a message with the subject "Clinic schedule change Friday" and request a read receipt.',
-          hint: "New mail › Options tab › Request a read receipt. Then To: Dr. Patel, the subject, and Send.",
+          instruction: 'Send Raj Patel a message with the subject "Clinic schedule change Friday" and request a read receipt.',
+          hint: "New mail › Options tab › Request a read receipt. Then To: Raj Patel, the subject, and Send.",
           steps: [
             NEW_MAIL,
             { action: { kind: "command", id: "options.readReceipt" } },
@@ -338,7 +338,7 @@ export const outlookModule6Sims: Record<string, SimDefinition[]> = {
         "Do the lesson Challenge in a working copy of new Outlook: send one message that needs protection and one that needs alt text. When you finish, enter your name and print or save your results page to submit.",
       fileName: "Inbox",
       minutes: 7,
-      initial: lakeside(morningMail().slice(0, 2), {
+      initial: harborline(morningMail().slice(0, 2), {
         sensitivityLabels: LABELS,
         files: [
           { name: "Insurance Card Scans.pdf", size: "640 KB" },
@@ -372,7 +372,7 @@ export const outlookModule6Sims: Record<string, SimDefinition[]> = {
           ],
         },
         {
-          instruction: 'Send Dr. Patel a message with the subject "Vaccine fridge check moved to 4:00 PM", marked high importance, with a read receipt requested.',
+          instruction: 'Send Raj Patel a message with the subject "Vaccine fridge check moved to 4:00 PM", marked high importance, with a read receipt requested.',
           hint: "New mail › Options tab › High importance and Request a read receipt › To › subject › Send.",
           steps: [
             NEW_MAIL,
@@ -393,21 +393,21 @@ export const outlookModule6Sims: Record<string, SimDefinition[]> = {
       app: "outlook-new",
       title: "Use Copilot, then check its work",
       scenario:
-        "Lakeside has Microsoft 365 Copilot. A long thread about Saturday's flu clinic has eleven replies, and you need the decisions fast. Then you need a short, friendly reminder for the clinic staff. Copilot can help with both, but you are responsible for what you send.",
+        "Harborline has Microsoft 365 Copilot. A long thread about Saturday's flu clinic has eleven replies, and you need the decisions fast. Then you need a short, friendly reminder for the clinic staff. Copilot can help with both, but you are responsible for what you send.",
       fileName: "Inbox",
       minutes: 7,
-      initial: lakeside(
+      initial: harborline(
         [
           msg(
             "m1",
             DENISE,
             "RE: Saturday flu clinic plan (11 messages)",
-            "Final plan after everyone's replies:\n\n- Doors open at 8:00 AM; staff arrive by 7:30 AM.\n- Luis and Priya give the vaccines; Omar runs check-in.\n- Taylor brings the sign-in sheets and handouts.\n- Dr. Patel is on call by phone.\n- Parking: staff use the Elm Street lot.\n\nDenise",
+            "Final plan after everyone's replies:\n\n- Doors open at 8:00 AM; staff arrive by 7:30 AM.\n- Luis and Priya give the vaccines; Omar runs check-in.\n- Taylor brings the sign-in sheets and handouts.\n- Raj Patel is on call by phone.\n- Parking: staff use the Elm Street lot.\n\nDenise",
             "2026-10-20T08:45",
             {
               to: [ME, OMAR, PRIYA],
               summary:
-                "Denise confirmed the flu clinic plan: staff arrive by 7:30 AM and doors open at 8:00 AM. Luis and Priya give vaccines, Omar runs check-in, and you bring the sign-in sheets and handouts. Dr. Patel is on call, and staff park in the Elm Street lot.",
+                "Denise confirmed the flu clinic plan: staff arrive by 7:30 AM and doors open at 8:00 AM. Luis and Priya give vaccines, Omar runs check-in, and you bring the sign-in sheets and handouts. Raj Patel is on call, and staff park in the Elm Street lot.",
             },
           ),
           ...morningMail().slice(1, 4),

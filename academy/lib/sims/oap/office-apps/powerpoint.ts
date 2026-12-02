@@ -10,7 +10,7 @@ const typeIn = (target: string, value: string | string[]): SimStep => ({ action:
 
 /** Last year's orientation deck (lesson: intro-to-powerpoint-2019). */
 const lastYear: PptSlide[] = [
-  { id: "s1", layout: "Title Slide", title: "New Staff Orientation", subtitle: "Lakeside Medical Associates · Welcome to the Team" },
+  { id: "s1", layout: "Title Slide", title: "New Staff Orientation", subtitle: "Harborline Builders · Welcome to the Team" },
   { id: "s2", layout: "Title and Content", title: "Welcome and Our Culture", body: ["Patients come first", "Every role matters", "Ask questions early"] },
   { id: "s3", layout: "Title and Content", title: "Office Layout and Access", body: ["Staff entrance on Elm Street", "Badge access starts at 7:00 AM", "Break room on the second floor"] },
   { id: "s4", layout: "Title and Content", title: "Key Systems and Tools", body: ["Electronic health record (EHR)", "Phone system and voicemail", "Scheduling software"] },
@@ -26,7 +26,7 @@ const lastYear: PptSlide[] = [
 const monday: PptSlide[] = [
   { id: "s1", layout: "Title Slide", title: "New Staff Orientation", subtitle: "Monday, November 2, 2026 · Conference Room B", notes: "Welcome the four new hires and introduce yourself. Explain that the session runs about 45 minutes." },
   { id: "s2", layout: "Title and Content", title: "Agenda", body: ["About us", "Meet the team", "Office policies", "Key systems", "Patient communication", "Your first day"], notes: "Keep the agenda to one minute." },
-  { id: "s3", layout: "Title and Content", title: "About Lakeside Medical Associates", body: ["Founded in 2004", "Family and internal medicine", "About 180 patient visits a day"] },
+  { id: "s3", layout: "Title and Content", title: "About Harborline Builders", body: ["Founded in 2004", "Family and internal medicine", "About 180 patient visits a day"] },
   { id: "s4", layout: "Title and Content", title: "Meet the Team", body: ["Dr. Rachel Kim, Medical Director", "Monica Reyes, Office Manager", "Andre Wallace, Nurse Manager"], notes: "Point out that Monica approves time off and schedules." },
   { id: "s5", layout: "Title and Content", title: "Office Policies", body: ["Business casual dress code", "Phones away at the front desk", "Arrive 10 minutes early"] },
   { id: "s6", layout: "Title and Content", title: "Key Systems Overview", body: ["EHR for charts and visits", "Phone system and voicemail", "Scheduling software"] },
@@ -38,9 +38,9 @@ const monday: PptSlide[] = [
 
 /** The capstone deck before branding (lesson: powerpoint-capstone). */
 const capstoneSlides: PptSlide[] = [
-  { id: "s1", layout: "Title Slide", title: "Welcome to Lakeside Medical Associates", subtitle: "New Staff Orientation · November 2, 2026" },
+  { id: "s1", layout: "Title Slide", title: "Welcome to Harborline Builders", subtitle: "New Staff Orientation · November 2, 2026" },
   { id: "s2", layout: "Title and Content", title: "Agenda", body: ["About us", "Meet the team", "Office policies", "Key systems", "Patient communication", "HIPAA and privacy", "Contacts", "Your first day"] },
-  { id: "s3", layout: "Title and Content", title: "About Lakeside Medical Associates", body: ["Founded in 2004", "Family and internal medicine", "About 180 patient visits a day", "42 providers and staff"] },
+  { id: "s3", layout: "Title and Content", title: "About Harborline Builders", body: ["Founded in 2004", "Family and internal medicine", "About 180 patient visits a day", "42 providers and staff"] },
   { id: "s4", layout: "Title and Content", title: "Meet the Team", body: ["Dr. Rachel Kim, Medical Director", "Monica Reyes, Office Manager", "Andre Wallace, Nurse Manager", "Tasha Greene, Billing Coordinator"] },
   { id: "s5", layout: "Title and Content", title: "Office Policies", body: ["Business casual dress code", "30-minute lunch, two short breaks", "Personal phones away at the desk", "Park in the staff lot", "Arrive 10 minutes early"] },
   {
@@ -93,10 +93,10 @@ const excelChart = {
 
 /** Where the chart was copied from, so Paste Special can Paste Link it (module-6 sim). */
 const expenseWorkbook = "Expense Dashboard - May 2026.xlsx";
-const excelClip = { kind: "obj", objs: [excelChart], source: { app: "Excel", file: expenseWorkbook, path: "OneDrive › Documents › Lakeside", item: "Dashboard!Chart 1" } };
+const excelClip = { kind: "obj", objs: [excelChart], source: { app: "Excel", file: expenseWorkbook, path: "OneDrive › Documents › Harborline", item: "Dashboard!Chart 1" } };
 /** Copied earlier from the Word report; waits on the Office Clipboard. */
 const reportSummary = "May expenses totaled $47,330, all within budget.";
-const wordClip = { kind: "text", lines: [reportSummary], source: { app: "Word", file: "Monthly Report - May 2026 - Lakeside Medical.docx" } };
+const wordClip = { kind: "text", lines: [reportSummary], source: { app: "Word", file: "Monthly Report - May 2026 - Harborline Builders.docx" } };
 /** The workbook after Accounting's correction (Facilities 6,150 → 6,480): what Update Link reads. */
 const correctedWorkbook = { [expenseWorkbook]: { series: excelChart.series.map((s) => (s.label === "Facilities" ? { ...s, value: 6480 } : s)) } };
 
@@ -128,7 +128,7 @@ export const powerpointSims: Record<string, SimDefinition[]> = {
       id: "oa-ppt-m5-intro-1",
       app: "powerpoint",
       title: "Get last year's orientation deck in shape",
-      scenario: "Your supervisor at Lakeside Medical Associates handed you last year's new staff orientation deck. Before the new hires start next month, review it in the right views, put the slides in order, and save a working copy plus a version the waiting room kiosk can run on its own.",
+      scenario: "Your supervisor at Harborline Builders handed you last year's new staff orientation deck. Before the new hires start next month, review it in the right views, put the slides in order, and save a working copy plus a version the waiting room kiosk can run on its own.",
       fileName: "Staff Orientation 2025.pptx",
       minutes: 6,
       initial: { active: "s1", slides: lastYear },
@@ -173,9 +173,9 @@ export const powerpointSims: Record<string, SimDefinition[]> = {
           steps: [{ action: { kind: "command", id: "slides.layout", value: "Title Only" }, requires: { slide: "s11" }, selectHint: "Click the new “Your First Day: Next Steps” slide in the thumbnails first." }],
         },
         {
-          instruction: "Save the presentation as a PowerPoint Presentation (.pptx) with the file name “Staff Orientation - Lakeside Medical”.",
+          instruction: "Save the presentation as a PowerPoint Presentation (.pptx) with the file name “Staff Orientation - Harborline Builders”.",
           hint: "File › Save As (or F12) › This PC. Type the file name, keep PowerPoint Presentation (*.pptx) as the file type, then click Save.",
-          steps: [{ action: { kind: "dialog", id: "file.saveAs", values: { name: "Staff Orientation - Lakeside Medical", format: "PowerPoint Presentation (*.pptx)" } } }],
+          steps: [{ action: { kind: "dialog", id: "file.saveAs", values: { name: "Staff Orientation - Harborline Builders", format: "PowerPoint Presentation (*.pptx)" } } }],
         },
         {
           instruction: "Save a copy named “Staff Orientation - Kiosk” that opens straight into the slide show when someone double-clicks it.",
@@ -198,7 +198,7 @@ export const powerpointSims: Record<string, SimDefinition[]> = {
         active: "s1",
         theme: "Organic",
         slides: [
-          { id: "s1", layout: "Title Slide", title: "New Staff Orientation", subtitle: "Lakeside Medical Associates" },
+          { id: "s1", layout: "Title Slide", title: "New Staff Orientation", subtitle: "Harborline Builders" },
           { id: "s2", layout: "Title and Content", title: "What We'll Cover", body: ["Our culture", "Office layout", "Key systems", "HIPAA basics"] },
           { id: "s3", layout: "Title and Content", title: "Welcome and Our Culture", body: ["Patients come first", "Every role matters", "Ask questions early"] },
           { id: "s4", layout: "Title and Content", title: "Office Layout and Access", titleProps: { color: "#FFFF00", size: 54, font: "Times New Roman" }, body: ["Staff entrance on Elm Street", "Badge access starts at 7:00 AM"] },
@@ -238,7 +238,7 @@ export const powerpointSims: Record<string, SimDefinition[]> = {
           }],
         },
         {
-          instruction: "On the slide master, add a text box with the footer “Lakeside Medical Associates | Confidential” and align it to the bottom of the slide.",
+          instruction: "On the slide master, add a text box with the footer “Harborline Builders | Confidential” and align it to the bottom of the slide.",
           hint: "With the slide master selected (the large top thumbnail): Insert tab › Text group › Text Box. Type the footer, then click outside the box. With the text box still selected: Shape Format tab › Arrange group › Align › Align Bottom.",
           steps: [
             {
@@ -246,7 +246,7 @@ export const powerpointSims: Record<string, SimDefinition[]> = {
               requires: { slide: "master", selection: ["master", "master.title", "master.body"] },
               selectHint: "Click the slide master, the large thumbnail at the top of the left pane, so the text box goes on every slide.",
             },
-            typeIn("master.o1", "Lakeside Medical Associates | Confidential"),
+            typeIn("master.o1", "Harborline Builders | Confidential"),
             {
               action: { kind: "command", id: "object.align", value: "Align Bottom" },
               requires: { slide: "master", selection: "master.o1" },
@@ -275,14 +275,14 @@ export const powerpointSims: Record<string, SimDefinition[]> = {
       id: "oa-ppt-m5-design-2",
       app: "powerpoint",
       title: "Make the flu season slides easy to read",
-      scenario: "This flu season deck plays in the Lakeside Medical Associates waiting room, where some patients have low vision and everyone is a little stressed. Apply the 6×6 rule, fix the contrast and font sizes, and turn the topic list into a diagram.",
+      scenario: "This flu season deck plays in the Harborline Builders waiting room, where some patients have low vision and everyone is a little stressed. Apply the 6×6 rule, fix the contrast and font sizes, and turn the topic list into a diagram.",
       fileName: "Flu Season Patient Education.pptx",
       minutes: 7,
       initial: {
         active: "s1",
         theme: "Slice",
         slides: [
-          { id: "s1", layout: "Title Slide", title: "Flu Season: Protect Your Family", subtitle: "Patient Education · Lakeside Medical Associates" },
+          { id: "s1", layout: "Title Slide", title: "Flu Season: Protect Your Family", subtitle: "Patient Education · Harborline Builders" },
           { id: "s2", layout: "Title and Content", title: "What We'll Cover", body: ["What the flu is", "Who should get a flu shot", "How to stop the spread", "When to call us"] },
           { id: "s3", layout: "Title and Content", title: "Who Should Get a Flu Shot", bodyProps: { color: "#FFFF00" }, body: ["Everyone 6 months and older", "Adults 65 and older", "Pregnant patients", "People with asthma or diabetes"] },
           { id: "s4", layout: "Title and Content", title: "How to Stop the Spread", titleProps: { font: "Times New Roman" }, body: fluWaysToStop },
@@ -372,7 +372,7 @@ export const powerpointSims: Record<string, SimDefinition[]> = {
         active: "s1",
         theme: "Facet",
         slides: [
-          { id: "s1", layout: "Title Slide", title: "Welcome to Lakeside Medical Associates", subtitle: "New Staff Orientation" },
+          { id: "s1", layout: "Title Slide", title: "Welcome to Harborline Builders", subtitle: "New Staff Orientation" },
           { id: "s2", layout: "Two Content", title: "Meet the Team", body: ["12 providers and nurses", "8 front office staff", "One goal: patients first"] },
           {
             id: "s3",
@@ -451,7 +451,7 @@ export const powerpointSims: Record<string, SimDefinition[]> = {
         active: "s1",
         theme: "Facet",
         slides: [
-          { id: "s1", layout: "Title Slide", title: "Welcome to Lakeside Medical Associates", subtitle: "New Staff Orientation" },
+          { id: "s1", layout: "Title Slide", title: "Welcome to Harborline Builders", subtitle: "New Staff Orientation" },
           { id: "s2", layout: "Title and Content", title: "A Welcome from Dr. Kim", transition: "Vortex" },
           { id: "s3", layout: "Title and Content", title: "Patient Communication Standards", titleAnimation: "Bounce", transition: "Honeycomb", body: ["Greet every patient by name", "Make eye contact and listen", "Use plain language", "Walk patients to the exam room"] },
           { id: "s4", layout: "Title and Content", title: "HIPAA Basics", transition: "Cube", body: ["Share only what is needed", "Log out of the EHR every time", "Report concerns right away"] },
@@ -617,11 +617,11 @@ export const powerpointSims: Record<string, SimDefinition[]> = {
           steps: [{ action: { kind: "dialog", id: "file.print", values: { copies: 1, layout: "Notes Pages" } } }],
         },
         {
-          instruction: "Export a PDF named “Staff Orientation PDF - Lakeside Medical” to email to the new hires before Monday.",
+          instruction: "Export a PDF named “Staff Orientation PDF - Harborline Builders” to email to the new hires before Monday.",
           hint: "File › Export › Create PDF/XPS Document. Type the name, then click Create PDF/XPS.",
           steps: [{
-            action: { kind: "dialog", id: "file.exportPdf", values: { name: "Staff Orientation PDF - Lakeside Medical" } },
-            alt: [{ kind: "dialog", id: "file.saveAs", values: { name: "Staff Orientation PDF - Lakeside Medical", format: "PDF (*.pdf)" } }],
+            action: { kind: "dialog", id: "file.exportPdf", values: { name: "Staff Orientation PDF - Harborline Builders" } },
+            alt: [{ kind: "dialog", id: "file.saveAs", values: { name: "Staff Orientation PDF - Harborline Builders", format: "PDF (*.pdf)" } }],
           }],
         },
         {
@@ -649,9 +649,9 @@ export const powerpointSims: Record<string, SimDefinition[]> = {
           steps: [{ action: { kind: "command", id: "design.theme", value: "Retrospect" } }],
         },
         {
-          instruction: "Add the footer “Lakeside Medical Associates | Confidential” to every slide except the title slide.",
+          instruction: "Add the footer “Harborline Builders | Confidential” to every slide except the title slide.",
           hint: "Insert tab › Text group › Header & Footer. Check Footer, type the text, check Don't show on title slide, then click Apply to All.",
-          steps: [{ action: { kind: "dialog", id: "headerFooter", values: { footer: true, footerText: "Lakeside Medical Associates | Confidential", dontShowOnTitle: true } } }],
+          steps: [{ action: { kind: "dialog", id: "headerFooter", values: { footer: true, footerText: "Harborline Builders | Confidential", dontShowOnTitle: true } } }],
         },
         {
           instruction: "Slide 10 is the closing slide and only needs its title. Change its layout to Title Only.",
@@ -702,7 +702,7 @@ export const powerpointSims: Record<string, SimDefinition[]> = {
       scenario: "The orientation deck is built and branded. Finish the checklist: one consistent transition, click-by-click reveals on the two most important slides, notes for the closing slide, a test run, and the three files the office manager asked for.",
       fileName: "Staff Orientation - Draft.pptx",
       minutes: 7,
-      initial: { active: "s1", theme: "Retrospect", footer: { text: "Lakeside Medical Associates | Confidential" }, flags: { dontShowOnTitle: true }, slides: capstoneBranded },
+      initial: { active: "s1", theme: "Retrospect", footer: { text: "Harborline Builders | Confidential" }, flags: { dontShowOnTitle: true }, slides: capstoneBranded },
       tasks: [
         {
           instruction: "Apply the Fade transition to slide 1, then use it on every slide.",
@@ -750,9 +750,9 @@ export const powerpointSims: Record<string, SimDefinition[]> = {
           ],
         },
         {
-          instruction: "Save the presentation as a PowerPoint Presentation (.pptx) named “Staff Orientation - Final - Lakeside Medical”.",
+          instruction: "Save the presentation as a PowerPoint Presentation (.pptx) named “Staff Orientation - Final - Harborline Builders”.",
           hint: "File › Save As (or F12) › This PC. Type the name, keep PowerPoint Presentation (*.pptx) as the file type, then click Save.",
-          steps: [{ action: { kind: "dialog", id: "file.saveAs", values: { name: "Staff Orientation - Final - Lakeside Medical", format: "PowerPoint Presentation (*.pptx)" } } }],
+          steps: [{ action: { kind: "dialog", id: "file.saveAs", values: { name: "Staff Orientation - Final - Harborline Builders", format: "PowerPoint Presentation (*.pptx)" } } }],
         },
         {
           instruction: "Save a copy named “Staff Orientation - Kiosk” that opens straight into the slide show.",
@@ -760,11 +760,11 @@ export const powerpointSims: Record<string, SimDefinition[]> = {
           steps: [{ action: { kind: "dialog", id: "file.saveAs", values: { name: "Staff Orientation - Kiosk", format: "PowerPoint Show (*.ppsx)" } } }],
         },
         {
-          instruction: "Export a PDF named “Staff Orientation - Pre-Read - Lakeside Medical” to email to the new hires.",
+          instruction: "Export a PDF named “Staff Orientation - Pre-Read - Harborline Builders” to email to the new hires.",
           hint: "File › Export › Create PDF/XPS Document. Type the name, then click Create PDF/XPS.",
           steps: [{
-            action: { kind: "dialog", id: "file.exportPdf", values: { name: "Staff Orientation - Pre-Read - Lakeside Medical" } },
-            alt: [{ kind: "dialog", id: "file.saveAs", values: { name: "Staff Orientation - Pre-Read - Lakeside Medical", format: "PDF (*.pdf)" } }],
+            action: { kind: "dialog", id: "file.exportPdf", values: { name: "Staff Orientation - Pre-Read - Harborline Builders" } },
+            alt: [{ kind: "dialog", id: "file.saveAs", values: { name: "Staff Orientation - Pre-Read - Harborline Builders", format: "PDF (*.pdf)" } }],
           }],
         },
       ],
@@ -781,12 +781,12 @@ export const powerpointSims: Record<string, SimDefinition[]> = {
       app: "powerpoint",
       title: "Link the Excel expense chart into the monthly summary",
       scenario: "You are building the PowerPoint part of the monthly operations package for Dr. Rachel Kim. The expense chart is already copied from the Excel dashboard. Paste it on the summary slide with a link to the workbook so it stays current, pick up Accounting's correction, add your observations and the Word report's summary, make a partner-safe copy of the chart, and get the file ready to share.",
-      fileName: "Monthly Summary - May 2026 - Lakeside Medical.pptx",
+      fileName: "Monthly Summary - May 2026 - Harborline Builders.pptx",
       minutes: 8,
       initial: {
         active: "s1",
         theme: "Integral",
-        saved: { name: "Monthly Summary - May 2026 - Lakeside Medical.pptx", location: "OneDrive - Personal", autosave: true },
+        saved: { name: "Monthly Summary - May 2026 - Harborline Builders.pptx", location: "OneDrive - Personal", autosave: true },
         flags: {
           clip: JSON.stringify(excelClip),
           clipCut: false,
@@ -794,7 +794,7 @@ export const powerpointSims: Record<string, SimDefinition[]> = {
           linkSources: JSON.stringify(correctedWorkbook),
         },
         slides: [
-          { id: "s1", layout: "Title Slide", title: "Monthly Operations Summary", subtitle: "May 2026 · Lakeside Medical Associates" },
+          { id: "s1", layout: "Title Slide", title: "Monthly Operations Summary", subtitle: "May 2026 · Harborline Builders" },
           { id: "s2", layout: "Title Only", title: "Monthly Expense Summary" },
           { id: "s3", layout: "Title and Content", title: "Key Observations" },
         ],
@@ -855,16 +855,16 @@ export const powerpointSims: Record<string, SimDefinition[]> = {
           ],
         },
         {
-          instruction: "Share the presentation with Monica Reyes (monica.reyes@lakeside.example.com) so the two of you can edit it at the same time.",
+          instruction: "Share the presentation with Monica Reyes (monica.reyes@harborline.example.com) so the two of you can edit it at the same time.",
           hint: "File › Share. Type the email address, keep Can edit, then click Send. Because the file is saved in OneDrive, you can both work in it at once.",
-          steps: [{ action: { kind: "dialog", id: "file.share", values: { email: "monica.reyes@lakeside.example.com", permission: "Can edit" } } }],
+          steps: [{ action: { kind: "dialog", id: "file.share", values: { email: "monica.reyes@harborline.example.com", permission: "Can edit" } } }],
         },
         {
-          instruction: "Export a PDF named “Monthly Summary - May 2026 - Lakeside Medical” for readers who do not have PowerPoint.",
+          instruction: "Export a PDF named “Monthly Summary - May 2026 - Harborline Builders” for readers who do not have PowerPoint.",
           hint: "File › Export › Create PDF/XPS Document. Type the name, then click Create PDF/XPS.",
           steps: [{
-            action: { kind: "dialog", id: "file.exportPdf", values: { name: "Monthly Summary - May 2026 - Lakeside Medical" } },
-            alt: [{ kind: "dialog", id: "file.saveAs", values: { name: "Monthly Summary - May 2026 - Lakeside Medical", format: "PDF (*.pdf)" } }],
+            action: { kind: "dialog", id: "file.exportPdf", values: { name: "Monthly Summary - May 2026 - Harborline Builders" } },
+            alt: [{ kind: "dialog", id: "file.saveAs", values: { name: "Monthly Summary - May 2026 - Harborline Builders", format: "PDF (*.pdf)" } }],
           }],
         },
       ],

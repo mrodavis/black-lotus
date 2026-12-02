@@ -30,7 +30,7 @@ export const powerpointModule2Lessons: Lesson[] = [
        blocks: [
          {
            type: "scenario",
-           role: "You present quarterly results at Lakeside Medical Associates.",
+           role: "You present quarterly results at Harborline Builders.",
            text: "Your key slide holds ninety words in five bullets. You watch the room read it, and by the time you reach your second sentence they have finished and are checking their phones. The information was delivered. The point was not.",
            task: "Reduce each slide to what genuinely benefits from being seen, and move the rest to the notes.",
          },
@@ -331,7 +331,7 @@ sections: [
      blocks: [
        {
          type: "scenario",
-         role: "You explain the referral workflow at Lakeside Medical Associates.",
+         role: "You explain the referral workflow at Harborline Builders.",
          text: "Six bullets describing six sequential steps. The audience sees six equal-looking items and cannot tell that order matters, that step three depends on step two, or where the decision point is. A simple diagram would have shown all three instantly.",
          task: "Use numbers when sequence matters, and consider whether a list is the right form at all.",
        },
@@ -584,7 +584,7 @@ sections: [
      blocks: [
        {
          type: "scenario",
-         role: "You prepare a training slide at Lakeside Medical Associates.",
+         role: "You prepare a training slide at Harborline Builders.",
          text: "You cram five bullets in by cutting line spacing to 0.8. On your monitor it is fine. Projected in a room with the lights on, the lines run together into a gray block and the people at the back read none of it.",
          task: "Use spacing to aid legibility, and treat crowding as a signal to cut content.",
        },
@@ -893,13 +893,13 @@ sections: [
      blocks: [
        {
          type: "scenario",
-         role: "You update the orientation deck at Lakeside Medical Associates.",
+         role: "You update the orientation deck at Harborline Builders.",
          text: "The practice changes its name. The old name appears on thirty-one of forty slides, including several inside diagrams. Slide by slide, this is half an hour and a guarantee of missing two.",
          task: "Replace throughout the deck in one action, then verify the result.",
        },
        {
          type: "paragraph",
-         text: "Replace (Ctrl+H) works across every slide at once. Match case is available and worth using for a proper noun, so you change the practice name without touching an ordinary word that happens to contain the same letters.",
+         text: "Replace (Ctrl+H) works across every slide at once. Match case is available and worth using for a proper noun, so you change the company name without touching an ordinary word that happens to contain the same letters.",
        },
        {
          type: "callout",

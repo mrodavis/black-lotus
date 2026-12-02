@@ -30,7 +30,7 @@ export const powerpointModule7Lessons: Lesson[] = [
        blocks: [
          {
            type: "scenario",
-           role: "You present budget figures at Lakeside Medical Associates.",
+           role: "You present budget figures at Harborline Builders.",
            text: "You paste a twelve-column, thirty-row table from Excel onto a slide. At the back of the room it is a gray texture. Nobody reads a single figure, and the two numbers that actually mattered are lost among four hundred that did not.",
            task: "Put the few figures that matter on the slide, and give the full table out as a handout.",
          },
@@ -371,7 +371,7 @@ export const powerpointModule7Lessons: Lesson[] = [
        blocks: [
          {
            type: "scenario",
-           role: "You present spending trends at Lakeside Medical Associates.",
+           role: "You present spending trends at Harborline Builders.",
            text: "You paste the chart from your Excel report: eight series, gridlines, a legend on the right, and axis labels at nine point. In the report, where a reader can study it, it works. Projected, it is a colored tangle.",
            task: "Rebuild the chart for a glance from six meters away, not for a reader at a desk.",
          },
@@ -734,7 +734,7 @@ export const powerpointModule7Lessons: Lesson[] = [
        blocks: [
          {
            type: "scenario",
-           role: "You present the referral process at Lakeside Medical Associates.",
+           role: "You present the referral process at Harborline Builders.",
            text: "Six sequential steps as bullets read as six equal items. The same six in a Process graphic show direction, order, and where the flow branches — the structure becomes visible rather than merely stated.",
            task: "Choose the SmartArt category that matches the actual relationship in your content.",
          },

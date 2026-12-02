@@ -34,7 +34,7 @@ LESSON 1 – WORKING WITH STYLES
        blocks: [
          {
            type: "scenario",
-           role: "You maintain the policy manual at Lakeside Medical Associates.",
+           role: "You maintain the policy manual at Harborline Builders.",
            text: "The manual has sixty section headings, each formatted by hand: select, set 14 point, bold, dark blue. Leadership adopts a new visual identity and headings must become 16 point in a different typeface. Formatted by hand, that is sixty repetitions. Formatted with a style, it is one change.",
            task: "Understand styles well enough that a document-wide formatting change is one action, not sixty.",
          },
@@ -276,8 +276,8 @@ LESSON 2 – MODIFYING STYLES
        blocks: [
          {
            type: "scenario",
-           role: "You are updating the policy manual at Lakeside Medical Associates.",
-           text: "Every Heading 1 in the manual must become 16 point in the practice's new typeface. The headings already use the Heading 1 style, so the work is one dialog rather than sixty selections.",
+           role: "You are updating the policy manual at Harborline Builders.",
+           text: "Every Heading 1 in the manual must become 16 point in the company's new typeface. The headings already use the Heading 1 style, so the work is one dialog rather than sixty selections.",
            task: "Modify a style once and watch the whole document follow.",
          },
          {
@@ -287,7 +287,7 @@ LESSON 2 – MODIFYING STYLES
          {
            type: "callout",
            variant: "info",
-           text: "The Modify dialog offers 'Only in this document' and 'New documents based on this template.' The first changes this file alone. The second writes the change into the underlying template, so every future document inherits it. Choose the template option deliberately — it is how you make practice-wide standards stick, and also how you accidentally change the look of everything you create from then on.",
+           text: "The Modify dialog offers 'Only in this document' and 'New documents based on this template.' The first changes this file alone. The second writes the change into the underlying template, so every future document inherits it. Choose the template option deliberately — it is how you make company-wide standards stick, and also how you accidentally change the look of everything you create from then on.",
          },
          {
            type: "tip",
@@ -473,7 +473,7 @@ LESSON 3 – STYLE SETS
        blocks: [
          {
            type: "scenario",
-           role: "You are preparing a report for the board at Lakeside Medical Associates.",
+           role: "You are preparing a report for the board at Harborline Builders.",
            text: "The content is finished but the document looks like a first draft. You could adjust each style by hand, or you could apply a style set and see the whole document restyled coherently in one click — then fine-tune from there.",
            task: "Use style sets to reach a professional baseline quickly, instead of designing every style from scratch.",
          },
@@ -650,8 +650,8 @@ LESSON 4 – USING THEMES
        blocks: [
          {
            type: "scenario",
-           role: "You produce patient-facing materials at Lakeside Medical Associates.",
-           text: "The practice adopts a new color palette. Your documents contain headings, chart series, table shading, and shape fills, all colored by hand from the standard palette. Updating them means finding every colored object in every document.",
+           role: "You produce customer-facing materials at Harborline Builders.",
+           text: "The company adopts a new color palette. Your documents contain headings, chart series, table shading, and shape fills, all colored by hand from the standard palette. Updating them means finding every colored object in every document.",
            task: "Use theme colors, so a palette change is one selection rather than an audit.",
          },
          {
@@ -664,7 +664,7 @@ LESSON 4 – USING THEMES
          },
          {
            type: "tip",
-           text: "Set up the practice's palette and fonts once, then Design > Themes > Save Current Theme. The theme appears in the gallery in Word, Excel, and PowerPoint, so a report, its spreadsheet, and the presentation about it all match without anyone having to remember hex codes.",
+           text: "Set up the company's palette and fonts once, then Design > Themes > Save Current Theme. The theme appears in the gallery in Word, Excel, and PowerPoint, so a report, its spreadsheet, and the presentation about it all match without anyone having to remember hex codes.",
          },
        ],
      },
@@ -856,7 +856,7 @@ LESSON 5 – TABLE OF CONTENTS
        blocks: [
          {
            type: "scenario",
-           role: "You are finishing the staff handbook at Lakeside Medical Associates.",
+           role: "You are finishing the staff handbook at Harborline Builders.",
            text: "The handbook runs to eighty pages with forty sections, and it is revised every quarter. A hand-typed contents list would be wrong within a week of every revision — each edit shifts the page numbers below it.",
            task: "Generate a contents list that rebuilds itself from the document's own headings.",
          },

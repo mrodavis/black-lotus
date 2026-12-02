@@ -23,10 +23,10 @@ const ORDER_ITEMS: [string, string, number, number][] = [
 const COST_ROWS: [string, string, number, number][] = [
   ["Exam table paper", "Medline Industries", 12, 18.5],
   ["Nitrile gloves (M)", "McKesson", 30, 8.25],
-  ["Alcohol prep pads", "Cardinal Health", 20, 4.4],
+  ["Alcohol prep pads", "Northside Lumber", 20, 4.4],
   ["Gauze pads 4x4", "McKesson", 18, 9.8],
   ["Sharps container", "Medline Industries", 6, 11],
-  ["Specimen cups", "Cardinal Health", 10, 22.4],
+  ["Specimen cups", "Northside Lumber", 10, 22.4],
   ["Disinfecting wipes", "Henry Schein", 15, 8.75],
   ["Hand sanitizer 1 L", "Henry Schein", 8, 12.6],
   ["Patient gowns", "Medline Industries", 10, 26],
@@ -44,7 +44,7 @@ export const excelModule2Sims: Record<string, SimDefinition[]> = {
       app: "excel",
       title: "Enter this week's supply orders",
       scenario:
-        "You are entering supply orders at Lakeside Medical Associates. The order numbers need to continue, one catalog number keeps losing its leading zero, a cancelled order needs clearing, and the billing office wants a values-only copy of the totals.",
+        "You are entering supply orders at Harborline Builders. The order numbers need to continue, one catalog number keeps losing its leading zero, a cancelled order needs clearing, and the billing office wants a values-only copy of the totals.",
       fileName: "Weekly Supply Orders.xlsx",
       minutes: 6,
       initial: {
@@ -146,7 +146,7 @@ export const excelModule2Sims: Record<string, SimDefinition[]> = {
       app: "excel",
       title: "Make the supply tracker readable",
       scenario:
-        "You inherited the supply tracker at Lakeside Medical Associates. Names are cut off, notes run off the screen, and the title was going to be merged. Fix the layout without merging anything.",
+        "You inherited the supply tracker at Harborline Builders. Names are cut off, notes run off the screen, and the title was going to be merged. Fix the layout without merging anything.",
       fileName: "Supply Tracker.xlsx",
       minutes: 4,
       initial: {
@@ -155,17 +155,17 @@ export const excelModule2Sims: Record<string, SimDefinition[]> = {
           {
             name: "Supply Tracker",
             cells: {
-              A1: { v: "Lakeside Medical Associates - Supply Tracker", fmt: TITLE },
+              A1: { v: "Harborline Builders - Supply Tracker", fmt: TITLE },
               ...grid(
                 "A3",
                 [
                   ["Item", "Vendor", "Reorder Notes", "On Hand", "Reorder Level", "Unit"],
                   ["Nitrile exam gloves (M)", "McKesson", "Order 30 boxes when below 10; delivery takes 3 days.", 8, 10, "Box"],
                   ["Exam table paper rolls", "Medline Industries", "Case of 12. Check the back closet before ordering.", 14, 6, "Case"],
-                  ["Alcohol prep pads", "Cardinal Health", "Front desk and lab both pull from this stock.", 22, 10, "Box"],
+                  ["Alcohol prep pads", "Northside Lumber", "Front desk and lab both pull from this stock.", 22, 10, "Box"],
                   ["Sharps containers 1 qt", "Medline Industries", "Pickup service swaps full containers on Fridays.", 5, 4, "Each"],
                   ["Disinfecting wipes", "Henry Schein", "Use the canister refills, not new canisters.", 18, 12, "Canister"],
-                  ["Specimen cups with lids", "Cardinal Health", "Lab manager approves orders over 20 cases.", 9, 8, "Case"],
+                  ["Specimen cups with lids", "Northside Lumber", "Lab manager approves orders over 20 cases.", 9, 8, "Case"],
                   ["Patient gowns, disposable", "Medline Industries", "Pediatric sizes are on a separate line item.", 30, 20, "Pack"],
                   ["Urine test strips", "McKesson", "Check expiration dates when the order arrives.", 3, 4, "Bottle"],
                   ["Hand sanitizer 1 L", "Henry Schein", "Refill pumps in all six exam rooms weekly.", 11, 6, "Bottle"],
@@ -255,11 +255,11 @@ export const excelModule2Sims: Record<string, SimDefinition[]> = {
               [
                 ["Item", "Category", "Vendor", "Unit Cost", "Old Code", "On Hand", "Reorder Level"],
                 ["Nitrile gloves (M)", "Medical", "McKesson", 7.25, "G-114", 8, 10],
-                ["Alcohol prep pads", "Medical", "Cardinal Health", 4.4, "A-201", 22, 10],
+                ["Alcohol prep pads", "Medical", "Northside Lumber", 4.4, "A-201", 22, 10],
                 ["Gauze pads 4x4", "Medical", "McKesson", 9.8, "G-310", 15, 8],
                 ["Copy paper, case", "Office", "Staples Business", 42.99, "O-008", 4, 3],
                 ["Disinfecting wipes", "Cleaning", "Henry Schein", 8.75, "C-112", 18, 12],
-                ["Specimen cups", "Lab", "Cardinal Health", 22.4, "L-045", 9, 8],
+                ["Specimen cups", "Lab", "Northside Lumber", 22.4, "L-045", 9, 8],
                 ["Exam table paper", "Medical", "Medline Industries", 18.5, "E-090", 14, 6],
                 ["Toner cartridge", "Office", "Staples Business", 89, "O-061", 2, 2],
                 ["Hand sanitizer 1 L", "Cleaning", "Henry Schein", 12.6, "C-130", 11, 6],
@@ -355,7 +355,7 @@ export const excelModule2Sims: Record<string, SimDefinition[]> = {
       app: "excel",
       title: "Format the monthly budget review",
       scenario:
-        "You prepare the October budget review for the Lakeside board. It will be printed in black and white, so every highlight needs a word next to it, and the table should look consistent.",
+        "You prepare the October budget review for the Harborline board. It will be printed in black and white, so every highlight needs a word next to it, and the table should look consistent.",
       fileName: "October Budget Review.xlsx",
       minutes: 6,
       initial: {
@@ -467,7 +467,7 @@ export const excelModule2Sims: Record<string, SimDefinition[]> = {
       app: "excel",
       title: "Format the invoice register",
       scenario:
-        "You reconcile invoices at Lakeside Medical Associates. The register was exported with no formatting: dates show as serial numbers, money has no symbols, and discounts show as decimals.",
+        "You reconcile invoices at Harborline Builders. The register was exported with no formatting: dates show as serial numbers, money has no symbols, and discounts show as decimals.",
       fileName: "Invoice Register.xlsx",
       minutes: 5,
       initial: {

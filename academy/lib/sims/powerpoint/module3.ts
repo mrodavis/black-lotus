@@ -7,13 +7,13 @@ export const pptModule3Sims: Record<string, SimDefinition[]> = {
       id: "ppt-m3-applying-themes-1",
       app: "powerpoint",
       title: "Pick a theme that survives the projector",
-      scenario: "You are designing the annual staff briefing at Lakeside Medical Associates. Try a theme, check it full screen, and switch to one with stronger contrast for a room where the lights stay on.",
+      scenario: "You are designing the annual staff briefing at Harborline Builders. Try a theme, check it full screen, and switch to one with stronger contrast for a room where the lights stay on.",
       fileName: "Annual Staff Briefing.pptx",
       minutes: 4,
       initial: {
         active: "s1",
         slides: [
-          { id: "s1", layout: "Title Slide", title: "2026 Annual Staff Briefing", subtitle: "Lakeside Medical Associates" },
+          { id: "s1", layout: "Title Slide", title: "2026 Annual Staff Briefing", subtitle: "Harborline Builders" },
           { id: "s2", layout: "Title and Content", title: "A Year in Numbers", body: ["41,200 patient visits", "1,240 new portal users", "Average wait time down 8 minutes"] },
           { id: "s3", layout: "Two Content", title: "What Worked, What's Next", body: ["Online check-in", "Saturday hours"], body2: ["Text reminders", "Second billing specialist"] },
           { id: "s4", layout: "Section Header", title: "Thank You", subtitle: "Questions and discussion" },
@@ -58,14 +58,14 @@ export const pptModule3Sims: Record<string, SimDefinition[]> = {
     {
       id: "ppt-m3-modifying-themes-1",
       app: "powerpoint",
-      title: "Build the practice's theme once",
-      scenario: "Five people make decks at Lakeside Medical Associates and no two look alike. Set the practice's colors, fonts, effects, and background once, then save it as a theme everyone can choose.",
-      fileName: "Lakeside Brand Template.pptx",
+      title: "Build the company's theme once",
+      scenario: "Five people make decks at Harborline Builders and no two look alike. Set the company's colors, fonts, effects, and background once, then save it as a theme everyone can choose.",
+      fileName: "Harborline Brand Template.pptx",
       minutes: 5,
       initial: {
         active: "s1",
         slides: [
-          { id: "s1", layout: "Title Slide", title: "Lakeside Medical Associates", subtitle: "Presentation title goes here" },
+          { id: "s1", layout: "Title Slide", title: "Harborline Builders", subtitle: "Presentation title goes here" },
           { id: "s2", layout: "Title and Content", title: "Slide Title", body: ["Key point one", "Key point two", "Key point three"] },
           { id: "s3", layout: "Two Content", title: "Comparison Slide", body: ["Option A details"], body2: ["Option B details"] },
           { id: "s4", layout: "Section Header", title: "Section Title", subtitle: "Section subtitle" },
@@ -78,9 +78,9 @@ export const pptModule3Sims: Record<string, SimDefinition[]> = {
           steps: [{ action: { kind: "command", id: "design.colors", value: "Blue II" } }],
         },
         {
-          instruction: "Create new theme fonts named “Lakeside Fonts” that use Garamond for headings and Arial for body text.",
+          instruction: "Create new theme fonts named “Harborline Fonts” that use Garamond for headings and Arial for body text.",
           hint: "Design tab › Variants › More arrow › Fonts › Customize Fonts…. Set Heading font to Garamond and Body font to Arial, type the name, then click Save.",
-          steps: [{ action: { kind: "dialog", id: "customizeFonts", values: { heading: "Garamond", body: "Arial", name: "Lakeside Fonts" } } }],
+          steps: [{ action: { kind: "dialog", id: "customizeFonts", values: { heading: "Garamond", body: "Arial", name: "Harborline Fonts" } } }],
         },
         {
           instruction: "Apply the Subtle Solids theme effects.",
@@ -93,9 +93,9 @@ export const pptModule3Sims: Record<string, SimDefinition[]> = {
           steps: [{ action: { kind: "command", id: "design.backgroundStyle", value: "Style 2" } }],
         },
         {
-          instruction: "Save the current theme with the file name “Lakeside Medical”.",
+          instruction: "Save the current theme with the file name “Harborline Builders”.",
           hint: "Design tab › Themes group › More arrow › Save Current Theme…. Type the file name, then click Save.",
-          steps: [{ action: { kind: "dialog", id: "saveTheme", values: { name: "Lakeside Medical" } } }],
+          steps: [{ action: { kind: "dialog", id: "saveTheme", values: { name: "Harborline Builders" } } }],
         },
       ],
     },
@@ -106,13 +106,13 @@ export const pptModule3Sims: Record<string, SimDefinition[]> = {
       id: "ppt-m3-slide-master-1",
       app: "powerpoint",
       title: "Put the practice logo on every slide at once",
-      scenario: "The Lakeside Medical Associates logo must appear on every patient education slide in the same spot, except the title slide. Do it once on the slide master instead of forty times by hand.",
+      scenario: "The Harborline Builders logo must appear on every patient education slide in the same spot, except the title slide. Do it once on the slide master instead of forty times by hand.",
       fileName: "Patient Education Template.pptx",
       minutes: 7,
       initial: {
         active: "s1",
         slides: [
-          { id: "s1", layout: "Title Slide", title: "Managing High Blood Pressure", subtitle: "Patient Education · Lakeside Medical Associates" },
+          { id: "s1", layout: "Title Slide", title: "Managing High Blood Pressure", subtitle: "Patient Education · Harborline Builders" },
           { id: "s2", layout: "Title and Content", title: "What the Numbers Mean", body: ["Top number: pressure when the heart beats", "Bottom number: pressure between beats", "Goal for most adults: below 130/80"] },
           { id: "s3", layout: "Title and Content", title: "Small Changes That Help", body: ["Cut back on salt", "Walk 30 minutes most days", "Take medicine at the same time daily"] },
           { id: "s4", layout: "Title Only", title: "Questions? Ask Your Care Team" },
@@ -120,11 +120,11 @@ export const pptModule3Sims: Record<string, SimDefinition[]> = {
       },
       tasks: [
         {
-          instruction: "Open Slide Master view, then insert the picture lakeside-logo.png on the slide master (the large top thumbnail).",
-          hint: "View tab › Master Views group › Slide Master. Click the top thumbnail in the left pane, then Insert tab › Pictures › This Device…, choose lakeside-logo.png, and click Insert.",
+          instruction: "Open Slide Master view, then insert the picture harborline-logo.png on the slide master (the large top thumbnail).",
+          hint: "View tab › Master Views group › Slide Master. Click the top thumbnail in the left pane, then Insert tab › Pictures › This Device…, choose harborline-logo.png, and click Insert.",
           steps: [
             { action: { kind: "command", id: "view.master" } },
-            { action: { kind: "dialog", id: "insertPicture", values: { file: "lakeside-logo.png" } }, requires: { slide: "master" }, selectHint: "Click the slide master, the large thumbnail at the top of the left pane, first." },
+            { action: { kind: "dialog", id: "insertPicture", values: { file: "harborline-logo.png" } }, requires: { slide: "master" }, selectHint: "Click the slide master, the large thumbnail at the top of the left pane, first." },
           ],
         },
         {

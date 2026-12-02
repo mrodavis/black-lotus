@@ -27,7 +27,7 @@ export const module8Lessons: Lesson[] = [
         blocks: [
           {
             type: "scenario",
-            role: "You maintain the patient contact list at Lakeside Medical Associates.",
+            role: "You maintain the patient contact list at Harborline Builders.",
             text: "The list is a spreadsheet with one row per appointment. A patient who has visited eleven times appears in eleven rows, with her address typed eleven times. She moves. Someone updates four of the rows. The practice now holds two addresses for one patient and no way to tell which is current.",
             task: "Understand why storing a fact once is the central idea of database design.",
           },
@@ -195,7 +195,7 @@ export const module8Lessons: Lesson[] = [
         blocks: [
           {
             type: "scenario",
-            role: "You open the practice database for the first time at Lakeside Medical Associates.",
+            role: "You open the practice database for the first time at Harborline Builders.",
             text: "The Navigation Pane lists about twenty items with different icons. Some open as grids, some as forms, some produce printable pages. Until you know what each type is for, the database is an undifferentiated list of things you are afraid to click.",
             task: "Learn the four object types so the Navigation Pane becomes a map.",
           },
@@ -318,7 +318,7 @@ export const module8Lessons: Lesson[] = [
         blocks: [
           {
             type: "scenario",
-            role: "You build a supply inventory database at Lakeside Medical Associates.",
+            role: "You build a supply inventory database at Harborline Builders.",
             text: "You set every field to Short Text because it accepts anything. Six months later the quantity field contains '12', 'twelve', '12 boxes', and 'approx 12'. Nothing can be summed, sorted, or reported on, and the database cannot answer the one question it was built for.",
             task: "Choose data types that make wrong data impossible to enter rather than merely discouraged.",
           },
@@ -413,7 +413,7 @@ export const module8Lessons: Lesson[] = [
         type: "list",
         ordered: true,
         items: [
-          "In Access, create a database named 'Lakeside Supplies'. Build a table in Design view with fields for item name, category, quantity on hand, unit cost, reorder level, and last ordered date. Choose a deliberate data type for each and set an AutoNumber primary key.",
+          "In Access, create a database named 'Harborline Supplies'. Build a table in Design view with fields for item name, category, quantity on hand, unit cost, reorder level, and last ordered date. Choose a deliberate data type for each and set an AutoNumber primary key.",
           "Set Required on item name and quantity, and give category a sensible default. Enter six records and try to save one with a blank item name — note exactly what Access does.",
           "Generate a form for the table. Reorder the fields to match the order someone would read them off a delivery note, and enter two more records through the form.",
           "Generate a report, open Print Preview, and adjust it until it fits the page width. Write two sentences on what you had to change and why the default was not usable.",

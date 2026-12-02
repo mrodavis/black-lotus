@@ -338,7 +338,7 @@ export const excelDialogs: Record<string, DialogDef> = {
       { label: "Sheet", fields: [{ type: "text", key: "printArea", label: "Print area:" }, { type: "text", key: "printTitles", label: "Rows to repeat at top:" }, { type: "checkbox", key: "gridlines", label: "Gridlines" }] },
     ],
   },
-  newComment: { id: "newComment", title: "New Comment", okLabel: "Post", width: 340, fields: [{ type: "note", text: "BEOC Student" }, { type: "text", key: "text", label: "Comment:", placeholder: "Start a conversation" }] },
+  newComment: { id: "newComment", title: "New Comment", okLabel: "Post", width: 340, fields: [{ type: "note", text: "Academy Student" }, { type: "text", key: "text", label: "Comment:", placeholder: "Start a conversation" }] },
   newNote: { id: "newNote", title: "New Note", width: 320, fields: [{ type: "text", key: "text", label: "Note:" }] },
   link: { id: "link", title: "Insert Hyperlink", width: 440, fields: [{ type: "text", key: "text", label: "Text to display:" }, { type: "text", key: "address", label: "Address:", placeholder: "https://" }] },
   find: { id: "find", title: "Find and Replace", okLabel: "Find All", width: 400, fields: [{ type: "text", key: "find", label: "Find what:" }, { type: "select", key: "within", label: "Within:", options: ["Sheet", "Workbook"] }] },

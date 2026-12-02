@@ -55,7 +55,7 @@ export const module1Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "It is your first morning at Lakeside Medical Associates. Your supervisor, the practice manager, hands you a task list: draft a patient welcome letter, format a staff memo template, and save both as PDFs to send before noon. You open your computer and see Microsoft Word on the desktop. Before you can produce anything, you need to understand the landscape — where things live, how to navigate the interface, and how to save your work safely. This lesson gets you oriented so nothing slows you down.",
+            text: "It is your first morning at Harborline Builders. Your supervisor, the practice manager, hands you a task list: draft a patient welcome letter, format a staff memo template, and save both as PDFs to send before noon. You open your computer and see Microsoft Word on the desktop. Before you can produce anything, you need to understand the landscape — where things live, how to navigate the interface, and how to save your work safely. This lesson gets you oriented so nothing slows you down.",
           },
         ],
       },
@@ -106,7 +106,7 @@ export const module1Lessons: Lesson[] = [
           {
             type: "list",
             items: [
-              "Print Layout is the default view and shows exactly how your document will appear when printed — with visible margins, headers, footers, and page breaks. This is the view you will spend most of your time in when creating and formatting professional documents at Lakeside Medical Associates.",
+              "Print Layout is the default view and shows exactly how your document will appear when printed — with visible margins, headers, footers, and page breaks. This is the view you will spend most of your time in when creating and formatting professional documents at Harborline Builders.",
               "Read Mode removes the Ribbon and displays your document in a two-column reader-style format optimized for comfortable reading on screen. Use Read Mode when you are reviewing a finished document for content, not editing it. You can highlight text and leave comments in Read Mode but cannot type directly into the document.",
               "Web Layout shows how your document would appear as a web page, with no visible page breaks — the content simply flows in one long column. This view is useful if you are creating content that will be published online or pasted into a website, but it is rarely needed in a medical office context.",
               "The Zoom slider at the bottom right of the screen (or in the View tab > Zoom group) lets you increase or decrease the display magnification without changing the document itself. Zooming to 100% shows normal size, while zooming to 150% or 200% is helpful when reviewing small text or fine formatting details. Ctrl+Scroll Wheel also adjusts zoom rapidly.",
@@ -125,7 +125,7 @@ export const module1Lessons: Lesson[] = [
             type: "list",
             items: [
               "Creating a new document: Click File > New, then choose 'Blank Document' to start from scratch, or browse the template gallery to start with a pre-built layout. The keyboard shortcut Ctrl+N opens a new blank document instantly without navigating the Ribbon, which is the fastest method when you need a clean page quickly.",
-              "Saving for the first time: Press Ctrl+S or click File > Save As to choose a file name and location. Always give your document a clear, descriptive name — not 'Document1' or 'Untitled.' A file named 'Patient Welcome Letter – Lakeside Medical – May 2025' is findable, professional, and self-explanatory to anyone who opens the shared drive.",
+              "Saving for the first time: Press Ctrl+S or click File > Save As to choose a file name and location. Always give your document a clear, descriptive name — not 'Document1' or 'Untitled.' A file named 'Patient Welcome Letter – Harborline Builders – May 2025' is findable, professional, and self-explanatory to anyone who opens the shared drive.",
               "The .docx format is Word's default and keeps all formatting, styles, and editing features intact. Use .docx when you need to share a document with someone who will edit it, or when you are saving a working draft. This is the format to use for internal files like templates, drafts, and staff documents.",
               "PDF format locks the document's appearance so it looks identical on any device regardless of what software the recipient has. Use File > Export > Create PDF/XPS to save as PDF. Always save patient-facing letters, signed forms, and external communications as PDFs to ensure professional consistency — a letter that reflows or loses formatting because the recipient has a different version of Word reflects poorly on the practice.",
               "AutoSave and AutoRecover: Word automatically saves a recovery version of your document every 10 minutes by default (adjustable in File > Options > Save). If Word crashes or your computer loses power, AutoRecover will offer to restore your last auto-saved version when you reopen Word. You should still save manually with Ctrl+S frequently — AutoRecover is a backup, not a substitute for saving.",
@@ -150,7 +150,7 @@ export const module1Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "In a medical office, every document you create may contain protected health information (PHI) subject to HIPAA regulations. Never save patient documents to a personal USB drive, email them from a personal account, or store them in a personal cloud folder. Always use the practice's designated network drives or approved cloud storage. When in doubt about where a file should be saved, ask your supervisor before creating or saving it — the consequence of a HIPAA breach is severe for both the practice and the patients it serves.",
+            text: "In a medical office, every document you create may contain protected health information (PHI) subject to HIPAA regulations. Never save patient documents to a personal USB drive, email them from a personal account, or store them in a personal cloud folder. Always use the company's designated network drives or approved cloud storage. When in doubt about where a file should be saved, ask your supervisor before creating or saving it — the consequence of a HIPAA breach is severe for both the practice and the patients it serves.",
           },
         ],
       },
@@ -184,13 +184,13 @@ export const module1Lessons: Lesson[] = [
     challenge: [
       {
         type: "paragraph",
-        text: "Practice navigating the Word interface by completing the orientation exercise below. This challenge is designed to build your muscle memory with the most important interface elements before you start creating real documents at Lakeside Medical Associates.",
+        text: "Practice navigating the Word interface by completing the orientation exercise below. This challenge is designed to build your muscle memory with the most important interface elements before you start creating real documents at Harborline Builders.",
       },
       {
         type: "list",
         ordered: true,
         items: [
-          "Open Microsoft Word and create a new blank document. Use the keyboard shortcut Ctrl+N — do not click through the menus. Type your name, today's date, and the line 'Lakeside Medical Associates — Office Assistant Orientation' as three separate lines.",
+          "Open Microsoft Word and create a new blank document. Use the keyboard shortcut Ctrl+N — do not click through the menus. Type your name, today's date, and the line 'Harborline Builders — Office Assistant Orientation' as three separate lines.",
           "Customize your Quick Access Toolbar by adding at least two commands not there by default (suggestions: New, Print Preview, or Spelling & Grammar). Right-click a Ribbon command and choose 'Add to Quick Access Toolbar' for each.",
           "Switch through all three main document views — Print Layout, Read Mode, and Web Layout — using the View tab. Note one thing you observe that is different in each view, and type a one-sentence observation about each view at the bottom of your document.",
           "Save the document in two formats: first as a .docx file named 'Word Orientation – [Your Name]' in your Documents folder, then export it as a PDF using File > Export. Confirm both files appear in your Documents folder.",
@@ -263,7 +263,7 @@ export const module1Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "Your supervisor at Lakeside Medical Associates has asked you to reformat a patient welcome letter that was typed in a hurry — the font is inconsistent, the spacing looks cramped, and the margins are too narrow to look professional. Before you can print and mail 50 copies, the letter needs to look polished. In this lesson, you will learn every formatting tool you need to transform a sloppy draft into a document that represents the practice with professionalism.",
+            text: "Your supervisor at Harborline Builders has asked you to reformat a patient welcome letter that was typed in a hurry — the font is inconsistent, the spacing looks cramped, and the margins are too narrow to look professional. Before you can print and mail 50 copies, the letter needs to look polished. In this lesson, you will learn every formatting tool you need to transform a sloppy draft into a document that represents the practice with professionalism.",
           },
         ],
       },
@@ -280,7 +280,7 @@ export const module1Lessons: Lesson[] = [
               "Font choice conveys professionalism — serif fonts like Times New Roman and Georgia project formality and are traditional choices for letters and legal-style documents. Sans-serif fonts like Aptos (Word's default in Microsoft 365), Calibri (the previous default), Arial, and Helvetica project a cleaner, more modern appearance appropriate for internal memos and reports. In a medical office, Aptos 12pt, Calibri 11pt, or Times New Roman 12pt are all safe, professional choices. Avoid decorative or novelty fonts in any professional document — they undermine credibility immediately.",
               "Font size must match the document's purpose — body text in professional letters and reports should be 11pt or 12pt for comfortable reading. Headings should be 14pt to 16pt and bold. Never mix dramatically different font sizes in the same document body — inconsistency signals that the document was not carefully prepared. Use size to create visual hierarchy, not decoration.",
               "Bold, italic, and underline serve specific purposes and should not be overused — bold is for important terms, headings, and key information. Italic is for titles of documents, publications, and for gentle emphasis. Underline is typically reserved for hyperlinks in digital documents and should be avoided for emphasis in printed professional documents, where it can look dated. Using all three together is almost always a sign of overformatting.",
-              "Font color should nearly always be black for body text in professional documents — colored text is appropriate for headings in branded documents or for highlighting specific data in reports, but patient letters and formal communications should use black text exclusively. When in doubt at Lakeside Medical Associates, use black on white for maximum legibility and professionalism.",
+              "Font color should nearly always be black for body text in professional documents — colored text is appropriate for headings in branded documents or for highlighting specific data in reports, but patient letters and formal communications should use black text exclusively. When in doubt at Harborline Builders, use black on white for maximum legibility and professionalism.",
             ],
           },
         ],
@@ -313,7 +313,7 @@ export const module1Lessons: Lesson[] = [
           {
             type: "list",
             items: [
-              "Margins define the white space border around all four sides of your content — Word's default margins are 1 inch on all sides, which is the professional standard for business letters and most office documents. Narrow margins (0.5 inch) should only be used when you have a large amount of content that must fit on fewer pages. Never reduce margins below 0.5 inch — content that runs too close to the page edge looks amateurish and can be cut off by some printers. For patient correspondence at Lakeside Medical Associates, use the 1-inch default unless your supervisor specifies otherwise.",
+              "Margins define the white space border around all four sides of your content — Word's default margins are 1 inch on all sides, which is the professional standard for business letters and most office documents. Narrow margins (0.5 inch) should only be used when you have a large amount of content that must fit on fewer pages. Never reduce margins below 0.5 inch — content that runs too close to the page edge looks amateurish and can be cut off by some printers. For patient correspondence at Harborline Builders, use the 1-inch default unless your supervisor specifies otherwise.",
               "Page orientation is either Portrait (taller than wide, 8.5×11 inches) or Landscape (wider than tall, 11×8.5 inches) — Portrait is the default and correct choice for letters, memos, and reports. Landscape is appropriate for wide tables, spreadsheet printouts, and presentations that have more columns than can comfortably fit in portrait. Change orientation in the Layout tab > Orientation.",
               "Page breaks force Word to start a new page at a specific point in the document, regardless of how much space is left on the current page — press Ctrl+Enter to insert a manual page break. Use page breaks before major new sections, before appendices, or when you want a heading to always appear at the top of a new page. Never press Enter repeatedly to push content to the next page — that creates fragile formatting that breaks as soon as text is added or removed earlier in the document.",
               "Section breaks divide a document into independently formatted sections — for example, you can have one section with portrait orientation and the next section with landscape orientation, or one section with two columns and the next with one. Section breaks are inserted from the Layout tab > Breaks. For most basic documents at a medical office, you will use page breaks far more often than section breaks, but understanding section breaks is essential for more complex formatting tasks.",
@@ -354,7 +354,7 @@ export const module1Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "Formatting choices in patient-facing documents affect how patients perceive Lakeside Medical Associates. Inconsistent fonts, cramped spacing, and misaligned text signal a lack of attention to detail — which patients may interpret as a reflection of the quality of care they will receive. Before sending or printing any patient communication, review it in Print Preview (Ctrl+P) and check that margins are consistent, fonts are uniform, and spacing is professional. Never rush a final review step — a moment of care in formatting protects the practice's reputation.",
+            text: "Formatting choices in patient-facing documents affect how patients perceive Harborline Builders. Inconsistent fonts, cramped spacing, and misaligned text signal a lack of attention to detail — which patients may interpret as a reflection of the quality of care they will receive. Before sending or printing any patient communication, review it in Print Preview (Ctrl+P) and check that margins are consistent, fonts are uniform, and spacing is professional. Never rush a final review step — a moment of care in formatting protects the company's reputation.",
           },
         ],
       },
@@ -363,7 +363,7 @@ export const module1Lessons: Lesson[] = [
         blocks: [
           {
             type: "tip",
-            text: "AI Task: Ask ChatGPT — 'What are the professional formatting standards for a business letter in a medical office? Give me specific settings for font, font size, margins, line spacing, and paragraph spacing.' Use the response to create a formatting checklist you can pin next to your workstation and refer to every time you produce a new patient letter or staff memo at Lakeside Medical Associates.",
+            text: "AI Task: Ask ChatGPT — 'What are the professional formatting standards for a business letter in a medical office? Give me specific settings for font, font size, margins, line spacing, and paragraph spacing.' Use the response to create a formatting checklist you can pin next to your workstation and refer to every time you produce a new patient letter or staff memo at Harborline Builders.",
           },
         ],
       },
@@ -388,17 +388,17 @@ export const module1Lessons: Lesson[] = [
     challenge: [
       {
         type: "paragraph",
-        text: "Apply your formatting skills by transforming a rough draft into a professional patient communication for Lakeside Medical Associates. Your formatted letter must meet all of the specifications below before it is considered complete.",
+        text: "Apply your formatting skills by transforming a rough draft into a professional patient communication for Harborline Builders. Your formatted letter must meet all of the specifications below before it is considered complete.",
       },
       {
         type: "list",
         ordered: true,
         items: [
-          "Open a new blank Word document and type a patient welcome letter that includes: a date line, an inside address (to a fictional patient), a subject line, three body paragraphs (at least 3 sentences each), a closing, and a signature block with your name and title 'Office Assistant, Lakeside Medical Associates.'",
+          "Open a new blank Word document and type a patient welcome letter that includes: a date line, an inside address (to a fictional patient), a subject line, three body paragraphs (at least 3 sentences each), a closing, and a signature block with your name and title 'Office Assistant, Harborline Builders.'",
           "Apply professional typography throughout: use Aptos 12pt, Calibri 11pt, or Times New Roman 12pt for body text, 14pt bold for the subject line, and ensure no text uses decorative fonts, excessive colors, or bold/italic overuse.",
           "Set 1-inch margins on all sides, use 1.15 or 1.5 line spacing for the body, and configure 'After' paragraph spacing of 8pt so you are not pressing Enter twice between paragraphs.",
           "Use the Format Painter to ensure the formatting of all three body paragraphs is identical — same font, size, spacing, and alignment.",
-          "Save the completed letter as a .docx and export it as a PDF. Name both files 'Patient Welcome Letter – Lakeside Medical – [Your Name].'",
+          "Save the completed letter as a .docx and export it as a PDF. Name both files 'Patient Welcome Letter – Harborline Builders – [Your Name].'",
         ],
       },
       {
@@ -463,7 +463,7 @@ export const module1Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "Lakeside Medical Associates wants all staff memos to look identical: same header font, same body font, same spacing. Instead of manually reformatting every new memo, your supervisor wants you to set up a memo template with styles so anyone on the staff can type a memo and it automatically looks professional. This lesson teaches you how to do exactly that — and why every professional document creator works this way.",
+            text: "Harborline Builders wants all staff memos to look identical: same header font, same body font, same spacing. Instead of manually reformatting every new memo, your supervisor wants you to set up a memo template with styles so anyone on the staff can type a memo and it automatically looks professional. This lesson teaches you how to do exactly that — and why every professional document creator works this way.",
           },
         ],
       },
@@ -478,7 +478,7 @@ export const module1Lessons: Lesson[] = [
             type: "list",
             items: [
               "Styles apply consistent formatting in a single click — instead of setting font, size, bold, color, and spacing manually every time you type a heading, you click 'Heading 1' once and every setting is applied instantly. Every heading in your document automatically looks identical without any effort beyond the single click.",
-              "Styles allow global changes in seconds — if Lakeside Medical Associates decides to change the heading font from Aptos Display to Georgia, modifying the Heading 1 style once updates every heading in the entire document simultaneously. Without styles, you would have to hunt for and manually reformat every heading one by one — a process that takes minutes and introduces errors.",
+              "Styles allow global changes in seconds — if Harborline Builders decides to change the heading font from Aptos Display to Georgia, modifying the Heading 1 style once updates every heading in the entire document simultaneously. Without styles, you would have to hunt for and manually reformat every heading one by one — a process that takes minutes and introduces errors.",
               "Styles enable automatic document features — Word's automatic Table of Contents, the Navigation Pane, and outline views all depend on Heading styles to know your document's structure. If you use manual formatting instead of styles, these features cannot recognize your headings and will not work correctly, which means you lose significant productivity tools.",
               "Styles create visual consistency that improves your professional reputation — documents formatted with consistent styles look like they were created by someone who knows what they are doing. Documents formatted manually by multiple people over time look chaotic and inconsistent, even if each individual section was carefully formatted. Style-based documents maintain their look automatically regardless of who adds content.",
             ],
@@ -496,7 +496,7 @@ export const module1Lessons: Lesson[] = [
             type: "list",
             items: [
               "Normal is the default body text style applied to every paragraph you type — it is the baseline from which all other styles are defined. In most professional documents, your ordinary paragraph text uses the Normal style. If a paragraph needs no special visual distinction, it should use Normal, not a heading style.",
-              "Title is used for the main title of a document — it is typically larger and more visually prominent than any heading. In a Lakeside Medical Associates staff report, the Title style would be applied to the report's name at the very top of the first page. Use it once per document, at most.",
+              "Title is used for the main title of a document — it is typically larger and more visually prominent than any heading. In a Harborline Builders staff report, the Title style would be applied to the report's name at the very top of the first page. Use it once per document, at most.",
               "Heading 1 is the highest-level section heading — the major divisions of your document. In a multi-section report, Heading 1 would mark sections like 'Patient Summary,' 'Financial Overview,' and 'Staff Notes.' Heading 1 appears in the Navigation Pane and in an automatic Table of Contents.",
               "Heading 2 marks subsections within a Heading 1 section — for example, within 'Patient Summary,' you might have 'New Patients' and 'Returning Patients' as Heading 2 subsections. Word supports Heading 3 through Heading 9 for deeper nesting, though most professional documents rarely need more than two or three heading levels.",
               "To apply a style: click anywhere in the paragraph you want to format (no need to select all the text), then click the desired style in the Styles gallery on the Home tab. For quick keyboard access, open the Styles Pane by pressing Ctrl+Alt+Shift+S — this shows all available styles in a scrollable panel.",
@@ -533,7 +533,7 @@ export const module1Lessons: Lesson[] = [
             items: [
               "Open the Navigation Pane by pressing Ctrl+F or clicking View > Navigation Pane. Click the 'Headings' tab at the top of the pane. Every paragraph formatted with a Heading style (Heading 1, 2, 3, etc.) appears in the pane as a clickable link — click any heading to jump there immediately, no matter how long the document is.",
               "The Navigation Pane also lets you reorganize document sections by dragging headings up or down in the pane — the content under each heading moves with it. This is dramatically faster than cutting and pasting large sections of text, especially in long reports or policy documents.",
-              "In a long Lakeside Medical Associates report — such as a monthly operations summary — the Navigation Pane makes it easy to jump directly to 'Provider Schedules,' 'Supply Expenditures,' or 'Patient Volume' without scrolling through dozens of pages. This is only possible because those section headings were formatted with Heading styles rather than manually bolded text.",
+              "In a long Harborline Builders report — such as a monthly operations summary — the Navigation Pane makes it easy to jump directly to 'Provider Schedules,' 'Supply Expenditures,' or 'Patient Volume' without scrolling through dozens of pages. This is only possible because those section headings were formatted with Heading styles rather than manually bolded text.",
             ],
           },
         ],
@@ -555,7 +555,7 @@ export const module1Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "When you modify a style in a shared template at Lakeside Medical Associates, that change affects everyone who uses that template. Before modifying any style in a shared document or template, confirm with your supervisor that the change is intentional and organization-wide. Changing the Normal body text style from 11pt to 9pt to fit more content on a page, for example, would affect every document produced from that template — and could make patient communications harder to read for elderly patients. Style changes in shared environments require clear communication and approval.",
+            text: "When you modify a style in a shared template at Harborline Builders, that change affects everyone who uses that template. Before modifying any style in a shared document or template, confirm with your supervisor that the change is intentional and organization-wide. Changing the Normal body text style from 11pt to 9pt to fit more content on a page, for example, would affect every document produced from that template — and could make patient communications harder to read for elderly patients. Style changes in shared environments require clear communication and approval.",
           },
         ],
       },
@@ -564,7 +564,7 @@ export const module1Lessons: Lesson[] = [
         blocks: [
           {
             type: "tip",
-            text: "AI Task: Ask ChatGPT — 'Design a professional style guide for a small medical office's Word documents. What styles should they define (heading levels, body text, captions, etc.), what fonts should they use, and what colors would look professional for patient-facing communications?' Use the response to plan a style system for Lakeside Medical Associates documents that you could propose to your supervisor.",
+            text: "AI Task: Ask ChatGPT — 'Design a professional style guide for a small medical office's Word documents. What styles should they define (heading levels, body text, captions, etc.), what fonts should they use, and what colors would look professional for patient-facing communications?' Use the response to plan a style system for Harborline Builders documents that you could propose to your supervisor.",
           },
         ],
       },
@@ -589,7 +589,7 @@ export const module1Lessons: Lesson[] = [
     challenge: [
       {
         type: "paragraph",
-        text: "Build a Lakeside Medical Associates memo template that uses Word's Styles system for consistent, professional formatting. Every formatting choice in your template must be style-based — no manual formatting of individual text.",
+        text: "Build a Harborline Builders memo template that uses Word's Styles system for consistent, professional formatting. Every formatting choice in your template must be style-based — no manual formatting of individual text.",
       },
       {
         type: "list",
@@ -599,13 +599,13 @@ export const module1Lessons: Lesson[] = [
           "Modify the Heading 1 style to be 14pt, dark blue (choose a dark blue from the Theme Colors row), bold, and with 12pt Before and 6pt After paragraph spacing. Verify your change by typing a test heading and confirming it applies correctly.",
           "Modify the Normal style to be Aptos 12pt, black, with 1.15 line spacing and 8pt After paragraph spacing. This will be the body text style for all memo content.",
           "Create a custom style called 'Memo Label' formatted as Aptos 12pt, bold, with all caps. This style will be used for the TO:, FROM:, DATE:, and SUBJECT: labels in the memo header.",
-          "Build a complete memo structure: type a heading 'STAFF MEMO' (Title style), then a four-line memo header (TO, FROM, DATE, SUBJECT) using your Memo Label style, then two body paragraphs using Normal style, and a closing using Normal style. Open the Navigation Pane (Ctrl+F) and confirm your heading appears there. Save as 'Lakeside Medical Memo Template.dotx' (Word Template format).",
+          "Build a complete memo structure: type a heading 'STAFF MEMO' (Title style), then a four-line memo header (TO, FROM, DATE, SUBJECT) using your Memo Label style, then two body paragraphs using Normal style, and a closing using Normal style. Open the Navigation Pane (Ctrl+F) and confirm your heading appears there. Save as 'Harborline Builders Memo Template.dotx' (Word Template format).",
         ],
       },
       {
         type: "callout",
         variant: "success",
-        text: "Deliverable: Submit your .dotx template file to your instructor or course folder. Your template will be evaluated to confirm that all formatting is style-based (no direct/manual formatting on the heading or body text), your custom Memo Label style exists and is correctly defined, and the Navigation Pane displays your heading. This template could be used by the entire Lakeside Medical Associates staff immediately.",
+        text: "Deliverable: Submit your .dotx template file to your instructor or course folder. Your template will be evaluated to confirm that all formatting is style-based (no direct/manual formatting on the heading or body text), your custom Memo Label style exists and is correctly defined, and the Navigation Pane displays your heading. This template could be used by the entire Harborline Builders staff immediately.",
       },
     ],
   },
@@ -664,7 +664,7 @@ export const module1Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "Your supervisor at Lakeside Medical Associates needs three things before the end of the day: a formatted supply request table showing item, quantity, and cost; a numbered procedure list for patient check-in staff; and a multi-page report with the practice name in the header and page numbers in the footer. All three require the skills in this lesson — tables, lists, and page layout tools that most Word users never fully explore.",
+            text: "Your supervisor at Harborline Builders needs three things before the end of the day: a formatted supply request table showing item, quantity, and cost; a numbered procedure list for patient check-in staff; and a multi-page report with the company name in the header and page numbers in the footer. All three require the skills in this lesson — tables, lists, and page layout tools that most Word users never fully explore.",
           },
         ],
       },
@@ -678,10 +678,10 @@ export const module1Lessons: Lesson[] = [
           {
             type: "list",
             items: [
-              "To insert a table, click Insert > Table and drag across the grid to select the number of columns and rows you need, or click 'Insert Table' for a dialog where you can type exact dimensions. For most office tables at Lakeside Medical Associates — such as a supply list with Item, Category, Quantity, and Cost columns — a 4-column table with as many rows as you have items is the right starting point. You can always add or delete rows and columns later.",
+              "To insert a table, click Insert > Table and drag across the grid to select the number of columns and rows you need, or click 'Insert Table' for a dialog where you can type exact dimensions. For most office tables at Harborline Builders — such as a supply list with Item, Category, Quantity, and Cost columns — a 4-column table with as many rows as you have items is the right starting point. You can always add or delete rows and columns later.",
               "Adjusting column widths is essential for making tables look right — drag the column border lines to resize manually, or right-click the column, choose 'Table Properties,' and set an exact width in inches. For a professional supply table, the Item column should be widest (to accommodate long product names), while numeric columns (Quantity, Cost) should be narrower. The 'AutoFit' options in the Table menu can automatically size columns to fit their content or the page width.",
               "Table styles give your table a professional, coordinated appearance in seconds — when your cursor is inside a table, the Table Design tab appears on the Ribbon with a gallery of pre-built table styles. The 'Grid Table 4 – Accent 1' and 'List Table 5 Dark' styles are popular choices for professional reports. After applying a style, you can customize individual elements like the header row shading or the border color without losing the overall style.",
-              "Merging cells allows you to create header rows that span multiple columns, or label rows that serve as section dividers within a large table — select two or more adjacent cells, right-click, and choose 'Merge Cells.' This is commonly used to create a spanning header like 'Lakeside Medical Associates — Monthly Supply Order' at the top of a supply table. Splitting cells divides a single cell into multiple rows or columns and is done via the same right-click menu.",
+              "Merging cells allows you to create header rows that span multiple columns, or label rows that serve as section dividers within a large table — select two or more adjacent cells, right-click, and choose 'Merge Cells.' This is commonly used to create a spanning header like 'Harborline Builders — Monthly Supply Order' at the top of a supply table. Splitting cells divides a single cell into multiple rows or columns and is done via the same right-click menu.",
             ],
           },
         ],
@@ -717,7 +717,7 @@ export const module1Lessons: Lesson[] = [
               "To insert a header or footer, double-click at the very top or bottom of any page (above the top margin or below the bottom margin), or use Insert > Header or Insert > Footer from the Ribbon and choose from the built-in style gallery. The document content dims and a 'Header & Footer' tab appears in the Ribbon. Type or insert content in the header/footer zone — it will repeat on every page of the document automatically.",
               "Different first page headers allow you to have a title page without a header and number, with the header starting on page 2 — check the 'Different First Page' box in the Options group on the Header & Footer tab. This is the professional standard for formal reports: the first page shows just the title and date, while pages 2 onward show the document title in the header and the page number in the footer.",
               "Automatic page numbers are inserted via Insert > Page Number from the Ribbon while in the header/footer area. Choose your position (bottom of page, top of page, or page margin), choose a number style (plain number, 'Page X of Y', Roman numerals), and Word inserts a field that updates automatically as pages are added or removed. Never type a page number manually — if pages are added later, manual numbers will be wrong.",
-              "The header and footer zone has a depth of 0.5 inch from the edge by default — content you type in the header appears 0.5 inch from the top of the page. You can adjust this in the Position group on the Header & Footer tab. For most Lakeside Medical Associates documents, the default depth is appropriate. Make sure your header/footer content is concise — no more than one or two lines to avoid eating into the document's usable page area.",
+              "The header and footer zone has a depth of 0.5 inch from the edge by default — content you type in the header appears 0.5 inch from the top of the page. You can adjust this in the Position group on the Header & Footer tab. For most Harborline Builders documents, the default depth is appropriate. Make sure your header/footer content is concise — no more than one or two lines to avoid eating into the document's usable page area.",
             ],
           },
         ],
@@ -739,7 +739,7 @@ export const module1Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "Tables containing patient information — such as appointment lists, billing summaries, or intake data — must be handled with the same care as any other document containing PHI. Do not share a table with patient names and appointment dates in an email unless the email is sent through HIPAA-compliant channels approved by Lakeside Medical Associates. When printing tables with patient data, use the practice's secured printer and shred any misprints immediately rather than leaving them in the trash. Data organization tools like tables make information more accessible — which means they also make data breaches more impactful if documents are mishandled.",
+            text: "Tables containing patient information — such as appointment lists, billing summaries, or intake data — must be handled with the same care as any other document containing PHI. Do not share a table with patient names and appointment dates in an email unless the email is sent through HIPAA-compliant channels approved by Harborline Builders. When printing tables with patient data, use the company's secured printer and shred any misprints immediately rather than leaving them in the trash. Data organization tools like tables make information more accessible — which means they also make data breaches more impactful if documents are mishandled.",
           },
         ],
       },
@@ -773,23 +773,23 @@ export const module1Lessons: Lesson[] = [
     challenge: [
       {
         type: "paragraph",
-        text: "Build a formatted multi-page document for Lakeside Medical Associates that demonstrates your mastery of tables, lists, headers, and footers. Your document must include all elements specified below.",
+        text: "Build a formatted multi-page document for Harborline Builders that demonstrates your mastery of tables, lists, headers, and footers. Your document must include all elements specified below.",
       },
       {
         type: "list",
         ordered: true,
         items: [
-          "Create a Word document titled 'Lakeside Medical Associates — Office Supply Request & Staff Procedures' using the Title style. Add a header on pages 2 and onward (use 'Different First Page') containing the practice name left-aligned and the date right-aligned. Add a footer on all pages with 'Page X of Y' centered.",
-          "Insert a supply request table with 5 columns (Item Name, Category, Quantity, Unit Cost, Total Cost) and at least 8 rows of realistic medical office supply data. Apply a professional table style, merge the top row into a single cell labeled 'Monthly Supply Request — Lakeside Medical Associates,' and bold all column headers.",
+          "Create a Word document titled 'Harborline Builders — Office Supply Request & Staff Procedures' using the Title style. Add a header on pages 2 and onward (use 'Different First Page') containing the company name left-aligned and the date right-aligned. Add a footer on all pages with 'Page X of Y' centered.",
+          "Insert a supply request table with 5 columns (Item Name, Category, Quantity, Unit Cost, Total Cost) and at least 8 rows of realistic medical office supply data. Apply a professional table style, merge the top row into a single cell labeled 'Monthly Supply Request — Harborline Builders,' and bold all column headers.",
           "Below the table, add a section titled 'Patient Check-In Procedure' (Heading 1 style) with a numbered list of at least 6 steps describing how front desk staff should check in a patient.",
           "Add a second section titled 'Required Patient Documents' (Heading 1 style) with a bulleted list of at least 5 items patients must bring to their first appointment.",
-          "Save the completed document as 'Supply Request and Procedures – Lakeside Medical.docx' and export as PDF. Confirm in Print Preview that headers, footers, and page numbers appear correctly on all pages.",
+          "Save the completed document as 'Supply Request and Procedures – Harborline Builders.docx' and export as PDF. Confirm in Print Preview that headers, footers, and page numbers appear correctly on all pages.",
         ],
       },
       {
         type: "callout",
         variant: "success",
-        text: "Deliverable: Submit both the .docx and PDF files to your instructor or course folder. Your document will be evaluated on: correct table structure with merged header row and professional style, numbered and bulleted lists with no manual formatting, proper header (with different first page setting) and footer with automatic page numbers, and overall professional appearance. This document should look like something Lakeside Medical Associates could post in the break room or distribute to new staff today.",
+        text: "Deliverable: Submit both the .docx and PDF files to your instructor or course folder. Your document will be evaluated on: correct table structure with merged header row and professional style, numbered and bulleted lists with no manual formatting, proper header (with different first page setting) and footer with automatic page numbers, and overall professional appearance. This document should look like something Harborline Builders could post in the break room or distribute to new staff today.",
       },
     ],
   },
@@ -798,7 +798,7 @@ export const module1Lessons: Lesson[] = [
     slug: "word-essentials-capstone",
     title: "Hands-On: Build a Professional Business Letter",
     description:
-      "Apply every Word Essentials skill in a single capstone project — create a perfectly formatted block-format business letter for Lakeside Medical Associates, save it as a PDF, and demonstrate professional document quality.",
+      "Apply every Word Essentials skill in a single capstone project — create a perfectly formatted block-format business letter for Harborline Builders, save it as a PDF, and demonstrate professional document quality.",
     duration: "30 min",
     videoUrl: "https://www.youtube.com/embed/aRvVeiWmFZk",
 
@@ -848,7 +848,7 @@ export const module1Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "Your supervisor at Lakeside Medical Associates has given you your most important task of the week: draft an official letter to a referring physician informing them about a mutual patient's upcoming procedure and requesting their medical records. This letter will leave the office on Lakeside Medical Associates letterhead and represent the practice to a professional colleague. It must be perfectly formatted, professionally written, and saved as a PDF before 4:00 PM. Everything you have learned in this module comes together right now.",
+            text: "Your supervisor at Harborline Builders has given you your most important task of the week: draft an official letter to a referring physician informing them about a mutual patient's upcoming procedure and requesting their medical records. This letter will leave the office on Harborline Builders letterhead and represent the practice to a professional colleague. It must be perfectly formatted, professionally written, and saved as a PDF before 4:00 PM. Everything you have learned in this module comes together right now.",
           },
         ],
       },
@@ -862,7 +862,7 @@ export const module1Lessons: Lesson[] = [
           {
             type: "list",
             items: [
-              "The letterhead is the first element — it appears at the very top of the page and contains the organization's name, address, phone number, fax number if applicable, and website. In a professionally designed letter, the letterhead may include a logo image. At Lakeside Medical Associates, the letterhead is centered at the top and uses the practice's brand font. For a Word document, create the letterhead by typing the organization information and formatting it consistently — larger, bold text for the name, smaller normal text for the contact details.",
+              "The letterhead is the first element — it appears at the very top of the page and contains the organization's name, address, phone number, fax number if applicable, and website. In a professionally designed letter, the letterhead may include a logo image. At Harborline Builders, the letterhead is centered at the top and uses the company's brand font. For a Word document, create the letterhead by typing the organization information and formatting it consistently — larger, bold text for the name, smaller normal text for the contact details.",
               "The date line appears two to four lines below the letterhead and uses the full written date format: May 5, 2025 (not 5/5/25). The full written format is more formal and unambiguous — it cannot be misread across date format conventions. The date line is left-aligned in block format.",
               "The inside address appears two to four lines below the date — it contains the full name, title, organization, and mailing address of the recipient, formatted exactly as it will appear on the envelope. This is left-aligned and uses the same font and size as the body text. In a letter to a referring physician, the inside address would include: Dr. [Full Name], [Specialty], [Practice Name], [Street Address], [City, State ZIP].",
               "The subject line (optional but professional) appears two lines below the inside address as 'Re:' followed by the letter's topic — for example, 'Re: Patient Maria Rodriguez — Referral Records Request.' The subject line makes it immediately clear what the letter is about before the recipient reads the body.",
@@ -877,7 +877,7 @@ export const module1Lessons: Lesson[] = [
         blocks: [
           {
             type: "paragraph",
-            text: "Before a business letter leaves Lakeside Medical Associates, every item on this checklist should be confirmed. Skipping this review step is how errors reach recipients — and in a medical office, errors in patient correspondence can have serious consequences:",
+            text: "Before a business letter leaves Harborline Builders, every item on this checklist should be confirmed. Skipping this review step is how errors reach recipients — and in a medical office, errors in patient correspondence can have serious consequences:",
           },
           {
             type: "list",
@@ -907,7 +907,7 @@ export const module1Lessons: Lesson[] = [
             type: "list",
             items: [
               "To save as PDF in Word: click File > Export > Create PDF/XPS Document > Create PDF/XPS, choose a file name and location, and click 'Publish.' The resulting PDF is a pixel-perfect replica of your printed document — fonts, spacing, and layout are locked and will appear identically on any device. Always save the PDF from the final approved version of the .docx, not from a draft.",
-              "To print: press Ctrl+P to open the Print dialog. The preview on the right side of the Backstage view shows exactly how the document will print. In the settings, you can choose to print all pages, a specific page range (type '1-3' or '5, 7, 9'), or only the current page. Select your printer from the dropdown at the top. For final patient letters at Lakeside Medical Associates, always use the secure practice printer — never a personal printer or a shared printer in an unsecured location.",
+              "To print: press Ctrl+P to open the Print dialog. The preview on the right side of the Backstage view shows exactly how the document will print. In the settings, you can choose to print all pages, a specific page range (type '1-3' or '5, 7, 9'), or only the current page. Select your printer from the dropdown at the top. For final patient letters at Harborline Builders, always use the secure practice printer — never a personal printer or a shared printer in an unsecured location.",
               "Print Preview is your mandatory last check — if the preview shows a letter that spills onto a second page with just a closing line, you have a formatting problem to fix before printing. Common causes are excessive paragraph spacing, overly large fonts, or margins that are narrower than they appear on screen. Fix the document, return to Print Preview, and confirm before committing to paper.",
             ],
           },
@@ -920,7 +920,7 @@ export const module1Lessons: Lesson[] = [
             type: "image",
             src: "/images/office-assistant/office-apps/module-1/word-essentials-capstone/infographic.png",
             alt: "Professional Business Letter Quick Reference — annotated block format letter template showing the position and formatting of every element: letterhead, date, inside address, subject, salutation, body, closing, and signature block",
-            caption: "Block Format Business Letter — complete annotated reference for Lakeside Medical Associates",
+            caption: "Block Format Business Letter — complete annotated reference for Harborline Builders",
           },
         ],
       },
@@ -930,7 +930,7 @@ export const module1Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "A business letter sent on Lakeside Medical Associates letterhead is a legal document that represents the practice. Never send a letter on official letterhead without supervisor approval, even if the content seems routine. In a medical office, letters to referring physicians, insurance companies, and regulatory agencies carry legal and clinical implications that go beyond ordinary correspondence. Always have your supervisor review and approve any outgoing letter before it is printed, signed, or emailed. If you send a letter in error — wrong recipient, wrong content — notify your supervisor immediately so corrective action can be taken.",
+            text: "A business letter sent on Harborline Builders letterhead is a legal document that represents the practice. Never send a letter on official letterhead without supervisor approval, even if the content seems routine. In a medical office, letters to referring physicians, insurance companies, and regulatory agencies carry legal and clinical implications that go beyond ordinary correspondence. Always have your supervisor review and approve any outgoing letter before it is printed, signed, or emailed. If you send a letter in error — wrong recipient, wrong content — notify your supervisor immediately so corrective action can be taken.",
           },
         ],
       },
@@ -939,7 +939,7 @@ export const module1Lessons: Lesson[] = [
         blocks: [
           {
             type: "tip",
-            text: "AI Task: Ask ChatGPT — 'Write a professional block-format business letter from a medical office assistant at Lakeside Medical Associates to a referring physician at Riverside Family Practice requesting medical records for a shared patient, [Patient Name], who is scheduled for a procedure on [Procedure Date]. The letter should be polite, formal, and include a specific records request with a response deadline of [Deadline Date].' Use bracketed placeholders like these instead of real names or dates of birth: never paste real patient details into an AI tool unless your practice has approved that tool for patient information. Review the generated letter carefully, correct any content that does not match professional medical correspondence standards, and use it as the starting point for your capstone challenge below.",
+            text: "AI Task: Ask ChatGPT — 'Write a professional block-format business letter from a medical office assistant at Harborline Builders to a referring physician at Riverside Family Practice requesting medical records for a shared patient, [Patient Name], who is scheduled for a procedure on [Procedure Date]. The letter should be polite, formal, and include a specific records request with a response deadline of [Deadline Date].' Use bracketed placeholders like these instead of real names or dates of birth: never paste real patient details into an AI tool unless your practice has approved that tool for patient information. Review the generated letter carefully, correct any content that does not match professional medical correspondence standards, and use it as the starting point for your capstone challenge below.",
           },
         ],
       },
@@ -964,23 +964,23 @@ export const module1Lessons: Lesson[] = [
     challenge: [
       {
         type: "paragraph",
-        text: "Produce a complete, print-ready professional business letter for Lakeside Medical Associates using everything you have learned in this module. Your letter must pass every item on the professional formatting checklist before you submit it.",
+        text: "Produce a complete, print-ready professional business letter for Harborline Builders using everything you have learned in this module. Your letter must pass every item on the professional formatting checklist before you submit it.",
       },
       {
         type: "list",
         ordered: true,
         items: [
-          "Create a block-format letter from Lakeside Medical Associates (123 Lakeview Drive, Suite 200, Lakeside, CA 90210 | Phone: (555) 234-5678) to Dr. Patricia Yuen, MD, Riverside Family Practice, 445 Riverside Ave, Suite 100, Riverside, CA 91501, dated today. The subject line should read 'Re: Patient James Whitfield — Medical Records Request.'",
-          "Write a three-paragraph body: (1) Introduce yourself as the office assistant at Lakeside Medical Associates and state that Mr. James Whitfield (DOB: March 12, 1965) is scheduled for a procedure four weeks from the date of the letter (write out the actual date). (2) Request complete medical records from the past 24 months, specifically including lab results, imaging reports, and current medication list. (3) State a response deadline two weeks from the date of the letter (write out the actual date) and provide a fax number (555-234-5679) and mailing address for sending records.",
-          "Format the letter using Calibri 11pt body text, 1-inch margins, left alignment throughout, and 1.0 line spacing with 12pt After paragraph spacing. Use a signature block that includes your name, 'Office Assistant,' 'Lakeside Medical Associates,' and the practice phone number.",
+          "Create a block-format letter from Harborline Builders (123 Lakeview Drive, Suite 200, Harborline, CA 90210 | Phone: (555) 234-5678) to Dr. Patricia Yuen, MD, Riverside Family Practice, 445 Riverside Ave, Suite 100, Riverside, CA 91501, dated today. The subject line should read 'Re: Patient James Whitfield — Medical Records Request.'",
+          "Write a three-paragraph body: (1) Introduce yourself as the office assistant at Harborline Builders and state that Mr. James Whitfield (DOB: March 12, 1965) is scheduled for a procedure four weeks from the date of the letter (write out the actual date). (2) Request complete medical records from the past 24 months, specifically including lab results, imaging reports, and current medication list. (3) State a response deadline two weeks from the date of the letter (write out the actual date) and provide a fax number (555-234-5679) and mailing address for sending records.",
+          "Format the letter using Calibri 11pt body text, 1-inch margins, left alignment throughout, and 1.0 line spacing with 12pt After paragraph spacing. Use a signature block that includes your name, 'Office Assistant,' 'Harborline Builders,' and the practice phone number.",
           "Apply the 10-point professional formatting checklist from this lesson — review every item and confirm it is correct before moving to the next step.",
-          "Save the final letter as both 'Records Request – Whitfield – Lakeside Medical.docx' and as a PDF. Open the PDF to confirm it displays correctly, then submit both files.",
+          "Save the final letter as both 'Records Request – Whitfield – Harborline Builders.docx' and as a PDF. Open the PDF to confirm it displays correctly, then submit both files.",
         ],
       },
       {
         type: "callout",
         variant: "success",
-        text: "Deliverable: Submit both the .docx and PDF versions to your instructor or course folder. Your letter will be graded on correct block format structure, consistent professional typography, proper paragraph separation, accurate formatting checklist compliance, and correct PDF export. A passing grade means this letter could be printed on Lakeside Medical Associates letterhead and mailed to Dr. Yuen today without any further edits.",
+        text: "Deliverable: Submit both the .docx and PDF versions to your instructor or course folder. Your letter will be graded on correct block format structure, consistent professional typography, proper paragraph separation, accurate formatting checklist compliance, and correct PDF export. A passing grade means this letter could be printed on Harborline Builders letterhead and mailed to Dr. Yuen today without any further edits.",
       },
     ],
   },

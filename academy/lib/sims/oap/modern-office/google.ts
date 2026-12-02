@@ -5,15 +5,15 @@ import { googleDoc, type GPerson } from "@/components/sim/apps/google/types";
  * modern-office sims that run in the Google Workspace engine. Keys are "<moduleSlug>::<lessonSlug>".
  *
  * Module 4 (SaaS in action: Google cloud applications and sharing). Set at
- * Lakeside Medical Associates, which has a main office and a second site in
+ * Harborline Builders, which has a main office and a second site in
  * Riverside. All people and addresses are fictional.
  */
 
-const ORG = { name: "Lakeside Medical Associates", domain: "lakesidemedical.example" };
+const ORG = { name: "Harborline Builders", domain: "harborlinebuilders.example" };
 const PEOPLE: GPerson[] = [
-  { name: "Renee Alvarez", email: "ralvarez@lakesidemedical.example", color: "#188038" },
-  { name: "Tasha Morales", email: "tmorales@lakesidemedical.example", color: "#d93025" },
-  { name: "Marcus Bell", email: "marcus.bell@lakesidemedical.example", color: "#1a73e8" },
+  { name: "Renee Alvarez", email: "ralvarez@harborlinebuilders.example", color: "#188038" },
+  { name: "Tasha Morales", email: "tmorales@harborlinebuilders.example", color: "#d93025" },
+  { name: "Marcus Bell", email: "marcus.bell@harborlinebuilders.example", color: "#1a73e8" },
   { name: "Devon Hale", email: "devon.hale@brightpath.example.com", color: "#b06000" },
   { name: "Jordan Kim", email: "jordan.kim@brightpath.example.com", color: "#9334e6" },
 ];
@@ -71,8 +71,8 @@ export const googleSims: Record<string, SimDefinition[]> = {
             kind: "doc",
             parent: "root",
             modified: "Oct 19, 2026",
-            modifiedBy: "marcus.bell@lakesidemedical.example",
-            sharing: { people: [{ email: "marcus.bell@lakesidemedical.example", role: "Editor" }, { email: "tmorales@lakesidemedical.example", role: "Editor" }] },
+            modifiedBy: "marcus.bell@harborlinebuilders.example",
+            sharing: { people: [{ email: "marcus.bell@harborlinebuilders.example", role: "Editor" }, { email: "tmorales@harborlinebuilders.example", role: "Editor" }] },
             content: { paragraphs: CHECKLIST_NOW },
             current: { time: "October 19, 8:05 AM", author: "Marcus Bell" },
             versions: [
@@ -83,7 +83,7 @@ export const googleSims: Record<string, SimDefinition[]> = {
           { id: "f3", name: "Clinic Hours - Both Sites", kind: "sheet", parent: "root", modified: "Oct 12, 2026" },
           { id: "f4", name: "Riverside Phone List", kind: "doc", parent: "root", modified: "Oct 15, 2026" },
           { id: "f5", name: "Patient Portal Tips", kind: "slides", parent: "fd1", modified: "Sep 3, 2026" },
-          { id: "f6", name: "Staff Schedule - November", kind: "sheet", owner: "ralvarez@lakesidemedical.example", modified: "Oct 18, 2026", modifiedBy: "ralvarez@lakesidemedical.example", sharing: { people: [{ email: "bstudent@lakesidemedical.example", role: "Viewer" }] } },
+          { id: "f6", name: "Staff Schedule - November", kind: "sheet", owner: "ralvarez@harborlinebuilders.example", modified: "Oct 18, 2026", modifiedBy: "ralvarez@harborlinebuilders.example", sharing: { people: [{ email: "bstudent@harborlinebuilders.example", role: "Viewer" }] } },
         ],
       }),
       tasks: [
@@ -170,7 +170,7 @@ export const googleSims: Record<string, SimDefinition[]> = {
         {
           instruction: "Share “Draft - Patient Photo Policy” with Renee Alvarez as a Commenter.",
           hint: "Click the file once, then click Share (the person icon) in the bar above the list, or right-click › Share › Share. Add Renee, set the role to Commenter, and click Send.",
-          steps: [{ action: { kind: "dialog", id: "g.share", values: { file: "f1", email: "ralvarez@lakesidemedical.example", role: "Commenter" } } }],
+          steps: [{ action: { kind: "dialog", id: "g.share", values: { file: "f1", email: "ralvarez@harborlinebuilders.example", role: "Commenter" } } }],
         },
         {
           instruction: "Share the same file with the outside consultant jordan.kim@brightpath.example.com as a Commenter.",
@@ -210,7 +210,7 @@ export const googleSims: Record<string, SimDefinition[]> = {
           hint: "Click the heading, then click Add comment on the toolbar (or press Ctrl+Alt+M). Type @Ren and pick Renee Alvarez, finish the comment, check Assign to Renee Alvarez, and click Assign.",
           steps: [
             {
-              action: { kind: "type", target: "assign:ralvarez@lakesidemedical.example", value: "@Renee Alvarez please confirm the approver list." },
+              action: { kind: "type", target: "assign:ralvarez@harborlinebuilders.example", value: "@Renee Alvarez please confirm the approver list." },
               requires: { selection: "p4" },
               selectHint: "Click the heading “Who Can Approve Photos” first, so the comment is attached to it.",
             },

@@ -8,11 +8,11 @@ import { DATE, grid, HEAD, MONEY, serial, TITLE } from "./helpers";
 const ITEMS: [string, string, string, number][] = [
   ["Exam table paper", "Medical", "Medline Industries", 18.5],
   ["Nitrile gloves (M)", "Medical", "McKesson", 7.25],
-  ["Alcohol prep pads", "Medical", "Cardinal Health", 4.4],
+  ["Alcohol prep pads", "Medical", "Northside Lumber", 4.4],
   ["Copy paper, case", "Office", "Staples Business", 42.99],
   ["Disinfecting wipes", "Cleaning", "Henry Schein", 8.75],
   ["Gauze pads 4x4", "Medical", "McKesson", 9.8],
-  ["Specimen cups", "Lab", "Cardinal Health", 22.4],
+  ["Specimen cups", "Lab", "Northside Lumber", 22.4],
   ["Toner cartridge", "Office", "Staples Business", 89],
   ["Hand sanitizer 1 L", "Cleaning", "Henry Schein", 12.6],
   ["Sharps container", "Medical", "Medline Industries", 11],
@@ -40,7 +40,7 @@ function budgetSheet(): ExcelSheet {
     name: "Supply Budget",
     colWidths: { A: 170, B: 96, C: 96, D: 90 },
     cells: {
-      A1: { v: "Lakeside Medical Associates - Supply Budget", fmt: TITLE },
+      A1: { v: "Harborline Builders - Supply Budget", fmt: TITLE },
       ...grid(
         "A3",
         [
@@ -72,7 +72,7 @@ export const excelModule1Sims: Record<string, SimDefinition[]> = {
       app: "excel",
       title: "Find your way around the supply tracker",
       scenario:
-        "You just took over supply tracking at Lakeside Medical Associates. Before you change anything, get comfortable moving around the Q3 Supplies sheet and reading what Excel already tells you.",
+        "You just took over supply tracking at Harborline Builders. Before you change anything, get comfortable moving around the Q3 Supplies sheet and reading what Excel already tells you.",
       fileName: "Q3 Supply Tracker.xlsx",
       minutes: 4,
       initial: {
@@ -134,9 +134,9 @@ export const excelModule1Sims: Record<string, SimDefinition[]> = {
       initial: { active: "Supply Budget", sheets: [budgetSheet()] },
       tasks: [
         {
-          instruction: "Save the workbook to OneDrive - Personal with the file name \"Lakeside Supply Budget FY27\".",
-          hint: "File tab › Save As › OneDrive - Personal. Type Lakeside Supply Budget FY27 in File name and click Save. (F12 opens Save As.)",
-          steps: [{ action: { kind: "dialog", id: "file.saveAs", values: { location: "OneDrive - Personal", name: "Lakeside Supply Budget FY27" } } }],
+          instruction: "Save the workbook to OneDrive - Personal with the file name \"Harborline Supply Budget FY27\".",
+          hint: "File tab › Save As › OneDrive - Personal. Type Harborline Supply Budget FY27 in File name and click Save. (F12 opens Save As.)",
+          steps: [{ action: { kind: "dialog", id: "file.saveAs", values: { location: "OneDrive - Personal", name: "Harborline Supply Budget FY27" } } }],
         },
         {
           instruction: "Turn on AutoSave so every change is saved to OneDrive as you work.",
@@ -154,9 +154,9 @@ export const excelModule1Sims: Record<string, SimDefinition[]> = {
           steps: [{ action: { kind: "command", id: "file.versionHistory" } }],
         },
         {
-          instruction: "Share the workbook with the practice manager, dana.whitfield@lakesidemedical.example, so she can edit it.",
+          instruction: "Share the workbook with the practice manager, dana.whitfield@harborlinebuilders.example, so she can edit it.",
           hint: "File tab › Share. Type her address under Invite people, leave the permission at Can edit, and click Send.",
-          steps: [{ action: { kind: "dialog", id: "file.share", values: { email: "dana.whitfield@lakesidemedical.example", permission: "Can edit" } } }],
+          steps: [{ action: { kind: "dialog", id: "file.share", values: { email: "dana.whitfield@harborlinebuilders.example", permission: "Can edit" } } }],
         },
         {
           instruction: "Copy a sharing link you can paste into a message to the billing office.",
@@ -173,7 +173,7 @@ export const excelModule1Sims: Record<string, SimDefinition[]> = {
       app: "excel",
       title: "Start the week's workbooks",
       scenario:
-        "It is Monday at the Lakeside front desk. A supplier sent this price list in the old .xls format, so it opened in Compatibility Mode. You also need a fresh appointment tracker, a blank workbook for notes, and last quarter's visit log.",
+        "It is Monday at the Harborline front desk. A supplier sent this price list in the old .xls format, so it opened in Compatibility Mode. You also need a fresh appointment tracker, a blank workbook for notes, and last quarter's visit log.",
       fileName: "Vendor Price List.xls",
       minutes: 4,
       initial: {
@@ -191,8 +191,8 @@ export const excelModule1Sims: Record<string, SimDefinition[]> = {
                 ["Medline Industries", "Patient gowns", "NON21420", 26],
                 ["McKesson", "Nitrile gloves (M)", "MCK14-6852", 7.25],
                 ["McKesson", "Gauze pads 4x4", "MCK16-4252", 9.8],
-                ["Cardinal Health", "Alcohol prep pads", "CAR5110", 4.4],
-                ["Cardinal Health", "Specimen cups", "CAR2014", 22.4],
+                ["Northside Lumber", "Alcohol prep pads", "CAR5110", 4.4],
+                ["Northside Lumber", "Specimen cups", "CAR2014", 22.4],
                 ["Henry Schein", "Disinfecting wipes", "HS112-3366", 8.75],
                 ["Henry Schein", "Hand sanitizer 1 L", "HS112-0911", 12.6],
               ],
@@ -237,9 +237,9 @@ export const excelModule1Sims: Record<string, SimDefinition[]> = {
           ],
         },
         {
-          instruction: "In the new tracker, replace the placeholder in B3 with \"Dr. Amara Okafor\".",
-          hint: "Click B3, type Dr. Amara Okafor and press Enter.",
-          steps: [{ action: { kind: "type", target: "B3", value: "Dr. Amara Okafor" } }],
+          instruction: "In the new tracker, replace the placeholder in B3 with \"Amara Okafor\".",
+          hint: "Click B3, type Amara Okafor and press Enter.",
+          steps: [{ action: { kind: "type", target: "B3", value: "Amara Okafor" } }],
         },
         {
           instruction: "Create a new blank workbook for your weekly notes.",
@@ -273,13 +273,13 @@ export const excelModule1Sims: Record<string, SimDefinition[]> = {
                         "A1",
                         [
                           ["Visit Date", "Patient ID", "Provider", "Visit Type"],
-                          [serial(7, 6), "P-10234", "Dr. Amara Okafor", "Annual physical"],
+                          [serial(7, 6), "P-10234", "Amara Okafor", "Annual physical"],
                           [serial(7, 6), "P-10871", "Dr. Luis Reyes", "Follow-up"],
                           [serial(7, 7), "P-11406", "Dr. Hannah Kim", "Sick visit"],
-                          [serial(7, 8), "P-10955", "Dr. Amara Okafor", "Vaccination"],
+                          [serial(7, 8), "P-10955", "Amara Okafor", "Vaccination"],
                           [serial(7, 9), "P-11702", "Dr. Luis Reyes", "Annual physical"],
                           [serial(7, 10), "P-10388", "Dr. Hannah Kim", "Follow-up"],
-                          [serial(7, 13), "P-11590", "Dr. Amara Okafor", "Sick visit"],
+                          [serial(7, 13), "P-11590", "Amara Okafor", "Sick visit"],
                           [serial(7, 14), "P-10612", "Dr. Luis Reyes", "Lab review"],
                         ],
                         { header: true, colFmt: { A: DATE } },
@@ -367,9 +367,9 @@ export const excelModule1Sims: Record<string, SimDefinition[]> = {
           steps: [{ action: { kind: "dialog", id: "file.saveAs", values: { location: "OneDrive - Personal", name: "Q3 Supply Summary", format: "Excel Workbook (*.xlsx)" } } }],
         },
         {
-          instruction: "Share the workbook with marcus.bell@lakesidemedical.example so he can view it but not edit it.",
+          instruction: "Share the workbook with marcus.bell@harborlinebuilders.example so he can view it but not edit it.",
           hint: "File tab › Share. Type his address, change the permission to Can view, and click Send.",
-          steps: [{ action: { kind: "dialog", id: "file.share", values: { email: "marcus.bell@lakesidemedical.example", permission: "Can view" } } }],
+          steps: [{ action: { kind: "dialog", id: "file.share", values: { email: "marcus.bell@harborlinebuilders.example", permission: "Can view" } } }],
         },
       ],
     },

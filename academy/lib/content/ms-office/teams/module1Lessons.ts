@@ -14,7 +14,7 @@ export const teamsModule1Lessons: Lesson[] = [
       "Explain what Teams is for and name its main parts: Activity, Chat, teams and channels, Calendar, Calls, and OneDrive",
       "Tell the difference between a chat, a team, a channel, and a meeting",
       "Describe how a work or school account differs from Microsoft Teams (free), and why classic Teams no longer appears",
-      "Apply Lakeside's rule for patient information in Teams",
+      "Apply Harborline's rule for patient information in Teams",
     ],
     duration: "15 min",
     videoUrl: "https://www.youtube.com/embed/vaeFzrIc9HU",
@@ -24,7 +24,7 @@ export const teamsModule1Lessons: Lesson[] = [
       "Where a conversation belongs: a decision guide",
       "Work or school account versus Microsoft Teams (free)",
       "One Teams app: classic Teams is retired",
-      "The patient information rule for Teams at Lakeside",
+      "The patient information rule for Teams at Harborline",
       "Quick check: chat or channel?",
     ]),
     sections: [
@@ -33,8 +33,8 @@ export const teamsModule1Lessons: Lesson[] = [
         blocks: [
           {
             type: "scenario",
-            role: "You are a new front office assistant at Lakeside Medical Associates.",
-            text: "On your first day, Maria Santos, the office manager, tells you that nobody at Lakeside sends quick questions by email anymore. Schedule changes go in the Scheduling channel, coverage questions come by chat, the morning huddle is a Teams meeting, and the intake packet lives in the Front Office team. Within an hour you have a chat from Maria, an @mention in a channel, and a meeting invitation, and you are not sure which one to answer first or where.",
+            role: "You are a new front office assistant at Harborline Builders.",
+            text: "On your first day, Maria Santos, the office manager, tells you that nobody at Harborline sends quick questions by email anymore. Schedule changes go in the Scheduling channel, coverage questions come by chat, the morning huddle is a Teams meeting, and the intake packet lives in the Front Office team. Within an hour you have a chat from Maria, an @mention in a channel, and a meeting invitation, and you are not sure which one to answer first or where.",
             task: "Learn what each part of Teams is for, so every message you send lands in the right place.",
           },
           {
@@ -65,11 +65,11 @@ export const teamsModule1Lessons: Lesson[] = [
           {
             type: "table",
             caption: "Choose the right place for the message",
-            columns: ["Use", "When", "Lakeside example"],
+            columns: ["Use", "When", "Harborline example"],
             rows: [
               ["One-on-one chat", "Something only one person needs", "Asking Maria if you can leave 10 minutes early"],
               ["Group chat", "A short-term topic for a few people", "Three people coordinating a Room 3 supply restock today"],
-              ["Channel post", "Team information others should see and find later", "Dr. Shah's Friday schedule change in Scheduling"],
+              ["Channel post", "Team information others should see and find later", "Priya Shah's Friday schedule change in Scheduling"],
               ["Meeting", "Something that needs a real-time conversation", "The 9:45 Front Office Huddle"],
             ],
           },
@@ -87,7 +87,7 @@ export const teamsModule1Lessons: Lesson[] = [
               { id: "a", text: "Asking Maria privately whether you can swap Friday shifts", bucket: "chat" },
               { id: "b", text: "Telling the front office that the copay reference sheet was updated", bucket: "channel" },
               { id: "c", text: "A 15-minute talk with the whole front desk about a new check-in process", bucket: "meeting" },
-              { id: "d", text: "Letting everyone on the team know Dr. Shah is out Friday afternoon", bucket: "channel" },
+              { id: "d", text: "Letting everyone on the team know Priya Shah is out Friday afternoon", bucket: "channel" },
               { id: "e", text: "Asking Tasha if she has a minute to help with the label printer", bucket: "chat" },
               { id: "f", text: "A video call with IT to walk through a new phone system", bucket: "meeting" },
             ],
@@ -100,7 +100,7 @@ export const teamsModule1Lessons: Lesson[] = [
         blocks: [
           {
             type: "paragraph",
-            text: "At work you sign in to Teams with the work or school account your employer gives you, such as amorgan@lakesidemedical.example. Your organization manages that account: it decides which teams exist, what apps are available, and settings such as how long chat messages are kept. You can use Teams as a desktop app, in a web browser, or on a phone, and your chats, teams, and meetings are the same on each one.",
+            text: "At work you sign in to Teams with the work or school account your employer gives you, such as amorgan@harborlinebuilders.example. Your organization manages that account: it decides which teams exist, what apps are available, and settings such as how long chat messages are kept. You can use Teams as a desktop app, in a web browser, or on a phone, and your chats, teams, and meetings are the same on each one.",
           },
           {
             type: "table",
@@ -126,7 +126,7 @@ export const teamsModule1Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "Lakeside's rule: patient details (names with health information, dates of birth, diagnoses, insurance numbers) belong in the EHR, not in Teams channels or group chats. In Teams, refer to a patient the way the office allows (for example, by appointment time and room) and share only what the person you are messaging needs to do their job. Never post patient information in a channel, in a team with guests from outside Lakeside, or in a chat with someone who does not need it.",
+            text: "Harborline's rule: patient details (names with health information, dates of birth, diagnoses, insurance numbers) belong in the EHR, not in Teams channels or group chats. In Teams, refer to a patient the way the office allows (for example, by appointment time and room) and share only what the person you are messaging needs to do their job. Never post patient information in a channel, in a team with guests from outside Harborline, or in a chat with someone who does not need it.",
           },
           {
             type: "worked-example",
@@ -147,7 +147,7 @@ export const teamsModule1Lessons: Lesson[] = [
         blocks: [
           {
             type: "knowledge-check",
-            question: "Dr. Shah will be out Friday afternoon, and the whole front office needs to reschedule her patients. Where should Maria share this?",
+            question: "Priya Shah will be out Friday afternoon, and the whole front office needs to reschedule her patients. Where should Maria share this?",
             options: ["In a one-on-one chat with each front desk worker", "As a post in the Front Office team's Scheduling channel", "In her Teams status message", "In a meeting chat for an old meeting"],
             correctIndex: 1,
             explanation: "A channel post reaches the whole team at once, keeps the replies together, and stays searchable for anyone who joins later.",
@@ -177,7 +177,7 @@ export const teamsModule1Lessons: Lesson[] = [
     challenge: [
       {
         type: "paragraph",
-        text: "Your school computer does not let you sign in to Teams, so you will complete this orientation in the Challenge Lab below, a working copy of Lakeside's Teams. Work through the checklist in order:",
+        text: "Your school computer does not let you sign in to Teams, so you will complete this orientation in the Challenge Lab below, a working copy of Harborline's Teams. Work through the checklist in order:",
       },
       {
         type: "list",
@@ -188,7 +188,7 @@ export const teamsModule1Lessons: Lesson[] = [
           "Open your chat with Maria Santos and send: “Thanks, Maria. I'll see you at the huddle.”",
           "Accept the invitation “New Staff Orientation.”",
           "Open “New Hire Checklist.docx” from OneDrive.",
-          "In a Word document or on paper, write two or three sentences explaining when you would use a chat and when you would use a channel post. Use one Lakeside example for each.",
+          "In a Word document or on paper, write two or three sentences explaining when you would use a chat and when you would use a channel post. Use one Harborline example for each.",
         ],
       },
       {
@@ -227,7 +227,7 @@ export const teamsModule1Lessons: Lesson[] = [
         blocks: [
           {
             type: "scenario",
-            role: "You are the front office assistant at Lakeside Medical Associates.",
+            role: "You are the front office assistant at Harborline Builders.",
             text: "Maria asks you to check the Safety and Compliance channel, pull up your chat with Kevin in billing, and open the provider schedule, all before the 9:45 huddle. Every one of those is two or three clicks away, if you know where they live.",
             task: "Learn the layout of Teams so you can get anywhere in a couple of clicks.",
           },
@@ -351,7 +351,7 @@ export const teamsModule1Lessons: Lesson[] = [
     challenge: [
       {
         type: "paragraph",
-        text: "Set up your Teams workspace in the Challenge Lab below, a working copy of Lakeside's Teams:",
+        text: "Set up your Teams workspace in the Challenge Lab below, a working copy of Harborline's Teams:",
       },
       {
         type: "list",
@@ -400,7 +400,7 @@ export const teamsModule1Lessons: Lesson[] = [
         blocks: [
           {
             type: "scenario",
-            role: "You are covering the check-in window at Lakeside Medical Associates.",
+            role: "You are covering the check-in window at Harborline Builders.",
             text: "Twice this morning, Kevin messaged you a billing question while you were checking in a line of patients, then walked over to ask why you had not answered. Your Teams status said Available the whole time, so as far as Kevin could tell, you were ignoring him.",
             task: "Use your status and a status message so coworkers know when you can answer and who to ask in the meantime.",
           },
@@ -564,7 +564,7 @@ export const teamsModule1Lessons: Lesson[] = [
         blocks: [
           {
             type: "scenario",
-            role: "You are the front office assistant at Lakeside Medical Associates.",
+            role: "You are the front office assistant at Harborline Builders.",
             text: "By 10:00 AM you have had 26 pop-up banners: lunch orders, potluck sign-ups, and reactions to a message you sent yesterday. In the middle of them was Maria's question about Friday coverage, and you almost missed it. Your new headset also arrived, and your first call with IT is this afternoon.",
             task: "Set up notifications so the messages that need you stand out, and get your headset working before the call.",
           },
@@ -617,7 +617,7 @@ export const teamsModule1Lessons: Lesson[] = [
             ],
             items: [
               { id: "a", text: "Maria @mentions you about Friday coverage", bucket: "both" },
-              { id: "b", text: "A new chat message from Dr. Shah", bucket: "both" },
+              { id: "b", text: "A new chat message from Priya Shah", bucket: "both" },
               { id: "c", text: "Someone reacted with a thumbs up to your message", bucket: "off" },
               { id: "d", text: "Every new post in the Staff Events channel", bucket: "off" },
               { id: "e", text: "New messages in the chat for a meeting you are invited to", bucket: "feed" },

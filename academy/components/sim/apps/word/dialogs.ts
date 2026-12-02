@@ -141,7 +141,7 @@ export const wordDialogs: Record<string, DialogDef> = {
     okLabel: "Post",
     width: 360,
     fields: [
-      { type: "note", text: "BEOC Student · Now" },
+      { type: "note", text: "Academy Student · Now" },
       { type: "text", key: "text", label: "Comment:", placeholder: "Start a conversation" },
     ],
   },
@@ -399,7 +399,7 @@ export const wordDialogs: Record<string, DialogDef> = {
     okLabel: "Open",
     width: 440,
     fields: [
-      { type: "note", text: "This PC › Documents › Lakeside Medical" },
+      { type: "note", text: "This PC › Documents › Harborline Builders" },
       { type: "list", key: "file", label: "File name:", options: ["Patient Reminder List.xlsx", "Provider Directory.xlsx", "Flu Clinic Signups.xlsx"], height: 110 },
     ],
   },
@@ -550,7 +550,7 @@ export const wordDialogs: Record<string, DialogDef> = {
     fields: [
       { type: "text", key: "title", label: "Title:" },
       { type: "text", key: "tags", label: "Tags:" },
-      { type: "text", key: "author", label: "Author:", default: "BEOC Student" },
+      { type: "text", key: "author", label: "Author:", default: "Academy Student" },
     ],
   },
   encrypt: {

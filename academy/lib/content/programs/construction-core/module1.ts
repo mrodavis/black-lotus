@@ -16,7 +16,12 @@ import { Lesson } from "@/types/lesson";
  * - 29 CFR 1926.451(g)(1): scaffolds, fall protection above 10 ft.
  * - 29 CFR 1926.501(b)(1): construction fall protection at 6 ft.
  * - 29 CFR 1926.502(i): hole covers secured and marked "HOLE" or "COVER".
- * - 29 CFR 1926.1153: respirable crystalline silica, Table 1 controls.
+ * - 29 CFR 1926.1153 Table 1: handheld power saws (any blade size) need an
+ *   integrated water system feeding the blade continuously; APF 10
+ *   respirator outdoors over 4 hours a shift, and indoors at any duration.
+ *   Vacuum dust collection is listed for drills, grinders and jackhammers.
+ * - 29 CFR 1926.95(d): employer pays for required PPE, including hard hats;
+ *   exceptions include everyday safety-toe footwear and prescription glasses.
  *
  * Harborline Builders and everyone at it are fictional.
  */
@@ -53,7 +58,7 @@ export const m1: Lesson[] = [
             caption: "What to have with you on day one",
             columns: ["Item", "Why"],
             rows: [
-              ["Hard hat", "Required on almost every site. Some contractors hand them out; many expect you to own one."],
+              ["Hard hat", "Required on almost every site. The employer has to provide it, but many workers bring their own that fits well."],
               ["Safety glasses", "Dust, chips and nails fly. Glasses go on when you walk through the gate, not when you start cutting."],
               ["High-visibility vest or shirt", "Equipment operators need to see you. Many sites require it everywhere."],
               ["Work boots", "Sturdy, ankle-high, and usually safety-toe. Sneakers will get you sent home."],
@@ -248,7 +253,7 @@ export const m1: Lesson[] = [
                 why: "Too steep and the ladder tips backward when you lean out. Too shallow and the feet kick out. The 4-to-1 ratio puts your weight where the ladder is strongest.",
               },
               {
-                move: "Extend it so the rails reach 3 feet past the deck, about 19 feet of ladder against the building.",
+                move: "Extend it so the rails reach 3 feet past the deck, about 19 and a half feet of ladder against the building.",
                 why: "Stepping off a ladder that ends at the edge means letting go with nothing to hold. The extra 3 feet is your handrail for the most dangerous step.",
               },
               {
@@ -406,23 +411,23 @@ export const m1: Lesson[] = [
           },
           {
             type: "paragraph",
-            text: "OSHA's construction silica standard, 29 CFR 1926.1153, lists common tasks in its Table 1 along with the controls that must be used for each. For most cutting and grinding tools, the control is water fed to the blade to keep dust down, or a shroud connected to a dust-collecting vacuum, sometimes with a respirator as well, depending on the task and how long you do it.",
+            text: "OSHA's construction silica standard, 29 CFR 1926.1153, lists common tasks in its Table 1 along with the controls that must be used for each. For a handheld power saw cutting masonry, the required control is a water system built into the saw that feeds water to the blade the whole time it cuts. On top of that, a respirator is required if you cut indoors, or outdoors for more than four hours in a shift. Drills, grinders and jackhammers have their own listed controls, which often use a shroud connected to a dust-collecting vacuum.",
           },
           {
             type: "table",
             caption: "How silica dust is controlled",
             columns: ["Control", "How it works"],
             rows: [
-              ["Wet cutting", "Water at the blade turns dust into slurry before it gets into the air."],
-              ["Vacuum dust collection", "A shroud around the blade or bit, connected to a vacuum with a filter, captures dust at the source."],
-              ["Respirator", "Required for some tasks and durations, on top of water or vacuum, and it has to be fit-tested to work."],
+              ["Wet cutting", "Water fed to the blade turns dust into slurry before it gets into the air. Required for handheld masonry saws."],
+              ["Vacuum dust collection", "A shroud connected to a filtered vacuum captures dust at the source. Listed for tools like drills, grinders and jackhammers."],
+              ["Respirator", "Required for some tasks and durations, on top of the engineering control, and it has to fit properly to work."],
               ["Housekeeping", "The standard restricts dry sweeping and compressed air for silica dust. Wet it down or use a HEPA-filtered vacuum."],
             ],
           },
           {
             type: "callout",
             variant: "warning",
-            text: "Standing upwind is not a control in the standard. If a saw that should have water or a vacuum doesn't have one, ask your foreman for one before you make the cut. Your lungs don't heal.",
+            text: "Standing upwind is not a control in the standard. If a saw that should have water feeding the blade doesn't have it, ask your foreman for one that does before you make the cut. Your lungs don't heal.",
           },
           {
             type: "knowledge-check",
@@ -430,12 +435,12 @@ export const m1: Lesson[] = [
             options: [
               "Standing upwind",
               "Wearing a paper dust mask",
-              "Water at the blade or a vacuum shroud, plus a respirator for some tasks",
+              "Water fed continuously to the blade, plus a respirator indoors or for long cutting",
               "Cutting quickly to make less dust",
             ],
             correctIndex: 2,
             explanation:
-              "Table 1 of the silica standard pairs tools with engineering controls such as water or vacuum dust collection, and adds respirators where the task requires them.",
+              "Table 1 of the silica standard lists an integrated water system for handheld power saws, and adds a respirator when you cut indoors or for more than four hours outdoors.",
             optionRationales: [
               "Wind direction changes and does nothing about the dust you breathe at the blade.",
               "A loose paper mask is not a fit-tested respirator.",
@@ -495,7 +500,7 @@ export const m1: Lesson[] = [
             title: "Match the hazard to its control",
             prompt: "Drag each control onto the hazard it protects against.",
             items: [
-              { id: "1", text: "Cutting concrete block", match: "Water at the blade or a vacuum shroud" },
+              { id: "1", text: "Cutting concrete block", match: "Water fed to the blade" },
               { id: "2", text: "Running a jackhammer", match: "Earplugs or earmuffs" },
               { id: "3", text: "Moving a 16-foot beam", match: "Team carry, lift with your legs" },
               { id: "4", text: "A 92°F afternoon on the roof", match: "Water, shade and rest breaks" },

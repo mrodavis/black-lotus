@@ -5,17 +5,17 @@ import { ACCEPT, OPEN, autoRepliesStep, mentions, msg, person, recipients, signa
 
 /*
  * Office Productivity Applications, Module 6: Outlook & Integration.
- * Lakeside Medical Associates. Fictional people; example.com-style addresses.
+ * Harborline Builders. Fictional people; example.com-style addresses.
  */
 
-const ME = person("Casey Jordan", "casey.jordan@lakeside.example.com");
-const KIM = person("Dr. Rachel Kim", "rachel.kim@lakeside.example.com");
-const PATEL = person("Dr. Anil Patel", "anil.patel@lakeside.example.com");
-const CHEN = person("Dr. Lisa Chen", "lisa.chen@lakeside.example.com");
-const OKAFOR = person("Dr. Emeka Okafor", "emeka.okafor@lakeside.example.com");
-const MONICA = person("Monica Reyes", "monica.reyes@lakeside.example.com");
-const DEREK = person("Derek Simmons", "derek.simmons@lakeside.example.com");
-const PAULA = person("Paula Grant", "paula.grant@lakeside.example.com");
+const ME = person("Casey Jordan", "casey.jordan@harborline.example.com");
+const KIM = person("Dr. Rachel Kim", "rachel.kim@harborline.example.com");
+const PATEL = person("Dr. Anil Patel", "anil.patel@harborline.example.com");
+const CHEN = person("Dr. Lisa Chen", "lisa.chen@harborline.example.com");
+const OKAFOR = person("Dr. Emeka Okafor", "emeka.okafor@harborline.example.com");
+const MONICA = person("Monica Reyes", "monica.reyes@harborline.example.com");
+const DEREK = person("Derek Simmons", "derek.simmons@harborline.example.com");
+const PAULA = person("Paula Grant", "paula.grant@harborline.example.com");
 const NGUYEN = person("Dr. Sarah Nguyen", "sarah.nguyen@riversidefp.example.org");
 const BLUE = person("BlueCross Authorizations", "auth@bluecross.example.com");
 const MARSH = person("Kevin Marsh", "kevin.marsh@auditservices.example.com");
@@ -45,7 +45,7 @@ function base(messages: OlMessage[], extra: Partial<OutlookDoc> = {}): Record<st
 }
 
 const CLINIC_EVENTS: OlEvent[] = [
-  { id: "e1", title: "Patient appointments (Dr. Patel)", start: "2026-10-22T13:00", end: "2026-10-22T15:00", showAs: "Busy" },
+  { id: "e1", title: "Patient appointments (Raj Patel)", start: "2026-10-22T13:00", end: "2026-10-22T15:00", showAs: "Busy" },
   { id: "e2", title: "Front desk opening", start: "2026-10-20T08:00", end: "2026-10-20T08:30", recurrence: { freq: "daily", weekdays: true } },
   { id: "e3", title: "Provider Huddle", start: "2026-10-19T12:00", end: "2026-10-19T12:30", meeting: true, organizer: MONICA, required: [ME, PATEL, CHEN, OKAFOR], recurrence: { freq: "weekly", days: [1] }, location: "Break Room", response: "Accepted" },
   { id: "e4", title: "Lunch and Learn: HIPAA refresher", start: "2026-10-22T12:00", end: "2026-10-22T13:00", location: "Conference Room B" },
@@ -57,16 +57,16 @@ export const outlookSims: Record<string, SimDefinition[]> = {
     {
       id: "oa-m6-intro-outlook-1",
       app: "outlook",
-      title: "Set up Outlook for the Lakeside front desk",
+      title: "Set up Outlook for the Harborline front desk",
       scenario:
-        "It is your first morning managing communications at Lakeside Medical Associates. Before the first patient message needs an answer, set up the window so you can scan email fast, create the practice's two signatures, and find your way between Mail and Calendar.",
+        "It is your first morning managing communications at Harborline Builders. Before the first patient message needs an answer, set up the window so you can scan email fast, create the company's two signatures, and find your way between Mail and Calendar.",
       fileName: "Inbox",
       minutes: 7,
       initial: base(
         [
-          msg("m1", MONICA, "Welcome aboard", "Hi Casey,\n\nWelcome to Lakeside! Please set up your External and Internal signatures this morning. The practice address is 123 Lakeview Drive, Suite 200.\n\nMonica", "2026-10-20T08:02", { to: [ME] }),
+          msg("m1", MONICA, "Welcome aboard", "Hi Casey,\n\nWelcome to Harborline! Please set up your External and Internal signatures this morning. The practice address is 123 Lakeview Drive, Suite 200.\n\nMonica", "2026-10-20T08:02", { to: [ME] }),
           msg("m2", DEREK, "Billing calendar for November", "Casey, the November billing calendar is posted in the shared drive.", "2026-10-20T07:41", { to: [ME], read: true }),
-          msg("m3", person("Lakeside IT", "it@lakeside.example.com"), "Lakeside staff portal password reset", "Your staff portal password reset link is ready. It expires at 5:00 PM today.", "2026-10-20T07:30", { to: [ME], other: true }),
+          msg("m3", person("Harborline IT", "it@harborline.example.com"), "Harborline staff portal password reset", "Your staff portal password reset link is ready. It expires at 5:00 PM today.", "2026-10-20T07:30", { to: [ME], other: true }),
           msg("m4", MAILER, "Medical Supply Monthly: October deals", "Save on exam table paper and gloves this month.", "2026-10-19T06:00", { to: [ME], other: true }),
         ],
         { readingPane: "Bottom", focused: false, events: CLINIC_EVENTS },
@@ -84,29 +84,29 @@ export const outlookSims: Record<string, SimDefinition[]> = {
         },
         {
           instruction:
-            'Create a signature named "Lakeside Medical - External" that reads "Casey Jordan, Office Assistant, Lakeside Medical Associates, 123 Lakeview Drive, Suite 200, (555) 234-5678", and make it the default for new messages.',
-          hint: "File tab › Options › Mail › Signatures... › New › type the name › OK › type the signature › New messages: Lakeside Medical - External › OK.",
+            'Create a signature named "Harborline Builders - External" that reads "Casey Jordan, Office Assistant, Harborline Builders, 123 Lakeview Drive, Suite 200, (555) 234-5678", and make it the default for new messages.',
+          hint: "File tab › Options › Mail › Signatures... › New › type the name › OK › type the signature › New messages: Harborline Builders - External › OK.",
           steps: [
             signaturesStep(
-              { sigs: [{ name: "Lakeside Medical - External", text: "Casey Jordan, Office Assistant, Lakeside Medical Associates, 123 Lakeview Drive, Suite 200, (555) 234-5678" }], defNew: "Lakeside Medical - External" },
-              ["[Lakeside Medical - External]", "Casey Jordan", "Office Assistant", "Lakeside Medical Associates", "New messages: Lakeside Medical - External"],
+              { sigs: [{ name: "Harborline Builders - External", text: "Casey Jordan, Office Assistant, Harborline Builders, 123 Lakeview Drive, Suite 200, (555) 234-5678" }], defNew: "Harborline Builders - External" },
+              ["[Harborline Builders - External]", "Casey Jordan", "Office Assistant", "Harborline Builders", "New messages: Harborline Builders - External"],
             ),
           ],
         },
         {
-          instruction: 'Create a second signature named "Lakeside Medical - Internal" that reads "Casey Jordan, Office Assistant, ext. 214", and make it the default for replies and forwards.',
-          hint: "File tab › Options › Mail › Signatures... › New › type the name › OK › type the signature › Replies/forwards: Lakeside Medical - Internal › OK.",
+          instruction: 'Create a second signature named "Harborline Builders - Internal" that reads "Casey Jordan, Office Assistant, ext. 214", and make it the default for replies and forwards.',
+          hint: "File tab › Options › Mail › Signatures... › New › type the name › OK › type the signature › Replies/forwards: Harborline Builders - Internal › OK.",
           steps: [
             signaturesStep(
               {
                 sigs: [
-                  { name: "Lakeside Medical - External", text: "Casey Jordan, Office Assistant, Lakeside Medical Associates, 123 Lakeview Drive, Suite 200, (555) 234-5678" },
-                  { name: "Lakeside Medical - Internal", text: "Casey Jordan, Office Assistant, ext. 214" },
+                  { name: "Harborline Builders - External", text: "Casey Jordan, Office Assistant, Harborline Builders, 123 Lakeview Drive, Suite 200, (555) 234-5678" },
+                  { name: "Harborline Builders - Internal", text: "Casey Jordan, Office Assistant, ext. 214" },
                 ],
-                defNew: "Lakeside Medical - External",
-                defReply: "Lakeside Medical - Internal",
+                defNew: "Harborline Builders - External",
+                defReply: "Harborline Builders - Internal",
               },
-              ["[Lakeside Medical - Internal]", "ext. 214", "Replies/forwards: Lakeside Medical - Internal"],
+              ["[Harborline Builders - Internal]", "ext. 214", "Replies/forwards: Harborline Builders - Internal"],
             ),
           ],
         },
@@ -120,9 +120,9 @@ export const outlookSims: Record<string, SimDefinition[]> = {
           ],
         },
         {
-          instruction: 'Open the Other tab of the Focused Inbox and move "Lakeside staff portal password reset" to Focused so you do not miss it.',
+          instruction: 'Open the Other tab of the Focused Inbox and move "Harborline staff portal password reset" to Focused so you do not miss it.',
           hint: "Click Other above the message list › right-click the message › Move to Focused.",
-          steps: [{ action: { kind: "command", id: "mail.moveToFocused" }, requires: { selection: "msg:m3" }, selectHint: "Click the Other tab, then select the message \"Lakeside staff portal password reset\"." }],
+          steps: [{ action: { kind: "command", id: "mail.moveToFocused" }, requires: { selection: "msg:m3" }, selectHint: "Click the Other tab, then select the message \"Harborline staff portal password reset\"." }],
         },
         {
           instruction: "Switch to the Calendar to check today's schedule.",
@@ -140,13 +140,13 @@ export const outlookSims: Record<string, SimDefinition[]> = {
       app: "outlook",
       title: "Compose with the right fields: To, Cc, Bcc, and attachments",
       scenario:
-        "It is 9:00 AM at Lakeside Medical Associates. A referring physician is waiting on a records request, the flu clinic reminder has to go to fifty patients without exposing their addresses, and two messages need the right people in the loop.",
+        "It is 9:00 AM at Harborline Builders. A referring physician is waiting on a records request, the flu clinic reminder has to go to fifty patients without exposing their addresses, and two messages need the right people in the loop.",
       fileName: "Inbox",
       minutes: 7,
       initial: base(
         [
           msg("m1", BLUE, "Prior authorization approved: Rodriguez", "Prior authorization #PA-77120 for Maria Rodriguez is approved through 01/31/2027.", "2026-10-20T08:44", { to: [ME], external: true }),
-          msg("m2", PATEL, "Lab results needed today", "Casey, are the Henderson lab results in the chart yet? I need them before my 11:00 AM.\n\nDr. Patel", "2026-10-20T09:05", { to: [ME] }),
+          msg("m2", PATEL, "Lab results needed today", "Casey, are the Henderson lab results in the chart yet? I need them before my 11:00 AM.\n\nRaj Patel", "2026-10-20T09:05", { to: [ME] }),
           msg("m3", MONICA, "Flu clinic reminder", "Please send the flu clinic reminder to the Flu Clinic Patients group today. Do not let patients see each other's addresses.", "2026-10-20T08:15", { to: [ME], read: true }),
         ],
         {
@@ -192,10 +192,10 @@ export const outlookSims: Record<string, SimDefinition[]> = {
           ],
         },
         {
-          instruction: 'Dr. Patel needs an answer before his 11:00 AM. Reply to "Lab results needed today" with "The Henderson lab results are in the chart now.", and mark your reply High Importance.',
+          instruction: 'Raj Patel needs an answer before his 11:00 AM. Reply to "Lab results needed today" with "The Henderson lab results are in the chart now.", and mark your reply High Importance.',
           hint: "Select the message › Reply (Ctrl+R) › Message tab › Tags group › High Importance › type the text › Send. Save High Importance for messages that really are urgent.",
           steps: [
-            { action: { kind: "command", id: "mail.reply" }, requires: { selection: "msg:m2" }, selectHint: "Select Dr. Patel's message \"Lab results needed today\" first." },
+            { action: { kind: "command", id: "mail.reply" }, requires: { selection: "msg:m2" }, selectHint: "Select Raj Patel's message \"Lab results needed today\" first." },
             { action: { kind: "command", id: "message.importanceHigh" } },
             mentions("compose.body", "The Henderson lab results are in the chart now.", ["lab results are in the chart"]),
             { action: { kind: "command", id: "compose.send" } },
@@ -327,7 +327,7 @@ export const outlookSims: Record<string, SimDefinition[]> = {
         },
         {
           instruction:
-            'Schedule a meeting titled "Monthly Provider Staff Meeting" in "Conference Room A" on Tuesday, October 27. Invite Dr. Patel, Dr. Chen, and Dr. Okafor as required and Monica Reyes as optional. Add the agenda "1. Patient volume 2. Flu clinic staffing". Use the Scheduling Assistant to choose the first 30-minute time when all three providers are free, then send it.',
+            'Schedule a meeting titled "Monthly Provider Staff Meeting" in "Conference Room A" on Tuesday, October 27. Invite Raj Patel, Dr. Chen, and Denise Okafor as required and Monica Reyes as optional. Add the agenda "1. Patient volume 2. Flu clinic staffing". Use the Scheduling Assistant to choose the first 30-minute time when all three providers are free, then send it.',
           hint: "Home tab › New Meeting. Add the doctors in Required and Monica in Optional. Click Scheduling Assistant to see busy times, click the first open half hour (or a Suggested time with no conflicts), then go back to Meeting, type the title, location, and agenda, and click Send.",
           steps: [
             OPEN.meeting,
@@ -343,7 +343,7 @@ export const outlookSims: Record<string, SimDefinition[]> = {
           steps: [{ action: { kind: "command", id: "invite.respond", value: ACCEPT }, requires: { selection: "msg:m1" }, selectHint: "Open Mail and select the meeting request \"Insurance audit preparation\" first." }],
         },
         {
-          instruction: 'The request "Vendor demo: new EHR scanner" conflicts with Dr. Patel\'s patient block. Tentatively accept it and propose 3:00 PM to 3:30 PM the same day instead, then send the proposal.',
+          instruction: 'The request "Vendor demo: new EHR scanner" conflicts with Raj Patel\'s patient block. Tentatively accept it and propose 3:00 PM to 3:30 PM the same day instead, then send the proposal.',
           hint: "Select the request › Propose New Time › Tentative and Propose New Time... › set 3:00 PM to 3:30 PM › Propose Time › Send.",
           steps: [
             { action: { kind: "dialog", id: "proposeTime", values: { start: "3:00 PM", end: "3:30 PM" } }, requires: { selection: "msg:m2" }, selectHint: "Select the meeting request \"Vendor demo: new EHR scanner\" first." },
@@ -352,7 +352,7 @@ export const outlookSims: Record<string, SimDefinition[]> = {
         },
         {
           instruction: "Share your calendar with Monica Reyes so she can see all details of your appointments.",
-          hint: "Calendar › Home tab › Share group › Share Calendar › type monica.reyes@lakeside.example.com › Permission: Can view all details › OK.",
+          hint: "Calendar › Home tab › Share group › Share Calendar › type monica.reyes@harborline.example.com › Permission: Can view all details › OK.",
           steps: [{ action: { kind: "dialog", id: "shareCalendar", values: { person: [MONICA.email, "Monica Reyes"], permission: "Can view all details" } } }],
         },
       ],
@@ -436,10 +436,10 @@ export const outlookSims: Record<string, SimDefinition[]> = {
       minutes: 7,
       initial: base([msg("m1", KIM, "Operations package", "Casey, please send me the May operations package and set up 30 minutes to review it with Monica next week.", "2026-10-20T08:12", { to: [ME] })], {
         files: [
-          { name: "Monthly Report - May 2026 - Lakeside Medical.pdf", size: "412 KB" },
-          { name: "Monthly Summary - May 2026 - Lakeside Medical.pptx", size: "1.8 MB" },
+          { name: "Monthly Report - May 2026 - Harborline Builders.pdf", size: "412 KB" },
+          { name: "Monthly Summary - May 2026 - Harborline Builders.pptx", size: "1.8 MB" },
           { name: "Expense Dashboard - May 2026.xlsx", size: "96 KB", location: "OneDrive", cloud: true },
-          { name: "Monthly Report - May 2026 - Lakeside Medical.docx", size: "88 KB" },
+          { name: "Monthly Report - May 2026 - Harborline Builders.docx", size: "88 KB" },
         ],
         events: CLINIC_EVENTS,
         freeBusy: { [KIM.email]: [{ start: "2026-10-27T09:00", end: "2026-10-27T12:00" }], [MONICA.email]: [{ start: "2026-10-27T13:00", end: "2026-10-27T14:00" }] },
@@ -447,13 +447,13 @@ export const outlookSims: Record<string, SimDefinition[]> = {
       tasks: [
         {
           instruction:
-            'Start a new message to Dr. Rachel Kim and attach the PDF "Monthly Report - May 2026 - Lakeside Medical.pdf" and the PowerPoint "Monthly Summary - May 2026 - Lakeside Medical.pptx". Do not send it yet.',
+            'Start a new message to Dr. Rachel Kim and attach the PDF "Monthly Report - May 2026 - Harborline Builders.pdf" and the PowerPoint "Monthly Summary - May 2026 - Harborline Builders.pptx". Do not send it yet.',
           hint: "Home tab › New Email › Message tab › Include group › Attach File › Browse This PC... › pick the PDF › Insert. Repeat for the PowerPoint.",
           anyOrder: true,
           steps: [
             OPEN.email,
-            { action: { kind: "dialog", id: "attachFile", values: { file: "Monthly Report - May 2026 - Lakeside Medical.pdf" } } },
-            { action: { kind: "dialog", id: "attachFile", values: { file: "Monthly Summary - May 2026 - Lakeside Medical.pptx" } } },
+            { action: { kind: "dialog", id: "attachFile", values: { file: "Monthly Report - May 2026 - Harborline Builders.pdf" } } },
+            { action: { kind: "dialog", id: "attachFile", values: { file: "Monthly Summary - May 2026 - Harborline Builders.pptx" } } },
           ],
         },
         {
@@ -474,7 +474,7 @@ export const outlookSims: Record<string, SimDefinition[]> = {
         },
         {
           instruction: "Share your calendar with Dr. Rachel Kim so she can see titles and locations of your appointments.",
-          hint: "Calendar (Ctrl+2) › Home tab › Share group › Share Calendar › type rachel.kim@lakeside.example.com › Permission: Can view titles and locations › OK.",
+          hint: "Calendar (Ctrl+2) › Home tab › Share group › Share Calendar › type rachel.kim@harborline.example.com › Permission: Can view titles and locations › OK.",
           steps: [{ action: { kind: "dialog", id: "shareCalendar", values: { person: [KIM.email, "Dr. Rachel Kim"], permission: "Can view titles and locations" } } }],
         },
         {
@@ -511,7 +511,7 @@ export const outlookSims: Record<string, SimDefinition[]> = {
           files: [
             { name: "Monthly Appointment Activity Report - May 2026.pdf", size: "502 KB" },
             { name: "Appointment Summary - May 2026.pptx", size: "1.6 MB" },
-            { name: "Appointment Summary - May 2026 - Lakeside Medical.xlsx", size: "120 KB", location: "OneDrive", cloud: true },
+            { name: "Appointment Summary - May 2026 - Harborline Builders.xlsx", size: "120 KB", location: "OneDrive", cloud: true },
           ],
           events: CLINIC_EVENTS,
           freeBusy: { [KIM.email]: [{ start: "2026-10-29T08:00", end: "2026-10-29T10:00", title: "Board call" }, { start: "2026-10-29T11:00", end: "2026-10-29T12:00" }] },

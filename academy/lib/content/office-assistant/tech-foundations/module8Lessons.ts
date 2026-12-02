@@ -15,7 +15,7 @@ export const module8Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "Healthcare organizations are a favorite target for cyberattacks: they hold valuable patient data, they cannot afford to be offline (which pressures them to pay ransoms quickly), and busy staff may not have had security training. The damage can reach far beyond one office. In 2024, a ransomware attack on Change Healthcare, part of UnitedHealth Group, had what the U.S. Department of Health and Human Services (HHS) called a widespread impact on patients and health care providers nationwide, and the company later reported to HHS that about 192.7 million people were affected. Lakeside Medical Associates had its own near-miss phishing attack last year. This module ensures you understand how to recognize and avoid the threats that are aimed at offices like yours.",
+            text: "Healthcare organizations are a favorite target for cyberattacks: they hold valuable patient data, they cannot afford to be offline (which pressures them to pay ransoms quickly), and busy staff may not have had security training. The damage can reach far beyond one office. In 2024, a ransomware attack on Change Healthcare, part of UnitedHealth Group, had what the U.S. Department of Health and Human Services (HHS) called a widespread impact on patients and health care providers nationwide, and the company later reported to HHS that about 192.7 million people were affected. Harborline Builders had its own near-miss phishing attack last year. This module ensures you understand how to recognize and avoid the threats that are aimed at offices like yours.",
           },
         ],
       },
@@ -48,7 +48,7 @@ export const module8Lessons: Lesson[] = [
             type: "list",
             items: [
               "Phishing is the most common attack method — attackers send deceptive emails designed to look like legitimate communications from trusted sources (Microsoft, your bank, the IRS, a vendor, a physician). The goal is to get you to click a malicious link or open an infected attachment. In a medical office, common phishing lures include fake HIPAA compliance notices, fake insurance portal login pages, and fake IT security alerts.",
-              "Spear phishing is a more targeted version of phishing — instead of sending a generic mass email, attackers research specific individuals and craft emails personalized to them. A spear phishing email to Lakeside Medical Associates might reference the practice's address, the name of a real provider, or a recent event — making it appear far more legitimate than a generic phishing email.",
+              "Spear phishing is a more targeted version of phishing — instead of sending a generic mass email, attackers research specific individuals and craft emails personalized to them. A spear phishing email to Harborline Builders might reference the company's address, the name of a real provider, or a recent event — making it appear far more legitimate than a generic phishing email.",
               "Vishing (voice phishing) uses phone calls — attackers call claiming to be from IT support, the IRS, a vendor, or even your clinic's management, and attempt to obtain passwords, login credentials, or sensitive information verbally. Legitimate IT support will never call you and ask for your password over the phone. If you receive such a call, hang up and call IT directly using the number you already have on file.",
               "USB drops — attackers leave USB drives in parking lots or waiting rooms, or mail them to offices, labeled 'Payroll Data' or 'Important Records.' Some hold files that install malware when someone opens them out of curiosity; others are disguised devices that act like a keyboard and type commands the moment they are plugged in. Never plug an unknown USB drive into a work computer. Turn any unexplained USB drive found in or near the office over to IT without plugging it in.",
             ],
@@ -139,7 +139,7 @@ export const module8Lessons: Lesson[] = [
     challenge: [
       {
         type: "paragraph",
-        text: "Build a Cybersecurity Threat Awareness Guide for Lakeside Medical Associates, and check the defenses on the computer you use.",
+        text: "Build a Cybersecurity Threat Awareness Guide for Harborline Builders, and check the defenses on the computer you use.",
       },
       {
         type: "list",
@@ -148,7 +148,7 @@ export const module8Lessons: Lesson[] = [
           "Research one real ransomware attack on a healthcare organization (use news sources like healthcareitnews.com or the breach reports HHS publishes). Write a 3-sentence summary: what happened, how the attack started, and what the organization could have done differently.",
           "Create a 'Threat Recognition Guide' with two columns: Attack Type and Warning Signs. Fill in rows for: Phishing Email, Vishing Call, Unknown USB Device, Malware Symptoms (strange pop-ups, slow computer, unexpected file changes). Each cell should have 2–3 specific warning signs. The 'Spot the warning signs' game in the lesson is a good warm-up.",
           "Check the defenses on your own Windows computer. Open Windows Security (Start › type Windows Security, or Settings › Privacy & security › Windows Security). Make sure real-time protection is on, run a Quick scan, confirm the firewall is on for every network type, confirm SmartScreen for Microsoft Edge is on under App & browser control, look at Protection history, and check for Windows updates. Take a screenshot of Security at a glance. On a work computer, report anything that is turned off to IT instead of changing it yourself. On a school computer, do this in the Challenge Lab below.",
-          "Write a 4-step Security Incident Response Procedure for Lakeside Medical Associates: what to do in the first 5 minutes after suspecting a security incident, formatted as a numbered list clear enough for any staff member to follow.",
+          "Write a 4-step Security Incident Response Procedure for Harborline Builders: what to do in the first 5 minutes after suspecting a security incident, formatted as a numbered list clear enough for any staff member to follow.",
           "Combine the summary, threat guide, and incident procedure into a single Word document called 'LMA_CybersecurityAwareness.docx'. Format professionally with Heading styles. Export as PDF.",
         ],
       },
@@ -208,7 +208,7 @@ export const module8Lessons: Lesson[] = [
               { id: "p2", text: "P@ssw0rd", bucket: "replace" },
               { id: "p3", text: "Summer2026", bucket: "replace" },
               { id: "p4", text: "correct-horse-battery-staple", bucket: "replace" },
-              { id: "p5", text: "Lakeside1!", bucket: "replace" },
+              { id: "p5", text: "Harborline1!", bucket: "replace" },
               { id: "p6", text: "A 20-character random password your password manager generated, used only for this account", bucket: "keep" },
               { id: "p7", text: "Five random words you picked yourself, used only for this account", bucket: "keep" },
               { id: "p8", text: "Your long, strong work password, reused for your personal email", bucket: "replace" },
@@ -261,7 +261,7 @@ export const module8Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "Never share passwords or sign-in codes — not with colleagues, not with supervisors, not with IT support over the phone. If a colleague needs access to a system, request that IT grant them access through the proper account provisioning process. If someone claiming to be IT calls you and asks for your password or a code from your authenticator app to 'fix a problem,' hang up and call IT back using a number you know is real. Legitimate IT staff do not need your password to work on your account — they have administrative access through other means. Password sharing is a policy violation and a security incident at Lakeside Medical Associates.",
+            text: "Never share passwords or sign-in codes — not with colleagues, not with supervisors, not with IT support over the phone. If a colleague needs access to a system, request that IT grant them access through the proper account provisioning process. If someone claiming to be IT calls you and asks for your password or a code from your authenticator app to 'fix a problem,' hang up and call IT back using a number you know is real. Legitimate IT staff do not need your password to work on your account — they have administrative access through other means. Password sharing is a policy violation and a security incident at Harborline Builders.",
           },
         ],
       },
@@ -397,7 +397,7 @@ export const module8Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "If you are ever asked to click a link, open an attachment, or provide credentials in an email and you feel uncertain — trust that uncertainty. The cost of pausing to verify is zero. The cost of a phishing click that leads to a ransomware infection at Lakeside Medical Associates could shut down the clinic for days and expose thousands of patient records. When you receive a suspicious email, you are literally the last line of defense between the attacker and the clinic's data. That responsibility matters — and so does your judgment.",
+            text: "If you are ever asked to click a link, open an attachment, or provide credentials in an email and you feel uncertain — trust that uncertainty. The cost of pausing to verify is zero. The cost of a phishing click that leads to a ransomware infection at Harborline Builders could shut down the clinic for days and expose thousands of patient records. When you receive a suspicious email, you are literally the last line of defense between the attacker and the clinic's data. That responsibility matters — and so does your judgment.",
           },
         ],
       },
@@ -438,7 +438,7 @@ export const module8Lessons: Lesson[] = [
         items: [
           "Analyze the following email excerpt and identify at least 5 phishing indicators: 'From: security@microsoft-365-account.net | Subject: URGENT: Your Account Will Be Suspended | Dear Microsoft User, We detected suspicious activity on your account. You must verify your identity by clicking the button below within 24 hours. Failure to do so will result in permanent account closure. [VERIFY NOW] This message was sent to ensure account security.' Write each indicator as a one-sentence explanation. To see this message the way it would arrive, open it in the Outlook Challenge Lab below, check the sender's real address and where the button really goes, then forward it to IT and report it.",
           "Play the 'Phishing or legitimate?' game below: sort all eight messages, then select Check. Write down your first score and which messages fooled you, and why.",
-          "Write a one-page Phishing Recognition Guide for Lakeside Medical Associates new staff covering: 5 warning signs of a phishing email, 3 social engineering techniques to watch for, and a 3-step response procedure. Save it as 'LMA_PhishingGuide.docx' and export it as a PDF.",
+          "Write a one-page Phishing Recognition Guide for Harborline Builders new staff covering: 5 warning signs of a phishing email, 3 social engineering techniques to watch for, and a 3-step response procedure. Save it as 'LMA_PhishingGuide.docx' and export it as a PDF.",
           "Role-play with a classmate or supervisor: one person calls the other pretending to be IT and asks for a password, verification code, or remote access. The receiver should practice recognizing the social engineering attempt and responding correctly (refuse and verify through official channels). No partner? Do the role-play in the Teams Challenge Lab below, where someone posing as IT messages you. Write a 2-sentence reflection on what felt difficult about resisting the request.",
         ],
       },
@@ -486,7 +486,7 @@ export const module8Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "During a busy Friday afternoon at Lakeside Medical Associates, a front desk employee helps a patient fill out intake paperwork at the counter. The patient's paper form with their name, date of birth, insurance number, and reason for visit is visible to other patients waiting nearby. Later, the same employee emails the patient's lab results to the wrong address because autocomplete suggested the wrong 'Smith.' Both incidents are potential HIPAA violations — and both are completely preventable with the habits you will learn in this lesson.",
+            text: "During a busy Friday afternoon at Harborline Builders, a front desk employee helps a patient fill out intake paperwork at the counter. The patient's paper form with their name, date of birth, insurance number, and reason for visit is visible to other patients waiting nearby. Later, the same employee emails the patient's lab results to the wrong address because autocomplete suggested the wrong 'Smith.' Both incidents are potential HIPAA violations — and both are completely preventable with the habits you will learn in this lesson.",
           },
         ],
       },
@@ -521,7 +521,7 @@ export const module8Lessons: Lesson[] = [
               { id: "h3", text: "A voicemail confirming Ms. Lee's MRI appointment", bucket: "phi" },
               { id: "h4", text: "A photo of a patient taken at check-in", bucket: "phi" },
               { id: "h5", text: "A date of birth on a sticky note next to a chart number", bucket: "phi" },
-              { id: "h6", text: "The practice's public phone number and office hours", bucket: "not" },
+              { id: "h6", text: "The company's public phone number and office hours", bucket: "not" },
               { id: "h7", text: "A count of flu shots given this week, with no patient details", bucket: "not" },
               { id: "h8", text: "The front desk staff's work schedule", bucket: "not" },
             ],
@@ -567,7 +567,7 @@ export const module8Lessons: Lesson[] = [
               "A breach is any use or disclosure of PHI that is not permitted under HIPAA — this includes sending a patient record to the wrong person, losing a device containing PHI, a ransomware attack that encrypts patient records, and even a staff member inappropriately viewing a patient record out of curiosity. Not every breach results in harm, but all must be assessed and documented.",
               "Report suspected breaches immediately to your supervisor — HIPAA requires that covered entities have a breach notification procedure, and that procedure begins with internal reporting. Do not attempt to handle a suspected breach alone or without notifying supervisors. The risk of an unnoticed or unreported breach is greater than the discomfort of reporting one.",
               "Document what you know — time, date, what PHI was involved, who was affected, how the disclosure occurred, and what steps have been taken. Written documentation from the first moments of the incident provides the foundation for the required breach risk assessment that your practice's Privacy Officer must complete.",
-              "Understand that your role is to report, not investigate — the breach response process is managed by the practice's Privacy Officer and/or IT team. Your job is to identify the incident, stop any ongoing disclosure if possible (close the wrong email before sending, retrieve a document left in a public area), report immediately, and document accurately. Let the designated responders take it from there.",
+              "Understand that your role is to report, not investigate — the breach response process is managed by the company's Privacy Officer and/or IT team. Your job is to identify the incident, stop any ongoing disclosure if possible (close the wrong email before sending, retrieve a document left in a public area), report immediately, and document accurately. Let the designated responders take it from there.",
             ],
           },
           {
@@ -593,7 +593,7 @@ export const module8Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "HIPAA compliance is not a bureaucratic requirement — it exists to protect real people's most sensitive information. Your patients trust Lakeside Medical Associates with the details of their health conditions, medications, mental health history, and financial information. That trust is what makes healthcare work. Every HIPAA protection you follow is a promise kept to the patients who depend on the practice for their care. When the rules feel burdensome, remember what they protect — and why it matters.",
+            text: "HIPAA compliance is not a bureaucratic requirement — it exists to protect real people's most sensitive information. Your patients trust Harborline Builders with the details of their health conditions, medications, mental health history, and financial information. That trust is what makes healthcare work. Every HIPAA protection you follow is a promise kept to the patients who depend on the practice for their care. When the rules feel burdensome, remember what they protect — and why it matters.",
           },
         ],
       },
@@ -626,7 +626,7 @@ export const module8Lessons: Lesson[] = [
     challenge: [
       {
         type: "paragraph",
-        text: "Develop a HIPAA awareness training resource for Lakeside Medical Associates new hires.",
+        text: "Develop a HIPAA awareness training resource for Harborline Builders new hires.",
       },
       {
         type: "list",
@@ -634,7 +634,7 @@ export const module8Lessons: Lesson[] = [
         items: [
           "Identify three potential HIPAA risk scenarios in your own front desk workflow (or in the scenarios described in this module). For each scenario, describe: the risk, what HIPAA rule it relates to, and the correct prevention step. Format as a 3-row table.",
           "Write a HIPAA Privacy Checklist for Front Desk Staff with 10 specific daily habits (one sentence each) that prevent the most common PHI exposure scenarios. This should be actionable and specific — not just 'protect patient information' but 'shred all printed patient documents rather than placing them in the recycling bin.'",
-          "Draft a Breach Response Quick Reference for Lakeside Medical Associates: a 5-step numbered procedure for what to do in the first 30 minutes after discovering a potential PHI breach. Write it clearly enough for a first-day employee to follow under stress.",
+          "Draft a Breach Response Quick Reference for Harborline Builders: a 5-step numbered procedure for what to do in the first 30 minutes after discovering a potential PHI breach. Write it clearly enough for a first-day employee to follow under stress.",
           "Combine all three deliverables into a single Word document called 'LMA_HIPAATraining_FrontDesk.docx'. Apply Heading styles for each section, use consistent formatting, and export as PDF.",
         ],
       },

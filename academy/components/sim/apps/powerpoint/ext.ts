@@ -359,10 +359,10 @@ export function numberMarker(format: string | undefined, n: number): string {
 /* Insert sources                                                       */
 /* ------------------------------------------------------------------ */
 
-export const PICTURE_FILES = ["clinic-lobby.jpg", "handwashing.png", "care-team.jpg", "flu-shot.jpg", "lakeside-logo.png", "map-to-clinic.png", "front-desk.jpg", "treadmill-room.jpg", "healthy-plate.jpg", "parking-garage.jpg"];
+export const PICTURE_FILES = ["clinic-lobby.jpg", "handwashing.png", "care-team.jpg", "flu-shot.jpg", "harborline-logo.png", "map-to-clinic.png", "front-desk.jpg", "treadmill-room.jpg", "healthy-plate.jpg", "parking-garage.jpg"];
 export const STOCK_IMAGES = ["Nurse taking blood pressure", "Clinic waiting room", "Healthy food plate", "Person jogging in a park", "Hands washing at a sink", "Doctor with a tablet", "Group yoga class", "Person riding a bicycle"];
 export const ONLINE_PICTURES = ["walking-for-health.jpg (Creative Commons)", "stretching-routine.jpg (Creative Commons)", "fresh-vegetables.jpg (Creative Commons)", "swimming-laps.jpg (Creative Commons)"];
-export const SCREEN_WINDOWS = ["Lakeside Patient Portal - Microsoft Edge", "Fitness.gov - Microsoft Edge", "Clinic Schedule.xlsx - Excel"];
+export const SCREEN_WINDOWS = ["Harborline Patient Portal - Microsoft Edge", "Fitness.gov - Microsoft Edge", "Clinic Schedule.xlsx - Excel"];
 export const ICONS: { name: string; glyph: string }[] = [
   { name: "Stethoscope", glyph: "🩺" },
   { name: "Heart", glyph: "❤️" },

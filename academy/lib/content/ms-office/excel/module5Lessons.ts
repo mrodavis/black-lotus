@@ -27,7 +27,7 @@ export const excelModule5Lessons: Lesson[] = [
        blocks: [
          {
            type: "scenario",
-           role: "You inherit the supply log at Lakeside Medical Associates.",
+           role: "You inherit the supply log at Harborline Builders.",
            text: "The sheet has a title in A1, two blank rows, merged headings, a blank row separating each month, and totals in the middle of the data. Sorting scrambles it, filtering catches only the first month, and a PivotTable refuses to build at all.",
            task: "Learn the layout Excel's data tools expect, because every one of them assumes it.",
          },
@@ -390,7 +390,7 @@ export const excelModule5Lessons: Lesson[] = [
           blocks: [
             {
               type: "scenario",
-              role: "You update quantities in a 900-row tracker at Lakeside Medical Associates.",
+              role: "You update quantities in a 900-row tracker at Harborline Builders.",
               text: "At row 340 the headers are long gone. You are counting columns from the left to work out which is Reorder Level and which is Quantity on Hand. Eventually you miscount, and the entries go into the wrong column.",
               task: "Keep the headers on screen, so every row is entered against a visible label.",
             },
@@ -726,7 +726,7 @@ export const excelModule5Lessons: Lesson[] = [
        blocks: [
          {
            type: "scenario",
-           role: "You organize the supply list at Lakeside Medical Associates.",
+           role: "You organize the supply list at Harborline Builders.",
            text: "You click the Item Name column, select just that column, and sort A to Z. The names reorder. The quantities, prices, and vendors do not. Every row now pairs a name with another item's data, and there is no way to tell what belonged with what.",
            task: "Sort in a way that keeps each record intact, and know how to recover when it goes wrong.",
          },
@@ -1076,7 +1076,7 @@ challenge: [
        blocks: [
          {
            type: "scenario",
-           role: "You report on medical supply spending at Lakeside Medical Associates.",
+           role: "You report on medical supply spending at Harborline Builders.",
            text: "You filter the sheet to Medical Supplies and read the total at the bottom: $18,400. That figure is the total of every row in the sheet, including the office and cleaning supplies currently hidden. You report it as the medical supply spend, and it is wrong by about two-thirds.",
            task: "Understand that filtering changes what you see, not what formulas calculate.",
          },
@@ -1513,7 +1513,7 @@ challenge: [
        blocks: [
          {
            type: "scenario",
-           role: "You summarize spending by category at Lakeside Medical Associates.",
+           role: "You summarize spending by category at Harborline Builders.",
            text: "You run Data > Subtotal on the supply sheet without sorting it first. Excel inserts a subtotal every time the category changes from one row to the next — producing forty-one subtotals across a sheet with four categories.",
            task: "Sort by the grouping column first, so each category occupies one contiguous block.",
          },
@@ -1863,7 +1863,7 @@ challenge: [
          blocks: [
            {
              type: "scenario",
-             role: "You monitor stock levels at Lakeside Medical Associates.",
+             role: "You monitor stock levels at Harborline Builders.",
              text: "You highlight the below-reorder items in red by hand. A week later the quantities have all changed, but the red highlights have not — they are still marking the items that were low last week. The color is now actively misleading.",
              task: "Make the formatting a rule about the data, so it can never go stale.",
            },

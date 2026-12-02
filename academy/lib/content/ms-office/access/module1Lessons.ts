@@ -20,7 +20,7 @@ export const accessModule1Lessons: Lesson[] = [
         blocks: [
           {
             type: "scenario",
-            role: "You maintain records at Lakeside Medical Associates.",
+            role: "You maintain records at Harborline Builders.",
             text: "The patient contact list is a spreadsheet with one row per appointment. A patient who has visited eleven times appears in eleven rows, with her address typed eleven times. She moves. Someone updates four rows. The practice now holds two addresses for one patient and no way to tell which is current.",
             task: "Understand the problem Access solves, so you know when reaching for it is worth the extra effort.",
           },
@@ -168,7 +168,7 @@ export const accessModule1Lessons: Lesson[] = [
         blocks: [
           {
             type: "scenario",
-            role: "You are rebuilding the appointment records at Lakeside Medical Associates.",
+            role: "You are rebuilding the appointment records at Harborline Builders.",
             text: "The flat spreadsheet holds patient name, address, phone, appointment date, provider, and reason — one row per appointment. Rebuilt in Access as a single table it would have exactly the same problems it has now, just in a different application.",
             task: "Split the data into tables so each fact is stored once, before creating anything in Access.",
           },

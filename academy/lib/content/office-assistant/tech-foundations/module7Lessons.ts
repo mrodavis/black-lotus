@@ -15,7 +15,7 @@ export const module7Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "Lakeside Medical Associates just migrated from a traditional file server to Microsoft 365 with OneDrive and SharePoint. Your supervisor explains that all documents should now be saved in OneDrive or the shared SharePoint library — not on the local C: drive. You need to understand what that means, how it works, and what changes in your day-to-day workflow.",
+            text: "Harborline Builders just migrated from a traditional file server to Microsoft 365 with OneDrive and SharePoint. Your supervisor explains that all documents should now be saved in OneDrive or the shared SharePoint library — not on the local C: drive. You need to understand what that means, how it works, and what changes in your day-to-day workflow.",
           },
         ],
       },
@@ -32,7 +32,7 @@ export const module7Lessons: Lesson[] = [
               "Access from anywhere — files saved in OneDrive are accessible from any device with your Microsoft 365 account: your office workstation, a colleague's computer, or the OneDrive web portal at onedrive.com. This means you can access a document from home in an emergency, from another clinic location, or from a tablet in a meeting room.",
               "Automatic backup — files saved in OneDrive are automatically backed up to Microsoft's servers. If your workstation is stolen, fails, or is replaced, all your OneDrive files are immediately accessible on a new device after logging in. Unlike the local C: drive, OneDrive is not dependent on any single piece of hardware.",
               "Version history — OneDrive keeps earlier versions of files as you change them. In a personal OneDrive, Microsoft keeps version history for 30 days; in a work or school OneDrive, your organization's settings decide how many versions are kept. If you accidentally overwrite content, right-click the file in File Explorer or on the OneDrive website and select Version history, then restore the version you need. This eliminates the need for manual 'save as v2' backup copies.",
-              "Sync with File Explorer — the OneDrive sync app (built into Windows 11) adds a folder to File Explorer named for your account, such as OneDrive - Lakeside Medical Associates. It looks and works like any other folder. Files saved there sync automatically to the cloud, and changes made on another device sync back to your computer when you are connected to the internet.",
+              "Sync with File Explorer — the OneDrive sync app (built into Windows 11) adds a folder to File Explorer named for your account, such as OneDrive - Harborline Builders. It looks and works like any other folder. Files saved there sync automatically to the cloud, and changes made on another device sync back to your computer when you are connected to the internet.",
             ],
           },
         ],
@@ -229,7 +229,7 @@ export const module7Lessons: Lesson[] = [
             type: "list",
             items: [
               "To view and manage who has access to a file: right-click the file in OneDrive and select Manage access. Its People, Groups, and Links tabs show everyone with access, their permission, and the sharing links that exist. Change a person's permission, choose Remove direct access, remove a link, or select Stop sharing to remove everyone's access at once.",
-              "Revoke access when it is no longer needed — when a staff member leaves the practice, is reassigned, or when an external collaboration concludes, remove their access to shared files immediately. In a medical office, former employees retaining access to shared files is a potential data breach. Your IT department typically handles account deactivation, but knowing to request it is important.",
+              "Revoke access when it is no longer needed — when a staff member leaves the company, is reassigned, or when an external collaboration concludes, remove their access to shared files immediately. In a medical office, former employees retaining access to shared files is a potential data breach. Your IT department typically handles account deactivation, but knowing to request it is important.",
               "Audit sharing regularly — quarterly, review the Manage Access panel for your most sensitive shared documents and confirm that all current access holders still have a legitimate need. Remove any who do not. This practice is a component of HIPAA's minimum necessary access principle.",
             ],
           },
@@ -309,7 +309,7 @@ export const module7Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "Lakeside Medical Associates uses Microsoft Teams for all internal communication. Staff message each other instead of walking across the office. Providers join patient care discussions from their exam rooms. The billing team holds weekly review calls without leaving their desks. Your supervisor expects you to be fully functional in Teams by end of your first week — this lesson gets you there.",
+            text: "Harborline Builders uses Microsoft Teams for all internal communication. Staff message each other instead of walking across the office. Providers join patient care discussions from their exam rooms. The billing team holds weekly review calls without leaving their desks. Your supervisor expects you to be fully functional in Teams by end of your first week — this lesson gets you there.",
           },
         ],
       },
@@ -325,7 +325,7 @@ export const module7Lessons: Lesson[] = [
             items: [
               "Activity feed (bell icon, left sidebar) — shows all mentions of your name (@yourname), replies to your messages, and notifications from channels you follow. Check the Activity feed at the start of each shift to catch anything urgent from the previous hours.",
               "Chat (speech bubble icon) — one-on-one and small group conversations. Select New message at the top of Chat and type a colleague's name to start a private message. Teams chat replaces a significant portion of internal email for quick questions, status updates, and real-time coordination. Messages in chat are searchable and persistent — unlike a phone call, the conversation is recorded and findable later.",
-              "Teams and channels — a team is a group workspace (e.g., 'Lakeside Medical Associates Front Desk') and channels are topic-organized sections within that team (e.g., General, Scheduling, Billing, Announcements). In current Teams, your teams and channels appear inside Chat under Teams and channels; some people switch to a separate Teams button on the app bar. Post to a channel when the information is relevant to the whole group. Use Chat for private one-on-one communication.",
+              "Teams and channels — a team is a group workspace (e.g., 'Harborline Builders Front Desk') and channels are topic-organized sections within that team (e.g., General, Scheduling, Billing, Announcements). In current Teams, your teams and channels appear inside Chat under Teams and channels; some people switch to a separate Teams button on the app bar. Post to a channel when the information is relevant to the whole group. Use Chat for private one-on-one communication.",
               "Mentions (@name) — type @followed by a colleague's name in any chat or channel post to send them a direct notification. Use @channel to notify all channel members. In a busy Teams environment, using @mentions correctly ensures important messages do not get lost. Do not @everyone or @channel for non-urgent announcements — this triggers notifications for all members and feels intrusive when overused.",
             ],
           },
@@ -353,7 +353,7 @@ export const module7Lessons: Lesson[] = [
         blocks: [
           {
             type: "paragraph",
-            text: "Teams is the primary meeting platform for Lakeside Medical Associates — knowing how to schedule, join, and manage meetings in Teams is a core competency:",
+            text: "Teams is the primary meeting platform for Harborline Builders — knowing how to schedule, join, and manage meetings in Teams is a core competency:",
           },
           {
             type: "list",
@@ -579,7 +579,7 @@ export const module7Lessons: Lesson[] = [
           "Go to mysignins.microsoft.com/security-info and sign in with your work or school account. Confirm that your sign-in methods (phone, Authenticator app) are set up and up to date. Screenshot the Security info page.",
           "Go to myaccount.microsoft.com and select Recent Activity. Review recent sign-in events and note any unfamiliar locations or devices (location is estimated, so a mobile network can show a distant city). Screenshot the activity list.",
           "Review the sharing permissions on three files in your OneDrive by right-clicking each and checking Manage Access. Note the permission level and whether any shares are with external parties. Document your findings in a table (File Name, Shared With, Permission Level, Expiration Date if any).",
-          "Write a 5-point Cloud Security Checklist for Lakeside Medical Associates staff, formatted as a printable reference card. Save as 'LMA_CloudSecurity_Checklist.docx'.",
+          "Write a 5-point Cloud Security Checklist for Harborline Builders staff, formatted as a printable reference card. Save as 'LMA_CloudSecurity_Checklist.docx'.",
           "On a school computer, do steps 1 to 3 in the Challenge Lab below, then write the checklist in Word.",
         ],
       },

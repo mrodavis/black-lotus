@@ -35,7 +35,7 @@ LESSON 1 – DYNAMIC ARRAYS AND XLOOKUP
       blocks: [
         {
           type: "scenario",
-          role: "You maintain the supply tracker at Lakeside Medical Associates.",
+          role: "You maintain the supply tracker at Harborline Builders.",
           text: "Your supervisor wants a live list of every item below its reorder level, sorted by category, on its own sheet. The old way is a helper column, a filter, and a copy-paste every time the data changes — which means it is stale within a day and someone eventually forgets to redo it.",
           task: "Write one formula that produces the whole list and updates itself.",
         },
@@ -191,8 +191,8 @@ LESSON 2 – LINKED DATA TYPES AND ANALYZE DATA (slug kept)
       blocks: [
         {
           type: "scenario",
-          role: "You are preparing a facilities report at Lakeside Medical Associates.",
-          text: "You have a column of city names for the practice's three locations, and you need population and state for each. You could look all six values up by hand, or Excel can attach them to the cells and keep them there.",
+          role: "You are preparing a facilities report at Harborline Builders.",
+          text: "You have a column of city names for the company's three locations, and you need population and state for each. You could look all six values up by hand, or Excel can attach them to the cells and keep them there.",
           task: "Use linked data types where they save real work, and understand what they depend on.",
         },
         {

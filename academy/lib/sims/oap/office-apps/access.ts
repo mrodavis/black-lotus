@@ -17,11 +17,11 @@ import {
   typed,
   viewSwitch,
 } from "@/components/sim/apps/access/simkit";
-import { patients } from "@/lib/sims/access/lakeside";
+import { patients } from "@/lib/sims/access/harborline";
 
 /*
  * Office Productivity Applications, Module 8: Database Applications with Access.
- * Lakeside Medical Associates; every person and number is fictional.
+ * Harborline Builders; every person and number is fictional.
  */
 
 const SAVE_HINT = "Press Ctrl+S (or File › Save), type the name in the Save As box, and click OK.";
@@ -126,7 +126,7 @@ export const accessSims: Record<string, SimDefinition[]> = {
       title: "Store each fact once",
       scenario:
         "The old appointment list repeats a patient's address on every visit, and Jane Okafor now has two different addresses on file. You look at the repetition, let Access suggest a split, and finish the Patients table a coworker started.",
-      fileName: "Lakeside_Patients.accdb",
+      fileName: "Harborline_Patients.accdb",
       minutes: 7,
       initial: accessDoc({ tables: [flatList, draftPatients(), splitAppointments()], open: [{ id: "table:AppointmentList", kind: "table", name: "AppointmentList", view: "Datasheet View" }], active: "table:AppointmentList" }),
       tasks: [
@@ -177,8 +177,8 @@ export const accessSims: Record<string, SimDefinition[]> = {
       app: "access",
       title: "Find your way around the database",
       scenario:
-        "You are opening the Lakeside Medical Associates database for the first time. You learn what each object in the Navigation Pane does by opening a table, a form and a report, and you tidy up one badly named query.",
-      fileName: "Lakeside_Practice.accdb",
+        "You are opening the Harborline Builders database for the first time. You learn what each object in the Navigation Pane does by opening a table, a form and a report, and you tidy up one badly named query.",
+      fileName: "Harborline_Practice.accdb",
       minutes: 6,
       initial: accessDoc({ tables: [windowPatients], forms: [patientEntry()], reports: [patientList()], queries: [brooklynQuery()] }),
       tasks: [
@@ -224,7 +224,7 @@ export const accessSims: Record<string, SimDefinition[]> = {
       title: "Build the supply inventory",
       scenario:
         "The old supply list let people type 12, twelve and 12 boxes into the same column. You build a Supplies table whose data types reject that, then a form for entering deliveries and a report that fits on the page.",
-      fileName: "Lakeside Supplies.accdb",
+      fileName: "Harborline Supplies.accdb",
       minutes: 10,
       initial: accessDoc({ tables: [] }),
       tasks: [

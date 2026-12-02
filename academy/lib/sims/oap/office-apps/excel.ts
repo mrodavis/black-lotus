@@ -5,7 +5,7 @@ import { cells, colCells, column, DATE, fmtOnly, grid, MONEY, serial, TITLE } fr
  * office-apps sims that run in the Excel engine. Keys are "<moduleSlug>::<lessonSlug>".
  *
  * Module 3 (Excel Essentials) and Module 4 (Excel Advanced) of the Office
- * Assistant Program, set at Lakeside Medical Associates with Renee Alvarez as
+ * Assistant Program, set at Harborline Builders with Renee Alvarez as
  * the practice manager. The workbooks are deliberately different from the
  * ms-office Excel sims. All people and vendors are fictional.
  */
@@ -38,7 +38,7 @@ const statusOf = (qty: number, reorder: number) => (qty === 0 ? "OUT" : qty <= r
 /* Practice data                                                       */
 /* ------------------------------------------------------------------ */
 
-/** The Lakeside supply tracker used across Module 3: Item, Category, Quantity, Unit Cost, Reorder Level. */
+/** The Harborline supply tracker used across Module 3: Item, Category, Quantity, Unit Cost, Reorder Level. */
 const SUPPLIES: [string, string, number, number, number][] = [
   ["Exam gloves, nitrile, medium", "Medical", 18, 9.6, 12],
   ["Exam gloves, nitrile, large", "Medical", 6, 9.6, 10],
@@ -97,8 +97,8 @@ function supplyRoomCells(): Record<string, ExcelCell> {
 
 /* Module 4 pivot data: April and May operating expenses. */
 const EXPENSES: [string, string, string, string, number][] = [
-  ["Apr", "Medical", "Supplies", "Harbor Medical Supply", 1240],
-  ["Apr", "Nursing", "Supplies", "Harbor Medical Supply", 865],
+  ["Apr", "Medical", "Supplies", "Harbor Building Supply", 1240],
+  ["Apr", "Nursing", "Supplies", "Harbor Building Supply", 865],
   ["Apr", "Administration", "Supplies", "Northgate Office Products", 412],
   ["Apr", "Facilities", "Utilities", "Metro Power and Light", 1980],
   ["Apr", "Medical", "Equipment", "Pinecrest Equipment Co.", 2350],
@@ -109,11 +109,11 @@ const EXPENSES: [string, string, string, string, number][] = [
   ["Apr", "Nursing", "Equipment", "Pinecrest Equipment Co.", 780],
   ["Apr", "Administration", "Staff Training", "Summit Learning Group", 450],
   ["Apr", "Facilities", "Supplies", "Clearwater Facility Services", 315],
-  ["Apr", "Medical", "Supplies", "Harbor Medical Supply", 960],
+  ["Apr", "Medical", "Supplies", "Harbor Building Supply", 960],
   ["Apr", "Administration", "Utilities", "Metro Power and Light", 220],
   ["Apr", "Nursing", "Services", "Bayside Linen Service", 380],
-  ["May", "Medical", "Supplies", "Harbor Medical Supply", 1385],
-  ["May", "Nursing", "Supplies", "Harbor Medical Supply", 910],
+  ["May", "Medical", "Supplies", "Harbor Building Supply", 1385],
+  ["May", "Nursing", "Supplies", "Harbor Building Supply", 910],
   ["May", "Administration", "Supplies", "Northgate Office Products", 365],
   ["May", "Facilities", "Utilities", "Metro Power and Light", 2110],
   ["May", "Medical", "Equipment", "Pinecrest Equipment Co.", 1675],
@@ -137,8 +137,8 @@ function expenseCells(): Record<string, ExcelCell> {
 
 /** June bills, so the PivotTable practice spans three months. */
 const JUNE_EXPENSES: [string, string, string, string, number][] = [
-  ["Jun", "Medical", "Supplies", "Harbor Medical Supply", 1310],
-  ["Jun", "Nursing", "Supplies", "Harbor Medical Supply", 885],
+  ["Jun", "Medical", "Supplies", "Harbor Building Supply", 1310],
+  ["Jun", "Nursing", "Supplies", "Harbor Building Supply", 885],
   ["Jun", "Administration", "Services", "Crestview IT Solutions", 1150],
   ["Jun", "Facilities", "Utilities", "Metro Power and Light", 2240],
   ["Jun", "Medical", "Equipment", "Pinecrest Equipment Co.", 980],
@@ -170,8 +170,8 @@ function datedExpenseSheet(): ExcelSheet {
 
 /* Module 4 capstone: the May expense log. */
 const DASH_EXPENSES: [string, string, string, string, number][] = [
-  ["Apr", "Medical", "Supplies", "Lakeshore Surgical Supply", 1320],
-  ["Apr", "Nursing", "Supplies", "Lakeshore Surgical Supply", 740],
+  ["Apr", "Medical", "Supplies", "Lakeshore Hardware Supply", 1320],
+  ["Apr", "Nursing", "Supplies", "Lakeshore Hardware Supply", 740],
   ["Apr", "Administration", "Services", "Brightway Office Supply", 285],
   ["Apr", "Facilities", "Utilities", "Northshore Electric Co-op", 1860],
   ["Apr", "Medical", "Equipment", "Lumen Diagnostics", 2240],
@@ -182,8 +182,8 @@ const DASH_EXPENSES: [string, string, string, string, number][] = [
   ["Apr", "Facilities", "Supplies", "Evergreen Building Services", 340],
   ["Apr", "Nursing", "Services", "Riverbend Laundry Service", 415],
   ["Apr", "Administration", "Staff Training", "Keystone Training Partners", 375],
-  ["May", "Medical", "Supplies", "Lakeshore Surgical Supply", 1455],
-  ["May", "Nursing", "Supplies", "Lakeshore Surgical Supply", 805],
+  ["May", "Medical", "Supplies", "Lakeshore Hardware Supply", 1455],
+  ["May", "Nursing", "Supplies", "Lakeshore Hardware Supply", 805],
   ["May", "Administration", "Supplies", "Brightway Office Supply", 310],
   ["May", "Facilities", "Utilities", "Northshore Electric Co-op", 1990],
   ["May", "Medical", "Equipment", "Lumen Diagnostics", 1180],
@@ -244,7 +244,7 @@ const m3Sims: Record<string, SimDefinition[]> = {
       app: "excel",
       title: "Find the glove count in a long supply list",
       scenario:
-        "Renee Alvarez, the practice manager at Lakeside Medical Associates, asks how many boxes of medium exam gloves are in the exam room cabinets. The supply room workbook has 40 rows, so move around it with the Name Box and the keyboard instead of scrolling.",
+        "Renee Alvarez, the practice manager at Harborline Builders, asks how many boxes of medium exam gloves are in the exam room cabinets. The supply room workbook has 40 rows, so move around it with the Name Box and the keyboard instead of scrolling.",
       fileName: "Supply Room Inventory.xlsx",
       minutes: 5,
       initial: {
@@ -309,7 +309,7 @@ const m3Sims: Record<string, SimDefinition[]> = {
       app: "excel",
       title: "Set up the supply tracker workbook",
       scenario:
-        "You are starting the new supply tracker for Lakeside Medical Associates. The counts are typed on Sheet1. Give the workbook one clearly named, color-coded tab per supply area, then save it as a working file and as a PDF for Renee Alvarez.",
+        "You are starting the new supply tracker for Harborline Builders. The counts are typed on Sheet1. Give the workbook one clearly named, color-coded tab per supply area, then save it as a working file and as a PDF for Renee Alvarez.",
       fileName: "Book1.xlsx",
       minutes: 5,
       initial: {
@@ -355,9 +355,9 @@ const m3Sims: Record<string, SimDefinition[]> = {
           ],
         },
         {
-          instruction: "Save the workbook on This PC as an Excel Workbook named \"Lakeside Supply Tracker - Orientation\".",
+          instruction: "Save the workbook on This PC as an Excel Workbook named \"Harborline Supply Tracker - Orientation\".",
           hint: "File tab › Save As › This PC. Type the name, keep File type as Excel Workbook (*.xlsx), and click Save. (F12 opens Save As.)",
-          steps: [{ action: { kind: "dialog", id: "file.saveAs", values: { location: "This PC", name: "Lakeside Supply Tracker - Orientation", format: "Excel Workbook (*.xlsx)" } } }],
+          steps: [{ action: { kind: "dialog", id: "file.saveAs", values: { location: "This PC", name: "Harborline Supply Tracker - Orientation", format: "Excel Workbook (*.xlsx)" } } }],
         },
         {
           instruction: "Save a copy for the ordering system on This PC in CSV (Comma delimited) format, named \"Medical Supplies Export\".",
@@ -379,7 +379,7 @@ const m3Sims: Record<string, SimDefinition[]> = {
       app: "excel",
       title: "Enter this month's supply purchases",
       scenario:
-        "You are entering October's supply purchases for Lakeside Medical Associates. The quantities were pasted in from an email as text, one date was typed as words, and the purchase log still needs a new order, a first-name column and next month's delivery schedule.",
+        "You are entering October's supply purchases for Harborline Builders. The quantities were pasted in from an email as text, one date was typed as words, and the purchase log still needs a new order, a first-name column and next month's delivery schedule.",
       fileName: "October Supply Purchases.xlsx",
       minutes: 6,
       initial: {
@@ -414,8 +414,8 @@ const m3Sims: Record<string, SimDefinition[]> = {
             name: "Delivery Schedule",
             colWidths: { A: 70, B: 110, C: 200 },
             cells: {
-              ...grid("A1", [["Week", "Delivery Date", "Standing Order"], ["Week 1", serial(11, 2), "Harbor Medical Supply"], [null, serial(11, 9), "Northgate Office Products"]], { header: true, colFmt: { B: DATE } }),
-              ...grid("C4", [["Harbor Medical Supply"], ["Northgate Office Products"], ["Harbor Medical Supply"], ["Northgate Office Products"], ["Harbor Medical Supply"], ["Northgate Office Products"]]),
+              ...grid("A1", [["Week", "Delivery Date", "Standing Order"], ["Week 1", serial(11, 2), "Harbor Building Supply"], [null, serial(11, 9), "Northgate Office Products"]], { header: true, colFmt: { B: DATE } }),
+              ...grid("C4", [["Harbor Building Supply"], ["Northgate Office Products"], ["Harbor Building Supply"], ["Northgate Office Products"], ["Harbor Building Supply"], ["Northgate Office Products"]]),
             },
           },
         ],
@@ -1027,12 +1027,12 @@ const m3Sims: Record<string, SimDefinition[]> = {
           steps: [{ action: { kind: "dialog", id: "pageSetupSheet", values: { printTitles: ["$1:$1", "1:1", "$1:1", "1:$1"] } } }],
         },
         {
-          instruction: "Add the page header \"Lakeside Medical Associates - Supply Reorder Report\".",
+          instruction: "Add the page header \"Harborline Builders - Supply Reorder Report\".",
           hint: "Insert tab › Text group › Header & Footer. Excel switches to Page Layout view with the cursor in the header: type the text, then click any cell. (Or Page Layout tab › Page Setup group launcher › Header/Footer tab, type it in Header, OK.)",
           steps: [
             {
-              action: { kind: "type", target: "header", value: "Lakeside Medical Associates - Supply Reorder Report" },
-              alt: [{ kind: "dialog", id: "pageSetupSheet", values: { header: "Lakeside Medical Associates - Supply Reorder Report" } }],
+              action: { kind: "type", target: "header", value: "Harborline Builders - Supply Reorder Report" },
+              alt: [{ kind: "dialog", id: "pageSetupSheet", values: { header: "Harborline Builders - Supply Reorder Report" } }],
             },
           ],
         },
@@ -1062,7 +1062,7 @@ const m3Sims: Record<string, SimDefinition[]> = {
     {
       id: "oa-excel-m3-capstone-1",
       app: "excel",
-      title: "Build the Lakeside supply tracker",
+      title: "Build the Harborline supply tracker",
       scenario:
         "You have been promoted from data entry to supply management. The 20 items are typed in; now turn the sheet into a working tracker: readable headers, a Status and Total Cost for every row, automatic highlighting, a table with a total, and a reorder view for Renee Alvarez.",
       fileName: "Supply Tracker - Capstone.xlsx",
@@ -1265,9 +1265,9 @@ const m3Sims: Record<string, SimDefinition[]> = {
           ],
         },
         {
-          instruction: "Save the workbook on This PC as an Excel Workbook named \"Supply Tracker - Lakeside Medical - Capstone\".",
+          instruction: "Save the workbook on This PC as an Excel Workbook named \"Supply Tracker - Harborline Builders - Capstone\".",
           hint: "File tab › Save As › This PC. Type the name, keep Excel Workbook (*.xlsx), and click Save.",
-          steps: [{ action: { kind: "dialog", id: "file.saveAs", values: { location: "This PC", name: "Supply Tracker - Lakeside Medical - Capstone", format: "Excel Workbook (*.xlsx)" } } }],
+          steps: [{ action: { kind: "dialog", id: "file.saveAs", values: { location: "This PC", name: "Supply Tracker - Harborline Builders - Capstone", format: "Excel Workbook (*.xlsx)" } } }],
         },
         {
           instruction: "Export a PDF named \"Supply Summary\" for Renee Alvarez.",
@@ -1363,11 +1363,11 @@ const m4Sims: Record<string, SimDefinition[]> = {
           ],
         },
         {
-          instruction: "Save the formatted chart as a chart template named \"Lakeside Monthly Report\" for next month's report.",
-          hint: "Right-click the chart (not a column) and choose Save as Template. Type Lakeside Monthly Report as the file name and click Save. Next time, Insert tab › Recommended Charts › All Charts › Templates applies the same look.",
+          instruction: "Save the formatted chart as a chart template named \"Harborline Monthly Report\" for next month's report.",
+          hint: "Right-click the chart (not a column) and choose Save as Template. Type Harborline Monthly Report as the file name and click Save. Next time, Insert tab › Recommended Charts › All Charts › Templates applies the same look.",
           steps: [
             {
-              action: { kind: "dialog", id: "saveChartTemplate", values: { name: "Lakeside Monthly Report" } },
+              action: { kind: "dialog", id: "saveChartTemplate", values: { name: "Harborline Monthly Report" } },
               requires: { selection: ["chart:c1", "chart:c1.s1", "chart:c1.s2", "chart:c1.s3", "chart:c1.s4"] },
               selectHint: "Right-click the chart itself.",
             },
@@ -1929,9 +1929,9 @@ const m4Sims: Record<string, SimDefinition[]> = {
           ],
         },
         {
-          instruction: "Protect the Supply Tracker sheet with the password \"Lakeside2026\", leaving Select locked cells and Select unlocked cells allowed.",
-          hint: "Review tab › Protect group › Protect Sheet. Type Lakeside2026 as the password, keep both Select options checked, and click OK.",
-          steps: [{ action: { kind: "dialog", id: "protectSheet", values: { password: "Lakeside2026", selectLocked: true, selectUnlocked: true } } }],
+          instruction: "Protect the Supply Tracker sheet with the password \"Harborline2026\", leaving Select locked cells and Select unlocked cells allowed.",
+          hint: "Review tab › Protect group › Protect Sheet. Type Harborline2026 as the password, keep both Select options checked, and click OK.",
+          steps: [{ action: { kind: "dialog", id: "protectSheet", values: { password: "Harborline2026", selectLocked: true, selectUnlocked: true } } }],
         },
         {
           instruction: "Protect the workbook structure so no one can rename, delete or add sheets. Do not use a password.",
@@ -1948,7 +1948,7 @@ const m4Sims: Record<string, SimDefinition[]> = {
       app: "excel",
       title: "Set up the expense log and the analysis sheet",
       scenario:
-        "The physician owner of Lakeside Medical Associates will review April and May expenses at next month's leadership meeting. Start the dashboard: make the expense log a validated table, then build the Analysis sheet with a cross-tab PivotTable and chart.",
+        "The physician owner of Harborline Builders will review April and May expenses at next month's leadership meeting. Start the dashboard: make the expense log a validated table, then build the Analysis sheet with a cross-tab PivotTable and chart.",
       fileName: "Monthly Expense Dashboard.xlsx",
       minutes: 8,
       initial: { active: "Expense Data", sheets: [dashExpenseSheet()] },
@@ -2096,7 +2096,7 @@ const m4Sims: Record<string, SimDefinition[]> = {
             name: "Dashboard",
             colWidths: { A: 200, B: 120 },
             cells: {
-              A1: { v: "Lakeside Medical Associates - Monthly Expense Report", fmt: TITLE },
+              A1: { v: "Harborline Builders - Monthly Expense Report", fmt: TITLE },
               A2: { v: "April and May 2026", fmt: { italic: true } },
               ...grid("A4", [["Grand Total Spend"], ["Average Transaction"], ["Highest Category Spend"], ["Number of Transactions"]], { colFmt: { A: { bold: true } } }),
               ...fmtOnly("B4:B6", MONEY),
@@ -2145,13 +2145,13 @@ const m4Sims: Record<string, SimDefinition[]> = {
           ],
         },
         {
-          instruction: "Test the dashboard: on the Expense Data sheet, add a new record directly below the table in row 27: May, Nursing, Supplies, Lakeshore Surgical Supply, 425.",
-          hint: "Click the Expense Data tab and click A27. Type May, Tab, Nursing, Tab, Supplies, Tab, Lakeshore Surgical Supply, Tab, 425, Enter. The table grows to include the row.",
+          instruction: "Test the dashboard: on the Expense Data sheet, add a new record directly below the table in row 27: May, Nursing, Supplies, Lakeshore Hardware Supply, 425.",
+          hint: "Click the Expense Data tab and click A27. Type May, Tab, Nursing, Tab, Supplies, Tab, Lakeshore Hardware Supply, Tab, 425, Enter. The table grows to include the row.",
           steps: [
             { action: { kind: "type", target: "A27", value: "May" }, requires: { sheet: "Expense Data" }, selectHint: "Switch to the Expense Data sheet first." },
             { action: { kind: "type", target: "B27", value: "Nursing" }, requires: { sheet: "Expense Data" } },
             { action: { kind: "type", target: "C27", value: "Supplies" }, requires: { sheet: "Expense Data" } },
-            { action: { kind: "type", target: "D27", value: "Lakeshore Surgical Supply" }, requires: { sheet: "Expense Data" } },
+            { action: { kind: "type", target: "D27", value: "Lakeshore Hardware Supply" }, requires: { sheet: "Expense Data" } },
             { action: { kind: "type", target: "E27", value: "425" }, requires: { sheet: "Expense Data" } },
           ],
         },

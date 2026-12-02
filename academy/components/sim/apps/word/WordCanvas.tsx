@@ -1768,7 +1768,7 @@ function SidePane({ doc, ui, pane, onCommit, onSelect, openDialog }: { doc: Word
   } else if (pane === "Inspect Document") {
     body = <p className="text-gray-700">Document Inspector found: Comments, Revisions, Document Properties and Personal Information. Use Remove All to clear them before sharing.</p>;
   } else if (pane === "Version History") {
-    body = <ul className="space-y-1 text-[12px]"><li>Today, 9:41 AM · BEOC Student</li><li>Yesterday, 4:12 PM · BEOC Student</li><li>Oct 14, 11:05 AM · Tasha Morales</li></ul>;
+    body = <ul className="space-y-1 text-[12px]"><li>Today, 9:41 AM · Academy Student</li><li>Yesterday, 4:12 PM · Academy Student</li><li>Oct 14, 11:05 AM · Tasha Morales</li></ul>;
   }
 
   return (

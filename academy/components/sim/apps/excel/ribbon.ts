@@ -617,7 +617,7 @@ const HF_PRESETS = [
   { value: "&[Tab]", label: "Sheet name" },
   { value: "&[File]", label: "File name" },
   { value: "Confidential, &[Date], Page &[Page]", label: "Confidential, 10/20/2026, Page 1" },
-  { value: "Prepared by BEOC Student &[Date], Page &[Page]", label: "Prepared by BEOC Student 10/20/2026, Page 1" },
+  { value: "Prepared by Academy Student &[Date], Page &[Page]", label: "Prepared by Academy Student 10/20/2026, Page 1" },
 ];
 excelRibbon.push({
   id: "headerFooterTab",

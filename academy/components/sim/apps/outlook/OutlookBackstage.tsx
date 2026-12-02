@@ -31,7 +31,7 @@ export function OutlookBackstage({ doc, accent, startPage, onCommit, onClose }: 
   docRef.current = doc;
   const [saveName, setSaveName] = useState("Message");
   const [saveType, setSaveType] = useState("Outlook Message Format - Unicode (*.msg)");
-  const [printer, setPrinter] = useState("BEOC-Lab-Printer on 14BP");
+  const [printer, setPrinter] = useState("Academy-Lab-Printer");
   const [style, setStyle] = useState(doc.module === "calendar" ? "Weekly Agenda Style" : "Memo Style");
   const [copies, setCopies] = useState(1);
   const ui = { selection: "" };
@@ -162,7 +162,7 @@ export function OutlookBackstage({ doc, accent, startPage, onCommit, onClose }: 
               <label className="mb-2 block">
                 <span className="mb-1 block text-[12px] text-gray-600">Printer</span>
                 <select aria-label="Printer" value={printer} onChange={(e) => setPrinter(e.target.value)} className="w-full border border-gray-400 bg-white px-1 py-1">
-                  {["BEOC-Lab-Printer on 14BP", "Front Desk HP LaserJet", "Microsoft Print to PDF"].map((p) => <option key={p}>{p}</option>)}
+                  {["Academy-Lab-Printer", "Office HP LaserJet", "Microsoft Print to PDF"].map((p) => <option key={p}>{p}</option>)}
                 </select>
               </label>
               <label className="mb-2 block">

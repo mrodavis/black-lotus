@@ -55,7 +55,7 @@ export const module5Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "Your supervisor at Lakeside Medical Associates has just handed you the staff orientation presentation files from last year — a 15-slide .pptx file that needs to be updated for new hires starting next month. Before you can update a single slide, you need to understand how PowerPoint is organized: where to find the slides panel, how to switch views to see the whole deck at once, how to add and delete slides safely, and how to save a version that runs automatically without needing someone to click through it at the kiosk in the waiting room. This lesson covers all of that.",
+            text: "Your supervisor at Harborline Builders has just handed you the staff orientation presentation files from last year — a 15-slide .pptx file that needs to be updated for new hires starting next month. Before you can update a single slide, you need to understand how PowerPoint is organized: where to find the slides panel, how to switch views to see the whole deck at once, how to add and delete slides safely, and how to save a version that runs automatically without needing someone to click through it at the kiosk in the waiting room. This lesson covers all of that.",
           },
         ],
       },
@@ -91,7 +91,7 @@ export const module5Lessons: Lesson[] = [
               "Slide Sorter view (View > Slide Sorter or the icon at the bottom right of the screen) shows all slides as small thumbnails in a grid — giving you a bird's-eye view of the entire presentation's visual flow. Use Slide Sorter view when you need to reorder slides (drag and drop), delete multiple slides at once, or assess whether your slide design is visually consistent across the deck. You cannot edit slide content in Slide Sorter view — only reorganize the order.",
               "Outline view (View > Outline View) shows only the text content of each slide as a hierarchical text outline — no images, no design elements. This view is ideal for reviewing whether your presentation content tells a clear, logical story, and for making large-scale text revisions without distraction from the visual design. The outline is also useful for checking that every slide has a title and that the content hierarchy makes sense.",
               "Reading View presents the slideshow in a window (not full screen) with simple forward/back navigation — useful for reviewing the presentation as a viewer experience without committing to the full-screen presentation mode. Use Reading View for a personal review pass before the actual presentation.",
-              "Presenter View is the delivery mode — it shows your current slide on the projected screen while your laptop screen shows the current slide, next slide thumbnail, speaker notes, and a timer simultaneously. This view is set up in the Slide Show tab and requires a second monitor or projector connection. Presenter View is the professional delivery standard for any presentation at Lakeside Medical Associates.",
+              "Presenter View is the delivery mode — it shows your current slide on the projected screen while your laptop screen shows the current slide, next slide thumbnail, speaker notes, and a timer simultaneously. This view is set up in the Slide Show tab and requires a second monitor or projector connection. Presenter View is the professional delivery standard for any presentation at Harborline Builders.",
             ],
           },
         ],
@@ -131,7 +131,7 @@ export const module5Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "Presentations created at Lakeside Medical Associates for staff orientation, patient education, or provider meetings may contain confidential practice information — staff salaries, patient statistics, provider schedules, or operational procedures. Save all work-related presentations to the practice's network drive, not to a personal USB, personal cloud drive, or personal laptop. If you email a presentation file to a presenter before a meeting, use the practice's email system — not a personal email account. When a presentation is no longer needed (e.g., after a staff meeting), do not leave it open or accessible on a shared computer without closing the file and returning to the desktop.",
+            text: "Presentations created at Harborline Builders for staff orientation, patient education, or provider meetings may contain confidential practice information — staff salaries, patient statistics, provider schedules, or operational procedures. Save all work-related presentations to the company's network drive, not to a personal USB, personal cloud drive, or personal laptop. If you email a presentation file to a presenter before a meeting, use the company's email system — not a personal email account. When a presentation is no longer needed (e.g., after a staff meeting), do not leave it open or accessible on a shared computer without closing the file and returning to the desktop.",
           },
         ],
       },
@@ -165,17 +165,17 @@ export const module5Lessons: Lesson[] = [
     challenge: [
       {
         type: "paragraph",
-        text: "Get familiar with the PowerPoint interface by building a basic slide structure for the Lakeside Medical Associates staff orientation presentation and navigating through all major views.",
+        text: "Get familiar with the PowerPoint interface by building a basic slide structure for the Harborline Builders staff orientation presentation and navigating through all major views.",
       },
       {
         type: "list",
         ordered: true,
         items: [
-          "Open PowerPoint and create a new blank presentation. On slide 1, type 'Lakeside Medical Associates — New Staff Orientation' as the title and 'Welcome to the Team' as the subtitle.",
+          "Open PowerPoint and create a new blank presentation. On slide 1, type 'Harborline Builders — New Staff Orientation' as the title and 'Welcome to the Team' as the subtitle.",
           "Add 9 more slides using Ctrl+M for a total of 10 slides. Give each slide a title using these names in order: Welcome and Our Culture, Office Layout and Access, Key Systems and Tools, Patient Communication Standards, HIPAA Basics, Emergency Procedures, Scheduling and Time-Off, Provider and Staff Directory, Your First Day — Next Steps. Use the 'Title and Content' layout for slides 2–9 and the 'Title Only' layout for slide 10.",
           "Switch to Slide Sorter view and reorder the slides by dragging so that 'HIPAA Basics' appears as slide 4 (before 'Patient Communication Standards'). Confirm the new order, then switch back to Normal view.",
           "Add speaker notes to slides 1, 2, and 3 — each note should be at least 2 sentences describing what the presenter should say for that slide.",
-          "Save the file as 'Staff Orientation – Lakeside Medical.pptx.' Then save a second copy as a .ppsx file (PowerPoint Show) and open it to confirm it launches directly in slideshow mode. Close the show and return to the editing environment.",
+          "Save the file as 'Staff Orientation – Harborline Builders.pptx.' Then save a second copy as a .ppsx file (PowerPoint Show) and open it to confirm it launches directly in slideshow mode. Close the show and return to the editing environment.",
         ],
       },
       {
@@ -240,7 +240,7 @@ export const module5Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "You open last year's Lakeside Medical Associates orientation presentation and immediately see the problem: every slide uses a different font, some slides have bright yellow text on a white background (unreadable), several slides are packed with 12 bullet points of small text, and the logo appears in a different corner on every other slide. This presentation does not look like it came from one professional organization — it looks like seven different people each formatted one slide. Your job is to redesign it with a consistent theme, apply the 6×6 rule to clean up overcrowded slides, and use Slide Master to ensure every slide looks unified. This lesson shows you how.",
+            text: "You open last year's Harborline Builders orientation presentation and immediately see the problem: every slide uses a different font, some slides have bright yellow text on a white background (unreadable), several slides are packed with 12 bullet points of small text, and the logo appears in a different corner on every other slide. This presentation does not look like it came from one professional organization — it looks like seven different people each formatted one slide. Your job is to redesign it with a consistent theme, apply the 6×6 rule to clean up overcrowded slides, and use Slide Master to ensure every slide looks unified. This lesson shows you how.",
           },
         ],
       },
@@ -272,8 +272,8 @@ export const module5Lessons: Lesson[] = [
           {
             type: "list",
             items: [
-              "Applying a theme: click the Design tab and browse the Themes gallery. Hover over any theme to preview it on the current slide, then click to apply it to the entire presentation. Each theme includes a coordinated font pair (heading font + body font) and a color palette. For Lakeside Medical Associates, choose a clean, professional theme — 'Office,' 'Facet,' or 'Retrospect' themes project credibility and seriousness appropriate for a healthcare environment. Avoid themes with decorative flourishes, stock photos as backgrounds, or novelty fonts.",
-              "Slide Master view makes global design changes that cascade to every slide automatically — access it via View > Slide Master. The large slide at the top of the left panel is the Master slide, and every design element placed here (logo, background color, font choices, footer) appears on every slide in the deck. Use Slide Master to: add the practice logo to a corner of every slide, change the title font for all slides at once, set a consistent footer with 'Lakeside Medical Associates | Confidential,' and define the brand colors for the entire presentation. Exit Slide Master by clicking View > Normal or the 'Close Master View' button.",
+              "Applying a theme: click the Design tab and browse the Themes gallery. Hover over any theme to preview it on the current slide, then click to apply it to the entire presentation. Each theme includes a coordinated font pair (heading font + body font) and a color palette. For Harborline Builders, choose a clean, professional theme — 'Office,' 'Facet,' or 'Retrospect' themes project credibility and seriousness appropriate for a healthcare environment. Avoid themes with decorative flourishes, stock photos as backgrounds, or novelty fonts.",
+              "Slide Master view makes global design changes that cascade to every slide automatically — access it via View > Slide Master. The large slide at the top of the left panel is the Master slide, and every design element placed here (logo, background color, font choices, footer) appears on every slide in the deck. Use Slide Master to: add the practice logo to a corner of every slide, change the title font for all slides at once, set a consistent footer with 'Harborline Builders | Confidential,' and define the brand colors for the entire presentation. Exit Slide Master by clicking View > Normal or the 'Close Master View' button.",
               "Individual slide layouts (visible as sub-slides below the Master in Slide Master view) define the specific design for each layout type — Title Slide, Title and Content, Two Content, etc. You can customize individual layouts within the Master view to have specific background images, different font sizes, or additional static elements that appear only on slides using that layout. This is how you create a unique cover slide layout while keeping a different, consistent layout for all content slides.",
             ],
           },
@@ -291,7 +291,7 @@ export const module5Lessons: Lesson[] = [
             items: [
               "Placeholders are the pre-positioned content areas defined by the slide layout — when you click a placeholder and type, the text is formatted according to the layout's style and positioned correctly within the layout's design. Use placeholders for all primary slide content. Editing the placeholder through Slide Master ensures every slide's content position is consistent across the deck.",
               "Text boxes (Insert > Text Box) are free-floating text elements that can be placed anywhere on the slide, independent of the layout structure. Use text boxes for callouts, labels, or annotations that fall outside the layout's placeholder areas. Avoid using text boxes as a substitute for placeholders — text box content does not benefit from the Slide Master's style consistency and is harder to maintain across many slides.",
-              "SmartArt converts a flat bullet list into a visual diagram — select a list of text, right-click, and choose 'Convert to SmartArt,' or click Insert > SmartArt. PowerPoint offers SmartArt for lists, processes (sequential steps with arrows), cycles, hierarchies (org charts), relationships, and matrices. For the Lakeside Medical Associates orientation deck, the agenda slide becomes far more visually engaging as a 'Basic Block List' SmartArt than as a plain bulleted list. For a patient check-in workflow, the 'Upward Arrow' process diagram tells the sequential story more clearly than numbered bullets.",
+              "SmartArt converts a flat bullet list into a visual diagram — select a list of text, right-click, and choose 'Convert to SmartArt,' or click Insert > SmartArt. PowerPoint offers SmartArt for lists, processes (sequential steps with arrows), cycles, hierarchies (org charts), relationships, and matrices. For the Harborline Builders orientation deck, the agenda slide becomes far more visually engaging as a 'Basic Block List' SmartArt than as a plain bulleted list. For a patient check-in workflow, the 'Upward Arrow' process diagram tells the sequential story more clearly than numbered bullets.",
             ],
           },
         ],
@@ -303,7 +303,7 @@ export const module5Lessons: Lesson[] = [
             type: "image",
             src: "/images/office-assistant/office-apps/module-5/slide-design-and-themes/infographic.png",
             alt: "Slide Design Quick Reference — 6×6 rule diagram, font size hierarchy chart, theme application steps, Slide Master navigation guide, SmartArt type selection matrix, and contrast dos/don'ts examples",
-            caption: "Slide Design Quick Reference — professional presentation design for Lakeside Medical Associates",
+            caption: "Slide Design Quick Reference — professional presentation design for Harborline Builders",
           },
         ],
       },
@@ -313,7 +313,7 @@ export const module5Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "Slide design choices in patient-facing presentations carry additional responsibility — a patient education slide deck about flu symptoms, medication management, or post-operative care must be designed for maximum readability by a general audience that may include elderly patients with visual impairments, patients with limited English proficiency, and patients in stressful situations. In these presentations, minimum 24pt font, high contrast (dark on light or light on dark), short sentences (not medical jargon), and simple diagrams are not just design preferences — they are accessibility requirements. Before finalizing any patient-facing presentation at Lakeside Medical Associates, have it reviewed by a provider or health educator to confirm the content is medically accurate and the design is accessible.",
+            text: "Slide design choices in patient-facing presentations carry additional responsibility — a patient education slide deck about flu symptoms, medication management, or post-operative care must be designed for maximum readability by a general audience that may include elderly patients with visual impairments, patients with limited English proficiency, and patients in stressful situations. In these presentations, minimum 24pt font, high contrast (dark on light or light on dark), short sentences (not medical jargon), and simple diagrams are not just design preferences — they are accessibility requirements. Before finalizing any patient-facing presentation at Harborline Builders, have it reviewed by a provider or health educator to confirm the content is medically accurate and the design is accessible.",
           },
         ],
       },
@@ -322,7 +322,7 @@ export const module5Lessons: Lesson[] = [
         blocks: [
           {
             type: "tip",
-            text: "AI Task: Ask ChatGPT — 'Review this slide content and rewrite it following the 6×6 rule for a professional medical office presentation. Original slide: \"Patient Communication Standards — As staff members at Lakeside Medical Associates we are expected to greet every patient by name within 30 seconds of their arrival, maintain direct eye contact during conversations while demonstrating active listening skills, use plain language avoiding medical terminology when speaking with patients, and always escort patients to examination rooms rather than giving verbal directions.\" Rewrite this as a maximum 6-bullet, 6-word-per-bullet slide with the full detail moved to speaker notes.' Apply the same 6×6 revision process to 3 slides from your orientation deck.",
+            text: "AI Task: Ask ChatGPT — 'Review this slide content and rewrite it following the 6×6 rule for a professional medical office presentation. Original slide: \"Patient Communication Standards — As staff members at Harborline Builders we are expected to greet every patient by name within 30 seconds of their arrival, maintain direct eye contact during conversations while demonstrating active listening skills, use plain language avoiding medical terminology when speaking with patients, and always escort patients to examination rooms rather than giving verbal directions.\" Rewrite this as a maximum 6-bullet, 6-word-per-bullet slide with the full detail moved to speaker notes.' Apply the same 6×6 revision process to 3 slides from your orientation deck.",
           },
         ],
       },
@@ -347,17 +347,17 @@ export const module5Lessons: Lesson[] = [
     challenge: [
       {
         type: "paragraph",
-        text: "Redesign your 10-slide Lakeside Medical Associates orientation presentation applying all slide design principles from this lesson — consistent theme, Slide Master branding, 6×6 compliance, and SmartArt on the agenda slide.",
+        text: "Redesign your 10-slide Harborline Builders orientation presentation applying all slide design principles from this lesson — consistent theme, Slide Master branding, 6×6 compliance, and SmartArt on the agenda slide.",
       },
       {
         type: "list",
         ordered: true,
         items: [
           "Apply a professional theme to your orientation deck (choose 'Office,' 'Facet,' or 'Retrospect' from the Design tab). Verify the font pair is a sans-serif combination appropriate for presentations.",
-          "Enter Slide Master view and add 'Lakeside Medical Associates' as a small text footer in the bottom-left of the Master slide. Add 'Confidential — Internal Use Only' in small text at the bottom-right. Confirm both appear on all slides (except the Title Slide layout, which you should customize separately to have a clean cover without the footer). Exit Slide Master.",
+          "Enter Slide Master view and add 'Harborline Builders' as a small text footer in the bottom-left of the Master slide. Add 'Confidential — Internal Use Only' in small text at the bottom-right. Confirm both appear on all slides (except the Title Slide layout, which you should customize separately to have a clean cover without the footer). Exit Slide Master.",
           "Review all 10 slides for 6×6 compliance. Any slide with more than 6 bullet points must be edited to reduce to 6 or fewer, with the removed content moved to speaker notes. Any bullet point with more than 6 words must be shortened. Document in a note which slides you changed and what was moved to speaker notes.",
           "On the agenda slide (Slide 2 or 3 — 'Your First Day / What We'll Cover'), replace the bulleted list of agenda items with a SmartArt diagram using the 'Basic Block List' or 'Vertical Box List' style. Ensure all 10 orientation topics appear in the SmartArt.",
-          "Apply consistent formatting across all content slides: title font 36pt bold, bullet text 24pt, sub-bullet 20pt. Confirm contrast is high (test by projecting or zooming out). Save as 'Staff Orientation – Redesigned – Lakeside Medical.pptx.'",
+          "Apply consistent formatting across all content slides: title font 36pt bold, bullet text 24pt, sub-bullet 20pt. Confirm contrast is high (test by projecting or zooming out). Save as 'Staff Orientation – Redesigned – Harborline Builders.pptx.'",
         ],
       },
       {
@@ -422,7 +422,7 @@ export const module5Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "Your supervisor at Lakeside Medical Associates wants three things added to the updated orientation deck: a professional team photo on the introduction slide, icons representing each department on the department overview slide, and a brief welcome video from the physician owner embedded in the first slide. She also mentions that last year's presenter 'had too many spinning and bouncing effects' and asks you to keep animations minimal and professional. This lesson covers the media tools you need — and the professional judgment about when less is more.",
+            text: "Your supervisor at Harborline Builders wants three things added to the updated orientation deck: a professional team photo on the introduction slide, icons representing each department on the department overview slide, and a brief welcome video from the physician owner embedded in the first slide. She also mentions that last year's presenter 'had too many spinning and bouncing effects' and asks you to keep animations minimal and professional. This lesson covers the media tools you need — and the professional judgment about when less is more.",
           },
         ],
       },
@@ -436,7 +436,7 @@ export const module5Lessons: Lesson[] = [
           {
             type: "list",
             items: [
-              "To insert an image: click Insert > Pictures > This Device (to insert from your computer), Online Pictures (to search the web through Bing; check each image's license before you use it), or Stock Images (for PowerPoint's built-in royalty-free image and icon library). For the team photo on the introduction slide, insert it from the practice's network drive using This Device. For decorative icons on department slides, use Stock Images > Icons for clean, scalable vector icons that resize without losing quality.",
+              "To insert an image: click Insert > Pictures > This Device (to insert from your computer), Online Pictures (to search the web through Bing; check each image's license before you use it), or Stock Images (for PowerPoint's built-in royalty-free image and icon library). For the team photo on the introduction slide, insert it from the company's network drive using This Device. For decorative icons on department slides, use Stock Images > Icons for clean, scalable vector icons that resize without losing quality.",
               "Resizing images correctly maintains the aspect ratio — drag a corner handle (not a side handle) to resize. Dragging a side handle stretches or squishes the image disproportionately, which looks unprofessional. Hold Shift while dragging a corner handle to make sure the proportions stay the same. Double-clicking the image opens the Picture Format tab on the Ribbon, where you can type exact height and width values in the Size group. For more size options, open the Format Picture pane by right-clicking the image and choosing Format Picture, or by clicking the dialog box launcher in the corner of the Size group.",
               "Cropping removes unwanted portions of an image — click the image, then click Picture Format > Crop. Black crop handles appear on the image edges. Drag the crop handles to define the area you want to keep, then press Enter or click outside the image to confirm the crop. The cropped area is not deleted — it is hidden, and you can re-crop at any time. Use 'Crop to Shape' (Picture Format > Crop > Crop to Shape) to crop an image into a circle, rectangle, or any other shape for decorative effect.",
               "Compress images to reduce file size — presentations with many high-resolution photos can grow to 50+ MB, which makes email delivery and loading slow. Select an image, click Picture Format > Compress Pictures. Choose 'E-mail (96 ppi)' for presentations shared digitally, or 'Print (220 ppi)' for presentations that will also be printed as handouts. Uncheck 'Apply only to this picture' to compress all images in the presentation at once.",
@@ -502,7 +502,7 @@ export const module5Lessons: Lesson[] = [
             type: "image",
             src: "/images/office-assistant/office-apps/module-5/adding-media-and-animations/infographic.png",
             alt: "Media, Animations, and Transitions Quick Reference — image compression steps, alignment and grouping guide, approved vs avoid transition list, animation type use cases, Animation Pane timing controls, and video embedding vs linking comparison",
-            caption: "Media, Animations, and Transitions Quick Reference — professional multimedia choices for Lakeside Medical Associates",
+            caption: "Media, Animations, and Transitions Quick Reference — professional multimedia choices for Harborline Builders",
           },
         ],
       },
@@ -512,7 +512,7 @@ export const module5Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "All images, icons, and video clips used in Lakeside Medical Associates presentations must be either owned by the practice, licensed for commercial use, or sourced from royalty-free libraries. Do not copy images from Google Image Search and paste them into a presentation — the majority of search results are copyrighted and using them without a license exposes the practice to potential copyright infringement claims. Use PowerPoint's built-in Stock Images library (Insert > Stock Images) for royalty-free photos and icons, or use licensed stock photo sites with a practice subscription. For video content featuring actual patients, written patient consent is required under HIPAA and general privacy law before the video can be used in any presentation, even an internal staff meeting.",
+            text: "All images, icons, and video clips used in Harborline Builders presentations must be either owned by the practice, licensed for commercial use, or sourced from royalty-free libraries. Do not copy images from Google Image Search and paste them into a presentation — the majority of search results are copyrighted and using them without a license exposes the practice to potential copyright infringement claims. Use PowerPoint's built-in Stock Images library (Insert > Stock Images) for royalty-free photos and icons, or use licensed stock photo sites with a practice subscription. For video content featuring actual patients, written patient consent is required under HIPAA and general privacy law before the video can be used in any presentation, even an internal staff meeting.",
           },
         ],
       },
@@ -530,7 +530,7 @@ export const module5Lessons: Lesson[] = [
         blocks: [
           {
             type: "knowledge-check",
-            question: "You are inserting a team photo into the Lakeside Medical Associates orientation presentation and need to resize it without distorting the proportions. What is the correct way to resize an image in PowerPoint?",
+            question: "You are inserting a team photo into the Harborline Builders orientation presentation and need to resize it without distorting the proportions. What is the correct way to resize an image in PowerPoint?",
             options: [
               "Drag a side handle to stretch it to the desired width",
               "Drag a corner handle to resize while maintaining the original aspect ratio",
@@ -546,7 +546,7 @@ export const module5Lessons: Lesson[] = [
     challenge: [
       {
         type: "paragraph",
-        text: "Enhance your Lakeside Medical Associates orientation presentation with professional media, a purposeful animation sequence, and a consistent transition — demonstrating that you can add visual interest without sacrificing professionalism.",
+        text: "Enhance your Harborline Builders orientation presentation with professional media, a purposeful animation sequence, and a consistent transition — demonstrating that you can add visual interest without sacrificing professionalism.",
       },
       {
         type: "list",
@@ -556,7 +556,7 @@ export const module5Lessons: Lesson[] = [
           "On the 'Provider and Staff Directory' slide, insert 3 placeholder icons (one per fictional provider) from Insert > Stock Images > Icons using a person or professional icon. Align all 3 icons using the Align > Distribute Horizontally tool. Group each icon with a text box containing the provider's name and specialty below it.",
           "Apply a 'Fade' transition to all 10 slides (Transitions > Fade > Apply to All) with a duration of 0.75 seconds. Verify no other transitions are applied to any slide.",
           "On the 'Patient Communication Standards' slide (or equivalent content slide), add Fade entrance animations to each bullet point that trigger On Click — so the presenter reveals one bullet at a time. Open the Animation Pane and confirm all 4–6 bullets appear in the correct order. Preview the animations using the Play All button.",
-          "Insert a short video placeholder: on slide 1 or slide 2, insert an online YouTube video (search for a general 'welcome to the team' or medical office video). Set playback to On Click. Test the video plays within the presentation. Compress all images in the file (Picture Format > Compress Pictures > E-mail 96 ppi). Save as 'Staff Orientation – With Media – Lakeside Medical.pptx.'",
+          "Insert a short video placeholder: on slide 1 or slide 2, insert an online YouTube video (search for a general 'welcome to the team' or medical office video). Set playback to On Click. Test the video plays within the presentation. Compress all images in the file (Picture Format > Compress Pictures > E-mail 96 ppi). Save as 'Staff Orientation – With Media – Harborline Builders.pptx.'",
         ],
       },
       {
@@ -621,7 +621,7 @@ export const module5Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "Tomorrow morning is the new staff orientation at Lakeside Medical Associates. You are presenting the 10-slide orientation deck to 4 new hires in the conference room. The projector is connected to the conference room laptop. You want to see your notes on your laptop while the slides appear on the projector, black out the screen during a 10-minute break without turning off the projector, skip slide 8 (which has been pulled for revision), and have a backup USB with the presentation in case the network drive is unavailable. This lesson covers every delivery and distribution tool you need to walk into that room prepared for anything.",
+            text: "Tomorrow morning is the new staff orientation at Harborline Builders. You are presenting the 10-slide orientation deck to 4 new hires in the conference room. The projector is connected to the conference room laptop. You want to see your notes on your laptop while the slides appear on the projector, black out the screen during a 10-minute break without turning off the projector, skip slide 8 (which has been pulled for revision), and have a backup USB with the presentation in case the network drive is unavailable. This lesson covers every delivery and distribution tool you need to walk into that room prepared for anything.",
           },
         ],
       },
@@ -695,7 +695,7 @@ export const module5Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "Before presenting in a conference room or external venue, always test the setup — connect to the projector, start the slideshow in Presenter View, and verify that notes appear on your laptop screen rather than the projected display. If Presenter View is not available (single-display setup), print your speaker notes (File > Print > Notes Pages layout) and place them beside the keyboard. Never rely on reading projected speaker notes aloud to the audience — it is unprofessional and signals poor preparation. If presenting a Lakeside Medical Associates deck to an external audience (a patient group, a referral partner meeting, or a community health fair), review the deck for any internal-only information (financial data, staff performance, operational metrics) that should not be shared externally, and create a separate external version if needed.",
+            text: "Before presenting in a conference room or external venue, always test the setup — connect to the projector, start the slideshow in Presenter View, and verify that notes appear on your laptop screen rather than the projected display. If Presenter View is not available (single-display setup), print your speaker notes (File > Print > Notes Pages layout) and place them beside the keyboard. Never rely on reading projected speaker notes aloud to the audience — it is unprofessional and signals poor preparation. If presenting a Harborline Builders deck to an external audience (a patient group, a referral partner meeting, or a community health fair), review the deck for any internal-only information (financial data, staff performance, operational metrics) that should not be shared externally, and create a separate external version if needed.",
           },
         ],
       },
@@ -704,7 +704,7 @@ export const module5Lessons: Lesson[] = [
         blocks: [
           {
             type: "tip",
-            text: "AI Task: Ask ChatGPT — 'Write detailed speaker notes for the first 5 slides of a new staff orientation presentation at a medical office. The slide titles are: (1) Welcome to Lakeside Medical Associates, (2) Our Culture and Mission, (3) Office Layout and Access, (4) HIPAA Basics for New Staff, (5) Your First Day — What to Expect. For each slide, write 3–5 sentences of natural, conversational presenter script that I can read comfortably during the presentation.' Add the generated speaker notes to your orientation deck, then rehearse the presentation using Slide Show > Rehearse Timings and note how long it takes.",
+            text: "AI Task: Ask ChatGPT — 'Write detailed speaker notes for the first 5 slides of a new staff orientation presentation at a medical office. The slide titles are: (1) Welcome to Harborline Builders, (2) Our Culture and Mission, (3) Office Layout and Access, (4) HIPAA Basics for New Staff, (5) Your First Day — What to Expect. For each slide, write 3–5 sentences of natural, conversational presenter script that I can read comfortably during the presentation.' Add the generated speaker notes to your orientation deck, then rehearse the presentation using Slide Show > Rehearse Timings and note how long it takes.",
           },
         ],
       },
@@ -713,7 +713,7 @@ export const module5Lessons: Lesson[] = [
         blocks: [
           {
             type: "knowledge-check",
-            question: "During a live presentation at Lakeside Medical Associates, the physician owner asks a question that requires a 5-minute discussion. You want to black out the projection screen so the audience focuses on the conversation rather than the slide. Which keyboard shortcut does this?",
+            question: "During a live presentation at Harborline Builders, the physician owner asks a question that requires a 5-minute discussion. You want to black out the projection screen so the audience focuses on the conversation rather than the slide. Which keyboard shortcut does this?",
             options: [
               "Escape — to exit the slideshow",
               "B — to display a black screen and resume with B or any key",
@@ -729,7 +729,7 @@ export const module5Lessons: Lesson[] = [
     challenge: [
       {
         type: "paragraph",
-        text: "Prepare your Lakeside Medical Associates orientation presentation for live delivery by configuring all presentation settings, creating printed handouts, and exporting in multiple formats for different distribution needs.",
+        text: "Prepare your Harborline Builders orientation presentation for live delivery by configuring all presentation settings, creating printed handouts, and exporting in multiple formats for different distribution needs.",
       },
       {
         type: "list",
@@ -739,7 +739,7 @@ export const module5Lessons: Lesson[] = [
           "Create a Custom Slide Show named 'Orientation — Short Version' containing only slides 1, 2, 3, 4, and 10 (Welcome, Culture, Office Layout, HIPAA Basics, and Next Steps). Test the custom show by running it via Slide Show > Custom Slide Show.",
           "Run Slide Show > Rehearse Timings. Present all visible slides (not hidden slide 8) at a natural pace, spending at least 20 seconds per slide. When finished, save the timings but do NOT set them as the auto-advance timing (decline that option). Note in a text document the total time recorded.",
           "Print the presentation as handouts: use the 3-slides-per-page layout. Take a screenshot of the Print Preview showing the 3-per-page layout with note lines. Then change to Notes Pages layout and screenshot that as well to show speaker notes included.",
-          "Export the full presentation (all 10 slides, not the custom show) as a PDF named 'Staff Orientation PDF – Lakeside Medical.pdf.' Export a second copy using File > Export > Package Presentation for CD into a folder named 'Orientation USB Package.' Verify the folder contains the .pptx file and any media.",
+          "Export the full presentation (all 10 slides, not the custom show) as a PDF named 'Staff Orientation PDF – Harborline Builders.pdf.' Export a second copy using File > Export > Package Presentation for CD into a folder named 'Orientation USB Package.' Verify the folder contains the .pptx file and any media.",
         ],
       },
       {
@@ -754,7 +754,7 @@ export const module5Lessons: Lesson[] = [
     slug: "powerpoint-capstone",
     title: "Hands-On: Build a Staff Orientation Presentation",
     description:
-      "Apply every PowerPoint skill in a single complete capstone project — build a polished 10-slide staff orientation presentation for Lakeside Medical Associates, complete with theme, SmartArt, images, animations, speaker notes, and PDF export.",
+      "Apply every PowerPoint skill in a single complete capstone project — build a polished 10-slide staff orientation presentation for Harborline Builders, complete with theme, SmartArt, images, animations, speaker notes, and PDF export.",
     duration: "30 min",
     videoUrl: "https://www.youtube.com/embed/UmOJXAr_riE",
 
@@ -804,7 +804,7 @@ export const module5Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "The office manager at Lakeside Medical Associates has given you full ownership of the new staff orientation presentation. Four new employees are starting next Monday and they need a professional, informative, visually engaging 10-slide orientation deck delivered in three formats: as a .pptx for live presentation, as a PDF emailed to new hires before their start date, and as a packaged folder on the conference room USB drive as backup. You have all the skills you need — this capstone is the integration challenge that proves it.",
+            text: "The office manager at Harborline Builders has given you full ownership of the new staff orientation presentation. Four new employees are starting next Monday and they need a professional, informative, visually engaging 10-slide orientation deck delivered in three formats: as a .pptx for live presentation, as a PDF emailed to new hires before their start date, and as a packaged folder on the conference room USB drive as backup. You have all the skills you need — this capstone is the integration challenge that proves it.",
           },
         ],
       },
@@ -818,16 +818,16 @@ export const module5Lessons: Lesson[] = [
           {
             type: "list",
             items: [
-              "Slide 1 — Welcome: Title Slide layout with 'Welcome to Lakeside Medical Associates,' the date, and a professional stock image of a warm, modern medical environment. This is the first thing new employees see when they walk into the orientation room — it should project warmth, professionalism, and pride in the organization.",
+              "Slide 1 — Welcome: Title Slide layout with 'Welcome to Harborline Builders,' the date, and a professional stock image of a warm, modern medical environment. This is the first thing new employees see when they walk into the orientation room — it should project warmth, professionalism, and pride in the organization.",
               "Slide 2 — Agenda: Title and Content layout with a SmartArt 'Vertical Box List' or 'Basic Block List' showing all 8 topics to be covered in order. This orients new hires to the structure of the session and sets their expectations for the next 45 minutes.",
-              "Slide 3 — About Lakeside Medical Associates: a brief history (year founded, specialties offered, patient volume, staff count). Maximum 5 bullet points following the 6×6 rule. This gives new employees context for the organization they are joining.",
+              "Slide 3 — About Harborline Builders: a brief history (year founded, specialties offered, patient volume, staff count). Maximum 5 bullet points following the 6×6 rule. This gives new employees context for the organization they are joining.",
               "Slide 4 — Meet the Team: a grid of name/title labels for each provider and department head. If available, include stock icon placeholders for photos. New hires need to know who's who from day one.",
               "Slide 5 — Office Policies: 5–6 key policies every new employee must know immediately (dress code, break schedule, personal device policy, parking, attendance/punctuality). Formatted as a clean numbered list.",
               "Slide 6 — Key Systems Overview: icons representing each major system — EHR/practice management software, phone system, scheduling software, email/calendar. One icon + system name + one-sentence description per system. This is where a department icon SmartArt visual shines.",
               "Slide 7 — Patient Communication Standards: 4–5 standards in bullet form (greet by name, escort don't direct, use plain language, HIPAA basics). Apply On-Click entrance animations to reveal each standard one at a time during the verbal explanation.",
               "Slide 8 — HIPAA and Privacy Basics: 3 key reminders (never discuss patient info in public areas, always log out of EHR, report any potential breach immediately). Use a bold, high-contrast design with a warning icon to signal importance.",
               "Slide 9 — Contact Information: a reference table with key contacts — office manager, nurse manager, scheduling coordinator, billing coordinator — with name, extension, and email. This slide should be designed for readability as a handout printout.",
-              "Slide 10 — Your First Day — Welcome Message: a warm closing slide with a short welcome quote or message from the physician owner, the practice's mission statement, and the presenter's contact information for follow-up questions.",
+              "Slide 10 — Your First Day — Welcome Message: a warm closing slide with a short welcome quote or message from the physician owner, the company's mission statement, and the presenter's contact information for follow-up questions.",
             ],
           },
         ],
@@ -842,7 +842,7 @@ export const module5Lessons: Lesson[] = [
           {
             type: "list",
             items: [
-              "Theme consistency: one professional theme applied to all 10 slides, with no slides deviating from the theme's font and color settings. Slide Master must include the 'Lakeside Medical Associates | Confidential' footer on all non-title slides, confirmed by entering and exiting Slide Master view.",
+              "Theme consistency: one professional theme applied to all 10 slides, with no slides deviating from the theme's font and color settings. Slide Master must include the 'Harborline Builders | Confidential' footer on all non-title slides, confirmed by entering and exiting Slide Master view.",
               "6×6 compliance: every content slide must have 6 or fewer text lines and 6 or fewer words per line. Any slide that exceeds this after editing must have the excess content moved to speaker notes. This cannot be waived.",
               "Speaker notes on every slide: at least 2 sentences of presenter script in the Notes Panel for every one of the 10 slides. These notes should be detailed enough that a different presenter could deliver the deck cold without needing additional preparation.",
               "SmartArt on the agenda slide, consistent Fade transitions on all slides, and On-Click reveal animations on slides 7 (Patient Communication Standards) and 8 (HIPAA Basics).",
@@ -856,7 +856,7 @@ export const module5Lessons: Lesson[] = [
         blocks: [
           {
             type: "paragraph",
-            text: "Before the orientation session, every professional presenter does a final pre-delivery check. At Lakeside Medical Associates, the office assistant should verify all of the following before the new hires arrive in the conference room:",
+            text: "Before the orientation session, every professional presenter does a final pre-delivery check. At Harborline Builders, the office assistant should verify all of the following before the new hires arrive in the conference room:",
           },
           {
             type: "list",
@@ -887,7 +887,7 @@ export const module5Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "The staff orientation presentation becomes part of the official onboarding record at Lakeside Medical Associates — new employees may refer to it months after their start date for policy reminders, contact information, and system guidance. This means the content must be accurate at the time of distribution and updated whenever policies, key contacts, or systems change. If the office manager, phone system, or HIPAA contact information in the deck becomes outdated, new hires who consult the presentation will have incorrect information. Assign one person (the office assistant — you) as the owner of the orientation deck with a reminder to review and update it before each new hire cohort. Never distribute a presentation with outdated contact information or superseded policy language.",
+            text: "The staff orientation presentation becomes part of the official onboarding record at Harborline Builders — new employees may refer to it months after their start date for policy reminders, contact information, and system guidance. This means the content must be accurate at the time of distribution and updated whenever policies, key contacts, or systems change. If the office manager, phone system, or HIPAA contact information in the deck becomes outdated, new hires who consult the presentation will have incorrect information. Assign one person (the office assistant — you) as the owner of the orientation deck with a reminder to review and update it before each new hire cohort. Never distribute a presentation with outdated contact information or superseded policy language.",
           },
         ],
       },
@@ -896,7 +896,7 @@ export const module5Lessons: Lesson[] = [
         blocks: [
           {
             type: "tip",
-            text: "AI Task: Ask ChatGPT — 'Write the complete content for a 10-slide staff orientation presentation for Lakeside Medical Associates following this structure: [paste your slide titles]. For each slide, provide: the main title, 4–6 bullet points following the 6×6 rule (maximum 6 words each), and 3–4 sentences of presenter speaker notes. Keep all content professional, warm, and appropriate for a healthcare workplace orientation.' Use the complete output to finalize all text content in your capstone presentation — then apply the design, themes, SmartArt, animations, and formatting on top of the AI-generated content structure.",
+            text: "AI Task: Ask ChatGPT — 'Write the complete content for a 10-slide staff orientation presentation for Harborline Builders following this structure: [paste your slide titles]. For each slide, provide: the main title, 4–6 bullet points following the 6×6 rule (maximum 6 words each), and 3–4 sentences of presenter speaker notes. Keep all content professional, warm, and appropriate for a healthcare workplace orientation.' Use the complete output to finalize all text content in your capstone presentation — then apply the design, themes, SmartArt, animations, and formatting on top of the AI-generated content structure.",
           },
         ],
       },
@@ -905,7 +905,7 @@ export const module5Lessons: Lesson[] = [
         blocks: [
           {
             type: "knowledge-check",
-            question: "Which three file formats should you produce when delivering the Lakeside Medical Associates staff orientation presentation to maximize accessibility for all use cases?",
+            question: "Which three file formats should you produce when delivering the Harborline Builders staff orientation presentation to maximize accessibility for all use cases?",
             options: [
               ".pptx only — one format is sufficient for all delivery needs",
               ".pptx for live editing, .pdf for email distribution, .ppsx for kiosk/USB auto-play",
@@ -921,23 +921,23 @@ export const module5Lessons: Lesson[] = [
     challenge: [
       {
         type: "paragraph",
-        text: "Build the complete, production-ready 10-slide Lakeside Medical Associates staff orientation presentation integrating every skill from this module. Your submission must include the .pptx, .ppsx, and PDF versions — all three reviewed and confirmed correct.",
+        text: "Build the complete, production-ready 10-slide Harborline Builders staff orientation presentation integrating every skill from this module. Your submission must include the .pptx, .ppsx, and PDF versions — all three reviewed and confirmed correct.",
       },
       {
         type: "list",
         ordered: true,
         items: [
           "Build all 10 slides following the structure from this lesson (Welcome, Agenda, About Us, Meet the Team, Office Policies, Key Systems, Patient Communication Standards, HIPAA Basics, Contact Information, Welcome Message). Each slide must use the correct layout (Title Slide for slide 1, Title and Content for slides 2–9, Title Only or Blank for slide 10). All content must comply with the 6×6 rule — no exceptions.",
-          "Apply a professional theme, configure the Slide Master with 'Lakeside Medical Associates | Confidential' footer on all slides except the Title Slide, and verify consistent font size hierarchy (36pt+ titles, 24pt+ bullets) throughout all 10 slides.",
+          "Apply a professional theme, configure the Slide Master with 'Harborline Builders | Confidential' footer on all slides except the Title Slide, and verify consistent font size hierarchy (36pt+ titles, 24pt+ bullets) throughout all 10 slides.",
           "Add visual elements: stock image on slide 1, SmartArt agenda on slide 2, icons on slide 6 (Key Systems). Apply Fade transitions to all 10 slides. Apply On-Click entrance animations to slide 7 and slide 8 bullet points.",
           "Add speaker notes to every one of the 10 slides — minimum 2 complete sentences per slide of presenter script. Notes should be detailed enough for a substitute presenter to deliver the session without additional preparation.",
-          "Export: (1) Save as 'Staff Orientation – Final – Lakeside Medical.pptx.' (2) Save as .ppsx (Staff Orientation – Kiosk.ppsx). (3) Export as PDF (Staff Orientation – Pre-Read – Lakeside Medical.pdf). (4) Package for CD/USB into a folder named 'Orientation Delivery Package.' Open and verify each format before submitting.",
+          "Export: (1) Save as 'Staff Orientation – Final – Harborline Builders.pptx.' (2) Save as .ppsx (Staff Orientation – Kiosk.ppsx). (3) Export as PDF (Staff Orientation – Pre-Read – Harborline Builders.pdf). (4) Package for CD/USB into a folder named 'Orientation Delivery Package.' Open and verify each format before submitting.",
         ],
       },
       {
         type: "callout",
         variant: "success",
-        text: "Deliverable: Submit all four files (.pptx, .ppsx, .pdf, and the packaged USB folder as a ZIP) to your instructor or course folder. Your capstone will be graded on: 10-slide structure with correct layouts and titles, theme and Slide Master consistency, 6×6 compliance throughout, SmartArt on agenda slide, Fade transitions on all slides, On-Click animations on slides 7 and 8, speaker notes on all 10 slides, and all three export formats verified correct. A perfect score on this capstone means you can produce a professional presentation that Lakeside Medical Associates could use in a real new-hire orientation next Monday.",
+        text: "Deliverable: Submit all four files (.pptx, .ppsx, .pdf, and the packaged USB folder as a ZIP) to your instructor or course folder. Your capstone will be graded on: 10-slide structure with correct layouts and titles, theme and Slide Master consistency, 6×6 compliance throughout, SmartArt on agenda slide, Fade transitions on all slides, On-Click animations on slides 7 and 8, speaker notes on all 10 slides, and all three export formats verified correct. A perfect score on this capstone means you can produce a professional presentation that Harborline Builders could use in a real new-hire orientation next Monday.",
       },
     ],
   },

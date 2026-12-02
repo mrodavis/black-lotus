@@ -358,7 +358,7 @@ function JunkPage({ ctx }: { ctx: NCtx }) {
       <Sub>Safe senders and domains</Sub>
       <P>Don&apos;t move email from these senders or domains to my Junk Email folder.</P>
       <div className="mb-2 flex gap-2">
-        <input aria-label="Safe sender or domain" data-f="safeAddr" placeholder="Example: name@lakesidemed.example.com" value={s} onChange={(e) => setS(e.target.value)} onKeyDown={(e) => { e.stopPropagation(); if (e.key === "Enter") { add(s, false); setS(""); } }} className={inputCls} />
+        <input aria-label="Safe sender or domain" data-f="safeAddr" placeholder="Example: name@harborline.example" value={s} onChange={(e) => setS(e.target.value)} onKeyDown={(e) => { e.stopPropagation(); if (e.key === "Enter") { add(s, false); setS(""); } }} className={inputCls} />
         <FButton onClick={() => { add(s, false); setS(""); }}>Add</FButton>
       </div>
       {list(safe, "safe senders")}

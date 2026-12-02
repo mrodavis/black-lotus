@@ -18,7 +18,7 @@ import { evaluateCell, formatValue, numToCol, refOf, type Rect } from "@/lib/sim
  *  4. Words from other columns, joined with typed text: each word is "the
  *     Nth word" (or the last word) of a column, possibly as an initial and
  *     with a case change ("Keisha Morgan" → "Keisha", "Morgan, K.",
- *     "kmorgan@lakeside.org").
+ *     "kmorgan@harborline.org").
  *
  * The first program that reproduces every example is used; if none fits all
  * of them, the one that fits the most. Results are entered as text.
@@ -126,7 +126,7 @@ function parseTokens(o: string, row: Row, cols: number[]): FlexPart[] {
     }
     if (!best && /\p{L}/u.test(o[pos]) && !/\p{L}$/u.test(lit)) {
       // A single letter that starts a source word reads as that word's initial
-      // (not a letter in the middle of typed text, like the k in "lakeside").
+      // (not a letter in the middle of typed text, like the k in "harborline").
       for (const col of cols) {
         const ws = words(row.src.get(col) ?? "");
         const i = ws.findIndex((w) => CASES.some((cs) => applyCase(w[0], cs) === o[pos]));

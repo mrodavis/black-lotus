@@ -35,7 +35,7 @@ LESSON 1 – DOING MORE WITH PIVOTTABLES
          blocks: [
            {
              type: "scenario",
-             role: "You build the spending dashboard at Lakeside Medical Associates.",
+             role: "You build the spending dashboard at Harborline Builders.",
              text: "The practice manager needs to look at one department at a time. Explaining the PivotTable field list means explaining Rows, Columns, Values, and Filters. Adding a slicer means saying 'click the department you want.'",
              task: "Add controls that let a non-Excel user explore the data without instruction.",
            },
@@ -287,7 +287,7 @@ LESSON 2 – WHAT-IF ANALYSIS
          blocks: [
            {
              type: "scenario",
-             role: "You plan next year's supply budget at Lakeside Medical Associates.",
+             role: "You plan next year's supply budget at Harborline Builders.",
              text: "The budget must come in at $85,000. Current projections say $92,400. The question is not what the total is — it is how much the per-visit supply cost would have to fall to reach the target. Guessing and re-checking is slow and imprecise.",
              task: "Let Excel solve for the input value that produces the result you need.",
            },
@@ -705,7 +705,7 @@ LESSON 3 – REFERENCE STYLES
          blocks: [
            {
              type: "scenario",
-             role: "You audit an inherited workbook at Lakeside Medical Associates.",
+             role: "You audit an inherited workbook at Harborline Builders.",
              text: "You open a colleague's file and the column headers are numbers instead of letters. Formulas read =RC[-1]*R1C6. Nothing is broken — the workbook is simply using the other reference style, and R1C1 is not something most people ever see.",
              task: "Recognize R1C1 notation, know how to switch it off, and understand why it exists.",
            },

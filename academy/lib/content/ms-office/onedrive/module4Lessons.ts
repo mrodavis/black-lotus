@@ -30,7 +30,7 @@ export const onedriveModule4Lessons: Lesson[] = [
         blocks: [
           {
             type: "scenario",
-            role: "You keep the staff schedule up to date at Lakeside.",
+            role: "You keep the staff schedule up to date at Harborline.",
             text: "At 9:05 this morning, Kevin pasted October's shifts over the November staff schedule by mistake and saved. Half the office is looking at the wrong shifts. Nobody made a backup copy, and nobody needs to: OneDrive kept the earlier versions.",
             task: "Find yesterday's correct version, check it, and restore it, without losing anything.",
           },
@@ -467,7 +467,7 @@ export const onedriveModule4Lessons: Lesson[] = [
           {
             type: "scenario",
             role: "You use OneDrive at work and at home.",
-            text: "An email says Maria Santos shared Payroll Update.pdf with you and asks you to sign in to view it. The sender's address is maria.santos@lakeside-files.example, not Lakeside's real domain. At home, you also want somewhere safer than a regular folder for scans of your own ID and insurance card.",
+            text: "An email says Maria Santos shared Payroll Update.pdf with you and asks you to sign in to view it. The sender's address is maria.santos@harborline-files.example, not Harborline's real domain. At home, you also want somewhere safer than a regular folder for scans of your own ID and insurance card.",
             task: "Protect your accounts, check suspicious sharing emails safely, and use Personal Vault for your own sensitive documents.",
           },
           {

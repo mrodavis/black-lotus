@@ -7,14 +7,14 @@ export const pptModule5Sims: Record<string, SimDefinition[]> = {
       id: "ppt-m5-inserting-pictures-1",
       app: "powerpoint",
       title: "Add pictures that teach to the patient guide",
-      scenario: "You are building a healthy habits guide for the Lakeside Medical Associates waiting room. Use your own photos, PowerPoint's licensed stock images, and Creative Commons pictures, never random web images.",
+      scenario: "You are building a healthy habits guide for the Harborline Builders waiting room. Use your own photos, PowerPoint's licensed stock images, and Creative Commons pictures, never random web images.",
       fileName: "Healthy Habits Patient Guide.pptx",
       minutes: 6,
       initial: {
         active: "s1",
         theme: "Facet",
         slides: [
-          { id: "s1", layout: "Title Slide", title: "Healthy Habits", subtitle: "A Patient Guide from Lakeside Medical Associates" },
+          { id: "s1", layout: "Title Slide", title: "Healthy Habits", subtitle: "A Patient Guide from Harborline Builders" },
           { id: "s2", layout: "Title and Content", title: "Build a Healthy Plate" },
           { id: "s3", layout: "Two Content", title: "Stay Active", body: ["Aim for 150 minutes a week", "Walking counts", "Take the stairs"] },
           { id: "s4", layout: "Title Only", title: "Find What You Enjoy" },
@@ -65,13 +65,13 @@ export const pptModule5Sims: Record<string, SimDefinition[]> = {
       id: "ppt-m5-formatting-pictures-1",
       app: "powerpoint",
       title: "Polish the wellness center photos and shrink the file",
-      scenario: "The Lakeside wellness center tour deck is 60 MB because of full-size phone photos, and it keeps bouncing from email. Clean up the pictures, compress them, and make them accessible.",
+      scenario: "The Harborline wellness center tour deck is 60 MB because of full-size phone photos, and it keeps bouncing from email. Clean up the pictures, compress them, and make them accessible.",
       fileName: "Wellness Center Tour.pptx",
       minutes: 6,
       initial: {
         active: "s1",
         slides: [
-          { id: "s1", layout: "Title Slide", title: "Lakeside Wellness Center", subtitle: "Take the Tour" },
+          { id: "s1", layout: "Title Slide", title: "Harborline Wellness Center", subtitle: "Take the Tour" },
           { id: "s2", layout: "Title Only", title: "Our Cardio Room", objects: [{ id: "o1", kind: "image", label: "treadmill-room.jpg", glyph: "🏃", x: 18, y: 24, w: 64, h: 70 }] },
           { id: "s3", layout: "Title Only", title: "Healthy Cooking Classes", objects: [{ id: "o1", kind: "image", label: "cooking-class.jpg", glyph: "🥗", x: 30, y: 24, w: 40, h: 70 }] },
           {
@@ -134,7 +134,7 @@ export const pptModule5Sims: Record<string, SimDefinition[]> = {
       id: "ppt-m5-shapes-1",
       app: "powerpoint",
       title: "Draw the stress relief callout",
-      scenario: "You are finishing the stress management workshop deck for Lakeside Medical Associates staff. The closing slide needs one bold callout that people remember.",
+      scenario: "You are finishing the stress management workshop deck for Harborline Builders staff. The closing slide needs one bold callout that people remember.",
       fileName: "Stress Management Workshop.pptx",
       minutes: 5,
       initial: {
@@ -199,7 +199,7 @@ export const pptModule5Sims: Record<string, SimDefinition[]> = {
       initial: {
         active: "s4",
         slides: [
-          { id: "s1", layout: "Title Slide", title: "Nutrition Basics", subtitle: "Patient Class · Lakeside Medical Associates" },
+          { id: "s1", layout: "Title Slide", title: "Nutrition Basics", subtitle: "Patient Class · Harborline Builders" },
           { id: "s2", layout: "Title and Content", title: "What a Balanced Plate Looks Like", body: ["Half vegetables and fruit", "A quarter lean protein", "A quarter whole grains"] },
           { id: "s3", layout: "Title and Content", title: "Smart Swaps", body: ["Water instead of soda", "Baked instead of fried", "Fruit instead of dessert"] },
           {

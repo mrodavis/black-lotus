@@ -30,7 +30,7 @@ export const onedriveModule2Lessons: Lesson[] = [
         blocks: [
           {
             type: "scenario",
-            role: "You track patient referrals at Lakeside Medical Associates.",
+            role: "You track patient referrals at Harborline Builders.",
             text: "Referral paperwork lives in three places right now: an email folder, a USB drive, and a printout on Maria's desk. Maria asks you to set up a Referrals folder in OneDrive, put the tracking log and fax cover sheet in it, start a phone log, and upload the Health Fair materials a volunteer gave you on a flash drive.",
             task: "Create the folder, upload files and a folder, and start a new document, with names the whole team will understand.",
           },
@@ -358,7 +358,7 @@ export const onedriveModule2Lessons: Lesson[] = [
         blocks: [
           {
             type: "scenario",
-            role: "You start every shift at the Lakeside check-in desk.",
+            role: "You start every shift at the Harborline check-in desk.",
             text: "Every morning you open the same three files: the New Patient Intake Form, the Office Phone List, and the Front Desk Procedures folder that Maria shares with the team. Every morning you click through folders to reach them, while patients wait.",
             task: "Set up OneDrive so your everyday files are one click away, and learn the fastest way to find anything else.",
           },

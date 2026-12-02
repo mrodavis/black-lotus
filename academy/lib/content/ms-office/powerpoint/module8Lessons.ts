@@ -31,7 +31,7 @@ export const powerpointModule8Lessons: Lesson[] = [
        blocks: [
          {
            type: "scenario",
-           role: "You present to external partners at Lakeside Medical Associates.",
+           role: "You present to external partners at Harborline Builders.",
            text: "Slide four carries a typo in a heading, three inches tall on the screen. A reviewer's comment is also still attached — 'is this number even right?' — visible to the room.",
            task: "Clear comments and proofread properly before anything is projected.",
          },
@@ -308,7 +308,7 @@ export const powerpointModule8Lessons: Lesson[] = [
        blocks: [
          {
            type: "scenario",
-           role: "You present at the staff meeting at Lakeside Medical Associates.",
+           role: "You present at the staff meeting at Harborline Builders.",
            text: "Someone asks about slide 22 while you are on slide 8. You either click forward fourteen times while everyone watches, or you know that typing 22 and pressing Enter jumps straight there.",
            task: "Learn the handful of controls that let you respond to a room instead of fighting the software.",
          },
@@ -667,7 +667,7 @@ export const powerpointModule8Lessons: Lesson[] = [
        blocks: [
          {
            type: "scenario",
-           role: "You distribute the orientation deck at Lakeside Medical Associates.",
+           role: "You distribute the orientation deck at Harborline Builders.",
            text: "Three audiences: new hires who need to watch it, a colleague who must update it next quarter, and a partner organization that only needs to read it. One format cannot serve all three.",
            task: "Match the export format to what each recipient actually needs to do.",
          },

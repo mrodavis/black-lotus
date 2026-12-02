@@ -30,13 +30,13 @@ export const wordModule4Lessons: Lesson[] = [
        blocks: [
          {
            type: "scenario",
-           role: "You prepare clinical documentation packets at Lakeside Medical Associates.",
-           text: "A twelve-page packet goes to a specialist. It is unstapled at the other end, mixed with pages from two other practices, and reassembled. Half the pages carry no identification and no page numbers. Nobody can tell which pages belong together, or whether any are missing.",
+           role: "You prepare permit application packets at Harborline Builders.",
+           text: "A twelve-page packet goes to the town building department. It is unstapled at the other end, mixed with pages from two other contractors, and reassembled. Half the pages carry no identification and no page numbers. Nobody can tell which pages belong together, or whether any are missing.",
            task: "Put identifying information on every page automatically, so a loose sheet is never anonymous.",
          },
          {
            type: "paragraph",
-           text: "A header or footer is defined once and repeats on every page — the practice name, the document title, and 'Page X of Y' so a reader can tell at a glance that page 7 of 12 is missing. Typing that on each page by hand is not just slow; it breaks the moment the document repaginates.",
+           text: "A header or footer is defined once and repeats on every page — the company name, the document title, and 'Page X of Y' so a reader can tell at a glance that page 7 of 12 is missing. Typing that on each page by hand is not just slow; it breaks the moment the document repaginates.",
          },
          {
            type: "paragraph",
@@ -296,8 +296,8 @@ LESSON 2 – TRACK CHANGES
        blocks: [
          {
            type: "scenario",
-           role: "You are finalizing a policy document at Lakeside Medical Associates.",
-           text: "The draft went through three reviewers. You switch the display to 'No Markup,' the document looks clean, and you email it to the practice's insurer. The insurer opens it, switches to All Markup, and reads every deleted sentence, including a reviewer's comment questioning whether a colleague is competent to sign off on the policy.",
+           role: "You are finalizing a policy document at Harborline Builders.",
+           text: "The draft went through three reviewers. You switch the display to 'No Markup,' the document looks clean, and you email it to the customer. The customer opens it, switches to All Markup, and reads every deleted sentence, including a reviewer's comment questioning whether a colleague is competent to sign off on the policy.",
            task: "Understand that display mode hides markup from you, not from anyone else — and learn the step that actually removes it.",
          },
          {
@@ -341,7 +341,7 @@ LESSON 2 – TRACK CHANGES
          },
          {
            type: "worked-example",
-           title: "Clearing a reviewed document before it leaves the practice",
+           title: "Clearing a reviewed document before it leaves the company",
            task: "Take a policy draft with three rounds of tracked edits and comments and produce a file that genuinely contains none of them.",
            steps: [
              {
@@ -570,7 +570,7 @@ LESSON 3 – COMMENTS
        blocks: [
          {
            type: "scenario",
-           role: "You are reviewing a colleague's intake form revision at Lakeside Medical Associates.",
+           role: "You are reviewing a colleague's intake form revision at Harborline Builders.",
            text: "You leave a comment that says 'This is confusing.' Your colleague opens it three days later, reads the paragraph five times, cannot work out which part you meant or what would fix it, and either guesses or comes to find you. Either way the comment cost more time than it saved.",
            task: "Write comments specific enough to act on, and manage the review so nothing is silently lost.",
          },
@@ -585,7 +585,7 @@ LESSON 3 – COMMENTS
          {
            type: "callout",
            variant: "info",
-           text: "Resolving and deleting are different. A resolved thread is marked Resolved and stays in the document, preserving the record of what was raised and that it was addressed. A deleted thread is gone. During an active review, resolve rather than delete — the thread is the evidence of why the document says what it says. Delete everything only in the final cleanup before the document leaves the practice.",
+           text: "Resolving and deleting are different. A resolved thread is marked Resolved and stays in the document, preserving the record of what was raised and that it was addressed. A deleted thread is gone. During an active review, resolve rather than delete — the thread is the evidence of why the document says what it says. Delete everything only in the final cleanup before the document leaves the company.",
          },
          {
            type: "tip",

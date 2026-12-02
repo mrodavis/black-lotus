@@ -29,7 +29,7 @@ export const wordModule6Lessons: Lesson[] = [
              blocks: [
                {
                  type: "scenario",
-                 role: "You are producing the staff handbook at Lakeside Medical Associates.",
+                 role: "You are producing the staff handbook at Harborline Builders.",
                  text: "To save paper you set every margin to half an inch. The handbook is then three-hole punched for binders, and the punch removes the first character of every line on odd pages. Sixty pages, reprinted.",
                  task: "Set margins for how the document will physically be used, not only for how it looks on screen.",
                },
@@ -305,7 +305,7 @@ export const wordModule6Lessons: Lesson[] = [
          blocks: [
            {
              type: "scenario",
-             role: "You are compiling a reference list for a staff training packet at Lakeside Medical Associates.",
+             role: "You are compiling a reference list for a staff training packet at Harborline Builders.",
              text: "You align the second line of each reference with spaces until it looks right. You then change the font from Calibri to Times New Roman, and every alignment collapses, because the new font's space character is a different width. Forty references, all wrong.",
              task: "Use indents and tab stops, so alignment is a property of the paragraph and survives every font change.",
            },
@@ -550,7 +550,7 @@ export const wordModule6Lessons: Lesson[] = [
          blocks: [
            {
              type: "scenario",
-             role: "You are formatting a twelve-page policy document at Lakeside Medical Associates.",
+             role: "You are formatting a twelve-page policy document at Harborline Builders.",
              text: "You separate paragraphs by pressing Enter twice throughout. Your supervisor asks for slightly tighter spacing. There is no setting to change — the spacing is made of empty paragraphs, so you must find and delete a hundred and forty of them by hand, and some of them are now stranded at the tops of pages.",
              task: "Create vertical space with paragraph spacing settings, so it can be adjusted everywhere in one action.",
            },
@@ -751,7 +751,7 @@ export const wordModule6Lessons: Lesson[] = [
        blocks: [
          {
            type: "scenario",
-           role: "You are assembling the annual report at Lakeside Medical Associates.",
+           role: "You are assembling the annual report at Harborline Builders.",
            text: "The report is portrait, but the budget table in the middle needs a landscape page. You set orientation to landscape and every page in the document rotates. You undo, try again, and get the same result.",
            task: "Learn which break creates an independent region of the document, because orientation applies to sections, not pages.",
          },
@@ -1037,7 +1037,7 @@ export const wordModule6Lessons: Lesson[] = [
        blocks: [
          {
            type: "scenario",
-           role: "You are laying out the patient newsletter at Lakeside Medical Associates.",
+           role: "You are laying out the customer newsletter at Harborline Builders.",
            text: "Your first draft runs the text full width across the page. Readers report it feels like hard work, though they cannot say why. The sentences are fine. The lines are simply too long — the eye keeps losing its place traveling back to the start of the next one.",
            task: "Use columns to bring the line length into the range people read comfortably.",
          },

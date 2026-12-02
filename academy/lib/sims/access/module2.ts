@@ -1,11 +1,11 @@
 import type { SimDefinition } from "@/types/sim";
 import { accessDoc } from "@/components/sim/apps/access/types";
 import { cell, cmd, designField, dlg, openObj, prop, rowOf, saveAs, typed, viewSwitch } from "@/components/sim/apps/access/simkit";
-import { appointments, patients, providers } from "./lakeside";
+import { appointments, patients, providers } from "./harborline";
 
 /*
  * Microsoft Office (INFO3033), Access Module 2: Tables, data types and relationships.
- * Lakeside Medical Associates; every person and number is fictional.
+ * Harborline Builders; every person and number is fictional.
  */
 
 const SAVE_HINT = "Press Ctrl+S (or File › Save), type the name in the Save As box, and click OK.";
@@ -21,7 +21,7 @@ export const accessModule2Sims: Record<string, SimDefinition[]> = {
       title: "Build a supply table that rejects bad data",
       scenario:
         "The old supply list let staff type 12, twelve and 12 boxes into the same column. You build the Supplies table in Design View so that wrong data is refused at the moment it is typed.",
-      fileName: "Lakeside Supplies.accdb",
+      fileName: "Harborline Supplies.accdb",
       minutes: 10,
       initial: accessDoc({ tables: [] }),
       tasks: [
@@ -106,7 +106,7 @@ export const accessModule2Sims: Record<string, SimDefinition[]> = {
       title: "Make the database enforce its links",
       scenario:
         "The Patients, Providers and Appointments tables are well designed but not connected, so nothing stops an appointment for a patient who does not exist. You create the relationships with referential integrity, then work with the linked data.",
-      fileName: "Lakeside_Appointments.accdb",
+      fileName: "Harborline_Appointments.accdb",
       minutes: 8,
       initial: accessDoc({ tables: [patients(), providers(), relAppts] }),
       tasks: [

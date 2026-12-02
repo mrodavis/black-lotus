@@ -156,7 +156,7 @@ function ChannelList({
   return (
     <aside className="w-52 bg-[#3f0e40] text-white flex flex-col flex-shrink-0 rounded-l-2xl overflow-hidden">
       <div className="px-4 py-4 border-b border-purple-900">
-        <p className="text-white font-bold text-sm tracking-wide">BEOC Workspace</p>
+        <p className="text-white font-bold text-sm tracking-wide">Harborline Workspace</p>
         <p className="text-purple-300 text-xs mt-0.5">Training Environment</p>
       </div>
       <div className="px-3 pt-4 pb-2">

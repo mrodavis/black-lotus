@@ -35,7 +35,7 @@ export const excelModule6Lessons: Lesson[] = [
        blocks: [
          {
            type: "scenario",
-           role: "You maintain the supply tracker at Lakeside Medical Associates.",
+           role: "You maintain the supply tracker at Harborline Builders.",
            text: "Your chart and PivotTable are built on A1:F200. Twelve new rows are added at row 201. The chart does not include them, the PivotTable does not include them, and both look completely normal. Nobody notices for a month.",
            task: "Use a Table so the range grows with the data and everything built on it follows.",
          },
@@ -411,7 +411,7 @@ export const excelModule6Lessons: Lesson[] = [
        blocks: [
          {
            type: "scenario",
-           role: "You present supply spending to the board at Lakeside Medical Associates.",
+           role: "You present supply spending to the board at Harborline Builders.",
            text: "You build a pie chart with eleven slices to show spending by category. Four slices are under 3% and their labels overlap into an unreadable tangle. A board member asks which of two similar slices is larger, and nobody can tell by looking.",
            task: "Match the chart to the question, and recognize when a table would serve better.",
          },
@@ -799,7 +799,7 @@ export const excelModule6Lessons: Lesson[] = [
        blocks: [
          {
            type: "scenario",
-           role: "You are asked for a spending breakdown at Lakeside Medical Associates.",
+           role: "You are asked for a spending breakdown at Harborline Builders.",
            text: "Your supervisor asks: what did we spend per department last month, what are the top categories, which vendors got the most, and how does May compare with April? Answered with formulas and manual summary tables, that is most of an afternoon. Answered with one PivotTable, it is about three minutes.",
            task: "Learn to summarize a large data set by rearranging fields rather than writing formulas.",
          },

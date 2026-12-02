@@ -29,7 +29,7 @@ export const powerpointModule4Lessons: Lesson[] = [
        blocks: [
          {
            type: "scenario",
-           role: "You assemble the annual review deck at Lakeside Medical Associates.",
+           role: "You assemble the annual review deck at Harborline Builders.",
            text: "Forty-five slides in Normal view means scrolling a thumbnail strip to find anything. Reordering means dragging a slide past thirty others and hoping it lands where you meant.",
            task: "Use Slide Sorter and sections to work on the deck's shape rather than one slide at a time.",
          },
@@ -508,7 +508,7 @@ export const powerpointModule4Lessons: Lesson[] = [
        blocks: [
          {
            type: "scenario",
-           role: "You prepare materials for the board meeting at Lakeside Medical Associates.",
+           role: "You prepare materials for the board meeting at Harborline Builders.",
            text: "You print forty slides full page, one per sheet, on a dark-backgrounded theme. Forty sheets per attendee, most of the toner cartridge, and pages so dark the text is barely legible on paper.",
            task: "Pick the print layout that matches what the reader will do with it.",
          },
@@ -795,7 +795,7 @@ export const powerpointModule4Lessons: Lesson[] = [
        blocks: [
          {
            type: "scenario",
-           role: "You present at the all-staff meeting at Lakeside Medical Associates.",
+           role: "You present at the all-staff meeting at Harborline Builders.",
            text: "Without Presenter View you turn to the screen to see what is on the slide, which means talking to the wall. You cannot see what is coming next, and you have no idea whether you are running long.",
            task: "Use Presenter View so your notes, the next slide, and a timer are in front of you and the audience sees only the presentation.",
          },

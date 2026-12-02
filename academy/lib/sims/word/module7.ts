@@ -13,7 +13,7 @@ export const wordModule7Sims: Record<string, SimDefinition[]> = {
       minutes: 5,
       initial: {
         paragraphs: [
-          { id: "p1", size: 20, bold: true, text: "Lakeside Medical Associates Policy Manual" },
+          { id: "p1", size: 20, bold: true, text: "Harborline Builders Policy Manual" },
           { id: "p2", size: 14, bold: true, color: "#1F3864", text: "Section 4: Patient Communication" },
           { id: "p3", text: "Staff communicate with patients by phone, through the patient portal, and in person. Every message must protect patient privacy." },
           { id: "p4", size: 12, bold: true, text: "4.1 Phone Calls" },
@@ -29,7 +29,7 @@ export const wordModule7Sims: Record<string, SimDefinition[]> = {
       },
       tasks: [
         {
-          instruction: "Apply the Title style to the first line, “Lakeside Medical Associates Policy Manual”.",
+          instruction: "Apply the Title style to the first line, “Harborline Builders Policy Manual”.",
           hint: "Click the first line. Home tab › Styles gallery › Title (use the More arrow if you don't see it).",
           steps: [{ action: { kind: "command", id: "home.style", value: "Title" }, requires: { selection: "p1" }, selectHint: "Click the first line first." }],
         },
@@ -84,14 +84,14 @@ export const wordModule7Sims: Record<string, SimDefinition[]> = {
       app: "word",
       title: "Change every heading in the manual at once",
       scenario:
-        "Lakeside Medical Associates has a new look: main headings are larger and dark blue, and body text is Calibri 12 point. The manual already uses heading styles, so this is a few style changes, not dozens of selections.",
+        "Harborline Builders has a new look: main headings are larger and dark blue, and body text is Calibri 12 point. The manual already uses heading styles, so this is a few style changes, not dozens of selections.",
       fileName: "Policy Manual - Records.docx",
       minutes: 5,
       initial: {
         paragraphs: [
           { id: "p1", style: "Title", text: "Records Policy" },
           { id: "p2", style: "Heading 1", text: "1. Purpose" },
-          { id: "p3", text: "This policy explains how Lakeside Medical Associates stores, shares, and releases patient records." },
+          { id: "p3", text: "This policy explains how Harborline Builders stores, shares, and releases patient records." },
           { id: "p4", style: "Heading 1", text: "2. Scope" },
           { id: "p5", text: "It applies to every employee, contractor, and volunteer who can see patient information." },
           { id: "p6", style: "Heading 2", text: "2.1 Who Must Follow This Policy" },
@@ -168,7 +168,7 @@ export const wordModule7Sims: Record<string, SimDefinition[]> = {
       initial: {
         paragraphs: [
           { id: "p1", style: "Title", text: "Quarterly Report to the Board" },
-          { id: "p2", style: "Subtitle", text: "Lakeside Medical Associates · Third Quarter 2026" },
+          { id: "p2", style: "Subtitle", text: "Harborline Builders · Third Quarter 2026" },
           { id: "p3", style: "Heading 1", text: "Highlights" },
           { id: "p4", text: "Patient visits rose 6 percent over the second quarter. Saturday hours now account for one visit in eight." },
           { id: "p5", style: "Heading 2", text: "Patient Satisfaction" },
@@ -206,9 +206,9 @@ export const wordModule7Sims: Record<string, SimDefinition[]> = {
           steps: [{ action: { kind: "command", id: "design.paragraphSpacing", value: "Relaxed" } }],
         },
         {
-          instruction: "Save the current look as a new style set named “Lakeside Board Reports”.",
-          hint: "Design tab › Style Set gallery › More arrow › Save as a New Style Set… › File name: Lakeside Board Reports › Save.",
-          steps: [{ action: { kind: "dialog", id: "saveStyleSet", values: { name: "Lakeside Board Reports" } } }],
+          instruction: "Save the current look as a new style set named “Harborline Board Reports”.",
+          hint: "Design tab › Style Set gallery › More arrow › Save as a New Style Set… › File name: Harborline Board Reports › Save.",
+          steps: [{ action: { kind: "dialog", id: "saveStyleSet", values: { name: "Harborline Board Reports" } } }],
         },
       ],
     },
@@ -220,13 +220,13 @@ export const wordModule7Sims: Record<string, SimDefinition[]> = {
       app: "word",
       title: "Move the patient handout to the new brand palette",
       scenario:
-        "Lakeside Medical Associates is adopting a new color palette and typeface. Headings that use theme colors will follow the change automatically; anything colored by hand will not. Fix the one hard-coded heading first, then switch the theme and save it for every future handout.",
+        "Harborline Builders is adopting a new color palette and typeface. Headings that use theme colors will follow the change automatically; anything colored by hand will not. Fix the one hard-coded heading first, then switch the theme and save it for every future handout.",
       fileName: "Diabetes Prevention Handout.docx",
       minutes: 4,
       initial: {
         paragraphs: [
           { id: "p1", style: "Title", text: "Preventing Type 2 Diabetes" },
-          { id: "p2", style: "Subtitle", text: "A program for patients of Lakeside Medical Associates" },
+          { id: "p2", style: "Subtitle", text: "A program for patients of Harborline Builders" },
           { id: "p3", style: "Heading 1", text: "Who the Program Is For" },
           { id: "p4", text: "Adults with prediabetes, or with an A1C between 5.7 and 6.4 percent, can join at no cost." },
           { id: "p5", style: "Heading 1", text: "What You Will Do" },
@@ -269,9 +269,9 @@ export const wordModule7Sims: Record<string, SimDefinition[]> = {
           steps: [{ action: { kind: "command", id: "design.effects", value: "Subtle Solids" } }],
         },
         {
-          instruction: "Save the current theme as “Lakeside Brand” so every new handout can use it.",
-          hint: "Design tab › Themes › Save Current Theme… › File name: Lakeside Brand › Save.",
-          steps: [{ action: { kind: "dialog", id: "saveTheme", values: { name: "Lakeside Brand" } } }],
+          instruction: "Save the current theme as “Harborline Brand” so every new handout can use it.",
+          hint: "Design tab › Themes › Save Current Theme… › File name: Harborline Brand › Save.",
+          steps: [{ action: { kind: "dialog", id: "saveTheme", values: { name: "Harborline Brand" } } }],
         },
       ],
     },
@@ -289,7 +289,7 @@ export const wordModule7Sims: Record<string, SimDefinition[]> = {
       initial: {
         paragraphs: [
           { id: "p1", style: "Title", text: "Staff Handbook" },
-          { id: "p2", style: "Subtitle", text: "Lakeside Medical Associates · Revised October 2026" },
+          { id: "p2", style: "Subtitle", text: "Harborline Builders · Revised October 2026" },
           { id: "p3", text: "" },
           { id: "p4", kind: "pageBreak" },
           { id: "p5", style: "Heading 1", text: "Welcome" },

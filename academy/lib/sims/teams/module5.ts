@@ -1,6 +1,6 @@
 import type { SimDefinition } from "@/types/sim";
 import type { TeamsChat, TeamsDoc, TeamsEvent } from "@/components/sim/apps/teams/types";
-import { PEOPLE, TODAY, cmd, doc, lakeside, typeAll } from "./lakeside";
+import { PEOPLE, TODAY, cmd, doc, harborline, typeAll } from "./harborline";
 
 /* Module 5: Meetings */
 
@@ -148,7 +148,7 @@ export const teamsModule5Sims: Record<string, SimDefinition[]> = {
         "The flu clinic needs a planning meeting, the holiday coverage group wants to talk, the Scheduling channel needs a monthly review, and two invitations are waiting. Then a partner office sends you a meeting ID to join a call.",
       fileName: "Microsoft Teams",
       minutes: 7,
-      initial: doc(lakeside({ start: { view: "calendar" }, events: SCHEDULING_EVENTS, chats: [...lakeside().chats, HOLIDAY] })),
+      initial: doc(harborline({ start: { view: "calendar" }, events: SCHEDULING_EVENTS, chats: [...harborline().chats, HOLIDAY] })),
       tasks: [
         {
           instruction: "Schedule a Teams meeting titled “Flu Clinic Planning” with Maria Santos and Tasha Greene as required attendees and Omar Haddad as optional, on Thursday, October 22, 2026, from 2:00 PM to 2:30 PM. In the details, type “1. Supplies 2. Volunteers 3. Signage.” Send it.",
@@ -214,7 +214,7 @@ export const teamsModule5Sims: Record<string, SimDefinition[]> = {
         "Schedule two meetings, answer two invitations, and join a partner's call by ID. Print or save your results page when you finish.",
       fileName: "Microsoft Teams",
       minutes: 7,
-      initial: doc(lakeside({ start: { view: "calendar" }, events: SCHEDULING_EVENTS })),
+      initial: doc(harborline({ start: { view: "calendar" }, events: SCHEDULING_EVENTS })),
       tasks: [
         {
           instruction: "Schedule “Patient Portal Training” with Jen Cole and Omar Haddad on Friday, October 23, 2026, from 10:00 AM to 10:45 AM, with the details “Bring your login.” Send it.",
@@ -269,7 +269,7 @@ export const teamsModule5Sims: Record<string, SimDefinition[]> = {
         "The Front Office Huddle starts in a minute. You are at the busy check-in desk, so blur your background and join muted. Then take part the way a professional does: raise your hand, use the meeting chat, react, and share only the window Maria asks for.",
       fileName: "Microsoft Teams",
       minutes: 6,
-      initial: doc(huddleLive(lakeside({ start: { view: "calendar" } }))),
+      initial: doc(huddleLive(harborline({ start: { view: "calendar" } }))),
       tasks: [
         {
           instruction: "Open the Front Office Huddle from your calendar and select Join. On the pre-join screen, turn your camera on and turn your microphone off.",
@@ -329,7 +329,7 @@ export const teamsModule5Sims: Record<string, SimDefinition[]> = {
         "Renee's privacy training refresher is starting. Join from the meeting chat, set up your camera and microphone, turn on captions, ask a question the right way, and leave when it ends. Print or save your results page when you finish.",
       fileName: "Microsoft Teams",
       minutes: 6,
-      initial: doc(privLive(lakeside({ start: { view: "chat", conv: "c-mtg-priv" } }))),
+      initial: doc(privLive(harborline({ start: { view: "chat", conv: "c-mtg-priv" } }))),
       tasks: [
         {
           instruction: "From the meeting chat “Privacy Training Refresher,” open the meeting's pre-join screen.",
@@ -386,7 +386,7 @@ export const teamsModule5Sims: Record<string, SimDefinition[]> = {
         "You organize today's Front Desk Coverage Review. Dana Brooks from Riverside Imaging is waiting in the lobby, Omar is presenting the schedule, and the review will be recorded for coworkers who cannot attend. Run the meeting controls like a professional host.",
       fileName: "Microsoft Teams",
       minutes: 7,
-      initial: doc(hosting(lakeside({ start: { view: "calendar" } }))),
+      initial: doc(hosting(harborline({ start: { view: "calendar" } }))),
       tasks: [
         {
           instruction: "Join “Front Desk Coverage Review,” the meeting you organize.",
@@ -442,7 +442,7 @@ export const teamsModule5Sims: Record<string, SimDefinition[]> = {
         "You organize the Patient Experience Committee meeting. Admit a late arrival, keep the audio clean, capture a transcript and notes, and end the meeting for everyone. Print or save your results page when you finish.",
       fileName: "Microsoft Teams",
       minutes: 6,
-      initial: doc(committee(lakeside({ start: { view: "calendar" } }))),
+      initial: doc(committee(harborline({ start: { view: "calendar" } }))),
       tasks: [
         {
           instruction: "Join “Patient Experience Committee,” the meeting you organize.",
@@ -490,7 +490,7 @@ export const teamsModule5Sims: Record<string, SimDefinition[]> = {
         "You missed part of yesterday's Billing Workflow Check-in, and today's huddle is about to start in a noisy front office. Catch up from the recording, use captions and notes during the huddle, and send a clear follow-up afterward.",
       fileName: "Microsoft Teams",
       minutes: 7,
-      initial: doc(followUp(lakeside({ start: { view: "chat", conv: "c-mtg-billing" } }))),
+      initial: doc(followUp(harborline({ start: { view: "chat", conv: "c-mtg-billing" } }))),
       tasks: [
         {
           instruction: "In the Billing Workflow Check-in meeting chat, open the meeting recording.",
@@ -542,7 +542,7 @@ export const teamsModule5Sims: Record<string, SimDefinition[]> = {
         "Catch up on a meeting you missed, use captions and notes in today's huddle, and close the loop with a follow-up. Print or save your results page when you finish.",
       fileName: "Microsoft Teams",
       minutes: 6,
-      initial: doc(followUp(lakeside({ start: { view: "chat", conv: "c-mtg-billing" } }))),
+      initial: doc(followUp(harborline({ start: { view: "chat", conv: "c-mtg-billing" } }))),
       tasks: [
         {
           instruction: "Open the recording in the Billing Workflow Check-in meeting chat.",

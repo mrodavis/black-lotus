@@ -7,13 +7,13 @@ export const pptModule2Sims: Record<string, SimDefinition[]> = {
       id: "ppt-m2-text-basics-1",
       app: "powerpoint",
       title: "Tidy up the healthy living slides",
-      scenario: "You are finishing a patient education deck for the Lakeside Medical Associates waiting room. A few bullets are in the wrong order and the formatting on one slide is fighting the theme.",
+      scenario: "You are finishing a patient education deck for the Harborline Builders waiting room. A few bullets are in the wrong order and the formatting on one slide is fighting the theme.",
       fileName: "Healthy Living Tips.pptx",
       minutes: 6,
       initial: {
         active: "s1",
         slides: [
-          { id: "s1", layout: "Title Slide", title: "Healthy Living Tips", subtitle: "Patient Education Series · Lakeside Medical Associates" },
+          { id: "s1", layout: "Title Slide", title: "Healthy Living Tips", subtitle: "Patient Education Series · Harborline Builders" },
           { id: "s2", layout: "Title and Content", title: "Move More Every Day", body: ["Walk 30 minutes a day", "Take the stairs when you can", "Stretch during TV breaks"] },
           { id: "s3", layout: "Title and Content", title: "Eat for Your Heart", body: ["Fill half your plate with vegetables", "Choose whole grains", "Limit salt and added sugar"] },
           { id: "s4", layout: "Title and Content", title: "Did You Know?", titleProps: { bold: true, size: 44 }, body: ["Companionship", "Social opportunities", "More daily walks", "Lower blood pressure"], notes: "Pets and your health: owning a pet is linked to all of these benefits." },
@@ -81,7 +81,7 @@ export const pptModule2Sims: Record<string, SimDefinition[]> = {
       id: "ppt-m2-lists-1",
       app: "powerpoint",
       title: "Make the referral steps read in order",
-      scenario: "You explain the referral workflow to new front desk and billing staff at Lakeside Medical Associates. Right now every list looks the same, so nobody can tell which ones are steps.",
+      scenario: "You explain the referral workflow to new front desk and billing staff at Harborline Builders. Right now every list looks the same, so nobody can tell which ones are steps.",
       fileName: "Referral Workflow Training.pptx",
       minutes: 6,
       initial: {
@@ -214,26 +214,26 @@ export const pptModule2Sims: Record<string, SimDefinition[]> = {
     {
       id: "ppt-m2-find-replace-1",
       app: "powerpoint",
-      title: "Update the practice name across the benefits deck",
-      scenario: "The practice has changed its name from Lakeside Family Clinic to Lakeside Medical Associates, and the benefits deck still has last year's plan year. Fix every slide in a few actions instead of slide by slide.",
+      title: "Update the company name across the benefits deck",
+      scenario: "The practice has changed its name from Harborline Builders to Harborline Builders, and the benefits deck still has last year's plan year. Fix every slide in a few actions instead of slide by slide.",
       fileName: "Benefits Enrollment.pptx",
       minutes: 5,
       initial: {
         active: "s1",
         theme: "Retrospect",
         slides: [
-          { id: "s1", layout: "Title Slide", title: "2025-2026 Benefits Enrollment", subtitle: "Lakeside Family Clinic Staff" },
-          { id: "s2", layout: "Title and Content", title: "Open Enrollment Dates", body: ["Enrollment runs November 1 to November 15", "Changes take effect for the 2025-2026 plan year", "Lakeside Family Clinic HR will email reminders"] },
-          { id: "s3", layout: "Title and Content", title: "Medical Plans", body: ["Two medical plans offered by Lakeside Family Clinic", "Dental and vision plans are unchanged"] },
+          { id: "s1", layout: "Title Slide", title: "2025-2026 Benefits Enrollment", subtitle: "Harborline Builders Staff" },
+          { id: "s2", layout: "Title and Content", title: "Open Enrollment Dates", body: ["Enrollment runs November 1 to November 15", "Changes take effect for the 2025-2026 plan year", "Harborline Builders HR will email reminders"] },
+          { id: "s3", layout: "Title and Content", title: "Medical Plans", body: ["Two medical plans offered by Harborline Builders", "Dental and vision plans are unchanged"] },
           { id: "s4", layout: "Title and Content", title: "Wellness Benefits", body: ["Free flu shots for all staff", "Gym discount through the 2025-2026 year"] },
           { id: "s5", layout: "Title and Content", title: "Questions?", body: ["Visit the HR office, room 210", "Ask the Family Clinic benefits team"] },
         ],
       },
       tasks: [
         {
-          instruction: "Replace every occurrence of “Lakeside Family Clinic” with “Lakeside Medical Associates”. Match case.",
+          instruction: "Replace every occurrence of “Harborline Builders” with “Harborline Builders”. Match case.",
           hint: "Home tab › Editing › Replace › Replace… (or Ctrl+H). Type both entries, check Match case, then click Replace All.",
-          steps: [{ action: { kind: "dialog", id: "replace", values: { find: "Lakeside Family Clinic", replace: "Lakeside Medical Associates", matchCase: true } } }],
+          steps: [{ action: { kind: "dialog", id: "replace", values: { find: "Harborline Builders", replace: "Harborline Builders", matchCase: true } } }],
         },
         {
           instruction: "Replace every occurrence of “2025-2026” with “2026-2027”.",
@@ -246,9 +246,9 @@ export const pptModule2Sims: Record<string, SimDefinition[]> = {
           steps: [{ action: { kind: "dialog", id: "find", values: { find: "Family Clinic" } } }],
         },
         {
-          instruction: "Replace “Family Clinic” with “Lakeside Medical Associates”.",
-          hint: "Home tab › Replace › Replace… (Ctrl+H). Find what: Family Clinic, Replace with: Lakeside Medical Associates, then click Replace All.",
-          steps: [{ action: { kind: "dialog", id: "replace", values: { find: "Family Clinic", replace: "Lakeside Medical Associates" } } }],
+          instruction: "Replace “Family Clinic” with “Harborline Builders”.",
+          hint: "Home tab › Replace › Replace… (Ctrl+H). Find what: Family Clinic, Replace with: Harborline Builders, then click Replace All.",
+          steps: [{ action: { kind: "dialog", id: "replace", values: { find: "Family Clinic", replace: "Harborline Builders" } } }],
         },
         {
           instruction: "Replace the font Calibri with Georgia everywhere in the presentation.",

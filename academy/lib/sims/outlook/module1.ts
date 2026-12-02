@@ -1,6 +1,6 @@
 import type { SimDefinition } from "@/types/sim";
 import { msg } from "@/components/sim/apps/outlook/simkit";
-import { DENISE, IT, KEISHA, LUIS, ME, NEWS, PATEL, lakeside, morningMail } from "./fixtures";
+import { DENISE, IT, KEISHA, LUIS, ME, NEWS, PATEL, harborline, morningMail } from "./fixtures";
 
 /* Module 1: Getting Started with Outlook (new Outlook for Windows). */
 
@@ -11,10 +11,10 @@ export const outlookModule1Sims: Record<string, SimDefinition[]> = {
       app: "outlook-new",
       title: "Tour the new Outlook",
       scenario:
-        "It is your first morning at the Lakeside Medical Associates front desk. Your computer opens the new Outlook for Windows. Before the phones start, Denise Carter, the office manager, asks you to find your way around: Calendar, People, To Do, Settings, and My Day.",
+        "It is your first morning at the Harborline Builders front desk. Your computer opens the new Outlook for Windows. Before the phones start, Denise Carter, the office manager, asks you to find your way around: Calendar, People, To Do, Settings, and My Day.",
       fileName: "Inbox",
       minutes: 4,
-      initial: lakeside(morningMail()),
+      initial: harborline(morningMail()),
       tasks: [
         {
           instruction: "Open the Calendar.",
@@ -22,7 +22,7 @@ export const outlookModule1Sims: Record<string, SimDefinition[]> = {
           steps: [{ action: { kind: "command", id: "nav.module", value: "Calendar" } }],
         },
         {
-          instruction: "Open People to see the practice's contacts.",
+          instruction: "Open People to see the company's contacts.",
           hint: "On the navigation bar at the far left, select People.",
           steps: [{ action: { kind: "command", id: "nav.module", value: "People" } }],
         },
@@ -59,7 +59,7 @@ export const outlookModule1Sims: Record<string, SimDefinition[]> = {
         "You share the front desk computer with Omar Haddad, who likes the reading pane at the bottom and the folder pane hidden. You prefer it the other way. Set the window up your way, then find two messages you will need this morning.",
       fileName: "Inbox",
       minutes: 5,
-      initial: lakeside(morningMail(), { readingPane: "Bottom", folderPane: "Off" }),
+      initial: harborline(morningMail(), { readingPane: "Bottom", folderPane: "Off" }),
       tasks: [
         {
           instruction: "Show the folder pane again.",
@@ -104,7 +104,7 @@ export const outlookModule1Sims: Record<string, SimDefinition[]> = {
         "Seven messages are waiting. Some need action, some only need to be read, and one belongs in Focused. Read and sort them the way Denise asked: the Inbox holds only what still needs action.",
       fileName: "Inbox",
       minutes: 6,
-      initial: lakeside(
+      initial: harborline(
         [
           ...morningMail().map((m) => (m.id === "m1" ? { ...m, read: true } : m.id === "m4" ? { ...m, other: false } : m)),
           msg("m8", LUIS, "Vaccine fridge temperature log", "Taylor, the vaccine fridge log for October is attached. No action needed; please keep it on file.\n\nLuis", "2026-10-19T09:10", { to: [ME], read: true, attachments: [{ name: "Fridge Log October.xlsx", size: "38 KB" }] }),

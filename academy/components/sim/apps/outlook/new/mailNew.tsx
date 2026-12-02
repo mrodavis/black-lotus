@@ -1055,7 +1055,7 @@ export function ComposeNew({ ctx, popped }: { ctx: NCtx; popped?: boolean }) {
                   <FileBadge name={a.name} size={24} />
                   <span className="min-w-0">
                     <span className="block truncate">{a.name}</span>
-                    <span className="block text-[11px] text-gray-500">{a.link ? "Link · People in Lakeside can edit" : a.size ?? "24 KB"}</span>
+                    <span className="block text-[11px] text-gray-500">{a.link ? "Link · People in Harborline can edit" : a.size ?? "24 KB"}</span>
                   </span>
                   <button type="button" aria-label={`Remove ${a.name}`} data-c="compose.removeAttachment" data-v={a.name} onClick={() => ctx.cmd("compose.removeAttachment", a.name)} className="rounded p-0.5 text-gray-500 hover:bg-gray-200">
                     <OIcon name="close" size={11} />

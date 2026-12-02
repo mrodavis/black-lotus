@@ -14,7 +14,7 @@ export const module5Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "Six months after going live, the Access database at Lakeside Medical Associates has developed three recurring problems: the Date of Birth field contains entries like '01-15-1990', '1/15/90', and 'January 15 1990' — all meaning the same date but stored inconsistently. The InsurancePlan field has 'BlueCross', 'Blue Cross', 'BCBS', and 'BC/BS' all referring to the same plan. And several appointment records have a blank PatientID field, making them impossible to link to a patient. This lesson shows you how to lock down the database so these errors cannot happen in the first place.",
+            text: "Six months after going live, the Access database at Harborline Builders has developed three recurring problems: the Date of Birth field contains entries like '01-15-1990', '1/15/90', and 'January 15 1990' — all meaning the same date but stored inconsistently. The InsurancePlan field has 'BlueCross', 'Blue Cross', 'BCBS', and 'BC/BS' all referring to the same plan. And several appointment records have a blank PatientID field, making them impossible to link to a patient. This lesson shows you how to lock down the database so these errors cannot happen in the first place.",
           },
         ],
       },
@@ -120,7 +120,7 @@ export const module5Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "Last Tuesday, the workstation used as the shared drive host at Lakeside Medical Associates failed to boot after a power outage. The Access database file — containing 18 months of patient appointment records — was stored only on that machine's local hard drive. IT recovered the drive three days later, but the six hours of patient records entered on the day of the failure were corrupted and unreadable. The practice manager is now asking what backup system should have been in place to prevent this. This lesson answers that question.",
+            text: "Last Tuesday, the workstation used as the shared drive host at Harborline Builders failed to boot after a power outage. The Access database file — containing 18 months of patient appointment records — was stored only on that machine's local hard drive. IT recovered the drive three days later, but the six hours of patient records entered on the day of the failure were corrupted and unreadable. The practice manager is now asking what backup system should have been in place to prevent this. This lesson answers that question.",
           },
         ],
       },
@@ -153,7 +153,7 @@ export const module5Lessons: Lesson[] = [
             type: "list",
             items: [
               "With the database open, go to File > Save As. Under Advanced options, choose Back Up Database.",
-              "Access suggests a file name with today's date automatically appended: Lakeside_Appointments_2025-05-11.accdb. This date-stamped naming convention is excellent — keep it.",
+              "Access suggests a file name with today's date automatically appended: Harborline_Appointments_2025-05-11.accdb. This date-stamped naming convention is excellent — keep it.",
               "Choose the backup destination: Save the backup to a different physical location than the original file — a network drive, an external hard drive, or a cloud storage folder (OneDrive or SharePoint). Never save the backup to the same folder as the original on the same machine.",
               "Access creates a complete copy of the database at that moment, including all tables, queries, forms, reports, and data. The backup file is a full, independent database — if the original is destroyed, you can open the backup directly in Access and resume work.",
             ],
@@ -170,15 +170,15 @@ export const module5Lessons: Lesson[] = [
           {
             type: "list",
             items: [
-              "Daily backups for active databases: If staff enter records throughout the day, a backup taken at end of business each day ensures that at most one day of data can be lost. Name daily backups with the date: Lakeside_DB_2025-05-11.accdb.",
+              "Daily backups for active databases: If staff enter records throughout the day, a backup taken at end of business each day ensures that at most one day of data can be lost. Name daily backups with the date: Harborline_DB_2025-05-11.accdb.",
               "Keep at least two weeks of daily backups: Hard drive corruption is sometimes detected days after it occurs. If you overwrite your only backup with a corrupted file, you have no recovery option. Keep rolling daily backups for at least 14 days before deleting the oldest.",
-              "Take an extra backup before any structural change: Before you modify a table's design, change a relationship, or run an update query that will modify many records, take a manual backup first. Label it clearly: Lakeside_DB_BeforeSchemaChange_2025-05-11.accdb.",
+              "Take an extra backup before any structural change: Before you modify a table's design, change a relationship, or run an update query that will modify many records, take a manual backup first. Label it clearly: Harborline_DB_BeforeSchemaChange_2025-05-11.accdb.",
               "Test your backups: Once a month, open the oldest backup in Access and confirm the tables open and records are readable. A backup that cannot be restored is worthless. Verification is the step most offices skip.",
             ],
           },
           {
             type: "tip",
-            text: "Save your backup copies (the files Back Up Database creates) to a OneDrive or SharePoint folder, so a copy survives even if the computer fails. Keep the working database itself where your IT staff tell you to, usually the practice's network drive.",
+            text: "Save your backup copies (the files Back Up Database creates) to a OneDrive or SharePoint folder, so a copy survives even if the computer fails. Keep the working database itself where your IT staff tell you to, usually the company's network drive.",
           },
         ],
       },
@@ -225,7 +225,7 @@ export const module5Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "The practice manager at Lakeside Medical Associates prints a question from a compliance checklist and sets it on your desk: 'How long must patient medical records be retained under federal law? What about billing records? When can we delete them?' The database is growing — five years of records, thousands of patient entries — and the manager wants to know when it is safe to archive or delete old data. This lesson gives you the framework to answer her question.",
+            text: "The practice manager at Harborline Builders prints a question from a compliance checklist and sets it on your desk: 'How long must patient medical records be retained under federal law? What about billing records? When can we delete them?' The database is growing — five years of records, thousands of patient entries — and the manager wants to know when it is safe to archive or delete old data. This lesson gives you the framework to answer her question.",
           },
         ],
       },
@@ -307,7 +307,7 @@ export const module5Lessons: Lesson[] = [
           },
           {
             type: "knowledge-check",
-            question: "An adult patient was last seen at Lakeside Medical Associates ten years ago. The practice uses a 7-year retention policy for adult patient records. What is the correct action regarding this patient's records?",
+            question: "An adult patient was last seen at Harborline Builders ten years ago. The practice uses a 7-year retention policy for adult patient records. What is the correct action regarding this patient's records?",
             options: [
               "Delete the records immediately — they are past the 7-year minimum",
               "The records may be eligible for destruction, but the practice should verify state law, confirm no active legal holds, document the destruction, and ensure all backup copies are also removed",
@@ -333,7 +333,7 @@ export const module5Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "After five modules of learning, you have been asked to summarize your recommendations for the practice manager at Lakeside Medical Associates in a 'Data Management Plan' — a practical document describing what tools they will use, what data will be managed where, who is responsible for what, and how data quality will be maintained. This lesson walks through the thinking behind a complete, practical system.",
+            text: "After five modules of learning, you have been asked to summarize your recommendations for the practice manager at Harborline Builders in a 'Data Management Plan' — a practical document describing what tools they will use, what data will be managed where, who is responsible for what, and how data quality will be maintained. This lesson walks through the thinking behind a complete, practical system.",
           },
         ],
       },
@@ -367,7 +367,7 @@ export const module5Lessons: Lesson[] = [
               "Access for multi-user, relational, operational data: Patient registration, appointment scheduling, and billing entries belong in Access because they are updated by multiple staff members simultaneously, they are related to each other (appointments link to patients, billing links to appointments), and they need query and reporting capabilities. Access handles concurrent access with record locking; Excel does not.",
               "Excel for analysis, reporting, and standalone reference data: Monthly summary analysis, year-over-year comparisons, charts for presentations, and reference tables like provider fee schedules belong in Excel. These are typically used by one or two people, are not updated concurrently, and benefit from Excel's charting and formula capabilities.",
               "SharePoint or network drives for document storage: Signed consent forms, insurance cards, referral letters, and compliance policies are documents — not database records. Store them in organized SharePoint folders or network drive directories, not embedded in the database.",
-              "EHR systems for clinical records: Clinical documentation — encounter notes, diagnoses, prescriptions, lab results — belongs in the practice's EHR system (if one exists), not in a general-purpose Access database. The Access database handles the administrative layer; the EHR handles the clinical layer.",
+              "EHR systems for clinical records: Clinical documentation — encounter notes, diagnoses, prescriptions, lab results — belongs in the company's EHR system (if one exists), not in a general-purpose Access database. The Access database handles the administrative layer; the EHR handles the clinical layer.",
             ],
           },
         ],

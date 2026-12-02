@@ -29,8 +29,8 @@ export const wordModule3Lessons: Lesson[] = [
        blocks: [
          {
            type: "scenario",
-           role: "You are laying out a wellness newsletter at Lakeside Medical Associates.",
-           text: "You place a photo beside a paragraph about flu season. You add two sentences higher up the page and the photo leaps to page three, landing beside an unrelated article about parking. You drag it back. You add another sentence. It jumps again.",
+           role: "You are laying out a wellness newsletter at Harborline Builders.",
+           text: "You place a photo beside a paragraph about spring deck season. You add two sentences higher up the page and the photo leaps to page three, landing beside an unrelated article about parking. You drag it back. You add another sentence. It jumps again.",
            task: "Understand anchoring and wrapping well enough that images stay where you put them.",
          },
          {
@@ -364,8 +364,8 @@ export const wordModule3Lessons: Lesson[] = [
        blocks: [
          {
            type: "scenario",
-           role: "You are building a staff directory at Lakeside Medical Associates.",
-           text: "Eleven staff photos arrive from eleven different phones. Some are portrait, some landscape, some show the whole waiting room with a person somewhere in it. Dropped into the directory as-is, they make the page look like a scrapbook. The document is going to new patients.",
+           role: "You are building a staff directory at Harborline Builders.",
+           text: "Eleven staff photos arrive from eleven different phones. Some are portrait, some landscape, some show a whole job site with a person somewhere in it. Dropped into the directory as-is, they make the page look like a scrapbook. The document is going to new customers.",
            task: "Crop and adjust the photos so they read as one consistent set.",
          },
          {
@@ -379,7 +379,7 @@ export const wordModule3Lessons: Lesson[] = [
          {
            type: "callout",
            variant: "warning",
-           text: "Cropping hides the cropped-away area; it does not delete it by default. Anyone who receives the file can drag the crop handles back out and reveal what you removed. If you cropped to hide something — another patient in the background, a name badge, a screen with data on it — you must also run Compress Pictures with 'Delete cropped areas of pictures' checked. Otherwise you have concealed it visually while still shipping the pixels.",
+           text: "Cropping hides the cropped-away area; it does not delete it by default. Anyone who receives the file can drag the crop handles back out and reveal what you removed. If you cropped to hide something — a customer's house number in the background, a name badge, a screen with data on it — you must also run Compress Pictures with 'Delete cropped areas of pictures' checked. Otherwise you have concealed it visually while still shipping the pixels.",
          },
          {
            type: "tip",
@@ -649,8 +649,8 @@ export const wordModule3Lessons: Lesson[] = [
        blocks: [
          {
            type: "scenario",
-           role: "You are documenting the referral process at Lakeside Medical Associates.",
-           text: "The referral workflow has six steps and two decision points. Written as a paragraph, it takes four readings to follow. Drawn as six boxes with arrows and two diamonds, it takes about eight seconds — and new staff stop asking which form goes where.",
+           role: "You are documenting the new-job intake process at Harborline Builders.",
+           text: "The intake workflow has six steps and two decision points. Written as a paragraph, it takes four readings to follow. Drawn as six boxes with arrows and two diamonds, it takes about eight seconds — and new staff stop asking which form goes where.",
            task: "Use shapes to make a process visible instead of describing it.",
          },
          {
@@ -673,17 +673,17 @@ export const wordModule3Lessons: Lesson[] = [
              [
                "Rectangle",
                "A step or action",
-               "Verify insurance eligibility",
+               "Schedule the estimate visit",
              ],
              [
                "Diamond",
                "A decision with branches",
-               "Referral requires prior authorization?",
+               "Job requires a building permit?",
              ],
              [
                "Rounded rectangle / oval",
                "Start or end point",
-               "Referral received",
+               "Customer call received",
              ],
              [
                "Arrow",
@@ -693,7 +693,7 @@ export const wordModule3Lessons: Lesson[] = [
              [
                "Parallelogram",
                "Input or output — a document or form",
-               "Completed referral form",
+               "Signed estimate",
              ],
            ],
          },
@@ -1037,8 +1037,8 @@ export const wordModule3Lessons: Lesson[] = [
        blocks: [
          {
            type: "scenario",
-           role: "You are designing a patient information sheet at Lakeside Medical Associates.",
-           text: "The sheet needs a bordered box in the margin holding the after-hours number, visible no matter which paragraph a patient is reading. Ordinary paragraphs cannot do that — they sit in the flow and move as text is added above them.",
+           role: "You are designing a customer information sheet at Harborline Builders.",
+           text: "The sheet needs a bordered box in the margin holding the after-hours number, visible no matter which paragraph a customer is reading. Ordinary paragraphs cannot do that — they sit in the flow and move as text is added above them.",
            task: "Use a text box to place content precisely, and know when not to reach for one.",
          },
          {
@@ -1312,8 +1312,8 @@ export const wordModule3Lessons: Lesson[] = [
        blocks: [
          {
            type: "scenario",
-           role: "You are finishing the referral workflow diagram at Lakeside Medical Associates.",
-           text: "Six process boxes, positioned by dragging. On screen at 100% they look fine. Printed and pinned by the front desk, three of them are visibly two millimetres out of line, and the diagram reads as sloppy — which is what people then assume about the process it describes.",
+           role: "You are finishing the intake workflow diagram at Harborline Builders.",
+           text: "Six process boxes, positioned by dragging. On screen at 100% they look fine. Printed and pinned up in the office, three of them are visibly two millimetres out of line, and the diagram reads as sloppy — which is what people then assume about the process it describes.",
            task: "Use the alignment tools so the layout is actually correct rather than approximately correct.",
          },
          {

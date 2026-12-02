@@ -1,6 +1,6 @@
 import type { SimDefinition } from "@/types/sim";
 import type { OdActivity, OdItem } from "@/components/sim/apps/onedrive/types";
-import { baseItems, D, dlg, F, go, on, P, personal, work } from "./lakeside";
+import { baseItems, D, dlg, F, go, on, P, personal, work } from "./harborline";
 
 /* ---------------- Version history ---------------- */
 
@@ -28,10 +28,10 @@ function versionItems(): OdItem[] {
         version: "3.0",
         modified: "Today at 8:51 AM",
         modifiedBy: P.omar.email,
-        text: ["Phone Script - New Patients", "Hi, Lakeside.", "What do you want?"],
+        text: ["Phone Script - New Patients", "Hi, Harborline.", "What do you want?"],
         versions: [
-          { id: "ps2", label: "2.0", modified: "October 2 at 11:20 AM", by: "amorgan@lakesidemedical.example", size: "27 KB", text: ["Phone Script - New Patients", "Thank you for calling Lakeside Medical Associates. This is Alex. How can I help you?", "Ask for the caller's name, date of birth, and insurance."] },
-          { id: "ps1", label: "1.0", modified: "September 29 at 3:00 PM", by: "amorgan@lakesidemedical.example", size: "20 KB", text: ["Phone Script - New Patients", "Draft"] },
+          { id: "ps2", label: "2.0", modified: "October 2 at 11:20 AM", by: "amorgan@harborlinebuilders.example", size: "27 KB", text: ["Phone Script - New Patients", "Thank you for calling Harborline Builders. This is Alex. How can I help you?", "Ask for the caller's name, date of birth, and insurance."] },
+          { id: "ps1", label: "1.0", modified: "September 29 at 3:00 PM", by: "amorgan@harborlinebuilders.example", size: "20 KB", text: ["Phone Script - New Patients", "Draft"] },
         ],
       };
     if (i.id === "frontdesk-huddle")
@@ -42,8 +42,8 @@ function versionItems(): OdItem[] {
         modifiedBy: P.tasha.email,
         text: ["Daily Huddle Notes", "(notes deleted by mistake)"],
         versions: [
-          { id: "hn2", label: "2.0", modified: "Yesterday at 8:12 AM", by: "amorgan@lakesidemedical.example", size: "31 KB", text: ["Daily Huddle Notes", "Two providers out Friday afternoon. Move walk-ins to Dr. Shah.", "The fax line is fixed.", "Reminder: verify insurance at every visit."] },
-          { id: "hn1", label: "1.0", modified: "October 19 at 8:05 AM", by: "amorgan@lakesidemedical.example", size: "18 KB", text: ["Daily Huddle Notes"] },
+          { id: "hn2", label: "2.0", modified: "Yesterday at 8:12 AM", by: "amorgan@harborlinebuilders.example", size: "31 KB", text: ["Daily Huddle Notes", "Two providers out Friday afternoon. Move walk-ins to Priya Shah.", "The fax line is fixed.", "Reminder: verify insurance at every visit."] },
+          { id: "hn1", label: "1.0", modified: "October 19 at 8:05 AM", by: "amorgan@harborlinebuilders.example", size: "18 KB", text: ["Daily Huddle Notes"] },
         ],
       };
     return i;
@@ -83,7 +83,7 @@ export const onedriveModule4Sims: Record<string, SimDefinition[]> = {
       app: "onedrive",
       title: "Undo the overwrites with version history",
       scenario:
-        "Three files went wrong this morning at Lakeside: Kevin pasted October's shifts over the November schedule, the new-patient phone script was replaced with a rough draft, and the huddle notes were wiped. OneDrive kept the earlier versions.",
+        "Three files went wrong this morning at Harborline: Kevin pasted October's shifts over the November schedule, the new-patient phone script was replaced with a rough draft, and the huddle notes were wiped. OneDrive kept the earlier versions.",
       fileName: "OneDrive",
       minutes: 6,
       initial: work({ items: versionItems() }),

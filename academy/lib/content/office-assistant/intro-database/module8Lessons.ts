@@ -25,7 +25,7 @@ export const module8Lessons: Lesson[] = [
         blocks: [
           {
             type: "scenario",
-            role: "You support daily operations at Lakeside Medical Associates.",
+            role: "You support daily operations at Harborline Builders.",
             text: "Every morning the front desk performs the same nine steps: open the database, open the appointments form, filter to today, sort by time, and open the check-in form. Nine steps, five staff, every day. Two of them do it slightly differently, and one regularly forgets the filter and works from yesterday's list.",
             task: "Reduce a nine-step routine to one button, so it is both faster and impossible to do inconsistently.",
           },
@@ -127,7 +127,7 @@ export const module8Lessons: Lesson[] = [
         blocks: [
           {
             type: "scenario",
-            role: "You extend the practice database at Lakeside Medical Associates.",
+            role: "You extend the practice database at Harborline Builders.",
             text: "The manager wants a button that checks every supply item, finds those below their reorder level, builds a single order list grouped by vendor, and emails it. Macros can open forms and apply filters. They cannot loop through records making a decision about each one.",
             task: "Learn enough VBA to recognize when it is genuinely needed, and to write a simple procedure.",
           },

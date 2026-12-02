@@ -26,7 +26,7 @@ const SUPPLIES: [string, string, number, number, number][] = [
 const PRICE_LIST: [string, string, number][] = [
   ["McKesson", "Nitrile gloves (M)", 7.25],
   ["Medline Industries", "Exam table paper", 18.5],
-  ["Cardinal Health", "Specimen cups", 22.4],
+  ["Northside Lumber", "Specimen cups", 22.4],
   ["Staples Business", "Copy paper, case", 42.99],
   ["Medline Industries", "Sharps container", 11],
   ["Henry Schein", "Disinfecting wipes", 8.75],
@@ -36,7 +36,7 @@ const PRICE_LIST: [string, string, number][] = [
   ["Henry Schein", "Hand sanitizer 1 L", 12.6],
   ["Medline Industries", "Blood collection tubes", 6.5],
   ["Medline Industries", "Patient gowns", 26],
-  ["Cardinal Health", "Alcohol prep pads", 4.4],
+  ["Northside Lumber", "Alcohol prep pads", 4.4],
   ["Staples Business", "Toner cartridge", 89],
 ];
 
@@ -200,7 +200,7 @@ export const excelModule8Sims: Record<string, SimDefinition[]> = {
       app: "excel",
       title: "Add facts about the practice locations",
       scenario:
-        "For the facilities report you need the population of each city where Lakeside has a site, and a quick chart of visits by site. Linked data types and Analyze Data can do both, as long as you check what they return.",
+        "For the facilities report you need the population of each city where Harborline has a site, and a quick chart of visits by site. Linked data types and Analyze Data can do both, as long as you check what they return.",
       fileName: "Facilities Report.xlsx",
       minutes: 5,
       initial: {
@@ -210,7 +210,7 @@ export const excelModule8Sims: Record<string, SimDefinition[]> = {
             name: "Locations",
             colWidths: { A: 110, B: 96, C: 140 },
             cells: {
-              ...grid("A1", [["City", "Population", "Practice Site"], ["Albany", null, "Lakeside Capital Region"], ["Buffalo", null, "Lakeside Western NY"], ["Rochester", null, "Lakeside Finger Lakes"]], { header: true }),
+              ...grid("A1", [["City", "Population", "Practice Site"], ["Albany", null, "Harborline Capital Region"], ["Buffalo", null, "Harborline Western NY"], ["Rochester", null, "Harborline Finger Lakes"]], { header: true }),
               ...fmtOnly("B2:B4", { numFmt: "Comma", decimals: 0 }),
             },
           },
@@ -408,9 +408,9 @@ export const excelModule8Sims: Record<string, SimDefinition[]> = {
           steps: [{ action: { kind: "command", id: "qat.autosave" } }],
         },
         {
-          instruction: "Share the workbook with lena.ortiz@lakesidemedical.example as an editor.",
+          instruction: "Share the workbook with lena.ortiz@harborlinebuilders.example as an editor.",
           hint: "File tab › Share. Type her address, keep Can edit, and click Send.",
-          steps: [{ action: { kind: "dialog", id: "file.share", values: { email: "lena.ortiz@lakesidemedical.example", permission: "Can edit" } } }],
+          steps: [{ action: { kind: "dialog", id: "file.share", values: { email: "lena.ortiz@harborlinebuilders.example", permission: "Can edit" } } }],
         },
         {
           instruction: "Start a new Sheet View so your sorting and filtering stay private.",

@@ -1,5 +1,5 @@
 import type { SimDefinition } from "@/types/sim";
-import { cmd, doc, lakeside, select, typeAll } from "./lakeside";
+import { cmd, doc, harborline, select, typeAll } from "./harborline";
 
 /* Module 3: Teams and Channels */
 
@@ -13,7 +13,7 @@ export const teamsModule3Sims: Record<string, SimDefinition[]> = {
         "Maria invited you to help the Patient Experience Committee, a team working on ideas that make visits smoother. Join the team, introduce yourself in the right place, share an idea in the right channel, and keep a private question private.",
       fileName: "Microsoft Teams",
       minutes: 5,
-      initial: doc(lakeside()),
+      initial: doc(harborline()),
       tasks: [
         {
           instruction: "Join the team “Patient Experience Committee.”",
@@ -51,7 +51,7 @@ export const teamsModule3Sims: Record<string, SimDefinition[]> = {
         "Join the Patient Experience Committee and take part the way a good team member does: introduce yourself, share an idea in the right channel, and support someone else's idea. Print or save your results page when you finish.",
       fileName: "Microsoft Teams",
       minutes: 5,
-      initial: doc(lakeside()),
+      initial: doc(harborline()),
       tasks: [
         {
           instruction: "Join the team “Patient Experience Committee.”",
@@ -83,10 +83,10 @@ export const teamsModule3Sims: Record<string, SimDefinition[]> = {
       app: "teams",
       title: "Post, reply, and announce in channels",
       scenario:
-        "Today you share a fix with the front office, take some of Dr. Shah's reschedule calls, announce the flu shot clinic, and set notifications so you never miss a Scheduling post.",
+        "Today you share a fix with the front office, take some of Priya Shah's reschedule calls, announce the flu shot clinic, and set notifications so you never miss a Scheduling post.",
       fileName: "Microsoft Teams",
       minutes: 6,
-      initial: doc(lakeside({ start: { view: "chat", conv: "ch-fo-gen", tab: "posts" } })),
+      initial: doc(harborline({ start: { view: "chat", conv: "ch-fo-gen", tab: "posts" } })),
       tasks: [
         {
           instruction: "In the Front Office General channel, start a post with the subject “Printer fixed” and the message “The check-in label printer is working again. Luis replaced the roller.”",
@@ -94,7 +94,7 @@ export const teamsModule3Sims: Record<string, SimDefinition[]> = {
           steps: [typeAll("channel:ch-fo-gen", "Subject: Printer fixed\nThe check-in label printer is working again. Luis replaced the roller.", ["subject: printer fixed", "label printer"])],
         },
         {
-          instruction: "In the Scheduling channel, reply to Maria's post about Dr. Shah and @mention Omar Haddad: “@Omar Haddad I'll call the 2:30 and 3:00 patients.”",
+          instruction: "In the Scheduling channel, reply to Maria's post about Priya Shah and @mention Omar Haddad: “@Omar Haddad I'll call the 2:30 and 3:00 patients.”",
           hint: "Front Office › Scheduling. Under Maria's post, select Reply. Type @Om, pick Omar Haddad, type the rest, and press Enter.",
           steps: [typeAll("reply:m-s1", "@Omar Haddad I'll call the 2:30 and 3:00 patients.", ["@omar haddad", "2:30", "3:00"])],
         },
@@ -124,7 +124,7 @@ export const teamsModule3Sims: Record<string, SimDefinition[]> = {
         "Post an update, answer a teammate in the thread, announce an event, and set your channel notifications. Print or save your results page when you finish.",
       fileName: "Microsoft Teams",
       minutes: 6,
-      initial: doc(lakeside({ start: { view: "chat", conv: "ch-billing", tab: "posts" } })),
+      initial: doc(harborline({ start: { view: "chat", conv: "ch-billing", tab: "posts" } })),
       tasks: [
         {
           instruction: "In the Billing Questions channel, start a post with the subject “Card reader” and the message “The card reader at window 2 is offline. Use window 1 for copays today.”",
@@ -164,7 +164,7 @@ export const teamsModule3Sims: Record<string, SimDefinition[]> = {
         "The Scheduling channel's files are getting hard to find. Add the holiday schedule where the team can reach it, keep the intake packet at the top, copy a link for Maria, and add a Planner tab for the team's scheduling tasks.",
       fileName: "Microsoft Teams",
       minutes: 6,
-      initial: doc(lakeside({ start: { view: "chat", conv: "ch-sched", tab: "posts" } })),
+      initial: doc(harborline({ start: { view: "chat", conv: "ch-sched", tab: "posts" } })),
       tasks: [
         {
           instruction: "Open the Shared tab of the Scheduling channel.",
@@ -208,7 +208,7 @@ export const teamsModule3Sims: Record<string, SimDefinition[]> = {
         "Put the flu clinic flyer where the whole front office can find it, make it easy to share, and add a tab the billing team asked for. Print or save your results page when you finish.",
       fileName: "Microsoft Teams",
       minutes: 5,
-      initial: doc(lakeside({ start: { view: "chat", conv: "ch-fo-gen", tab: "posts" } })),
+      initial: doc(harborline({ start: { view: "chat", conv: "ch-fo-gen", tab: "posts" } })),
       tasks: [
         {
           instruction: "Upload “Flu Clinic Flyer.pdf” to the Shared tab of the Front Office General channel.",

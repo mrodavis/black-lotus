@@ -20,7 +20,7 @@ export const cloudModule4Lessons: Lesson[] = [
         blocks: [
           {
             type: "scenario",
-            role: "You work across two locations for Lakeside Medical Associates.",
+            role: "You work across two locations for Harborline Builders.",
             text: "You start a document at the main office, continue on a tablet between sites, and finish at the second location. With files on a local drive that means emailing yourself three times and losing track of which copy is current. With a SaaS application there is only ever one document.",
             task: "Use Google Workspace as a working example of everything the SaaS model implies.",
           },
@@ -108,7 +108,7 @@ export const cloudModule4Lessons: Lesson[] = [
         blocks: [
           {
             type: "scenario",
-            role: "You manage shared documents at Lakeside Medical Associates.",
+            role: "You manage shared documents at Harborline Builders.",
             text: "Eighteen months ago someone shared a folder as 'anyone with the link can edit' so a temporary contractor could deliver a file. The contractor left a year ago. The link still works, it has been forwarded twice, and the folder now contains staff records nobody thought about when the link was created.",
             task: "Treat every share as an access decision with a lifespan, not a one-off convenience.",
           },

@@ -30,7 +30,7 @@ export const powerpointModule5Lessons: Lesson[] = [
        blocks: [
          {
            type: "scenario",
-           role: "You build a training deck at Lakeside Medical Associates.",
+           role: "You build a training deck at Harborline Builders.",
            text: "You add a stock photo of smiling people in scrubs to every slide because the slides looked bare. None of the photos relate to what the slides say. They add nothing, they cost the audience a moment of attention each time, and the file is now 40 MB.",
            task: "Use images that carry information, and leave slides alone when they do not need one.",
          },
@@ -441,8 +441,8 @@ export const powerpointModule5Lessons: Lesson[] = [
          blocks: [
            {
              type: "scenario",
-             role: "You finish the orientation deck at Lakeside Medical Associates.",
-             text: "You widen a staff photo by dragging the right-hand handle to fill the space. Everyone in the photo is now noticeably stretched. The file is also 60 MB, because eleven phone photos are embedded at full resolution, and it bounces from the practice's email.",
+             role: "You finish the orientation deck at Harborline Builders.",
+             text: "You widen a staff photo by dragging the right-hand handle to fill the space. Everyone in the photo is now noticeably stretched. The file is also 60 MB, because eleven phone photos are embedded at full resolution, and it bounces from the company's email.",
              task: "Resize proportionally and compress deliberately.",
            },
            {
@@ -832,7 +832,7 @@ export const powerpointModule5Lessons: Lesson[] = [
        blocks: [
          {
            type: "scenario",
-           role: "You explain the referral workflow at Lakeside Medical Associates.",
+           role: "You explain the referral workflow at Harborline Builders.",
            text: "Described in bullets, the workflow takes three slides and still leaves people unsure where the decision point sits. Drawn as boxes, a diamond, and arrows, it fits on one slide and needs no explanation at all.",
            task: "Use shapes where the relationship between steps is the actual content.",
          },
@@ -1297,7 +1297,7 @@ export const powerpointModule5Lessons: Lesson[] = [
        blocks: [
          {
            type: "scenario",
-           role: "You finish the workflow diagram at Lakeside Medical Associates.",
+           role: "You finish the workflow diagram at Harborline Builders.",
            text: "Five boxes positioned by dragging. Projected at three meters wide, the small misalignments become very visible, and the diagram reads as careless — which is not a good impression for a document describing a clinical process.",
            task: "Use alignment and distribution so the layout is exact, then group it so it stays that way.",
          },

@@ -1,5 +1,5 @@
 import type { SimDefinition } from "@/types/sim";
-import { baseItems, D, F, go, on, openFile, P, work } from "./lakeside";
+import { baseItems, D, F, go, on, openFile, P, work } from "./harborline";
 
 export const onedriveModule3Sims: Record<string, SimDefinition[]> = {
   "module-3::sharing-with-the-right-permission": [
@@ -8,7 +8,7 @@ export const onedriveModule3Sims: Record<string, SimDefinition[]> = {
       app: "onedrive",
       title: "Share each file with the right permission",
       scenario:
-        "Four requests came in before lunch at Lakeside: Maria wants to edit the flu clinic flyer, Kevin needs to read the staff schedule, the whole office needs the phone list, Tasha should review the new-patient phone script, and a community partner wants the public flyer for their website.",
+        "Four requests came in before lunch at Harborline: Maria wants to edit the flu clinic flyer, Kevin needs to read the staff schedule, the whole office needs the phone list, Tasha should review the new-patient phone script, and a community partner wants the public flyer for their website.",
       fileName: "OneDrive",
       minutes: 7,
       initial: work({
@@ -26,8 +26,8 @@ export const onedriveModule3Sims: Record<string, SimDefinition[]> = {
           steps: [on("root-schedule", "od.share", { people: P.kevin.email, permission: "Can view" }, "Share Staff Schedule - November.xlsx.")],
         },
         {
-          instruction: "Copy a link to “Office Phone List.docx” that works for people in Lakeside Medical Associates and only lets them view.",
-          hint: "Select Office Phone List.docx › Copy link (or Share). Select the gear for Link settings, choose People in Lakeside Medical Associates, set the permission to Can view, select Apply, then Copy.",
+          instruction: "Copy a link to “Office Phone List.docx” that works for people in Harborline Builders and only lets them view.",
+          hint: "Select Office Phone List.docx › Copy link (or Share). Select the gear for Link settings, choose People in Harborline Builders, set the permission to Can view, select Apply, then Copy.",
           steps: [on("root-phones", "od.link", { scope: "Organization", permission: "Can view" }, "Copy a link to Office Phone List.docx.")],
         },
         {
@@ -47,7 +47,7 @@ export const onedriveModule3Sims: Record<string, SimDefinition[]> = {
       app: "onedrive",
       title: "Share patient information the safe way",
       scenario:
-        "Riverside Imaging's scheduler needs to read a patient's referral packet, and Dr. Shah needs to finish the referral letter. While you are in the Referrals folder, you notice someone shared a lab results summary with an Anyone link. Fix it and share everything with named people only.",
+        "Riverside Imaging's scheduler needs to read a patient's referral packet, and Priya Shah needs to finish the referral letter. While you are in the Referrals folder, you notice someone shared a lab results summary with an Anyone link. Fix it and share everything with named people only.",
       fileName: "OneDrive",
       minutes: 6,
       initial: work({
@@ -67,8 +67,8 @@ export const onedriveModule3Sims: Record<string, SimDefinition[]> = {
           steps: [on("ref-packet", "od.share", { people: P.riverside.email, permission: "Can view" }, "Share Referral Packet - Patient 10482.pdf.")],
         },
         {
-          instruction: "Share “Referral Letter - Patient 10482.docx” with Dr. Priya Shah so she can edit it.",
-          hint: "Select the referral letter › Share. Add Dr. Priya Shah, keep Can edit, then Send.",
+          instruction: "Share “Referral Letter - Patient 10482.docx” with Priya Shah so she can edit it.",
+          hint: "Select the referral letter › Share. Add Priya Shah, keep Can edit, then Send.",
           steps: [on("ref-letter", "od.share", { people: P.shah.email, permission: "Can edit" }, "Share Referral Letter - Patient 10482.docx.")],
         },
         {
@@ -77,8 +77,8 @@ export const onedriveModule3Sims: Record<string, SimDefinition[]> = {
           steps: [on("ref-labs", "od.removeLink", { link: "l-anyone" }, "Open Manage access for the lab results summary.")],
         },
         {
-          instruction: "Copy a view-only link to the lab results summary that works only for Dr. Priya Shah.",
-          hint: "Select the lab results summary › Share. Type Dr. Priya Shah in the box (don't select Send). Select the gear, choose People you choose, set Can view, Apply, then Copy.",
+          instruction: "Copy a view-only link to the lab results summary that works only for Priya Shah.",
+          hint: "Select the lab results summary › Share. Type Priya Shah in the box (don't select Send). Select the gear, choose People you choose, set Can view, Apply, then Copy.",
           steps: [on("ref-labs", "od.link", { scope: "People you choose", permission: "Can view", people: P.shah.email }, "Copy a link to Lab Results Summary - Patient 20931.pdf.")],
         },
       ],

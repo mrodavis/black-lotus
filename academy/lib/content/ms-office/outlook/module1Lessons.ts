@@ -25,7 +25,7 @@ export const outlookModule1Lessons: Lesson[] = [
         blocks: [
           {
             type: "scenario",
-            role: "You are the new front desk coordinator at Lakeside Medical Associates.",
+            role: "You are the new front desk coordinator at Harborline Builders.",
             text: "On your first morning, Denise Carter, the office manager, emails you the front desk training binder. Every screenshot in it shows a File tab. Your desk computer shows no File tab at all, just Home, View and Help, and a switch at the top that says New Outlook. That evening you check the same mailbox in a web browser at home, and it looks almost like your desk computer. Same messages, three different windows.",
             task: "Figure out which Outlook you are looking at, so you know which set of instructions to follow.",
           },
@@ -230,7 +230,7 @@ export const outlookModule1Lessons: Lesson[] = [
           "Open Outlook on a computer you use (a school computer is fine), or sign in to Outlook on the web with your school account. If you can't open Outlook at all, use the practice simulation in this lesson.",
           "Decide which version it is. Write down the two clues you used (for example, the Settings gear and the Ribbon tabs).",
           "Find where the version details are (Settings › General › About Outlook in new Outlook, or File › Office Account in classic Outlook) and write down what you see. Do not include your email address.",
-          "Write three or four sentences to a new Lakeside coworker explaining how to tell new Outlook from classic Outlook, and why it matters when they follow help articles.",
+          "Write three or four sentences to a new Harborline coworker explaining how to tell new Outlook from classic Outlook, and why it matters when they follow help articles.",
         ],
       },
       {
@@ -262,7 +262,7 @@ export const outlookModule1Lessons: Lesson[] = [
         blocks: [
           {
             type: "scenario",
-            role: "You share the front desk computer at Lakeside Medical Associates.",
+            role: "You share the front desk computer at Harborline Builders.",
             text: "Omar works the early shift and likes the reading pane at the bottom and the folder list hidden. When you sit down at 10:00, the window looks nothing like yours, a patient is waiting, and you can't find the Junk Email folder.",
             task: "Learn what each part of the window is for, so you can put it back the way you work in a few clicks.",
           },
@@ -387,7 +387,7 @@ export const outlookModule1Lessons: Lesson[] = [
     challenge: [
       {
         type: "paragraph",
-        text: "Write a one-page \"map\" of the Outlook window for a new Lakeside front desk worker.",
+        text: "Write a one-page \"map\" of the Outlook window for a new Harborline front desk worker.",
       },
       {
         type: "list",
@@ -428,7 +428,7 @@ export const outlookModule1Lessons: Lesson[] = [
         blocks: [
           {
             type: "scenario",
-            role: "You are covering the Lakeside front desk inbox this week.",
+            role: "You are covering the Harborline front desk inbox this week.",
             text: "Denise's rule is simple: the Inbox holds only messages that still need action. On Monday morning there are a referral confirmation, a handout to print, two newsletters, a fridge temperature log the practice must keep, and an IT notice that is already out of date.",
             task: "Read each message once and decide right away: act, keep, or let it go.",
           },
@@ -458,7 +458,7 @@ export const outlookModule1Lessons: Lesson[] = [
               { id: "go", label: "Let go: Delete" },
             ],
             items: [
-              { id: "a1", text: "Dr. Patel asks you to print 50 flu clinic handouts for Saturday", bucket: "act" },
+              { id: "a1", text: "Raj Patel asks you to print 50 flu clinic handouts for Saturday", bucket: "act" },
               { id: "a2", text: "October vaccine fridge temperature log (practice must keep it)", bucket: "keep" },
               { id: "a3", text: "IT notice about badge readers that were replaced last week", bucket: "go" },
               { id: "a4", text: "Imaging center asks you to confirm you received a referral", bucket: "act" },
@@ -523,7 +523,7 @@ export const outlookModule1Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "In a medical office, email about appointments, claims and referrals can be part of the practice's records. Never empty Deleted Items or delete groups of messages to make room without checking your practice's retention policy with your supervisor.",
+            text: "In a medical office, email about appointments, claims and referrals can be part of the company's records. Never empty Deleted Items or delete groups of messages to make room without checking your practice's retention policy with your supervisor.",
           },
         ],
       },

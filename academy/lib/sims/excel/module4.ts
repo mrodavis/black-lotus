@@ -39,7 +39,7 @@ export const excelModule4Sims: Record<string, SimDefinition[]> = {
       app: "excel",
       title: "Calculate the supply invoice correctly",
       scenario:
-        "You are finishing a supply invoice for Lakeside Medical Associates. Excel multiplies before it adds, so every formula below the line items needs parentheses in the right place.",
+        "You are finishing a supply invoice for Harborline Builders. Excel multiplies before it adds, so every formula below the line items needs parentheses in the right place.",
       fileName: "Supply Invoice.xlsx",
       minutes: 5,
       initial: {
@@ -49,7 +49,7 @@ export const excelModule4Sims: Record<string, SimDefinition[]> = {
             name: "Invoice",
             colWidths: { A: 250, B: 48, C: 80, D: 96 },
             cells: {
-              A1: { v: "Lakeside Medical Associates - Supply Invoice", fmt: TITLE },
+              A1: { v: "Harborline Builders - Supply Invoice", fmt: TITLE },
               ...grid(
                 "A2",
                 [
@@ -313,7 +313,7 @@ export const excelModule4Sims: Record<string, SimDefinition[]> = {
       app: "excel",
       title: "Summarize the skills check scores",
       scenario:
-        "You track competency scores for the medical assistants at Lakeside. Build each person's average, then the lowest, median and highest score for every skill.",
+        "You track competency scores for the medical assistants at Harborline. Build each person's average, then the lowest, median and highest score for every skill.",
       fileName: "MA Skills Check.xlsx",
       minutes: 6,
       initial: {

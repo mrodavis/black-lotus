@@ -14,7 +14,7 @@ export const module1Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "It is your first morning at Lakeside Medical Associates and your supervisor asks you to move a patient file from the slow old computer at the front desk to the new workstation. The IT vendor is on the phone asking whether the old machine has an SSD or HDD and how much RAM it has. You need to be able to answer those questions, check the settings, and get the job done. This lesson gives you the foundational vocabulary and knowledge to do exactly that.",
+            text: "It is your first morning at Harborline Builders and your supervisor asks you to move a patient file from the slow old computer at the front desk to the new workstation. The IT vendor is on the phone asking whether the old machine has an SSD or HDD and how much RAM it has. You need to be able to answer those questions, check the settings, and get the job done. This lesson gives you the foundational vocabulary and knowledge to do exactly that.",
           },
         ],
       },
@@ -28,7 +28,7 @@ export const module1Lessons: Lesson[] = [
           {
             type: "list",
             items: [
-              "The CPU (Central Processing Unit) is the brain of the computer — it executes every instruction, calculation, and operation the computer performs. A faster CPU means programs open more quickly, files save faster, and the computer handles multiple tasks without slowing down. At Lakeside Medical Associates, a computer with a modern multi-core CPU can run the electronic health records system, Outlook, and Word simultaneously without freezing.",
+              "The CPU (Central Processing Unit) is the brain of the computer — it executes every instruction, calculation, and operation the computer performs. A faster CPU means programs open more quickly, files save faster, and the computer handles multiple tasks without slowing down. At Harborline Builders, a computer with a modern multi-core CPU can run the electronic health records system, Outlook, and Word simultaneously without freezing.",
               "RAM (Random Access Memory) is the computer's short-term working memory — it holds the data and programs that are currently in use. More RAM means you can have more programs and browser tabs open at once without the computer slowing down. Windows 11 requires at least 4 GB of RAM, but an office workstation that runs EHR software, email, and productivity tools at the same time works better with 8 GB, and 16 GB is comfortable.",
               "Storage is where your files, programs, and operating system live permanently — even when the computer is off. There are two main types: HDDs (Hard Disk Drives) which are older and slower but less expensive, and SSDs (Solid State Drives) which are significantly faster, more durable, and now the standard in modern workstations. To find out which kind your computer has, open Task Manager › Performance › Disk 0 (C:): the drive type (SSD or HDD) appears under its name.",
               "The motherboard is the main circuit board that connects all components — CPU, RAM, storage, and expansion cards all plug into the motherboard. You will rarely interact with the motherboard directly, but understanding it exists helps you understand why upgrading one component sometimes requires upgrading others.",
@@ -114,7 +114,7 @@ export const module1Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "Do not open a desktop computer case or attempt to install hardware unless you are specifically authorized to do so by IT. At Lakeside Medical Associates, unauthorized modifications to workstations can void warranties, create security vulnerabilities, and violate compliance requirements. If you believe hardware is failing, document the symptoms (what is happening, when it started, what changed recently) and report them to IT or your supervisor. Your role is to recognize and communicate hardware issues — not to repair them independently.",
+            text: "Do not open a desktop computer case or attempt to install hardware unless you are specifically authorized to do so by IT. At Harborline Builders, unauthorized modifications to workstations can void warranties, create security vulnerabilities, and violate compliance requirements. If you believe hardware is failing, document the symptoms (what is happening, when it started, what changed recently) and report them to IT or your supervisor. Your role is to recognize and communicate hardware issues — not to repair them independently.",
           },
         ],
       },
@@ -185,7 +185,7 @@ export const module1Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "A new front desk staff member at Lakeside Medical Associates has never used Windows before — they have only used phones and tablets. On their first day, they cannot find the EHR application, do not know how to switch between the patient record and their email, and accidentally close a document without saving it. Learning to navigate Windows fluently is not optional for office work — it is the foundation everything else is built on.",
+            text: "A new front desk staff member at Harborline Builders has never used Windows before — they have only used phones and tablets. On their first day, they cannot find the EHR application, do not know how to switch between the patient record and their email, and accidentally close a document without saving it. Learning to navigate Windows fluently is not optional for office work — it is the foundation everything else is built on.",
           },
         ],
       },
@@ -201,7 +201,7 @@ export const module1Lessons: Lesson[] = [
             items: [
               "The desktop is the main work surface — it can hold shortcuts (icons) to programs and files you access frequently. In an office setting, your desktop should be organized: keep only the icons you use daily (EHR system, Word, Outlook) and avoid cluttering it with dozens of unrelated shortcuts, which makes it harder to find what you need quickly.",
               "The Start menu (select the Start button, the Windows logo on the taskbar, or press the Windows key) is the central launcher for all programs on your computer. In Windows 11 the taskbar is centered by default, so Start sits at the left of the centered icons rather than in the screen's corner. You can click any pinned app to open it immediately, or type the name of any program in the search box at the top to find it instantly. Knowing that you can type to search is the most important shortcut in the Start menu — it is faster than scrolling through an alphabetical list.",
-              "Pinning programs to the Start menu or taskbar is the most efficient way to access frequently used applications — search for the app (or find it in Start), right-click it, and choose Pin to Start or Pin to taskbar (in the All apps list, Pin to taskbar is under More). If the app is already open, right-click its taskbar button and select Pin to taskbar. To remove it later, right-click the pinned button and select Unpin from taskbar. At Lakeside Medical Associates, you should pin at minimum: your EHR software, Outlook, Word, and File Explorer. This saves you from searching for them dozens of times per day.",
+              "Pinning programs to the Start menu or taskbar is the most efficient way to access frequently used applications — search for the app (or find it in Start), right-click it, and choose Pin to Start or Pin to taskbar (in the All apps list, Pin to taskbar is under More). If the app is already open, right-click its taskbar button and select Pin to taskbar. To remove it later, right-click the pinned button and select Unpin from taskbar. At Harborline Builders, you should pin at minimum: your EHR software, Outlook, Word, and File Explorer. This saves you from searching for them dozens of times per day.",
               "The Search bar on the taskbar (or Windows key + S) searches your entire computer — installed programs, files, settings, and the web — simultaneously. If you cannot find something, search for it. Typing 'printer' opens printer settings. Typing 'sound' opens sound settings. This is faster than navigating through the Settings menu for most tasks.",
             ],
           },
@@ -235,7 +235,7 @@ export const module1Lessons: Lesson[] = [
           {
             type: "list",
             items: [
-              "The left panel (Navigation pane) shows your computer's folder structure — Home is at the top (its Quick access section shows your pinned folders, such as Desktop, Documents, and Downloads), followed by OneDrive, This PC (your local drives), and any mapped network drives. At Lakeside Medical Associates, the shared network drive for patient documents appears here as a mapped drive with a drive letter (like Z: or P:).",
+              "The left panel (Navigation pane) shows your computer's folder structure — Home is at the top (its Quick access section shows your pinned folders, such as Desktop, Documents, and Downloads), followed by OneDrive, This PC (your local drives), and any mapped network drives. At Harborline Builders, the shared network drive for patient documents appears here as a mapped drive with a drive letter (like Z: or P:).",
               "The right panel shows the contents of whatever folder is selected in the left panel — files and subfolders appear here. You can change the view (icons, list, or details) with View on the command bar at the top of the window. The Details view (showing file name, date modified, type, and size in columns) is the most useful view for office file management because it shows the information you need to identify the right file quickly.",
               "The address bar at the top of File Explorer shows your current location in the folder hierarchy — for example: 'This PC > Documents > Patient Files > 2025.' You can click any segment of the address bar to jump directly to that folder, or type a new path and press Enter to navigate there directly.",
               "Back and Forward buttons (left arrows at the top) work just like a web browser — press Back to return to the previous folder you were viewing. This is useful when you navigate deep into a folder structure and need to return without clicking through the left panel again.",
@@ -265,7 +265,7 @@ export const module1Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "At Lakeside Medical Associates, the network drive contains patient records protected by HIPAA. Browsing folders that contain patient data as a matter of curiosity — rather than for a specific work task — is a potential HIPAA violation even if you do not open any files. Access only the folders your role requires. If you accidentally navigate into a restricted folder, close it immediately and note the incident in case it needs to be reported. Your access to the network drive is logged, and IT can see which folders were opened and by whom.",
+            text: "At Harborline Builders, the network drive contains patient records protected by HIPAA. Browsing folders that contain patient data as a matter of curiosity — rather than for a specific work task — is a potential HIPAA violation even if you do not open any files. Access only the folders your role requires. If you accidentally navigate into a restricted folder, close it immediately and note the incident in case it needs to be reported. Your access to the network drive is logged, and IT can see which folders were opened and by whom.",
           },
         ],
       },
@@ -311,14 +311,14 @@ export const module1Lessons: Lesson[] = [
         items: [
           "Open four programs at the same time (Outlook, Word, a web browser, and File Explorer). Switch between them with Alt+Tab until you have visited each window. Then snap two windows side by side (for example, File Explorer on the left and Word on the right) and note how your workspace changes.",
           "Use search on the taskbar (or Windows logo key + S) to find and open Printers & scanners. Open the printer marked Default to confirm which one it is, then close Settings. You will do this often when troubleshooting print jobs.",
-          "In File Explorer, open your Documents folder and create a new folder named \"Lakeside Medical - Practice Files\".",
+          "In File Explorer, open your Documents folder and create a new folder named \"Harborline Builders - Practice Files\".",
           "Pin three programs you use often to the taskbar (Notepad, Calculator, and Snipping Tool in the Challenge Lab). Right-click each pinned taskbar button and confirm that the menu now offers Unpin from taskbar.",
         ],
       },
       {
         type: "callout",
         variant: "success",
-        text: "Deliverable: Submit your Challenge Lab results page (enter your name on the lab's finish screen and select Print or save results) or, if you used your own computer, a screenshot of the \"Lakeside Medical - Practice Files\" folder in File Explorer. Include a short written note (2 to 3 sentences) describing one keyboard shortcut you practiced and how it will change how you work. Submit it to your instructor or course folder.",
+        text: "Deliverable: Submit your Challenge Lab results page (enter your name on the lab's finish screen and select Print or save results) or, if you used your own computer, a screenshot of the \"Harborline Builders - Practice Files\" folder in File Explorer. Include a short written note (2 to 3 sentences) describing one keyboard shortcut you practiced and how it will change how you work. Submit it to your instructor or course folder.",
       },
     ],
   },
@@ -336,7 +336,7 @@ export const module1Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "Lakeside Medical Associates has just subscribed to a new scheduling software. Your supervisor asks you to install it on your workstation, uninstall the old version first, and confirm the new version works before the end of the morning. An hour later, Word stops responding in the middle of an important document. You need to handle both situations calmly and competently — that is exactly what this lesson prepares you for.",
+            text: "Harborline Builders has just subscribed to a new scheduling software. Your supervisor asks you to install it on your workstation, uninstall the old version first, and confirm the new version works before the end of the morning. An hour later, Word stops responding in the middle of an important document. You need to handle both situations calmly and competently — that is exactly what this lesson prepares you for.",
           },
         ],
       },
@@ -370,7 +370,7 @@ export const module1Lessons: Lesson[] = [
             items: [
               "Windows Update (Settings > Windows Update) downloads and installs security patches, feature updates, and driver updates for Windows itself. In a managed office environment, IT usually controls when Windows Updates are installed to minimize disruption. If you see a pending update notification, check with your supervisor before restarting, because a restart might interrupt a long-running clinical process.",
               "Application updates should be installed promptly when they include security fixes. Many apps, including Microsoft 365 apps and web browsers such as Edge and Chrome, download their updates in the background and finish installing when you close and reopen them. When an app asks you to restart it to finish updating, do so at a natural break in your work.",
-              "Restart counts as maintenance — many updates do not fully apply until the computer is restarted. At Lakeside Medical Associates, restart your workstation at the start or end of each shift rather than leaving it on indefinitely. A computer that has not been restarted in weeks may have pending updates causing performance issues.",
+              "Restart counts as maintenance — many updates do not fully apply until the computer is restarted. At Harborline Builders, restart your workstation at the start or end of each shift rather than leaving it on indefinitely. A computer that has not been restarted in weeks may have pending updates causing performance issues.",
             ],
           },
         ],
@@ -413,7 +413,7 @@ export const module1Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "At Lakeside Medical Associates, you should only install software that has been approved by IT or your supervisor. Installing unauthorized software — even seemingly harmless utilities or browser extensions — can introduce malware, conflict with clinical software, or violate the practice's IT security policy. If you think a program would make your job easier, propose it to your supervisor or IT department rather than installing it on your own. The same applies to browser extensions: ask before adding them to a work computer.",
+            text: "At Harborline Builders, you should only install software that has been approved by IT or your supervisor. Installing unauthorized software — even seemingly harmless utilities or browser extensions — can introduce malware, conflict with clinical software, or violate the company's IT security policy. If you think a program would make your job easier, propose it to your supervisor or IT department rather than installing it on your own. The same applies to browser extensions: ask before adding them to a work computer.",
           },
         ],
       },
@@ -484,7 +484,7 @@ export const module1Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "A colleague at Lakeside Medical Associates is having trouble reading the small text on the clinic's billing software. Another staff member cannot hear the hold music when transferring patients. A third has a workstation that has not been updated in months. You know where to find display settings, sound settings, and Windows Update — and you help all three in under 10 minutes. That is the value of knowing your way around Windows Settings.",
+            text: "A colleague at Harborline Builders is having trouble reading the small text on the clinic's billing software. Another staff member cannot hear the hold music when transferring patients. A third has a workstation that has not been updated in months. You know where to find display settings, sound settings, and Windows Update — and you help all three in under 10 minutes. That is the value of knowing your way around Windows Settings.",
           },
         ],
       },
@@ -549,7 +549,7 @@ export const module1Lessons: Lesson[] = [
           {
             type: "list",
             items: [
-              "Security updates are released by Microsoft on the second Tuesday of every month (called Patch Tuesday) and address newly discovered vulnerabilities that attackers could exploit. A computer that is months or years behind on updates has known, documented vulnerabilities that hackers actively target. At Lakeside Medical Associates, unpatched computers are a liability to patient data security.",
+              "Security updates are released by Microsoft on the second Tuesday of every month (called Patch Tuesday) and address newly discovered vulnerabilities that attackers could exploit. A computer that is months or years behind on updates has known, documented vulnerabilities that hackers actively target. At Harborline Builders, unpatched computers are a liability to patient data security.",
               "Feature updates (new versions of Windows 11, typically released once per year) add new features. These take longer to install than security patches and may require a restart. In a managed IT environment, IT usually tests and schedules feature updates — do not install them independently if your office has an IT policy, as they can temporarily disrupt workflow.",
               "To check for and install updates: Settings > Windows Update > Check for updates. If updates are found, select Download & install. When updates require a restart, select Schedule the restart and pick a time outside clinic hours — never force a restart mid-shift without completing and saving your current work.",
               "Updates should not stay paused — on the Windows Update page, Pause updates stops updates for a set period, and when the pause limit is reached Windows makes you install the latest updates before you can pause again. If updates are paused or managed on your workstation, ask your IT department why; it may be an intentional policy.",

@@ -163,7 +163,7 @@ export const accessDialogs: Record<string, DialogDef> = {
     title: "Print",
     width: 420,
     fields: [
-      { type: "select", key: "printer", label: "Printer Name:", options: ["BEOC-Lab-Printer on 14BP", "Microsoft Print to PDF", "Front Desk HP LaserJet"] },
+      { type: "select", key: "printer", label: "Printer Name:", options: ["Academy-Lab-Printer", "Microsoft Print to PDF", "Office HP LaserJet"] },
       { type: "radio", key: "range", label: "Print Range", options: ["All", "Pages", "Selected Record(s)"], default: "All" },
       { type: "number", key: "copies", label: "Number of Copies:", default: 1, min: 1, max: 99 },
     ],

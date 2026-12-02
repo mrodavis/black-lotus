@@ -26,7 +26,7 @@ export const module10Lessons: Lesson[] = [
         blocks: [
           {
             type: "scenario",
-            role: "You are asked to evaluate software at Lakeside Medical Associates.",
+            role: "You are asked to evaluate software at Harborline Builders.",
             text: "A vendor demonstrates a scheduling app. It looks excellent. Before the practice commits, someone needs to ask where the data is stored, who supports it, what happens when the vendor is acquired, and whether it will still work after the next operating system update. Nobody at the practice currently asks those questions.",
             task: "Understand how software is built and maintained well enough to evaluate it responsibly.",
           },
@@ -195,8 +195,8 @@ export const module10Lessons: Lesson[] = [
         blocks: [
           {
             type: "scenario",
-            role: "You manage office technology at Lakeside Medical Associates.",
-            text: "The practice installs a smart thermostat, two network cameras, a connected refrigerator monitoring vaccine temperatures, and a smart doorbell. Each solves a real problem. Each is also a small computer on the practice's network, running software that may never be updated, sitting on the same network as the systems holding patient records.",
+            role: "You manage office technology at Harborline Builders.",
+            text: "The practice installs a smart thermostat, two network cameras, a connected refrigerator monitoring vaccine temperatures, and a smart doorbell. Each solves a real problem. Each is also a small computer on the company's network, running software that may never be updated, sitting on the same network as the systems holding patient records.",
             task: "Understand what these devices are, so their benefits can be gained without opening the network.",
           },
           {
@@ -346,7 +346,7 @@ export const module10Lessons: Lesson[] = [
         blocks: [
           {
             type: "scenario",
-            role: "Lakeside Medical Associates is opening a second location.",
+            role: "Harborline Builders is opening a second location.",
             text: "The new office needs eight workstations, two printers, wireless for staff, wireless for patients in the waiting room, four IoT devices, and a connection to the main office's systems. The vendor quote is one router, one switch, and a single wireless network for everyone. That design would put a patient's phone on the same network as the workstation holding patient records.",
             task: "Design a network where the pieces are separated according to what they are trusted with.",
           },
@@ -414,7 +414,7 @@ export const module10Lessons: Lesson[] = [
               },
               {
                 move: "Give the guest network internet access only, with no route to any internal segment.",
-                why: "Waiting-room patients need the internet, not the practice's systems. Guest isolation is a standard router feature and takes minutes to enable — and skipping it is one of the most common small-office mistakes.",
+                why: "Waiting-room patients need the internet, not the company's systems. Guest isolation is a standard router feature and takes minutes to enable — and skipping it is one of the most common small-office mistakes.",
               },
               {
                 move: "Connect the two offices with a VPN over the internet.",
@@ -469,7 +469,7 @@ export const module10Lessons: Lesson[] = [
               "To give clinical systems more bandwidth during busy periods",
               "So that a compromised patient device cannot reach systems holding patient records",
               "Because wireless and wired devices cannot share a network",
-              "To reduce the practice's internet service cost",
+              "To reduce the company's internet service cost",
             ],
             correctIndex: 1,
             explanation:

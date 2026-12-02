@@ -128,14 +128,14 @@ export const wordModule8Sims: Record<string, SimDefinition[]> = {
           steps: [{ action: { kind: "command", id: "qat.autosave" } }],
         },
         {
-          instruction: "Share the form with Tasha Morales, tmorales@lakesidemedical.example, so she can edit it with you.",
+          instruction: "Share the form with Tasha Morales, tmorales@harborlinebuilders.example, so she can edit it with you.",
           hint: "File tab › Share › type the address › Permission: Can edit › Send.",
-          steps: [{ action: { kind: "dialog", id: "file.share", values: { email: "tmorales@lakesidemedical.example", permission: "Can edit" } } }],
+          steps: [{ action: { kind: "dialog", id: "file.share", values: { email: "tmorales@harborlinebuilders.example", permission: "Can edit" } } }],
         },
         {
-          instruction: "Share the form with the billing supervisor, kpatel@lakesidemedical.example, who only needs to read it.",
+          instruction: "Share the form with the billing supervisor, kpatel@harborlinebuilders.example, who only needs to read it.",
           hint: "File tab › Share › type the address › Permission: Can view › Send.",
-          steps: [{ action: { kind: "dialog", id: "file.share", values: { email: "kpatel@lakesidemedical.example", permission: "Can view" } } }],
+          steps: [{ action: { kind: "dialog", id: "file.share", values: { email: "kpatel@harborlinebuilders.example", permission: "Can view" } } }],
         },
         {
           instruction: "Reply to Tasha's comment about allergies with “Good idea. I added the checkbox below the allergy line.”",
@@ -174,7 +174,7 @@ export const wordModule8Sims: Record<string, SimDefinition[]> = {
       app: "word",
       title: "Cite the sources behind the blood pressure handout",
       scenario:
-        "You are finishing a patient education handout on high blood pressure at Lakeside Medical Associates. You already found and checked two sources in a web browser; now record them with Word's References tools so every claim can be traced. Source Manager also remembers sources from your earlier documents, including one that does not belong in patient material.",
+        "You are finishing a patient education handout on high blood pressure at Harborline Builders. You already found and checked two sources in a web browser; now record them with Word's References tools so every claim can be traced. Source Manager also remembers sources from your earlier documents, including one that does not belong in patient material.",
       fileName: "Understanding High Blood Pressure.docx",
       minutes: 6,
       initial: ({
@@ -201,14 +201,14 @@ export const wordModule8Sims: Record<string, SimDefinition[]> = {
           steps: [{ action: { kind: "command", id: "references.citationStyle", value: "APA" } }],
         },
         {
-          instruction: "After the sentence that begins “For most adults”, cite a new Web site source: Author “Northshore Heart Health Council”, Title “Know Your Blood Pressure Numbers”, Year “2025”.",
+          instruction: "After the sentence that begins “For most adults”, cite a new Web site source: Author “Northshore Realty Council”, Title “Know Your Blood Pressure Numbers”, Year “2025”.",
           hint: "Click the sentence that begins “For most adults”. References tab › Insert Citation › Add New Source. Type of Source: Web site, then fill in Author, Title and Year and click OK.",
           steps: [
             {
               action: {
                 kind: "dialog",
                 id: "createSource",
-                values: { type: "Web site", author: "Northshore Heart Health Council", title: "Know Your Blood Pressure Numbers", year: "2025" },
+                values: { type: "Web site", author: "Northshore Realty Council", title: "Know Your Blood Pressure Numbers", year: "2025" },
               },
               requires: { selection: ["p5.r1", "p5"] },
               selectHint: "Click the sentence that begins “For most adults” first, so the citation goes after it.",
@@ -344,7 +344,7 @@ export const wordModule8Sims: Record<string, SimDefinition[]> = {
         paragraphs: [
           { id: "p1", style: "Title", text: "New Patient Handbook" },
           { id: "p2", style: "Heading 1", text: "Welcome" },
-          { id: "p3", text: "Welcome to Lakeside Medical Associates. Check in at the front desk when you arrive; the check-in window is on your left as you enter." },
+          { id: "p3", text: "Welcome to Harborline Builders. Check in at the front desk when you arrive; the check-in window is on your left as you enter." },
           { id: "img1", kind: "image", object: { label: "clinic-front-desk.jpg", glyph: "🏥", wrap: "inline", width: 45 } },
           { id: "p4", style: "Heading 1", text: "When We Are Busiest" },
           {
@@ -379,7 +379,7 @@ export const wordModule8Sims: Record<string, SimDefinition[]> = {
             },
           },
           { id: "p6", style: "Heading 1", text: "More Information" },
-          { id: "p7", runs: [{ text: "Getting here: " }, { id: "r1", text: "click here", link: "https://www.lakesidemedical.example/directions" }] },
+          { id: "p7", runs: [{ text: "Getting here: " }, { id: "r1", text: "click here", link: "https://www.harborlinebuilders.example/directions" }] },
         ],
       },
       tasks: [
@@ -389,11 +389,11 @@ export const wordModule8Sims: Record<string, SimDefinition[]> = {
           steps: [{ action: { kind: "command", id: "review.accessibility" }, alt: [{ kind: "command", id: "file.inspect", value: "Check Accessibility" }] }],
         },
         {
-          instruction: "Add the alt text “Front desk at Lakeside Medical Associates, with the check-in window on the left” to the front desk photo.",
+          instruction: "Add the alt text “Front desk at Harborline Builders, with the check-in window on the left” to the front desk photo.",
           hint: "Right-click the photo › Edit Alt Text… (or Picture Format tab › Alt Text) › type the description › OK.",
           steps: [
             {
-              action: { kind: "dialog", id: "altText", values: { text: "Front desk at Lakeside Medical Associates, with the check-in window on the left" } },
+              action: { kind: "dialog", id: "altText", values: { text: "Front desk at Harborline Builders, with the check-in window on the left" } },
               requires: { selection: "img1" },
               selectHint: "Click the front desk photo first.",
             },

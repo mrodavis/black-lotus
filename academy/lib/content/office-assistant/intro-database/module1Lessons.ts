@@ -14,7 +14,7 @@ export const module1Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "Lakeside Medical Associates has 1,200 active patients. Their appointment histories, insurance information, billing records, and contact details exist in some combination of paper forms, sticky notes, a spreadsheet, two email inboxes, and a third-party scheduling app. When a patient calls to ask about a past charge, finding the answer takes 15 minutes of searching. When the billing team needs to identify which insurance plans require prior authorization, there is no reliable list. This is what unstructured data looks like in practice — and this module explains why it matters and what to do about it.",
+            text: "Harborline Builders has 1,200 active patients. Their appointment histories, insurance information, billing records, and contact details exist in some combination of paper forms, sticky notes, a spreadsheet, two email inboxes, and a third-party scheduling app. When a patient calls to ask about a past charge, finding the answer takes 15 minutes of searching. When the billing team needs to identify which insurance plans require prior authorization, there is no reliable list. This is what unstructured data looks like in practice — and this module explains why it matters and what to do about it.",
           },
         ],
       },
@@ -31,7 +31,7 @@ export const module1Lessons: Lesson[] = [
               "Data is raw facts or observations — numbers, names, dates, codes, and values that have not yet been processed or organized into a meaningful context. '07/22/1978,' 'Rodriguez,' 'BlueCross,' '90210' are data points. Individually, they do not tell you much without context.",
               "Information is data that has been organized, processed, and given context — it answers a question or supports a decision. 'Patient Maria Rodriguez, born July 22, 1978, covered by BlueCross, resides in ZIP 90210, has an appointment on May 20' is information. The same underlying data points now form a complete, actionable picture.",
               "In a medical office, the transformation from raw data to useful information requires structure — a consistent format, a defined place for each piece of information, and a system for retrieving it reliably. Without structure, data becomes noise. With structure, it becomes a powerful operational tool.",
-              "Data quality directly affects practice performance — inaccurate data (wrong insurance ID) causes claim rejections. Missing data (no phone number) prevents patient contact. Duplicate data (the same patient entered twice) creates confusion in records and double-billing. Every professional who enters, maintains, or retrieves data contributes to or degrades the quality of the practice's information system.",
+              "Data quality directly affects practice performance — inaccurate data (wrong insurance ID) causes claim rejections. Missing data (no phone number) prevents patient contact. Duplicate data (the same patient entered twice) creates confusion in records and double-billing. Every professional who enters, maintains, or retrieves data contributes to or degrades the quality of the company's information system.",
             ],
           },
         ],
@@ -145,7 +145,7 @@ export const module1Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "A new patient, James Whitfield, calls to schedule his first appointment at Lakeside Medical Associates. From that single phone call, data flows through scheduling, patient registration, insurance verification, clinical intake, the provider's notes, billing, and follow-up communications. Each step creates a new record — and each record depends on data from the previous one. Understanding this flow is essential for understanding why accurate data entry at the front desk affects every other department.",
+            text: "A new patient, James Whitfield, calls to schedule his first appointment at Harborline Builders. From that single phone call, data flows through scheduling, patient registration, insurance verification, clinical intake, the provider's notes, billing, and follow-up communications. Each step creates a new record — and each record depends on data from the previous one. Understanding this flow is essential for understanding why accurate data entry at the front desk affects every other department.",
           },
         ],
       },
@@ -177,7 +177,7 @@ export const module1Lessons: Lesson[] = [
             type: "list",
             items: [
               "Claims are billing documents submitted to insurance companies — they include patient identifying information, the insurance policy details, the date of service, the diagnosis codes (ICD-10), and the procedure codes (CPT) for services provided. A claim creates a record of what was billed, to whom, when, and for how much. Claims management is one of the most data-intensive functions in a medical office.",
-              "Remittance advice (EOB — Explanation of Benefits) is the insurer's response to a claim — it shows what was billed, what was approved for payment, what the patient owes, and any adjustments. Posting remittance data to the practice's billing system accurately is essential — a missed payment or incorrect adjustment compounds over time into significant revenue discrepancies.",
+              "Remittance advice (EOB — Explanation of Benefits) is the insurer's response to a claim — it shows what was billed, what was approved for payment, what the patient owes, and any adjustments. Posting remittance data to the company's billing system accurately is essential — a missed payment or incorrect adjustment compounds over time into significant revenue discrepancies.",
               "Patient financial records track amounts owed and paid by the patient — copays collected at the time of service, outstanding balances, payment plans, and write-offs. Keeping these records current is both a financial and patient relations function.",
             ],
           },
@@ -206,7 +206,7 @@ export const module1Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "Understanding which records you are authorized to access, create, modify, and delete is as important as understanding the records themselves. Your role at Lakeside Medical Associates defines your data access scope. Accessing billing records if you are a scheduling coordinator, or accessing clinical notes if you are a billing specialist, may be outside your authorized scope even if the systems technically allow it. Always stay within your authorized data scope — and if you are ever uncertain whether you are authorized to access a particular record, ask your supervisor before accessing it.",
+            text: "Understanding which records you are authorized to access, create, modify, and delete is as important as understanding the records themselves. Your role at Harborline Builders defines your data access scope. Accessing billing records if you are a scheduling coordinator, or accessing clinical notes if you are a billing specialist, may be outside your authorized scope even if the systems technically allow it. Always stay within your authorized data scope — and if you are ever uncertain whether you are authorized to access a particular record, ask your supervisor before accessing it.",
           },
         ],
       },
@@ -239,7 +239,7 @@ export const module1Lessons: Lesson[] = [
     challenge: [
       {
         type: "paragraph",
-        text: "Map the data flow for a patient visit at Lakeside Medical Associates.",
+        text: "Map the data flow for a patient visit at Harborline Builders.",
       },
       {
         type: "list",
@@ -272,7 +272,7 @@ export const module1Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "A physical filing cabinet at Lakeside Medical Associates holds patient charts organized by last name. Each chart is a folder (record) containing multiple forms (fields). The cabinet itself is organized by a consistent system (table structure). The medical records retention schedule tells you how long to keep each chart (data management policy). This physical filing system is actually an excellent analog for understanding how a database works — and this lesson makes that connection explicit.",
+            text: "A physical filing cabinet at Harborline Builders holds patient charts organized by last name. Each chart is a folder (record) containing multiple forms (fields). The cabinet itself is organized by a consistent system (table structure). The medical records retention schedule tells you how long to keep each chart (data management policy). This physical filing system is actually an excellent analog for understanding how a database works — and this lesson makes that connection explicit.",
           },
         ],
       },
@@ -367,13 +367,13 @@ export const module1Lessons: Lesson[] = [
     challenge: [
       {
         type: "paragraph",
-        text: "Design a database structure for Lakeside Medical Associates on paper before building it in a computer system.",
+        text: "Design a database structure for Harborline Builders on paper before building it in a computer system.",
       },
       {
         type: "list",
         ordered: true,
         items: [
-          "On paper or in Word, design three tables for Lakeside Medical Associates: Patients, Appointments, and Providers. For each table, list all fields, their data types, and identify the primary key.",
+          "On paper or in Word, design three tables for Harborline Builders: Patients, Appointments, and Providers. For each table, list all fields, their data types, and identify the primary key.",
           "Draw the relationships between the three tables with arrows showing which field connects to which. Label each relationship as 'one-to-many' and note which side is 'one' and which is 'many.'",
           "Identify one potential data quality problem your design prevents (compared to storing all data in a single spreadsheet) and explain why the relational structure prevents it.",
           "Write a brief justification (2–3 sentences) for why you chose auto-number vs. natural key for each table's primary key.",
@@ -400,7 +400,7 @@ export const module1Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "The front desk team at Lakeside Medical Associates tracks patient appointment data in Excel. It works fine with 200 patients. But as the practice grows to 800 patients with 60+ appointments per day, the spreadsheet becomes unwieldy — it crashes, data validation is impossible, and multiple staff cannot edit it simultaneously without creating conflicts. Your supervisor is asking whether to continue improving the spreadsheet or move to Access. This lesson gives you the framework to make that recommendation.",
+            text: "The front desk team at Harborline Builders tracks patient appointment data in Excel. It works fine with 200 patients. But as the practice grows to 800 patients with 60+ appointments per day, the spreadsheet becomes unwieldy — it crashes, data validation is impossible, and multiple staff cannot edit it simultaneously without creating conflicts. Your supervisor is asking whether to continue improving the spreadsheet or move to Access. This lesson gives you the framework to make that recommendation.",
           },
         ],
       },
@@ -467,7 +467,7 @@ export const module1Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "Never store patient PHI in a personal Excel file on your local C: drive or personal cloud storage — regardless of whether you think Excel or Access is the right tool. Any tool used to store PHI must be on the practice's secure, backed-up, access-controlled systems. The question of Excel vs. Access is separate from the question of where files are stored and how they are secured. PHI storage location and access control must always comply with HIPAA requirements regardless of the tool.",
+            text: "Never store patient PHI in a personal Excel file on your local C: drive or personal cloud storage — regardless of whether you think Excel or Access is the right tool. Any tool used to store PHI must be on the company's secure, backed-up, access-controlled systems. The question of Excel vs. Access is separate from the question of where files are stored and how they are secured. PHI storage location and access control must always comply with HIPAA requirements regardless of the tool.",
           },
         ],
       },
@@ -485,7 +485,7 @@ export const module1Lessons: Lesson[] = [
         blocks: [
           {
             type: "knowledge-check",
-            question: "Lakeside Medical Associates needs a system where three front desk staff can simultaneously enter patient registrations, and data must be validated to prevent wrong date formats and missing required fields. Which tool is most appropriate?",
+            question: "Harborline Builders needs a system where three front desk staff can simultaneously enter patient registrations, and data must be validated to prevent wrong date formats and missing required fields. Which tool is most appropriate?",
             options: [
               "Excel — it is more familiar to staff and easier to use",
               "Microsoft Access — it supports multi-user access and enforces data validation at the database level",

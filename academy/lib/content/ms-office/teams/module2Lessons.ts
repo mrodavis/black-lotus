@@ -31,7 +31,7 @@ export const teamsModule2Lessons: Lesson[] = [
         blocks: [
           {
             type: "scenario",
-            role: "You are the front office assistant at Lakeside Medical Associates.",
+            role: "You are the front office assistant at Harborline Builders.",
             text: "The label printer at check-in is jammed again. Room 3 is low on gloves and exam table paper, and the afternoon patients start at 2:00. Maria is waiting to hear whether you can take the noon shift. Three problems, three different groups of people.",
             task: "Start the right chat for each problem, with exactly the people who can solve it.",
           },
@@ -146,13 +146,13 @@ export const teamsModule2Lessons: Lesson[] = [
     challenge: [
       {
         type: "paragraph",
-        text: "Dr. Shah is out Friday afternoon and her patients need to be rescheduled. Organize the conversation in the Challenge Lab below:",
+        text: "Priya Shah is out Friday afternoon and her patients need to be rescheduled. Organize the conversation in the Challenge Lab below:",
       },
       {
         type: "list",
         ordered: true,
         items: [
-          "Start a group chat with Omar Haddad and Jen Cole named “Friday Coverage.” Send: “Dr. Shah is out Friday afternoon. Can we split the reschedule calls?”",
+          "Start a group chat with Omar Haddad and Jen Cole named “Friday Coverage.” Send: “Priya Shah is out Friday afternoon. Can we split the reschedule calls?”",
           "Add Maria Santos to the Friday Coverage chat and include all chat history.",
           "Pin the Friday Coverage chat.",
           "Start a one-on-one chat with Renee Walker and send: “Hi Renee, I finished the annual privacy training.”",
@@ -194,7 +194,7 @@ export const teamsModule2Lessons: Lesson[] = [
         blocks: [
           {
             type: "scenario",
-            role: "You are the front office assistant at Lakeside Medical Associates.",
+            role: "You are the front office assistant at Harborline Builders.",
             text: "Kevin asked what to bring to the billing meeting. Maria wants confirmation of the noon shift. The fire alarm test is at 3:00 PM and somebody needs to warn the waiting room. Tasha needs to know the 10:30 patient is ready for vitals. Each of these takes one short message, if it is written well.",
             task: "Write messages that are easy to read, reach the right person, and share no more patient information than needed.",
           },
@@ -277,7 +277,7 @@ export const teamsModule2Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "HIPAA's minimum necessary standard means sharing only the patient information someone needs to do their job. In Teams at Lakeside, that usually means no patient names with health details, no dates of birth, and no diagnoses. Refer to patients the way the office allows, such as by appointment time and room. Clinical details belong in the EHR.",
+            text: "HIPAA's minimum necessary standard means sharing only the patient information someone needs to do their job. In Teams at Harborline, that usually means no patient names with health details, no dates of birth, and no diagnoses. Refer to patients the way the office allows, such as by appointment time and room. Clinical details belong in the EHR.",
           },
           {
             type: "table",
@@ -291,7 +291,7 @@ export const teamsModule2Lessons: Lesson[] = [
           {
             type: "drag-drop",
             mode: "sort",
-            title: "Okay to send in a Teams chat at Lakeside?",
+            title: "Okay to send in a Teams chat at Harborline?",
             prompt: "Sort each message.",
             buckets: [
               { id: "ok", label: "Okay to send" },
@@ -386,7 +386,7 @@ export const teamsModule2Lessons: Lesson[] = [
         blocks: [
           {
             type: "scenario",
-            role: "You are the front office assistant at Lakeside Medical Associates.",
+            role: "You are the front office assistant at Harborline Builders.",
             text: "Your lunch-order chat has 31 messages, and 14 of them say “ok” or “thanks.” The question you needed to answer is buried in the middle. You also just noticed that the message you sent Tasha was meant for the potluck chat.",
             task: "Use reactions, replies, and message tools so conversations stay short and easy to follow, and fix your own mistakes cleanly.",
           },
@@ -416,7 +416,7 @@ export const teamsModule2Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "Deleting a message is not a privacy fix. If you sent patient information to the wrong person, delete the message and then tell your supervisor or privacy officer, following Lakeside's policy. Someone may have already read it or received a notification with a preview.",
+            text: "Deleting a message is not a privacy fix. If you sent patient information to the wrong person, delete the message and then tell your supervisor or privacy officer, following Harborline's policy. Someone may have already read it or received a notification with a preview.",
           },
           {
             type: "worked-example",
@@ -545,7 +545,7 @@ export const teamsModule2Lessons: Lesson[] = [
         blocks: [
           {
             type: "scenario",
-            role: "You are the front office assistant at Lakeside Medical Associates.",
+            role: "You are the front office assistant at Harborline Builders.",
             text: "Jen Cole, the temporary receptionist, starts today and needs the front desk procedures. The Holiday Coverage chat is waiting for the draft schedule you saved on your computer. Last year someone emailed the schedule to six people, everyone edited their own copy, and nobody knew which version was right.",
             task: "Share each file with the people who need it, in the conversation where they are already talking.",
           },
@@ -623,7 +623,7 @@ export const teamsModule2Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "Before you attach a file, check its contents. Files with patient information belong only in the locations Lakeside approves and only with people who need them. Never upload patient lists or forms to a group chat that includes people who do not need them, or to any chat with someone outside Lakeside.",
+            text: "Before you attach a file, check its contents. Files with patient information belong only in the locations Harborline approves and only with people who need them. Never upload patient lists or forms to a group chat that includes people who do not need them, or to any chat with someone outside Harborline.",
           },
         ],
       },

@@ -4,33 +4,33 @@ import { googleDoc, type GPerson, type GRun } from "@/components/sim/apps/google
 /**
  * office-apps sims that run in the Google Workspace engine. Keys are "<moduleSlug>::<lessonSlug>".
  *
- * Module 7 (Google Docs, Sheets and Slides). Set at Lakeside Medical
+ * Module 7 (Google Docs, Sheets and Slides). Set at Harborline Builders
  * Associates, with Renee Alvarez as the practice manager. All people and
  * addresses are fictional.
  */
 
-const ORG = { name: "Lakeside Medical Associates", domain: "lakesidemedical.example" };
+const ORG = { name: "Harborline Builders", domain: "harborlinebuilders.example" };
 const PEOPLE: GPerson[] = [
-  { name: "Renee Alvarez", email: "ralvarez@lakesidemedical.example", color: "#188038" },
-  { name: "Dana Price", email: "dprice@lakesidemedical.example", color: "#e8710a" },
-  { name: "Luis Ortega", email: "lortega@lakesidemedical.example", color: "#9334e6" },
-  { name: "Tasha Morales", email: "tmorales@lakesidemedical.example", color: "#d93025" },
+  { name: "Renee Alvarez", email: "ralvarez@harborlinebuilders.example", color: "#188038" },
+  { name: "Dana Price", email: "dprice@harborlinebuilders.example", color: "#e8710a" },
+  { name: "Luis Ortega", email: "lortega@harborlinebuilders.example", color: "#9334e6" },
+  { name: "Tasha Morales", email: "tmorales@harborlinebuilders.example", color: "#d93025" },
 ];
 const TEAM_EDITORS = [
-  { email: "ralvarez@lakesidemedical.example", role: "Editor" as const },
-  { email: "dprice@lakesidemedical.example", role: "Editor" as const },
-  { email: "lortega@lakesidemedical.example", role: "Editor" as const },
+  { email: "ralvarez@harborlinebuilders.example", role: "Editor" as const },
+  { email: "dprice@harborlinebuilders.example", role: "Editor" as const },
+  { email: "lortega@harborlinebuilders.example", role: "Editor" as const },
 ];
 
 /* ---------- Google Docs: the new patient welcome letter ---------- */
 
-const LETTER_INTRO = "Thank you for choosing Lakeside Medical Associates for your care. This letter explains what to expect at your first visit and how billing works.";
+const LETTER_INTRO = "Thank you for choosing Harborline Builders for your care. This letter explains what to expect at your first visit and how billing works.";
 const LETTER_VISIT_REST = " Bring a photo ID, your insurance card, and a list of the medicines you take.";
 const LETTER_BILLING = "We bill your insurance plan for you. Any copay is due at check-in. ";
 const LETTER_PHONE = "If you have questions about a bill, call our billing office at (555) 234-5678.";
 
 const DRAFT_LETTER: WordPara[] = [
-  { id: "p1", text: "Welcome to Lakeside Medical Associates" },
+  { id: "p1", text: "Welcome to Harborline Builders" },
   { id: "p2", text: LETTER_INTRO },
   { id: "p3", text: "Your First Visit" },
   { id: "p4", runs: [{ text: "Your first appointment takes about an hour. " }, { id: "r2", text: "Please arrive 15 minutes early." }, { text: LETTER_VISIT_REST }] },
@@ -38,11 +38,11 @@ const DRAFT_LETTER: WordPara[] = [
   { id: "p6", text: "Billing and Insurance" },
   { id: "p7", text: LETTER_BILLING + LETTER_PHONE },
   { id: "p8", text: "We look forward to meeting you." },
-  { id: "p9", text: "The Front Desk Team, Lakeside Medical Associates" },
+  { id: "p9", text: "The Front Desk Team, Harborline Builders" },
 ];
 
 const REVIEW_LETTER: WordPara[] = [
-  { id: "p1", style: "Title", text: "Welcome to Lakeside Medical Associates" },
+  { id: "p1", style: "Title", text: "Welcome to Harborline Builders" },
   { id: "p2", text: LETTER_INTRO },
   { id: "p3", style: "Heading 1", text: "Your First Visit" },
   { id: "p4", runs: [{ text: "Your first appointment takes about an hour. " }, { id: "r2", text: "Please arrive 15 minutes early.", bold: true }, { text: LETTER_VISIT_REST }] },
@@ -62,7 +62,7 @@ const REVIEW_LETTER: WordPara[] = [
     ],
   },
   { id: "p8", text: "We look forward to meeting you." },
-  { id: "p9", text: "The Front Desk Team, Lakeside Medical Associates" },
+  { id: "p9", text: "The Front Desk Team, Harborline Builders" },
 ];
 
 /* ---------- Google Sheets: the shared supply log ---------- */
@@ -120,8 +120,8 @@ export const googleSims: Record<string, SimDefinition[]> = {
           { id: "fd1", name: "Front Desk - Shared", kind: "folder", parent: "root", modified: "Oct 14, 2026", sharing: { people: TEAM_EDITORS } },
           { id: "fd2", name: "Training Notes", kind: "folder", parent: "root", modified: "Oct 2, 2026" },
           { id: "f1", name: "Clinic Hours - Both Sites", kind: "sheet", parent: "root", modified: "Oct 12, 2026" },
-          { id: "f2", name: "Welcome Letter Draft", kind: "doc", parent: "fd1", modified: "Oct 19, 2026", modifiedBy: "ralvarez@lakesidemedical.example", sharing: { people: TEAM_EDITORS }, content: { paragraphs: DRAFT_LETTER } },
-          { id: "f3", name: "Staff Phone List", kind: "doc", parent: "fd1", modified: "Sep 30, 2026", owner: "ralvarez@lakesidemedical.example", sharing: { people: TEAM_EDITORS } },
+          { id: "f2", name: "Welcome Letter Draft", kind: "doc", parent: "fd1", modified: "Oct 19, 2026", modifiedBy: "ralvarez@harborlinebuilders.example", sharing: { people: TEAM_EDITORS }, content: { paragraphs: DRAFT_LETTER } },
+          { id: "f3", name: "Staff Phone List", kind: "doc", parent: "fd1", modified: "Sep 30, 2026", owner: "ralvarez@harborlinebuilders.example", sharing: { people: TEAM_EDITORS } },
           { id: "f4", name: "Flu Clinic Flyer", kind: "slides", parent: "fd1", modified: "Oct 8, 2026", sharing: { people: TEAM_EDITORS } },
           { id: "f5", name: "Insurance Card Scanning Steps.pdf", kind: "pdf", parent: "fd1", modified: "Aug 21, 2026", size: "212 KB" },
         ],
@@ -143,18 +143,18 @@ export const googleSims: Record<string, SimDefinition[]> = {
           steps: [{ action: { kind: "command", id: "g.open", value: "f2" } }],
         },
         {
-          instruction: "Rename the document “New Patient Welcome - Lakeside Medical”.",
+          instruction: "Rename the document “New Patient Welcome - Harborline Builders”.",
           hint: "Click the file name at the top left of the document (or File › Rename), type the new name, and press Enter.",
-          steps: [{ action: { kind: "type", target: "rename:f2", value: "New Patient Welcome - Lakeside Medical" } }],
+          steps: [{ action: { kind: "type", target: "rename:f2", value: "New Patient Welcome - Harborline Builders" } }],
         },
         {
-          instruction: "Apply the Title style to the first line, “Welcome to Lakeside Medical Associates”.",
+          instruction: "Apply the Title style to the first line, “Welcome to Harborline Builders”.",
           hint: "Click the first line. Then open the styles box on the toolbar (it shows Normal text) and pick Title, or use Format › Paragraph styles › Title › Apply 'Title'.",
           steps: [
             {
               action: { kind: "command", id: "home.style", value: "Title" },
               requires: { selection: "p1" },
-              selectHint: "Click the line “Welcome to Lakeside Medical Associates” first.",
+              selectHint: "Click the line “Welcome to Harborline Builders” first.",
             },
           ],
         },
@@ -191,7 +191,7 @@ export const googleSims: Record<string, SimDefinition[]> = {
       title: "Run the review round on the welcome letter",
       scenario:
         "The welcome letter is drafted. Renee Alvarez needs to comment on it before Friday, and two colleagues have already left suggestions. Share it the right way, work through the feedback, mark the reviewed version, and download a Word copy for the final letterhead layout.",
-      fileName: "New Patient Welcome - Lakeside Medical",
+      fileName: "New Patient Welcome - Harborline Builders",
       minutes: 6,
       initial: googleDoc({
         surface: "docs",
@@ -204,22 +204,22 @@ export const googleSims: Record<string, SimDefinition[]> = {
           { id: "fd2", name: "Patient Letters", kind: "folder", parent: "fd1" },
           {
             id: "f1",
-            name: "New Patient Welcome - Lakeside Medical",
+            name: "New Patient Welcome - Harborline Builders",
             kind: "doc",
             parent: "fd2",
             modified: "9:12 AM",
             content: { paragraphs: REVIEW_LETTER },
             comments: [{ id: "c1", anchor: "p3", author: "Renee Alvarez", time: "9:30 AM Today", text: "Can we tell patients where to park? People ask about it every day." }],
-            current: { time: "October 20, 9:12 AM", author: "BEOC Student" },
-            versions: [{ id: "v1", time: "October 19, 4:05 PM", author: "BEOC Student", name: "First draft", content: { paragraphs: DRAFT_LETTER } }],
+            current: { time: "October 20, 9:12 AM", author: "Academy Student" },
+            versions: [{ id: "v1", time: "October 19, 4:05 PM", author: "Academy Student", name: "First draft", content: { paragraphs: DRAFT_LETTER } }],
           },
         ],
       }),
       tasks: [
         {
-          instruction: "Share the letter with Renee Alvarez (ralvarez@lakesidemedical.example) as a Commenter.",
+          instruction: "Share the letter with Renee Alvarez (ralvarez@harborlinebuilders.example) as a Commenter.",
           hint: "Click Share at the top right. Type Renee's name or email and pick her, change the role on the right to Commenter, and click Send.",
-          steps: [{ action: { kind: "dialog", id: "g.share", values: { file: "f1", email: "ralvarez@lakesidemedical.example", role: "Commenter" } } }],
+          steps: [{ action: { kind: "dialog", id: "g.share", values: { file: "f1", email: "ralvarez@harborlinebuilders.example", role: "Commenter" } } }],
         },
         {
           instruction: "Accept Renee's suggested edit about parking.",
@@ -283,7 +283,7 @@ export const googleSims: Record<string, SimDefinition[]> = {
       title: "Build the shared supply log",
       scenario:
         "Three staff update the supply log during the day, so it now lives in one Google Sheet instead of an Excel file that keeps opening read-only. Finish the formulas and protect them, add a Category dropdown, then sort and filter the list before you share it.",
-      fileName: "Supply Log - Lakeside",
+      fileName: "Supply Log - Harborline",
       minutes: 7,
       initial: googleDoc({
         surface: "sheets",
@@ -294,7 +294,7 @@ export const googleSims: Record<string, SimDefinition[]> = {
         files: [
           {
             id: "f1",
-            name: "Supply Log - Lakeside",
+            name: "Supply Log - Harborline",
             kind: "sheet",
             parent: "root",
             modified: "Oct 19, 2026",
@@ -398,12 +398,12 @@ export const googleSims: Record<string, SimDefinition[]> = {
             kind: "slides",
             parent: "root",
             modified: "Oct 19, 2026",
-            sharing: { people: [{ email: "lortega@lakesidemedical.example", role: "Editor" }, { email: "tmorales@lakesidemedical.example", role: "Editor" }] },
+            sharing: { people: [{ email: "lortega@harborlinebuilders.example", role: "Editor" }, { email: "tmorales@harborlinebuilders.example", role: "Editor" }] },
             content: {
               active: "s1",
               theme: "Simple Light",
               slides: [
-                { id: "s1", layout: "Title slide", title: "Hand Hygiene In-Service", subtitle: "Lakeside Medical Associates · Staff training, October 2026" },
+                { id: "s1", layout: "Title slide", title: "Hand Hygiene In-Service", subtitle: "Harborline Builders · Staff training, October 2026" },
                 { id: "s2", layout: "Title and body", title: "Why It Matters", body: ["Hands spread most clinic infections", "Clean hands protect patients and staff", "A good hand wash takes 20 seconds"] },
                 { id: "s3", layout: "Title and body", title: "DRAFT - Ideas for later", body: ["Poster contest for the break room?", "Glow germ demonstration"] },
               ],

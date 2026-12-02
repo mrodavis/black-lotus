@@ -25,7 +25,7 @@ export const module7Lessons: Lesson[] = [
         blocks: [
           {
             type: "scenario",
-            role: "You handle correspondence at Lakeside Medical Associates.",
+            role: "You handle correspondence at Harborline Builders.",
             text: "The practice manager asks you to draft the new patient welcome letter so that three people can comment on it before Friday. She also asks for the finished version as a formatted PDF on practice letterhead. One of those jobs suits Google Docs. The other suits Word. Choosing wrongly means either a week of emailed attachments or a letter whose letterhead shifts on the page.",
             task: "Learn Docs well enough to know when it is the better tool and when it is not.",
           },
@@ -188,7 +188,7 @@ export const module7Lessons: Lesson[] = [
         type: "list",
         ordered: true,
         items: [
-          "Create a Google Doc named 'New Patient Welcome — Lakeside Medical'. Structure it with a Title, two Heading 1 sections, and body text under each. Confirm all three appear in the document outline (click the Show tabs & outlines icon at the top left of the document).",
+          "Create a Google Doc named 'New Patient Welcome — Harborline Builders'. Structure it with a Title, two Heading 1 sections, and body text under each. Confirm all three appear in the document outline (click the Show tabs & outlines icon at the top left of the document).",
           "Share it with a classmate as Commenter and ask them to suggest one change. Accept it, then open File > Version history and identify the version before their suggestion.",
           "Download the document as both .docx and PDF. Open the .docx in Word and note every formatting difference you can find — there will be some.",
           "Write three sentences on when you would draft in Docs and finish in Word, using a specific task from a medical office as your example.",
@@ -214,7 +214,7 @@ export const module7Lessons: Lesson[] = [
         blocks: [
           {
             type: "scenario",
-            role: "You track supply orders at Lakeside Medical Associates.",
+            role: "You track supply orders at Harborline Builders.",
             text: "Three staff need to update the supply log during the day. The Excel file on the shared drive keeps opening read-only because someone left it open at lunch, and two people have started keeping their own copies. Within a fortnight there are three versions and none of them is right.",
             task: "Use a shared spreadsheet where simultaneous editing is the normal case rather than a conflict.",
           },
@@ -341,7 +341,7 @@ export const module7Lessons: Lesson[] = [
         type: "list",
         ordered: true,
         items: [
-          "Create a Google Sheet named 'Supply Log — Lakeside'. Add columns for Item, Category, Quantity, Unit Cost, and Total Cost. Enter eight rows of sample data.",
+          "Create a Google Sheet named 'Supply Log — Harborline'. Add columns for Item, Category, Quantity, Unit Cost, and Total Cost. Enter eight rows of sample data.",
           "In Total Cost, write a formula multiplying Quantity by Unit Cost, and fill it down. Add a total row using SUM.",
           "Use Data > Protect sheets and ranges to protect the Total Cost column and the total row, leaving the other columns editable. Share the sheet with a classmate as Editor and confirm they cannot alter the protected cells.",
           "Add a Category dropdown using Data > Data validation with four options, then write two sentences explaining what validation prevents that protection does not.",
@@ -367,7 +367,7 @@ export const module7Lessons: Lesson[] = [
         blocks: [
           {
             type: "scenario",
-            role: "You build the staff in-service presentation at Lakeside Medical Associates.",
+            role: "You build the staff in-service presentation at Harborline Builders.",
             text: "Two colleagues are contributing slides and the deck must be presentable from whichever machine is free in the conference room. Emailing a .pptx between three people produces three partial decks and a scramble on the morning.",
             task: "Build the deck where all three can work in it, and present it from any machine with a browser.",
           },

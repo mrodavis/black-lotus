@@ -1,11 +1,11 @@
 import type { SimDefinition } from "@/types/sim";
 import { accessDoc } from "@/components/sim/apps/access/types";
 import { addQField, cmd, prop, qcell, runQuery, saveAs, spaced, viewSwitch } from "@/components/sim/apps/access/simkit";
-import { supplies } from "./lakeside";
+import { supplies } from "./harborline";
 
 /*
  * Microsoft Office (INFO3033), Access Module 3: Queries.
- * Lakeside Medical Associates; every person and number is fictional.
+ * Harborline Builders; every person and number is fictional.
  */
 
 const TOTAL_COST = spaced("TotalCost: [Quantity]*[UnitCost]", "TotalCost: [UnitCost]*[Quantity]");
@@ -19,7 +19,7 @@ export const accessModule3Sims: Record<string, SimDefinition[]> = {
       title: "Answer the reorder question",
       scenario:
         "The practice manager keeps asking which supplies are running low. Scrolling the table gives a different answer every time, so you build saved queries that answer it, and a second one that asks which category to show.",
-      fileName: "Lakeside Supplies.accdb",
+      fileName: "Harborline Supplies.accdb",
       minutes: 9,
       initial: accessDoc({ tables: [supplies()] }),
       tasks: [
@@ -75,7 +75,7 @@ export const accessModule3Sims: Record<string, SimDefinition[]> = {
       title: "Calculate totals instead of storing them",
       scenario:
         "A stored total cost goes stale the moment a price changes. You calculate each item's total in a query, then build a totals query that summarizes spending by category for this year.",
-      fileName: "Lakeside Supplies.accdb",
+      fileName: "Harborline Supplies.accdb",
       minutes: 10,
       initial: accessDoc({ tables: [supplies()] }),
       tasks: [

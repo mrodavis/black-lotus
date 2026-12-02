@@ -9,7 +9,7 @@ import { teamsDoc } from "@/components/sim/apps/teams/types";
  * (cybersecurity, applications, IoT), keyed "module-N::lesson-slug".
  * See docs/SIMULATIONS.md, Challenge Labs. Each lab mirrors its lesson's
  * Challenge steps, in order, for students on locked-down school computers.
- * Lakeside Medical Associates scenario; fictional people and companies.
+ * Harborline Builders scenario; fictional people and companies.
  */
 
 /* ------------------------------------------------------------------ */
@@ -52,7 +52,7 @@ function anyOf(target: string, sample: string, groups: string[][], extra: Omit<S
   return { action: { kind: "type", target, value: sample, match: "includes" }, alt, ...extra };
 }
 
-const JORDAN = { name: "Jordan Rivera", email: "jrivera@lakesidemed.example", org: "Lakeside Medical Associates" };
+const JORDAN = { name: "Jordan Rivera", email: "jrivera@harborline.example", org: "Harborline Builders" };
 
 /* ------------------------------------------------------------------ */
 /* Module 8: password lab web pages                                    */
@@ -153,7 +153,7 @@ const PASSWORD_WEB: Record<string, WebPage> = {
     blocks: [
       { t: "h1", text: "Security info" },
       { t: "p", text: "These are the methods you use to sign into your account or reset your password." },
-      { t: "p", text: "Signed in as jrivera@lakesidemed.example (Lakeside Medical Associates)" },
+      { t: "p", text: "Signed in as jrivera@harborline.example (Harborline Builders)" },
       { t: "table", head: ["Method", "Detail"], rows: [["Password", "Last updated: 2 months ago"]] },
       { t: "link", text: "+ Add sign-in method", href: "mysignins.microsoft.com/security-info/add", button: true },
     ],
@@ -202,7 +202,7 @@ const PASSWORD_WEB: Record<string, WebPage> = {
           ],
           [
             { t: "h3", text: "Your phone: Microsoft Authenticator" },
-            { t: "p", text: "Are you trying to sign in? Lakeside Medical Associates, jrivera@lakesidemed.example" },
+            { t: "p", text: "Are you trying to sign in? Harborline Builders, jrivera@harborline.example" },
             { t: "form", id: "phone-approve", fields: [{ name: "num", label: "Enter the number shown to sign in", type: "number" }], submit: "Yes", goto: "mysignins.microsoft.com/security-info/approved" },
           ],
         ],
@@ -273,7 +273,7 @@ const IOT_WEB: Record<string, WebPage> = {
     ],
     blocks: [
       { t: "h1", text: "Connected devices" },
-      { t: "p", text: "Lakeside Medical Associates, second location. 9 devices connected." },
+      { t: "p", text: "Harborline Builders, second location. 9 devices connected." },
       {
         t: "table",
         head: ["Device", "Maker", "Type", "Network"],
@@ -282,7 +282,7 @@ const IOT_WEB: Record<string, WebPage> = {
           ["LMA-EXAM-02", "Litware", "Computer", "Main network"],
           ["Check-in Printer", "Fabrikam", "Printer", "Main network"],
           ["Practice manager's laptop", "Litware", "Computer", "Main network"],
-          ["Dr. Okafor's phone", "Contoso", "Phone", "Main network"],
+          ["Denise Okafor's phone", "Contoso", "Phone", "Main network"],
           ["Lobby TV", "Fabrikam", "Smart TV", "Main network"],
           ["Vaccine Fridge Monitor", "Contoso Sensors", "Temperature sensor", "IoT network"],
           ["Front Door Controller", "Proseware", "Door access", "IoT network"],
@@ -333,11 +333,11 @@ const IOT_WEB: Record<string, WebPage> = {
 /* Outlook and Teams people                                            */
 /* ------------------------------------------------------------------ */
 
-const OL_ME = person("Jordan Rivera", "jrivera@lakesidemed.example");
-const OL_MARIA = person("Maria Santos", "msantos@lakesidemed.example");
-const OL_SAM = person("Sam Patel", "spatel@lakesidemed.example");
-const OL_SEC = person("Lakeside IT Security", "itsecurity@lakesidemed.example");
-const OL_DENISE = person("Denise Park", "dpark@lakesidemed.example");
+const OL_ME = person("Jordan Rivera", "jrivera@harborline.example");
+const OL_MARIA = person("Maria Santos", "msantos@harborline.example");
+const OL_SAM = person("Sam Patel", "spatel@harborline.example");
+const OL_SEC = person("Harborline IT Security", "itsecurity@harborline.example");
+const OL_DENISE = person("Denise Park", "dpark@harborline.example");
 const OL_FAKE = person("Microsoft Account Team", "security@microsoft-365-account.net");
 
 const FAKE_BODY =
@@ -356,7 +356,7 @@ export const labsSecuritySims: Record<string, SimDefinition[]> = {
       role: "challenge",
       title: "Check this computer's defenses",
       scenario:
-        "A coworker at Lakeside Medical Associates turned off some protections on the front desk PC while installing a printer driver and never turned them back on. Do the Challenge's defense check: open Windows Security, fix every area that shows a warning, run a scan, review what Microsoft Defender has blocked, and make sure Windows is up to date.",
+        "A coworker at Harborline Builders turned off some protections on the front desk PC while installing a printer driver and never turned them back on. Do the Challenge's defense check: open Windows Security, fix every area that shows a warning, run a scan, review what Microsoft Defender has blocked, and make sure Windows is up to date.",
       fileName: "Windows",
       minutes: 5,
       initial: winDoc({
@@ -410,7 +410,7 @@ export const labsSecuritySims: Record<string, SimDefinition[]> = {
       role: "challenge",
       title: "Breach check, strong password, and MFA",
       scenario:
-        "Do steps 2–4 of the Challenge without using a real account. Check your personal email address (jordan.rivera@contoso.com) for breaches, make a strong passphrase with a password manager, replace a reused password, and add Microsoft Authenticator to your Lakeside work account.",
+        "Do steps 2–4 of the Challenge without using a real account. Check your personal email address (jordan.rivera@contoso.com) for breaches, make a strong passphrase with a password manager, replace a reused password, and add Microsoft Authenticator to your Harborline work account.",
       fileName: "Windows",
       minutes: 7,
       initial: winDoc({
@@ -462,7 +462,7 @@ export const labsSecuritySims: Record<string, SimDefinition[]> = {
       role: "challenge",
       title: "Inspect and report the account suspension email",
       scenario:
-        "The email from step 1 of the Challenge just arrived in your Lakeside Medical Associates inbox, and your coworker Maria forwarded you a copy asking whether it is real. Point to the sender's name to see the real address and point to VERIFY NOW to see where it goes, but do not click it. Then handle the message the way the lesson teaches.",
+        "The email from step 1 of the Challenge just arrived in your Harborline Builders inbox, and your coworker Maria forwarded you a copy asking whether it is real. Point to the sender's name to see the real address and point to VERIFY NOW to see where it goes, but do not click it. Then handle the message the way the lesson teaches.",
       fileName: "Inbox",
       minutes: 6,
       initial: outlookDoc({
@@ -486,7 +486,7 @@ export const labsSecuritySims: Record<string, SimDefinition[]> = {
       tasks: [
         {
           instruction:
-            "Forward \"URGENT: Your Account Will Be Suspended\" as an attachment to itsecurity@lakesidemed.example. In the note, name at least three warning signs: the sender's address, the 24-hour deadline, and the generic greeting.",
+            "Forward \"URGENT: Your Account Will Be Suspended\" as an attachment to itsecurity@harborline.example. In the note, name at least three warning signs: the sender's address, the 24-hour deadline, and the generic greeting.",
           hint: "Select the message › Home tab › Respond group › More › Forward as Attachment (Ctrl+Alt+F). Type the address in To, write a note such as \"Possible phishing. The sender is microsoft-365-account.net, not microsoft.com; it threatens closure in 24 hours; it says Dear Microsoft User. I did not click the link.\" and click Send.",
           steps: [
             { action: { kind: "command", id: "mail.forwardAttachment" }, requires: { selection: "msg:m1" }, selectHint: "Select the message \"URGENT: Your Account Will Be Suspended\" first." },
@@ -530,17 +530,17 @@ export const labsSecuritySims: Record<string, SimDefinition[]> = {
       role: "challenge",
       title: "Role-play: someone posing as IT asks for your code",
       scenario:
-        "Step 4 of the Challenge without a partner. Someone calling themselves the Lakeside Help Desk has messaged you in Teams asking for the code from your authenticator app. The real IT manager at Lakeside is Sam Patel. Refuse, verify through a channel you already trust, and report the request.",
+        "Step 4 of the Challenge without a partner. Someone calling themselves the Harborline Help Desk has messaged you in Teams asking for the code from your authenticator app. The real IT manager at Harborline is Sam Patel. Refuse, verify through a channel you already trust, and report the request.",
       fileName: "Teams",
       minutes: 4,
       initial: teamsDoc({
-        org: "Lakeside Medical Associates",
+        org: "Harborline Builders",
         today: "2026-10-20",
         now: "10:14 AM",
-        me: { name: "Jordan Rivera", title: "Front Desk Assistant", email: "jrivera@lakesidemed.example", presence: "Available" },
+        me: { name: "Jordan Rivera", title: "Front Desk Assistant", email: "jrivera@harborline.example", presence: "Available" },
         people: [
-          { id: "p-fake", name: "Lakeside Help Desk (External)", title: "helpdesk@lakeside-it-support.net", presence: "Available", color: "#6b7280" },
-          { id: "p-sam", name: "Sam Patel", title: "IT Manager", email: "spatel@lakesidemed.example", presence: "Available" },
+          { id: "p-fake", name: "Harborline Help Desk (External)", title: "helpdesk@harborline-it-support.net", presence: "Available", color: "#6b7280" },
+          { id: "p-sam", name: "Sam Patel", title: "IT Manager", email: "spatel@harborline.example", presence: "Available" },
           { id: "p-maria", name: "Maria Santos", title: "Front Desk Assistant", presence: "Available" },
           { id: "p-denise", name: "Denise Park", title: "Practice Manager", presence: "Busy" },
         ],
@@ -560,7 +560,7 @@ export const labsSecuritySims: Record<string, SimDefinition[]> = {
         teams: [
           {
             id: "t-lma",
-            name: "Lakeside Medical Associates",
+            name: "Harborline Builders",
             color: "#0f6cbd",
             channels: [{ id: "ch-gen", name: "General", posts: [{ id: "m-g1", from: "p-denise", time: "Mon 8:30 AM", text: "Reminder: IT will never ask for your password or sign-in codes.", replies: [] }] }],
           },
@@ -569,7 +569,7 @@ export const labsSecuritySims: Record<string, SimDefinition[]> = {
       }),
       tasks: [
         {
-          instruction: "Reply in the Lakeside Help Desk (External) chat. Refuse to share the code, and say you will contact IT yourself.",
+          instruction: "Reply in the Harborline Help Desk (External) chat. Refuse to share the code, and say you will contact IT yourself.",
           hint: "Click in the Type a message box in that chat, write something like \"I can't share my code. I will contact IT directly.\" and press Enter.",
           steps: [
             anyOf(
@@ -580,7 +580,7 @@ export const labsSecuritySims: Record<string, SimDefinition[]> = {
                 ["code"],
                 ["contact it", "call it", "it directly", "it department", "it team", "it myself", "help desk", "helpdesk", "sam", "my manager", "supervisor"],
               ],
-              { requires: { selection: "chat:c-fake" }, selectHint: "Open the Lakeside Help Desk (External) chat first." },
+              { requires: { selection: "chat:c-fake" }, selectHint: "Open the Harborline Help Desk (External) chat first." },
             ),
           ],
         },
@@ -613,7 +613,7 @@ export const labsSecuritySims: Record<string, SimDefinition[]> = {
       role: "challenge",
       title: "Find OEM software and check its support",
       scenario:
-        "Step 4 of the Challenge on the Lakeside front desk PC, a Litware OptiFrame desktop. Find the software Litware (the PC's manufacturer) installed, check Litware's support page to see which of it is still supported, record what you find in Software review.txt, and remove the app that no longer gets security fixes.",
+        "Step 4 of the Challenge on the Harborline front desk PC, a Litware OptiFrame desktop. Find the software Litware (the PC's manufacturer) installed, check Litware's support page to see which of it is still supported, record what you find in Software review.txt, and remove the app that no longer gets security fixes.",
       fileName: "Windows",
       minutes: 5,
       initial: winDoc({
@@ -668,7 +668,7 @@ export const labsSecuritySims: Record<string, SimDefinition[]> = {
       role: "challenge",
       title: "Inventory the connected devices and check their updates",
       scenario:
-        "Steps 1 and 2 of the Challenge at Lakeside's second location. The router's Connected devices page lists everything on the network, including things nobody thinks of as computers. Inventory the smart devices in IoT inventory.txt, check three makers' support pages for security updates, record what you found and where, and isolate the device that is no longer supported.",
+        "Steps 1 and 2 of the Challenge at Harborline's second location. The router's Connected devices page lists everything on the network, including things nobody thinks of as computers. Inventory the smart devices in IoT inventory.txt, check three makers' support pages for security updates, record what you found and where, and isolate the device that is no longer supported.",
       fileName: "Windows",
       minutes: 6,
       initial: winDoc({

@@ -137,7 +137,7 @@ export const cloudModule1Lessons: Lesson[] = [
         blocks: [
           {
             type: "scenario",
-            role: "Lakeside Medical Associates is replacing four workstations.",
+            role: "Harborline Builders is replacing four workstations.",
             text: "The budget is $900 per machine. They run an EHR, Office, and a browser with a dozen tabs, all day, for five years. A gaming machine at that price would be poor value here, and so would the cheapest available laptop. The right specification comes from the workload, not from the price.",
             task: "Learn to specify a machine from the job it must do.",
           },

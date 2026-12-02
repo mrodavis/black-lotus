@@ -791,15 +791,15 @@ function insertControl(doc: WordDoc, ui: SimUi, type: ContentControlType): Parti
 /** Recipient lists for Select Recipients › Use an Existing List, used when the sim document doesn't provide its own. */
 export const SAMPLE_SOURCES: Record<string, Record<string, string>[]> = {
   "Patient Reminder List.xlsx": [
-    { First_Name: "Grace", Last_Name: "Okoye", Address: "22 Elm Street", City: "Lakeside", State: "CA", ZIP: "90210", Appointment_Date: "November 9, 2026", Appointment_Time: "9:00 AM", Provider: "Dr. Sarah Chen" },
-    { First_Name: "Peter", Last_Name: "Lindqvist", Address: "8 Bayview Court", City: "Lakeside", State: "CA", ZIP: "90211", Appointment_Date: "November 10, 2026", Appointment_Time: "1:30 PM", Provider: "Dr. Ravi Patel" },
-    { First_Name: "Imani", Last_Name: "Carter", Address: "415 Willow Lane", City: "Lakeside", State: "CA", ZIP: "90212", Appointment_Date: "November 12, 2026", Appointment_Time: "10:15 AM", Provider: "Dr. Femi Okafor" },
-    { First_Name: "Tomas", Last_Name: "Reyes", Address: "61 Harbor View Road", City: "Lakeside", State: "CA", ZIP: "90210", Appointment_Date: "November 13, 2026", Appointment_Time: "3:45 PM", Provider: "Dr. Sarah Chen" },
+    { First_Name: "Grace", Last_Name: "Okoye", Address: "22 Elm Street", City: "Harborline", State: "CA", ZIP: "90210", Appointment_Date: "November 9, 2026", Appointment_Time: "9:00 AM", Provider: "Dr. Sarah Chen" },
+    { First_Name: "Peter", Last_Name: "Lindqvist", Address: "8 Bayview Court", City: "Harborline", State: "CA", ZIP: "90211", Appointment_Date: "November 10, 2026", Appointment_Time: "1:30 PM", Provider: "Dr. Ravi Patel" },
+    { First_Name: "Imani", Last_Name: "Carter", Address: "415 Willow Lane", City: "Harborline", State: "CA", ZIP: "90212", Appointment_Date: "November 12, 2026", Appointment_Time: "10:15 AM", Provider: "Dr. Femi Okafor" },
+    { First_Name: "Tomas", Last_Name: "Reyes", Address: "61 Harbor View Road", City: "Harborline", State: "CA", ZIP: "90210", Appointment_Date: "November 13, 2026", Appointment_Time: "3:45 PM", Provider: "Dr. Sarah Chen" },
   ],
   "Flu Clinic Signups.xlsx": [
-    { First_Name: "Helen", Last_Name: "Park", Address: "19 Cedar Street", City: "Lakeside", State: "CA", ZIP: "90211", Appointment_Date: "November 2, 2026", Appointment_Time: "9:15 AM", Provider: "Dr. Ravi Patel" },
-    { First_Name: "Marco", Last_Name: "Silva", Address: "730 Lakeview Drive", City: "Lakeside", State: "CA", ZIP: "90210", Appointment_Date: "November 2, 2026", Appointment_Time: "10:30 AM", Provider: "Dr. Sarah Chen" },
-    { First_Name: "Ruth", Last_Name: "Adeyemi", Address: "5 Orchard Lane", City: "Lakeside", State: "CA", ZIP: "90212", Appointment_Date: "November 3, 2026", Appointment_Time: "2:00 PM", Provider: "Dr. Femi Okafor" },
+    { First_Name: "Helen", Last_Name: "Park", Address: "19 Cedar Street", City: "Harborline", State: "CA", ZIP: "90211", Appointment_Date: "November 2, 2026", Appointment_Time: "9:15 AM", Provider: "Dr. Ravi Patel" },
+    { First_Name: "Marco", Last_Name: "Silva", Address: "730 Lakeview Drive", City: "Harborline", State: "CA", ZIP: "90210", Appointment_Date: "November 2, 2026", Appointment_Time: "10:30 AM", Provider: "Dr. Sarah Chen" },
+    { First_Name: "Ruth", Last_Name: "Adeyemi", Address: "5 Orchard Lane", City: "Harborline", State: "CA", ZIP: "90212", Appointment_Date: "November 3, 2026", Appointment_Time: "2:00 PM", Provider: "Dr. Femi Okafor" },
   ],
   "Provider Directory.xlsx": [
     { First_Name: "Sarah", Last_Name: "Chen", Title: "MD", Department: "Family Medicine", Extension: "210" },
@@ -1433,7 +1433,7 @@ export function applyWord(input: WordDoc, c: SimCommit, ui: SimUi): { doc: WordD
       }
       case "newComment": {
         const p = selectedParas(doc, ui)[0];
-        if (p) p.comment = { author: "BEOC Student", text: String(val.text ?? "") };
+        if (p) p.comment = { author: "Academy Student", text: String(val.text ?? "") };
         return { doc };
       }
       case "insertPicture": {
@@ -2680,7 +2680,7 @@ export function applyWord(input: WordDoc, c: SimCommit, ui: SimUi): { doc: WordD
       return { doc };
     case "comment.reply": {
       const p = selectedParas(doc, ui)[0];
-      if (p?.comment && sv.trim()) p.comment = { ...p.comment, replies: [...(p.comment.replies ?? []), { author: "BEOC Student", text: sv.trim() }] };
+      if (p?.comment && sv.trim()) p.comment = { ...p.comment, replies: [...(p.comment.replies ?? []), { author: "Academy Student", text: sv.trim() }] };
       return { doc };
     }
     case "review.nextComment":

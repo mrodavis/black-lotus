@@ -27,7 +27,7 @@ export const cloudModule6Lessons: Lesson[] = [
         blocks: [
           {
             type: "scenario",
-            role: "You evaluate a vendor's claims at Lakeside Medical Associates.",
+            role: "You evaluate a vendor's claims at Harborline Builders.",
             text: "A scheduling vendor says its product is 'AI-powered.' That could mean a large language model reading appointment requests, a statistical model predicting no-shows, or a set of if-then rules someone wrote in 2015. All three are marketed the same way, and they carry very different risks.",
             task: "Understand the terms precisely enough to ask a vendor what their product actually does.",
           },
@@ -159,7 +159,7 @@ export const cloudModule6Lessons: Lesson[] = [
         blocks: [
           {
             type: "scenario",
-            role: "You draft a difficult letter at Lakeside Medical Associates.",
+            role: "You draft a difficult letter at Harborline Builders.",
             text: "To get help with the wording, you paste the draft into a free AI assistant. The draft contains a patient's name, date of birth, and diagnosis. That content has now left the practice, been transmitted to a third party, and may be retained — and under the free tier's terms, may be used to improve the service.",
             task: "Understand where your input actually goes, before you decide what may be put into these tools.",
           },
@@ -230,7 +230,7 @@ export const cloudModule6Lessons: Lesson[] = [
               },
               {
                 move: "Apply the suggested wording to the real letter yourself, in your own system.",
-                why: "The AI output is a template. Merging the real details happens inside the practice's systems, where the data belongs. The identifying information never crosses the boundary.",
+                why: "The AI output is a template. Merging the real details happens inside the company's systems, where the data belongs. The identifying information never crosses the boundary.",
               },
             ],
             result:

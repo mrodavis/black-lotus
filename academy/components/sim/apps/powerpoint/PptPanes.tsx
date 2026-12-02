@@ -354,7 +354,7 @@ export function PptPane({ deck, ui, pane, onCommit, openDialog, onSelect, onCont
   } else if (pane === "Version History") {
     body = (
       <div className="space-y-2">
-        {["Today, 9:42 AM · BEOC Student", "Yesterday, 4:15 PM · BEOC Student", "Oct 16, 11:02 AM · Dana Whitfield"].map((v, i) => (
+        {["Today, 9:42 AM · Academy Student", "Yesterday, 4:15 PM · Academy Student", "Oct 16, 11:02 AM · Dana Whitfield"].map((v, i) => (
           <div key={v} className={`rounded border px-2 py-1 ${i === 0 ? "border-[#c43e1c]" : "border-gray-300"}`}>{i === 0 ? "Current version · " : ""}{v}{i > 0 && <span className="ml-1 text-[#c43e1c]">Open version</span>}</div>
         ))}
       </div>

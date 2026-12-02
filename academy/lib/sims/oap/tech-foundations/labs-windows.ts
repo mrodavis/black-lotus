@@ -6,7 +6,7 @@ import { teamsDoc } from "@/components/sim/apps/teams/types";
  * Challenge Labs (role: "challenge") for Tech Foundations, keyed "module-N::lesson-slug".
  * See docs/SIMULATIONS.md, Challenge Labs. Each lab mirrors its lesson's Challenge, step
  * by step, for students on locked-down school computers. The house scenario is the front
- * desk at Lakeside Medical Associates (fictional).
+ * desk at Harborline Builders (fictional).
  */
 
 /* ------------------------------------------------------------------ */
@@ -28,7 +28,7 @@ function pc(o: { desktop?: WinItem[]; documents?: WinItem[]; pictures?: WinItem[
   ];
 }
 
-const USER = { name: "Maya Torres", email: "maya.torres@lakesidemedical.example" };
+const USER = { name: "Maya Torres", email: "maya.torres@harborlinebuilders.example" };
 
 const cmd = (id: string, value?: string): SimStep => ({ action: { kind: "command", id, ...(value !== undefined ? { value } : {}) } });
 const set = (kv: string): SimStep => cmd("settings.set", kv);
@@ -41,8 +41,8 @@ const cp = (src: string, dest: string, hint: string): SimStep => onSel(cmd("fs.c
 /** Notepad saved text that contains every one of `values`. */
 const note = (path: string, ...values: string[]): SimStep => ({ action: { kind: "type", target: `notepad:${path}`, value: values.length === 1 ? values[0] : values, match: values.length === 1 ? "includes" : "all" } });
 
-/** The practice drive from Module 2 (Lakeside Medical Practice Drive). */
-const DRIVE = "Documents/Lakeside Medical Practice Drive";
+/** The practice drive from Module 2 (Harborline Builders Practice Drive). */
+const DRIVE = "Documents/Harborline Builders Practice Drive";
 
 const page = (title: string, site: string, color: string, blocks: WebPage["blocks"], extra: Partial<WebPage> = {}): WebPage => ({ title, site, color, blocks, ...extra });
 
@@ -59,7 +59,7 @@ export const labsWindowsSims: Record<string, SimDefinition[]> = {
       app: "windows",
       title: "Challenge Lab: Gather the front desk computer's specifications",
       scenario:
-        "The IT vendor for Lakeside Medical Associates is replacing the slow front desk computer and needs its specifications. Find them in Task Manager and Settings, record each one in Workstation Summary.txt (already open in Notepad), then see which program uses the most memory.",
+        "The IT vendor for Harborline Builders is replacing the slow front desk computer and needs its specifications. Find them in Task Manager and Settings, record each one in Workstation Summary.txt (already open in Notepad), then see which program uses the most memory.",
       fileName: "Windows",
       minutes: 8,
       initial: winDoc({
@@ -147,7 +147,7 @@ export const labsWindowsSims: Record<string, SimDefinition[]> = {
       app: "windows",
       title: "Challenge Lab: Navigate Windows like a front desk pro",
       scenario:
-        "It is your first morning at the Lakeside Medical Associates front desk. Open the programs you will use all day, switch and arrange their windows, check the default printer, make a folder for your practice files, and pin the apps you use most.",
+        "It is your first morning at the Harborline Builders front desk. Open the programs you will use all day, switch and arrange their windows, check the default printer, make a folder for your practice files, and pin the apps you use most.",
       fileName: "Windows",
       minutes: 7,
       initial: winDoc({
@@ -190,9 +190,9 @@ export const labsWindowsSims: Record<string, SimDefinition[]> = {
           steps: [cmd("settings.nav", "bluetooth/printers/Front Desk Printer"), cmd("win.close", "settings")],
         },
         {
-          instruction: "In File Explorer, open Documents and create a folder named \"Lakeside Medical - Practice Files\".",
+          instruction: "In File Explorer, open Documents and create a folder named \"Harborline Builders - Practice Files\".",
           hint: "Select Documents in the navigation pane, then New › Folder (or right-click › New › Folder). Type the name and press Enter.",
-          steps: newFolder("Documents", "Lakeside Medical - Practice Files"),
+          steps: newFolder("Documents", "Harborline Builders - Practice Files"),
         },
         {
           instruction: "Pin Notepad, Calculator, and Snipping Tool to the taskbar.",
@@ -211,7 +211,7 @@ export const labsWindowsSims: Record<string, SimDefinition[]> = {
       app: "windows",
       title: "Challenge Lab: Check the programs on a workstation",
       scenario:
-        "Your supervisor at Lakeside Medical Associates asked for a quick health check of the front desk computer. Look through the installed apps and startup apps, check Windows Update, and see how much memory Word uses. Record each finding in Program Check.txt. Do not uninstall or disable anything.",
+        "Your supervisor at Harborline Builders asked for a quick health check of the front desk computer. Look through the installed apps and startup apps, check Windows Update, and see how much memory Word uses. Record each finding in Program Check.txt. Do not uninstall or disable anything.",
       fileName: "Windows",
       minutes: 8,
       initial: winDoc({
@@ -222,7 +222,7 @@ export const labsWindowsSims: Record<string, SimDefinition[]> = {
         fs: pc({
           documents: [
             F("Program Check.txt", "10/20/2026 9:05 AM", "1 KB", { text: "Workstation program check\nProgram I don't recognize: \nStartup apps enabled: \nWindows Update status: \nWord memory use: \n" }),
-            F("Patient Reminder Letter.docx", "10/19/2026 3:40 PM", "28 KB", { text: "Lakeside Medical Associates\nAppointment reminder\nThis letter is a reminder of your upcoming appointment." }),
+            F("Patient Reminder Letter.docx", "10/19/2026 3:40 PM", "28 KB", { text: "Harborline Builders\nAppointment reminder\nThis letter is a reminder of your upcoming appointment." }),
           ],
         }),
         windows: [{ id: "notepad", app: "notepad", file: "Documents/Program Check.txt" }],
@@ -280,7 +280,7 @@ export const labsWindowsSims: Record<string, SimDefinition[]> = {
       app: "windows",
       title: "Challenge Lab: Set up a comfortable, up-to-date workstation",
       scenario:
-        "You share the reception workstation at Lakeside Medical Associates. Make the screen easier to read, set up the headset you use for patient calls and test its microphone, enlarge the text, and handle the waiting Windows updates the way your supervisor asked: install now, restart after clinic hours.",
+        "You share the reception workstation at Harborline Builders. Make the screen easier to read, set up the headset you use for patient calls and test its microphone, enlarge the text, and handle the waiting Windows updates the way your supervisor asked: install now, restart after clinic hours.",
       fileName: "Windows",
       minutes: 7,
       initial: winDoc({
@@ -349,9 +349,9 @@ export const labsWindowsSims: Record<string, SimDefinition[]> = {
       id: "tf-m2-files-folders-drives-lab",
       role: "challenge",
       app: "windows",
-      title: "Challenge Lab: Build the Lakeside Medical Practice Drive",
+      title: "Challenge Lab: Build the Harborline Builders Practice Drive",
       scenario:
-        "Lakeside Medical Associates wants a practice version of its shared drive so new staff can learn the folder structure. Build it in Documents, then save three blank patient documents in the right monthly folders using the office naming convention LastName_FirstName_DocumentType_YYYY-MM.",
+        "Harborline Builders wants a practice version of its shared drive so new staff can learn the folder structure. Build it in Documents, then save three blank patient documents in the right monthly folders using the office naming convention LastName_FirstName_DocumentType_YYYY-MM.",
       fileName: "Windows",
       minutes: 8,
       initial: winDoc({
@@ -362,13 +362,13 @@ export const labsWindowsSims: Record<string, SimDefinition[]> = {
       }),
       tasks: [
         {
-          instruction: "In Documents, create a folder named \"Lakeside Medical Practice Drive\".",
+          instruction: "In Documents, create a folder named \"Harborline Builders Practice Drive\".",
           hint: "In File Explorer, with Documents open, select New › Folder (or right-click an empty area › New › Folder, or Ctrl+Shift+N). Type the name and press Enter.",
-          steps: newFolder("Documents", "Lakeside Medical Practice Drive"),
+          steps: newFolder("Documents", "Harborline Builders Practice Drive"),
         },
         {
-          instruction: "Inside Lakeside Medical Practice Drive, create four folders: \"Patient Files\", \"Billing\", \"Staff\", and \"Policies\".",
-          hint: "Double-click Lakeside Medical Practice Drive to open it. Make each folder with New › Folder, typing its name and pressing Enter before making the next.",
+          instruction: "Inside Harborline Builders Practice Drive, create four folders: \"Patient Files\", \"Billing\", \"Staff\", and \"Policies\".",
+          hint: "Double-click Harborline Builders Practice Drive to open it. Make each folder with New › Folder, typing its name and pressing Enter before making the next.",
           anyOrder: true,
           steps: [...newFolder(DRIVE, "Patient Files"), ...newFolder(DRIVE, "Billing"), ...newFolder(DRIVE, "Staff"), ...newFolder(DRIVE, "Policies")],
         },
@@ -410,14 +410,14 @@ export const labsWindowsSims: Record<string, SimDefinition[]> = {
       app: "windows",
       title: "Challenge Lab: Archive, copy, rename, and delete safely",
       scenario:
-        "It is the end of the month at Lakeside Medical Associates. In the practice drive, archive January's billing files, give Billing and Staff their own copy of the supply order template, and clean up a duplicate invoice file without losing anything by accident.",
+        "It is the end of the month at Harborline Builders. In the practice drive, archive January's billing files, give Billing and Staff their own copy of the supply order template, and clean up a duplicate invoice file without losing anything by accident.",
       fileName: "Windows",
       minutes: 8,
       initial: winDoc({
         user: USER,
         fs: pc({
           documents: [
-            D("Lakeside Medical Practice Drive", [
+            D("Harborline Builders Practice Drive", [
               D("Billing", [
                 F("Invoices_2026-01.txt", "1/31/2026 4:55 PM", "12 KB"),
                 F("Late_Notices_2026-01.txt", "1/30/2026 2:10 PM", "8 KB"),
@@ -494,14 +494,14 @@ export const labsWindowsSims: Record<string, SimDefinition[]> = {
       app: "windows",
       title: "Challenge Lab: Rename by the convention and find a patient's files",
       scenario:
-        "A provider at Lakeside Medical Associates needs every document for patient Ana Rivera. Some of her files were saved with careless names. Fix them using the convention LastName_FirstName_DocumentType_YYYY-MM, add two new files, then search the practice drive and sort the results.",
+        "A provider at Harborline Builders needs every document for patient Ana Rivera. Some of her files were saved with careless names. Fix them using the convention LastName_FirstName_DocumentType_YYYY-MM, add two new files, then search the practice drive and sort the results.",
       fileName: "Windows",
       minutes: 7,
       initial: winDoc({
         user: USER,
         fs: pc({
           documents: [
-            D("Lakeside Medical Practice Drive", [
+            D("Harborline Builders Practice Drive", [
               D("Billing", [F("Rivera_Ana_Statement_2026-02.pdf", "2/26/2026 3:30 PM", "88 KB")]),
               D("Patient Files", [
                 D("2025"),
@@ -541,8 +541,8 @@ export const labsWindowsSims: Record<string, SimDefinition[]> = {
           steps: newFile(`${DRIVE}/Billing`, "New Text Document.txt", "Rivera_Ana_PaymentPlan_2026-03.txt"),
         },
         {
-          instruction: "Open Lakeside Medical Practice Drive and search it for \"Rivera\".",
-          hint: "Select Lakeside Medical Practice Drive in the navigation pane (or the address bar). Click the search box at the top right, type Rivera and press Enter. Files from several folders appear.",
+          instruction: "Open Harborline Builders Practice Drive and search it for \"Rivera\".",
+          hint: "Select Harborline Builders Practice Drive in the navigation pane (or the address bar). Click the search box at the top right, type Rivera and press Enter. Files from several folders appear.",
           steps: [cmd("explorer.search", "Rivera")],
         },
         {
@@ -567,12 +567,12 @@ export const labsWindowsSims: Record<string, SimDefinition[]> = {
       app: "windows",
       title: "Challenge Lab: Check the front desk computer's connection",
       scenario:
-        "Before you write an internet troubleshooting checklist for Lakeside Medical Associates, gather real information: look up the computer's IP address with ipconfig, then test which websites load. Record what you find in Network Check.txt.",
+        "Before you write an internet troubleshooting checklist for Harborline Builders, gather real information: look up the computer's IP address with ipconfig, then test which websites load. Record what you find in Network Check.txt.",
       fileName: "Windows",
       minutes: 6,
       initial: winDoc({
         user: USER,
-        net: { type: "ethernet", ip: "192.168.1.57", gateway: "192.168.1.1", dns: "192.168.1.1", hosts: { "cdc.gov": "198.246.102.39", "cms.gov": "104.103.70.65" }, nxdomain: ["billing.lakesidemedical.example"] },
+        net: { type: "ethernet", ip: "192.168.1.57", gateway: "192.168.1.1", dns: "192.168.1.1", hosts: { "cdc.gov": "198.246.102.39", "cms.gov": "104.103.70.65" }, nxdomain: ["billing.harborlinebuilders.example"] },
         web: {
           "cdc.gov": page("Centers for Disease Control and Prevention | CDC", "CDC", "#005eaa", [
             { t: "h1", text: "Centers for Disease Control and Prevention" },
@@ -614,14 +614,14 @@ export const labsWindowsSims: Record<string, SimDefinition[]> = {
           steps: [cmd("edge.newTab"), cmd("edge.nav", "cms.gov")],
         },
         {
-          instruction: "Open a new tab and go to the clinic's billing portal, \"billing.lakesidemedical.example\".",
-          hint: "Select + next to the tabs, type billing.lakesidemedical.example and press Enter. Read what Edge shows.",
-          steps: [cmd("edge.newTab"), cmd("edge.nav", "billing.lakesidemedical.example")],
+          instruction: "Open a new tab and go to the clinic's billing portal, \"billing.harborlinebuilders.example\".",
+          hint: "Select + next to the tabs, type billing.harborlinebuilders.example and press Enter. Read what Edge shows.",
+          steps: [cmd("edge.newTab"), cmd("edge.nav", "billing.harborlinebuilders.example")],
         },
         {
           instruction: "In Network Check.txt, list the sites that loaded after \"Sites that loaded:\" and the address that did not load after \"Site that did not load:\", then save.",
           hint: "Switch to Notepad, type cdc.gov and cms.gov on the first line and the billing portal's address on the second, then press Ctrl+S.",
-          steps: [note("Documents/Network Check.txt", "cdc.gov", "cms.gov", "load: billing.lakesidemedical")],
+          steps: [note("Documents/Network Check.txt", "cdc.gov", "cms.gov", "load: billing.harborlineical")],
         },
       ],
     },
@@ -634,7 +634,7 @@ export const labsWindowsSims: Record<string, SimDefinition[]> = {
       app: "windows",
       title: "Challenge Lab: Build and export a favorites library",
       scenario:
-        "Your supervisor at Lakeside Medical Associates wants a shared set of trusted links for new staff. Organize favorites into folders by category, find the official HIPAA Privacy Rule summary with a site: search, and export the favorites to a file you could share with a colleague.",
+        "Your supervisor at Harborline Builders wants a shared set of trusted links for new staff. Organize favorites into folders by category, find the official HIPAA Privacy Rule summary with a site: search, and export the favorites to a file you could share with a colleague.",
       fileName: "Windows",
       minutes: 7,
       initial: winDoc({
@@ -714,20 +714,20 @@ export const labsWindowsSims: Record<string, SimDefinition[]> = {
       app: "windows",
       title: "Challenge Lab: Check suspicious links safely",
       scenario:
-        "Two emails in the Lakeside Medical Associates front desk inbox ask you to sign in. In this practice browser, follow each link only to inspect it: read the address and the site information, report the fake page, heed the Microsoft Defender SmartScreen warning, and reach the real sites by typing their addresses. Never test suspicious links on a real computer.",
+        "Two emails in the Harborline Builders front desk inbox ask you to sign in. In this practice browser, follow each link only to inspect it: read the address and the site information, report the fake page, heed the Microsoft Defender SmartScreen warning, and reach the real sites by typing their addresses. Never test suspicious links on a real computer.",
       fileName: "Windows",
       minutes: 6,
       initial: winDoc({
         user: USER,
         web: {
-          "mail.lakesidemedical.example/inbox": page("Inbox - Lakeside Medical Mail", "Lakeside Medical Mail", "#2b4c7e", [
+          "mail.harborlinebuilders.example/inbox": page("Inbox - Harborline Builders Mail", "Harborline Builders Mail", "#2b4c7e", [
             { t: "h2", text: "Action required: revalidate your Medicare provider enrollment" },
             { t: "small", text: "From: CMS Provider Services <alerts@cms-medicare-update.net>   To: Front Desk" },
             { t: "p", text: "Your enrollment will be deactivated in 24 hours unless you sign in and confirm your details." },
             { t: "link", text: "Revalidate your enrollment", href: "cms-medicare-update.net/login" },
             { t: "hr" },
-            { t: "h2", text: "Contoso Health Plan: update your provider portal password" },
-            { t: "small", text: "From: Contoso Health Plan <no-reply@contoso-provider-portal.com>   To: Front Desk" },
+            { t: "h2", text: "Contoso Property Group: update your provider portal password" },
+            { t: "small", text: "From: Contoso Property Group <no-reply@contoso-provider-portal.com>   To: Front Desk" },
             { t: "p", text: "We upgraded our security. Update your credentials to keep submitting claims." },
             { t: "link", text: "Update credentials", href: "contoso-provider-portal.com/update-credentials" },
           ]),
@@ -739,14 +739,14 @@ export const labsWindowsSims: Record<string, SimDefinition[]> = {
             { t: "h1", text: "Centers for Medicare & Medicaid Services" },
             { t: "p", text: "Official information for providers and patients. CMS does not ask you to sign in through a link in an email." },
           ]),
-          "contoso-provider-portal.com/update-credentials": page("Contoso Health Plan | Update credentials", "Contoso Health Plan", "#0b6a5a", [{ t: "h1", text: "Update your credentials" }], { unsafe: true }),
-          "providers.contoso.com": page("Contoso Health Plan | Provider portal", "Contoso Health Plan", "#0b6a5a", [
+          "contoso-provider-portal.com/update-credentials": page("Contoso Property Group | Update credentials", "Contoso Property Group", "#0b6a5a", [{ t: "h1", text: "Update your credentials" }], { unsafe: true }),
+          "providers.contoso.com": page("Contoso Property Group | Provider portal", "Contoso Property Group", "#0b6a5a", [
             { t: "h1", text: "Provider portal" },
-            { t: "p", text: "Sign in with your provider account. Contoso Health Plan never emails you a link to change your password." },
+            { t: "p", text: "Sign in with your provider account. Contoso Property Group never emails you a link to change your password." },
           ]),
         },
         fs: pc({ documents: [D("Front Desk")] }),
-        windows: [{ id: "edge", app: "edge", tabs: [{ id: "t1", url: "mail.lakesidemedical.example/inbox" }], tab: "t1" }],
+        windows: [{ id: "edge", app: "edge", tabs: [{ id: "t1", url: "mail.harborlinebuilders.example/inbox" }], tab: "t1" }],
         focus: "edge",
       }),
       tasks: [
@@ -767,11 +767,11 @@ export const labsWindowsSims: Record<string, SimDefinition[]> = {
         },
         {
           instruction: "Go back to the inbox, open the \"Update credentials\" link, and leave the site when Microsoft Defender SmartScreen warns you.",
-          hint: "Select Back until the inbox shows (or type mail.lakesidemedical.example/inbox). Select Update credentials, then select Go back on the red warning page.",
+          hint: "Select Back until the inbox shows (or type mail.harborlinebuilders.example/inbox). Select Update credentials, then select Go back on the red warning page.",
           steps: [cmd("edge.nav", "contoso-provider-portal.com/update-credentials"), cmd("edge.smartBack")],
         },
         {
-          instruction: "Reach the real Contoso Health Plan portal by typing \"providers.contoso.com\".",
+          instruction: "Reach the real Contoso Property Group portal by typing \"providers.contoso.com\".",
           hint: "Click the address bar, type providers.contoso.com and press Enter.",
           steps: [cmd("edge.nav", "providers.contoso.com")],
         },
@@ -787,7 +787,7 @@ export const labsWindowsSims: Record<string, SimDefinition[]> = {
       app: "windows",
       title: "Challenge Lab: Printer and scanner assessment",
       scenario:
-        "You are assessing the front desk equipment at Lakeside Medical Associates. Check which printer is the default, fix it so intake forms print at the front desk, print a form and find it in the print queue, then scan a document and check the size of the file. Record findings in Equipment Check.txt.",
+        "You are assessing the front desk equipment at Harborline Builders. Check which printer is the default, fix it so intake forms print at the front desk, print a form and find it in the print queue, then scan a document and check the size of the file. Record findings in Equipment Check.txt.",
       fileName: "Windows",
       minutes: 8,
       initial: winDoc({
@@ -799,7 +799,7 @@ export const labsWindowsSims: Record<string, SimDefinition[]> = {
         fs: pc({
           documents: [
             F("Equipment Check.txt", "10/20/2026 9:12 AM", "1 KB", { text: "Printer and scanner check\nDefault printer: \nScan file size: \n" }),
-            F("Intake Form.docx", "10/15/2026 8:30 AM", "42 KB", { text: "Lakeside Medical Associates\nNew Patient Intake Form\nName: ____________  Date of birth: ________" }),
+            F("Intake Form.docx", "10/15/2026 8:30 AM", "42 KB", { text: "Harborline Builders\nNew Patient Intake Form\nName: ____________  Date of birth: ________" }),
           ],
           pictures: [D("Screenshots")],
         }),
@@ -853,7 +853,7 @@ export const labsWindowsSims: Record<string, SimDefinition[]> = {
       app: "windows",
       title: "Challenge Lab: Set up the display for comfortable viewing",
       scenario:
-        "After adjusting the front desk chair and monitor at Lakeside Medical Associates, finish the setup in Windows: use the monitor's recommended resolution, make everything a little larger so you can read from a comfortable distance instead of leaning in, and bring up the second monitor that is plugged in but dark.",
+        "After adjusting the front desk chair and monitor at Harborline Builders, finish the setup in Windows: use the monitor's recommended resolution, make everything a little larger so you can read from a comfortable distance instead of leaning in, and bring up the second monitor that is plugged in but dark.",
       fileName: "Windows",
       minutes: 5,
       initial: winDoc({
@@ -907,7 +907,7 @@ export const labsWindowsSims: Record<string, SimDefinition[]> = {
       app: "windows",
       title: "Challenge Lab: Troubleshoot a dead keyboard and a dark monitor",
       scenario:
-        "At Lakeside Medical Associates, the front desk USB keyboard stopped typing after it was moved to another port, and the second monitor is dark. Use the five-step method without unplugging anything: check the device's status, find the error in Device Manager, reinstall the device, restart, and test. Record the error in Incident Report.txt.",
+        "At Harborline Builders, the front desk USB keyboard stopped typing after it was moved to another port, and the second monitor is dark. Use the five-step method without unplugging anything: check the device's status, find the error in Device Manager, reinstall the device, restart, and test. Record the error in Incident Report.txt.",
       fileName: "Windows",
       minutes: 8,
       initial: winDoc({
@@ -977,14 +977,14 @@ export const labsWindowsSims: Record<string, SimDefinition[]> = {
       app: "teams",
       title: "Challenge Lab: Test your setup and practice screen sharing",
       scenario:
-        "Before the staff meeting at Lakeside Medical Associates, set up and test the headset you use for calls, schedule a short practice meeting with only yourself, check your video preview, and practice sharing a single window instead of your whole screen.",
+        "Before the staff meeting at Harborline Builders, set up and test the headset you use for calls, schedule a short practice meeting with only yourself, check your video preview, and practice sharing a single window instead of your whole screen.",
       fileName: "Microsoft Teams",
       minutes: 7,
       initial: teamsDoc({
-        org: "Lakeside Medical Associates",
+        org: "Harborline Builders",
         today: "2026-10-20",
         now: "10:02 AM",
-        me: { name: "Maya Torres", title: "Front Desk Assistant", email: "maya.torres@lakesidemedical.example", presence: "Available" },
+        me: { name: "Maya Torres", title: "Front Desk Assistant", email: "maya.torres@harborlinebuilders.example", presence: "Available" },
         people: [
           { id: "p-rosa", name: "Rosa Delgado", title: "Office Manager", presence: "Available" },
           { id: "p-ken", name: "Ken Watanabe", title: "Billing Specialist", presence: "Busy" },
@@ -992,7 +992,7 @@ export const labsWindowsSims: Record<string, SimDefinition[]> = {
         chats: [
           { id: "c-rosa", members: ["p-rosa"], messages: [{ id: "m-r1", from: "p-rosa", time: "9:40 AM", text: "Please test your headset and practice sharing a window before the staff meeting." }] },
         ],
-        teams: [{ id: "t-lma", name: "Lakeside Front Office", color: "#0f6cbd", channels: [{ id: "ch-gen", name: "General", posts: [] }] }],
+        teams: [{ id: "t-lma", name: "Harborline Front Office", color: "#0f6cbd", channels: [{ id: "ch-gen", name: "General", posts: [] }] }],
         files: [],
         devices: {
           speakers: ["Speakers (Realtek(R) Audio)", "Headset Earphone (Contoso USB Headset)"],
@@ -1004,7 +1004,7 @@ export const labsWindowsSims: Record<string, SimDefinition[]> = {
           noise: "Auto",
         },
         av: { camera: true, mic: true },
-        windows: ["Front Desk Procedures.docx - Word", "Lakeside EHR - Patient Chart", "Inbox - Maya Torres - Outlook", "Microsoft Edge"],
+        windows: ["Front Desk Procedures.docx - Word", "Harborline EHR - Patient Chart", "Inbox - Maya Torres - Outlook", "Microsoft Edge"],
         events: [],
         seq: 100,
         start: { view: "calendar" },

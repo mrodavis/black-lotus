@@ -20,7 +20,7 @@ export const cloudModule3Lessons: Lesson[] = [
         blocks: [
           {
             type: "scenario",
-            role: "You work the front desk at Lakeside Medical Associates.",
+            role: "You work the front desk at Harborline Builders.",
             text: "You move between the EHR, Outlook, a browser, and a spreadsheet constantly. Done with the mouse — minimize, find, click, restore — each switch costs several seconds. Across a day of hundreds of switches, that is a meaningful part of your time spent managing windows rather than doing work.",
             task: "Learn the navigation shortcuts that make window management nearly free.",
           },
@@ -111,7 +111,7 @@ export const cloudModule3Lessons: Lesson[] = [
         blocks: [
           {
             type: "scenario",
-            role: "You inherit the shared drive at Lakeside Medical Associates.",
+            role: "You inherit the shared drive at Harborline Builders.",
             text: "It contains 1,400 files across four levels of folders. Names include 'letter final.docx', 'letter final v2.docx', 'letter FINAL USE THIS.docx', and 'Copy of Copy of intake form.docx'. Nobody can find anything, so people save new copies rather than search — which makes it worse every week.",
             task: "Design a structure and naming convention that stays usable as it grows.",
           },

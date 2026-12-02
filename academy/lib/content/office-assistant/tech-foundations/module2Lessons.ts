@@ -14,7 +14,7 @@ export const module2Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "A new patient at Lakeside Medical Associates filled out paperwork that needs to be scanned and saved to the correct folder on the network drive. A billing invoice arrived by email and needs to be downloaded into the Billing folder for this month. And a staff member accidentally saved a file to the Desktop instead of the proper network location. All three tasks require you to understand how files, folders, and drives work — and this lesson gives you exactly that foundation.",
+            text: "A new patient at Harborline Builders filled out paperwork that needs to be scanned and saved to the correct folder on the network drive. A billing invoice arrived by email and needs to be downloaded into the Billing folder for this month. And a staff member accidentally saved a file to the Desktop instead of the proper network location. All three tasks require you to understand how files, folders, and drives work — and this lesson gives you exactly that foundation.",
           },
         ],
       },
@@ -46,7 +46,7 @@ export const module2Lessons: Lesson[] = [
           {
             type: "list",
             items: [
-              "Think of folder structure like a physical filing cabinet — the drives are the cabinet, the top-level folders are the drawers, and subfolders are the hanging folders and manila folders inside. At Lakeside Medical Associates, the network drive might be organized as: Network Drive (Z:) > Patient Files > 2025 > January > Rodriguez_Maria. Every level of that hierarchy serves a navigation purpose.",
+              "Think of folder structure like a physical filing cabinet — the drives are the cabinet, the top-level folders are the drawers, and subfolders are the hanging folders and manila folders inside. At Harborline Builders, the network drive might be organized as: Network Drive (Z:) > Patient Files > 2025 > January > Rodriguez_Maria. Every level of that hierarchy serves a navigation purpose.",
               "Nesting too deep creates friction — a folder structure that is more than four or five levels deep becomes difficult to navigate. If you find yourself clicking through seven subfolders to reach a file, the structure has become too granular. A good rule is: if you can describe the path in one clear sentence, the structure is about right.",
               "Top-level folders should reflect major categories of work — for a medical office, top-level folders might be: Patient Files, Billing, Staff, Vendor Contracts, Policies & Procedures, and Marketing. Everything else lives inside these categories. Do not create new top-level folders without discussing with your supervisor — shared drives require organizational agreement to stay consistent.",
               "Subfolder naming conventions should match parent folders — if patient file folders are named 'LastName_FirstName,' subfolder names should follow a consistent pattern too. Inconsistency makes search and sorting harder. Agree on naming conventions with your team before creating a new folder hierarchy.",
@@ -64,7 +64,7 @@ export const module2Lessons: Lesson[] = [
           {
             type: "list",
             items: [
-              "Local drives (C: drive) store files on your own computer — files saved here are only accessible from your workstation. This is appropriate for personal notes, draft documents you have not finished, or temporary files. It is NOT appropriate for patient records, billing files, or any file that needs to be accessed by a colleague or survive if your computer fails. At Lakeside Medical Associates, saving patient records locally is also a potential HIPAA violation.",
+              "Local drives (C: drive) store files on your own computer — files saved here are only accessible from your workstation. This is appropriate for personal notes, draft documents you have not finished, or temporary files. It is NOT appropriate for patient records, billing files, or any file that needs to be accessed by a colleague or survive if your computer fails. At Harborline Builders, saving patient records locally is also a potential HIPAA violation.",
               "Network drives (mapped drives like Z: or P:) store files on a central server — any authorized staff member can access them from their own workstation. Files here are typically backed up automatically by IT. This is the correct location for all practice-related documents: patient files, billing records, staff communications, and templates. Always confirm with your supervisor which network drive is the correct location for a new type of file.",
               "Cloud storage (OneDrive, SharePoint) works like a network drive but is accessible from anywhere with an internet connection — it is increasingly common in medical offices that use Microsoft 365. OneDrive files sync automatically between your computer and the cloud, so you can work on a document from home or on a different workstation if needed. In an office with proper IT setup, the network drive and OneDrive may be the same location — SharePoint drives can be mapped like network drives.",
             ],
@@ -73,20 +73,20 @@ export const module2Lessons: Lesson[] = [
             type: "drag-drop",
             mode: "sort",
             title: "Where can a scanned intake form go?",
-            prompt: "Sort each storage location: is it an approved place for patient documents at Lakeside Medical Associates, or never for patient documents?",
+            prompt: "Sort each storage location: is it an approved place for patient documents at Harborline Builders, or never for patient documents?",
             buckets: [
               { id: "ok", label: "Approved for patient documents" },
               { id: "no", label: "Never for patient documents" },
             ],
             items: [
-              { id: "net", text: "The practice's network drive (Patient Files folder)", bucket: "ok" },
-              { id: "sp", text: "The practice's Microsoft 365 SharePoint or OneDrive set up by IT", bucket: "ok" },
+              { id: "net", text: "The company's network drive (Patient Files folder)", bucket: "ok" },
+              { id: "sp", text: "The company's Microsoft 365 SharePoint or OneDrive set up by IT", bucket: "ok" },
               { id: "desk", text: "Your Desktop on the local C: drive", bucket: "no" },
               { id: "usb", text: "Your personal USB flash drive", bucket: "no" },
               { id: "pcloud", text: "Your personal Google Drive, Dropbox, or iCloud", bucket: "no" },
               { id: "pmail", text: "Your personal email account", bucket: "no" },
             ],
-            explanation: "Patient records belong only in locations the practice controls, backs up, and protects. Local drives, personal devices, and personal accounts are not covered by the practice's safeguards.",
+            explanation: "Patient records belong only in locations the practice controls, backs up, and protects. Local drives, personal devices, and personal accounts are not covered by the company's safeguards.",
           },
         ],
       },
@@ -140,10 +140,10 @@ export const module2Lessons: Lesson[] = [
         type: "list",
         ordered: true,
         items: [
-          "In your Documents folder, create a top-level folder named \"Lakeside Medical Practice Drive\". Inside it, create four folders: Patient Files, Billing, Staff, and Policies.",
+          "In your Documents folder, create a top-level folder named \"Harborline Builders Practice Drive\". Inside it, create four folders: Patient Files, Billing, Staff, and Policies.",
           "Inside Patient Files, create folders for last year and this year (2025 and 2026 in the Challenge Lab). Inside this year's folder, create a folder for each of the first three months: January, February, and March.",
           "Create three blank Word documents (New › Microsoft Word Document) with names that follow the convention LastName_FirstName_DocumentType_YYYY-MM, one in each month's folder, for example Rivera_Ana_Intake_2026-01 in January.",
-          "In File Explorer, expand the Lakeside Medical Practice Drive folder in the navigation pane so the whole folder tree shows.",
+          "In File Explorer, expand the Harborline Builders Practice Drive folder in the navigation pane so the whole folder tree shows.",
         ],
       },
       {
@@ -167,7 +167,7 @@ export const module2Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "It is end-of-month at Lakeside Medical Associates. You need to move all of January's billing files into an archive folder, copy the updated supply order template to three different department folders, rename last year's policy documents to include the year in the file name, and permanently delete 20 duplicate files that have been cluttering the network drive. Each of these tasks requires a different file operation — and knowing exactly which one to use prevents mistakes that can be costly to undo.",
+            text: "It is end-of-month at Harborline Builders. You need to move all of January's billing files into an archive folder, copy the updated supply order template to three different department folders, rename last year's policy documents to include the year in the file name, and permanently delete 20 duplicate files that have been cluttering the network drive. Each of these tasks requires a different file operation — and knowing exactly which one to use prevents mistakes that can be costly to undo.",
           },
         ],
       },
@@ -234,7 +234,7 @@ export const module2Lessons: Lesson[] = [
               "Sending files to the Recycle Bin is the default delete — select the file and press Delete (or right-click > Delete). The file is moved to the Recycle Bin and is NOT immediately deleted. You can restore it from the Recycle Bin at any time until the Recycle Bin is emptied. This is your safety net for accidental deletions.",
               "Permanently deleting files bypasses the Recycle Bin — press Shift+Delete to delete a file without sending it to the Recycle Bin first. Only use Shift+Delete when you are completely certain you want the file gone immediately. For routine file cleanup, always use the normal Delete key so the Recycle Bin provides a recovery window.",
               "Empty the Recycle Bin deliberately, not automatically — right-click the Recycle Bin icon on the Desktop and choose 'Empty Recycle Bin' when you are sure none of the files inside are needed. Never set Windows to auto-empty the Recycle Bin on a schedule if you manage important files, because an accidental deletion discovered the next day cannot be recovered from an emptied Recycle Bin without IT backup restoration.",
-              "For patient records, deleting files may require authorization — at Lakeside Medical Associates, you should never permanently delete patient records without explicit supervisor authorization, even if the records appear to be duplicates. Patient records may have legal retention requirements. If you are unsure whether a file should be deleted, archive it in a 'Review for Deletion' folder and consult your supervisor.",
+              "For patient records, deleting files may require authorization — at Harborline Builders, you should never permanently delete patient records without explicit supervisor authorization, even if the records appear to be duplicates. Patient records may have legal retention requirements. If you are unsure whether a file should be deleted, archive it in a 'Review for Deletion' folder and consult your supervisor.",
             ],
           },
         ],
@@ -278,7 +278,7 @@ export const module2Lessons: Lesson[] = [
     challenge: [
       {
         type: "paragraph",
-        text: "Practice the essential file operations on the Lakeside Medical Practice Drive you built in the previous lesson, the same end-of-month jobs described in this lesson's scenario.",
+        text: "Practice the essential file operations on the Harborline Builders Practice Drive you built in the previous lesson, the same end-of-month jobs described in this lesson's scenario.",
       },
       {
         type: "callout",
@@ -316,7 +316,7 @@ export const module2Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "A provider at Lakeside Medical Associates needs the consultation notes from a patient visit in September. It is now May. The file could be on the network drive, in Outlook, or on a backup. You have three minutes to find it before the provider's next appointment. Without knowing how to search effectively — and without a consistent naming convention for the file — you are guessing. With the right search skills and naming system, you find it in 30 seconds.",
+            text: "A provider at Harborline Builders needs the consultation notes from a patient visit in September. It is now May. The file could be on the network drive, in Outlook, or on a backup. You have three minutes to find it before the provider's next appointment. Without knowing how to search effectively — and without a consistent naming convention for the file — you are guessing. With the right search skills and naming system, you find it in 30 seconds.",
           },
         ],
       },
@@ -352,7 +352,7 @@ export const module2Lessons: Lesson[] = [
               "Include a date in YYYY-MM-DD or YYYY-MM format at the end — dates in this format sort chronologically when files are sorted alphabetically, because year comes before month and month before day. A file named 'Rodriguez_Maria_Intake_2025-05' will automatically appear above 'Rodriguez_Maria_Intake_2025-06' in alphabetical sort, giving you natural chronological order without extra effort.",
               "Include the document type — what kind of document is it? Intake, ConsultNotes, LabResult, Invoice, Contract, Policy. Adding the document type in the middle of the name makes file lists scannable at a glance. 'Smith_James_LabResult_2025-03' is immediately recognizable without opening it.",
               "Avoid vague names — 'Final,' 'Updated,' 'New,' 'Revised,' and 'v2' are temporary labels that become meaningless over time. If a document goes through multiple revisions, use dates to distinguish versions: 'PolicyHandbook_2025-01' is clearer than 'PolicyHandbook_Final_v2.' When a final approved version replaces a draft, delete or archive the draft rather than keeping both with confusing names.",
-              "Keep names reasonable in length — file names longer than 60 characters become difficult to read in file lists. Abbreviate when necessary (e.g., LMA for Lakeside Medical Associates) as long as the abbreviation is documented and consistently used by all staff.",
+              "Keep names reasonable in length — file names longer than 60 characters become difficult to read in file lists. Abbreviate when necessary (e.g., LMA for Harborline Builders) as long as the abbreviation is documented and consistently used by all staff.",
             ],
           },
         ],
@@ -433,7 +433,7 @@ export const module2Lessons: Lesson[] = [
     challenge: [
       {
         type: "paragraph",
-        text: "Apply professional naming conventions and practice file search techniques on your Lakeside Medical Practice Drive.",
+        text: "Apply professional naming conventions and practice file search techniques on your Harborline Builders Practice Drive.",
       },
       {
         type: "callout",
@@ -446,7 +446,7 @@ export const module2Lessons: Lesson[] = [
         items: [
           "In Details view, rename any files that do not follow the convention LastName_FirstName_DocumentType_YYYY-MM. In the Challenge Lab, fix Ana Rivera's \"rivera intake\" (January) and \"scan0042\" (her insurance card, February).",
           "Create two new text documents (New › Text Document) with correctly formatted names in two different folders, for example Rivera_Ana_VisitNotes_2026-03 in March and Rivera_Ana_PaymentPlan_2026-03 in Billing.",
-          "Open the Lakeside Medical Practice Drive folder and use the File Explorer search box to search for one patient's last name. Notice that files from several folders appear in one list.",
+          "Open the Harborline Builders Practice Drive folder and use the File Explorer search box to search for one patient's last name. Notice that files from several folders appear in one list.",
           "Sort the results by Date modified, then by Name. Write a one-sentence note on which sort is more useful for finding a patient's most recent document.",
         ],
       },
@@ -471,7 +471,7 @@ export const module2Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "Lakeside Medical Associates is expanding and adding two new front desk staff. Your supervisor asks you to document the office's file management system so the new hires can follow it from day one. You need to write a simple guide covering: where to save files, how to name them, when to archive old files, and how to avoid creating duplicate or orphaned files. This lesson gives you everything you need to build that system — and follow it yourself.",
+            text: "Harborline Builders is expanding and adding two new front desk staff. Your supervisor asks you to document the office's file management system so the new hires can follow it from day one. You need to write a simple guide covering: where to save files, how to name them, when to archive old files, and how to avoid creating duplicate or orphaned files. This lesson gives you everything you need to build that system — and follow it yourself.",
           },
         ],
       },
@@ -567,13 +567,13 @@ export const module2Lessons: Lesson[] = [
     challenge: [
       {
         type: "paragraph",
-        text: "Create a simple, practical File Management Quick Reference guide that could be used by a new hire on their first day at Lakeside Medical Associates. This challenge is a writing task in Word, so it works on school computers as well as your own.",
+        text: "Create a simple, practical File Management Quick Reference guide that could be used by a new hire on their first day at Harborline Builders. This challenge is a writing task in Word, so it works on school computers as well as your own.",
       },
       {
         type: "list",
         ordered: true,
         items: [
-          "In a new Word document, write a File Management Guide for Lakeside Medical Associates. Include five sections: Where to Save Files, File Naming Convention, Archiving Policy (when and how to archive), Duplicate File Handling, and What to Never Do (local storage, personal cloud, PHI in file names).",
+          "In a new Word document, write a File Management Guide for Harborline Builders. Include five sections: Where to Save Files, File Naming Convention, Archiving Policy (when and how to archive), Duplicate File Handling, and What to Never Do (local storage, personal cloud, PHI in file names).",
           "Format the guide using Heading styles (Heading 1 for each section title) and bulleted lists for each section's content. The guide should be printable on one page (use narrow margins if needed).",
           "Save the document as 'LMA_FileManagementGuide_YYYY-MM.docx' (use the current year and month) in your practice folder, then export it as a PDF (File › Export › Create PDF/XPS, or File › Save As and choose PDF).",
           "Ask a classmate or family member to read your guide and tell you whether they could follow it on their first day. Make any revisions based on their feedback and save the updated version with the same name.",

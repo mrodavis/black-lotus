@@ -1,12 +1,12 @@
 import type { SimDefinition } from "@/types/sim";
 import type { TeamsDoc } from "@/components/sim/apps/teams/types";
-import { TODAY, cmd, doc, lakeside, typeAll } from "./lakeside";
+import { TODAY, cmd, doc, harborline, typeAll } from "./harborline";
 
 /* Module 6: Working Smarter in Teams */
 
 const TASKS: TeamsDoc["tasks"] = [
   { id: "t-1", title: "Restock intake clipboards", due: "10/21/2026", assigned: "Alex Morgan", plan: "Front Office" },
-  { id: "t-2", title: "Call Dr. Shah's Friday patients", due: "10/22/2026", assigned: "Omar Haddad", plan: "Front Office" },
+  { id: "t-2", title: "Call Priya Shah's Friday patients", due: "10/22/2026", assigned: "Omar Haddad", plan: "Front Office" },
   { id: "t-3", title: "Update the copay log", due: "10/23/2026", assigned: "Alex Morgan" },
 ];
 
@@ -62,7 +62,7 @@ export const teamsModule6Sims: Record<string, SimDefinition[]> = {
         "The label printer is jammed again and typing back and forth with IT is too slow. Call Luis from the Calls app, then call Tasha from your chat about Room 2, and switch to video so she can see the supply shelf.",
       fileName: "Microsoft Teams",
       minutes: 5,
-      initial: doc(lakeside({ start: { view: "calls" } })),
+      initial: doc(harborline({ start: { view: "calls" } })),
       tasks: [
         {
           instruction: "In Calls, call Luis Ortega.",
@@ -111,7 +111,7 @@ export const teamsModule6Sims: Record<string, SimDefinition[]> = {
         "Make two quick Teams calls the professional way and follow up in writing. Print or save your results page when you finish.",
       fileName: "Microsoft Teams",
       minutes: 5,
-      initial: doc(lakeside({ start: { view: "chat", conv: "c-kevin" } })),
+      initial: doc(harborline({ start: { view: "chat", conv: "c-kevin" } })),
       tasks: [
         {
           instruction: "Start an audio call with Kevin Patel from your chat with him.",
@@ -154,7 +154,7 @@ export const teamsModule6Sims: Record<string, SimDefinition[]> = {
         "Saturday's flu clinic needs a few tasks tracked and a small purchase approved. Add Planner to your app bar, assign the tasks, check off what is done, and send Maria an approval request for the new printer roller.",
       fileName: "Microsoft Teams",
       minutes: 6,
-      initial: doc(lakeside({ tasks: TASKS, start: { view: "chat", conv: "c-maria" } })),
+      initial: doc(harborline({ tasks: TASKS, start: { view: "chat", conv: "c-maria" } })),
       tasks: [
         {
           instruction: "Open Planner from Apps and pin it to the app bar.",
@@ -192,7 +192,7 @@ export const teamsModule6Sims: Record<string, SimDefinition[]> = {
         "Use Planner and Approvals to organize your week. Print or save your results page when you finish.",
       fileName: "Microsoft Teams",
       minutes: 5,
-      initial: doc(lakeside({ tasks: TASKS, start: { view: "apps" } })),
+      initial: doc(harborline({ tasks: TASKS, start: { view: "apps" } })),
       tasks: [
         {
           instruction: "Pin Planner and Approvals to the app bar.",
@@ -231,7 +231,7 @@ export const teamsModule6Sims: Record<string, SimDefinition[]> = {
         "Maria sent a Loop checklist of flu clinic supplies, so everyone can add to one list instead of replying with separate messages. Add what is missing, then start a Loop component of your own.",
       fileName: "Microsoft Teams",
       minutes: 5,
-      initial: doc(withLoop(lakeside({ start: { view: "chat", conv: "c-maria" } }))),
+      initial: doc(withLoop(harborline({ start: { view: "chat", conv: "c-maria" } }))),
       tasks: [
         {
           instruction: "Add “Alcohol pads” to Maria's flu clinic supplies checklist.",
@@ -269,7 +269,7 @@ export const teamsModule6Sims: Record<string, SimDefinition[]> = {
         "Use Loop components so a group works on one list instead of a stream of replies. Print or save your results page when you finish.",
       fileName: "Microsoft Teams",
       minutes: 4,
-      initial: doc(withLoop(lakeside({ start: { view: "chat", conv: "c-maria" } }))),
+      initial: doc(withLoop(harborline({ start: { view: "chat", conv: "c-maria" } }))),
       tasks: [
         {
           instruction: "Add “Ice packs” to Maria's flu clinic supplies checklist.",
@@ -299,7 +299,7 @@ export const teamsModule6Sims: Record<string, SimDefinition[]> = {
         "Renee posted a long list of new privacy steps, the afternoon glare makes your screen hard to read, and the huddle is in a noisy room. Use the accessibility tools built into Teams.",
       fileName: "Microsoft Teams",
       minutes: 5,
-      initial: doc(huddle(withLongPost(lakeside({ start: { view: "chat", conv: "ch-safety", tab: "posts" } })))),
+      initial: doc(huddle(withLongPost(harborline({ start: { view: "chat", conv: "ch-safety", tab: "posts" } })))),
       tasks: [
         {
           instruction: "Open Renee's post “New check-in privacy steps” in Immersive Reader.",
@@ -338,7 +338,7 @@ export const teamsModule6Sims: Record<string, SimDefinition[]> = {
         "Try the Teams accessibility tools a coworker might need. Print or save your results page when you finish.",
       fileName: "Microsoft Teams",
       minutes: 4,
-      initial: doc(huddle(withLongPost(lakeside({ start: { view: "chat", conv: "ch-safety", tab: "posts" } })))),
+      initial: doc(huddle(withLongPost(harborline({ start: { view: "chat", conv: "ch-safety", tab: "posts" } })))),
       tasks: [
         {
           instruction: "Open Renee's post in Immersive Reader.",

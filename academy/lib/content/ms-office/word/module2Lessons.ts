@@ -29,8 +29,8 @@ export const wordModule2Lessons: Lesson[] = [
          blocks: [
            {
              type: "scenario",
-             role: "You are assembling a patient handout at Lakeside Medical Associates.",
-             text: "A nurse sends you three paragraphs pasted from a manufacturer's website. You drop them into your handout and the text arrives in blue Arial 14 with a gray background, nothing like the rest of your document. You spend eleven minutes manually re-formatting it. There is a keystroke that would have prevented all eleven.",
+             role: "You are assembling a customer handout at Harborline Builders.",
+             text: "A project manager sends you three paragraphs pasted from a manufacturer's website. You drop them into your handout and the text arrives in blue Arial 14 with a gray background, nothing like the rest of your document. You spend eleven minutes manually re-formatting it. There is a keystroke that would have prevented all eleven.",
              task: "Learn to control what comes along when text moves — and to select exactly the text you mean, the first time.",
            },
            {
@@ -205,7 +205,7 @@ export const wordModule2Lessons: Lesson[] = [
           {
             type: "worked-example",
             title: "Pasting three paragraphs from a website into a formatted handout",
-            task: "Add manufacturer instructions to a patient handout so they match the handout's existing fonts and spacing rather than the website's.",
+            task: "Add manufacturer care instructions to a customer handout so they match the handout's existing fonts and spacing rather than the website's.",
             steps: [
               {
                 move: "Select the source text on the web page and copy it with Ctrl+C.",
@@ -300,8 +300,8 @@ export const wordModule2Lessons: Lesson[] = [
        blocks: [
          {
            type: "scenario",
-           role: "You are producing a discharge instruction sheet at Lakeside Medical Associates.",
-           text: "A patient needs to know two things above all: take the medication with food, and call immediately if a fever passes 101°F. You have written both. They sit in the middle of a wall of identical gray text, and the patient will read neither.",
+           role: "You are producing a discharge instruction sheet at Harborline Builders.",
+           text: "A homeowner needs to know two things above all: stay off the new deck stain for 48 hours, and call immediately if water shows up under the new window. You have written both. They sit in the middle of a wall of identical gray text, and the homeowner will read neither.",
            task: "Use formatting to make the most important information impossible to miss — and to make everything else recede.",
          },
          {
@@ -654,8 +654,8 @@ export const wordModule2Lessons: Lesson[] = [
          blocks: [
            {
              type: "scenario",
-             role: "You maintain practice documents at Lakeside Medical Associates.",
-             text: "The practice's billing contact changes and you must update the name in a forty-page policy manual. You open Replace, type the old surname, type the new one, and click Replace All. Word reports 63 replacements. The name appeared 61 times — the other two were inside the words 'Manning' and 'planning,' which are now nonsense.",
+             role: "You maintain company documents at Harborline Builders.",
+             text: "The company's billing contact changes and you must update the name in a forty-page policy manual. You open Replace, type the old surname, type the new one, and click Replace All. Word reports 63 replacements. The name appeared 61 times — the other two were inside the words 'Manning' and 'planning,' which are now nonsense.",
              task: "Learn the two checkboxes that turn Replace All from a risk into a reliable tool.",
            },
            {
@@ -857,8 +857,8 @@ export const wordModule2Lessons: Lesson[] = [
        blocks: [
          {
            type: "scenario",
-           role: "You are writing front-desk procedures at Lakeside Medical Associates.",
-           text: "You document the check-in process as a bulleted list. A new hire reads it, verifies insurance before confirming the patient's identity, and discloses coverage details to the wrong person. The steps were all correct. Nothing told the reader they had to happen in order.",
+           role: "You are writing front-desk procedures at Harborline Builders.",
+           text: "You document the new-job intake process as a bulleted list. A new hire reads it, schedules the crew before the customer signs the estimate, and sends a truck to a job that was never approved. The steps were all correct. Nothing told the reader they had to happen in order.",
            task: "Use list type to communicate whether sequence matters — because readers genuinely read it that way.",
          },
          {
@@ -884,7 +884,7 @@ export const wordModule2Lessons: Lesson[] = [
                "Order is required; doing them out of sequence causes harm",
              ],
              [
-               "Documents to bring to an appointment",
+               "Documents to have ready for the estimate visit",
                "Bulleted",
                "All are needed; order is irrelevant",
              ],
@@ -1121,22 +1121,22 @@ export const wordModule2Lessons: Lesson[] = [
        blocks: [
          {
            type: "scenario",
-           role: "You are publishing the patient resources page at Lakeside Medical Associates.",
-           text: "Your document has nine links, and every one says 'click here.' A patient using a screen reader asks it to list the links on the page — a standard way to navigate. The software reads: click here, click here, click here, nine times. The page is unusable, and nothing about it looks wrong on screen.",
+           role: "You are publishing the customer resources page at Harborline Builders.",
+           text: "Your document has nine links, and every one says 'click here.' A customer using a screen reader asks it to list the links on the page — a standard way to navigate. The software reads: click here, click here, click here, nine times. The page is unusable, and nothing about it looks wrong on screen.",
            task: "Write link text that says where the link goes, so the document works for everyone reading it.",
          },
          {
            type: "paragraph",
-           text: "Screen readers can extract a list of every link in a document, and many people navigate that way rather than reading linearly. That means link text has to make sense standing alone. 'Click here' conveys nothing out of context. 'Download the new patient intake form' conveys everything, and it reads better on screen too.",
+           text: "Screen readers can extract a list of every link in a document, and many people navigate that way rather than reading linearly. That means link text has to make sense standing alone. 'Click here' conveys nothing out of context. 'Download the new customer project form' conveys everything, and it reads better on screen too.",
          },
          {
            type: "paragraph",
-           text: "The rule is simple: put the destination in the link text itself. Instead of 'For directions, click here,' write 'See directions to our Lakeside office.' Instead of 'Our hours are listed here,' write 'View our current office hours.' The sentence gets shorter and the document gets more accessible at the same time.",
+           text: "The rule is simple: put the destination in the link text itself. Instead of 'For directions, click here,' write 'See directions to our Harborline office.' Instead of 'Our hours are listed here,' write 'View our current office hours.' The sentence gets shorter and the document gets more accessible at the same time.",
          },
          {
            type: "callout",
            variant: "warning",
-           text: "Printed documents cannot be clicked. If a document will be printed as well as read on screen, write the destination so it survives on paper — 'visit lakesidemedical.example/forms' — or add the address in parentheses after a descriptive link. A printed page full of blue underlined 'click here' is a dead end.",
+           text: "Printed documents cannot be clicked. If a document will be printed as well as read on screen, write the destination so it survives on paper — 'visit harborlinebuilders.example/forms' — or add the address in parentheses after a descriptive link. A printed page full of blue underlined 'click here' is a dead end.",
          },
          {
            type: "tip",
@@ -1334,8 +1334,8 @@ export const wordModule2Lessons: Lesson[] = [
        blocks: [
          {
            type: "scenario",
-           role: "You are preparing packets for tomorrow's new-patient orientation at Lakeside Medical Associates.",
-           text: "You send forty copies of a six-page packet to the printer. Two hundred and forty sheets later, you discover a seventh page containing one orphaned line — 'Thank you for choosing Lakeside.' Forty extra sheets, forty stapling errors, and a recycling bin full of paper.",
+           role: "You are preparing packets for tomorrow's new-hire orientation at Harborline Builders.",
+           text: "You send forty copies of a six-page packet to the printer. Two hundred and forty sheets later, you discover a seventh page containing one orphaned line — 'Thank you for choosing Harborline.' Forty extra sheets, forty stapling errors, and a recycling bin full of paper.",
            task: "Use the print pane to catch layout problems before they become physical objects.",
          },
          {

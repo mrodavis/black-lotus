@@ -2,7 +2,7 @@ import type { AccTable } from "@/components/sim/apps/access/types";
 import { fld, table } from "@/components/sim/apps/access/simkit";
 
 /*
- * Sample data for the Access practice sims: Lakeside Medical Associates, a
+ * Sample data for the Access practice sims: Harborline Builders, a
  * fictional Brooklyn practice. Every person, phone number (555-01xx) and
  * insurance ID here is invented.
  */
@@ -105,10 +105,10 @@ export const apptRelationships = () => [
 
 const SUPPLY_ROWS: (string | number)[][] = [
   // ItemID, ItemName, Category, Quantity, UnitCost, ReorderLevel, Vendor, OrderDate
-  [1, "Gloves, Nitrile Medium", "Medical", 12, 8.95, 20, "Brightline Medical", "2026-08-14"],
-  [2, "Gloves, Nitrile Large", "Medical", 25, 8.95, 20, "Brightline Medical", "2026-09-02"],
-  [3, "Gauze Pads 4x4", "Medical", 40, 6.5, 30, "Brightline Medical", "2026-09-18"],
-  [4, "Alcohol Prep Pads", "Medical", 18, 4.25, 25, "Brightline Medical", "2026-07-22"],
+  [1, "Gloves, Nitrile Medium", "Medical", 12, 8.95, 20, "Brightline Supply", "2026-08-14"],
+  [2, "Gloves, Nitrile Large", "Medical", 25, 8.95, 20, "Brightline Supply", "2026-09-02"],
+  [3, "Gauze Pads 4x4", "Medical", 40, 6.5, 30, "Brightline Supply", "2026-09-18"],
+  [4, "Alcohol Prep Pads", "Medical", 18, 4.25, 25, "Brightline Supply", "2026-07-22"],
   [5, "Exam Table Paper", "Medical", 9, 22.4, 10, "Clinic Source", "2026-06-30"],
   [6, "Tongue Depressors", "Medical", 30, 3.1, 15, "Clinic Source", "2025-11-12"],
   [7, "Copy Paper (Case)", "Office", 6, 41.99, 4, "Metro Office Supply", "2026-09-25"],
@@ -118,7 +118,7 @@ const SUPPLY_ROWS: (string | number)[][] = [
   [11, "Disinfectant Wipes", "Cleaning", 10, 7.8, 12, "CleanPro", "2026-09-09"],
   [12, "Hand Sanitizer", "Cleaning", 22, 5.6, 10, "CleanPro", "2026-08-01"],
   [13, "Paper Towels (Case)", "Cleaning", 3, 28, 4, "CleanPro", "2025-10-15"],
-  [14, "Specimen Cups", "Lab", 50, 0.85, 40, "Brightline Medical", "2026-04-11"],
+  [14, "Specimen Cups", "Lab", 50, 0.85, 40, "Brightline Supply", "2026-04-11"],
 ];
 
 /** Supplies: ItemID, ItemName, Category, Quantity, UnitCost, ReorderLevel, Vendor, OrderDate. */

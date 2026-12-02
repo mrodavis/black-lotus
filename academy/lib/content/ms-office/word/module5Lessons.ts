@@ -34,8 +34,8 @@ LESSON 1 – INSERTING TABLES
        blocks: [
          {
            type: "scenario",
-           role: "You maintain the provider schedule at Lakeside Medical Associates.",
-           text: "You build the weekly schedule using tabs and spaces to line up the columns. It looks correct. Then a provider's name gets one character longer, and every row below shifts out of alignment. You spend twenty minutes nudging tab stops that will break again next week.",
+           role: "You maintain the crew schedule at Harborline Builders.",
+           text: "You build the weekly schedule using tabs and spaces to line up the columns. It looks correct. Then a foreman's name gets one character longer, and every row below shifts out of alignment. You spend twenty minutes nudging tab stops that will break again next week.",
            task: "Use a real table so alignment is structural and survives editing.",
          },
          {
@@ -44,7 +44,7 @@ LESSON 1 – INSERTING TABLES
          },
          {
            type: "paragraph",
-           text: "There is an accessibility dimension too. A screen reader announces a real table's structure — 'row 3, column 2, Dr. Okafor' — so a blind user can navigate it. Columns faked with tabs are read as one long run of words with no relationships at all.",
+           text: "There is an accessibility dimension too. A screen reader announces a real table's structure — 'row 3, column 2, Denise Okafor' — so a blind user can navigate it. Columns faked with tabs are read as one long run of words with no relationships at all.",
          },
          {
            type: "callout",
@@ -235,7 +235,7 @@ LESSON 2 – MODIFYING TABLES
        blocks: [
          {
            type: "scenario",
-           role: "You are formatting the quarterly supply report at Lakeside Medical Associates.",
+           role: "You are formatting the quarterly supply report at Harborline Builders.",
            text: "The table is accurate and nobody can read it. Every cell has a heavy border, the header row looks identical to the data, and the columns are all the same width whether they hold a date or a paragraph. The reader has to work to find anything.",
            task: "Format the table so its structure does the reading work — headers that announce themselves, columns sized to their content.",
          },
@@ -478,7 +478,7 @@ LESSON 3 – INSERTING CHARTS
        blocks: [
          {
            type: "scenario",
-           role: "You are preparing the quarterly report at Lakeside Medical Associates.",
+           role: "You are preparing the quarterly report at Harborline Builders.",
            text: "You need to show how supply spending changed across six months. You choose a pie chart because it looks good. A pie chart cannot show change over time — it shows composition at one moment. The reader sees six slices and no trend, and asks you to redo it.",
            task: "Match the chart type to the question, so the picture answers what the reader is actually asking.",
          },
@@ -721,8 +721,8 @@ LESSON 4 – MAIL MERGE BASICS
        blocks: [
          {
            type: "scenario",
-           role: "You handle recall notices at Lakeside Medical Associates.",
-           text: "Two hundred and forty patients are due for an annual visit. Each needs a letter with their name, address, and appointment date. Typed individually, that is two full days of work and a guarantee that at least one letter carries the wrong name.",
+           role: "You handle recall notices at Harborline Builders.",
+           text: "Two hundred and forty past customers are due for a yearly gutter and roof check. Each needs a letter with their name, address, and visit date. Typed individually, that is two full days of work and a guarantee that at least one letter carries the wrong name.",
            task: "Produce all 240 personalized letters from one template and one list, in about fifteen minutes.",
          },
          {
@@ -736,7 +736,7 @@ LESSON 4 – MAIL MERGE BASICS
          {
            type: "worked-example",
            title: "Producing 240 recall letters",
-           task: "Merge a recall letter template with a patient list, verifying the output before anything reaches the printer.",
+           task: "Merge a reminder letter template with a customer list, verifying the output before anything reaches the printer.",
            steps: [
              {
                move: "Prepare the data source first, and open it to check it.",
@@ -752,7 +752,7 @@ LESSON 4 – MAIL MERGE BASICS
              },
              {
                move: "Click Preview Results and step through several records, including the last one.",
-               why: "This is the step that catches everything: a missing surname, a date that came through as a serial number, a patient whose name overflows the line. Check the first, a few in the middle, and the last — the last record is where truncated data sources reveal themselves.",
+               why: "This is the step that catches everything: a missing surname, a date that came through as a serial number, a customer whose name overflows the line. Check the first, a few in the middle, and the last — the last record is where truncated data sources reveal themselves.",
              },
              {
                move: "Finish & Merge > Edit Individual Documents, not straight to print.",
@@ -765,7 +765,7 @@ LESSON 4 – MAIL MERGE BASICS
          {
            type: "callout",
            variant: "warning",
-           text: "A merged recall letter contains patient names and appointment details. Merge output is protected information: do not leave the merged document on a shared drive, do not email it as one file to anyone, and shred any misprints rather than binning them. The convenience of generating 240 letters at once is also the risk of exposing 240 patients at once.",
+           text: "A merged reminder letter contains customer names and home addresses. Merge output is private customer information: do not leave the merged document on a shared drive, do not email it as one file to anyone, and shred any misprints rather than binning them. The convenience of generating 240 letters at once is also the risk of exposing 240 customers at once.",
          },
        ],
      },

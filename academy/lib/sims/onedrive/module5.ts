@@ -1,6 +1,6 @@
 import type { SimDefinition } from "@/types/sim";
 import type { OdItem, OdPc } from "@/components/sim/apps/onedrive/types";
-import { baseItems, dlg, F, go, on, work } from "./lakeside";
+import { baseItems, dlg, F, go, on, work } from "./harborline";
 
 const pcBase = (o: Partial<OdPc> = {}): OdPc => ({
   name: "LMA-FRONT-02",
@@ -38,14 +38,14 @@ export const onedriveModule5Sims: Record<string, SimDefinition[]> = {
       app: "onedrive",
       title: "Work with OneDrive from File Explorer",
       scenario:
-        "The OneDrive sync app is set up on the Lakeside front desk computer. Use your OneDrive from File Explorer, pause syncing during a video visit on a slow connection, and then open a folder on the web.",
+        "The OneDrive sync app is set up on the Harborline front desk computer. Use your OneDrive from File Explorer, pause syncing during a video visit on a slow connection, and then open a folder on the web.",
       fileName: "File Explorer",
       minutes: 5,
       initial: work({ surface: "explorer", items: syncItems(), pc: pcBase() }),
       tasks: [
         {
           instruction: "Open your OneDrive folder in File Explorer.",
-          hint: "In the navigation pane on the left, select OneDrive - Lakeside Medical Associates.",
+          hint: "In the navigation pane on the left, select OneDrive - Harborline Builders.",
           steps: [{ action: { kind: "command", id: "od.exp.nav", value: "onedrive" } }],
         },
         {
@@ -83,7 +83,7 @@ export const onedriveModule5Sims: Record<string, SimDefinition[]> = {
       tasks: [
         {
           instruction: "Open your OneDrive folder in File Explorer and look at the Status column.",
-          hint: "Select OneDrive - Lakeside Medical Associates in the navigation pane.",
+          hint: "Select OneDrive - Harborline Builders in the navigation pane.",
           steps: [{ action: { kind: "command", id: "od.exp.nav", value: "onedrive" } }],
         },
         {
@@ -161,7 +161,7 @@ export const onedriveModule5Sims: Record<string, SimDefinition[]> = {
         },
         {
           instruction: "Go back to your OneDrive folder and make OneDrive Sync Practice always available on this device.",
-          hint: "Select OneDrive - Lakeside Medical Associates, right-click OneDrive Sync Practice › Always keep on this device.",
+          hint: "Select OneDrive - Harborline Builders, right-click OneDrive Sync Practice › Always keep on this device.",
           steps: [on("sync-practice", "od.keep", {}, "Right-click the OneDrive Sync Practice folder.")],
         },
         {
@@ -179,7 +179,7 @@ export const onedriveModule5Sims: Record<string, SimDefinition[]> = {
       app: "onedrive",
       title: "Back up the check-in PC's folders",
       scenario:
-        "The new check-in computer at Lakeside has files on its desktop and in Documents. Back those two folders up to OneDrive (leave Pictures alone), then confirm the desktop is now in OneDrive.",
+        "The new check-in computer at Harborline has files on its desktop and in Documents. Back those two folders up to OneDrive (leave Pictures alone), then confirm the desktop is now in OneDrive.",
       fileName: "File Explorer",
       minutes: 4,
       initial: work({ surface: "explorer", items: baseItems(), pc: pcBase() }),

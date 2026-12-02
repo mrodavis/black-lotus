@@ -15,7 +15,7 @@ export const module4Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "Your first task at Lakeside Medical Associates is to set up your work email account, configure your signature, and respond to the five messages that arrived overnight. You have never used Outlook before — only Gmail on a personal account. This lesson bridges that gap and gets you ready to manage professional email from day one.",
+            text: "Your first task at Harborline Builders is to set up your work email account, configure your signature, and respond to the five messages that arrived overnight. You have never used Outlook before — only Gmail on a personal account. This lesson bridges that gap and gets you ready to manage professional email from day one.",
           },
         ],
       },
@@ -29,7 +29,7 @@ export const module4Lessons: Lesson[] = [
           {
             type: "list",
             items: [
-              "An email address identifies a specific mailbox on a mail server — the part before the @ sign is the username (or alias), and the part after is the domain name of the mail server. 'frontdesk@lakesidemed.example.com' means the mailbox named 'frontdesk' on the mail server for lakesidemed.example.com. Every organization that hosts email has one or more mail servers managing their email traffic.",
+              "An email address identifies a specific mailbox on a mail server — the part before the @ sign is the username (or alias), and the part after is the domain name of the mail server. 'frontdesk@harborline.example' means the mailbox named 'frontdesk' on the mail server for harborline.example. Every organization that hosts email has one or more mail servers managing their email traffic.",
               "When you send an email, it travels from your email client (Outlook, Gmail) to your organization's mail server, then across the internet to the recipient's mail server, where it waits until the recipient's email client downloads it. This process typically takes seconds, but can take minutes if either mail server is under load. If an email bounces back, the error message tells you whether the problem was the address (invalid), the recipient's server (full inbox or unreachable), or a security filter (spam rejection).",
               "Microsoft Outlook is the email client used in most medical offices that use Microsoft 365 — it connects to Exchange Online, Microsoft's business mail service. Outlook comes in several versions that all open the same mailbox: the new Outlook for Windows (included with recent versions of Windows 11, with a Settings gear at the top right and no File tab), classic Outlook (the older desktop app with a File tab, still supported), Outlook on the web in a browser, and the Outlook mobile app. New Outlook was built from Outlook on the web, so the two look and work almost the same. This lesson gives new Outlook steps first and classic Outlook steps in parentheses.",
               "IMAP and POP3 are the technical protocols email clients use to retrieve mail — you do not need to manage these directly in a configured office environment, but if you are ever asked by IT to set up an email account manually, IMAP is the correct choice for most situations because it syncs email across all your devices (unlike POP3, which downloads email to one device only).",
@@ -66,7 +66,7 @@ export const module4Lessons: Lesson[] = [
             type: "list",
             items: [
               "To create a signature in new Outlook: on the View tab select View settings (or select Settings, the gear at the top right) › Accounts › Signatures. Select New signature, give it a name (e.g., 'Standard'), type your signature, and select Save. Then, under Select default signatures, choose it for new messages (and for replies and forwards, if you want) and select Save again. In classic Outlook, the path is File › Options › Mail › Signatures, where you choose the signature for New messages and Replies/forwards.",
-              "A professional medical office email signature should include: your full name, your job title (Office Assistant), the practice name (Lakeside Medical Associates), phone number with extension, fax number (if applicable), office address, and the practice website. Do not include your personal phone number or personal email address in a work signature.",
+              "A professional medical office email signature should include: your full name, your job title (Office Assistant), the company name (Harborline Builders), phone number with extension, fax number (if applicable), office address, and the practice website. Do not include your personal phone number or personal email address in a work signature.",
               "Include a HIPAA confidentiality notice in your signature — most healthcare organizations include a standard disclaimer such as: 'This email may contain confidential or protected health information. If you are not the intended recipient, please notify the sender immediately and destroy this message.' Your supervisor or IT department will provide the exact text your practice uses.",
             ],
           },
@@ -78,7 +78,7 @@ export const module4Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "Your work email account is property of Lakeside Medical Associates and may be monitored by IT and management. Do not use your work email for personal correspondence, subscribing to personal mailing lists, or conducting any activity unrelated to your work duties. Emails sent from your work account represent the practice even if you intend them as personal messages. Additionally, handle patient information in email only the way your practice's policy allows. HIPAA permits health care providers to email patients when they use reasonable safeguards, and many practices require encryption or a secure messaging portal for anything that identifies a patient. When in doubt, ask your supervisor before you send.",
+            text: "Your work email account is property of Harborline Builders and may be monitored by IT and management. Do not use your work email for personal correspondence, subscribing to personal mailing lists, or conducting any activity unrelated to your work duties. Emails sent from your work account represent the practice even if you intend them as personal messages. Additionally, handle patient information in email only the way your practice's policy allows. HIPAA permits health care providers to email patients when they use reasonable safeguards, and many practices require encryption or a secure messaging portal for anything that identifies a patient. When in doubt, ask your supervisor before you send.",
           },
         ],
       },
@@ -87,7 +87,7 @@ export const module4Lessons: Lesson[] = [
         blocks: [
           {
             type: "tip",
-            text: "AI Task: Ask ChatGPT — 'Write a professional email signature for a medical office front desk assistant named [your name] at Lakeside Medical Associates. Include all standard elements including a HIPAA confidentiality notice. Format it cleanly without excessive design.' Review the output, customize it with your actual information, and use it as the starting point for your Outlook signature.",
+            text: "AI Task: Ask ChatGPT — 'Write a professional email signature for a medical office front desk assistant named [your name] at Harborline Builders. Include all standard elements including a HIPAA confidentiality notice. Format it cleanly without excessive design.' Review the output, customize it with your actual information, and use it as the starting point for your Outlook signature.",
           },
         ],
       },
@@ -136,7 +136,7 @@ export const module4Lessons: Lesson[] = [
     slug: "writing-professional-emails",
     title: "Writing and Sending Professional Emails",
     description:
-      "Write clear, correctly structured professional emails that represent Lakeside Medical Associates with competence and credibility.",
+      "Write clear, correctly structured professional emails that represent Harborline Builders with competence and credibility.",
     duration: "20 min",
     sections: [
       {
@@ -145,7 +145,7 @@ export const module4Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "You have five emails to send this morning: a response to a patient's appointment question, a follow-up to an insurance company about a delayed reimbursement, a request to a medical supply vendor for a quote, a reminder to a referring physician's office about missing records, and an internal memo to the clinical staff about a schedule change. Each requires a different tone, level of formality, and structure — but all five must be professional, clear, and represent Lakeside Medical Associates well.",
+            text: "You have five emails to send this morning: a response to a patient's appointment question, a follow-up to an insurance company about a delayed reimbursement, a request to a medical supply vendor for a quote, a reminder to a referring physician's office about missing records, and an internal memo to the clinical staff about a schedule change. Each requires a different tone, level of formality, and structure — but all five must be professional, clear, and represent Harborline Builders well.",
           },
         ],
       },
@@ -161,7 +161,7 @@ export const module4Lessons: Lesson[] = [
             items: [
               "The subject line is the most important line in your email — it determines whether the email is opened and how quickly. A good subject line is specific, actionable, and front-loads the key information: 'Appointment Question — Thursday, 10:30 AM' is better than 'Question.' 'Reimbursement Follow-Up — Claim #4892' is better than 'RE: RE: RE: Claim.' Keep patient names and health details out of subject lines; they show up in notifications and message lists where anyone nearby can read them. In a medical office inbox that receives hundreds of emails per day, vague subject lines get deprioritized.",
               "The salutation opens the email professionally — use 'Dear Dr. Yuen,' for a physician you have not met, 'Dear Ms. Thompson,' for a formal external contact, or 'Hi James,' for a colleague you work with regularly. 'Hello,' without a name is acceptable when you do not know the recipient's name. 'Hey' is never appropriate in professional email. When in doubt, err toward the more formal option.",
-              "The opening sentence states your purpose immediately — do not bury the main point. 'I am writing to follow up on Claim #4892, submitted to Metro Health Plan on March 10' is professional and efficient. 'I hope this email finds you well' wastes the recipient's time and is considered hollow filler in most professional settings. State your purpose in the first sentence.",
+              "The opening sentence states your purpose immediately — do not bury the main point. 'I am writing to follow up on Claim #4892, submitted to Metro Property Management on March 10' is professional and efficient. 'I hope this email finds you well' wastes the recipient's time and is considered hollow filler in most professional settings. State your purpose in the first sentence.",
               "The body expands on the purpose with all relevant details — include only what the recipient needs to take action. If you are requesting a callback, include the best time and number. If you are attaching a document, name it specifically in the email body. Keep paragraphs short (3–4 sentences each). Use numbered lists for sequential steps and bullet points for grouped information.",
               "The closing should be professional and direct — 'Please let me know if you have any questions' or 'I look forward to your response by [date]' sets clear expectations. Close with 'Sincerely,' 'Best regards,' or 'Thank you,' followed by your full signature. Do not close with 'Thanks!' or abbreviations like 'Thx.'",
             ],
@@ -218,7 +218,7 @@ export const module4Lessons: Lesson[] = [
         blocks: [
           {
             type: "tip",
-            text: "AI Task: Ask an AI assistant such as Microsoft Copilot or ChatGPT — 'Write a professional email from a medical office assistant at Lakeside Medical Associates to an insurance claims representative following up on a reimbursement claim submitted 45 days ago that has not yet been processed. The tone should be polite but firm, and the email should include a request for a response by a specific date.' Never type real patient names, claim numbers, or other patient information into an AI tool unless your practice has approved it. Review the draft, customize it as needed, and use it as a model for your own follow-up emails.",
+            text: "AI Task: Ask an AI assistant such as Microsoft Copilot or ChatGPT — 'Write a professional email from a medical office assistant at Harborline Builders to an insurance claims representative following up on a reimbursement claim submitted 45 days ago that has not yet been processed. The tone should be polite but firm, and the email should include a request for a response by a specific date.' Never type real patient names, claim numbers, or other patient information into an AI tool unless your practice has approved it. Review the draft, customize it as needed, and use it as a model for your own follow-up emails.",
           },
         ],
       },
@@ -242,7 +242,7 @@ export const module4Lessons: Lesson[] = [
     challenge: [
       {
         type: "paragraph",
-        text: "Write five professional emails for Lakeside Medical Associates covering the scenarios below.",
+        text: "Write five professional emails for Harborline Builders covering the scenarios below.",
       },
       {
         type: "list",
@@ -251,8 +251,8 @@ export const module4Lessons: Lesson[] = [
           "Patient response: Reply to a patient named Mr. Carlos Reyes who emailed asking whether his appointment on Tuesday at 2:00 PM is confirmed and whether he should bring his insurance card. Confirm the appointment, ask him to bring both his insurance card and a photo ID, and sign with your full signature.",
           "Insurance follow-up: Write to claims@metrohealthplan.example.com following up on Claim #BR-4892, submitted six weeks ago, which has not been processed. Request a status update by a specific date.",
           "Vendor inquiry: Email orders@brightpathsupply.example.com requesting a price quote for 500 units of blue exam table paper and 100 boxes of nitrile gloves (size medium). Ask for the quote by a specific date.",
-          "Internal memo: Write a brief email to the clinical staff (to: clinical@lakesidemed.example.com) announcing that Tuesday's schedule has been updated because a provider is out. Patients have been notified. The email should be informative but informal in tone.",
-          "Referring physician: Email Riverside Family Practice (records@riversidefamily.example.com) to request medical records for a patient who has a procedure scheduled next month. Request the records within 14 days, and say that you will send the patient's identifying details through the practice's secure method.",
+          "Internal memo: Write a brief email to the clinical staff (to: clinical@harborline.example) announcing that Tuesday's schedule has been updated because a provider is out. Patients have been notified. The email should be informative but informal in tone.",
+          "Referring physician: Email Riverside Family Practice (records@riversidefamily.example.com) to request medical records for a patient who has a procedure scheduled next month. Request the records within 14 days, and say that you will send the patient's identifying details through the company's secure method.",
           "You can write the five emails in a Word document, or send them in the Challenge Lab below (on a school computer, use the lab instead of a real mailbox). Use only the example.com addresses above, never real company addresses.",
         ],
       },
@@ -278,7 +278,7 @@ export const module4Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "The Lakeside Medical Associates main inbox receives 80–100 emails per day. By Friday afternoon, the inbox has 400 unread messages. Appointment requests are buried under insurance notifications and vendor newsletters. Important referral records from physicians are mixed in with automated billing reports. Your supervisor asks you to design and implement an email organization system that ensures nothing important is missed — and implement it before Monday morning.",
+            text: "The Harborline Builders main inbox receives 80–100 emails per day. By Friday afternoon, the inbox has 400 unread messages. Appointment requests are buried under insurance notifications and vendor newsletters. Important referral records from physicians are mixed in with automated billing reports. Your supervisor asks you to design and implement an email organization system that ensures nothing important is missed — and implement it before Monday morning.",
           },
         ],
       },
@@ -293,8 +293,8 @@ export const module4Lessons: Lesson[] = [
             type: "list",
             items: [
               "The Inbox should contain only emails that require action — emails you have read and acted on should be filed into category folders, not left sitting in the Inbox. When the Inbox is a to-do list rather than a dumping ground, you can see at a glance what still needs your attention. A processed, organized inbox typically has 10–30 emails at any one time, not 400.",
-              "Create category folders that match your workflow — for Lakeside Medical Associates, appropriate top-level email folders might be: Patient Inquiries, Insurance & Billing, Referrals, Staff & Internal, Vendors, and Reference (for information you need to keep but not act on). Each folder becomes a searchable archive of that communication type.",
-              "Use subfolders for high-volume categories — if the Insurance & Billing folder receives 30 emails per day, create subfolders by payer, such as Metro Health Plan, Medicare, and Medicaid. This makes it easy to find all correspondence about a specific payer without scrolling through hundreds of mixed messages.",
+              "Create category folders that match your workflow — for Harborline Builders, appropriate top-level email folders might be: Patient Inquiries, Insurance & Billing, Referrals, Staff & Internal, Vendors, and Reference (for information you need to keep but not act on). Each folder becomes a searchable archive of that communication type.",
+              "Use subfolders for high-volume categories — if the Insurance & Billing folder receives 30 emails per day, create subfolders by payer, such as Metro Property Management, Medicare, and Medicaid. This makes it easy to find all correspondence about a specific payer without scrolling through hundreds of mixed messages.",
               "An '@Action' folder (the @ symbol sorts it to the top of the folder list) is useful for emails that require follow-up but cannot be immediately resolved — move any email there that is pending a callback, a document, or another person's response. Review this folder each morning and afternoon.",
             ],
           },
@@ -310,7 +310,7 @@ export const module4Lessons: Lesson[] = [
           {
             type: "list",
             items: [
-              "Outlook Rules automatically process incoming emails based on conditions you define — for example: 'If the sender is claims@metrohealthplan.example.com, move to Insurance & Billing > Metro Health Plan.' To create a rule, right-click an email from the sender and choose Rules › Create rule, or go to Settings › Mail › Rules › Add new rule for more options (classic Outlook: Home tab › Rules › Create Rule). You can set rules based on sender, recipient, subject line keywords, or whether you are on the To or CC line. Rules run on new mail; to sort messages already in your Inbox, use Run rule now in Settings › Mail › Rules.",
+              "Outlook Rules automatically process incoming emails based on conditions you define — for example: 'If the sender is claims@metrohealthplan.example.com, move to Insurance & Billing > Metro Property Management.' To create a rule, right-click an email from the sender and choose Rules › Create rule, or go to Settings › Mail › Rules › Add new rule for more options (classic Outlook: Home tab › Rules › Create Rule). You can set rules based on sender, recipient, subject line keywords, or whether you are on the To or CC line. Rules run on new mail; to sort messages already in your Inbox, use Run rule now in Settings › Mail › Rules.",
               "Flags (the flag icon on each email) mark messages for follow-up — in new Outlook, a flagged email also appears in the Flagged email list in To Do (classic Outlook shows it in the To-Do Bar and Tasks). Use flags for emails that need a response but cannot be addressed immediately. Use the arrow next to Flag / Unflag (or right-click › Flag) to choose when you want to follow up, such as today or later this week, and Outlook tracks the due date for you.",
               "Junk email filters move obvious spam out of your inbox — Outlook's built-in junk filter catches most spam, but some still gets through. Select the message and choose Report › Report junk (or Report phishing for a scam). Reporting doesn't block the sender; to block an address, add it under Settings › Mail › Junk email › Blocked senders (classic Outlook: Home tab › Junk › Block Sender). If a legitimate email lands in Junk Email, select it and choose Not junk to move it back to your Inbox.",
               "Categories (color labels) provide a visual organization layer without moving emails between folders — right-click any email and choose 'Categorize' to assign a color-coded label. You might use red for urgent, blue for billing, green for patient communications. Sort or filter by category to see all messages of a specific type at once. Categories work well alongside folders rather than as a replacement for them.",
@@ -374,17 +374,17 @@ export const module4Lessons: Lesson[] = [
     challenge: [
       {
         type: "paragraph",
-        text: "Build and document a complete inbox organization system for Lakeside Medical Associates.",
+        text: "Build and document a complete inbox organization system for Harborline Builders.",
       },
       {
         type: "list",
         ordered: true,
         items: [
-          "In Outlook, create the following folder structure: Patient Inquiries, Insurance & Billing (with subfolders such as Metro Health Plan and Medicare), Referrals, Staff & Internal, Vendors, @Action, and Reference. Screenshot the folder tree in Outlook.",
+          "In Outlook, create the following folder structure: Patient Inquiries, Insurance & Billing (with subfolders such as Metro Property Management and Medicare), Referrals, Staff & Internal, Vendors, @Action, and Reference. Screenshot the folder tree in Outlook.",
           "Create at least two Outlook Rules to automatically sort incoming email. Write down each rule's conditions and action in a simple table format.",
           "Flag three existing emails in your Inbox for follow-up (for example, one for today and one for later in the week). Screenshot the Flagged email list in To Do (classic Outlook: the To-Do Bar) showing the flagged items.",
           "On a school computer, do this in the Challenge Lab below instead of your own mailbox. Its results page replaces the folder and flag screenshots.",
-          "Write a one-page Inbox Management Guide for a new Lakeside Medical Associates front desk hire, covering: folder structure, daily processing routine (when to sort, when to flag, when to respond), and how to use search when you cannot find an email.",
+          "Write a one-page Inbox Management Guide for a new Harborline Builders front desk hire, covering: folder structure, daily processing routine (when to sort, when to flag, when to respond), and how to use search when you cannot find an email.",
         ],
       },
       {
@@ -409,7 +409,7 @@ export const module4Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "A new staff member at Lakeside Medical Associates hits Reply All on an internal email about a difficult patient situation — accidentally including the patient in the reply. Another staff member sends an angry email at 11 PM that causes a tense situation the next morning. A third sends a three-sentence message that requires five follow-up emails because the original did not include enough information. This lesson ensures you never become the source of these common, reputation-damaging email mistakes.",
+            text: "A new staff member at Harborline Builders hits Reply All on an internal email about a difficult patient situation — accidentally including the patient in the reply. Another staff member sends an angry email at 11 PM that causes a tense situation the next morning. A third sends a three-sentence message that requires five follow-up emails because the original did not include enough information. This lesson ensures you never become the source of these common, reputation-damaging email mistakes.",
           },
         ],
       },
@@ -516,7 +516,7 @@ export const module4Lessons: Lesson[] = [
           "Practice Schedule send: write an email to yourself, schedule it to arrive in 2 hours, and confirm where it waits until the scheduled time (Drafts in new Outlook; the Outbox in classic Outlook with Delay Delivery). Screenshot the scheduled email.",
           "Write a professional 'Out of Office' auto-reply message for a hypothetical 3-day absence next month. It should include your return date, who to contact for urgent matters, and a professional tone. If you can, set it up in Outlook with those dates.",
           "On a school computer, do this in the Challenge Lab below instead of your own mailbox.",
-          "Write a one-page Email Etiquette Guide for new Lakeside Medical Associates staff covering: response time expectations, when to Reply vs Reply All vs BCC, the five most common mistakes and how to avoid them, and your practice's rules for sending PHI by email.",
+          "Write a one-page Email Etiquette Guide for new Harborline Builders staff covering: response time expectations, when to Reply vs Reply All vs BCC, the five most common mistakes and how to avoid them, and your practice's rules for sending PHI by email.",
         ],
       },
       {

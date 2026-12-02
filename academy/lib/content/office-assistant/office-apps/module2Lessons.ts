@@ -55,7 +55,7 @@ export const module2Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "Lakeside Medical Associates is sending flu season appointment reminders to 200 patients. Each letter must be personally addressed with the patient's name, their provider's name, and their scheduled appointment date. Typing 200 individual letters would take hours — and would inevitably introduce errors. Mail merge produces all 200 letters from a single template and a single data file in under 10 minutes, with zero risk of a name being wrong because the data itself is the source. This is one of the highest-value productivity skills an office assistant can demonstrate.",
+            text: "Harborline Builders is sending flu season appointment reminders to 200 patients. Each letter must be personally addressed with the patient's name, their provider's name, and their scheduled appointment date. Typing 200 individual letters would take hours — and would inevitably introduce errors. Mail merge produces all 200 letters from a single template and a single data file in under 10 minutes, with zero risk of a name being wrong because the data itself is the source. This is one of the highest-value productivity skills an office assistant can demonstrate.",
           },
         ],
       },
@@ -86,7 +86,7 @@ export const module2Lessons: Lesson[] = [
           {
             type: "list",
             items: [
-              "Step 1 — Select document type: choose Letters, E-mail Messages, Envelopes, Labels, or Directory from the Mailings > Start Mail Merge dropdown. For patient appointment reminders at Lakeside Medical Associates, choose 'Letters.' This tells Word what kind of merged output to produce.",
+              "Step 1 — Select document type: choose Letters, E-mail Messages, Envelopes, Labels, or Directory from the Mailings > Start Mail Merge dropdown. For patient appointment reminders at Harborline Builders, choose 'Letters.' This tells Word what kind of merged output to produce.",
               "Step 2 — Select recipients (your data source): click Mailings > Select Recipients. You can 'Use an Existing List' (link to an Excel spreadsheet or Access database), 'Select from Outlook Contacts,' or 'Type a New List' to create a recipient table directly in Word. For a professional medical office setup, an Excel spreadsheet is the best data source — it is easy to maintain, sort, and filter outside of Word.",
               "Step 3 — Write the main document: compose your letter with standard text in the body and click Mailings > Insert Merge Field wherever variable data should appear. Insert field placeholders like «FirstName», «LastName», «AppointmentDate», and «ProviderName». These appear in the document surrounded by chevrons (« ») to indicate they are merge fields, not static text.",
               "Step 4 — Preview results: click Mailings > Preview Results. Word substitutes real data from your first record into the merge fields so you can verify the letter looks correct with actual patient information. Use the navigation arrows in the Mailings tab to scroll through several records and check for formatting or data issues before committing to the full merge.",
@@ -131,7 +131,7 @@ export const module2Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "Patient data used in a mail merge — names, addresses, appointment dates, provider names — is protected health information under HIPAA. The Excel spreadsheet containing this data must be stored in Lakeside Medical Associates' secured network drive, not on a personal computer, USB drive, or personal cloud storage. After completing a mail merge, do not leave the recipient data file open on your screen or printed as a reference sheet. If you make an error and merge letters with the wrong data (wrong names, wrong dates), report the error to your supervisor immediately before any letters are mailed — sending incorrect appointment information to patients can cause missed appointments, patient frustration, and potential liability.",
+            text: "Patient data used in a mail merge — names, addresses, appointment dates, provider names — is protected health information under HIPAA. The Excel spreadsheet containing this data must be stored in Harborline Builders' secured network drive, not on a personal computer, USB drive, or personal cloud storage. After completing a mail merge, do not leave the recipient data file open on your screen or printed as a reference sheet. If you make an error and merge letters with the wrong data (wrong names, wrong dates), report the error to your supervisor immediately before any letters are mailed — sending incorrect appointment information to patients can cause missed appointments, patient frustration, and potential liability.",
           },
         ],
       },
@@ -165,17 +165,17 @@ export const module2Lessons: Lesson[] = [
     challenge: [
       {
         type: "paragraph",
-        text: "Conduct a complete mail merge for Lakeside Medical Associates, producing personalized appointment reminder letters for a group of 8 fictional patients. Your merge must use an Excel data source and include at least four merge fields in the letter.",
+        text: "Conduct a complete mail merge for Harborline Builders, producing personalized appointment reminder letters for a group of 8 fictional patients. Your merge must use an Excel data source and include at least four merge fields in the letter.",
       },
       {
         type: "list",
         ordered: true,
         items: [
-          "Create an Excel spreadsheet with the following columns: FirstName, LastName, StreetAddress, City, State, ZIP, ProviderName, AppointmentDate, AppointmentTime. Enter 8 fictional patient records with realistic data — vary the providers between Dr. Patel, Dr. Chen, and Dr. Okafor, and use appointment dates over the next month. Save the file as 'Patient Reminder Data – Lakeside Medical.xlsx.'",
-          "Create a Word mail merge main document — a professional appointment reminder letter in block format on Lakeside Medical Associates letterhead (create a simple text letterhead if needed). The letter must include merge fields for: patient first name (in the salutation), appointment date, appointment time, and provider name. Write 2–3 body paragraphs reminding the patient about their appointment, providing the clinic address and parking information, and asking them to confirm by calling (555) 234-5678 at least two business days before their appointment.",
+          "Create an Excel spreadsheet with the following columns: FirstName, LastName, StreetAddress, City, State, ZIP, ProviderName, AppointmentDate, AppointmentTime. Enter 8 fictional patient records with realistic data — vary the providers between Raj Patel, Dr. Chen, and Denise Okafor, and use appointment dates over the next month. Save the file as 'Patient Reminder Data – Harborline Builders.xlsx.'",
+          "Create a Word mail merge main document — a professional appointment reminder letter in block format on Harborline Builders letterhead (create a simple text letterhead if needed). The letter must include merge fields for: patient first name (in the salutation), appointment date, appointment time, and provider name. Write 2–3 body paragraphs reminding the patient about their appointment, providing the clinic address and parking information, and asking them to confirm by calling (555) 234-5678 at least two business days before their appointment.",
           "Connect the Excel data source to the Word document using Mailings > Select Recipients > Use an Existing List. Preview results and scroll through all 8 records to confirm each one looks correct and the merge fields are populating properly.",
           "Filter the recipient list to only include patients assigned to Dr. Chen. Complete a partial merge to a new document — confirm the output contains only Dr. Chen's patients.",
-          "Clear the filter and complete the full merge for all 8 patients to a new document. Save the merged document as 'Appointment Reminders – Lakeside Medical.docx.'",
+          "Clear the filter and complete the full merge for all 8 patients to a new document. Save the merged document as 'Appointment Reminders – Harborline Builders.docx.'",
         ],
       },
       {
@@ -240,7 +240,7 @@ export const module2Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "Your supervisor at Lakeside Medical Associates has asked you to finalize a 12-page staff operations manual. The manual needs: the practice name in the header on every page except the cover, page numbers in the footer, an automatic Table of Contents on page 2 that updates itself, and footnotes citing two regulatory references in the body text. This is a multi-part formatting task that requires precise control over Word's reference and header/footer systems — skills that most users do not develop until they are pushed by a real project like this one.",
+            text: "Your supervisor at Harborline Builders has asked you to finalize a 12-page staff operations manual. The manual needs: the company name in the header on every page except the cover, page numbers in the footer, an automatic Table of Contents on page 2 that updates itself, and footnotes citing two regulatory references in the body text. This is a multi-part formatting task that requires precise control over Word's reference and header/footer systems — skills that most users do not develop until they are pushed by a real project like this one.",
           },
         ],
       },
@@ -256,7 +256,7 @@ export const module2Lessons: Lesson[] = [
             items: [
               "To enter the header or footer zone, double-click in the top or bottom margin of any page, or use Insert > Header or Insert > Footer from the Ribbon. Word provides a gallery of built-in header and footer styles — the 'Blank,' 'Austin,' and 'Grid' styles are clean, professional choices. Once inside the zone, the main document text dims and the Header & Footer tab appears in the Ribbon, providing all the controls you need.",
               "The 'Different First Page' option — found in the Options group on the Header & Footer tab — removes the header and footer from page 1 only, while all subsequent pages retain the standard header and footer. This is the correct professional setting for any formal document that has a title page or cover: the title page looks clean and uncluttered, while the body pages carry the navigation elements. Check this option for every formal report or multi-page document you produce.",
-              "Odd and even page headers allow you to display different content on left-facing and right-facing pages — similar to how printed books show the book title on even pages and the chapter title on odd pages. This is enabled by checking 'Different Odd & Even Pages' in the same Options group. For most Lakeside Medical Associates documents, this level of complexity is unnecessary, but it is valuable to know for more formal publication-style layouts.",
+              "Odd and even page headers allow you to display different content on left-facing and right-facing pages — similar to how printed books show the book title on even pages and the chapter title on odd pages. This is enabled by checking 'Different Odd & Even Pages' in the same Options group. For most Harborline Builders documents, this level of complexity is unnecessary, but it is valuable to know for more formal publication-style layouts.",
               "To exit the header or footer zone and return to the main document, double-click anywhere in the main text area, or press Escape. All changes to the header/footer are saved automatically as you exit the zone.",
             ],
           },
@@ -291,7 +291,7 @@ export const module2Lessons: Lesson[] = [
             items: [
               "To insert an automatic Table of Contents: place your cursor where you want the TOC to appear (typically after the title page), click References > Table of Contents, and choose an automatic style from the gallery. Word scans the document for Heading 1, Heading 2, and Heading 3 styles, lists them in the TOC with their page numbers, and formats the TOC automatically. This works perfectly because you used Heading styles consistently throughout the document.",
               "To update the TOC after making changes to the document (adding sections, renaming headings, or changing page layout): right-click anywhere inside the TOC and choose 'Update Field.' Choose 'Update entire table' to refresh both page numbers and heading text. Always update the TOC before printing or sharing a final document — an outdated TOC with wrong page numbers is unprofessional.",
-              "Custom TOC settings — click References > Table of Contents > Custom Table of Contents to control how many heading levels appear (1–9), whether page numbers are shown, whether page numbers are right-aligned, and whether dotted leader tabs connect heading names to page numbers. For a Lakeside Medical Associates operations manual, showing 2 heading levels (Heading 1 and Heading 2) with right-aligned page numbers and leader dots is the professional standard.",
+              "Custom TOC settings — click References > Table of Contents > Custom Table of Contents to control how many heading levels appear (1–9), whether page numbers are shown, whether page numbers are right-aligned, and whether dotted leader tabs connect heading names to page numbers. For a Harborline Builders operations manual, showing 2 heading levels (Heading 1 and Heading 2) with right-aligned page numbers and leader dots is the professional standard.",
             ],
           },
         ],
@@ -306,7 +306,7 @@ export const module2Lessons: Lesson[] = [
           {
             type: "list",
             items: [
-              "Footnotes appear at the bottom of the same page as the reference — ideal for brief explanatory notes or citations that the reader may want to consult without turning to the back of the document. In Lakeside Medical Associates policy documents, footnotes are appropriate for regulatory citations (e.g., HIPAA §164.502) or procedure references. Insert a footnote with References > Insert Footnote (Ctrl+Alt+F). Word places a superscript number at the cursor position and automatically numbers all footnotes sequentially.",
+              "Footnotes appear at the bottom of the same page as the reference — ideal for brief explanatory notes or citations that the reader may want to consult without turning to the back of the document. In Harborline Builders policy documents, footnotes are appropriate for regulatory citations (e.g., HIPAA §164.502) or procedure references. Insert a footnote with References > Insert Footnote (Ctrl+Alt+F). Word places a superscript number at the cursor position and automatically numbers all footnotes sequentially.",
               "Endnotes function identically to footnotes but appear at the very end of the document rather than at the bottom of each page — appropriate for lengthy reference lists in long formal reports. Insert with References > Insert Endnote (Ctrl+Alt+D). You can convert all footnotes to endnotes (or vice versa) in the Footnote and Endnote dialog box: on the References tab, click the dialog box launcher in the Footnotes group, then click Convert.",
               "Cross-references create clickable links within the same document — 'see Table 3 on page 8' becomes a live link that jumps to that table. Insert with References > Cross-reference. Choose the reference type (heading, figure, table, bookmark, or footnote) and the specific item to reference. When the document content shifts and page numbers change, update all cross-references by pressing Ctrl+A to select all, then F9 to update all fields.",
               "Bookmarks mark a specific location in the document that you can jump to or reference — like a named anchor. Insert a bookmark at any cursor position with Insert > Bookmark, give it a descriptive name (no spaces), and click Add. Bookmarks are used as targets for cross-references and hyperlinks, and as navigation aids in long documents reviewed on screen.",
@@ -331,7 +331,7 @@ export const module2Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "Regulatory citations in medical office policy documents carry legal weight — a footnote citing the wrong HIPAA section number, or a Table of Contents that points to the wrong page because it was not updated before printing, can create compliance problems. Never distribute a final policy document without updating all reference fields (Ctrl+A, then F9) and reviewing the TOC for accuracy. When citing regulatory or legal references in any Lakeside Medical Associates document, verify the citation from the original regulatory source — do not cite from memory or from a previous document that may be outdated.",
+            text: "Regulatory citations in medical office policy documents carry legal weight — a footnote citing the wrong HIPAA section number, or a Table of Contents that points to the wrong page because it was not updated before printing, can create compliance problems. Never distribute a final policy document without updating all reference fields (Ctrl+A, then F9) and reviewing the TOC for accuracy. When citing regulatory or legal references in any Harborline Builders document, verify the citation from the original regulatory source — do not cite from memory or from a previous document that may be outdated.",
           },
         ],
       },
@@ -365,23 +365,23 @@ export const module2Lessons: Lesson[] = [
     challenge: [
       {
         type: "paragraph",
-        text: "Build a complete multi-page operations manual for Lakeside Medical Associates that demonstrates professional header/footer configuration, automatic page numbering, a working Table of Contents, and at least one footnote with a regulatory citation.",
+        text: "Build a complete multi-page operations manual for Harborline Builders that demonstrates professional header/footer configuration, automatic page numbering, a working Table of Contents, and at least one footnote with a regulatory citation.",
       },
       {
         type: "list",
         ordered: true,
         items: [
-          "Create a Word document with a title page (Page 1): 'Lakeside Medical Associates — Front Desk Operations Manual' centered on the page with the date below. Enable 'Different First Page' so no header or footer appears on page 1.",
-          "On pages 2 onward, insert a header with 'Lakeside Medical Associates — Confidential' left-aligned and the document title right-aligned. Insert a footer with 'Page X of Y' centered. Confirm the header and footer do not appear on page 1.",
+          "Create a Word document with a title page (Page 1): 'Harborline Builders — Front Desk Operations Manual' centered on the page with the date below. Enable 'Different First Page' so no header or footer appears on page 1.",
+          "On pages 2 onward, insert a header with 'Harborline Builders — Confidential' left-aligned and the document title right-aligned. Insert a footer with 'Page X of Y' centered. Confirm the header and footer do not appear on page 1.",
           "Build at least 4 sections with Heading 1 titles and at least 2 subsections each with Heading 2 titles. Sections should cover: Patient Check-In Procedures, Telephone Communication Standards, Records Management, and Appointment Scheduling. Write 2–3 sentences of body text under each subsection (content can be realistic but brief).",
           "Insert an automatic Table of Contents on page 2 (after the title page) showing 2 levels of headings. After inserting the TOC, add a sentence to one section, then update the TOC to confirm it reflects the change.",
-          "Add at least two footnotes in the Records Management section citing HIPAA regulations (e.g., 45 CFR §164.502 for patient privacy and 45 CFR §164.530 for administrative requirements). Save as 'Front Desk Operations Manual – Lakeside Medical.docx.'",
+          "Add at least two footnotes in the Records Management section citing HIPAA regulations (e.g., 45 CFR §164.502 for patient privacy and 45 CFR §164.530 for administrative requirements). Save as 'Front Desk Operations Manual – Harborline Builders.docx.'",
         ],
       },
       {
         type: "callout",
         variant: "success",
-        text: "Deliverable: Submit your completed .docx file to your instructor or course folder. Your manual will be evaluated on: correct header (absent on page 1, present on pages 2+), working 'Page X of Y' footer, properly generated automatic TOC showing 2 heading levels, correct heading style usage throughout, and properly formatted footnotes with regulatory citations. A passing grade means this document could be given to a new front desk staff member at Lakeside Medical Associates immediately.",
+        text: "Deliverable: Submit your completed .docx file to your instructor or course folder. Your manual will be evaluated on: correct header (absent on page 1, present on pages 2+), working 'Page X of Y' footer, properly generated automatic TOC showing 2 heading levels, correct heading style usage throughout, and properly formatted footnotes with regulatory citations. A passing grade means this document could be given to a new front desk staff member at Harborline Builders immediately.",
       },
     ],
   },
@@ -440,7 +440,7 @@ export const module2Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "Lakeside Medical Associates is updating its patient confidentiality policy. Your supervisor has written the first draft and emailed it to the office manager and the compliance officer for review. Both will make edits — but if they simply save over the original, the changes will be invisible and unattributed. Using Track Changes, each reviewer's edits appear in a different color, attributed to their name, and the final decision-maker can accept or reject each change individually. This is how professional document collaboration works — and it is a skill that immediately distinguishes experienced office professionals from beginners.",
+            text: "Harborline Builders is updating its patient confidentiality policy. Your supervisor has written the first draft and emailed it to the office manager and the compliance officer for review. Both will make edits — but if they simply save over the original, the changes will be invisible and unattributed. Using Track Changes, each reviewer's edits appear in a different color, attributed to their name, and the final decision-maker can accept or reject each change individually. This is how professional document collaboration works — and it is a skill that immediately distinguishes experienced office professionals from beginners.",
           },
         ],
       },
@@ -492,7 +492,7 @@ export const module2Lessons: Lesson[] = [
               "To insert a comment: select the text you are commenting on (or place your cursor at that point), then press Ctrl+Alt+M or click Review > New Comment. A comment card appears in the right margin linked to your selected text. Type your comment — be specific and actionable: 'Should we add a deadline here?' is more useful than 'Fix this.' Comments are attributed to your username and timestamp automatically.",
               "Replying to comments creates a threaded conversation within the document — click in the Reply box at the bottom of an existing comment card, type your reply, and post it. The reply appears under the original comment and is attributed to the replier. This allows a dialogue between the document author and reviewers without anyone having to rewrite the document or send emails back and forth. When a comment issue is handled, open the comment's More thread actions menu (...) and choose Resolve thread. The comment is marked Resolved and stays in the Comments pane, where anyone can reopen it if the issue comes back.",
               "Comparing two document versions: if a colleague edited a document without using Track Changes, you can still see what changed by using Review > Compare > Compare. Select the original document and the revised document, and Word generates a new combined document showing all differences as tracked changes. This is an invaluable recovery tool when someone edits and saves over an important document without tracking their changes.",
-              "Restricting editing: use Review > Restrict Editing to limit what reviewers can change — you can allow only tracked changes (no direct editing), allow only comments (no changes at all), or protect specific sections while leaving others editable. You can set a password so only authorized users can turn off restrictions. This is appropriate for Lakeside Medical Associates policy documents that must go through formal review — reviewers can comment or suggest changes, but cannot make direct edits without approval.",
+              "Restricting editing: use Review > Restrict Editing to limit what reviewers can change — you can allow only tracked changes (no direct editing), allow only comments (no changes at all), or protect specific sections while leaving others editable. You can set a password so only authorized users can turn off restrictions. This is appropriate for Harborline Builders policy documents that must go through formal review — reviewers can comment or suggest changes, but cannot make direct edits without approval.",
             ],
           },
         ],
@@ -504,7 +504,7 @@ export const module2Lessons: Lesson[] = [
             type: "image",
             src: "/images/office-assistant/office-apps/module-2/track-changes-review/infographic.png",
             alt: "Track Changes Quick Reference — turning on/off, markup color legend, accept/reject shortcuts, comment workflow, display mode guide, and document comparison steps",
-            caption: "Track Changes Quick Reference — professional collaborative editing at Lakeside Medical Associates",
+            caption: "Track Changes Quick Reference — professional collaborative editing at Harborline Builders",
           },
         ],
       },
@@ -514,7 +514,7 @@ export const module2Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "Tracked changes and comments in a document contain metadata — reviewer names, edit timestamps, and the original text before each change. Before sharing a document externally (to a patient, a referring physician, or a regulatory body), use File > Info > Check for Issues > Inspect Document to detect and remove all tracked changes, comments, and hidden metadata. Sending a policy document to an external party with visible reviewer disagreements in the tracked changes is unprofessional and potentially revealing of internal conflicts. Always accept or reject all changes and delete all comments before any document leaves Lakeside Medical Associates.",
+            text: "Tracked changes and comments in a document contain metadata — reviewer names, edit timestamps, and the original text before each change. Before sharing a document externally (to a patient, a referring physician, or a regulatory body), use File > Info > Check for Issues > Inspect Document to detect and remove all tracked changes, comments, and hidden metadata. Sending a policy document to an external party with visible reviewer disagreements in the tracked changes is unprofessional and potentially revealing of internal conflicts. Always accept or reject all changes and delete all comments before any document leaves Harborline Builders.",
           },
         ],
       },
@@ -523,7 +523,7 @@ export const module2Lessons: Lesson[] = [
         blocks: [
           {
             type: "tip",
-            text: "AI Task: Ask ChatGPT — 'I work in a medical office and need to set up a professional document review workflow. What are the best practices for using Track Changes when multiple people review the same policy document? Describe the step-by-step process from the first draft through final approval, including who reviews, in what order, and how the final decision-maker should manage conflicting suggestions.' Use the response to design a formal document review SOP (Standard Operating Procedure) for Lakeside Medical Associates.",
+            text: "AI Task: Ask ChatGPT — 'I work in a medical office and need to set up a professional document review workflow. What are the best practices for using Track Changes when multiple people review the same policy document? Describe the step-by-step process from the first draft through final approval, including who reviews, in what order, and how the final decision-maker should manage conflicting suggestions.' Use the response to design a formal document review SOP (Standard Operating Procedure) for Harborline Builders.",
           },
         ],
       },
@@ -532,7 +532,7 @@ export const module2Lessons: Lesson[] = [
         blocks: [
           {
             type: "knowledge-check",
-            question: "Before sharing a Lakeside Medical Associates policy document with an external regulatory agency, which step is essential to protect internal confidentiality?",
+            question: "Before sharing a Harborline Builders policy document with an external regulatory agency, which step is essential to protect internal confidentiality?",
             options: [
               "Turn on Track Changes before sending",
               "Use Document Inspector to remove all tracked changes, comments, and hidden metadata",
@@ -548,13 +548,13 @@ export const module2Lessons: Lesson[] = [
     challenge: [
       {
         type: "paragraph",
-        text: "Simulate a complete professional document review cycle for Lakeside Medical Associates, using Track Changes and comments to collaborate on a policy document draft — then finalize the document for external distribution.",
+        text: "Simulate a complete professional document review cycle for Harborline Builders, using Track Changes and comments to collaborate on a policy document draft — then finalize the document for external distribution.",
       },
       {
         type: "list",
         ordered: true,
         items: [
-          "Open a Word document and write a 3-paragraph draft patient privacy notice for Lakeside Medical Associates (you may use ChatGPT to generate the content, then paste it in). Save it as 'Privacy Notice Draft – v1.docx.'",
+          "Open a Word document and write a 3-paragraph draft patient privacy notice for Harborline Builders (you may use ChatGPT to generate the content, then paste it in). Save it as 'Privacy Notice Draft – v1.docx.'",
           "Turn on Track Changes (Ctrl+Shift+E). Make at least 5 substantive edits to the document: insert two new sentences, delete one sentence, change at least 3 words, and reformat one heading. Confirm all changes appear as colored markup before turning Track Changes off.",
           "Add 3 comments in the document at different locations: one asking a clarifying question about the content, one suggesting a specific edit, and one flagging a compliance concern that needs supervisor review. Ensure each comment is specific and professional.",
           "Use Review > Compare to compare your edited v1 with a copy of the original (save a separate copy first to simulate a second reviewer's version). Review the comparison document to understand how the differences appear.",
@@ -564,7 +564,7 @@ export const module2Lessons: Lesson[] = [
       {
         type: "callout",
         variant: "success",
-        text: "Deliverable: Submit four files to your instructor: the original draft (v1), the tracked-changes version with comments, the comparison document, and the clean final PDF. Your work will be evaluated on correct Track Changes operation, professional comment quality, successful Document Inspector cleanup, and a final PDF that contains no visible tracked changes or comments. This workflow represents how policy documents are professionally managed at Lakeside Medical Associates.",
+        text: "Deliverable: Submit four files to your instructor: the original draft (v1), the tracked-changes version with comments, the comparison document, and the clean final PDF. Your work will be evaluated on correct Track Changes operation, professional comment quality, successful Document Inspector cleanup, and a final PDF that contains no visible tracked changes or comments. This workflow represents how policy documents are professionally managed at Harborline Builders.",
       },
     ],
   },
@@ -573,7 +573,7 @@ export const module2Lessons: Lesson[] = [
     slug: "templates-automation",
     title: "Templates and Document Automation",
     description:
-      "Create reusable Word templates, build Quick Parts and AutoText entries for common phrases, and use content controls to create professional fillable forms for Lakeside Medical Associates.",
+      "Create reusable Word templates, build Quick Parts and AutoText entries for common phrases, and use content controls to create professional fillable forms for Harborline Builders.",
     duration: "15 min",
     videoUrl: "https://www.youtube.com/embed/PafCMUVH_OA",
 
@@ -619,7 +619,7 @@ export const module2Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "Lakeside Medical Associates sends the same types of letters week after week: appointment confirmations, referral requests, insurance authorization letters, patient welcome letters. Your supervisor wants you to set up templates for each of these so any staff member can open a template, fill in the patient-specific details, and have a properly formatted, professional letter in under 2 minutes — without any risk of accidentally overwriting the template itself. This lesson shows you how to build that system.",
+            text: "Harborline Builders sends the same types of letters week after week: appointment confirmations, referral requests, insurance authorization letters, patient welcome letters. Your supervisor wants you to set up templates for each of these so any staff member can open a template, fill in the patient-specific details, and have a properly formatted, professional letter in under 2 minutes — without any risk of accidentally overwriting the template itself. This lesson shows you how to build that system.",
           },
         ],
       },
@@ -633,10 +633,10 @@ export const module2Lessons: Lesson[] = [
           {
             type: "list",
             items: [
-              "Templates guarantee consistency — every letter produced from the same template has identical margins, fonts, styles, letterhead, and structural layout. This eliminates the formatting variation that happens when different staff members each format their own letters from a blank document. At Lakeside Medical Associates, consistent formatting across all patient communications projects professionalism and institutional credibility.",
+              "Templates guarantee consistency — every letter produced from the same template has identical margins, fonts, styles, letterhead, and structural layout. This eliminates the formatting variation that happens when different staff members each format their own letters from a blank document. At Harborline Builders, consistent formatting across all patient communications projects professionalism and institutional credibility.",
               "Templates protect the master layout from accidental changes — when you open a .dotx template file, Word creates a new, unsaved .docx document based on the template rather than opening the template itself for editing. This means you can fill in patient-specific information, save the completed letter, and the original template remains unchanged and ready for the next use. Editing a template requires deliberately right-clicking the file and choosing 'Open' (not double-clicking).",
               "Creating a custom template: build a document with all your standard formatting, styles, letterhead, and placeholder text exactly as you want it. Then use File > Save As and change the 'Save as type' dropdown to 'Word Template (*.dotx).' Save it to your Templates folder (Word will suggest this location automatically). Going forward, it will appear in the Personal section of the File > New template gallery.",
-              "Using built-in Word templates: click File > New and browse the template gallery — Word provides hundreds of professionally designed templates for letters, memos, resumes, reports, invoices, and more. Choose a built-in template as a starting point and customize it for Lakeside Medical Associates by modifying the styles, replacing placeholder text, and saving it as a personal template under a new name.",
+              "Using built-in Word templates: click File > New and browse the template gallery — Word provides hundreds of professionally designed templates for letters, memos, resumes, reports, invoices, and more. Choose a built-in template as a starting point and customize it for Harborline Builders by modifying the styles, replacing placeholder text, and saving it as a personal template under a new name.",
             ],
           },
         ],
@@ -651,9 +651,9 @@ export const module2Lessons: Lesson[] = [
           {
             type: "list",
             items: [
-              "Quick Parts are reusable content blocks — paragraphs, formatted tables, letterhead elements, or any multi-line content — that you save once and insert anywhere with two clicks. To create a Quick Part: select the formatted content you want to save, click Insert > Quick Parts > Save Selection to Quick Part Gallery. Give it a descriptive name and category. To insert it later: click Insert > Quick Parts and choose your saved entry from the gallery. This is ideal for saving Lakeside Medical Associates' standard closing paragraph, privacy disclaimers, or HIPAA notice language that appears in multiple document types.",
+              "Quick Parts are reusable content blocks — paragraphs, formatted tables, letterhead elements, or any multi-line content — that you save once and insert anywhere with two clicks. To create a Quick Part: select the formatted content you want to save, click Insert > Quick Parts > Save Selection to Quick Part Gallery. Give it a descriptive name and category. To insert it later: click Insert > Quick Parts and choose your saved entry from the gallery. This is ideal for saving Harborline Builders' standard closing paragraph, privacy disclaimers, or HIPAA notice language that appears in multiple document types.",
               "AutoText is a subset of Quick Parts specifically designed for text content — it works the same way but is optimized for paragraph-length text entries. The practical difference is minimal; both live in the Building Blocks Organizer (Insert > Quick Parts > Building Blocks Organizer) and can be managed, renamed, or deleted from there.",
-              "AutoCorrect goes one step further by automatically replacing a short code with a longer text whenever you type it and press Space or Enter — no menu navigation required. To set up an AutoCorrect entry: go to File > Options > Proofing > AutoCorrect Options. In the 'Replace' field, type a short code (e.g., 'lmadd'), and in the 'With' field, type the full expansion (e.g., '123 Lakeview Drive, Suite 200, Lakeside, CA 90210'). Press Add, then OK. Now whenever you type 'lmadd' and press Space, Word automatically expands it to the full address. Set up AutoCorrect entries for your most frequently typed phrases: the practice address, the practice phone number, common medical office terms, and standard closing phrases.",
+              "AutoCorrect goes one step further by automatically replacing a short code with a longer text whenever you type it and press Space or Enter — no menu navigation required. To set up an AutoCorrect entry: go to File > Options > Proofing > AutoCorrect Options. In the 'Replace' field, type a short code (e.g., 'lmadd'), and in the 'With' field, type the full expansion (e.g., '123 Lakeview Drive, Suite 200, Harborline, CA 90210'). Press Add, then OK. Now whenever you type 'lmadd' and press Space, Word automatically expands it to the full address. Set up AutoCorrect entries for your most frequently typed phrases: the practice address, the practice phone number, common medical office terms, and standard closing phrases.",
             ],
           },
         ],
@@ -671,7 +671,7 @@ export const module2Lessons: Lesson[] = [
               "Enable the Developer tab first: click File > Options > Customize Ribbon, check the 'Developer' checkbox in the right column, and click OK. The Developer tab now appears in the Ribbon and contains all content control tools.",
               "Types of content controls available: Rich Text Content Control (for multi-line formatted text), Plain Text Content Control (for single-line entries), Date Picker (for dates — displays a calendar popup when the user clicks the field), Combo Box or Drop-Down List (for selecting from a predefined list of options), and Check Box Content Control (for yes/no or multiple-choice fields). Insert any control by clicking in the document where you want it, then clicking the desired control type in the Developer tab.",
               "Protecting the form: after inserting all content controls, use Developer > Restrict Editing, set editing restrictions to 'Filling in forms,' and click 'Yes, Start Enforcing Protection' (with an optional password). Now users can only type in the content control fields — they cannot accidentally edit or delete the form's structure, labels, or standard text.",
-              "Practical application: a patient intake form for Lakeside Medical Associates might include a Plain Text Content Control for patient name, a Date Picker for date of birth, a Drop-Down List for insurance type (Medicare, Medicaid, Blue Cross, Aetna, Self-Pay), and Check Box controls for a list of current medications. When protected, the receptionist fills in only the designated fields — the form structure is preserved every time.",
+              "Practical application: a patient intake form for Harborline Builders might include a Plain Text Content Control for patient name, a Date Picker for date of birth, a Drop-Down List for insurance type (Medicare, Medicaid, Blue Cross, Aetna, Self-Pay), and Check Box controls for a list of current medications. When protected, the receptionist fills in only the designated fields — the form structure is preserved every time.",
             ],
           },
         ],
@@ -683,7 +683,7 @@ export const module2Lessons: Lesson[] = [
             type: "image",
             src: "/images/office-assistant/office-apps/module-2/templates-automation/infographic.png",
             alt: "Templates and Automation Quick Reference — template creation steps, Quick Parts saving workflow, AutoCorrect setup guide, content control types reference, and form protection steps",
-            caption: "Templates and Automation Quick Reference — building efficient document systems for Lakeside Medical Associates",
+            caption: "Templates and Automation Quick Reference — building efficient document systems for Harborline Builders",
           },
         ],
       },
@@ -693,7 +693,7 @@ export const module2Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "warning",
-            text: "Templates containing patient intake forms or standard letters on practice letterhead must be stored in Lakeside Medical Associates' secured network drive, not on individual staff members' personal computers. If a template is edited and saved incorrectly (overwriting the .dotx), it may corrupt the standard document format for everyone who uses it. Assign one person (your supervisor or office manager) as the template administrator responsible for maintaining and updating all official templates. Document automation tools like AutoCorrect entries and Quick Parts that contain patient information or standard clinical language should be reviewed annually for accuracy and compliance with current regulations.",
+            text: "Templates containing patient intake forms or standard letters on practice letterhead must be stored in Harborline Builders' secured network drive, not on individual staff members' personal computers. If a template is edited and saved incorrectly (overwriting the .dotx), it may corrupt the standard document format for everyone who uses it. Assign one person (your supervisor or office manager) as the template administrator responsible for maintaining and updating all official templates. Document automation tools like AutoCorrect entries and Quick Parts that contain patient information or standard clinical language should be reviewed annually for accuracy and compliance with current regulations.",
           },
         ],
       },
@@ -727,23 +727,23 @@ export const module2Lessons: Lesson[] = [
     challenge: [
       {
         type: "paragraph",
-        text: "Build a complete document automation system for Lakeside Medical Associates — a letter template, a Quick Parts library, and a protected fillable intake form. This challenge simulates the real setup you would perform on your first week as an office assistant.",
+        text: "Build a complete document automation system for Harborline Builders — a letter template, a Quick Parts library, and a protected fillable intake form. This challenge simulates the real setup you would perform on your first week as an office assistant.",
       },
       {
         type: "list",
         ordered: true,
         items: [
-          "Create a professional letter template for Lakeside Medical Associates in block format including: a text-based letterhead (practice name, address, phone, fax), date line with an auto-updating date field, inside address placeholder text, subject line, salutation, three body paragraph placeholders, and a closing and signature block. Apply Calibri 11pt body text and proper 1-inch margins. Save as 'Lakeside Medical Letter Template.dotx.'",
+          "Create a professional letter template for Harborline Builders in block format including: a text-based letterhead (practice name, address, phone, fax), date line with an auto-updating date field, inside address placeholder text, subject line, salutation, three body paragraph placeholders, and a closing and signature block. Apply Calibri 11pt body text and proper 1-inch margins. Save as 'Harborline Builders Letter Template.dotx.'",
           "Create at least 4 Quick Parts entries for frequently used content: (1) the full practice address block, (2) a standard HIPAA privacy footer sentence, (3) a referral request opening paragraph, and (4) a professional closing paragraph. Test each Quick Part by inserting it into a blank document to confirm it inserts correctly.",
-          "Set up 5 AutoCorrect entries for common medical office abbreviations and phrases (e.g., 'lma' → 'Lakeside Medical Associates,' 'hb' → 'HIPAA Business Associate,' and 3 others of your choice). Test each one in a blank Word document.",
+          "Set up 5 AutoCorrect entries for common medical office abbreviations and phrases (e.g., 'lma' → 'Harborline Builders,' 'hb' → 'HIPAA Business Associate,' and 3 others of your choice). Test each one in a blank Word document.",
           "Using the Developer tab, build a one-page patient intake form template with at least 6 content controls: Plain Text for patient name and phone number, Date Picker for date of birth, Drop-Down List for insurance type (with at least 4 options), Check Boxes for primary care vs specialist visit, and a Rich Text Content Control for 'Reason for visit.' Label each control clearly.",
-          "Protect the intake form for 'Filling in forms only' without a password (so it can be updated later if needed). Test it by tabbing through each field and entering sample data to confirm it works correctly. Save as 'Patient Intake Form – Lakeside Medical.dotx.'",
+          "Protect the intake form for 'Filling in forms only' without a password (so it can be updated later if needed). Test it by tabbing through each field and entering sample data to confirm it works correctly. Save as 'Patient Intake Form – Harborline Builders.dotx.'",
         ],
       },
       {
         type: "callout",
         variant: "success",
-        text: "Deliverable: Submit three files to your instructor or course folder: (1) the letter template (.dotx), (2) a test document showing all 4 Quick Parts inserted and labeled, and (3) the protected patient intake form (.dotx). Your submission will be evaluated on template formatting quality, Quick Parts functionality, AutoCorrect setup (describe your 5 entries in a note), and intake form with correctly configured and protected content controls. This automation system would give Lakeside Medical Associates immediate productivity gains on day one.",
+        text: "Deliverable: Submit three files to your instructor or course folder: (1) the letter template (.dotx), (2) a test document showing all 4 Quick Parts inserted and labeled, and (3) the protected patient intake form (.dotx). Your submission will be evaluated on template formatting quality, Quick Parts functionality, AutoCorrect setup (describe your 5 entries in a note), and intake form with correctly configured and protected content controls. This automation system would give Harborline Builders immediate productivity gains on day one.",
       },
     ],
   },
@@ -798,7 +798,7 @@ export const module2Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "It is the beginning of flu season. Your supervisor at Lakeside Medical Associates asks you to create the practice's quarterly patient newsletter, personalize it with a mail merge greeting for each of 10 patients on a test list, add a Table of Contents for the multi-page version, incorporate your supervisor's Track Changes feedback from a draft review, and deliver the final version as a PDF for email distribution by end of day. This is the full Word Advanced skill set applied to one real deliverable — the most realistic capstone exercise you will do in this module.",
+            text: "It is the beginning of flu season. Your supervisor at Harborline Builders asks you to create the company's quarterly patient newsletter, personalize it with a mail merge greeting for each of 10 patients on a test list, add a Table of Contents for the multi-page version, incorporate your supervisor's Track Changes feedback from a draft review, and deliver the final version as a PDF for email distribution by end of day. This is the full Word Advanced skill set applied to one real deliverable — the most realistic capstone exercise you will do in this module.",
           },
         ],
       },
@@ -812,7 +812,7 @@ export const module2Lessons: Lesson[] = [
           {
             type: "list",
             items: [
-              "A newsletter header spans the full width of the top of the first page — type 'Lakeside Medical Associates — Patient Health Quarterly' in large, bold text (24pt, dark blue or black) and below it the issue date and volume number in smaller text (12pt). This is the identity banner that makes the document recognizable as a newsletter, not a letter.",
+              "A newsletter header spans the full width of the top of the first page — type 'Harborline Builders — Patient Health Quarterly' in large, bold text (24pt, dark blue or black) and below it the issue date and volume number in smaller text (12pt). This is the identity banner that makes the document recognizable as a newsletter, not a letter.",
               "For multi-column body layout, use Layout > Columns > Two to format the newsletter body in two columns — this creates the classic newsletter visual structure that is more scannable than a single full-width column. You can apply two-column layout to a section only (use a section break before and after the two-column area) while keeping the header at full width.",
               "Each newsletter section gets a Heading 1 style for its section title — 'Flu Season Reminders,' 'New Provider Spotlight,' 'Office Hours Update,' 'Wellness Tips' — these will populate the automatic Table of Contents. Body text within each section uses the Normal style. This consistent style usage is what makes the advanced features work correctly.",
               "A personalized greeting at the top of each newsletter — 'Dear [FirstName],' — is a merge field that mail merge will replace with each patient's actual first name. Place this merge field immediately below the newsletter header, before the first article section. This small personalization has a significant impact on patient engagement.",
@@ -835,7 +835,7 @@ export const module2Lessons: Lesson[] = [
               "Step 3 — Insert a Table of Contents: on page 2 of the newsletter, insert an automatic TOC using References > Table of Contents. Confirm all three section headings appear correctly. Test the update function by temporarily changing one heading and updating the TOC.",
               "Step 4 — Track Changes review simulation: save the document, then turn on Track Changes and make 5 edits as if you were the supervisor reviewing the draft. Turn off Track Changes. Then, acting as the document owner, accept 3 changes and reject 2. Confirm the document reflects your decisions correctly.",
               "Step 5 — Complete the mail merge: connect the newsletter to the Excel data source, preview results for all 10 patients, and merge to a new document. Verify the first, fifth, and tenth merged letters to confirm the personalization is correct throughout.",
-              "Step 6 — Final review and PDF export: check all pages in Print Preview, confirm the TOC reflects final page numbers, ensure no tracked changes or comments remain, and export the merged document as 'Patient Newsletter – Fall 2025 – Lakeside Medical.pdf.'",
+              "Step 6 — Final review and PDF export: check all pages in Print Preview, confirm the TOC reflects final page numbers, ensure no tracked changes or comments remain, and export the merged document as 'Patient Newsletter – Fall 2025 – Harborline Builders.pdf.'",
             ],
           },
         ],
@@ -845,7 +845,7 @@ export const module2Lessons: Lesson[] = [
         blocks: [
           {
             type: "paragraph",
-            text: "A patient newsletter distributed on behalf of Lakeside Medical Associates is a public-facing document that reflects the practice's brand, values, and professionalism. Before any newsletter is distributed, it must meet these professional quality standards:",
+            text: "A patient newsletter distributed on behalf of Harborline Builders is a public-facing document that reflects the company's brand, values, and professionalism. Before any newsletter is distributed, it must meet these professional quality standards:",
           },
           {
             type: "list",
@@ -908,17 +908,17 @@ export const module2Lessons: Lesson[] = [
     challenge: [
       {
         type: "paragraph",
-        text: "Produce a complete, distribution-ready patient newsletter for Lakeside Medical Associates using every Word Advanced skill covered in this module. Your final submission must include all five components listed below.",
+        text: "Produce a complete, distribution-ready patient newsletter for Harborline Builders using every Word Advanced skill covered in this module. Your final submission must include all five components listed below.",
       },
       {
         type: "list",
         ordered: true,
         items: [
-          "Build a two-page Word newsletter with a full-width header ('Lakeside Medical Associates — Patient Health Quarterly | Fall 2025 | Volume 3'), a Table of Contents on page 1, and three content sections on pages 1–2 formatted in two columns with Heading 1 style section titles and Normal style body text. Content topics: flu vaccine reminders, winter office hours update, and a patient wellness tip. Write or generate content for each section (minimum 100 words per section).",
+          "Build a two-page Word newsletter with a full-width header ('Harborline Builders — Patient Health Quarterly | Fall 2025 | Volume 3'), a Table of Contents on page 1, and three content sections on pages 1–2 formatted in two columns with Heading 1 style section titles and Normal style body text. Content topics: flu vaccine reminders, winter office hours update, and a patient wellness tip. Write or generate content for each section (minimum 100 words per section).",
           "Create an Excel data source with 10 fictional patient records (FirstName, LastName, Email). Connect it to your Word newsletter and insert a «FirstName» merge field in the salutation 'Dear «FirstName»,' above the first article. Preview all 10 records and confirm the salutation populates correctly.",
           "After completing the newsletter, simulate a supervisor review: turn on Track Changes, make 4 specific edits (change a word in the headline, add a sentence in one section, delete a sentence in another, and add a comment asking for provider approval of the clinical content). Save the tracked-changes version.",
           "Acting as the document owner, review and act on all tracked changes (accept 3, reject 1) and respond to the comment. Confirm no tracked changes or unresolved comments remain. Update the Table of Contents to reflect final page numbers.",
-          "Merge the newsletter for all 10 patients into a new document. Spot-check 3 letters (first, fifth, and tenth). Export the merged newsletter as 'Patient Newsletter – Fall 2025 – Lakeside Medical.pdf.' Also save the newsletter template (.dotx) for future quarterly use.",
+          "Merge the newsletter for all 10 patients into a new document. Spot-check 3 letters (first, fifth, and tenth). Export the merged newsletter as 'Patient Newsletter – Fall 2025 – Harborline Builders.pdf.' Also save the newsletter template (.dotx) for future quarterly use.",
         ],
       },
       {

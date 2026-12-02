@@ -787,7 +787,7 @@ export const pptDialogs: Record<string, DialogDef> = {
   },
   addSection: { id: "addSection", title: "Rename Section", okLabel: "Rename", width: 300, fields: [{ type: "text", key: "name", label: "Section name:", default: "Untitled Section" }] },
   renameSection: { id: "renameSection", title: "Rename Section", okLabel: "Rename", width: 300, fields: [{ type: "text", key: "name", label: "Section name:" }] },
-  newComment: { id: "newComment", title: "New Comment", okLabel: "Post", width: 340, fields: [{ type: "note", text: "BEOC Student" }, { type: "text", key: "text", label: "Comment:", placeholder: "Start a conversation" }] },
+  newComment: { id: "newComment", title: "New Comment", okLabel: "Post", width: 340, fields: [{ type: "note", text: "Academy Student" }, { type: "text", key: "text", label: "Comment:", placeholder: "Start a conversation" }] },
   link: { id: "link", title: "Insert Hyperlink", width: 420, fields: [{ type: "text", key: "text", label: "Text to display:" }, { type: "text", key: "address", label: "Address:", placeholder: "https://" }] },
   altText: { id: "altText", title: "Alt Text", width: 360, fields: [{ type: "note", text: "How would you describe this object and its context to someone who is blind or has low vision?" }, { type: "text", key: "text", label: "Description:" }, { type: "checkbox", key: "decorative", label: "Mark as decorative" }] },
   slideSize: { id: "slideSize", title: "Slide Size", width: 320, fields: [{ type: "select", key: "size", label: "Slides sized for:", options: ["Widescreen (16:9)", "Standard (4:3)", "Letter Paper (8.5x11 in)", "On-screen Show (16:10)"] }, { type: "radio", key: "orientation", label: "Slides", options: ["Portrait", "Landscape"], default: "Landscape" }] },

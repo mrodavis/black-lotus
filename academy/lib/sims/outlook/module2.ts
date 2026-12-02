@@ -1,6 +1,6 @@
 import type { SimDefinition } from "@/types/sim";
 import { OPEN, mentions, msg, recipients, signaturesStep } from "@/components/sim/apps/outlook/simkit";
-import { BRIGHT, DENISE, HILL, IMAGING, KEISHA, LUIS, ME, OMAR, PATEL, PRIYA, lakeside } from "./fixtures";
+import { BRIGHT, DENISE, HILL, IMAGING, KEISHA, LUIS, ME, OMAR, PATEL, PRIYA, harborline } from "./fixtures";
 
 /* Module 2: Writing Professional Email (new Outlook for Windows). */
 
@@ -16,7 +16,7 @@ export const outlookModule2Sims: Record<string, SimDefinition[]> = {
         "Billing needs to know the insurance cards are scanned, Omar needs a high-importance heads-up about Saturday, Priya and Luis need to coordinate the fridge log, and three flu clinic volunteers need a reminder without seeing each other's addresses.",
       fileName: "Inbox",
       minutes: 8,
-      initial: lakeside(
+      initial: harborline(
         [
           msg("m1", KEISHA, "Insurance card copies", "Hi Taylor, can you scan the insurance cards for this afternoon's new patients and let me know when they are done? Thanks, Keisha", "2026-10-20T08:20", { to: [ME] }),
           msg("m2", DENISE, "Flu clinic Saturday", "Taylor, please remind Omar that the flu clinic handouts must be at the front desk by 7:45 AM Saturday. Denise", "2026-10-20T08:05", { to: [ME] }),
@@ -88,14 +88,14 @@ export const outlookModule2Sims: Record<string, SimDefinition[]> = {
       app: "outlook-new",
       title: "Reply, reply all, or forward?",
       scenario:
-        "Four messages need an answer. One went to the whole staff but asks for direct replies, one is a small team thread where everyone needs your update, one belongs with Dr. Patel, and one has a subject line nobody will be able to search for later.",
+        "Four messages need an answer. One went to the whole staff but asks for direct replies, one is a small team thread where everyone needs your update, one belongs with Raj Patel, and one has a subject line nobody will be able to search for later.",
       fileName: "Inbox",
       minutes: 7,
-      initial: lakeside([
+      initial: harborline([
         msg("m1", DENISE, "Who can cover Saturday's flu clinic?", "Hi everyone,\n\nWho can cover the flu clinic on Saturday morning? Please reply to me directly, not to the whole list.\n\nDenise", "2026-10-20T08:50", { to: [ME, OMAR, PRIYA, LUIS, KEISHA, HILL] }),
         msg("m2", PRIYA, "Room 3 supply check", "Luis and Taylor,\n\nRoom 3 is low on gloves and exam table paper. Whoever restocks it, please reply all so we don't both do it.\n\nPriya", "2026-10-20T08:30", { to: [ME, LUIS] }),
         msg("m3", IMAGING, "Appointment confirmation: MRI referral", "Hello,\n\nThe referred patient is scheduled for an MRI on Thursday at 10:30 AM at Riverside Imaging.\n\nRiverside Imaging Scheduling", "2026-10-20T08:12", { to: [ME], external: true, attachments: [{ name: "MRI Confirmation.pdf", size: "96 KB" }] }),
-        msg("m4", KEISHA, "Question", "Hi Taylor,\n\nDo you know where the copay amount is listed for Metro Health Plan visits?\n\nKeisha", "2026-10-19T15:40", { to: [ME] }),
+        msg("m4", KEISHA, "Question", "Hi Taylor,\n\nDo you know where the copay amount is listed for Metro Property Management visits?\n\nKeisha", "2026-10-19T15:40", { to: [ME] }),
       ]),
       tasks: [
         {
@@ -117,21 +117,21 @@ export const outlookModule2Sims: Record<string, SimDefinition[]> = {
           ],
         },
         {
-          instruction: 'Forward Riverside Imaging\'s "Appointment confirmation: MRI referral" to Dr. Anita Patel with the note "Dr. Patel, Riverside Imaging confirmed the MRI for Thursday at 10:30 AM. The confirmation is attached."',
-          hint: "Select the message, then Forward. Type Dr. Patel in To, type the note above the original message, and select Send. The attachment goes with the forward.",
+          instruction: 'Forward Riverside Imaging\'s "Appointment confirmation: MRI referral" to Anita Patel with the note "Raj Patel, Riverside Imaging confirmed the MRI for Thursday at 10:30 AM. The confirmation is attached."',
+          hint: "Select the message, then Forward. Type Raj Patel in To, type the note above the original message, and select Send. The attachment goes with the forward.",
           steps: [
             { action: { kind: "command", id: "mail.forward" }, requires: { selection: "msg:m3" }, selectHint: "Select the Riverside Imaging message first." },
             { action: { kind: "type", target: "compose.to", value: recipients(PATEL.email) } },
-            mentions("compose.body", "Dr. Patel, Riverside Imaging confirmed the MRI for Thursday at 10:30 AM. The confirmation is attached.", ["Thursday", "10:30 AM"]),
+            mentions("compose.body", "Raj Patel, Riverside Imaging confirmed the MRI for Thursday at 10:30 AM. The confirmation is attached.", ["Thursday", "10:30 AM"]),
             sendStep,
           ],
         },
         {
-          instruction: 'Keisha\'s subject is just "Question". Reply to her, change the subject to "RE: Copay amount for Metro Health Plan visits", and type "The copay is printed on the front of the insurance card."',
+          instruction: 'Keisha\'s subject is just "Question". Reply to her, change the subject to "RE: Copay amount for Metro Property Management visits", and type "The copay is printed on the front of the insurance card."',
           hint: "Select the message › Reply. Click in the subject line, replace it, type the text, and select Send.",
           steps: [
             { action: { kind: "command", id: "mail.reply" }, requires: { selection: "msg:m4" }, selectHint: "Select Keisha Grant's message \"Question\" first." },
-            { action: { kind: "type", target: "compose.subject", value: "RE: Copay amount for Metro Health Plan visits" } },
+            { action: { kind: "type", target: "compose.subject", value: "RE: Copay amount for Metro Property Management visits" } },
             mentions("compose.body", "The copay is printed on the front of the insurance card.", ["copay", "insurance card"]),
             sendStep,
           ],
@@ -149,9 +149,9 @@ export const outlookModule2Sims: Record<string, SimDefinition[]> = {
         "Omar needs to edit the shared volunteer schedule, a supply vendor needs a copy of a quote request, and a draft to billing has the wrong scan attached.",
       fileName: "Inbox",
       minutes: 7,
-      initial: lakeside(
+      initial: harborline(
         [
-          msg("m1", BRIGHT, "Quote request", "Hello,\n\nPlease send us your request so we can prepare a price quote for exam table paper and gloves.\n\nBrightPath Medical Supply", "2026-10-20T08:45", { to: [ME], external: true }),
+          msg("m1", BRIGHT, "Quote request", "Hello,\n\nPlease send us your request so we can prepare a price quote for exam table paper and gloves.\n\nBrightPath Building Supply", "2026-10-20T08:45", { to: [ME], external: true }),
           msg("m2", ME, "Insurance card scans", "Keisha, here are the insurance card scans for today's new patients.", "2026-10-20T08:00", {
             folder: "drafts",
             read: true,
@@ -185,10 +185,10 @@ export const outlookModule2Sims: Record<string, SimDefinition[]> = {
         },
         {
           instruction:
-            'Reply to BrightPath Medical Supply\'s "Quote request". Attach a copy of "Supply Quote Request.docx" (the vendor is outside Lakeside, so send a copy, not a link) and type "Our quote request is attached."',
+            'Reply to BrightPath Building Supply\'s "Quote request". Attach a copy of "Supply Quote Request.docx" (the vendor is outside Harborline, so send a copy, not a link) and type "Our quote request is attached."',
           hint: "Select the message › Reply › Message tab › Attach file › Supply Quote Request.docx › Attach as copy › Attach. Type the text and select Send.",
           steps: [
-            { action: { kind: "command", id: "mail.reply" }, requires: { selection: "msg:m1" }, selectHint: "Select the BrightPath Medical Supply message first." },
+            { action: { kind: "command", id: "mail.reply" }, requires: { selection: "msg:m1" }, selectHint: "Select the BrightPath Building Supply message first." },
             { action: { kind: "dialog", id: "attachFile", values: { file: "Supply Quote Request.docx", attachAs: "Attach as copy" } } },
             mentions("compose.body", "Our quote request is attached.", ["quote request is attached"]),
             sendStep,
@@ -218,36 +218,36 @@ export const outlookModule2Sims: Record<string, SimDefinition[]> = {
         "Denise wants every front desk message to end with the same professional signature. You will make a full signature for new messages, a short one for replies, test them, and insert the full one by hand when a reply needs it.",
       fileName: "Inbox",
       minutes: 7,
-      initial: lakeside([
+      initial: harborline([
         msg("m1", IMAGING, "Fax number for referrals", "Hello,\n\nWhat fax number should we use to send referral paperwork to your office?\n\nRiverside Imaging Scheduling", "2026-10-20T08:12", { to: [ME], external: true }),
-        msg("m2", DENISE, "Signatures", "Taylor, please set up your email signature today. Use your name, title, the practice name and the front desk number. Denise", "2026-10-20T08:00", { to: [ME] }),
+        msg("m2", DENISE, "Signatures", "Taylor, please set up your email signature today. Use your name, title, the company name and the front desk number. Denise", "2026-10-20T08:00", { to: [ME] }),
       ]),
       tasks: [
         {
           instruction:
-            'Create a signature named "Front Desk" with the text "Taylor Brooks | Front Desk Coordinator | Lakeside Medical Associates | (555) 010-2400" and have Outlook add it to new messages.',
+            'Create a signature named "Front Desk" with the text "Taylor Brooks | Front Desk Coordinator | Harborline Builders | (555) 010-2400" and have Outlook add it to new messages.',
           hint: "Settings (gear) › Accounts › Signatures › New signature. Type the name and the text, then under Select default signatures choose it for New messages, and select Save.",
           steps: [
             signaturesStep(
-              { sigs: [{ name: "Front Desk", text: "Taylor Brooks | Front Desk Coordinator | Lakeside Medical Associates | (555) 010-2400" }], defNew: "Front Desk" },
+              { sigs: [{ name: "Front Desk", text: "Taylor Brooks | Front Desk Coordinator | Harborline Builders | (555) 010-2400" }], defNew: "Front Desk" },
               ["[Front Desk]", "Front Desk Coordinator", "(555) 010-2400", "New messages: Front Desk"],
             ),
           ],
         },
         {
-          instruction: 'Add a second signature named "Short" with the text "Taylor Brooks, Lakeside Medical Associates" and have Outlook add it to replies and forwards.',
+          instruction: 'Add a second signature named "Short" with the text "Taylor Brooks, Harborline Builders" and have Outlook add it to replies and forwards.',
           hint: "Settings › Accounts › Signatures › New signature. Name it Short, type the text, then under Select default signatures choose it for Replies and forwards, and select Save.",
           steps: [
             signaturesStep(
               {
                 sigs: [
-                  { name: "Front Desk", text: "Taylor Brooks | Front Desk Coordinator | Lakeside Medical Associates | (555) 010-2400" },
-                  { name: "Short", text: "Taylor Brooks, Lakeside Medical Associates" },
+                  { name: "Front Desk", text: "Taylor Brooks | Front Desk Coordinator | Harborline Builders | (555) 010-2400" },
+                  { name: "Short", text: "Taylor Brooks, Harborline Builders" },
                 ],
                 defNew: "Front Desk",
                 defReply: "Short",
               },
-              ["[Short]", "Taylor Brooks, Lakeside Medical Associates", "Replies/forwards: Short", "New messages: Front Desk"],
+              ["[Short]", "Taylor Brooks, Harborline Builders", "Replies/forwards: Short", "New messages: Front Desk"],
             ),
           ],
         },
@@ -284,27 +284,27 @@ export const outlookModule2Sims: Record<string, SimDefinition[]> = {
         "Do the lesson Challenge in a working copy of new Outlook. Use your own first and last name in the signatures. When you finish, enter your name and print or save your results page to submit.",
       fileName: "Inbox",
       minutes: 6,
-      initial: lakeside([msg("m1", DENISE, "Signatures", "Please set up your email signature today. Denise", "2026-10-20T08:00", { to: [ME] })]),
+      initial: harborline([msg("m1", DENISE, "Signatures", "Please set up your email signature today. Denise", "2026-10-20T08:00", { to: [ME] })]),
       tasks: [
         {
-          instruction: 'Create a signature named "Full" with your name, "Office Assistant", "Lakeside Medical Associates" and "(555) 010-2400", and set it for new messages.',
+          instruction: 'Create a signature named "Full" with your name, "Office Assistant", "Harborline Builders" and "(555) 010-2400", and set it for new messages.',
           hint: "Settings (gear) › Accounts › Signatures › New signature. Name it Full, type the signature, then under Select default signatures choose it for New messages, and select Save.",
           steps: [
             signaturesStep(
-              { sigs: [{ name: "Full", text: "Taylor Brooks | Office Assistant | Lakeside Medical Associates | (555) 010-2400" }], defNew: "Full" },
-              ["[Full]", "Office Assistant", "Lakeside Medical Associates", "(555) 010-2400", "New messages: Full"],
+              { sigs: [{ name: "Full", text: "Taylor Brooks | Office Assistant | Harborline Builders | (555) 010-2400" }], defNew: "Full" },
+              ["[Full]", "Office Assistant", "Harborline Builders", "(555) 010-2400", "New messages: Full"],
             ),
           ],
         },
         {
-          instruction: 'Create a short signature named "Short" with your name and "Lakeside Medical Associates", and set it for replies and forwards.',
+          instruction: 'Create a short signature named "Short" with your name and "Harborline Builders", and set it for replies and forwards.',
           hint: "Settings › Accounts › Signatures › New signature. Name it Short, type it, then under Select default signatures choose it for Replies and forwards, and select Save.",
           steps: [
             signaturesStep(
               {
                 sigs: [
-                  { name: "Full", text: "Taylor Brooks | Office Assistant | Lakeside Medical Associates | (555) 010-2400" },
-                  { name: "Short", text: "Taylor Brooks, Lakeside Medical Associates" },
+                  { name: "Full", text: "Taylor Brooks | Office Assistant | Harborline Builders | (555) 010-2400" },
+                  { name: "Short", text: "Taylor Brooks, Harborline Builders" },
                 ],
                 defNew: "Full",
                 defReply: "Short",
@@ -315,7 +315,7 @@ export const outlookModule2Sims: Record<string, SimDefinition[]> = {
         },
         {
           instruction: 'Send yourself a test message with the subject "Signature test" and check that your Full signature is in it.',
-          hint: "Close Settings, select New mail, put your own address (taylor.brooks@lakesidemed.example.com) in To, type the subject, and select Send. The test arrives in your Inbox.",
+          hint: "Close Settings, select New mail, put your own address (taylor.brooks@harborline.example) in To, type the subject, and select Send. The test arrives in your Inbox.",
           steps: [
             OPEN.email,
             { action: { kind: "type", target: "compose.to", value: recipients(ME.email) } },
@@ -336,7 +336,7 @@ export const outlookModule2Sims: Record<string, SimDefinition[]> = {
         "It is late in the day. You want a few seconds to catch mistakes before messages go out, one reply should wait until the morning, and a message you sent to the wrong person needs to be pulled back.",
       fileName: "Inbox",
       minutes: 8,
-      initial: lakeside(
+      initial: harborline(
         [
           msg("m1", OMAR, "Can you send me the Saturday checklist?", "Hi Taylor, can you send me the Saturday opening checklist? No rush tonight.\n\nOmar", "2026-10-20T17:20", { to: [ME] }),
           msg("m2", ME, "Lunch order for Friday", "Luis, can you collect lunch orders for Friday's staff meeting?", "2026-10-20T17:30", { folder: "sent", read: true, to: [HILL] }),
@@ -396,7 +396,7 @@ export const outlookModule2Sims: Record<string, SimDefinition[]> = {
         "Do the lesson Challenge in a working copy of new Outlook: turn on Undo send, use it, and schedule a message for the morning. When you finish, enter your name and print or save your results page to submit.",
       fileName: "Inbox",
       minutes: 5,
-      initial: lakeside([msg("m1", DENISE, "End of day", "Thanks for today, Taylor. Denise", "2026-10-20T17:00", { to: [ME] })], { now: "2026-10-20T17:45" }),
+      initial: harborline([msg("m1", DENISE, "End of day", "Thanks for today, Taylor. Denise", "2026-10-20T17:00", { to: [ME] })], { now: "2026-10-20T17:45" }),
       tasks: [
         {
           instruction: "Turn on Undo send with a 10-second wait.",

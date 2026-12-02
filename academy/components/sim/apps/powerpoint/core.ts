@@ -101,7 +101,7 @@ export const pptCore: AppCore<PptDeck> = {
       { name: "Wisp", color: "#D9C9A3" },
     ],
     recent: [
-      { name: "New Staff Orientation.pptx", location: "OneDrive › Documents › Lakeside", when: "Yesterday" },
+      { name: "New Staff Orientation.pptx", location: "OneDrive › Documents › Harborline", when: "Yesterday" },
       { name: "Flu Season Update.pptx", location: "This PC › Documents", when: "Mon" },
       { name: "Patient Portal Training.pptx", location: "OneDrive › Documents", when: "Oct 12" },
       { name: "Front Desk Procedures 2019.ppt", location: "This PC › Documents › Archive", when: "Sep 30" },

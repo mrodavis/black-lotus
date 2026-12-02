@@ -24,8 +24,8 @@ function printReport(): ExcelSheet {
   const items: [string, string, string, number][] = [
     ["Nitrile gloves (M)", "McKesson", "MCK14-6852", 7.25],
     ["Exam table paper", "Medline Industries", "NON24327", 18.5],
-    ["Alcohol prep pads", "Cardinal Health", "CAR5110", 4.4],
-    ["Specimen cups", "Cardinal Health", "CAR2014", 22.4],
+    ["Alcohol prep pads", "Northside Lumber", "CAR5110", 4.4],
+    ["Specimen cups", "Northside Lumber", "CAR2014", 22.4],
     ["Disinfecting wipes", "Henry Schein", "HS112-3366", 8.75],
     ["Copy paper, case", "Staples Business", "STP-1022", 42.99],
   ];
@@ -55,7 +55,7 @@ export const excelModule3Sims: Record<string, SimDefinition[]> = {
       app: "excel",
       title: "Organize the quarterly supply workbook",
       scenario:
-        "You are rebuilding the Q1 supply workbook at Lakeside Medical Associates so each sheet has one job: monthly data sheets, a summary, and no leftover notes.",
+        "You are rebuilding the Q1 supply workbook at Harborline Builders so each sheet has one job: monthly data sheets, a summary, and no leftover notes.",
       fileName: "Q1 Supply Spending.xlsx",
       minutes: 6,
       initial: {
@@ -189,13 +189,13 @@ export const excelModule3Sims: Record<string, SimDefinition[]> = {
                 [serial(9, 8), "BD insulin syringe", "Med", "Family Medicine", "Mark Lewis", 145],
                 [serial(9, 9), "Disinfecting wipes", "Henry Schein", "Facilities", "Omar Haddad", 131.25],
                 [serial(9, 10), "Exam table paper", "Medline Industries", "Pediatrics", "Tanya Reed", 222],
-                [serial(9, 11), "Specimen cups", "Cardinal Health", "Laboratory", "Grace Park", 224],
+                [serial(9, 11), "Specimen cups", "Northside Lumber", "Laboratory", "Grace Park", 224],
                 [serial(9, 14), "Gauze pads 4x4", "Med", "Physical Therapy", "Mark Lewis", 176.4],
                 [serial(9, 15), "Hand sanitizer 1 L", "Henry Schein", "Facilities", "Omar Haddad", 100.8],
                 [serial(9, 16), "Patient gowns", "Medline Industries", "Family Medicine", "Tanya Reed", 260],
                 [serial(9, 17), "Urine test strips", "McKesson", "Laboratory", "Grace Park", 125],
                 [serial(9, 18), "Alcohol prep pads", "MedSupply Co", "Pediatrics", "Crystal Kim", 88],
-                [serial(9, 21), "Sharps container", "Cardinal Health", "Family Medicine", "Mark Lewis", 66],
+                [serial(9, 21), "Sharps container", "Northside Lumber", "Family Medicine", "Mark Lewis", 66],
                 [serial(9, 22), "Exam gloves (L)", "Henry Schein", "Cardiology", "Omar Haddad", 145],
                 [serial(9, 23), "ECG electrodes", "McKesson", "Cardiology", "Grace Park", 93.6],
               ],
@@ -479,9 +479,9 @@ export const excelModule3Sims: Record<string, SimDefinition[]> = {
           steps: [{ action: { kind: "command", id: "review.showNotes" } }],
         },
         {
-          instruction: "Share the workbook with maria.lopez@lakesidemedical.example so she can edit it.",
+          instruction: "Share the workbook with maria.lopez@harborlinebuilders.example so she can edit it.",
           hint: "File tab › Share. Type her address, keep Can edit, and click Send.",
-          steps: [{ action: { kind: "dialog", id: "file.share", values: { email: "maria.lopez@lakesidemedical.example", permission: "Can edit" } } }],
+          steps: [{ action: { kind: "dialog", id: "file.share", values: { email: "maria.lopez@harborlinebuilders.example", permission: "Can edit" } } }],
         },
         {
           instruction: "Open Version History to see the earlier versions of the forecast.",

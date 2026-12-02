@@ -28,11 +28,11 @@ import {
   typed,
   viewSwitch,
 } from "@/components/sim/apps/access/simkit";
-import { appointments, apptRelationships, patients, patientsReg, PHONE_MASK, providers, providersP, supplies } from "@/lib/sims/access/lakeside";
+import { appointments, apptRelationships, patients, patientsReg, PHONE_MASK, providers, providersP, supplies } from "@/lib/sims/access/harborline";
 
 /*
  * Introduction to Database Management: practice sims in the Access engine.
- * Lakeside Medical Associates; every person and number is fictional.
+ * Harborline Builders; every person and number is fictional.
  */
 
 const DOCS = "C:\\Users\\Student\\Documents";
@@ -83,8 +83,8 @@ const module1: Record<string, SimDefinition[]> = {
       app: "access",
       title: "Tour the patient database",
       scenario:
-        "Lakeside Medical Associates moved its paper patient charts into Access. Before the front desk starts using it, you check that the Patients table is sorted, keyed, typed correctly, and linked to Appointments the way a well-built database should be.",
-      fileName: "Lakeside_Practice.accdb",
+        "Harborline Builders moved its paper patient charts into Access. Before the front desk starts using it, you check that the Patients table is sorted, keyed, typed correctly, and linked to Appointments the way a well-built database should be.",
+      fileName: "Harborline_Practice.accdb",
       minutes: 7,
       initial: accessDoc({ tables: [conceptPatients, appointments(), providers()] }),
       tasks: [
@@ -140,7 +140,7 @@ const module1: Record<string, SimDefinition[]> = {
       title: "Move the appointment log into Access",
       scenario:
         "The front desk's appointment spreadsheet keeps crashing, and two people cannot edit it at the same time. Your supervisor approved moving it into Access, where entries can be checked and staff can work in a form.",
-      fileName: "Lakeside_FrontDesk.accdb",
+      fileName: "Harborline_FrontDesk.accdb",
       minutes: 7,
       initial: accessDoc({
         tables: [providers()],
@@ -216,15 +216,15 @@ const module3: Record<string, SimDefinition[]> = {
       app: "access",
       title: "Create your first Access database",
       scenario:
-        "The practice manager wants to see whether Access can fix the shared-spreadsheet problems. You create a new database for Lakeside Medical Associates and start its first table.",
-      fileName: "LakesideMedical_Practice.accdb",
+        "The practice manager wants to see whether Access can fix the shared-spreadsheet problems. You create a new database for Harborline Builders and start its first table.",
+      fileName: "HarborlineMedical_Practice.accdb",
       minutes: 6,
       initial: accessDoc({ noDb: true, tables: [] }),
       tasks: [
         {
-          instruction: "Create a blank database named LakesideMedical_Practice.",
-          hint: "On the Access start screen, click Blank database. Type LakesideMedical_Practice in the File Name box and click Create.",
-          steps: [cmd("file.new", ["LakesideMedical_Practice", "LakesideMedical_Practice.accdb"])],
+          instruction: "Create a blank database named HarborlineMedical_Practice.",
+          hint: "On the Access start screen, click Blank database. Type HarborlineMedical_Practice in the File Name box and click Create.",
+          steps: [cmd("file.new", ["HarborlineMedical_Practice", "HarborlineMedical_Practice.accdb"])],
         },
         {
           instruction: "Switch Table1 to Design View and save it as Patients when Access asks.",
@@ -265,8 +265,8 @@ const module3: Record<string, SimDefinition[]> = {
       app: "access",
       title: "Build the Patients table",
       scenario:
-        "You are designing the patient registration table for Lakeside Medical Associates. Each field's type and properties decide which mistakes the database can stop for years to come.",
-      fileName: "LakesideMedical_Practice.accdb",
+        "You are designing the patient registration table for Harborline Builders. Each field's type and properties decide which mistakes the database can stop for years to come.",
+      fileName: "HarborlineMedical_Practice.accdb",
       minutes: 8,
       initial: accessDoc({ tables: [providers()] }),
       tasks: [
@@ -329,7 +329,7 @@ const module3: Record<string, SimDefinition[]> = {
       title: "Set field rules for appointments",
       scenario:
         "A coworker started the Appointments table, but several fields still accept anything. You fix the data types and properties before anyone enters a real appointment.",
-      fileName: "LakesideMedical_Practice.accdb",
+      fileName: "HarborlineMedical_Practice.accdb",
       minutes: 7,
       initial: accessDoc({ tables: [patients(), draftAppointments()], open: [tab("table", "Appointments", "Design View")], active: "table:Appointments" }),
       tasks: [
@@ -378,7 +378,7 @@ const module3: Record<string, SimDefinition[]> = {
       title: "Front desk data entry",
       scenario:
         "The new database is live and the front desk is busy. You register a walk-in patient, update a phone number, pull up one insurance plan's patients, and remove a canceled appointment.",
-      fileName: "Lakeside_Practice.accdb",
+      fileName: "Harborline_Practice.accdb",
       minutes: 8,
       initial: accessDoc({
         tables: [entryPatients, entryAppts, providers()],
@@ -451,7 +451,7 @@ const module3: Record<string, SimDefinition[]> = {
       title: "Link patients to their appointments",
       scenario:
         "Right now nothing stops someone from entering an appointment for PatientID 9999, and nothing connects the tables so you can list Maria Rodriguez's visits. You create the relationships and a query that uses them.",
-      fileName: "Lakeside_Practice.accdb",
+      fileName: "Harborline_Practice.accdb",
       minutes: 8,
       initial: accessDoc({ tables: [relPatients, relAppts, providers()] }),
       tasks: [
@@ -593,7 +593,7 @@ const module4: Record<string, SimDefinition[]> = {
       title: "Find unbilled September appointments",
       scenario:
         "The billing manager spends hours each month matching appointments against bills by hand. You build a saved query that lists every September appointment that has not been billed yet, with the patient's name beside it.",
-      fileName: "Lakeside_Practice.accdb",
+      fileName: "Harborline_Practice.accdb",
       minutes: 8,
       initial: accessDoc({ tables: m4Tables(), relationships: apptRelationships() }),
       tasks: [
@@ -648,7 +648,7 @@ const module4: Record<string, SimDefinition[]> = {
       title: "Show two providers' schedules",
       scenario:
         "The office manager wants one list of appointments for Dr. Rivera and Dr. Walsh, in date order. You edit the saved Provider Schedule query instead of building a new one.",
-      fileName: "Lakeside_Practice.accdb",
+      fileName: "Harborline_Practice.accdb",
       minutes: 5,
       initial: accessDoc({ tables: m4Tables(), relationships: apptRelationships(), queries: [providerSchedule()] }),
       tasks: [
@@ -694,7 +694,7 @@ const module4: Record<string, SimDefinition[]> = {
       title: "Build the patient registration form",
       scenario:
         "Three staff members type new patients straight into the table, and dates and insurance names come out five different ways. You build a registration form with plain labels and a drop-down list for insurance plans.",
-      fileName: "Lakeside_Practice.accdb",
+      fileName: "Harborline_Practice.accdb",
       minutes: 9,
       initial: accessDoc({ tables: m4Tables() }),
       tasks: [
@@ -773,7 +773,7 @@ const module4: Record<string, SimDefinition[]> = {
       title: "Fix the registration form",
       scenario:
         "The front desk supervisor reports that pressing Tab on the registration form jumps from First Name straight to Insurance Plan. You fix the tab order, mark the required fields, and add a button for starting a new registration.",
-      fileName: "Lakeside_Practice.accdb",
+      fileName: "Harborline_Practice.accdb",
       minutes: 7,
       initial: accessDoc({ tables: m4Tables(), forms: [registrationForm()], open: [tab("form", "PatientRegistrationForm", "Form View")], active: "form:PatientRegistrationForm" }),
       tasks: [
@@ -825,7 +825,7 @@ const module4: Record<string, SimDefinition[]> = {
       title: "Build the monthly appointment summary",
       scenario:
         "Every month the office manager spends a Monday afternoon turning the appointment list into a printed summary by provider. You build an Access report that does it in seconds and save a PDF copy for the staff meeting.",
-      fileName: "Lakeside_Practice.accdb",
+      fileName: "Harborline_Practice.accdb",
       minutes: 9,
       initial: accessDoc({ tables: m4Tables(), relationships: apptRelationships(), queries: [septemberQuery()] }),
       tasks: [
@@ -894,14 +894,14 @@ const module4: Record<string, SimDefinition[]> = {
       title: "Send appointment data three ways",
       scenario:
         "Three people need the September appointments: the office manager wants Excel for a chart, the billing contractor needs a CSV file for her billing software, and the practice manager wants the summary report as a PDF.",
-      fileName: "Lakeside_Practice.accdb",
+      fileName: "Harborline_Practice.accdb",
       minutes: 7,
       initial: accessDoc({
         tables: m4Tables(),
         relationships: apptRelationships(),
         queries: [septemberQuery()],
         reports: [monthlyReport()],
-        savedExports: [{ name: "Monthly Appointments to Excel", object: "SeptemberAppointments", format: "Excel Workbook", file: "S:\\Lakeside Shared\\Appointments_Current.xlsx", description: "Office manager's monthly chart data" }],
+        savedExports: [{ name: "Monthly Appointments to Excel", object: "SeptemberAppointments", format: "Excel Workbook", file: "S:\\Harborline Shared\\Appointments_Current.xlsx", description: "Office manager's monthly chart data" }],
       }),
       tasks: [
         {
@@ -1008,7 +1008,7 @@ const module5: Record<string, SimDefinition[]> = {
       title: "Lock down patient data entry",
       scenario:
         "Six months in, the database holds birth dates in the future, four spellings of BlueCross, phone numbers in every format, and appointments with no patient. You add rules so these errors cannot get in at all.",
-      fileName: "Lakeside_Practice.accdb",
+      fileName: "Harborline_Practice.accdb",
       minutes: 8,
       initial: accessDoc({ tables: [patients(), apptsOptionalPatient(), providers()] }),
       tasks: [
@@ -1062,19 +1062,19 @@ const module5: Record<string, SimDefinition[]> = {
       title: "Back up and protect the database",
       scenario:
         "Last week a power outage corrupted six hours of appointment entries, and there was no backup. You set up the protections the practice manager asked for: dated backups in a second location, a compact and repair, a password, and compacting on close.",
-      fileName: "Lakeside_Appointments.accdb",
+      fileName: "Harborline_Appointments.accdb",
       minutes: 6,
-      initial: accessDoc({ tables: [patients(), appointments(), providers()], relationships: apptRelationships(), saved: { location: "S:\\Lakeside Shared" } }),
+      initial: accessDoc({ tables: [patients(), appointments(), providers()], relationships: apptRelationships(), saved: { location: "S:\\Harborline Shared" } }),
       tasks: [
         {
           instruction: "Back up the database to the OneDrive - BEOC folder, keeping the suggested date-stamped file name.",
-          hint: "File › Save As › Back Up Database › Save As. In the Save As box, click OneDrive - BEOC, keep the name Lakeside_Appointments_2026-10-20, and click Save.",
-          steps: [dlg("file.saveAs", { format: "Back Up Database", name: "Lakeside_Appointments_2026-10-20", location: ONEDRIVE })],
+          hint: "File › Save As › Back Up Database › Save As. In the Save As box, click OneDrive - BEOC, keep the name Harborline_Appointments_2026-10-20, and click Save.",
+          steps: [dlg("file.saveAs", { format: "Back Up Database", name: "Harborline_Appointments_2026-10-20", location: ONEDRIVE })],
         },
         {
-          instruction: "You are about to change a table design. First make a second backup in the same OneDrive - BEOC folder named Lakeside_Appointments_BeforeSchemaChange_2026-10-20.",
+          instruction: "You are about to change a table design. First make a second backup in the same OneDrive - BEOC folder named Harborline_Appointments_BeforeSchemaChange_2026-10-20.",
           hint: "File › Save As › Back Up Database › Save As. Click OneDrive - BEOC, change the file name, and click Save.",
-          steps: [dlg("file.saveAs", { format: "Back Up Database", name: "Lakeside_Appointments_BeforeSchemaChange_2026-10-20", location: ONEDRIVE })],
+          steps: [dlg("file.saveAs", { format: "Back Up Database", name: "Harborline_Appointments_BeforeSchemaChange_2026-10-20", location: ONEDRIVE })],
         },
         {
           instruction: "Compact and repair the database.",
@@ -1101,8 +1101,8 @@ const module5: Record<string, SimDefinition[]> = {
       app: "access",
       title: "Archive records past the retention period",
       scenario:
-        "Under the practice's seven-year policy for adult records, patients not seen since before 2019 can move out of the active database. You find them with a query, copy them to an archive table, and log the action for the compliance file.",
-      fileName: "Lakeside_Practice.accdb",
+        "Under the company's seven-year policy for adult records, patients not seen since before 2019 can move out of the active database. You find them with a query, copy them to an archive table, and log the action for the compliance file.",
+      fileName: "Harborline_Practice.accdb",
       minutes: 7,
       initial: accessDoc({ tables: [retentionPatients(), retentionLog()] }),
       tasks: [
@@ -1156,7 +1156,7 @@ const module5: Record<string, SimDefinition[]> = {
       title: "Run the weekly data-quality routine",
       scenario:
         "The new data management plan gives you a weekly checklist: find appointments missing a patient, keep object names readable, make insurance plans a controlled list, and back up the file.",
-      fileName: "Lakeside_Practice.accdb",
+      fileName: "Harborline_Practice.accdb",
       minutes: 9,
       initial: accessDoc({ tables: [patients(), apptsWithGaps(), providers(), insurancePlans()], queries: [outstandingBilling()] }),
       tasks: [
@@ -1204,7 +1204,7 @@ const module5: Record<string, SimDefinition[]> = {
         {
           instruction: "Back up the database, keeping the suggested name and folder.",
           hint: "File › Save As › Back Up Database › Save As, then click Save.",
-          steps: [dlg("file.saveAs", { format: "Back Up Database", name: "Lakeside_Practice_2026-10-20" })],
+          steps: [dlg("file.saveAs", { format: "Back Up Database", name: "Harborline_Practice_2026-10-20" })],
         },
       ],
     },
@@ -1251,7 +1251,7 @@ const module6: Record<string, SimDefinition[]> = {
       title: "Read and write SQL",
       scenario:
         "A query left by a previous employee returns inactive patients it should skip. You read its SQL to find the bug, then write two supply queries by hand in SQL View.",
-      fileName: "Lakeside_Practice.accdb",
+      fileName: "Harborline_Practice.accdb",
       minutes: 9,
       initial: accessDoc({ tables: [sqlPatientsTable, supplies()], queries: [buggyQuery()] }),
       tasks: [
@@ -1311,7 +1311,7 @@ const module6: Record<string, SimDefinition[]> = {
       title: "One query for every date range",
       scenario:
         "The practice manager asks for supply orders by month, and the Navigation Pane already holds six nearly identical monthly queries. You replace them with one query that asks for the dates and calculates each order's total cost.",
-      fileName: "Lakeside_Supplies.accdb",
+      fileName: "Harborline_Supplies.accdb",
       minutes: 8,
       initial: accessDoc({ tables: [supplies()] }),
       tasks: [
@@ -1355,7 +1355,7 @@ const module6: Record<string, SimDefinition[]> = {
       title: "Total supply spending by category",
       scenario:
         "The practice manager wants to know how many supply items each category has and what they are worth. A totals query answers both questions from current data every time it runs.",
-      fileName: "Lakeside_Supplies.accdb",
+      fileName: "Harborline_Supplies.accdb",
       minutes: 6,
       initial: accessDoc({ tables: [supplies()] }),
       tasks: [
@@ -1456,7 +1456,7 @@ const module7: Record<string, SimDefinition[]> = {
       title: "Summarize spending and update prices",
       scenario:
         "The practice manager wants supply spending laid out with departments down the side and months across the top. Then the medical supplier announces a 5 percent price increase that has to go into the price list.",
-      fileName: "Lakeside_Supplies.accdb",
+      fileName: "Harborline_Supplies.accdb",
       minutes: 8,
       initial: accessDoc({ tables: [deptOrders(), supplies()] }),
       tasks: [
@@ -1502,14 +1502,14 @@ const module7: Record<string, SimDefinition[]> = {
       title: "Archive last year's orders",
       scenario:
         "The SupplyOrders table has grown slow, and the manager wants orders from before 2026 moved into SupplyOrdersArchive. Action queries cannot be undone, so you back up first and check the records before changing anything.",
-      fileName: "Lakeside_Supplies.accdb",
+      fileName: "Harborline_Supplies.accdb",
       minutes: 9,
       initial: accessDoc({ tables: [oldOrders(), ordersArchive()] }),
       tasks: [
         {
           instruction: "Back up the database before running any action query, keeping the suggested name and folder.",
           hint: "File › Save As › Back Up Database › Save As, then click Save.",
-          steps: [dlg("file.saveAs", { format: "Back Up Database", name: "Lakeside_Supplies_2026-10-20" })],
+          steps: [dlg("file.saveAs", { format: "Back Up Database", name: "Harborline_Supplies_2026-10-20" })],
         },
         {
           instruction: "Start a new query in Design View on SupplyOrders with the OrderID, OrderDate, Department, ItemName and TotalCost fields.",
@@ -1549,7 +1549,7 @@ const module7: Record<string, SimDefinition[]> = {
       title: "Turn the supply list into a report",
       scenario:
         "Your first supply report printed 11 pages in entry order with headings only on page one. You rebuild it grouped by category, sorted by item, with totals and page numbers, so the manager can actually use it.",
-      fileName: "Lakeside_Supplies.accdb",
+      fileName: "Harborline_Supplies.accdb",
       minutes: 9,
       initial: accessDoc({ tables: [supplies()], queries: [supplyCosts()] }),
       tasks: [
@@ -1671,7 +1671,7 @@ const module8: Record<string, SimDefinition[]> = {
       title: "Automate the morning routine",
       scenario:
         "Every morning five front desk staff open the appointments form, filter it to today, and open the check-in form, and one of them keeps forgetting the filter. You turn the routine into a macro behind one button.",
-      fileName: "Lakeside_Practice.accdb",
+      fileName: "Harborline_Practice.accdb",
       minutes: 9,
       initial: accessDoc({ tables: [patients(), appointments(), providers()], relationships: apptRelationships(), forms: frontDeskForms() }),
       tasks: [
@@ -1725,7 +1725,7 @@ const module8: Record<string, SimDefinition[]> = {
       title: "Write your first VBA procedures",
       scenario:
         "The manager wants a count of supply items below their reorder level, which means looping through every record. Macros cannot loop, so you finish a VBA procedure a coworker started.",
-      fileName: "Lakeside_Supplies.accdb",
+      fileName: "Harborline_Supplies.accdb",
       minutes: 9,
       initial: accessDoc({ tables: [supplies()], modules: [{ name: "StockTools", code: STOCK_TOOLS, kind: "standard", saved: true }] }),
       tasks: [

@@ -14,7 +14,7 @@ export const module3Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "The practice manager at Lakeside Medical Associates has seen the reports you built in Excel and is impressed. But she is frustrated: when two staff members open the appointment spreadsheet at the same time, one person's changes get overwritten by the other's. Sorting and filtering take too long on 1,500 rows. And there is no way to prevent staff from entering 'N/A' in the Date of Birth field. She asks you to explore whether Microsoft Access could solve these problems. This lesson gets you started.",
+            text: "The practice manager at Harborline Builders has seen the reports you built in Excel and is impressed. But she is frustrated: when two staff members open the appointment spreadsheet at the same time, one person's changes get overwritten by the other's. Sorting and filtering take too long on 1,500 rows. And there is no way to prevent staff from entering 'N/A' in the Date of Birth field. She asks you to explore whether Microsoft Access could solve these problems. This lesson gets you started.",
           },
         ],
       },
@@ -64,7 +64,7 @@ export const module3Lessons: Lesson[] = [
           {
             type: "list",
             items: [
-              "When Access opens, the home screen offers 'Blank Database' and various templates. For a practice database, start with 'Blank Database.' Click it, then in the panel on the right, name the file (e.g., 'LakesideMedical_Appointments.accdb') and choose a save location — the network drive shared folder, not your local Documents. Click Create.",
+              "When Access opens, the home screen offers 'Blank Database' and various templates. For a practice database, start with 'Blank Database.' Click it, then in the panel on the right, name the file (e.g., 'HarborlineMedical_Appointments.accdb') and choose a save location — the network drive shared folder, not your local Documents. Click Create.",
               "Access immediately creates the database file and opens a blank Table (named 'Table1') in Datasheet View. This is the default starting point. Before entering any data, switch to Design View to define the table structure: on the Home tab, click View › Design View. Access asks you to save the table first; give it a meaningful name (e.g., 'Patients').",
               "Unlike Excel where you can start typing data immediately, Access requires you to define the structure (field names and data types) before entering records. This up-front design step is what makes Access enforce data quality — it cannot be skipped or done after the fact without significant rework.",
             ],
@@ -116,7 +116,7 @@ export const module3Lessons: Lesson[] = [
         type: "list",
         ordered: true,
         items: [
-          "Open Microsoft Access and create a new Blank Database. Name it 'LakesideMedical_Practice_[YourName].accdb' and save it to your practice folder (not your desktop). Screenshot the Access home screen showing the file being created.",
+          "Open Microsoft Access and create a new Blank Database. Name it 'HarborlineMedical_Practice_[YourName].accdb' and save it to your practice folder (not your desktop). Screenshot the Access home screen showing the file being created.",
           "Access opens with a default Table1. Switch it to Design View (Home › View › Design View), and when Access asks you to save the table, name it 'Patients.' Screenshot the Design View of the empty Patients table.",
           "In the Navigation Pane, look at how objects are grouped (Tables, Queries, Forms, Reports). Take a screenshot of the Navigation Pane showing the Tables group with your Patients table.",
           "In a Word document, write a 3-sentence summary of the four Access object types (Tables, Queries, Forms, Reports) in your own words — as if explaining them to a colleague who has never used Access. Save as 'AccessIntro_Summary_[YourName].docx'.",
@@ -143,7 +143,7 @@ export const module3Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "You are building the patient registration table for Lakeside Medical Associates in Access. You need to decide: should Date of Birth be a Date/Time field or a Short Text field? Should InsuranceID allow any length of text, or should it be limited to 15 characters? What happens if a staff member leaves the Last Name field blank? These field design decisions — made once at the beginning — determine what errors the database can and cannot prevent for years to come.",
+            text: "You are building the patient registration table for Harborline Builders in Access. You need to decide: should Date of Birth be a Date/Time field or a Short Text field? Should InsuranceID allow any length of text, or should it be limited to 15 characters? What happens if a staff member leaves the Last Name field blank? These field design decisions — made once at the beginning — determine what errors the database can and cannot prevent for years to come.",
           },
         ],
       },
@@ -243,13 +243,13 @@ export const module3Lessons: Lesson[] = [
     challenge: [
       {
         type: "paragraph",
-        text: "Build the Patients and Appointments tables for Lakeside Medical Associates in Access.",
+        text: "Build the Patients and Appointments tables for Harborline Builders in Access.",
       },
       {
         type: "list",
         ordered: true,
         items: [
-          "Open your LakesideMedical_Practice database. In Design View, define the Patients table with at least these fields: PatientID (AutoNumber, Primary Key), LastName (Short Text, size 50, Required), FirstName (Short Text, size 50, Required), DateOfBirth (Date/Time, Required), Phone (Short Text, size 14, Input Mask for phone format), InsurancePlan (Short Text, size 50), InsuranceID (Short Text, size 15), IsActivePatient (Yes/No, Default Yes). Screenshot the Design View showing all fields and their data types.",
+          "Open your HarborlineMedical_Practice database. In Design View, define the Patients table with at least these fields: PatientID (AutoNumber, Primary Key), LastName (Short Text, size 50, Required), FirstName (Short Text, size 50, Required), DateOfBirth (Date/Time, Required), Phone (Short Text, size 14, Input Mask for phone format), InsurancePlan (Short Text, size 50), InsuranceID (Short Text, size 15), IsActivePatient (Yes/No, Default Yes). Screenshot the Design View showing all fields and their data types.",
           "Create a second table called 'Appointments' with: AppointmentID (AutoNumber, Primary Key), PatientID (Number, Long Integer, Required), ProviderID (Short Text, size 50, Required), AppointmentDate (Date/Time, Required, Validation Rule >=Date()), VisitType (Short Text, size 30), Notes (Long Text). Screenshot the Design View.",
           "Switch each table to Datasheet View and enter 3 fictional patient records in Patients and 5 appointment records in Appointments. Confirm that the Validation Rules prevent invalid entries (try entering a past date in AppointmentDate — it should be rejected). Screenshot the Datasheet View of each table with data.",
           "In a Word document, write a table (3 rows × 4 columns) listing three field property decisions you made, why you made each decision, and what error it prevents.",
@@ -276,7 +276,7 @@ export const module3Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "The new Access database is live at Lakeside Medical Associates. Three front desk staff need to enter patient registrations and appointment records throughout the day. They need to know: how to move between fields efficiently, what to do when they make a mistake in a record they just saved, how to find a specific patient record without scrolling through 1,500 rows, and how to delete an appointment that was canceled. This lesson covers all four.",
+            text: "The new Access database is live at Harborline Builders. Three front desk staff need to enter patient registrations and appointment records throughout the day. They need to know: how to move between fields efficiently, what to do when they make a mistake in a record they just saved, how to find a specific patient record without scrolling through 1,500 rows, and how to delete an appointment that was canceled. This lesson covers all four.",
           },
         ],
       },

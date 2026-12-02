@@ -25,7 +25,7 @@ export const outlookModule6Lessons: Lesson[] = [
         blocks: [
           {
             type: "scenario",
-            role: "You are leaving the Lakeside front desk for a two-day training class.",
+            role: "You are leaving the Harborline front desk for a two-day training class.",
             text: "Patients, partner offices and coworkers will keep emailing you. Coworkers need to know who's covering; outside senders need a polite answer and a phone number, without an announcement that you're away to every stranger who writes.",
             task: "Schedule automatic replies with one message for inside the organization and a shorter one for outside senders.",
           },
@@ -169,8 +169,8 @@ export const outlookModule6Lessons: Lesson[] = [
         blocks: [
           {
             type: "scenario",
-            role: "You are one of three people who answer the Lakeside front desk mailbox.",
-            text: "Patients write to frontdesk@lakesidemed.example.com, not to you. When you're out, Omar or Priya answers. Replies should come from the front desk address so patients keep writing there, and so the next person can see what was already answered.",
+            role: "You are one of three people who answer the Harborline front desk mailbox.",
+            text: "Patients write to frontdesk@harborline.example, not to you. When you're out, Omar or Priya answers. Replies should come from the front desk address so patients keep writing there, and so the next person can see what was already answered.",
             task: "Add the shared mailbox, answer from the team address, and leave it tidy for your teammates.",
           },
           {
@@ -189,7 +189,7 @@ export const outlookModule6Lessons: Lesson[] = [
           {
             type: "image",
             src: `${IMG}/shared-mailbox.png`,
-            alt: "The new Outlook folder pane with Shared with me expanded to show the Lakeside Front Desk mailbox and its Inbox, with a message from Maria Gonzalez selected",
+            alt: "The new Outlook folder pane with Shared with me expanded to show the Harborline Front Desk mailbox and its Inbox, with a message from Maria Gonzalez selected",
             caption: "Shared mailboxes appear under Shared with me.",
           },
         ],
@@ -309,7 +309,7 @@ export const outlookModule6Lessons: Lesson[] = [
         blocks: [
           {
             type: "scenario",
-            role: "You check the Lakeside front desk inbox first thing Monday.",
+            role: "You check the Harborline front desk inbox first thing Monday.",
             text: "A message that looks like it's from IT says your mailbox is full and asks you to verify your password. A gift card offer, three glove promotions, and a real imaging confirmation stuck in Junk Email are waiting too.",
             task: "Handle each message the safe way: report, block, or rescue.",
           },
@@ -323,7 +323,7 @@ export const outlookModule6Lessons: Lesson[] = [
             columns: ["Sign", "Example"],
             rows: [
               ["Urgency or threats", "\"Verify your password within 24 hours or your account will be closed\""],
-              ["A look-alike sender", "it-support@lakesidemed-help.example.net instead of the real lakesidemed.example.com"],
+              ["A look-alike sender", "it-support@harborline-help.example.net instead of the real harborline.example"],
               ["Rewards or refunds", "\"Click this link to get your tax refund!\""],
               ["Fake shared files and invoices", "A document that asks for your email and password to open, or an invoice for something you never ordered"],
               ["Outlook warnings", "A '?' in the sender's picture or a \"via\" tag when Outlook can't verify the sender"],
@@ -397,10 +397,10 @@ export const outlookModule6Lessons: Lesson[] = [
           },
           {
             type: "knowledge-check",
-            question: "A message from \"Lakeside IT Support\" comes from it-support@lakesidemed-help.example.net and asks for your password. What's the safest move?",
+            question: "A message from \"Harborline IT Support\" comes from it-support@harborline-help.example.net and asks for your password. What's the safest move?",
             options: ["Reply with your password", "Click the link to check", "Report it as phishing and don't click anything", "Forward it to coworkers to ask"],
             correctIndex: 2,
-            explanation: "The domain isn't Lakeside's, and IT never needs your password by email. Report it.",
+            explanation: "The domain isn't Harborline's, and IT never needs your password by email. Report it.",
             optionRationales: ["Never send a password by email.", "Clicking can expose you to a fake sign-in page.", "Correct.", "Forwarding spreads the message."],
           },
         ],
@@ -448,9 +448,9 @@ export const outlookModule6Lessons: Lesson[] = [
         blocks: [
           {
             type: "scenario",
-            role: "You send internal reports and notices from the Lakeside front desk.",
-            text: "Keisha needs the October billing report, which lists patient account balances. The new staff parking map goes to the front desk team, including Omar, who uses a screen reader. Dr. Patel must see a Friday schedule change.",
-            task: "Protect the report, make the map usable for everyone, and confirm Dr. Patel reads the change.",
+            role: "You send internal reports and notices from the Harborline front desk.",
+            text: "Keisha needs the October billing report, which lists patient account balances. The new staff parking map goes to the front desk team, including Omar, who uses a screen reader. Raj Patel must see a Friday schedule change.",
+            task: "Protect the report, make the map usable for everyone, and confirm Raj Patel reads the change.",
           },
           {
             type: "paragraph",
@@ -555,7 +555,7 @@ export const outlookModule6Lessons: Lesson[] = [
         type: "list",
         ordered: true,
         items: [
-          "Write a short guide (five bullet points or fewer) for when a Lakeside staff member should use a sensitivity label or encryption, based on this lesson and the HHS guidance.",
+          "Write a short guide (five bullet points or fewer) for when a Harborline staff member should use a sensitivity label or encryption, based on this lesson and the HHS guidance.",
           "In your own Outlook, send yourself a message with a picture and real alt text, run Check accessibility, and take a screenshot. If your account has Encrypt, send yourself an encrypted test message too.",
           "On a school computer, do this in the Challenge Lab below instead of your own mailbox.",
         ],
@@ -589,7 +589,7 @@ export const outlookModule6Lessons: Lesson[] = [
         blocks: [
           {
             type: "scenario",
-            role: "You coordinate Saturday's flu clinic at Lakeside.",
+            role: "You coordinate Saturday's flu clinic at Harborline.",
             text: "The planning thread has eleven replies, and you need the final decisions in a minute. Then the clinic staff need a short, friendly reminder.",
             task: "Let Copilot do the first draft, then make sure every fact is right before anything goes out.",
           },

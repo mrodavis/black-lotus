@@ -5,8 +5,8 @@ import type { XDoc, XRun } from "@/components/sim/apps/word/model";
  * office-apps sims that run in the Word engine. Keys are "<moduleSlug>::<lessonSlug>".
  *
  * Module 1 (Word Essentials) and Module 2 (Word Advanced) of the Office
- * Assistant Program. The course is set at Lakeside Medical Associates
- * (123 Lakeview Drive, Lakeside, CA), with Renee Alvarez as the practice
+ * Assistant Program. The course is set at Harborline Builders
+ * (123 Lakeview Drive, Harborline, CA), with Renee Alvarez as the practice
  * manager. The documents here are deliberately different from the ms-office
  * Word sims. All people are fictional.
  */
@@ -28,14 +28,14 @@ function rowCells(id: string, row: number, cols: number): string[] {
 }
 
 const LETTERHEAD: WordPara[] = [
-  { id: "p1", bold: true, size: 16, color: "#1F4E79", spaceAfter: 0, text: "Lakeside Medical Associates" },
-  { id: "p2", size: 9, color: "#595959", text: "123 Lakeview Drive, Suite 200, Lakeside, CA 90210 · Phone: (555) 234-5678 · Fax: (555) 234-5679" },
+  { id: "p1", bold: true, size: 16, color: "#1F4E79", spaceAfter: 0, text: "Harborline Builders" },
+  { id: "p2", size: 9, color: "#595959", text: "123 Lakeview Drive, Suite 200, Harborline, CA 90210 · Phone: (555) 234-5678 · Fax: (555) 234-5679" },
 ];
 
 /* ---------- Module 1 capstone: the records request letter ---------- */
 
 const RECORDS_BODY_1 =
-  "I am the office assistant at Lakeside Medical Associates. Our mutual patient, Mr. James Whitfield (DOB: March 12, 1965), is scheduled for a procedure at our office on November 19, 2026.";
+  "I am the office assistant at Harborline Builders. Our mutual patient, Mr. James Whitfield (DOB: March 12, 1965), is scheduled for a procedure at our office on November 19, 2026.";
 const RECORDS_BODY_3 =
   "Please send the records by November 6, 2026. You can fax them to (555) 234-5679 or mail them to the address above. Thank you for your help.";
 
@@ -83,14 +83,14 @@ export const wordSims: Record<string, SimDefinition[]> = {
       app: "word",
       title: "Find your way around Word on your first morning",
       scenario:
-        "It is your first morning at Lakeside Medical Associates. Renee Alvarez, the practice manager, left a task list open on your computer. Work through it: start a new document, look at it in each view, and save it in the two formats the office uses.",
+        "It is your first morning at Harborline Builders. Renee Alvarez, the practice manager, left a task list open on your computer. Work through it: start a new document, look at it in each view, and save it in the two formats the office uses.",
       fileName: "Morning Task List.docx",
       minutes: 5,
       initial: {
         saved: { name: "Morning Task List.docx", location: "OneDrive - Personal" },
         paragraphs: [
           { id: "p1", style: "Title", text: "Your First Morning" },
-          { id: "p2", style: "Subtitle", text: "From Renee Alvarez, Practice Manager · Lakeside Medical Associates" },
+          { id: "p2", style: "Subtitle", text: "From Renee Alvarez, Practice Manager · Harborline Builders" },
           { id: "p3", style: "Heading 1", text: "Before Noon" },
           { id: "p4", list: "number", text: "Start a new document for your orientation notes." },
           { id: "p5", list: "number", text: "Look at the page in Web Layout, Read Mode, and Print Layout, and zoom in to read the small print." },
@@ -99,7 +99,7 @@ export const wordSims: Record<string, SimDefinition[]> = {
           { id: "p8", style: "Heading 1", text: "One Rule to Remember" },
           {
             id: "p9",
-            text: "Save practice documents only to the practice's network drive or its approved OneDrive. Never use a personal USB drive or a personal cloud folder.",
+            text: "Save practice documents only to the company's network drive or its approved OneDrive. Never use a personal USB drive or a personal cloud folder.",
           },
         ],
       },
@@ -118,9 +118,9 @@ export const wordSims: Record<string, SimDefinition[]> = {
           ],
         },
         {
-          instruction: "On the first line of the new document, type “Lakeside Medical Associates - Office Assistant Orientation”.",
+          instruction: "On the first line of the new document, type “Harborline Builders - Office Assistant Orientation”.",
           hint: "Click the first line of the blank page, type the text, and press Enter.",
-          steps: [{ action: { kind: "type", target: "p1", value: "Lakeside Medical Associates - Office Assistant Orientation" } }],
+          steps: [{ action: { kind: "type", target: "p1", value: "Harborline Builders - Office Assistant Orientation" } }],
         },
         {
           instruction: "Look at the document in Web Layout view, then in Read Mode, and then return to Print Layout view.",
@@ -188,14 +188,14 @@ export const wordSims: Record<string, SimDefinition[]> = {
           ...LETTERHEAD,
           { id: "p3", text: "October 20, 2026" },
           { id: "p4", spaceAfter: 0, text: "Ms. Denise Carter" },
-          { id: "p5", text: "88 Willow Lane, Lakeside, CA 90211" },
-          { id: "p6", text: "Re: Welcome to Lakeside Medical Associates" },
+          { id: "p5", text: "88 Willow Lane, Harborline, CA 90211" },
+          { id: "p6", text: "Re: Welcome to Harborline Builders" },
           { id: "p7", text: "Dear Ms. Carter:" },
           {
             id: "p8",
             lineSpacing: 1,
             spaceAfter: 0,
-            text: "Thank you for choosing Lakeside Medical Associates for your care. Your first appointment is with Dr. Sarah Chen on Tuesday, November 3, at 10:00 AM. Please arrive 15 minutes early so we can complete your registration.",
+            text: "Thank you for choosing Harborline Builders for your care. Your first appointment is with Dr. Sarah Chen on Tuesday, November 3, at 10:00 AM. Please arrive 15 minutes early so we can complete your registration.",
           },
           {
             id: "p9",
@@ -216,7 +216,7 @@ export const wordSims: Record<string, SimDefinition[]> = {
           },
           { id: "p11", text: "Sincerely," },
           { id: "p12", spaceAfter: 0, text: "Grace Liu" },
-          { id: "p13", text: "Office Assistant, Lakeside Medical Associates" },
+          { id: "p13", text: "Office Assistant, Harborline Builders" },
         ],
       },
       tasks: [
@@ -286,7 +286,7 @@ export const wordSims: Record<string, SimDefinition[]> = {
           ],
         },
         {
-          instruction: "Change the font size of the subject line, “Re: Welcome to Lakeside Medical Associates”, to 14.",
+          instruction: "Change the font size of the subject line, “Re: Welcome to Harborline Builders”, to 14.",
           hint: "Click the subject line. Home tab › Font group › Font Size box › 14.",
           steps: [
             {
@@ -319,7 +319,7 @@ export const wordSims: Record<string, SimDefinition[]> = {
       app: "word",
       title: "Build the staff memo on styles",
       scenario:
-        "Every staff memo at Lakeside Medical Associates looks a little different because each person formats the headings by hand. Renee Alvarez wants one memo built on styles and the office theme, saved as a template so anyone can type a memo that looks right automatically.",
+        "Every staff memo at Harborline Builders looks a little different because each person formats the headings by hand. Renee Alvarez wants one memo built on styles and the office theme, saved as a template so anyone can type a memo that looks right automatically.",
       fileName: "Staff Memo - Flu Season Coverage.docx",
       minutes: 6,
       initial: {
@@ -387,7 +387,7 @@ export const wordSims: Record<string, SimDefinition[]> = {
           ],
         },
         {
-          instruction: "Apply the Office theme so the memo uses the practice's standard colors and fonts.",
+          instruction: "Apply the Office theme so the memo uses the company's standard colors and fonts.",
           hint: "Design tab › Document Formatting group › Themes › Office.",
           steps: [{ action: { kind: "command", id: "design.theme", value: "Office" } }],
         },
@@ -400,9 +400,9 @@ export const wordSims: Record<string, SimDefinition[]> = {
           ],
         },
         {
-          instruction: "Save the memo as a Word Template named “Lakeside Medical Memo Template”.",
-          hint: "File tab › Save As › This PC › File name: Lakeside Medical Memo Template › File type: Word Template (*.dotx) › Save.",
-          steps: [{ action: { kind: "dialog", id: "file.saveAs", values: { name: "Lakeside Medical Memo Template", format: "Word Template (*.dotx)" } } }],
+          instruction: "Save the memo as a Word Template named “Harborline Builders Memo Template”.",
+          hint: "File tab › Save As › This PC › File name: Harborline Builders Memo Template › File type: Word Template (*.dotx) › Save.",
+          steps: [{ action: { kind: "dialog", id: "file.saveAs", values: { name: "Harborline Builders Memo Template", format: "Word Template (*.dotx)" } } }],
         },
       ],
     },
@@ -420,7 +420,7 @@ export const wordSims: Record<string, SimDefinition[]> = {
       initial: {
         paragraphs: [
           { id: "p1", style: "Title", text: "November Supply Order" },
-          { id: "p2", style: "Subtitle", text: "Lakeside Medical Associates · Prepared October 20, 2026" },
+          { id: "p2", style: "Subtitle", text: "Harborline Builders · Prepared October 20, 2026" },
           { id: "p3", text: "Please place this order by Friday, October 30. Questions about any item go to Renee Alvarez, Practice Manager, at extension 201." },
           { id: "p4", style: "Heading 1", text: "Items to Order" },
           { id: "p5", style: "Heading 1", text: "Approval" },
@@ -475,9 +475,9 @@ export const wordSims: Record<string, SimDefinition[]> = {
           ],
         },
         {
-          instruction: "In the first cell of the new top row, type “Lakeside Medical Associates - Monthly Supply Order”.",
+          instruction: "In the first cell of the new top row, type “Harborline Builders - Monthly Supply Order”.",
           hint: "Double-click the first cell of the empty top row (or click it and start typing), type the title, and press Enter.",
-          steps: [{ action: { kind: "type", target: "tbl1.r1c1", value: "Lakeside Medical Associates - Monthly Supply Order" } }],
+          steps: [{ action: { kind: "type", target: "tbl1.r1c1", value: "Harborline Builders - Monthly Supply Order" } }],
         },
         {
           instruction: "Merge the cells of the top row so the title spans the whole table.",
@@ -525,7 +525,7 @@ export const wordSims: Record<string, SimDefinition[]> = {
       initial: {
         paragraphs: [
           { id: "p1", style: "Title", text: "Medical Records Release Procedure" },
-          { id: "p2", style: "Subtitle", text: "Lakeside Medical Associates · Front Desk and Records Office · Revised October 2026" },
+          { id: "p2", style: "Subtitle", text: "Harborline Builders · Front Desk and Records Office · Revised October 2026" },
           { id: "p3", kind: "pageBreak" },
           { id: "p4", style: "Heading 1", text: "Processing a Records Request" },
           { id: "p5", text: "Ask the requester to complete and sign the Authorization for Release form." },
@@ -595,11 +595,11 @@ export const wordSims: Record<string, SimDefinition[]> = {
           ],
         },
         {
-          instruction: "Insert a Blank header that reads “Lakeside Medical Associates - Records Release Procedure”.",
+          instruction: "Insert a Blank header that reads “Harborline Builders - Records Release Procedure”.",
           hint: "Insert tab › Header & Footer group › Header › Blank. Then click [Type here] in the header, type the text, and press Enter.",
           steps: [
             { action: { kind: "command", id: "insert.header", value: "Blank" } },
-            { action: { kind: "type", target: "header", value: ["Lakeside Medical Associates - Records Release Procedure", "Lakeside Medical Associates · Records Release Procedure"] } },
+            { action: { kind: "type", target: "header", value: ["Harborline Builders - Records Release Procedure", "Harborline Builders · Records Release Procedure"] } },
           ],
         },
         {
@@ -628,7 +628,7 @@ export const wordSims: Record<string, SimDefinition[]> = {
       app: "word",
       title: "Format the records request to Dr. Yuen",
       scenario:
-        "Your supervisor asked you to request James Whitfield's records from Dr. Patricia Yuen at Riverside Family Practice before his procedure. The draft has every part of a block-format letter, but it fails the practice's formatting checklist. Fix each item so the letter can go out on letterhead today.",
+        "Your supervisor asked you to request James Whitfield's records from Dr. Patricia Yuen at Riverside Family Practice before his procedure. The draft has every part of a block-format letter, but it fails the company's formatting checklist. Fix each item so the letter can go out on letterhead today.",
       fileName: "Records Request - Whitfield (draft).docx",
       minutes: 6,
       initial: {
@@ -655,7 +655,7 @@ export const wordSims: Record<string, SimDefinition[]> = {
           { id: "p13", text: "Sincerely," },
           { id: "p14", spaceAfter: 0, text: "Maya Brooks" },
           { id: "p15", spaceAfter: 0, text: "Office Assistant" },
-          { id: "p16", spaceAfter: 0, text: "Lakeside Medical Associates" },
+          { id: "p16", spaceAfter: 0, text: "Harborline Builders" },
           { id: "p17", text: "(555) 234-5678" },
         ],
       },
@@ -687,13 +687,13 @@ export const wordSims: Record<string, SimDefinition[]> = {
         },
         {
           instruction: "Center the two letterhead lines at the top of the letter.",
-          hint: "Click “Lakeside Medical Associates”, then Shift+click the address line below it. Home tab › Paragraph group › Center (or Ctrl+E).",
+          hint: "Click “Harborline Builders”, then Shift+click the address line below it. Home tab › Paragraph group › Center (or Ctrl+E).",
           steps: [
             {
               action: { kind: "command", id: "home.alignCenter" },
               alt: [{ kind: "dialog", id: "paragraph", values: { alignment: "Centered" } }],
               requires: { selection: "p1,p2" },
-              selectHint: "Select both letterhead lines first: click the practice name, then Shift+click the address line.",
+              selectHint: "Select both letterhead lines first: click the company name, then Shift+click the address line.",
             },
           ],
         },
@@ -775,7 +775,7 @@ export const wordSims: Record<string, SimDefinition[]> = {
           { id: "p14", text: "Sincerely," },
           { id: "p15", spaceAfter: 0, text: "Maya Brooks" },
           { id: "p16", spaceAfter: 0, text: "Office Assistant" },
-          { id: "p17", spaceAfter: 0, text: "Lakeside Medical Associates" },
+          { id: "p17", spaceAfter: 0, text: "Harborline Builders" },
           { id: "p18", text: "(555) 234-5678" },
         ],
       },
@@ -815,32 +815,32 @@ export const wordSims: Record<string, SimDefinition[]> = {
           ],
         },
         {
-          instruction: "Save the letter to This PC as a Word document named “Records Request - Whitfield - Lakeside Medical”.",
+          instruction: "Save the letter to This PC as a Word document named “Records Request - Whitfield - Harborline Builders”.",
           hint: "File tab › Save As (or F12) › This PC › type the file name › keep the file type Word Document (*.docx) › Save.",
           steps: [
             {
               action: {
                 kind: "dialog",
                 id: "file.saveAs",
-                values: { location: "This PC", name: "Records Request - Whitfield - Lakeside Medical", format: "Word Document (*.docx)" },
+                values: { location: "This PC", name: "Records Request - Whitfield - Harborline Builders", format: "Word Document (*.docx)" },
               },
             },
           ],
         },
         {
-          instruction: "Export the letter as a PDF named “Records Request - Whitfield - Lakeside Medical”.",
+          instruction: "Export the letter as a PDF named “Records Request - Whitfield - Harborline Builders”.",
           hint: "File tab › Export › Create PDF/XPS Document › Create PDF/XPS. (Save As with the PDF file type works too.)",
           steps: [
             {
-              action: { kind: "dialog", id: "file.exportPdf", values: { name: "Records Request - Whitfield - Lakeside Medical" } },
-              alt: [{ kind: "dialog", id: "file.saveAs", values: { name: "Records Request - Whitfield - Lakeside Medical", format: "PDF (*.pdf)" } }],
+              action: { kind: "dialog", id: "file.exportPdf", values: { name: "Records Request - Whitfield - Harborline Builders" } },
+              alt: [{ kind: "dialog", id: "file.saveAs", values: { name: "Records Request - Whitfield - Harborline Builders", format: "PDF (*.pdf)" } }],
             },
           ],
         },
         {
-          instruction: "Print one copy of the letter for the office file on the secure Front Desk HP LaserJet.",
-          hint: "File tab › Print (Ctrl+P) › Copies: 1 › Printer: Front Desk HP LaserJet › Print.",
-          steps: [{ action: { kind: "dialog", id: "file.print", values: { copies: 1, printer: "Front Desk HP LaserJet" } } }],
+          instruction: "Print one copy of the letter for the office file on the secure Office HP LaserJet.",
+          hint: "File tab › Print (Ctrl+P) › Copies: 1 › Printer: Office HP LaserJet › Print.",
+          steps: [{ action: { kind: "dialog", id: "file.print", values: { copies: 1, printer: "Office HP LaserJet" } } }],
         },
       ],
     },
@@ -856,22 +856,22 @@ export const wordSims: Record<string, SimDefinition[]> = {
       app: "word",
       title: "Send the flu shot appointment reminders",
       scenario:
-        "Lakeside Medical Associates is mailing flu shot appointment reminders. Each letter needs the patient's first name, provider, appointment date, and time. Dr. Sarah Chen asked for her patients' reminders to go out today; the other providers' letters go out next week. Connect this one letter to the flu clinic sign-up list, let mail merge fill in the details, merge only Dr. Chen's patients, and check the results before anything prints.",
+        "Harborline Builders is mailing flu shot appointment reminders. Each letter needs the patient's first name, provider, appointment date, and time. Dr. Sarah Chen asked for her patients' reminders to go out today; the other providers' letters go out next week. Connect this one letter to the flu clinic sign-up list, let mail merge fill in the details, merge only Dr. Chen's patients, and check the results before anything prints.",
       fileName: "Flu Shot Reminder Letter.docx",
       minutes: 6,
       initial: {
         merge: {
           recipients: [
-            { First_Name: "Angela", Last_Name: "Brooks", Address: "14 Maple Court", City: "Lakeside", State: "CA", ZIP: "90211", Appointment_Date: "November 2, 2026", Appointment_Time: "9:30 AM", Provider: "Dr. Ravi Patel" },
-            { First_Name: "Luis", Last_Name: "Ortega", Address: "302 Cedar Street", City: "Lakeside", State: "CA", ZIP: "90210", Appointment_Date: "November 2, 2026", Appointment_Time: "11:00 AM", Provider: "Dr. Sarah Chen" },
-            { First_Name: "Mei", Last_Name: "Tanaka", Address: "57 Harbor View Road", City: "Lakeside", State: "CA", ZIP: "90212", Appointment_Date: "November 3, 2026", Appointment_Time: "2:15 PM", Provider: "Dr. Femi Okafor" },
-            { First_Name: "Robert", Last_Name: "Haynes", Address: "9 Orchard Lane", City: "Lakeside", State: "CA", ZIP: "90211", Appointment_Date: "November 4, 2026", Appointment_Time: "10:45 AM", Provider: "Dr. Sarah Chen" },
-            { First_Name: "Nadia", Last_Name: "Nwosu", Address: "1200 Lakeview Drive, Apt 3", City: "Lakeside", State: "CA", ZIP: "90210", Appointment_Date: "November 5, 2026", Appointment_Time: "3:30 PM", Provider: "Dr. Ravi Patel" },
+            { First_Name: "Angela", Last_Name: "Brooks", Address: "14 Maple Court", City: "Harborline", State: "CA", ZIP: "90211", Appointment_Date: "November 2, 2026", Appointment_Time: "9:30 AM", Provider: "Dr. Ravi Patel" },
+            { First_Name: "Luis", Last_Name: "Ortega", Address: "302 Cedar Street", City: "Harborline", State: "CA", ZIP: "90210", Appointment_Date: "November 2, 2026", Appointment_Time: "11:00 AM", Provider: "Dr. Sarah Chen" },
+            { First_Name: "Mei", Last_Name: "Tanaka", Address: "57 Harbor View Road", City: "Harborline", State: "CA", ZIP: "90212", Appointment_Date: "November 3, 2026", Appointment_Time: "2:15 PM", Provider: "Dr. Femi Okafor" },
+            { First_Name: "Robert", Last_Name: "Haynes", Address: "9 Orchard Lane", City: "Harborline", State: "CA", ZIP: "90211", Appointment_Date: "November 4, 2026", Appointment_Time: "10:45 AM", Provider: "Dr. Sarah Chen" },
+            { First_Name: "Nadia", Last_Name: "Nwosu", Address: "1200 Lakeview Drive, Apt 3", City: "Harborline", State: "CA", ZIP: "90210", Appointment_Date: "November 5, 2026", Appointment_Time: "3:30 PM", Provider: "Dr. Ravi Patel" },
           ],
         },
         paragraphs: [
-          { id: "p1", bold: true, size: 14, color: "#1F4E79", spaceAfter: 0, text: "Lakeside Medical Associates" },
-          { id: "p2", size: 9, color: "#595959", text: "123 Lakeview Drive, Suite 200 · Lakeside, CA 90210 · (555) 234-5678" },
+          { id: "p1", bold: true, size: 14, color: "#1F4E79", spaceAfter: 0, text: "Harborline Builders" },
+          { id: "p2", size: 9, color: "#595959", text: "123 Lakeview Drive, Suite 200 · Harborline, CA 90210 · (555) 234-5678" },
           { id: "p3", text: "October 20, 2026" },
           { id: "p4", runs: [{ text: "Dear " }, { id: "r1", text: "[First name]" }, { text: "," }] },
           {
@@ -889,7 +889,7 @@ export const wordSims: Record<string, SimDefinition[]> = {
           { id: "p6", text: "Please arrive 10 minutes early and bring your insurance card. Free parking is available in the lot behind the building." },
           { id: "p7", text: "To confirm or reschedule, call our front desk at (555) 234-5678 by October 30, 2026." },
           { id: "p8", text: "Sincerely," },
-          { id: "p9", text: "The Front Desk Team at Lakeside Medical Associates" },
+          { id: "p9", text: "The Front Desk Team at Harborline Builders" },
         ],
       },
       tasks: [
@@ -975,13 +975,13 @@ export const wordSims: Record<string, SimDefinition[]> = {
       app: "word",
       title: "Finish the front desk operations manual",
       scenario:
-        "The front desk operations manual is written. Before Renee Alvarez gives it to new staff, it needs the practice name on every page except the cover, page numbers, an automatic table of contents that stays current, and a footnote that cites the privacy rule behind one of the procedures.",
+        "The front desk operations manual is written. Before Renee Alvarez gives it to new staff, it needs the company name on every page except the cover, page numbers, an automatic table of contents that stays current, and a footnote that cites the privacy rule behind one of the procedures.",
       fileName: "Front Desk Operations Manual.docx",
       minutes: 6,
       initial: {
         paragraphs: [
           { id: "p1", style: "Title", text: "Front Desk Operations Manual" },
-          { id: "p2", style: "Subtitle", text: "Lakeside Medical Associates · October 2026" },
+          { id: "p2", style: "Subtitle", text: "Harborline Builders · October 2026" },
           { id: "p3", kind: "pageBreak" },
           { id: "p4", text: "" },
           { id: "p5", kind: "pageBreak" },
@@ -990,7 +990,7 @@ export const wordSims: Record<string, SimDefinition[]> = {
           { id: "p8", style: "Heading 2", text: "Verifying Insurance" },
           { id: "p9", text: "Verify coverage in the practice management system before the patient is roomed. If coverage is inactive, ask the patient to speak with billing." },
           { id: "p10", style: "Heading 1", text: "Phone Calls" },
-          { id: "p11", text: "Answer by the third ring with the practice name and your first name. Never leave test results or a diagnosis in a voicemail." },
+          { id: "p11", text: "Answer by the third ring with the company name and your first name. Never leave test results or a diagnosis in a voicemail." },
           { id: "p12", style: "Heading 1", text: "Records Management" },
           {
             id: "p13",
@@ -1004,11 +1004,11 @@ export const wordSims: Record<string, SimDefinition[]> = {
       },
       tasks: [
         {
-          instruction: "Insert a Blank header that reads “Lakeside Medical Associates - Front Desk Operations Manual”.",
+          instruction: "Insert a Blank header that reads “Harborline Builders - Front Desk Operations Manual”.",
           hint: "Insert tab › Header & Footer group › Header › Blank. Then click [Type here] in the header, type the text, and press Enter.",
           steps: [
             { action: { kind: "command", id: "insert.header", value: "Blank" } },
-            { action: { kind: "type", target: "header", value: ["Lakeside Medical Associates - Front Desk Operations Manual", "Lakeside Medical Associates · Front Desk Operations Manual"] } },
+            { action: { kind: "type", target: "header", value: ["Harborline Builders - Front Desk Operations Manual", "Harborline Builders · Front Desk Operations Manual"] } },
           ],
         },
         {
@@ -1093,7 +1093,7 @@ export const wordSims: Record<string, SimDefinition[]> = {
         markup: "simple",
         paragraphs: [
           { id: "p1", style: "Title", text: "Patient Confidentiality Policy" },
-          { id: "p2", style: "Subtitle", text: "Lakeside Medical Associates · Draft 2, reviewed by the office manager and the compliance officer" },
+          { id: "p2", style: "Subtitle", text: "Harborline Builders · Draft 2, reviewed by the office manager and the compliance officer" },
           { id: "p3", style: "Heading 1", text: "Conversations" },
           {
             id: "p4",
@@ -1209,7 +1209,7 @@ export const wordSims: Record<string, SimDefinition[]> = {
       initial: {
         paragraphs: [
           { id: "p1", style: "Title", text: "Notice of Privacy Practices" },
-          { id: "p2", style: "Subtitle", text: "Lakeside Medical Associates · Draft 3" },
+          { id: "p2", style: "Subtitle", text: "Harborline Builders · Draft 3" },
           { id: "p3", style: "Heading 1", text: "How We Use Your Information" },
           {
             id: "p4",
@@ -1296,7 +1296,7 @@ export const wordSims: Record<string, SimDefinition[]> = {
       app: "word",
       title: "Build the practice fax cover sheet template",
       scenario:
-        "The front desk faxes insurers and specialists every day, and each person builds the cover sheet differently. Start from Word's fax cover sheet, fill in what is the same on every fax, add the practice's saved confidentiality notice, turn the recipient lines into form fields, and protect and save it as a template so no one can overwrite it by accident.",
+        "The front desk faxes insurers and specialists every day, and each person builds the cover sheet differently. Start from Word's fax cover sheet, fill in what is the same on every fax, add the company's saved confidentiality notice, turn the recipient lines into form fields, and protect and save it as a template so no one can overwrite it by accident.",
       fileName: "Document1.docx",
       minutes: 7,
       initial: {
@@ -1308,7 +1308,7 @@ export const wordSims: Record<string, SimDefinition[]> = {
             gallery: "AutoText",
             paras: [{ id: "at1", italic: true, size: 9, text: FAX_NOTICE }],
           },
-          { name: "Lakeside Address", gallery: "AutoText", text: "123 Lakeview Drive, Suite 200, Lakeside, CA 90210" },
+          { name: "Harborline Address", gallery: "AutoText", text: "123 Lakeview Drive, Suite 200, Harborline, CA 90210" },
         ],
       } as XDoc,
       tasks: [
@@ -1326,11 +1326,11 @@ export const wordSims: Record<string, SimDefinition[]> = {
           ],
         },
         {
-          instruction: "Replace “[Company Name]” with “Lakeside Medical Associates”, “[Phone]” with “(555) 234-5678”, and “[Fax]” with “(555) 234-5679”.",
+          instruction: "Replace “[Company Name]” with “Harborline Builders”, “[Phone]” with “(555) 234-5678”, and “[Fax]” with “(555) 234-5679”.",
           hint: "Double-click each placeholder, type the new text, and press Enter.",
           anyOrder: true,
           steps: [
-            { action: { kind: "type", target: "p2.r1", value: "Lakeside Medical Associates" } },
+            { action: { kind: "type", target: "p2.r1", value: "Harborline Builders" } },
             { action: { kind: "type", target: "p3.r1", value: "(555) 234-5678" } },
             { action: { kind: "type", target: "p3.r2", value: "(555) 234-5679" } },
           ],
@@ -1347,7 +1347,7 @@ export const wordSims: Record<string, SimDefinition[]> = {
           ],
         },
         {
-          instruction: "Below the “[Comments]” placeholder, insert the practice's saved AutoText entry “Fax Confidentiality Notice”.",
+          instruction: "Below the “[Comments]” placeholder, insert the company's saved AutoText entry “Fax Confidentiality Notice”.",
           hint: "Click “[Comments]”. Insert tab › Text group › Quick Parts › AutoText › Fax Confidentiality Notice › Insert.",
           steps: [
             {
@@ -1383,12 +1383,12 @@ export const wordSims: Record<string, SimDefinition[]> = {
           ],
         },
         {
-          instruction: "Save the cover sheet as a Word Template named “Lakeside Fax Cover Sheet”.",
-          hint: "File tab › Save As › This PC › File name: Lakeside Fax Cover Sheet › File type: Word Template (*.dotx) › Save.",
-          steps: [{ action: { kind: "dialog", id: "file.saveAs", values: { name: "Lakeside Fax Cover Sheet", format: "Word Template (*.dotx)" } } }],
+          instruction: "Save the cover sheet as a Word Template named “Harborline Fax Cover Sheet”.",
+          hint: "File tab › Save As › This PC › File name: Harborline Fax Cover Sheet › File type: Word Template (*.dotx) › Save.",
+          steps: [{ action: { kind: "dialog", id: "file.saveAs", values: { name: "Harborline Fax Cover Sheet", format: "Word Template (*.dotx)" } } }],
         },
         {
-          instruction: "Open the Proofing settings in Word Options, where you set up AutoCorrect shortcuts such as “lma” for Lakeside Medical Associates.",
+          instruction: "Open the Proofing settings in Word Options, where you set up AutoCorrect shortcuts such as “lma” for Harborline Builders.",
           hint: "File tab › Options › Proofing. (In Word, click AutoCorrect Options… on that page to add an entry.)",
           steps: [{ action: { kind: "command", id: "file.options", value: "Proofing" } }],
         },
@@ -1415,7 +1415,7 @@ export const wordSims: Record<string, SimDefinition[]> = {
             spaceAfter: 0,
             runs: [{ text: "Patient Health Quarterly" }, { text: " · Fall 2026 · Volume 3", ins: true }],
           },
-          { id: "p2", size: 10, color: "#595959", text: "Lakeside Medical Associates · 123 Lakeview Drive, Lakeside, CA 90210 · (555) 234-5678" },
+          { id: "p2", size: 10, color: "#595959", text: "Harborline Builders · 123 Lakeview Drive, Harborline, CA 90210 · (555) 234-5678" },
           { id: "p3", runs: [{ text: "Dear " }, { id: "r1", text: "[First name]" }, { text: "," }] },
           { id: "p4", text: "" },
           { id: "p5", bold: true, size: 14, text: "Flu Season Reminders" },
@@ -1532,16 +1532,16 @@ export const wordSims: Record<string, SimDefinition[]> = {
       initial: {
         merge: {
           recipients: [
-            { First_Name: "Carmen", Last_Name: "Delgado", Address: "41 Birch Street", City: "Lakeside", State: "CA", ZIP: "90210" },
-            { First_Name: "Samuel", Last_Name: "Price", Address: "780 Shoreline Drive", City: "Lakeside", State: "CA", ZIP: "90211" },
-            { First_Name: "Hana", Last_Name: "Kim", Address: "16 Juniper Way", City: "Lakeside", State: "CA", ZIP: "90212" },
-            { First_Name: "Oscar", Last_Name: "Bennett", Address: "233 Pine Avenue, Apt 2B", City: "Lakeside", State: "CA", ZIP: "90210" },
-            { First_Name: "Tamara", Last_Name: "Wells", Address: "5 Lighthouse Road", City: "Lakeside", State: "CA", ZIP: "90211" },
+            { First_Name: "Carmen", Last_Name: "Delgado", Address: "41 Birch Street", City: "Harborline", State: "CA", ZIP: "90210" },
+            { First_Name: "Samuel", Last_Name: "Price", Address: "780 Shoreline Drive", City: "Harborline", State: "CA", ZIP: "90211" },
+            { First_Name: "Hana", Last_Name: "Kim", Address: "16 Juniper Way", City: "Harborline", State: "CA", ZIP: "90212" },
+            { First_Name: "Oscar", Last_Name: "Bennett", Address: "233 Pine Avenue, Apt 2B", City: "Harborline", State: "CA", ZIP: "90210" },
+            { First_Name: "Tamara", Last_Name: "Wells", Address: "5 Lighthouse Road", City: "Harborline", State: "CA", ZIP: "90211" },
           ],
         },
         paragraphs: [
           { id: "p1", bold: true, size: 24, color: "#1F4E79", spaceAfter: 0, text: "Patient Health Quarterly · Fall 2026 · Volume 3" },
-          { id: "p2", size: 10, color: "#595959", text: "Lakeside Medical Associates · 123 Lakeview Drive, Lakeside, CA 90210 · (555) 234-5678" },
+          { id: "p2", size: 10, color: "#595959", text: "Harborline Builders · 123 Lakeview Drive, Harborline, CA 90210 · (555) 234-5678" },
           { id: "p3", runs: [{ text: "Dear " }, { id: "r1", text: "[First name]" }, { text: "," }] },
           {
             id: "toc1",
@@ -1606,12 +1606,12 @@ export const wordSims: Record<string, SimDefinition[]> = {
           steps: [{ action: { kind: "command", id: "mail.finish", value: "Edit Individual Documents..." } }],
         },
         {
-          instruction: "Export the newsletter as a PDF named “Patient Newsletter - Fall 2026 - Lakeside Medical”.",
+          instruction: "Export the newsletter as a PDF named “Patient Newsletter - Fall 2026 - Harborline Builders”.",
           hint: "File tab › Export › Create PDF/XPS Document › type the file name › Create PDF/XPS. (Save As with the PDF file type works too.)",
           steps: [
             {
-              action: { kind: "dialog", id: "file.exportPdf", values: { name: "Patient Newsletter - Fall 2026 - Lakeside Medical" } },
-              alt: [{ kind: "dialog", id: "file.saveAs", values: { name: "Patient Newsletter - Fall 2026 - Lakeside Medical", format: "PDF (*.pdf)" } }],
+              action: { kind: "dialog", id: "file.exportPdf", values: { name: "Patient Newsletter - Fall 2026 - Harborline Builders" } },
+              alt: [{ kind: "dialog", id: "file.saveAs", values: { name: "Patient Newsletter - Fall 2026 - Harborline Builders", format: "PDF (*.pdf)" } }],
             },
           ],
         },

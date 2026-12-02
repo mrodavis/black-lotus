@@ -1,7 +1,7 @@
 import type { SimDefinition, SimStep } from "@/types/sim";
 import type { OlContact, OlTask } from "@/components/sim/apps/outlook/types";
 import { msg, recipients } from "@/components/sim/apps/outlook/simkit";
-import { BRIGHT, DENISE, IMAGING, KEISHA, LAB, LUIS, ME, METRO, OMAR, PATEL, PRIYA, lakeside } from "./fixtures";
+import { BRIGHT, DENISE, IMAGING, KEISHA, LAB, LUIS, ME, METRO, OMAR, PATEL, PRIYA, harborline } from "./fixtures";
 
 /* Module 5: People and To Do (new Outlook for Windows). */
 
@@ -10,22 +10,22 @@ const NEW_MAIL: Pick<SimStep, "action" | "alt"> = { action: { kind: "command", i
 
 const VENDOR_CONTACTS: OlContact[] = [
   { id: "c1", name: "Riverside Imaging Scheduling", email: IMAGING.email, company: "Riverside Imaging", phone: "(555) 014-2200" },
-  { id: "c2", name: "Metro Health Plan Claims", email: METRO.email, company: "Metro Health Plan", phone: "(555) 018-7700" },
-  { id: "c3", name: "BrightPath Medical Supply", email: BRIGHT.email, company: "BrightPath Medical Supply", phone: "(555) 012-3344" },
+  { id: "c2", name: "Metro Property Management Claims", email: METRO.email, company: "Metro Property Management", phone: "(555) 018-7700" },
+  { id: "c3", name: "BrightPath Building Supply", email: BRIGHT.email, company: "BrightPath Building Supply", phone: "(555) 012-3344" },
   { id: "c4", name: "Valley Courier", email: "dispatch@valleycourier.example.com", company: "Valley Courier", phone: "(555) 016-0100", notes: "Contract ended in 2025." },
 ];
 
 const STAFF_CONTACTS: OlContact[] = [
   ...VENDOR_CONTACTS.slice(0, 3),
-  { id: "c4", name: LUIS.name, email: LUIS.email, company: "Lakeside Medical Associates", jobTitle: "Registered Nurse" },
-  { id: "c5", name: PRIYA.name, email: PRIYA.email, company: "Lakeside Medical Associates", jobTitle: "Medical Assistant" },
-  { id: "c6", name: OMAR.name, email: OMAR.email, company: "Lakeside Medical Associates", jobTitle: "Front Desk Associate" },
-  { id: "c7", name: KEISHA.name, email: KEISHA.email, company: "Lakeside Medical Associates", jobTitle: "Billing Specialist" },
+  { id: "c4", name: LUIS.name, email: LUIS.email, company: "Harborline Builders", jobTitle: "Registered Nurse" },
+  { id: "c5", name: PRIYA.name, email: PRIYA.email, company: "Harborline Builders", jobTitle: "Medical Assistant" },
+  { id: "c6", name: OMAR.name, email: OMAR.email, company: "Harborline Builders", jobTitle: "Front Desk Associate" },
+  { id: "c7", name: KEISHA.name, email: KEISHA.email, company: "Harborline Builders", jobTitle: "Billing Specialist" },
 ];
 
 const TASKS: OlTask[] = [
   { id: "t1", subject: "Restock patient brochures", status: "Not Started", priority: "Normal", percent: 0, list: "Tasks" },
-  { id: "t2", subject: "Call Metro Health Plan about claim 48190", status: "Not Started", priority: "Normal", percent: 0, list: "Tasks", due: "2026-10-21" },
+  { id: "t2", subject: "Call Metro Property Management about claim 48190", status: "Not Started", priority: "Normal", percent: 0, list: "Tasks", due: "2026-10-21" },
   { id: "t3", subject: "Confirm Saturday flu clinic volunteers", status: "Not Started", priority: "Normal", percent: 0, list: "Tasks" },
 ];
 
@@ -39,7 +39,7 @@ export const outlookModule5Sims: Record<string, SimDefinition[]> = {
         "The front desk calls the same outside offices every day. A new scheduler started at Riverside Imaging, BrightPath changed its phone number, the lab's results team keeps emailing you, and a courier service the practice stopped using is still in the list.",
       fileName: "People",
       minutes: 8,
-      initial: lakeside(
+      initial: harborline(
         [
           msg("m1", LAB, "Results portal maintenance Saturday", "Our results portal will be offline Saturday from 6:00 to 8:00 AM. Call (555) 019-4400 for urgent results.", "2026-10-20T07:40", { to: [ME], external: true }),
         ],
@@ -62,9 +62,9 @@ export const outlookModule5Sims: Record<string, SimDefinition[]> = {
           ],
         },
         {
-          instruction: "BrightPath Medical Supply has a new phone number: (555) 012-3399. Update the contact.",
-          hint: "Select BrightPath Medical Supply, select Edit contact (or double-click it), change the phone number, and select Save.",
-          steps: [{ action: { kind: "dialog", id: "contact.save", values: { phone: "(555) 012-3399" } }, requires: { selection: "contact:c3" }, selectHint: "Select the BrightPath Medical Supply contact first." }],
+          instruction: "BrightPath Building Supply has a new phone number: (555) 012-3399. Update the contact.",
+          hint: "Select BrightPath Building Supply, select Edit contact (or double-click it), change the phone number, and select Save.",
+          steps: [{ action: { kind: "dialog", id: "contact.save", values: { phone: "(555) 012-3399" } }, requires: { selection: "contact:c3" }, selectHint: "Select the BrightPath Building Supply contact first." }],
         },
         {
           instruction: "Add Northside Lab Services to your contacts straight from their message, with the phone number (555) 019-4400 from the message.",
@@ -100,7 +100,7 @@ export const outlookModule5Sims: Record<string, SimDefinition[]> = {
         "Do the lesson Challenge in a working copy of new Outlook: add the outside offices the front desk calls most, fix one that changed, and remove one that is out of date. When you finish, enter your name and print or save your results page to submit.",
       fileName: "People",
       minutes: 9,
-      initial: lakeside(
+      initial: harborline(
         [msg("m1", IMAGING, "New scheduling line", "Riverside Imaging has a new direct scheduling line: (555) 014-2299.", "2026-10-20T08:00", { to: [ME], external: true })],
         { module: "people", contacts: VENDOR_CONTACTS },
       ),
@@ -111,11 +111,11 @@ export const outlookModule5Sims: Record<string, SimDefinition[]> = {
           steps: [NEW_CONTACT, { action: { kind: "dialog", id: "contact.save", values: { email: LAB.email, phone: "(555) 019-4400", company: "Northside Lab Services" } } }],
         },
         {
-          instruction: 'Add a contact for Marco Ruiz, Account Manager at BrightPath Medical Supply: marco.ruiz@brightpathsupply.example.com, (555) 012-3350.',
+          instruction: 'Add a contact for Marco Ruiz, Account Manager at BrightPath Building Supply: marco.ruiz@brightpathsupply.example.com, (555) 012-3350.',
           hint: "New contact › name, email, phone, company, job title › Save.",
           steps: [
             NEW_CONTACT,
-            { action: { kind: "dialog", id: "contact.save", values: { name: "Marco Ruiz", email: "marco.ruiz@brightpathsupply.example.com", phone: "(555) 012-3350", company: "BrightPath Medical Supply", jobTitle: "Account Manager" } } },
+            { action: { kind: "dialog", id: "contact.save", values: { name: "Marco Ruiz", email: "marco.ruiz@brightpathsupply.example.com", phone: "(555) 012-3350", company: "BrightPath Building Supply", jobTitle: "Account Manager" } } },
           ],
         },
         {
@@ -141,7 +141,7 @@ export const outlookModule5Sims: Record<string, SimDefinition[]> = {
         "You email the same groups of coworkers every week. Saturday's clinic needs its own list, Keisha now joins the front desk team meetings, and an old holiday party list is cluttering People.",
       fileName: "People",
       minutes: 7,
-      initial: lakeside([], {
+      initial: harborline([], {
         module: "people",
         contacts: STAFF_CONTACTS,
         groups: [
@@ -190,7 +190,7 @@ export const outlookModule5Sims: Record<string, SimDefinition[]> = {
         "Do the lesson Challenge in a working copy of new Outlook: build a contact list, add someone to another list, and send a message to your new list. When you finish, enter your name and print or save your results page to submit.",
       fileName: "People",
       minutes: 7,
-      initial: lakeside([], {
+      initial: harborline([], {
         module: "people",
         contacts: STAFF_CONTACTS,
         groups: [{ id: "g1", name: "Front Desk Team", members: [OMAR.email, PRIYA.email] }],
@@ -233,7 +233,7 @@ export const outlookModule5Sims: Record<string, SimDefinition[]> = {
         "Your follow-ups are scattered: a few tasks you typed, a few flagged messages, and things you promised to do today. Pull them together in To Do so nothing slips.",
       fileName: "To Do",
       minutes: 7,
-      initial: lakeside(
+      initial: harborline(
         [
           msg("m1", METRO, "Prior authorization needed: MRI referral", "A prior authorization is needed before the MRI can be scheduled.", "2026-10-19T15:10", {
             to: [ME],
@@ -258,9 +258,9 @@ export const outlookModule5Sims: Record<string, SimDefinition[]> = {
           steps: [{ action: { kind: "command", id: "todo.due", value: "Tomorrow" }, requires: { selection: "task:t4" }, selectHint: 'Select "Order exam table paper" first.' }],
         },
         {
-          instruction: 'Mark "Call Metro Health Plan about claim 48190" as important.',
+          instruction: 'Mark "Call Metro Property Management about claim 48190" as important.',
           hint: "Select the star at the right end of the task.",
-          steps: [{ action: { kind: "command", id: "todo.important" }, requires: { selection: "task:t2" }, selectHint: 'Select "Call Metro Health Plan about claim 48190" first.' }],
+          steps: [{ action: { kind: "command", id: "todo.important" }, requires: { selection: "task:t2" }, selectHint: 'Select "Call Metro Property Management about claim 48190" first.' }],
         },
         {
           instruction: 'Add "Confirm Saturday flu clinic volunteers" to My Day.',
@@ -294,7 +294,7 @@ export const outlookModule5Sims: Record<string, SimDefinition[]> = {
         "Do the lesson Challenge in a working copy of new Outlook: turn a message into a follow-up, add tasks, set due dates and importance, and build My Day. When you finish, enter your name and print or save your results page to submit.",
       fileName: "Inbox",
       minutes: 8,
-      initial: lakeside(
+      initial: harborline(
         [
           msg("m1", KEISHA, "Copay list for October", "Can you check the copay list against the schedule before Thursday?", "2026-10-20T08:30", { to: [ME] }),
           msg("m2", PATEL, "Flu clinic handout", "Please print 50 copies of the handout for Saturday.", "2026-10-20T07:55", { to: [ME] }),

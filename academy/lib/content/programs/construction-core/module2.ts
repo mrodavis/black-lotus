@@ -105,7 +105,7 @@ export const m2: Lesson[] = [
         blocks: [
           {
             type: "paragraph",
-            text: "Look along most tape blades and you'll see every 16 inches highlighted, often in red: 16, 32, 48, 64 and so on. Those are stud and joist layout marks, so you can mark 16\" OC down a wall without doing math. Many tapes also have small black diamonds every 19.2 inches. That spacing puts five evenly spaced framing members in every 8 feet, which is used for some floor joists and trusses.",
+            text: "Look along most tape blades and you'll see every 16 inches highlighted, often in red: 16, 32, 48, 64 and so on. Those are stud and joist layout marks, so you can mark 16\" OC down a wall without doing math. Many tapes also have small black diamonds every 19.2 inches. That spacing divides 8 feet into five equal spaces, which is used for some floor joists and trusses.",
           },
           {
             type: "paragraph",

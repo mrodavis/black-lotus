@@ -1,6 +1,6 @@
 import type { SimDefinition } from "@/types/sim";
 import { msg } from "@/components/sim/apps/outlook/simkit";
-import { BRIGHT, DENISE, HILL, IMAGING, KEISHA, LAB, LUIS, ME, METRO, NEWS, OMAR, PATEL, PRIYA, lakeside } from "./fixtures";
+import { BRIGHT, DENISE, HILL, IMAGING, KEISHA, LAB, LUIS, ME, METRO, NEWS, OMAR, PATEL, PRIYA, harborline } from "./fixtures";
 
 /* Module 3: Organizing Your Inbox (new Outlook for Windows). */
 
@@ -19,13 +19,13 @@ export const outlookModule3Sims: Record<string, SimDefinition[]> = {
         "The front desk Inbox mixes referrals, insurance mail and newsletters. Denise asks you to set up a few folders so the Inbox only holds what still needs action, and to keep the most-used folder one click away.",
       fileName: "Inbox",
       minutes: 7,
-      initial: lakeside(
+      initial: harborline(
         [
-          msg("m1", IMAGING, "Referral received: MRI for Dr. Patel's patient", "We received the referral and will call the patient to schedule.", "2026-10-20T08:50", { to: [ME], external: true }),
+          msg("m1", IMAGING, "Referral received: MRI for Raj Patel's patient", "We received the referral and will call the patient to schedule.", "2026-10-20T08:50", { to: [ME], external: true }),
           msg("m2", METRO, "Claim 48213 processed", "Claim 48213 has been processed. See your remittance advice for details.", "2026-10-20T08:20", { to: [ME], external: true }),
           msg("m3", METRO, "Claim 48190 needs more information", "Claim 48190 is pending. Please send the referring physician's NPI.", "2026-10-19T15:10", { to: [ME], external: true }),
           msg("m4", NEWS, "October issue: front desk scripts that work", "Healthcare Admin Weekly, October issue.", "2026-10-19T06:00", { to: [ME], external: true, read: true }),
-          msg("m5", DENISE, "Folders", "Taylor, please set up Referrals and a Metro Health Plan folder under Insurance & Billing. Denise", "2026-10-20T07:55", { to: [ME] }),
+          msg("m5", DENISE, "Folders", "Taylor, please set up Referrals and a Metro Property Management folder under Insurance & Billing. Denise", "2026-10-20T07:55", { to: [ME] }),
         ],
         { folders: billingFolders },
       ),
@@ -36,23 +36,23 @@ export const outlookModule3Sims: Record<string, SimDefinition[]> = {
           steps: [{ action: { kind: "dialog", id: "newFolder", values: { name: "Referrals", parent: "Inbox" } } }],
         },
         {
-          instruction: 'Create a folder named "Metro Health Plan" inside the "Insurance & Billing" folder.',
-          hint: "Right-click Insurance & Billing › Create new subfolder, type Metro Health Plan, and press Enter.",
-          steps: [{ action: { kind: "dialog", id: "newFolder", values: { name: "Metro Health Plan", parent: "Insurance & Billing" } } }],
+          instruction: 'Create a folder named "Metro Property Management" inside the "Insurance & Billing" folder.',
+          hint: "Right-click Insurance & Billing › Create new subfolder, type Metro Property Management, and press Enter.",
+          steps: [{ action: { kind: "dialog", id: "newFolder", values: { name: "Metro Property Management", parent: "Insurance & Billing" } } }],
         },
         {
-          instruction: 'Move Riverside Imaging\'s "Referral received: MRI for Dr. Patel\'s patient" to the Referrals folder.',
+          instruction: 'Move Riverside Imaging\'s "Referral received: MRI for Raj Patel\'s patient" to the Referrals folder.',
           hint: "Select the message, then Home tab › Move to › Referrals (or drag it onto Referrals, or right-click › Move).",
           steps: [{ action: { kind: "command", id: "mail.move", value: "Referrals" }, requires: { selection: "msg:m1" }, selectHint: "Select the Riverside Imaging message first." }],
         },
         {
-          instruction: "Select both Metro Health Plan Claims messages at once and move them to the Metro Health Plan folder.",
-          hint: "Click the first Metro message, hold Ctrl and click the second, then Home tab › Move to › Metro Health Plan (or drag them onto the folder).",
+          instruction: "Select both Metro Property Management Claims messages at once and move them to the Metro Property Management folder.",
+          hint: "Click the first Metro message, hold Ctrl and click the second, then Home tab › Move to › Metro Property Management (or drag them onto the folder).",
           steps: [
             {
-              action: { kind: "command", id: "mail.move", value: "Metro Health Plan" },
+              action: { kind: "command", id: "mail.move", value: "Metro Property Management" },
               requires: { selection: ["msg:m2,msg:m3", "msg:m3,msg:m2"] },
-              selectHint: "Select both Metro Health Plan Claims messages: click one, then Ctrl+click the other.",
+              selectHint: "Select both Metro Property Management Claims messages: click one, then Ctrl+click the other.",
             },
           ],
         },
@@ -84,7 +84,7 @@ export const outlookModule3Sims: Record<string, SimDefinition[]> = {
         "Do the lesson Challenge in a working copy of new Outlook: create three folders (one of them a subfolder), file a message, and add a folder to Favorites. When you finish, enter your name and print or save your results page to submit.",
       fileName: "Inbox",
       minutes: 5,
-      initial: lakeside([
+      initial: harborline([
         msg("m1", METRO, "Claim 48213 processed", "Claim 48213 has been processed.", "2026-10-20T08:20", { to: [ME], external: true }),
         msg("m2", DENISE, "Patient question forwarded", "A patient asked about parking. Can you answer?", "2026-10-20T08:00", { to: [ME] }),
       ]),
@@ -92,12 +92,12 @@ export const outlookModule3Sims: Record<string, SimDefinition[]> = {
         {
           instruction: 'Create a top-level folder named "Insurance & Billing".',
           hint: "Right-click your email address in the folder pane › Create new folder (or select Create new folder at the bottom of the folder list), type the name, and press Enter.",
-          steps: [{ action: { kind: "dialog", id: "newFolder", values: { name: "Insurance & Billing", parent: ["taylor.brooks@lakesidemed.example.com", ""] } } }],
+          steps: [{ action: { kind: "dialog", id: "newFolder", values: { name: "Insurance & Billing", parent: ["taylor.brooks@harborline.example", ""] } } }],
         },
         {
-          instruction: 'Create a subfolder named "Metro Health Plan" inside "Insurance & Billing".',
+          instruction: 'Create a subfolder named "Metro Property Management" inside "Insurance & Billing".',
           hint: "Right-click Insurance & Billing › Create new subfolder, type the name, and press Enter.",
-          steps: [{ action: { kind: "dialog", id: "newFolder", values: { name: "Metro Health Plan", parent: "Insurance & Billing" } } }],
+          steps: [{ action: { kind: "dialog", id: "newFolder", values: { name: "Metro Property Management", parent: "Insurance & Billing" } } }],
         },
         {
           instruction: 'Create a folder named "Patient Inquiries" inside the Inbox.',
@@ -105,9 +105,9 @@ export const outlookModule3Sims: Record<string, SimDefinition[]> = {
           steps: [{ action: { kind: "dialog", id: "newFolder", values: { name: "Patient Inquiries", parent: "Inbox" } } }],
         },
         {
-          instruction: 'Move "Claim 48213 processed" to the Metro Health Plan folder.',
-          hint: "Select the message, then Home tab › Move to › Metro Health Plan (or drag it onto the folder).",
-          steps: [{ action: { kind: "command", id: "mail.move", value: "Metro Health Plan" }, requires: { selection: "msg:m1" }, selectHint: "Select the Metro Health Plan Claims message first." }],
+          instruction: 'Move "Claim 48213 processed" to the Metro Property Management folder.',
+          hint: "Select the message, then Home tab › Move to › Metro Property Management (or drag it onto the folder).",
+          steps: [{ action: { kind: "command", id: "mail.move", value: "Metro Property Management" }, requires: { selection: "msg:m1" }, selectHint: "Select the Metro Property Management Claims message first." }],
         },
         {
           instruction: "Add Patient Inquiries to Favorites.",
@@ -127,7 +127,7 @@ export const outlookModule3Sims: Record<string, SimDefinition[]> = {
         "Some messages need a follow-up tomorrow, some belong to billing even though they stay in the Inbox, one procedure message should stay at the top, and one agenda isn't useful until next week.",
       fileName: "Inbox",
       minutes: 7,
-      initial: lakeside([
+      initial: harborline([
         msg("m1", KEISHA, "Copay questions from this morning", "Taylor, two patients asked about copays. Can you send them to me?", "2026-10-20T09:00", { to: [ME] }),
         msg("m2", METRO, "Prior authorization needed: imaging", "Prior authorization is required before the scheduled imaging can be covered. Please submit form PA-2.", "2026-10-20T08:40", { to: [ME], external: true }),
         msg("m3", DENISE, "Front desk procedures (keep this handy)", "Here is the updated front desk procedure list. Please keep it where you can find it every day.", "2026-10-20T08:10", { to: [ME] }),
@@ -149,7 +149,7 @@ export const outlookModule3Sims: Record<string, SimDefinition[]> = {
         {
           instruction: 'Flag "Prior authorization needed: imaging" for follow-up tomorrow.',
           hint: "Select the message, then Home tab › the arrow next to Flag / Unflag, and choose tomorrow (or right-click › Flag).",
-          steps: [{ action: { kind: "command", id: "item.followUp", value: "Tomorrow" }, requires: { selection: "msg:m2" }, selectHint: "Select the Metro Health Plan message first." }],
+          steps: [{ action: { kind: "command", id: "item.followUp", value: "Tomorrow" }, requires: { selection: "msg:m2" }, selectHint: "Select the Metro Property Management message first." }],
         },
         {
           instruction: 'Pin Denise\'s "Front desk procedures (keep this handy)" so it stays at the top of the Inbox.',
@@ -159,7 +159,7 @@ export const outlookModule3Sims: Record<string, SimDefinition[]> = {
         {
           instruction: 'Snooze "Staff meeting agenda for next week" so it comes back next week.',
           hint: "Select the message, then Home tab › Snooze › Next week (or right-click › Snooze).",
-          steps: [{ action: { kind: "command", id: "mail.snooze", value: "Next week" }, requires: { selection: "msg:m4" }, selectHint: "Select Dr. Hill's agenda message first." }],
+          steps: [{ action: { kind: "command", id: "mail.snooze", value: "Next week" }, requires: { selection: "msg:m4" }, selectHint: "Select Tom Hill's agenda message first." }],
         },
         {
           instruction: 'You followed up on "Room 2 thermometer replaced". Mark its flag complete.',
@@ -176,10 +176,10 @@ export const outlookModule3Sims: Record<string, SimDefinition[]> = {
       app: "outlook-new",
       title: "Let rules and Sweep do the filing",
       scenario:
-        "Every week the same senders fill the Inbox: a newsletter, claim notices from Metro Health Plan, and BrightPath's daily promotions. Set up Outlook to file them for you.",
+        "Every week the same senders fill the Inbox: a newsletter, claim notices from Metro Property Management, and BrightPath's daily promotions. Set up Outlook to file them for you.",
       fileName: "Inbox",
       minutes: 8,
-      initial: lakeside(
+      initial: harborline(
         [
           msg("m1", NEWS, "This week: scheduling tips", "Healthcare Admin Weekly.", "2026-10-20T06:00", { to: [ME], external: true }),
           msg("m2", METRO, "Claim 48222 processed", "Claim 48222 has been processed.", "2026-10-20T08:10", { to: [ME], external: true }),
@@ -212,7 +212,7 @@ export const outlookModule3Sims: Record<string, SimDefinition[]> = {
               action: {
                 kind: "dialog",
                 id: "newRule",
-                values: { name: "Metro claims", condition: "From", conditionValue: ["claims@metrohealthplan.example.com", "Metro Health Plan Claims"], action: "Move to", actionValue: "Insurance & Billing" },
+                values: { name: "Metro claims", condition: "From", conditionValue: ["claims@metrohealthplan.example.com", "Metro Property Management Claims"], action: "Move to", actionValue: "Insurance & Billing" },
               },
             },
           ],
@@ -229,7 +229,7 @@ export const outlookModule3Sims: Record<string, SimDefinition[]> = {
             {
               action: { kind: "dialog", id: "sweep", values: { option: "Always keep the latest message and move the rest", folder: "Deleted Items" } },
               requires: { selection: ["msg:m3", "msg:m4", "msg:m5"] },
-              selectHint: "Select one of the BrightPath Medical Supply messages first.",
+              selectHint: "Select one of the BrightPath Building Supply messages first.",
             },
           ],
         },
@@ -241,10 +241,10 @@ export const outlookModule3Sims: Record<string, SimDefinition[]> = {
       role: "challenge",
       title: "Challenge Lab: Create and run a rule",
       scenario:
-        "Do the lesson Challenge in a working copy of new Outlook: create a rule for Metro Health Plan claim notices and run it on the messages already in your Inbox. When you finish, enter your name and print or save your results page to submit.",
+        "Do the lesson Challenge in a working copy of new Outlook: create a rule for Metro Property Management claim notices and run it on the messages already in your Inbox. When you finish, enter your name and print or save your results page to submit.",
       fileName: "Inbox",
       minutes: 4,
-      initial: lakeside(
+      initial: harborline(
         [
           msg("m1", METRO, "Claim 48222 processed", "Claim 48222 has been processed.", "2026-10-20T08:10", { to: [ME], external: true }),
           msg("m2", METRO, "Claim 48190 pending", "Claim 48190 is pending more information.", "2026-10-19T15:00", { to: [ME], external: true, read: true }),
@@ -261,7 +261,7 @@ export const outlookModule3Sims: Record<string, SimDefinition[]> = {
               action: {
                 kind: "dialog",
                 id: "newRule",
-                values: { name: "Metro claims", condition: "From", conditionValue: ["claims@metrohealthplan.example.com", "Metro Health Plan Claims"], action: "Move to", actionValue: "Insurance & Billing" },
+                values: { name: "Metro claims", condition: "From", conditionValue: ["claims@metrohealthplan.example.com", "Metro Property Management Claims"], action: "Move to", actionValue: "Insurance & Billing" },
               },
             },
           ],
@@ -289,7 +289,7 @@ export const outlookModule3Sims: Record<string, SimDefinition[]> = {
         "A patient calls about a claim, Keisha asks which messages from her you haven't answered, and Luis can't find the fridge log he sent weeks ago. All three answers are somewhere in your mailbox.",
       fileName: "Inbox",
       minutes: 7,
-      initial: lakeside(
+      initial: harborline(
         [
           msg("m1", KEISHA, "Copay list for October", "Here is the copay list.", "2026-10-20T08:30", { to: [ME], attachments: [{ name: "Copays October.xlsx", size: "22 KB" }] }),
           msg("m2", KEISHA, "Remittance question", "Do you know when the Metro remittance arrived?", "2026-10-19T14:00", { to: [ME] }),
@@ -350,13 +350,13 @@ export const outlookModule3Sims: Record<string, SimDefinition[]> = {
         "Every billing message you finish gets the same treatment: mark it read and move it to Insurance & Billing. Make a quick step for that, then teach Focused Inbox which senders matter.",
       fileName: "Inbox",
       minutes: 7,
-      initial: lakeside(
+      initial: harborline(
         [
           msg("m1", KEISHA, "Copay list for October", "Here is the copay list.", "2026-10-20T08:30", { to: [ME] }),
           msg("m2", METRO, "Claim 48222 processed", "Claim 48222 has been processed.", "2026-10-20T08:10", { to: [ME], external: true }),
           msg("m3", NEWS, "This week: scheduling tips", "Healthcare Admin Weekly.", "2026-10-20T06:00", { to: [ME], external: true }),
           msg("m4", LAB, "Results portal maintenance", "The results portal will be down Sunday 1:00 AM to 3:00 AM.", "2026-10-19T17:00", { to: [ME], external: true, other: true }),
-          msg("m5", DENISE, "Schedule change Thursday", "Dr. Hill's Thursday clinic starts at 9:30 AM.", "2026-10-19T15:00", { to: [ME] }),
+          msg("m5", DENISE, "Schedule change Thursday", "Tom Hill's Thursday clinic starts at 9:30 AM.", "2026-10-19T15:00", { to: [ME] }),
         ],
         { folders: billingFolders, focused: false },
       ),
@@ -378,7 +378,7 @@ export const outlookModule3Sims: Record<string, SimDefinition[]> = {
         {
           instruction: 'Use the "File to Billing" quick step on Metro\'s "Claim 48222 processed".',
           hint: "Close Settings. Select the message, then Home tab › Quick steps › File to Billing (or right-click › Quick steps).",
-          steps: [{ action: { kind: "command", id: "home.quickStep", value: "File to Billing" }, requires: { selection: "msg:m2" }, selectHint: "Select the Metro Health Plan message first." }],
+          steps: [{ action: { kind: "command", id: "home.quickStep", value: "File to Billing" }, requires: { selection: "msg:m2" }, selectHint: "Select the Metro Property Management message first." }],
         },
         {
           instruction: "Turn on Focused Inbox.",
