@@ -143,23 +143,26 @@ export const impactRates = {
   fullScholarship: 5000,
 };
 
-// Black Lotus Academy: launch tracks. Status is honest: in development until enrollment opens.
+// Black Lotus Academy lives at academy.theblacklotusfoundation.org.
+export const ACADEMY_URL = "https://academy.theblacklotusfoundation.org";
+
+// Launch tracks. A track is "open" only when its lessons are written and live on the Academy.
 export const academyTracks = [
-  { code: "CON", title: "Construction Core", es: "Construcción Básica", modules: ["Site safety and OSHA 30", "Tools and materials", "Blueprint reading", "Carpentry and framing basics"] },
-  { code: "MEP", title: "Electrical, Plumbing & HVAC", es: "Electricidad, Plomería y HVAC", modules: ["Electrical fundamentals and code basics", "Residential plumbing systems", "HVAC fundamentals and EPA 608 prep", "Troubleshooting and service calls"] },
-  { code: "CDL", title: "CDL & Logistics", es: "CDL y Logística", modules: ["CDL permit prep", "Pre-trip inspection", "Route planning for trucks", "Hauling and junk removal operations"] },
-  { code: "WSL", title: "Welding & Solar Install", es: "Soldadura e Instalación Solar", modules: ["Welding safety and processes", "Metal fabrication basics", "Solar PV fundamentals", "Rooftop install and safety"] },
+  { code: "CON", open: true, path: "/learning-paths/programs/construction-core", title: "Construction Core", es: "Construcción Básica", modules: ["Site safety and OSHA 30", "Tools and materials", "Blueprint reading", "Carpentry and framing basics"] },
+  { code: "MEP", open: false, title: "Electrical, Plumbing & HVAC", es: "Electricidad, Plomería y HVAC", modules: ["Electrical fundamentals and code basics", "Residential plumbing systems", "HVAC fundamentals and EPA 608 prep", "Troubleshooting and service calls"] },
+  { code: "CDL", open: false, title: "CDL & Logistics", es: "CDL y Logística", modules: ["CDL permit prep", "Pre-trip inspection", "Route planning for trucks", "Hauling and junk removal operations"] },
+  { code: "WSL", open: false, title: "Welding & Solar Install", es: "Soldadura e Instalación Solar", modules: ["Welding safety and processes", "Metal fabrication basics", "Solar PV fundamentals", "Rooftop install and safety"] },
 ];
 
-// Carried over from the BEOC Digital Skills Portal.
+// Foundations, most first built for the BEOC Digital Skills Portal. `path` set means it's live on the Academy.
 export const academyFoundations = [
-  { code: "OSHA", title: "OSHA 30 w/ Site Safety and Flagging", es: "OSHA 30 con Seguridad y Señalización" },
-  { code: "SGT",  title: "Security Guard Training", es: "Capacitación de Guardia de Seguridad" },
+  { code: "OSHA", path: "/learning-paths/programs/osha-30", title: "OSHA 30 w/ Site Safety and Flagging", es: "OSHA 30 con Seguridad y Señalización" },
+  { code: "SGT",  path: "/learning-paths/programs/security-guard", title: "Security Guard Training", es: "Capacitación de Guardia de Seguridad" },
   { code: "MO",   title: "Microsoft Office", es: "Microsoft Office" },
-  { code: "GW",   title: "Google Workspace", es: "Google Workspace" },
-  { code: "TYP",  title: "Typing Lab", es: "Laboratorio de Mecanografía" },
+  { code: "GW",   path: "/learning-paths/google-workspace", title: "Google Workspace", es: "Google Workspace" },
+  { code: "TYP",  path: "/typing-lab", title: "Typing Lab", es: "Laboratorio de Mecanografía" },
   { code: "OAP",  title: "Office Administrative Professional", es: "Profesional Administrativo de Oficina" },
-  { code: "CR",   title: "Career Readiness", es: "Preparación Profesional" },
+  { code: "CR",   path: "/learning-paths/programs/career-readiness", title: "Career Readiness", es: "Preparación Profesional" },
 ];
 
 // The Lotus Path, from the business plan's ranking system.

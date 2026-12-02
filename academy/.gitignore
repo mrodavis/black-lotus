@@ -1,0 +1,8 @@
+# Build output and caches
+.next/
+out/
+*.tsbuildinfo
+.vercel
+
+# Installed packages (no trailing slash, so a symlinked node_modules is ignored too)
+node_modules
