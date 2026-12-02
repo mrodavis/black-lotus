@@ -52,7 +52,7 @@ export const tradeTracks: CatalogItem[] = [
     esDescription:
       "Preparación para el permiso CDL, la inspección previa al viaje, rutas para camiones, y operaciones de acarreo y recogida de escombros.",
     href: "/learning-paths/programs/cdl-logistics",
-    status: "coming-soon",
+    status: "open",
   },
   {
     code: "WSL",
