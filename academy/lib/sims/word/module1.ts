@@ -22,7 +22,7 @@ const oldBillingPolicy: WordPara[] = [
   { id: "p5", style: "Heading 1", text: "Statements" },
   { id: "p6", text: "Statements are mailed on the first business day of each month. Balances over 90 days old are reviewed by the billing supervisor." },
   { id: "p7", style: "Heading 1", text: "Questions" },
-  { id: "p8", text: "Customers may call the billing office at (718) 555-0142, extension 230, Monday through Friday." },
+  { id: "p8", text: "Customers may call the billing office at (516) 555-0142, extension 230, Monday through Friday." },
 ];
 
 export const wordModule1Sims: Record<string, SimDefinition[]> = {
@@ -38,7 +38,7 @@ export const wordModule1Sims: Record<string, SimDefinition[]> = {
       initial: {
         paragraphs: [
           { id: "p1", bold: true, size: 16, color: "#1F4E79", spaceAfter: 0, text: "Harborline Builders" },
-          { id: "p2", size: 9, color: "#595959", text: "418 Harbor Street, Suite 200 · Brooklyn, NY 11201 · (718) 555-0142" },
+          { id: "p2", size: 9, color: "#595959", text: "418 Harbor Street, Suite 200 · Freeport, NY 11520 · (516) 555-0142" },
           { id: "p3", text: "October 20, 2026" },
           { id: "p4", spaceAfter: 0, text: "Denise Okafor" },
           { id: "p5", text: "92 Atlantic Avenue, Freeport, NY 11520" },
@@ -240,7 +240,7 @@ export const wordModule1Sims: Record<string, SimDefinition[]> = {
         saved: { name: "Payment Reminder - Whitaker - 2026-09.docx", location: "This PC" },
         paragraphs: [
           { id: "p1", bold: true, size: 14, color: "#1F4E79", spaceAfter: 0, text: "Harborline Builders" },
-          { id: "p2", size: 9, color: "#595959", text: "Billing Office · 418 Harbor Street, Suite 200 · Brooklyn, NY 11201" },
+          { id: "p2", size: 9, color: "#595959", text: "Billing Office · 418 Harbor Street, Suite 200 · Freeport, NY 11520" },
           { id: "p3", runs: [{ id: "r1", text: "September 18, 2026" }] },
           { id: "p4", text: "Sent to the address on file by mail and email" },
           { id: "p5", bold: true, runs: [{ text: "Re: Balance due on invoice " }, { id: "r1", text: "#4471-2209" }, { text: " for " }, { id: "r2", text: "Daniel Whitaker" }] },
@@ -253,7 +253,7 @@ export const wordModule1Sims: Record<string, SimDefinition[]> = {
               { text: ". The work was finished as described in the signed estimate, and the enclosed invoice lists each item and the deposit already paid." },
             ],
           },
-          { id: "p8", text: "Please send payment within 15 days, or call our billing office at (718) 555-0142, extension 230, to set up a payment plan." },
+          { id: "p8", text: "Please send payment within 15 days, or call our billing office at (516) 555-0142, extension 230, to set up a payment plan." },
           { id: "p9", text: "Sincerely," },
           { id: "p10", text: "Karen Patel, Billing Supervisor" },
         ],

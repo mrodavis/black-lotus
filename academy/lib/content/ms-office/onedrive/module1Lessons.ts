@@ -188,7 +188,7 @@ export const onedriveModule1Lessons: Lesson[] = [
       },
     ],
     challenge: [
-      { type: "paragraph", text: "Look at your own OneDrive. BEOC classroom computers let you sign in to OneDrive with your school account." },
+      { type: "paragraph", text: "Look at your own OneDrive. Most school computers let you sign in to OneDrive with your school account." },
       {
         type: "list",
         ordered: true,
@@ -365,7 +365,7 @@ export const onedriveModule1Lessons: Lesson[] = [
       },
     ],
     challenge: [
-      { type: "paragraph", text: "Practice the layout in your real OneDrive (BEOC classroom computers allow OneDrive sign-in)." },
+      { type: "paragraph", text: "Practice the layout in your real OneDrive (most school computers allow OneDrive sign-in)." },
       {
         type: "list",
         ordered: true,

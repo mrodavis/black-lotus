@@ -88,7 +88,7 @@ export const onedriveModule5Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "info",
-            text: "Work and school computers are usually set up by IT. They may sign you in to the sync app automatically, back up your folders for you, or lock some settings. If a setting is greyed out, that is why. On BEOC classroom computers the sync app settings may be blocked, so this lesson's challenge has a Challenge Lab.",
+            text: "Work and school computers are usually set up by IT. They may sign you in to the sync app automatically, back up your folders for you, or lock some settings. If a setting is greyed out, that is why. On school computers the sync app settings may be blocked, so this lesson's challenge has a Challenge Lab.",
           },
         ],
       },

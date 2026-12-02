@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { T } from "@/lib/i18n";
 
 interface ModuleCardProps {
   num: number;
@@ -54,7 +55,7 @@ export default function ModuleCard({
           M{num}
         </span>
         <span className="rounded-full bg-[#F2F4F7] px-2.5 py-1 text-xs font-semibold text-ink-soft">
-          {locked ? "Coming soon" : `Module ${num}`}
+          {locked ? <T en="Coming soon" es="Próximamente" /> : <T en={`Module ${num}`} es={`Módulo ${num}`} />}
         </span>
       </div>
 
@@ -69,7 +70,7 @@ export default function ModuleCard({
           )}
           {lessonCount !== undefined && (
             <span className="rounded-full bg-ink-canvas px-2.5 py-1">
-              {lessonCount} {lessonCount === 1 ? "lesson" : "lessons"}
+              {lessonCount} {lessonCount === 1 ? <T en="lesson" es="lección" /> : <T en="lessons" es="lecciones" />}
             </span>
           )}
         </div>

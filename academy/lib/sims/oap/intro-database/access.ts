@@ -36,7 +36,7 @@ import { appointments, apptRelationships, customers, customersReg, PHONE_MASK, e
  */
 
 const DOCS = "C:\\Users\\Student\\Documents";
-const ONEDRIVE = "C:\\Users\\Student\\OneDrive - BEOC\\Documents";
+const ONEDRIVE = "C:\\Users\\Student\\OneDrive - Harborline\\Documents";
 const SAVE_HINT = "Press Ctrl+S (or File › Save), type the name in the Save As box, and click OK.";
 
 /* ------------------------------------------------------------------ */
@@ -1067,13 +1067,13 @@ const module5: Record<string, SimDefinition[]> = {
       initial: accessDoc({ tables: [customers(), appointments(), estimators()], relationships: apptRelationships(), saved: { location: "S:\\Harborline Shared" } }),
       tasks: [
         {
-          instruction: "Back up the database to the OneDrive - BEOC folder, keeping the suggested date-stamped file name.",
-          hint: "File › Save As › Back Up Database › Save As. In the Save As box, click OneDrive - BEOC, keep the name Harborline_Appointments_2026-10-20, and click Save.",
+          instruction: "Back up the database to the OneDrive - Harborline folder, keeping the suggested date-stamped file name.",
+          hint: "File › Save As › Back Up Database › Save As. In the Save As box, click OneDrive - Harborline, keep the name Harborline_Appointments_2026-10-20, and click Save.",
           steps: [dlg("file.saveAs", { format: "Back Up Database", name: "Harborline_Appointments_2026-10-20", location: ONEDRIVE })],
         },
         {
-          instruction: "You are about to change a table design. First make a second backup in the same OneDrive - BEOC folder named Harborline_Appointments_BeforeSchemaChange_2026-10-20.",
-          hint: "File › Save As › Back Up Database › Save As. Click OneDrive - BEOC, change the file name, and click Save.",
+          instruction: "You are about to change a table design. First make a second backup in the same OneDrive - Harborline folder named Harborline_Appointments_BeforeSchemaChange_2026-10-20.",
+          hint: "File › Save As › Back Up Database › Save As. Click OneDrive - Harborline, change the file name, and click Save.",
           steps: [dlg("file.saveAs", { format: "Back Up Database", name: "Harborline_Appointments_BeforeSchemaChange_2026-10-20", location: ONEDRIVE })],
         },
         {

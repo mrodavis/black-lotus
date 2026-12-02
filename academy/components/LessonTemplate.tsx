@@ -8,6 +8,7 @@ import { ReactNode } from "react";
 import SimSlot from "./sim/SimSlot";
 import { simsFor } from "@/lib/sims";
 import { EnglishOnlyNote, T } from "@/lib/i18n";
+import { isWithheldAsset, isWithheldImage } from "@/lib/withheld-images";
 
 interface NavLesson {
   slug: string;
@@ -75,10 +76,10 @@ export default function ModuleTemplate({
   duration,
   videoUrl,
   videoUrls,
-  slides,
+  slides: allSlides,
   sections = [],
   challenge = [],
-  practiceFiles = [],
+  practiceFiles: allPracticeFiles = [],
   prevLesson,
   nextLesson,
   nextModuleHref,
@@ -88,11 +89,17 @@ export default function ModuleTemplate({
   exercises,
 }: ModuleTemplateProps) {
 
+  const slides = allSlides?.filter((s) => !isWithheldImage(s.src));
+  // A practice file still in the old medical setting is not published; a
+  // challenge that walks through that file is hidden with it (the sims stay).
+  const practiceFiles = allPracticeFiles.filter((f) => !isWithheldAsset(f.url));
+  const practiceWithheld = allPracticeFiles.length > 0 && practiceFiles.length === 0;
+  const challengeNeedsFile = /practice (file|presentation|workbook|document)/i.test(JSON.stringify(challenge));
   const allSims = simsFor(courseId, lessonId);
   const sims = allSims.filter((s) => s.role !== "challenge");
   const labs = allSims.filter((s) => s.role === "challenge");
   const hasSections = sections.length > 0;
-  const hasChallenge = challenge.length > 0;
+  const hasChallenge = challenge.length > 0 && !(practiceWithheld && challengeNeedsFile);
   const hasObjectives = objectives.length > 0;
 
 

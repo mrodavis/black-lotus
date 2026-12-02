@@ -51,7 +51,7 @@ function SaveFileDialog({ title, defaultName, ext, folder, onSave, onCancel }: {
   const places: { path: string; label: string }[] = [
     { path: "C:\\Users\\Student\\Documents", label: "Documents" },
     { path: "C:\\Users\\Student\\Documents\\Backups", label: "Documents\\Backups" },
-    { path: "C:\\Users\\Student\\OneDrive - BEOC\\Documents", label: "OneDrive - BEOC" },
+    { path: "C:\\Users\\Student\\OneDrive - Harborline\\Documents", label: "OneDrive - Harborline" },
     { path: "S:\\Harborline Shared", label: "Harborline Shared (S:)" },
   ];
   return (
@@ -236,7 +236,7 @@ function FileTab({ doc, fileName, startPage, onCommit, onClose }: { doc: AccessD
             <h2 className="mb-4 text-2xl font-light">Open</h2>
             <div className="flex gap-8">
               <div className="flex w-48 flex-col gap-1">
-                {["Recent", "OneDrive - BEOC", "This PC", "Browse"].map((l) => (
+                {["Recent", "OneDrive - Harborline", "This PC", "Browse"].map((l) => (
                   <button key={l} type="button" className="flex items-center gap-2 px-2 py-1.5 text-left hover:bg-gray-100"><Icon name={l.includes("OneDrive") ? "cloud" : l === "This PC" ? "pc" : l === "Browse" ? "folder" : "history"} size={20} />{l}</button>
                 ))}
               </div>

@@ -100,11 +100,11 @@ export const wordModule3Sims: Record<string, SimDefinition[]> = {
           ],
         },
         {
-          instruction: "Below the paragraph that begins “Need a reminder?”, insert the online picture “Hand washing steps (icon set)”.",
-          hint: "Click the paragraph that begins “Need a reminder?”. Insert tab › Pictures › Online Pictures… › choose Hand washing steps (icon set) › Insert.",
+          instruction: "Below the paragraph that begins “Need a reminder?”, insert the online picture “Winterize your home steps (icon set)”.",
+          hint: "Click the paragraph that begins “Need a reminder?”. Insert tab › Pictures › Online Pictures… › choose Winterize your home steps (icon set) › Insert.",
           steps: [
             {
-              action: { kind: "dialog", id: "onlinePictures", values: { image: "Hand washing steps (icon set)" } },
+              action: { kind: "dialog", id: "onlinePictures", values: { image: "Winterize your home steps (icon set)" } },
               requires: { selection: "p10" },
               selectHint: "Click the paragraph that begins “Need a reminder?” first.",
             },
@@ -341,9 +341,9 @@ export const wordModule3Sims: Record<string, SimDefinition[]> = {
           ],
         },
         {
-          instruction: "Replace the text in the text box with “After hours? Call (718) 555-0199 to reach the on-call project manager.”",
+          instruction: "Replace the text in the text box with “After hours? Call (516) 555-0199 to reach the on-call project manager.”",
           hint: "Double-click the text box, replace the sample text with the new text, and press Enter.",
-          steps: [{ action: { kind: "type", target: "tb1", value: "After hours? Call (718) 555-0199 to reach the on-call project manager." } }],
+          steps: [{ action: { kind: "type", target: "tb1", value: "After hours? Call (516) 555-0199 to reach the on-call project manager." } }],
         },
         {
           instruction: "Position the text box at the top right of the page.",

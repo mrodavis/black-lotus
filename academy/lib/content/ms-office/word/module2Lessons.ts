@@ -812,7 +812,7 @@ export const wordModule2Lessons: Lesson[] = [
     challenge: [
         {
         type: "paragraph",
-        text: "Practice these steps in the practice file. Nothing here is graded or submitted unless your instructor assigns it in Brightspace.",
+        text: "Practice these steps in the practice file. Nothing here is graded or submitted unless your instructor assigns it.",
         },
         {
         type: "list",
@@ -1075,7 +1075,7 @@ export const wordModule2Lessons: Lesson[] = [
   challenge: [
     {
       type: "paragraph",
-      text: "Practice these steps in the practice file. Nothing here is graded or submitted unless your instructor assigns it in Brightspace.",
+      text: "Practice these steps in the practice file. Nothing here is graded or submitted unless your instructor assigns it.",
     },
     {
       type: "list",
@@ -1290,7 +1290,7 @@ export const wordModule2Lessons: Lesson[] = [
   challenge: [
     {
       type: "paragraph",
-      text: "Practice these steps in the practice file. Nothing here is graded or submitted unless your instructor assigns it in Brightspace (if it is assigned, follow the submission steps in Brightspace).",
+      text: "Practice these steps in the practice file. Nothing here is graded or submitted unless your instructor assigns it (if it is assigned, follow your instructor's submission steps).",
     },
     {
       type: "list",

@@ -400,8 +400,8 @@ export const powerpointModule5Lessons: Lesson[] = [
       start: 6,
       items: [
         "Insert a new slide with a Title Only layout.",
-        "In the Title placeholder, type Learn More at Energy.gov.",
-        "Open an energy-saving tips web page in your browser, then insert a screen clipping of it onto the slide you just created.",
+        "In the Title placeholder, type Learn More at Fitness.gov.",
+        "Open a health information web page in your browser, then insert a screen clipping of it onto the slide you just created.",
         "When you're finished, your slide should look something like this:",
       ],
     },

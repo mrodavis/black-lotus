@@ -504,7 +504,7 @@ export const wordModule6Lessons: Lesson[] = [
     challenge: [
         {
         type: "paragraph",
-        text: "Practice these steps in the practice file. Nothing here is graded or submitted unless your instructor assigns it in Brightspace.",
+        text: "Practice these steps in the practice file. Nothing here is graded or submitted unless your instructor assigns it.",
         },
         {
         type: "list",
@@ -705,7 +705,7 @@ export const wordModule6Lessons: Lesson[] = [
     challenge: [
       {
         type: "paragraph",
-        text: "Practice these steps in the practice file. Nothing here is graded or submitted unless your instructor assigns it in Brightspace.",
+        text: "Practice these steps in the practice file. Nothing here is graded or submitted unless your instructor assigns it.",
       },
       {
         type: "list",

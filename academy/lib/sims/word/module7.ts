@@ -232,7 +232,7 @@ export const wordModule7Sims: Record<string, SimDefinition[]> = {
           { id: "p5", style: "Heading 1", text: "What You Will Do" },
           { id: "p6", text: "Our crew seals air leaks, adds attic insulation, and weatherstrips doors in about two days." },
           { id: "p7", style: "Heading 1", color: "#FF0000", text: "Questions?" },
-          { id: "p8", text: "Call our energy program lead, Marcus Bell, at (718) 555-0142, extension 225." },
+          { id: "p8", text: "Call our energy program lead, Marcus Bell, at (516) 555-0142, extension 225." },
         ],
       },
       tasks: [

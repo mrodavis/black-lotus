@@ -32,7 +32,7 @@ import {
 const MERGE_FIELDS = ["First_Name", "Last_Name", "Address", "City", "State", "ZIP", "Visit_Date", "Visit_Time", "Crew_Lead"];
 
 /** Online Pictures (Bing) results the sim offers. */
-export const ONLINE_PICTURES = ["Crew Lead giving a free estimate (illustration)", "Hand washing steps (icon set)", "Estimator talking with a customer (photo)", "Healthy plate (illustration)", "Calendar with reminder (icon)", "Showroom (photo)"];
+export const ONLINE_PICTURES = ["Crew lead measuring a window (illustration)", "Winterize your home steps (icon set)", "Estimator talking with a customer (photo)", "Toolbox (illustration)", "Calendar with reminder (icon)", "Showroom (photo)"];
 
 const colors = ["Automatic", ...THEME_COLORS.map((c) => c.color)];
 

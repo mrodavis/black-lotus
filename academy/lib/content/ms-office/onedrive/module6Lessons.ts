@@ -123,7 +123,7 @@ export const onedriveModule6Lessons: Lesson[] = [
       },
     ],
     challenge: [
-      { type: "paragraph", text: "Explore your real OneDrive (OneDrive on the web works on BEOC classroom computers)." },
+      { type: "paragraph", text: "Explore your real OneDrive (OneDrive on the web works on most school computers)." },
       {
         type: "list",
         ordered: true,

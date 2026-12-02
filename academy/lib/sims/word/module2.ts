@@ -32,7 +32,7 @@ export const wordModule2Sims: Record<string, SimDefinition[]> = {
           { id: "p10", style: "Heading 1", text: "Keeping a Log" },
           { id: "p11", text: "Check the deck every spring and fall for loose boards, popped nails, and worn finish." },
           { id: "p12", style: "Heading 1", text: "When to Call Us" },
-          { id: "p13", text: "Call the office at (718) 555-0142 if a board cracks, a railing feels loose, or you find soft or spongy wood." },
+          { id: "p13", text: "Call the office at (516) 555-0142 if a board cracks, a railing feels loose, or you find soft or spongy wood." },
           { id: "p14", italic: true, color: "#C00000", text: "NOTE FROM PROJECT MANAGER: move the manufacturer's stain instructions below into Before You Stain, then delete this note." },
           {
             id: "p15",
@@ -149,7 +149,7 @@ export const wordModule2Sims: Record<string, SimDefinition[]> = {
               { id: "r1", text: "Call us right away if you see cracks or puddles that do not drain." },
             ],
           },
-          { id: "p5", text: "Harborline Builders · (718) 555-0142" },
+          { id: "p5", text: "Harborline Builders · (516) 555-0142" },
         ],
       },
       tasks: [
@@ -203,7 +203,7 @@ export const wordModule2Sims: Record<string, SimDefinition[]> = {
           { id: "p3", align: "center", text: "Harborline Builders, 418 Harbor Street, Freeport" },
           { id: "p4", text: "No appointment is needed. Bring photos or measurements of your project if you have them." },
           { id: "p5", runs: [{ text: "Cost: " }, { id: "r1", text: "$0 for every estimate" }, { text: ", and 10% off any job booked that day." }] },
-          { id: "p6", runs: [{ text: "Questions? Call the office at " }, { id: "r1", text: "(718) 555-0142" }, { text: "." }] },
+          { id: "p6", runs: [{ text: "Questions? Call the office at " }, { id: "r1", text: "(516) 555-0142" }, { text: "." }] },
           { id: "p7", runs: [{ id: "r1", text: "Bring your questions about decks, basements, and repairs." }, { text: " A project manager will be there all morning." }] },
           { id: "p8", font: "Comic Sans MS", size: 9, color: "#FF0000", underline: true, text: "Coffee and donuts are on us." },
         ],
@@ -258,7 +258,7 @@ export const wordModule2Sims: Record<string, SimDefinition[]> = {
           ],
         },
         {
-          instruction: "Highlight the phone number “(718) 555-0142” in Yellow.",
+          instruction: "Highlight the phone number “(516) 555-0142” in Yellow.",
           hint: "Click the phone number. Home tab › Font group › Text Highlight Color arrow › Yellow.",
           steps: [
             {
@@ -554,7 +554,7 @@ export const wordModule2Sims: Record<string, SimDefinition[]> = {
           { id: "p5", text: "Your foreman leads a crew that includes a lead carpenter, laborers, and the office staff who schedule your jobs." },
           { id: "p6", kind: "pageBreak" },
           { id: "p7", style: "Heading 1", text: "Office Hours and Contact" },
-          { id: "p8", text: "We are open Monday through Friday, 7:00 AM to 4:00 PM, and Saturday, 8:00 AM to noon. Call (718) 555-0142 if you will be late or absent." },
+          { id: "p8", text: "We are open Monday through Friday, 7:00 AM to 4:00 PM, and Saturday, 8:00 AM to noon. Call (516) 555-0142 if you will be late or absent." },
           { id: "p9", kind: "pageBreak" },
           { id: "p10", style: "Heading 1", text: "Pay and Timesheets" },
           { id: "p11", text: "Timesheets are due every Friday by noon. Pay is by direct deposit every other Friday." },

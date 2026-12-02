@@ -158,7 +158,7 @@ export const academyTracks = [
 export const academyFoundations = [
   { code: "OSHA", path: "/learning-paths/programs/osha-30", title: "OSHA 30 w/ Site Safety and Flagging", es: "OSHA 30 con Seguridad y Señalización" },
   { code: "SGT",  path: "/learning-paths/programs/security-guard", title: "Security Guard Training", es: "Capacitación de Guardia de Seguridad" },
-  { code: "MO",   title: "Microsoft Office", es: "Microsoft Office" },
+  { code: "MO",   path: "/learning-paths/ms-office", title: "Microsoft Office", es: "Microsoft Office" },
   { code: "GW",   path: "/learning-paths/google-workspace", title: "Google Workspace", es: "Google Workspace" },
   { code: "TYP",  path: "/typing-lab", title: "Typing Lab", es: "Laboratorio de Mecanografía" },
   { code: "OAP",  title: "Office Administrative Professional", es: "Profesional Administrativo de Oficina" },

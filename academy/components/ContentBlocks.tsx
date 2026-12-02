@@ -4,6 +4,7 @@ import { ContentBlock } from "@/types/lesson";
 import KnowledgeCheck from "./KnowledgeCheck";
 import LessonImage from "./LessonImage";
 import DragDrop from "./DragDrop";
+import { isWithheldImage } from "@/lib/withheld-images";
 
 /**
  * Renders one ContentBlock.
@@ -19,6 +20,7 @@ export function Block({ block }: { block: ContentBlock }) {
       return <p className="text-gray-700 leading-relaxed">{block.text}</p>;
 
     case "image":
+      if (isWithheldImage(block.src)) return null;
       return <LessonImage src={block.src} alt={block.alt} caption={block.caption} />;
 
     case "list":

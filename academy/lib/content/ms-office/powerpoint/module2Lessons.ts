@@ -289,7 +289,7 @@ ordered: true,
 items: [
 "Open the practice presentation.",
 "Select slide 4.",
-"Move the text 'Higher resale value' so it appears between 'More living space' and 'Room to entertain'.",
+"Move the text 'Lower blood pressure' so it appears between 'Companionship' and 'Social opportunities'.",
 "Use either Cut and Paste or Drag and Drop.",
 "Select the list of benefits and apply italics formatting.",
 "Select the title 'Did You Know?' remove the bold formatting and change the font size to 36 pt.",

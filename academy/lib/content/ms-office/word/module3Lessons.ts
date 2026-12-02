@@ -370,7 +370,7 @@ export const wordModule3Lessons: Lesson[] = [
          },
          {
            type: "paragraph",
-           text: "Cropping serves composition, not just size. Cropping every headshot to the same aspect ratio and framing each face in roughly the same position makes eleven unrelated photos read as one deliberate set. Resizing alone cannot do that — a wide photo scaled down is still a wide photo of a waiting room.",
+           text: "Cropping serves composition, not just size. Cropping every headshot to the same aspect ratio and framing each face in roughly the same position makes eleven unrelated photos read as one deliberate set. Resizing alone cannot do that — a wide photo scaled down is still a wide photo of a showroom.",
          },
          {
            type: "paragraph",

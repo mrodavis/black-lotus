@@ -132,7 +132,7 @@ export const foundations: CatalogItem[] = [
     esDescription:
       "Word, Excel, PowerPoint, Outlook, Teams y OneDrive, practicados con los documentos de una empresa contratista: presupuestos, horarios y hojas de horas.",
     href: "/learning-paths/ms-office",
-    status: "coming-soon",
+    status: "open",
   },
   {
     code: "OAP",

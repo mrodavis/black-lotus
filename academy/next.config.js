@@ -1,9 +1,9 @@
 /** @type {import('next').NextConfig} */
 
 /**
- * Microsoft Office and the OAP courses came over from BEOC Digital with a
- * medical-office storyline and are being rewritten for the trades. Until that
- * is done their pages redirect to the home page, where they're listed as
+ * The OAP courses came over from BEOC Digital with a medical-office storyline
+ * and are still being rewritten for the trades (Microsoft Office is done).
+ * Until then their pages redirect to the home page, where OAP is listed as
  * coming soon. Set ACADEMY_SHOW_OFFICE=1 locally to review them.
  */
 const officeHidden = process.env.ACADEMY_SHOW_OFFICE !== "1";
@@ -26,11 +26,8 @@ const nextConfig = {
     ];
     if (officeHidden) {
       rules.push(
-        { source: "/learning-paths/ms-office", destination: "/#foundations", permanent: false },
-        { source: "/learning-paths/ms-office/:path*", destination: "/#foundations", permanent: false },
         { source: "/learning-paths/office-assistant", destination: "/#foundations", permanent: false },
-        { source: "/learning-paths/office-assistant/:path*", destination: "/#foundations", permanent: false },
-        { source: "/learning-paths/certification", destination: "/#foundations", permanent: false }
+        { source: "/learning-paths/office-assistant/:path*", destination: "/#foundations", permanent: false }
       );
     }
     return rules;

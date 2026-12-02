@@ -352,7 +352,7 @@ export const wordModule5Sims: Record<string, SimDefinition[]> = {
         },
         paragraphs: [
           { id: "p1", bold: true, size: 14, color: "#1F4E79", spaceAfter: 0, text: "Harborline Builders" },
-          { id: "p2", size: 9, color: "#595959", text: "418 Harbor Street, Suite 200 · Brooklyn, NY 11201 · (718) 555-0142" },
+          { id: "p2", size: 9, color: "#595959", text: "418 Harbor Street, Suite 200 · Freeport, NY 11520 · (516) 555-0142" },
           { id: "p3", text: "October 20, 2026" },
           { id: "p4", runs: [{ id: "r1", text: "[Address block]" }] },
           { id: "p5", runs: [{ text: "Dear " }, { id: "r1", text: "[First name]" }, { text: "," }] },

@@ -32,7 +32,7 @@ export const wordModule8Sims: Record<string, SimDefinition[]> = {
           { id: "p4", text: "Accessible spaces are next to the side entrance. Ask at the front counter for a parking pass if you use the garage on Harbor Street." },
           { id: "p5", bold: true, text: "By Bus or Train" },
           { id: "p6", text: "NICE buses stop at Harbor Street and Pine Street. The Freeport station on the Long Island Rail Road is a ten-minute walk." },
-          { id: "p7", italic: true, text: "Questions? Call the office at (718) 555-0142." },
+          { id: "p7", italic: true, text: "Questions? Call the office at (516) 555-0142." },
         ],
       },
       tasks: [

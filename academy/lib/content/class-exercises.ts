@@ -107,7 +107,7 @@ export const techFoundationsClassExercises: ClassExerciseGroup[] = [
     label: "Cyber Safety",
     title: "Cybersecurity Fundamentals",
     description:
-      "Phishing, passwords, multi-factor sign-in, and protecting patient information at work.",
+      "Phishing, passwords, multi-factor sign-in, and protecting customer information at work.",
     exercises: [
       {
         slug: "week7-cyber-safety-lab",

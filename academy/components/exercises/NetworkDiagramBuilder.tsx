@@ -42,7 +42,7 @@ const PARTS: { kind: Kind; label: string; short: string; count: number; group: "
   { kind: "printer", label: "Printer", short: "Printer", count: 2, group: "Devices" },
   { kind: "laptop", label: "Staff laptop", short: "Laptop", count: 2, group: "Devices" },
   { kind: "phone", label: "Customer phone", short: "Customer phone", count: 1, group: "Devices" },
-  { kind: "fridge", label: "Fridge monitor", short: "Fridge monitor", count: 1, group: "IoT" },
+  { kind: "fridge", label: "Paint room monitor", short: "Paint room monitor", count: 1, group: "IoT" },
   { kind: "thermostat", label: "Thermostat", short: "Thermostat", count: 1, group: "IoT" },
   { kind: "camera", label: "Lobby camera", short: "Camera", count: 1, group: "IoT" },
   { kind: "door", label: "Door controller", short: "Door controller", count: 1, group: "IoT" },
@@ -66,14 +66,14 @@ const ICON: Record<Kind, string> = {
 };
 
 const SEGS: { id: Seg; label: string; color: string; bg: string }[] = [
-  { id: "clinical", label: "Clinical (wired)", color: "#1d4ed8", bg: "#eff6ff" },
+  { id: "clinical", label: "Office (wired)", color: "#1d4ed8", bg: "#eff6ff" },
   { id: "staff", label: "Staff wireless", color: "#047857", bg: "#ecfdf5" },
   { id: "guest", label: "Guest wireless", color: "#b45309", bg: "#fffbeb" },
   { id: "iot", label: "IoT", color: "#7c3aed", bg: "#f5f3ff" },
 ];
 const DESTS: { id: string; label: string }[] = [
   { id: "internet", label: "Internet" },
-  { id: "clinical", label: "Clinical" },
+  { id: "clinical", label: "Office (wired)" },
   { id: "staff", label: "Staff wireless" },
   { id: "guest", label: "Guest wireless" },
   { id: "iot", label: "IoT" },
@@ -138,7 +138,7 @@ function runChecks(s: State): Check[] {
     {
       label: "The internet line connects to the modem",
       ok: !!modem && nb("internet").length === 1 && kindOf(nb("internet")[0]) === "modem",
-      fix: "Place the modem and draw one cable from Internet (ISP line) to it. Nothing else plugs into the estimator's line.",
+      fix: "Place the modem and draw one cable from Internet (ISP line) to it. Nothing else plugs into the provider's line.",
     },
     {
       label: "The modem connects only to the internet line and the router",
@@ -156,14 +156,14 @@ function runChecks(s: State): Check[] {
       fix: "Connect the router to Main office. The link runs as an encrypted VPN over the internet.",
     },
     {
-      label: "All 8 workstations are on the Clinical segment, cabled to the switch",
+      label: "All 8 workstations are on the Office (wired) segment, cabled to the switch",
       ok: allIn(["ws"], "clinical", 8) && of("ws").every((n) => sw && links.some((l) => same(l, n.id, sw.id))),
-      fix: "Drop all eight workstations in the Clinical (wired) zone and cable each one to the switch. Workstations that never move should be wired.",
+      fix: "Drop all eight workstations in the Office (wired) zone and cable each one to the switch. Workstations that never move should be wired.",
     },
     {
-      label: "Both printers are on the Clinical segment, cabled to the switch",
+      label: "Both printers are on the Office (wired) segment, cabled to the switch",
       ok: allIn(["printer"], "clinical", 2) && of("printer").every((n) => sw && links.some((l) => same(l, n.id, sw.id))),
-      fix: "Drop both printers in the Clinical (wired) zone and cable them to the switch.",
+      fix: "Drop both printers in the Office (wired) zone and cable them to the switch.",
     },
     {
       label: "Every access point is cabled to the switch or router",
@@ -183,7 +183,7 @@ function runChecks(s: State): Check[] {
     {
       label: "All 4 IoT devices are on the IoT segment, connected to the switch or an access point",
       ok: allIn(IOT, "iot", 4) && nodes.filter((n) => IOT.includes(n.kind)).every((n) => linkedTo(n.id, ["switch", "ap"])),
-      fix: "Drop the fridge monitor, thermostat, camera, and door controller in the IoT zone, and connect each to the switch or an access point.",
+      fix: "Drop the paint room monitor, thermostat, camera, and door controller in the IoT zone, and connect each to the switch or an access point.",
     },
     {
       label: "Guest wireless can reach the internet only",
@@ -191,14 +191,14 @@ function runChecks(s: State): Check[] {
       fix: "In the router rules, the Guest wireless row should allow Internet and nothing else.",
     },
     {
-      label: "IoT cannot reach Clinical, Staff wireless, or the main office",
+      label: "IoT cannot reach Office (wired), Staff wireless, or the main office",
       ok: !reach.iot.clinical && !reach.iot.staff && !reach.iot.office,
-      fix: "In the router rules, clear Clinical, Staff wireless, and Main office on the IoT row. A hacked thermostat must not reach customer records.",
+      fix: "In the router rules, clear Office (wired), Staff wireless, and Main office on the IoT row. A hacked thermostat must not reach customer records.",
     },
     {
-      label: "Clinical can reach the main office",
+      label: "Office (wired) can reach the main office",
       ok: reach.clinical.office,
-      fix: "In the router rules, the Clinical row needs Main office (VPN) so staff can reach the main office's systems.",
+      fix: "In the router rules, the Office (wired) row needs Main office (VPN) so staff can reach the main office's systems.",
     },
   ];
 }
@@ -406,7 +406,7 @@ export default function NetworkDiagramBuilder() {
         ...SEGS.map((g) => ({ label: `${g.label}: ${count(g.id).join(", ") || "(empty)"}`, value: `reaches: ${DESTS.filter((d) => d.id !== g.id && s.reach[g.id][d.id]).map((d) => d.label).join(", ") || "nothing"}` })),
         { label: `Connections: ${s.links.length} (${s.links.filter((l) => linkKind(s.nodes, l) === "cable").length} cable, ${s.links.filter((l) => linkKind(s.nodes, l) === "wifi").length} Wi-Fi, ${s.links.filter((l) => linkKind(s.nodes, l) === "vpn").length} VPN)`, value: "" },
       ],
-      note: "Built in the BEOC Digital Network Diagram Builder. Checked against the second-location brief: eight workstations, two printers, staff and guest wireless, four IoT devices, and a link to the main office.",
+      note: "Built in the Black Lotus Academy Network Diagram Builder. Checked against the second-location brief: eight workstations, two printers, staff and guest wireless, four IoT devices, and a link to the main office.",
     });
   };
 

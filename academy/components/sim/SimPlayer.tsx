@@ -599,7 +599,7 @@ export default function SimPlayer({ sim, app }: { sim: SimDefinition; app: AppMo
                             ok: clean,
                           };
                         }),
-                        note: "A first try means no wrong commands and no hint. Completed in the BEOC Digital practice simulator.",
+                        note: "A first try means no wrong commands and no hint. Completed in the Black Lotus Academy practice simulator.",
                       });
                     }}
                     className="rounded-md border border-gray-300 bg-white px-3 py-1.5 text-[13px] font-semibold text-gray-800 hover:bg-gray-100"
