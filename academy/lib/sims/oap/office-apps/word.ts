@@ -856,17 +856,17 @@ export const wordSims: Record<string, SimDefinition[]> = {
       app: "word",
       title: "Send the free estimate appointment reminders",
       scenario:
-        "Harborline Builders is mailing free estimate appointment reminders. Each letter needs the customer's first name, estimator, appointment date, and time. Sarah Chen asked for her customers' reminders to go out today; the other estimators' letters go out next week. Connect this one letter to the estimate day sign-up list, let mail merge fill in the details, merge only Sarah Chen's customers, and check the results before anything prints.",
+        "Harborline Builders is mailing free estimate appointment reminders. Each letter needs the customer's first name, crew lead, appointment date, and time. Sarah Chen asked for her customers' reminders to go out today; the other crew leads' letters go out next week. Connect this one letter to the estimate day sign-up list, let mail merge fill in the details, merge only Sarah Chen's customers, and check the results before anything prints.",
       fileName: "Free Estimate Reminder Letter.docx",
       minutes: 6,
       initial: {
         merge: {
           recipients: [
-            { First_Name: "Angela", Last_Name: "Brooks", Address: "14 Maple Court", City: "Freeport", State: "NY", ZIP: "11520", Visit_Date: "November 2, 2026", Visit_Time: "9:30 AM", Estimator: "Ravi Patel" },
-            { First_Name: "Luis", Last_Name: "Ortega", Address: "302 Cedar Street", City: "Freeport", State: "NY", ZIP: "11520", Visit_Date: "November 2, 2026", Visit_Time: "11:00 AM", Estimator: "Sarah Chen" },
-            { First_Name: "Mei", Last_Name: "Tanaka", Address: "57 Harbor View Road", City: "Freeport", State: "NY", ZIP: "11520", Visit_Date: "November 3, 2026", Visit_Time: "2:15 PM", Estimator: "Femi Okafor" },
-            { First_Name: "Robert", Last_Name: "Haynes", Address: "9 Orchard Lane", City: "Freeport", State: "NY", ZIP: "11520", Visit_Date: "November 4, 2026", Visit_Time: "10:45 AM", Estimator: "Sarah Chen" },
-            { First_Name: "Nadia", Last_Name: "Nwosu", Address: "1200 Lakeview Drive, Apt 3", City: "Freeport", State: "NY", ZIP: "11520", Visit_Date: "November 5, 2026", Visit_Time: "3:30 PM", Estimator: "Ravi Patel" },
+            { First_Name: "Angela", Last_Name: "Brooks", Address: "14 Maple Court", City: "Freeport", State: "NY", ZIP: "11520", Visit_Date: "November 2, 2026", Visit_Time: "9:30 AM", Crew_Lead: "Ravi Patel" },
+            { First_Name: "Luis", Last_Name: "Ortega", Address: "302 Cedar Street", City: "Freeport", State: "NY", ZIP: "11520", Visit_Date: "November 2, 2026", Visit_Time: "11:00 AM", Crew_Lead: "Sarah Chen" },
+            { First_Name: "Mei", Last_Name: "Tanaka", Address: "57 Harbor View Road", City: "Freeport", State: "NY", ZIP: "11520", Visit_Date: "November 3, 2026", Visit_Time: "2:15 PM", Crew_Lead: "Femi Okafor" },
+            { First_Name: "Robert", Last_Name: "Haynes", Address: "9 Orchard Lane", City: "Freeport", State: "NY", ZIP: "11520", Visit_Date: "November 4, 2026", Visit_Time: "10:45 AM", Crew_Lead: "Sarah Chen" },
+            { First_Name: "Nadia", Last_Name: "Nwosu", Address: "1200 Lakeview Drive, Apt 3", City: "Freeport", State: "NY", ZIP: "11520", Visit_Date: "November 5, 2026", Visit_Time: "3:30 PM", Crew_Lead: "Ravi Patel" },
           ],
         },
         paragraphs: [
@@ -878,7 +878,7 @@ export const wordSims: Record<string, SimDefinition[]> = {
             id: "p5",
             runs: [
               { text: "This letter is a reminder of your free estimate appointment with " },
-              { id: "r1", text: "[estimator]" },
+              { id: "r1", text: "[crew lead]" },
               { text: " on " },
               { id: "r2", text: "[appointment date]" },
               { text: " at " },
@@ -915,13 +915,13 @@ export const wordSims: Record<string, SimDefinition[]> = {
           ],
         },
         {
-          instruction: "Replace “[estimator]” with the Estimator merge field.",
-          hint: "Click “[estimator]”. Mailings tab › Insert Merge Field › Estimator.",
+          instruction: "Replace “[crew lead]” with the Crew_Lead merge field.",
+          hint: "Click “[crew lead]”. Mailings tab › Insert Merge Field › Crew_Lead.",
           steps: [
             {
-              action: { kind: "command", id: "mail.insertField", value: "Estimator" },
+              action: { kind: "command", id: "mail.insertField", value: "Crew_Lead" },
               requires: { selection: "p5.r1" },
-              selectHint: "Click “[estimator]” first.",
+              selectHint: "Click “[crew lead]” first.",
             },
           ],
         },
@@ -943,13 +943,13 @@ export const wordSims: Record<string, SimDefinition[]> = {
           ],
         },
         {
-          instruction: "Filter the recipient list so the merge includes only Sarah Chen's customers: the records whose Estimator is “Sarah Chen”.",
-          hint: "Mailings tab › Start Mail Merge group › Edit Recipient List › Filter Records tab › Field: Estimator › Comparison: Equal to › Compare to: Sarah Chen › OK. (Clearing the checkboxes of the other customers on the Recipients tab works too.)",
+          instruction: "Filter the recipient list so the merge includes only Sarah Chen's customers: the records whose Crew_Lead is “Sarah Chen”.",
+          hint: "Mailings tab › Start Mail Merge group › Edit Recipient List › Filter Records tab › Field: Crew_Lead › Comparison: Equal to › Compare to: Sarah Chen › OK. (Clearing the checkboxes of the other customers on the Recipients tab works too.)",
           steps: [
             {
-              action: { kind: "dialog", id: "editRecipients", values: { filterField: "Estimator", filterOp: "Equal to", filterValue: "Sarah Chen" } },
+              action: { kind: "dialog", id: "editRecipients", values: { filterField: "Crew_Lead", filterOp: "Equal to", filterValue: "Sarah Chen" } },
               alt: [
-                { kind: "dialog", id: "editRecipients", values: { filterField: "Estimator", filterOp: "Contains", filterValue: ["Chen", "Sarah Chen", "Sarah Chen"] } },
+                { kind: "dialog", id: "editRecipients", values: { filterField: "Crew_Lead", filterOp: "Contains", filterValue: ["Chen", "Sarah Chen", "Sarah Chen"] } },
                 { kind: "dialog", id: "editRecipients", values: { r1: false, r2: true, r3: false, r4: true, r5: false } },
               ],
             },
