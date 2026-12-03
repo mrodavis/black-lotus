@@ -515,8 +515,7 @@ export const excelModule5Sims: Record<string, SimDefinition[]> = {
       id: "excel-m5-subtotals-1",
       app: "excel",
       title: "Subtotal supply spending by department",
-      scenario:
-        "The office manager wants four numbers, one per department, and the details behind each. Sort first so each department is one block, then let Subtotal build the outline.",
+      scenario: "The office manager wants the department totals and a closer look at the department that spent the most. Sort the list so each department is one block, then let Subtotal build the outline you can open and close.",
       fileName: "Department Spending.xlsx",
       minutes: 5,
       initial: {
@@ -525,64 +524,478 @@ export const excelModule5Sims: Record<string, SimDefinition[]> = {
           {
             name: "Spending",
             rows: 24,
-            colWidths: { A: 120, B: 170, C: 124, D: 84 },
-            cells: grid(
-              "A1",
-              [
-                ["Department", "Item", "Vendor", "Amount"],
-                ["Decks & Porches", "Work gloves (S)", "Island Hardware", 145],
-                ["Roofing & Siding", "Ground rod clamps", "Island Hardware", 93.6],
-                ["Kitchens & Baths", "Rosin paper", "Coastal Building Supply", 222],
-                ["Plumbing", "Pipe thread sealant", "Harbor Paint & Supply", 64.5],
-                ["Decks & Porches", "Paint stir sticks", "Island Hardware", 54],
-                ["Kitchens & Baths", "Wood shims", "Northside Lumber", 88],
-                ["Roofing & Siding", "Smoke alarm batteries", "Northside Lumber", 118.4],
-                ["Plumbing", "Pipe joint compound", "Coastal Building Supply", 76.8],
-                ["Kitchens & Baths", "Drop cloths", "Coastal Building Supply", 260],
-                ["Decks & Porches", "Deck stain samples", "Coastal Building Supply", 42.75],
-                ["Roofing & Siding", "First aid kit refills", "Northside Lumber", 189],
-                ["Kitchens & Baths", "Drywall screws 1-5/8 in.", "Island Hardware", 176.4],
-                ["Decks & Porches", "Water cooler cups", "Harbor Paint & Supply", 98.25],
-                ["Plumbing", "Grout sponges", "Harbor Paint & Supply", 133],
-              ],
-              { header: true, colFmt: { D: MONEY } },
-            ),
-          },
-        ],
+            colWidths: {
+              A: 120,
+              B: 170,
+              C: 124,
+              D: 84
+            },
+            cells: {
+              A1: {
+                v: "Department",
+                fmt: {
+                  bold: true,
+                  fill: "#D9E1F2",
+                  border: "bottom"
+                }
+              },
+              B1: {
+                v: "Item",
+                fmt: {
+                  bold: true,
+                  fill: "#D9E1F2",
+                  border: "bottom"
+                }
+              },
+              C1: {
+                v: "Vendor",
+                fmt: {
+                  bold: true,
+                  fill: "#D9E1F2",
+                  border: "bottom"
+                }
+              },
+              D1: {
+                v: "Amount",
+                fmt: {
+                  bold: true,
+                  fill: "#D9E1F2",
+                  border: "bottom"
+                }
+              },
+              A2: {
+                v: "Decks & Porches"
+              },
+              B2: {
+                v: "Work gloves (S)"
+              },
+              C2: {
+                v: "Island Hardware"
+              },
+              D2: {
+                v: 145,
+                fmt: {
+                  numFmt: "Currency"
+                }
+              },
+              A3: {
+                v: "Roofing & Siding"
+              },
+              B3: {
+                v: "Ground rod clamps"
+              },
+              C3: {
+                v: "Island Hardware"
+              },
+              D3: {
+                v: 93.6,
+                fmt: {
+                  numFmt: "Currency"
+                }
+              },
+              A4: {
+                v: "Kitchens & Baths"
+              },
+              B4: {
+                v: "Rosin paper"
+              },
+              C4: {
+                v: "Coastal Building Supply"
+              },
+              D4: {
+                v: 222,
+                fmt: {
+                  numFmt: "Currency"
+                }
+              },
+              A5: {
+                v: "Plumbing"
+              },
+              B5: {
+                v: "Pipe thread sealant"
+              },
+              C5: {
+                v: "Harbor Paint & Supply"
+              },
+              D5: {
+                v: 64.5,
+                fmt: {
+                  numFmt: "Currency"
+                }
+              },
+              A6: {
+                v: "Decks & Porches"
+              },
+              B6: {
+                v: "Paint stir sticks"
+              },
+              C6: {
+                v: "Island Hardware"
+              },
+              D6: {
+                v: 54,
+                fmt: {
+                  numFmt: "Currency"
+                }
+              },
+              A7: {
+                v: "Kitchens & Baths"
+              },
+              B7: {
+                v: "Wood shims"
+              },
+              C7: {
+                v: "Northside Lumber"
+              },
+              D7: {
+                v: 88,
+                fmt: {
+                  numFmt: "Currency"
+                }
+              },
+              A8: {
+                v: "Roofing & Siding"
+              },
+              B8: {
+                v: "Smoke alarm batteries"
+              },
+              C8: {
+                v: "Northside Lumber"
+              },
+              D8: {
+                v: 118.4,
+                fmt: {
+                  numFmt: "Currency"
+                }
+              },
+              A9: {
+                v: "Plumbing"
+              },
+              B9: {
+                v: "Pipe joint compound"
+              },
+              C9: {
+                v: "Coastal Building Supply"
+              },
+              D9: {
+                v: 76.8,
+                fmt: {
+                  numFmt: "Currency"
+                }
+              },
+              A10: {
+                v: "Kitchens & Baths"
+              },
+              B10: {
+                v: "Drop cloths"
+              },
+              C10: {
+                v: "Coastal Building Supply"
+              },
+              D10: {
+                v: 260,
+                fmt: {
+                  numFmt: "Currency"
+                }
+              },
+              A11: {
+                v: "Decks & Porches"
+              },
+              B11: {
+                v: "Deck stain samples"
+              },
+              C11: {
+                v: "Coastal Building Supply"
+              },
+              D11: {
+                v: 42.75,
+                fmt: {
+                  numFmt: "Currency"
+                }
+              },
+              A12: {
+                v: "Roofing & Siding"
+              },
+              B12: {
+                v: "First aid kit refills"
+              },
+              C12: {
+                v: "Northside Lumber"
+              },
+              D12: {
+                v: 189,
+                fmt: {
+                  numFmt: "Currency"
+                }
+              },
+              A13: {
+                v: "Kitchens & Baths"
+              },
+              B13: {
+                v: "Drywall screws 1-5/8 in."
+              },
+              C13: {
+                v: "Island Hardware"
+              },
+              D13: {
+                v: 176.4,
+                fmt: {
+                  numFmt: "Currency"
+                }
+              },
+              A14: {
+                v: "Decks & Porches"
+              },
+              B14: {
+                v: "Water cooler cups"
+              },
+              C14: {
+                v: "Harbor Paint & Supply"
+              },
+              D14: {
+                v: 98.25,
+                fmt: {
+                  numFmt: "Currency"
+                }
+              },
+              A15: {
+                v: "Plumbing"
+              },
+              B15: {
+                v: "Grout sponges"
+              },
+              C15: {
+                v: "Harbor Paint & Supply"
+              },
+              D15: {
+                v: 133,
+                fmt: {
+                  numFmt: "Currency"
+                }
+              }
+            }
+          }
+        ]
       },
       tasks: [
         {
-          instruction: "Sort the data by Department from A to Z.",
-          hint: "Click any cell in the Department column. Data tab › Sort & Filter group › Sort A to Z.",
-          steps: [{ action: { kind: "command", id: "data.sortAsc" }, requires: { selection: colCells("A", 1, 15) }, selectHint: "Click one cell in the Department column first." }],
+          instruction: "Sort the list by Department, then by Vendor, both A to Z, so each department is one block with its vendors together.",
+          hint: "Click any cell in the list. Data tab › Sort & Filter group › Sort. Sort by Department, A to Z. Click Add Level, then Then by Vendor, A to Z. Click OK.",
+          steps: [
+            {
+              action: {
+                kind: "dialog",
+                id: "sort",
+                values: {
+                  sortBy: "Department",
+                  order: "A to Z",
+                  thenBy: "Vendor",
+                  thenOrder: "A to Z"
+                }
+              },
+              requires: {
+                selection: [
+                  "A1",
+                  "B1",
+                  "C1",
+                  "D1",
+                  "A2",
+                  "B2",
+                  "C2",
+                  "D2",
+                  "A3",
+                  "B3",
+                  "C3",
+                  "D3",
+                  "A4",
+                  "B4",
+                  "C4",
+                  "D4",
+                  "A5",
+                  "B5",
+                  "C5",
+                  "D5",
+                  "A6",
+                  "B6",
+                  "C6",
+                  "D6",
+                  "A7",
+                  "B7",
+                  "C7",
+                  "D7",
+                  "A8",
+                  "B8",
+                  "C8",
+                  "D8",
+                  "A9",
+                  "B9",
+                  "C9",
+                  "D9",
+                  "A10",
+                  "B10",
+                  "C10",
+                  "D10",
+                  "A11",
+                  "B11",
+                  "C11",
+                  "D11",
+                  "A12",
+                  "B12",
+                  "C12",
+                  "D12",
+                  "A13",
+                  "B13",
+                  "C13",
+                  "D13",
+                  "A14",
+                  "B14",
+                  "C14",
+                  "D14",
+                  "A15",
+                  "B15",
+                  "C15",
+                  "D15"
+                ]
+              },
+              selectHint: "Click any cell in the spending list first."
+            }
+          ]
         },
         {
-          instruction: "Add subtotals: at each change in Department, use the Sum function, and add the subtotal to Amount.",
+          instruction: "Add a subtotal under each department that sums the Amount column.",
           hint: "Click a cell in the data. Data tab › Outline group › Subtotal. At each change in: Department. Use function: Sum. Add subtotal to: Amount. OK.",
           steps: [
             {
-              action: { kind: "dialog", id: "subtotal", values: { atEachChange: "Department", fn: "Sum", addTo: "Amount" } },
-              requires: { selection: cells("A1:D15") },
-              selectHint: "Click a cell inside the data first.",
-            },
-          ],
+              action: {
+                kind: "dialog",
+                id: "subtotal",
+                values: {
+                  atEachChange: "Department",
+                  fn: "Sum",
+                  addTo: "Amount"
+                }
+              },
+              requires: {
+                selection: [
+                  "A1",
+                  "B1",
+                  "C1",
+                  "D1",
+                  "A2",
+                  "B2",
+                  "C2",
+                  "D2",
+                  "A3",
+                  "B3",
+                  "C3",
+                  "D3",
+                  "A4",
+                  "B4",
+                  "C4",
+                  "D4",
+                  "A5",
+                  "B5",
+                  "C5",
+                  "D5",
+                  "A6",
+                  "B6",
+                  "C6",
+                  "D6",
+                  "A7",
+                  "B7",
+                  "C7",
+                  "D7",
+                  "A8",
+                  "B8",
+                  "C8",
+                  "D8",
+                  "A9",
+                  "B9",
+                  "C9",
+                  "D9",
+                  "A10",
+                  "B10",
+                  "C10",
+                  "D10",
+                  "A11",
+                  "B11",
+                  "C11",
+                  "D11",
+                  "A12",
+                  "B12",
+                  "C12",
+                  "D12",
+                  "A13",
+                  "B13",
+                  "C13",
+                  "D13",
+                  "A14",
+                  "B14",
+                  "C14",
+                  "D14",
+                  "A15",
+                  "B15",
+                  "C15",
+                  "D15"
+                ]
+              },
+              selectHint: "Click a cell inside the data first."
+            }
+          ]
         },
         {
-          instruction: "Show only the department subtotals and the grand total.",
-          hint: "Click the 2 outline level button above the row numbers.",
-          steps: [{ action: { kind: "command", id: "outline.level", value: "2" } }],
+          instruction: "Start with the bottom line. Collapse the outline so only the grand total shows.",
+          hint: "Click the 1 button at the top of the outline bar, to the left of the column letters.",
+          steps: [
+            {
+              action: {
+                kind: "command",
+                id: "outline.level",
+                value: "1"
+              }
+            }
+          ]
         },
         {
-          instruction: "Expand just the Decks & Porches group to see its detail rows.",
-          hint: "Click the + button beside the Decks & Porches Total row in the outline bar.",
-          steps: [{ action: { kind: "command", id: "outline.toggle", value: "11:14" } }],
+          instruction: "Open the outline one level so each department's total shows above the grand total.",
+          hint: "Click the 2 button in the outline bar.",
+          steps: [
+            {
+              action: {
+                kind: "command",
+                id: "outline.level",
+                value: "2"
+              }
+            }
+          ]
         },
         {
-          instruction: "Show every detail row again.",
-          hint: "Click the 3 outline level button above the row numbers.",
-          steps: [{ action: { kind: "command", id: "outline.level", value: "3" } }],
+          instruction: "Which department spent the most? Expand only that department to see what it bought.",
+          hint: "Compare the four totals. Kitchens & Baths has the largest, so click the + button beside the Kitchens & Baths Total row.",
+          steps: [
+            {
+              action: {
+                kind: "command",
+                id: "outline.toggle",
+                value: "7:10"
+              }
+            }
+          ]
         },
-      ],
+        {
+          instruction: "You have the details you need. Collapse that department again so the summary is ready to print.",
+          hint: "Click the − button beside the Kitchens & Baths rows.",
+          steps: [
+            {
+              action: {
+                kind: "command",
+                id: "outline.toggle",
+                value: "7:10"
+              }
+            }
+          ]
+        }
+      ]
     },
     {
       id: "excel-m5-groups-1",
