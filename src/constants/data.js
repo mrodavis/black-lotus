@@ -1,5 +1,5 @@
 import {
-  GraduationCap, Briefcase, HeartHandshake, BookOpen, Users, Target,
+  Briefcase, HeartHandshake, BookOpen, Users, Target,
   ShieldCheck, Globe2, Zap, BarChart3, Award, Heart, TrendingUp,
   LockKeyhole, MapPin, Star, HardHat, Lightbulb,
 } from "lucide-react";
