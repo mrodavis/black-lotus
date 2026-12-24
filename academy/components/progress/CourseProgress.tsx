@@ -16,7 +16,7 @@ export default function CourseProgress({
   label?: React.ReactNode;
   dark?: boolean;
 }) {
-  const { ready, completedCount, reset } = useCourseProgress(courseId);
+  const { ready, inAccount, completedCount, reset } = useCourseProgress(courseId);
   // Zero until localStorage has been read, so server and first client render agree.
   const done = ready ? completedCount : 0;
 
@@ -25,12 +25,12 @@ export default function CourseProgress({
       <ProgressBar done={done} total={total} label={label ?? <T en="Your progress" es="Tu progreso" />} dark={dark} />
       <div className="mt-2 flex items-center justify-between gap-3">
         <p className={`text-xs ${dark ? "text-stone-500" : "text-ink-muted"}`}>
-          <T
+          {inAccount ? <T en="Saved to your mentoring account. Your mentor can see it." es="Se guarda en tu cuenta de mentoría. Tu mentor puede verlo." /> : <T
             en="Saved in this browser only. Mark lessons complete as you finish them."
             es="Se guarda solo en este navegador. Marca cada lección como completada al terminarla."
-          />
+          />}
         </p>
-        {ready && done > 0 && (
+        {ready && !inAccount && done > 0 && (
           <button
             type="button"
             onClick={reset}

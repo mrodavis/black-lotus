@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useCourseProgress } from "@/lib/progress/useCourseProgress";
 import { T } from "@/lib/i18n";
 
@@ -18,7 +19,7 @@ export default function LessonProgress({
   lessonId: string;
   title: string;
 }) {
-  const { ready, isComplete, setComplete } = useCourseProgress(courseId);
+  const { ready, inAccount, problem, isComplete, setComplete } = useCourseProgress(courseId);
   const done = isComplete(lessonId);
 
   return (
@@ -28,11 +29,27 @@ export default function LessonProgress({
           {done ? <T en="Lesson complete" es="Lección completada" /> : <T en="Finished this lesson?" es="¿Terminaste esta lección?" />}
         </p>
         <p className="text-sm text-gray-600">
-          <T
-            en="Progress is saved in this browser only, so you can pick up where you left off."
-            es="El progreso se guarda solo en este navegador, para que sigas donde te quedaste."
-          />
+          {inAccount ? (
+            <T en="Saved to your mentoring account. Your mentor can see it." es="Se guarda en tu cuenta de mentoría. Tu mentor puede verlo." />
+          ) : (
+            <T
+              en="Progress is saved in this browser only, so you can pick up where you left off."
+              es="El progreso se guarda solo en este navegador, para que sigas donde te quedaste."
+            />
+          )}
         </p>
+        {problem && (
+          <p role="alert" className="mt-1 text-sm font-medium text-red-700">
+            {problem === "signedout" ? (
+              <T
+                en={<>That didn&apos;t save because you&apos;re signed out. <Link href="/mentoring" className="underline">Sign in</Link>, then mark it again.</>}
+                es={<>No se guardó porque tu sesión terminó. <Link href="/mentoring" className="underline">Entra</Link> y márcala otra vez.</>}
+              />
+            ) : (
+              <T en="That didn't save. Check your connection and try again." es="No se guardó. Revisa tu conexión e inténtalo otra vez." />
+            )}
+          </p>
+        )}
       </div>
 
       <button

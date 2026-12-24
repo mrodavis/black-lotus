@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { T } from "@/lib/i18n";
-import { useEffect, useState } from "react";
+import { useAllProgress } from "@/lib/progress/useCourseProgress";
 import {
   courseRegistry,
   lessonCount,
@@ -10,32 +10,6 @@ import {
   type RegistryCourse,
 } from "@/lib/progress/registry";
 import ProgressBar from "./ProgressBar";
-
-/**
- * Portal-wide progress.
- *
- * Reads every course's store in one pass rather than mounting a hook per
- * course, which would be dozens of subscriptions on one page. Because this
- * reads localStorage directly, it renders a loading state until the first
- * client effect runs.
- */
-const STORAGE_KEY = "bla:course-progress:v1";
-
-function readAll(): Record<string, string[]> {
-  try {
-    const raw = window.localStorage.getItem(STORAGE_KEY);
-    if (!raw) return {};
-    const parsed = JSON.parse(raw) as unknown;
-    if (!parsed || typeof parsed !== "object" || Array.isArray(parsed)) return {};
-    const out: Record<string, string[]> = {};
-    for (const [k, v] of Object.entries(parsed as Record<string, unknown>)) {
-      if (Array.isArray(v)) out[k] = v.filter((x): x is string => typeof x === "string");
-    }
-    return out;
-  } catch {
-    return {};
-  }
-}
 
 function CourseRow({
   course,
@@ -103,25 +77,11 @@ const GROUP_ES: Record<string, string> = {
 };
 
 export default function PortalProgress() {
-  const [store, setStore] = useState<Record<string, string[]> | null>(null);
-
-  useEffect(() => {
-    const sync = () => setStore(readAll());
-    sync();
-    window.addEventListener("bla:course-progress", sync);
-    window.addEventListener("storage", sync);
-    return () => {
-      window.removeEventListener("bla:course-progress", sync);
-      window.removeEventListener("storage", sync);
-    };
-  }, []);
-
   // Render the full page immediately with zero counts and fill the numbers in
   // once localStorage has been read. Returning a loading state instead would
   // mean the whole page pops in after hydration, and would leave the privacy
   // note — which people should see — absent from the server-rendered HTML.
-  const ready = store !== null;
-  const data = store ?? {};
+  const { ready, map: data, inAccount } = useAllProgress();
 
   const grandTotal = courseRegistry.reduce((n, c) => n + lessonCount(c), 0);
   const grandDone = courseRegistry.reduce((n, c) => {
@@ -154,10 +114,13 @@ export default function PortalProgress() {
       {/* Privacy note — this matters and belongs above the fold, not in a footer. */}
       <div className="mt-4 rounded-xl border border-gray-200 bg-white p-4">
         <p className="text-sm text-gray-700">
-          <T
+          {inAccount ? <T
+            en={<><strong>This is saved to your mentoring account.</strong> Your mentor can see which lessons you finish, and it follows you to any phone or computer you sign in on.</>}
+            es={<><strong>Esto se guarda en tu cuenta de mentoría.</strong> Tu mentor puede ver qué lecciones terminas, y te sigue a cualquier teléfono o computadora donde entres.</>}
+          /> : <T
             en={<><strong>This is saved in this browser only.</strong> It is never sent anywhere and no one else can see it. Using a different computer or clearing your browser data will show an empty page here.</>}
             es={<><strong>Esto se guarda solo en este navegador.</strong> Nunca se envía a ningún lado y nadie más puede verlo. Si usas otra computadora o borras los datos del navegador, esta página aparecerá vacía.</>}
-          />
+          />}
         </p>
       </div>
 

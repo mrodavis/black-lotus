@@ -6,7 +6,9 @@ import { sendCheckin, setActionDone, signOut } from "@/app/mentoring/actions";
 import { T, useLang } from "@/lib/i18n";
 import { dayOf, summarize } from "@/lib/mentoring/logic";
 import { AREAS, type Area, type Snapshot } from "@/lib/mentoring/types";
+import { MyCourses } from "./MyCourses";
 import { inputClass } from "./ui";
+import { writeAccount } from "@/lib/progress/store";
 
 const AREA_ES: Record<Area, string> = { Career: "Carrera", Skills: "Habilidades", Money: "Dinero", Confidence: "Confianza", Network: "Contactos" };
 const GOAL_WORDS: Record<string, [string, string]> = {
@@ -48,7 +50,7 @@ export default function MyPage({ data: initial, today, demo }: { data: Snapshot;
       <div className="border-b border-ink-line bg-white">
         <div className="container-x flex min-h-[48px] flex-wrap items-center justify-between gap-x-4 py-2 text-sm">
           {demo ? <p><strong>Preview.</strong> This is what a mentee sees. <Link href="/mentoring" className="font-semibold underline underline-offset-4">Back to the mentor&apos;s side</Link></p> : <p className="font-semibold"><T en="My mentoring" es="Mi mentoría" /></p>}
-          {!demo && <form action={signOut}><button className="min-h-[36px] font-semibold underline underline-offset-4"><T en="Sign out" es="Salir" /></button></form>}
+          {!demo && <form action={signOut} onSubmit={() => writeAccount(null)}><button className="min-h-[36px] font-semibold underline underline-offset-4"><T en="Sign out" es="Salir" /></button></form>}
         </div>
       </div>
       <div className="container-x max-w-3xl py-8 sm:py-12">
@@ -149,10 +151,7 @@ export default function MyPage({ data: initial, today, demo }: { data: Snapshot;
           </section>
         )}
 
-        <div className="mt-8 flex flex-wrap gap-3">
-          <Link href="/" className="btn-gold"><T en="Take an Academy lesson" es="Tomar una lección de la Academia" /></Link>
-          <Link href="/progress" className="btn-secondary"><T en="My course progress" es="Mi progreso en los cursos" /></Link>
-        </div>
+        <MyCourses menteeId={m.id} courses={data.courses} demo={demo} />
       </div>
     </>
   );

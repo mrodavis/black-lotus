@@ -58,6 +58,17 @@ export interface Checkin {
   created_at: string;
   seen_at: string | null;
 }
+/** One Academy course a mentee has started. Built on the server from their saved lessons. */
+export interface CourseStat {
+  mentee_id: string;
+  course_id: string;
+  title: string;
+  href: string;
+  total: number;
+  lesson_ids: string[];
+  last_at: string;
+  next: { title: string; href: string } | null;
+}
 export interface Snapshot {
   mentees: Mentee[];
   goals: Goal[];
@@ -65,6 +76,7 @@ export interface Snapshot {
   scores: Score[];
   notes: Note[];
   checkins: Checkin[];
+  courses: CourseStat[];
 }
 
 /** Every change the dashboard can make. The screen and the server read the same list. */

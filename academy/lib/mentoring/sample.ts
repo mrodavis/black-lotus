@@ -4,7 +4,7 @@ import { AREAS, type Checkpoint, type Snapshot } from "./types";
 /** Invented people, dated around today, so the dashboard can be tried before the database exists. */
 export function sampleSnapshot(today: string): Snapshot {
   const d = (n: number) => addDays(today, n);
-  const s: Snapshot = { mentees: [], goals: [], sessions: [], scores: [], notes: [], checkins: [] };
+  const s: Snapshot = { mentees: [], goals: [], sessions: [], scores: [], notes: [], checkins: [], courses: [] };
   let n = 0;
   const id = () => `sample-${++n}`;
   const person = (

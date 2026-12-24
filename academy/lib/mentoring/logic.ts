@@ -41,6 +41,7 @@ export interface Summary {
   goalsTotal: number;
   avgChange: number | null;
   nextSession: string | null;
+  lessonsDone: number;
   ready: boolean;
   attention: string[];
 }
@@ -70,6 +71,7 @@ export function summarize(m: Mentee, s: Snapshot, today: string): Summary {
 
   const upcoming = sessions.filter((x) => x.status === "scheduled" && x.session_date >= today).map((x) => x.session_date).sort();
   const nextSession = upcoming[0] ?? null;
+  const lessonsDone = s.courses.filter((x) => x.mentee_id === m.id).reduce((n, x) => n + x.lesson_ids.length, 0);
   const ready =
     m.status !== "completed" &&
     attendance !== null &&
@@ -98,7 +100,7 @@ export function summarize(m: Mentee, s: Snapshot, today: string): Summary {
   }
   return {
     reviewDate, closeDate, day, length, attended, counted, attendance, majorMet,
-    goalsMet: met.length, goalsTotal: goals.length, avgChange, nextSession, ready, attention,
+    goalsMet: met.length, goalsTotal: goals.length, avgChange, nextSession, lessonsDone, ready, attention,
   };
 }
 
@@ -116,5 +118,5 @@ export function applyOp(s: Snapshot, op: Op): Snapshot {
   const next = { ...s, [op.table]: rows.filter((r) => r.id !== op.id) };
   if (op.table !== "mentees") return next;
   const keep = <T extends { mentee_id: string }>(x: T[]) => x.filter((r) => r.mentee_id !== op.id);
-  return { ...next, goals: keep(s.goals), sessions: keep(s.sessions), scores: keep(s.scores), notes: keep(s.notes), checkins: keep(s.checkins) };
+  return { ...next, goals: keep(s.goals), sessions: keep(s.sessions), scores: keep(s.scores), notes: keep(s.notes), checkins: keep(s.checkins), courses: keep(s.courses) };
 }

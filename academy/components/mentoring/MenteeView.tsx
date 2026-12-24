@@ -6,6 +6,7 @@ import { setAccess } from "@/app/mentoring/actions";
 import { addDays, dayOf, longDate, shortDate, summarize } from "@/lib/mentoring/logic";
 import { AREAS, type Checkpoint, type Goal, type Mentee, type MenteeStatus, type Session, type SessionStatus } from "@/lib/mentoring/types";
 import { useMentoring } from "./Provider";
+import ProgressBar from "@/components/progress/ProgressBar";
 import { Field, ProgramTape, SaveOnBlur, inputClass, newId, percent } from "./ui";
 
 const GOAL_SCORES = [[-2, "No progress yet"], [-1, "Some progress"], [0, "Target met"], [1, "Better than target"], [2, "Far better"]] as const;
@@ -67,6 +68,7 @@ export default function MenteeView({ id }: { id: string }) {
           <Goals m={m} />
           <Sessions m={m} />
           <Checkins m={m} />
+          <Courses m={m} />
         </div>
         <div className="grid min-w-0 gap-6">
           <Panel title="Completion">
@@ -251,6 +253,24 @@ function Checkins({ m }: { m: Mentee }) {
   );
 }
 
+function Courses({ m }: { m: Mentee }) {
+  const { data } = useMentoring();
+  const list = data.courses.filter((c) => c.mentee_id === m.id);
+  const first = m.full_name.split(" ")[0];
+  return (
+    <Panel title="Academy courses">
+      {!list.length && <p className="text-ink-soft">{m.user_id ? `Lessons show up here when ${first} marks them complete while signed in.` : `Turn on ${first}'s page to see the lessons they finish.`}</p>}
+      {list.map((c) => (
+        <div key={c.course_id} className="border-t border-ink-line py-4 first-of-type:border-0 first-of-type:pt-0">
+          <ProgressBar done={c.lesson_ids.length} total={c.total} label={<Link href={c.href} className="text-lg underline-offset-4 hover:underline">{c.title}</Link>} />
+          <p className="mt-2 text-ink-soft">Last lesson {shortDate(dayOf(c.last_at))}.{c.next && ` Next up: ${c.next.title}`}</p>
+        </div>
+      ))}
+      {list.length > 0 && <p className="mt-2 text-sm text-ink-muted">{first} marks these complete. They aren&apos;t test results.</p>}
+    </Panel>
+  );
+}
+
 const ACCESS_ERRORS: Record<string, string> = {
   no_email: "Add their email under Details first.",
   is_mentor: "That email belongs to a mentor, so it can't be used for a mentee.",
@@ -281,7 +301,7 @@ function Access({ m }: { m: Mentee }) {
     <Panel title={`${first}'s page`}>
       <p className="text-ink-soft">
         {on ? `${m.email} can sign in. ` : `Let ${first} sign in to a page of their own. `}
-        They see their goals, proof, sessions, actions, scores, and check-ins. They never see your private notes.
+        They see their goals, proof, sessions, actions, scores, check-ins, and Academy lessons. They never see your private notes.
       </p>
       {on && (
         <div className="mt-3 rounded-lg bg-brass-50 p-3">
@@ -307,7 +327,7 @@ function Details({ m, set }: { m: Mentee; set: (p: Partial<Mentee>) => void }) {
         <Field label="Start date"><input type="date" className={inputClass} value={m.start_date} onChange={(e) => e.target.value && set({ start_date: e.target.value })} /></Field>
         <Field label="Meet every"><select className={inputClass} value={m.cadence_days} onChange={(e) => set({ cadence_days: Number(e.target.value) })}><option value={7}>Week</option><option value={14}>2 weeks</option><option value={30}>Month</option></select></Field>
         <button className="min-h-[44px] justify-self-start text-sm font-semibold text-red-700 underline underline-offset-4" onClick={() => {
-          if (!confirm(`Delete ${m.full_name}, their sign-in, and all of their goals, sessions, scores, check-ins, and notes? This can't be undone.`)) return;
+          if (!confirm(`Delete ${m.full_name}, their sign-in, and all of their goals, sessions, scores, check-ins, lessons, and notes? This can't be undone.`)) return;
           router.push("/mentoring");
           run({ kind: "remove", table: "mentees", id: m.id });
         }}>Delete this mentee</button>

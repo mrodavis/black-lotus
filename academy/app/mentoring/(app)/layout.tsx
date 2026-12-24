@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { redirect } from "next/navigation";
 import { MentoringProvider } from "@/components/mentoring/Provider";
 import { todayInNewYork } from "@/lib/mentoring/logic";
-import { sampleSnapshot } from "@/lib/mentoring/sample";
+import { demoSnapshot } from "@/lib/mentoring/courses";
 import { currentMentor, loadSnapshot, mentoringMode } from "@/lib/mentoring/server";
 import { signOut } from "../actions";
 
@@ -22,7 +22,7 @@ export default async function MentoringLayout({ children }: { children: React.Re
   if (mode === "off") return <Message title="Mentoring isn't open yet">Check back soon.</Message>;
   if (mode === "demo")
     return (
-      <MentoringProvider initial={sampleSnapshot(today)} today={today} demo>
+      <MentoringProvider initial={demoSnapshot(today)} today={today} demo>
         {children}
       </MentoringProvider>
     );

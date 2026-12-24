@@ -8,6 +8,7 @@ create function auth.uid() returns uuid language sql stable as
 alter default privileges in schema public grant all on tables to anon, authenticated, service_role;
 \ir ../migrations/0001_mentoring.sql
 \ir ../migrations/0002_mentee_portal.sql
+\ir ../migrations/0003_course_progress.sql
 
 insert into auth.users (id) values
  ('00000000-0000-0000-0000-00000000000a'),('00000000-0000-0000-0000-00000000000b'),
@@ -87,3 +88,29 @@ reset role; set role service_role;
 select pg_temp.expect('a mentor login cannot be linked as a mentee', (link_mentee_login('10000000-0000-0000-0000-000000000002','00000000-0000-0000-0000-00000000000a')='is_mentor')::int::bigint, 1);
 select pg_temp.expect('one login cannot open two records', (link_mentee_login('10000000-0000-0000-0000-000000000002','00000000-0000-0000-0000-00000000000c')='taken')::int::bigint, 1);
 select pg_temp.expect('a new login links', (link_mentee_login('10000000-0000-0000-0000-000000000002','00000000-0000-0000-0000-00000000000d')='ok')::int::bigint, 1);
+
+-- Course progress
+reset role;
+delete from mentees where full_name='Two';
+insert into mentees (id,mentor_id,user_id,full_name,start_date) values
+ ('10000000-0000-0000-0000-000000000002','00000000-0000-0000-0000-00000000000b','00000000-0000-0000-0000-00000000000d','Two','2026-12-01');
+insert into lesson_progress (mentee_id,course_id,lesson_id) values ('10000000-0000-0000-0000-000000000002','c','l');
+set role authenticated; set request.uid = '00000000-0000-0000-0000-00000000000c';
+insert into lesson_progress (mentee_id,course_id,lesson_id) values ('10000000-0000-0000-0000-000000000001','c','l1'),('10000000-0000-0000-0000-000000000001','c','l2');
+insert into lesson_progress (mentee_id,course_id,lesson_id) values ('10000000-0000-0000-0000-000000000001','c','l1') on conflict do nothing;
+select pg_temp.expect('mentee sees only own lessons', (select count(*) from lesson_progress), 2);
+select pg_temp.expect('mentee sees only own course totals', (select sum(cardinality(lesson_ids)) from course_progress)::bigint, 2);
+select pg_temp.denied('mentee cannot mark a lesson for someone else', $q$insert into lesson_progress(mentee_id,course_id,lesson_id) values ('10000000-0000-0000-0000-000000000002','c','x')$q$);
+select pg_temp.denied('mentee cannot backdate a lesson', $q$insert into lesson_progress(mentee_id,course_id,lesson_id,completed_at) values ('10000000-0000-0000-0000-000000000001','c','x','2020-01-01')$q$);
+with u as (delete from lesson_progress where lesson_id in ('l','l2') returning 1) select pg_temp.expect('mentee can unmark only own lessons', (select count(*) from u), 1);
+set request.uid = '00000000-0000-0000-0000-00000000000a';
+select pg_temp.expect('mentor sees own mentee course totals only', (select count(*) from course_progress), 1);
+select pg_temp.denied('mentor cannot mark a lesson', $q$insert into lesson_progress(mentee_id,course_id,lesson_id) values ('10000000-0000-0000-0000-000000000001','c','x')$q$);
+with u as (delete from lesson_progress returning 1) select pg_temp.expect('mentor cannot unmark a lesson', (select count(*) from u), 0);
+reset role; set role authenticated; set request.uid = '00000000-0000-0000-0000-00000000000e';
+select pg_temp.expect('stranger sees no lessons', (select count(*) from lesson_progress)+(select count(*) from course_progress), 0);
+reset role; set role anon; set request.uid = '';
+select pg_temp.denied('signed-out visitor cannot read lessons', 'select * from lesson_progress');
+select pg_temp.denied('signed-out visitor cannot read course totals', 'select * from course_progress');
+reset role; delete from mentees;
+select pg_temp.expect('deleting a mentee deletes their lessons', (select count(*) from lesson_progress), 0);

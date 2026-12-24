@@ -96,11 +96,11 @@ export default function Dashboard() {
           <ul>
             {shown.map(({ m, s }) => (
               <li key={m.id} className="border-b border-ink-line last:border-0">
-                <Link href={`/mentoring/${m.id}`} className="grid gap-4 px-5 py-5 hover:bg-brass-50 md:grid-cols-[1.3fr_1.4fr_1.5fr] md:items-center md:gap-8">
+                <Link href={`/mentoring/${m.id}`} className="grid gap-4 px-5 py-5 hover:bg-brass-50 md:grid-cols-[1.2fr_1.2fr_1.9fr] md:items-center md:gap-8">
                   <span><span className="block text-lg font-bold">{m.full_name}</span><span className="text-ink-soft">{m.status === "intake" ? "Intake. " : ""}{m.focus}</span></span>
                   <ProgramTape s={s} />
-                  <span className="grid grid-cols-3 gap-3 text-sm">
-                    {[["Attendance", percent(s.attendance)], ["Goals met", s.goalsTotal ? `${s.goalsMet} of ${s.goalsTotal}` : "None set"], ["Next", s.nextSession ? shortDate(s.nextSession) : "Not booked"]].map(([k, v]) => (
+                  <span className="grid grid-cols-2 gap-3 text-sm sm:grid-cols-4">
+                    {[["Attendance", percent(s.attendance)], ["Goals met", s.goalsTotal ? `${s.goalsMet} of ${s.goalsTotal}` : "None set"], ["Lessons", s.lessonsDone ? `${s.lessonsDone} done` : "None yet"], ["Next", s.nextSession ? shortDate(s.nextSession) : "Not booked"]].map(([k, v]) => (
                       <span key={k}><span className="block text-ink-muted">{k}</span><span className="font-semibold tabular-nums">{v}</span></span>
                     ))}
                   </span>

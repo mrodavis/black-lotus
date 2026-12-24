@@ -18,3 +18,8 @@ This repository is public. Never commit real mentee names, notes, or exports.
    Do this after step 3: the older site can't read that link.
 
 `npx tsx supabase/tests/access.test.mts` tests the access rules.
+
+## Course progress: release order
+
+1. Apply `migrations/0003_course_progress.sql`. It only adds a table and a view, so the older site keeps working.
+2. Merge and wait for the Academy to deploy. The mentoring pages read the new view, so never deploy them first.
