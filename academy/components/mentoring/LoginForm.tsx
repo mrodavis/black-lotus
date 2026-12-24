@@ -18,8 +18,8 @@ export default function LoginForm({ expired, token }: { expired: boolean; token?
       ) : state?.sent ? (
         <p role="status" className="mt-4 text-lg text-ink-soft">
           <T
-            en="If that email is set up for mentoring, a sign-in link is on its way. Check spam too. Open the link in this same browser."
-            es="Si ese correo está registrado para mentoría, el enlace de acceso va en camino. Revisa también el correo no deseado. Abre el enlace en este mismo navegador."
+            en="If that email is set up for mentoring, a sign-in link is on its way. Check spam too. The link works on any phone or computer."
+            es="Si ese correo está registrado para mentoría, el enlace de acceso va en camino. Revisa también el correo no deseado. El enlace funciona en cualquier teléfono o computadora."
           />
         </p>
       ) : (
