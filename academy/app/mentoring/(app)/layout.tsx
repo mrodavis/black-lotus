@@ -22,7 +22,7 @@ export default async function MentoringLayout({ children }: { children: React.Re
   if (mode === "off") return <Message title="Mentoring isn't open yet">Check back soon.</Message>;
   if (mode === "demo")
     return (
-      <MentoringProvider initial={demoSnapshot(today)} today={today} demo>
+      <MentoringProvider initial={demoSnapshot(today)} today={today} demo mentor={{ full_name: "Orville Davis", reminders_on: false, email_problem_at: null }}>
         {children}
       </MentoringProvider>
     );
@@ -40,7 +40,7 @@ export default async function MentoringLayout({ children }: { children: React.Re
     );
   }
   return (
-    <MentoringProvider initial={await loadSnapshot(client)} today={today} demo={false}>
+    <MentoringProvider initial={await loadSnapshot(client)} today={today} demo={false} mentor={mentor}>
       {children}
     </MentoringProvider>
   );

@@ -9,6 +9,7 @@ alter default privileges in schema public grant all on tables to anon, authentic
 \ir ../migrations/0001_mentoring.sql
 \ir ../migrations/0002_mentee_portal.sql
 \ir ../migrations/0003_course_progress.sql
+\ir ../migrations/0004_reminders.sql
 
 insert into auth.users (id) values
  ('00000000-0000-0000-0000-00000000000a'),('00000000-0000-0000-0000-00000000000b'),
@@ -114,3 +115,27 @@ select pg_temp.denied('signed-out visitor cannot read lessons', 'select * from l
 select pg_temp.denied('signed-out visitor cannot read course totals', 'select * from course_progress');
 reset role; delete from mentees;
 select pg_temp.expect('deleting a mentee deletes their lessons', (select count(*) from lesson_progress), 0);
+
+-- Reminders
+insert into mentees (id,mentor_id,user_id,full_name,start_date) values
+ ('10000000-0000-0000-0000-000000000001','00000000-0000-0000-0000-00000000000a','00000000-0000-0000-0000-00000000000c','One','2026-12-01'),
+ ('10000000-0000-0000-0000-000000000002','00000000-0000-0000-0000-00000000000b','00000000-0000-0000-0000-00000000000d','Two','2026-12-01');
+select pg_temp.expect('reminders start off for every mentor', (select count(*) from mentors where reminders_on), 0);
+set role authenticated; set request.uid = '00000000-0000-0000-0000-00000000000a';
+with u as (update mentors set reminders_on=true returning 1) select pg_temp.expect('mentor turns on only their own switch', (select count(*) from u), 1);
+select pg_temp.denied('mentor cannot change anything else on their row', $q$update mentors set full_name='x'$q$);
+select pg_temp.denied('mentor cannot override a mentee''s choice', $q$update mentees set reminders_on=true$q$);
+select pg_temp.denied('mentor cannot read the email log', 'select * from email_log');
+set request.uid = '00000000-0000-0000-0000-00000000000c';
+select pg_temp.expect('mentee can turn off their reminders', set_my_reminders(false)::int::bigint, 1);
+with u as (update mentors set reminders_on=true returning 1) select pg_temp.expect('mentee cannot flip a mentor''s switch', (select count(*) from u), 0);
+set request.uid = '00000000-0000-0000-0000-00000000000e';
+select pg_temp.expect('stranger changes nothing', set_my_reminders(false)::int::bigint, 0);
+reset role; set role anon; set request.uid = '';
+select pg_temp.denied('signed-out visitor cannot change reminders', 'select set_my_reminders(false)');
+reset role;
+select pg_temp.expect('only that mentee''s choice changed', (select count(*) from mentees where not reminders_on), 1);
+select pg_temp.expect('only that mentor''s switch changed', (select count(*) from mentors where reminders_on), 1);
+set role service_role;
+insert into email_log(key) values ('k');
+with u as (update mentors set email_problem_at=now() returning 1) select pg_temp.expect('the function can flag a failed email', (select count(*) from u), 2);

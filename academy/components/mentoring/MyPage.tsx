@@ -2,9 +2,9 @@
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useEffect, useState } from "react";
-import { sendCheckin, setActionDone, signOut } from "@/app/mentoring/actions";
+import { sendCheckin, setActionDone, setMyReminders, signOut } from "@/app/mentoring/actions";
 import { T, useLang } from "@/lib/i18n";
-import { dayOf, summarize } from "@/lib/mentoring/logic";
+import { clock, dayOf, summarize } from "@/lib/mentoring/logic";
 import { AREAS, type Area, type Snapshot } from "@/lib/mentoring/types";
 import { MyCourses } from "./MyCourses";
 import { inputClass } from "./ui";
@@ -45,6 +45,16 @@ export default function MyPage({ data: initial, today, demo }: { data: Snapshot;
     if (!r.ok) { put(!done); setFailed(true); }
   };
 
+  const [remindFailed, setRemindFailed] = useState(false);
+  const remind = async (on: boolean) => {
+    const put = (v: boolean) => setData((d) => ({ ...d, mentees: [{ ...d.mentees[0], reminders_on: v }] }));
+    setRemindFailed(false);
+    put(on);
+    if (demo) return;
+    const r = await setMyReminders(on).catch(() => ({ ok: false }));
+    if (!r.ok) { put(!on); setRemindFailed(true); }
+  };
+
   return (
     <>
       <div className="border-b border-ink-line bg-white">
@@ -68,8 +78,13 @@ export default function MyPage({ data: initial, today, demo }: { data: Snapshot;
             <section className="mt-6 rounded-2xl bg-obsidian p-5 text-white sm:p-6">
               <h2 className="text-brass-300"><T en="Next session" es="Próxima sesión" /></h2>
               {next ? (
-                <><p className="mt-1 text-2xl font-bold first-letter:uppercase">{day(next.session_date, true)}</p>{next.topic && <p className="mt-1 text-stone-300">{next.topic}</p>}</>
+                <><p className="mt-1 text-2xl font-bold first-letter:uppercase">{day(next.session_date, true)}{next.session_time && <T en={` at ${clock(next.session_time)}`} es={`, ${clock(next.session_time)}`} />}</p>{next.topic && <p className="mt-1 text-stone-300">{next.topic}</p>}</>
               ) : <p className="mt-1 text-lg"><T en="Not booked yet. Ask your mentor for a time." es="Aún sin fecha. Pídele una hora a tu mentor." /></p>}
+              <label className="mt-3 flex min-h-[44px] items-center gap-3 border-t border-white/15 pt-3 text-stone-200">
+                <input type="checkbox" className="h-5 w-5 shrink-0 accent-brass-300" checked={m.reminders_on} onChange={(e) => remind(e.target.checked)} />
+                <T en="Email me the day before a session" es="Avísame por correo el día antes de cada sesión" />
+              </label>
+              {remindFailed && <p role="alert" className="mt-1 font-medium text-red-300"><T en="That didn't save. Try again." es="No se guardó. Inténtalo otra vez." /></p>}
             </section>
           </>
         )}

@@ -23,3 +23,15 @@ This repository is public. Never commit real mentee names, notes, or exports.
 
 1. Apply `migrations/0003_course_progress.sql`. It only adds a table and a view, so the older site keeps working.
 2. Merge and wait for the Academy to deploy. The mentoring pages read the new view, so never deploy them first.
+
+## Reminders: release order
+
+1. Apply `migrations/0004_reminders.sql`. Every mentor's switch starts off.
+2. Deploy `functions/reminders` with JWT checking off (it checks each caller itself). It shares
+   `academy/lib/mentoring/{emails,logic,types}.ts`, so redeploy it when those change.
+3. In Supabase, add the secret `GMAIL_APP_PASSWORD` under Edge Functions. Never put it in this repository.
+4. Merge and wait for the Academy to deploy. Then use "Send me a sample" on the dashboard.
+5. Apply `migrations/0005_reminder_schedule.sql` to start the twice-daily run.
+6. The mentor turns reminders on.
+
+`npx tsx supabase/tests/reminders.test.mts` tests who gets what and when.

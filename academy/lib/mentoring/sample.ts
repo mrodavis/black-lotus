@@ -14,13 +14,13 @@ export function sampleSnapshot(today: string): Snapshot {
     const pid = id();
     s.mentees.push({
       id: pid, full_name: name, email: null, focus, status, start_date: d(start), cadence_days: extra.cadence ?? 14,
-      agreement_signed_on: extra.signed === false ? null : d(start), final_review_done: !!extra.review, next_plan_written: !!extra.plan, user_id: null,
+      agreement_signed_on: extra.signed === false ? null : d(start), final_review_done: !!extra.review, next_plan_written: !!extra.plan, user_id: null, reminders_on: true,
     });
     return {
       goal: (title: string, is_major: boolean, due: number, score: number | null, proof = "") =>
         s.goals.push({ id: id(), mentee_id: pid, title, is_major, deadline: d(due), score, proof }),
       session: (on: number, st: "scheduled" | "attended" | "missed", topic: string, action = "", due: number | null = null, done = false) =>
-        s.sessions.push({ id: id(), mentee_id: pid, session_date: d(on), status: st, topic, action, action_due: due === null ? null : d(due), action_done: done }),
+        s.sessions.push({ id: id(), mentee_id: pid, session_date: d(on), session_time: st === "scheduled" ? "18:00" : null, status: st, topic, action, action_due: due === null ? null : d(due), action_done: done }),
       scores: (c: Checkpoint, v: number[]) => v.forEach((value, i) => s.scores.push({ mentee_id: pid, area: AREAS[i], checkpoint: c, value })),
       checkin: (on: number, went_well: string, stuck_on: string, seen = false) =>
         s.checkins.push({ id: id(), mentee_id: pid, went_well, stuck_on, created_at: `${d(on)}T15:00:00Z`, seen_at: seen ? `${d(on)}T20:00:00Z` : null }),

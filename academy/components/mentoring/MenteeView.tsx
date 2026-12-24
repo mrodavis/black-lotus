@@ -3,7 +3,7 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useState } from "react";
 import { setAccess } from "@/app/mentoring/actions";
-import { addDays, dayOf, longDate, shortDate, summarize } from "@/lib/mentoring/logic";
+import { addDays, clock, dayOf, longDate, shortDate, summarize } from "@/lib/mentoring/logic";
 import { AREAS, type Checkpoint, type Goal, type Mentee, type MenteeStatus, type Session, type SessionStatus } from "@/lib/mentoring/types";
 import { useMentoring } from "./Provider";
 import ProgressBar from "@/components/progress/ProgressBar";
@@ -150,11 +150,12 @@ function Sessions({ m }: { m: Mentee }) {
         <form className="mb-5 grid gap-4 border-b border-ink-line pb-5 sm:grid-cols-2" onSubmit={(e) => {
           e.preventDefault();
           const f = new FormData(e.currentTarget);
-          run({ kind: "add", table: "sessions", row: { id: newId(), mentee_id: m.id, session_date: String(f.get("session_date")), status: "scheduled", topic: String(f.get("topic")).trim(), action: "", action_due: null, action_done: false } });
+          run({ kind: "add", table: "sessions", row: { id: newId(), mentee_id: m.id, session_date: String(f.get("session_date")), session_time: String(f.get("session_time")) || null, status: "scheduled", topic: String(f.get("topic")).trim(), action: "", action_due: null, action_done: false } });
           setAdding(false);
         }}>
           <Field label="Date"><input name="session_date" type="date" required defaultValue={suggested} className={inputClass} /></Field>
-          <Field label="Session goal"><input name="topic" maxLength={200} autoFocus className={inputClass} /></Field>
+          <Field label="Time (optional)"><input name="session_time" type="time" className={inputClass} /></Field>
+          <Field label="Session goal" className="sm:col-span-2"><input name="topic" maxLength={200} autoFocus className={inputClass} /></Field>
           <div className="flex gap-3 sm:col-span-2"><button className="btn-primary">Add session</button><button type="button" className="btn-secondary" onClick={() => setAdding(false)}>Cancel</button></div>
         </form>
       )}
@@ -163,7 +164,7 @@ function Sessions({ m }: { m: Mentee }) {
         <details key={x.id} className="group border-t border-ink-line first-of-type:border-0" open={x.status === "scheduled" && x.session_date < today}>
           <summary className="flex min-h-[52px] cursor-pointer flex-wrap items-center gap-x-4 gap-y-1 py-3">
             <span className="w-16 font-bold tabular-nums">{shortDate(x.session_date)}</span>
-            <span className="min-w-0 flex-1">{x.topic || "No session goal"}</span>
+            <span className="min-w-0 flex-1">{x.session_time && `${clock(x.session_time)}. `}{x.topic || "No session goal"}</span>
             <span className={`text-sm font-semibold ${x.status === "missed" ? "text-red-700" : x.status === "attended" ? "text-green-700" : "text-ink-soft"}`}>{x.status[0].toUpperCase() + x.status.slice(1)}</span>
           </summary>
           <div className="grid gap-4 pb-5 sm:grid-cols-2">
@@ -172,6 +173,8 @@ function Sessions({ m }: { m: Mentee }) {
                 <option value="scheduled">Scheduled</option><option value="attended">Attended</option><option value="missed">Missed</option><option value="rescheduled">Rescheduled</option>
               </select>
             </Field>
+            <Field label="Date"><SaveOnBlur type="date" required value={x.session_date} onSave={(session_date) => set(x.id, { session_date })} /></Field>
+            <Field label="Time"><SaveOnBlur type="time" value={x.session_time?.slice(0, 5) ?? ""} onSave={(v) => set(x.id, { session_time: v || null })} /></Field>
             <Field label="Session goal"><SaveOnBlur value={x.topic} maxLength={200} onSave={(topic) => set(x.id, { topic })} /></Field>
             <Field label="Agreed action"><SaveOnBlur value={x.action} maxLength={300} onSave={(action) => set(x.id, { action })} /></Field>
             <Field label="Action due"><input type="date" className={inputClass} value={x.action_due ?? ""} onChange={(e) => set(x.id, { action_due: e.target.value || null })} /></Field>
@@ -303,6 +306,7 @@ function Access({ m }: { m: Mentee }) {
         {on ? `${m.email} can sign in. ` : `Let ${first} sign in to a page of their own. `}
         They see their goals, proof, sessions, actions, scores, check-ins, and Academy lessons. They never see your private notes.
       </p>
+      {on && <p className="mt-2 text-ink-soft">{m.reminders_on ? `${first} gets an email the day before each session, when your reminders are on.` : `${first} turned off session reminders.`}</p>}
       {on && (
         <div className="mt-3 rounded-lg bg-brass-50 p-3">
           <p className="[overflow-wrap:anywhere]">{invite}</p>

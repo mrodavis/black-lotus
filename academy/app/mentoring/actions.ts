@@ -9,7 +9,7 @@ const TABLES = { mentees: "mentees", goals: "goals", sessions: "sessions", notes
 const FIELDS: Record<keyof typeof TABLES, string[]> = {
   mentees: ["full_name", "email", "focus", "status", "start_date", "cadence_days", "agreement_signed_on", "final_review_done", "next_plan_written"],
   goals: ["title", "is_major", "deadline", "score", "proof"],
-  sessions: ["session_date", "status", "topic", "action", "action_due", "action_done"],
+  sessions: ["session_date", "session_time", "status", "topic", "action", "action_due", "action_done"],
   notes: ["body"],
   checkins: ["seen_at"],
 };
@@ -69,6 +69,31 @@ export async function sendCheckin(menteeId: string, wentWell: string, stuckOn: s
   if (mentoringMode() !== "live") return { ok: false };
   const { error } = await (await db()).from("checkins").insert({ mentee_id: menteeId, went_well: wentWell.trim(), stuck_on: stuckOn.trim() });
   return { ok: !error };
+}
+
+/** A mentee's own choice about reminder emails. */
+export async function setMyReminders(on: boolean): Promise<{ ok: boolean }> {
+  if (mentoringMode() !== "live") return { ok: false };
+  const { data, error } = await (await db()).rpc("set_my_reminders", { p_on: on });
+  return { ok: !error && data === true };
+}
+
+/** The mentor's switch. No reminder goes to anyone while it's off. */
+export async function setReminders(on: boolean): Promise<{ ok: boolean }> {
+  if (mentoringMode() !== "live") return { ok: false };
+  const { client, user, mentor } = await currentMentor();
+  if (!user || !mentor) return { ok: false };
+  const { data, error } = await client.from("mentors").update({ reminders_on: on }).eq("user_id", user.id).select("user_id");
+  return { ok: !error && data.length === 1 };
+}
+
+/** Emails both samples to the signed-in mentor. */
+export async function sendSample(): Promise<{ ok: boolean; error?: string }> {
+  if (mentoringMode() !== "live") return { ok: false };
+  const { client, mentor } = await currentMentor();
+  if (!mentor) return { ok: false, error: "signin" };
+  const { data, error } = await client.functions.invoke("reminders", { body: {} });
+  return error || !data ? { ok: false } : data;
 }
 
 export async function setActionDone(sessionId: string, done: boolean): Promise<{ ok: boolean }> {

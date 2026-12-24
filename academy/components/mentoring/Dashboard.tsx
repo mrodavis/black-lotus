@@ -2,9 +2,10 @@
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useRef, useState } from "react";
-import { longDate, shortDate, summarize } from "@/lib/mentoring/logic";
+import { clock, longDate, shortDate, summarize } from "@/lib/mentoring/logic";
 import type { MenteeStatus } from "@/lib/mentoring/types";
 import { useMentoring } from "./Provider";
+import { Reminders } from "./Reminders";
 import { Field, ProgramTape, inputClass, newId, percent } from "./ui";
 
 const FILTERS: { key: "current" | MenteeStatus; label: string }[] = [
@@ -22,7 +23,7 @@ export default function Dashboard() {
   const shown = people.filter((p) => isIn(p.m.status, filter)).sort((a, b) => a.m.full_name.localeCompare(b.m.full_name));
   const upcoming = data.sessions
     .filter((x) => x.status === "scheduled" && x.session_date >= today)
-    .sort((a, b) => a.session_date.localeCompare(b.session_date)).slice(0, 6);
+    .sort((a, b) => `${a.session_date} ${a.session_time ?? "99"}`.localeCompare(`${b.session_date} ${b.session_time ?? "99"}`)).slice(0, 6);
   const name = (id: string) => data.mentees.find((m) => m.id === id)?.full_name ?? "";
 
   return (
@@ -70,7 +71,7 @@ export default function Dashboard() {
                 <li key={x.id}>
                   <Link href={`/mentoring/${x.mentee_id}`} className="grid min-h-[44px] grid-cols-[64px_1fr] gap-3 rounded-lg py-2 hover:bg-brass-50">
                     <span className="font-semibold tabular-nums">{x.session_date === today ? "Today" : shortDate(x.session_date)}</span>
-                    <span><span className="block font-semibold">{name(x.mentee_id)}</span><span className="text-ink-soft">{x.topic}</span></span>
+                    <span><span className="block font-semibold">{name(x.mentee_id)}</span><span className="text-ink-soft">{[x.session_time && clock(x.session_time), x.topic].filter(Boolean).join(", ")}</span></span>
                   </Link>
                 </li>
               ))}
@@ -110,6 +111,7 @@ export default function Dashboard() {
           </ul>
         </div>
       </section>
+      <Reminders />
     </div>
   );
 }
@@ -128,7 +130,7 @@ function AddMentee({ onClose }: { onClose: () => void }) {
         const id = newId();
         run({ kind: "add", table: "mentees", row: {
           id, full_name: t("full_name"), email: t("email") || null, focus: t("focus"), status: "intake", start_date: t("start_date"),
-          cadence_days: Number(t("cadence_days")), agreement_signed_on: null, final_review_done: false, next_plan_written: false, user_id: null } });
+          cadence_days: Number(t("cadence_days")), agreement_signed_on: null, final_review_done: false, next_plan_written: false, user_id: null, reminders_on: true } });
         onClose();
         router.push(`/mentoring/${id}`);
       }}>

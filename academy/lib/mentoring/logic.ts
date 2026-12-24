@@ -1,4 +1,4 @@
-import { AREAS, type Mentee, type Op, type Snapshot } from "./types";
+import { AREAS, type Mentee, type Op, type Snapshot } from "./types.ts"; // full name so the reminders function can import it too
 
 export const ATTENDANCE_TARGET = 0.8;
 
@@ -25,6 +25,11 @@ export const dayOf = (stamp: string) =>
   new Intl.DateTimeFormat("en-CA", { timeZone: "America/New_York" }).format(new Date(stamp));
 export const shortDate = (d: string) =>
   new Intl.DateTimeFormat("en-US", { month: "short", day: "numeric", timeZone: "UTC" }).format(ms(d));
+/** "18:00" or "18:00:00" as "6:00 PM". */
+export function clock(t: string) {
+  const [h, m] = t.split(":");
+  return `${Number(h) % 12 || 12}:${m} ${Number(h) < 12 ? "AM" : "PM"}`;
+}
 export const longDate = (d: string) =>
   new Intl.DateTimeFormat("en-US", { month: "short", day: "numeric", year: "numeric", timeZone: "UTC" }).format(ms(d));
 

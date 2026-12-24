@@ -18,6 +18,13 @@ export interface Mentee {
   next_plan_written: boolean;
   /** Set when this person can sign in to their own page. */
   user_id: string | null;
+  /** The mentee's own choice about reminder emails. */
+  reminders_on: boolean;
+}
+export interface MentorSettings {
+  full_name: string;
+  reminders_on: boolean;
+  email_problem_at: string | null;
 }
 export interface Goal {
   id: string;
@@ -32,6 +39,8 @@ export interface Session {
   id: string;
   mentee_id: string;
   session_date: string;
+  /** New York time, HH:MM or HH:MM:SS. */
+  session_time: string | null;
   status: SessionStatus;
   topic: string;
   action: string;
