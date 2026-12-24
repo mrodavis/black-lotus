@@ -128,7 +128,7 @@ function AddMentee({ onClose }: { onClose: () => void }) {
         const id = newId();
         run({ kind: "add", table: "mentees", row: {
           id, full_name: t("full_name"), email: t("email") || null, focus: t("focus"), status: "intake", start_date: t("start_date"),
-          cadence_days: Number(t("cadence_days")), agreement_signed_on: null, final_review_done: false, next_plan_written: false } });
+          cadence_days: Number(t("cadence_days")), agreement_signed_on: null, final_review_done: false, next_plan_written: false, user_id: null } });
         onClose();
         router.push(`/mentoring/${id}`);
       }}>

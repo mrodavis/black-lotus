@@ -16,6 +16,8 @@ export interface Mentee {
   agreement_signed_on: string | null;
   final_review_done: boolean;
   next_plan_written: boolean;
+  /** Set when this person can sign in to their own page. */
+  user_id: string | null;
 }
 export interface Goal {
   id: string;
@@ -48,12 +50,21 @@ export interface Note {
   body: string;
   created_at: string;
 }
+export interface Checkin {
+  id: string;
+  mentee_id: string;
+  went_well: string;
+  stuck_on: string;
+  created_at: string;
+  seen_at: string | null;
+}
 export interface Snapshot {
   mentees: Mentee[];
   goals: Goal[];
   sessions: Session[];
   scores: Score[];
   notes: Note[];
+  checkins: Checkin[];
 }
 
 /** Every change the dashboard can make. The screen and the server read the same list. */
@@ -65,5 +76,6 @@ export type Op =
   | { kind: "update"; table: "mentees"; id: string; patch: Partial<Omit<Mentee, "id">> }
   | { kind: "update"; table: "goals"; id: string; patch: Partial<Omit<Goal, "id" | "mentee_id">> }
   | { kind: "update"; table: "sessions"; id: string; patch: Partial<Omit<Session, "id" | "mentee_id">> }
+  | { kind: "update"; table: "checkins"; id: string; patch: { seen_at: string } }
   | { kind: "remove"; table: "mentees" | "goals" | "sessions" | "notes"; id: string }
   | { kind: "score"; mentee_id: string; area: Area; checkpoint: Checkpoint; value: number | null };

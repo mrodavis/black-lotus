@@ -2,7 +2,8 @@
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useState } from "react";
-import { addDays, longDate, shortDate, summarize } from "@/lib/mentoring/logic";
+import { setAccess } from "@/app/mentoring/actions";
+import { addDays, dayOf, longDate, shortDate, summarize } from "@/lib/mentoring/logic";
 import { AREAS, type Checkpoint, type Goal, type Mentee, type MenteeStatus, type Session, type SessionStatus } from "@/lib/mentoring/types";
 import { useMentoring } from "./Provider";
 import { Field, ProgramTape, SaveOnBlur, inputClass, newId, percent } from "./ui";
@@ -65,6 +66,7 @@ export default function MenteeView({ id }: { id: string }) {
         <div className="grid min-w-0 gap-6">
           <Goals m={m} />
           <Sessions m={m} />
+          <Checkins m={m} />
         </div>
         <div className="grid min-w-0 gap-6">
           <Panel title="Completion">
@@ -82,6 +84,7 @@ export default function MenteeView({ id }: { id: string }) {
           </Panel>
           <Growth m={m} avg={s.avgChange} />
           <Notes m={m} />
+          <Access m={m} />
           <Details m={m} set={set} />
         </div>
       </div>
@@ -220,10 +223,74 @@ function Notes({ m }: { m: Mentee }) {
       {notes.map((n) => (
         <div key={n.id} className="mt-4 border-t border-ink-line pt-3">
           <p className="whitespace-pre-wrap break-words">{n.body}</p>
-          <div className="flex items-center justify-between text-sm text-ink-muted"><span>{shortDate(new Intl.DateTimeFormat("en-CA", { timeZone: "America/New_York" }).format(new Date(n.created_at)))}</span>
+          <div className="flex items-center justify-between text-sm text-ink-muted"><span>{shortDate(dayOf(n.created_at))}</span>
             <button className={quiet} onClick={() => confirm("Remove this note?") && run({ kind: "remove", table: "notes", id: n.id })}>Remove</button></div>
         </div>
       ))}
+    </Panel>
+  );
+}
+
+function Checkins({ m }: { m: Mentee }) {
+  const { data, run } = useMentoring();
+  const list = data.checkins.filter((c) => c.mentee_id === m.id).slice().reverse();
+  if (!list.length) return null;
+  return (
+    <Panel title="Check-ins">
+      {list.map((c) => (
+        <div key={c.id} className="border-t border-ink-line py-4 first-of-type:border-0 first-of-type:pt-0">
+          <div className="flex min-h-[44px] items-center justify-between gap-3">
+            <span className="font-bold">{shortDate(dayOf(c.created_at))}</span>
+            {c.seen_at ? <span className="text-sm text-ink-muted">Read</span> : <button className={quiet} onClick={() => run({ kind: "update", table: "checkins", id: c.id, patch: { seen_at: new Date().toISOString() } })}>Mark as read</button>}
+          </div>
+          {c.went_well && <p className="whitespace-pre-wrap break-words"><strong>Went well:</strong> {c.went_well}</p>}
+          {c.stuck_on && <p className="mt-1 whitespace-pre-wrap break-words"><strong>Stuck on:</strong> {c.stuck_on}</p>}
+        </div>
+      ))}
+    </Panel>
+  );
+}
+
+const ACCESS_ERRORS: Record<string, string> = {
+  no_email: "Add their email under Details first.",
+  is_mentor: "That email belongs to a mentor, so it can't be used for a mentee.",
+  taken: "That email already opens another mentee's page.",
+  signin: "Your sign-in ended. Reload the page and sign in again.",
+};
+
+function Access({ m }: { m: Mentee }) {
+  const { demo, run } = useMentoring();
+  const router = useRouter();
+  const [busy, setBusy] = useState(false);
+  const [error, setError] = useState("");
+  const [copied, setCopied] = useState(false);
+  const on = !!m.user_id;
+  const first = m.full_name.split(" ")[0];
+  const invite = `Hi ${first}, your Black Lotus mentoring page is ready. Go to https://academy.theblacklotusfoundation.org/mentoring and enter ${m.email}. You'll get an email with a sign-in link.`;
+  const change = async (next: boolean) => {
+    if (!next && !confirm(`Turn off ${m.full_name}'s access? Their records stay here.`)) return;
+    setError("");
+    if (demo) return m.email || !next ? run({ kind: "update", table: "mentees", id: m.id, patch: { user_id: next ? "sample" : null } }) : setError(ACCESS_ERRORS.no_email);
+    setBusy(true);
+    const r = await setAccess(m.id, next).catch(() => ({ ok: false, error: "failed" }));
+    setBusy(false);
+    if (r.ok) router.refresh();
+    else setError(ACCESS_ERRORS[r.error ?? ""] ?? "That didn't work. Try again in a minute.");
+  };
+  return (
+    <Panel title={`${first}'s page`}>
+      <p className="text-ink-soft">
+        {on ? `${m.email} can sign in. ` : `Let ${first} sign in to a page of their own. `}
+        They see their goals, proof, sessions, actions, scores, and check-ins. They never see your private notes.
+      </p>
+      {on && (
+        <div className="mt-3 rounded-lg bg-brass-50 p-3">
+          <p className="[overflow-wrap:anywhere]">{invite}</p>
+          <button className={`${quiet} !px-0`} onClick={() => navigator.clipboard.writeText(invite).then(() => setCopied(true), () => setError("Select the message above and copy it."))}>{copied ? "Copied" : "Copy message"}</button>
+        </div>
+      )}
+      {error && <p role="alert" className="mt-3 font-medium text-red-700">{error}</p>}
+      <button className="btn-secondary mt-3" disabled={busy} onClick={() => change(!on)}>{busy ? "Working" : on ? "Turn off access" : "Turn on access"}</button>
     </Panel>
   );
 }
@@ -235,12 +302,12 @@ function Details({ m, set }: { m: Mentee; set: (p: Partial<Mentee>) => void }) {
     <Panel title="Details">
       <div className="grid gap-4">
         <Field label="Full name"><SaveOnBlur value={m.full_name} required maxLength={120} onSave={(full_name) => set({ full_name })} /></Field>
-        <Field label="Email"><SaveOnBlur type="email" value={m.email ?? ""} maxLength={254} onSave={(v) => set({ email: v || null })} /></Field>
+        <Field label="Email"><SaveOnBlur type="email" disabled={!!m.user_id} value={m.email ?? ""} maxLength={254} onSave={(v) => set({ email: v || null })} /></Field>
         <Field label="Main focus"><SaveOnBlur value={m.focus} maxLength={200} onSave={(focus) => set({ focus })} /></Field>
         <Field label="Start date"><input type="date" className={inputClass} value={m.start_date} onChange={(e) => e.target.value && set({ start_date: e.target.value })} /></Field>
         <Field label="Meet every"><select className={inputClass} value={m.cadence_days} onChange={(e) => set({ cadence_days: Number(e.target.value) })}><option value={7}>Week</option><option value={14}>2 weeks</option><option value={30}>Month</option></select></Field>
         <button className="min-h-[44px] justify-self-start text-sm font-semibold text-red-700 underline underline-offset-4" onClick={() => {
-          if (!confirm(`Delete ${m.full_name} and all of their goals, sessions, scores, and notes? This can't be undone.`)) return;
+          if (!confirm(`Delete ${m.full_name}, their sign-in, and all of their goals, sessions, scores, check-ins, and notes? This can't be undone.`)) return;
           router.push("/mentoring");
           run({ kind: "remove", table: "mentees", id: m.id });
         }}>Delete this mentee</button>

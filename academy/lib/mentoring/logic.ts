@@ -20,6 +20,9 @@ export function addMonths(d: string, n: number) {
 }
 export const todayInNewYork = () =>
   new Intl.DateTimeFormat("en-CA", { timeZone: "America/New_York" }).format(new Date());
+/** The New York calendar day of a saved timestamp. */
+export const dayOf = (stamp: string) =>
+  new Intl.DateTimeFormat("en-CA", { timeZone: "America/New_York" }).format(new Date(stamp));
 export const shortDate = (d: string) =>
   new Intl.DateTimeFormat("en-US", { month: "short", day: "numeric", timeZone: "UTC" }).format(ms(d));
 export const longDate = (d: string) =>
@@ -76,6 +79,8 @@ export function summarize(m: Mentee, s: Snapshot, today: string): Summary {
     m.next_plan_written;
 
   const attention: string[] = [];
+  const unread = s.checkins.filter((x) => x.mentee_id === m.id && !x.seen_at).length;
+  if (unread) attention.push(unread === 1 ? "New check-in to read" : `${unread} new check-ins to read`);
   if (m.status === "active" || m.status === "intake") {
     const past = sessions.filter((x) => x.status !== "scheduled" && x.status !== "rescheduled").sort((a, b) => b.session_date.localeCompare(a.session_date));
     if (past[0]?.status === "missed") attention.push(`Missed the last session, ${shortDate(past[0].session_date)}`);
@@ -111,5 +116,5 @@ export function applyOp(s: Snapshot, op: Op): Snapshot {
   const next = { ...s, [op.table]: rows.filter((r) => r.id !== op.id) };
   if (op.table !== "mentees") return next;
   const keep = <T extends { mentee_id: string }>(x: T[]) => x.filter((r) => r.mentee_id !== op.id);
-  return { ...next, goals: keep(s.goals), sessions: keep(s.sessions), scores: keep(s.scores), notes: keep(s.notes) };
+  return { ...next, goals: keep(s.goals), sessions: keep(s.sessions), scores: keep(s.scores), notes: keep(s.notes), checkins: keep(s.checkins) };
 }

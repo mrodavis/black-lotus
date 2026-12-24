@@ -5,12 +5,13 @@ import { redirect } from "next/navigation";
 import { currentMentor, db, mentoringMode } from "@/lib/mentoring/server";
 import type { Op } from "@/lib/mentoring/types";
 
-const TABLES = { mentees: "mentees", goals: "goals", sessions: "sessions", notes: "private_notes" } as const;
+const TABLES = { mentees: "mentees", goals: "goals", sessions: "sessions", notes: "private_notes", checkins: "checkins" } as const;
 const FIELDS: Record<keyof typeof TABLES, string[]> = {
   mentees: ["full_name", "email", "focus", "status", "start_date", "cadence_days", "agreement_signed_on", "final_review_done", "next_plan_written"],
   goals: ["title", "is_major", "deadline", "score", "proof"],
   sessions: ["session_date", "status", "topic", "action", "action_due", "action_done"],
   notes: ["body"],
+  checkins: ["seen_at"],
 };
 
 /** Keep only fields this table lets the app write. The database checks the values. */
@@ -41,10 +42,39 @@ export async function saveOp(op: Op): Promise<{ ok: boolean }> {
     return { ok: !error && data.length === 1 };
   }
   if (op.kind === "remove") {
+    // Deleting a person also deletes their sign-in.
+    if (op.table === "mentees" && !(await callAccess(client, op.id, false)).ok) return { ok: false };
     const { data, error } = await client.from(table).delete().eq("id", op.id).select("id");
     return { ok: !error && data.length === 1 };
   }
   return { ok: false };
+}
+
+type AccessResult = { ok: boolean; error?: string };
+
+async function callAccess(client: Awaited<ReturnType<typeof db>>, mentee_id: string, on: boolean): Promise<AccessResult> {
+  const { data, error } = await client.functions.invoke("mentee-access", { body: { mentee_id, on } });
+  return error || !data ? { ok: false, error: "failed" } : data;
+}
+
+/** Turn a mentee's own sign-in on or off. The function checks that the caller mentors them. */
+export async function setAccess(menteeId: string, on: boolean): Promise<AccessResult> {
+  if (mentoringMode() !== "live") return { ok: false, error: "failed" };
+  const { client, mentor } = await currentMentor();
+  return mentor ? callAccess(client, menteeId, on) : { ok: false, error: "signin" };
+}
+
+/** Sent by a mentee. Database rules only accept it for their own record. */
+export async function sendCheckin(menteeId: string, wentWell: string, stuckOn: string): Promise<{ ok: boolean }> {
+  if (mentoringMode() !== "live") return { ok: false };
+  const { error } = await (await db()).from("checkins").insert({ mentee_id: menteeId, went_well: wentWell.trim(), stuck_on: stuckOn.trim() });
+  return { ok: !error };
+}
+
+export async function setActionDone(sessionId: string, done: boolean): Promise<{ ok: boolean }> {
+  if (mentoringMode() !== "live") return { ok: false };
+  const { data, error } = await (await db()).rpc("set_action_done", { p_session: sessionId, p_done: done });
+  return { ok: !error && data === true };
 }
 
 export async function requestLink(_: unknown, form: FormData): Promise<{ sent: boolean; error?: string }> {
@@ -63,6 +93,15 @@ export async function requestLink(_: unknown, form: FormData): Promise<{ sent: b
   if (error?.status === 429) return { sent: false, error: "Too many links requested. Wait a minute and try again." };
   // Same answer whether or not the address is on the list.
   return { sent: true };
+}
+
+export async function finishSignIn(form: FormData) {
+  const token_hash = String(form.get("token") ?? "");
+  if (token_hash && mentoringMode() === "live") {
+    const { error } = await (await db()).auth.verifyOtp({ token_hash, type: "email" });
+    if (!error) redirect("/mentoring");
+  }
+  redirect("/mentoring/login?link=expired");
 }
 
 export async function signOut() {

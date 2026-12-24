@@ -4,7 +4,7 @@ import { AREAS, type Checkpoint, type Snapshot } from "./types";
 /** Invented people, dated around today, so the dashboard can be tried before the database exists. */
 export function sampleSnapshot(today: string): Snapshot {
   const d = (n: number) => addDays(today, n);
-  const s: Snapshot = { mentees: [], goals: [], sessions: [], scores: [], notes: [] };
+  const s: Snapshot = { mentees: [], goals: [], sessions: [], scores: [], notes: [], checkins: [] };
   let n = 0;
   const id = () => `sample-${++n}`;
   const person = (
@@ -14,7 +14,7 @@ export function sampleSnapshot(today: string): Snapshot {
     const pid = id();
     s.mentees.push({
       id: pid, full_name: name, email: null, focus, status, start_date: d(start), cadence_days: extra.cadence ?? 14,
-      agreement_signed_on: extra.signed === false ? null : d(start), final_review_done: !!extra.review, next_plan_written: !!extra.plan,
+      agreement_signed_on: extra.signed === false ? null : d(start), final_review_done: !!extra.review, next_plan_written: !!extra.plan, user_id: null,
     });
     return {
       goal: (title: string, is_major: boolean, due: number, score: number | null, proof = "") =>
@@ -22,6 +22,8 @@ export function sampleSnapshot(today: string): Snapshot {
       session: (on: number, st: "scheduled" | "attended" | "missed", topic: string, action = "", due: number | null = null, done = false) =>
         s.sessions.push({ id: id(), mentee_id: pid, session_date: d(on), status: st, topic, action, action_due: due === null ? null : d(due), action_done: done }),
       scores: (c: Checkpoint, v: number[]) => v.forEach((value, i) => s.scores.push({ mentee_id: pid, area: AREAS[i], checkpoint: c, value })),
+      checkin: (on: number, went_well: string, stuck_on: string, seen = false) =>
+        s.checkins.push({ id: id(), mentee_id: pid, went_well, stuck_on, created_at: `${d(on)}T15:00:00Z`, seen_at: seen ? `${d(on)}T20:00:00Z` : null }),
       note: (body: string) => s.notes.push({ id: id(), mentee_id: pid, body, created_at: `${d(-3)}T15:00:00Z` }),
     };
   };
@@ -31,6 +33,8 @@ export function sampleSnapshot(today: string): Snapshot {
   a.session(-44, "attended", "Set baseline and goals", "Compare two OSHA 30 courses", -30, true);
   a.session(-30, "attended", "Choose a course", "Register for the course", -9);
   a.session(-16, "missed", "Course check-in"); a.scores("baseline", [4, 5, 3, 5, 4]);
+  a.checkin(-20, "Compared two courses and picked one.", "Not sure which payment option to choose.", true);
+  a.checkin(-1, "Finished the first Academy lesson.", "Work moved my shift, so I missed our session.");
   a.note("Works late shifts on Tuesdays. Mornings are better for calls.");
 
   const b = person("Marisol Vega", "Move into project management", -87, "active", { cadence: 30 });

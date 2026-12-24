@@ -43,13 +43,14 @@ export async function currentMentor() {
 }
 
 export async function loadSnapshot(client: Awaited<ReturnType<typeof db>>): Promise<Snapshot> {
-  const [mentees, goals, sessions, scores, notes] = await Promise.all([
-    client.from("mentees").select("id,full_name,email,focus,status,start_date,cadence_days,agreement_signed_on,final_review_done,next_plan_written").order("full_name"),
+  const [mentees, goals, sessions, scores, notes, checkins] = await Promise.all([
+    client.from("mentees").select("id,full_name,email,focus,status,start_date,cadence_days,agreement_signed_on,final_review_done,next_plan_written,user_id").order("full_name"),
     client.from("goals").select("id,mentee_id,title,is_major,deadline,score,proof").order("created_at"),
     client.from("sessions").select("id,mentee_id,session_date,status,topic,action,action_due,action_done").order("session_date"),
     client.from("scores").select("mentee_id,area,checkpoint,value"),
     client.from("private_notes").select("id,mentee_id,body,created_at").order("created_at"),
+    client.from("checkins").select("id,mentee_id,went_well,stuck_on,created_at,seen_at").order("created_at"),
   ]);
-  for (const r of [mentees, goals, sessions, scores, notes]) if (r.error) throw new Error("Could not load mentoring records");
-  return { mentees: mentees.data, goals: goals.data, sessions: sessions.data, scores: scores.data, notes: notes.data } as Snapshot;
+  for (const r of [mentees, goals, sessions, scores, notes, checkins]) if (r.error) throw new Error("Could not load mentoring records");
+  return { mentees: mentees.data, goals: goals.data, sessions: sessions.data, scores: scores.data, notes: notes.data, checkins: checkins.data } as Snapshot;
 }

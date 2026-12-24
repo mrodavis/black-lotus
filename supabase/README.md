@@ -7,3 +7,14 @@ The Academy needs two settings in Vercel: `NEXT_PUBLIC_SUPABASE_URL` and `NEXT_P
 Without them, previews show invented people and the public site says mentoring isn't open yet.
 
 This repository is public. Never commit real mentee names, notes, or exports.
+
+## Mentee portal: release order
+
+1. Apply `migrations/0002_mentee_portal.sql`.
+2. Deploy `functions/mentee-access` with JWT checking on. It turns a mentee's sign-in on or off.
+3. Merge and wait for the Academy to deploy.
+4. Point Supabase email at the foundation's own sending domain, then change the magic link
+   template's link to `{{ .RedirectTo }}?token_hash={{ .TokenHash }}` so links open in any browser.
+   Do this after step 3: the older site can't read that link.
+
+`npx tsx supabase/tests/access.test.mts` tests the access rules.

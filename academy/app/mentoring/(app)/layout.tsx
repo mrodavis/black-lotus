@@ -29,13 +29,16 @@ export default async function MentoringLayout({ children }: { children: React.Re
 
   const { client, user, mentor } = await currentMentor();
   if (!user) redirect("/mentoring/login");
-  if (!mentor)
+  if (!mentor) {
+    const { data: own } = await client.from("mentees").select("id").eq("user_id", user.id).maybeSingle();
+    if (own) redirect("/mentoring/me");
     return (
-      <Message title="This account isn't a mentor account">
-        <p>You signed in as {user.email}. Ask the Black Lotus Foundation to add you, or use a different email.</p>
+      <Message title="This account isn't linked to mentoring">
+        <p>You signed in as {user.email}. Ask your mentor to turn on your access, or use a different email.</p>
         <form action={signOut} className="mt-6"><button className="btn-secondary">Sign out</button></form>
       </Message>
     );
+  }
   return (
     <MentoringProvider initial={await loadSnapshot(client)} today={today} demo={false}>
       {children}
