@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" data-site="lotus" data-brand="lotus" data-home="/paper-trading" data-home-name="Black Lotus Academy">
+<html lang="en" data-site="lotus" data-brand="lotus" data-home="/paper-trading" data-home-name="Black Lotus Academy" data-account="/mentoring/progress">
 <head>
 <meta charset="utf-8">
 <title>Paper Trading Lab | Black Lotus Academy</title>
@@ -140,7 +140,7 @@ function quote(S,sym,type,K,exp){const x=BY[sym],p=px(S,sym),T=(exp-S.day)/252;
 const strikes=p=>{const s=p<8?.5:p<20?1:p<50?2.5:p<150?5:10,c=Math.round(p/s)*s;return[-3,-2,-1,0,1,2,3].map(i=>c+i*s).filter(k=>k>0)};
 const exps=(d,n=N)=>{let e=Math.ceil((d+5)/21)*21;return[e,e+21,e+42].filter(v=>v<=n)};
 const FEE=.65;
-const newAcct=(code=1024,start=10000,name="")=>({v:1,mk:"",code,adv:"",start,name,day:0,cash:start,pos:{},opts:[],orders:[],auto:null,hist:[start],log:[],feed:[],done:{},quiz:{},call:null,seq:1,divs:0,costs:0});
+const newAcct=(code=1024,start=10000,name="")=>({v:1,noted:{},mk:"",code,adv:"",start,name,day:0,cash:start,pos:{},opts:[],orders:[],auto:null,hist:[start],log:[],feed:[],done:{},quiz:{},call:null,seq:1,divs:0,costs:0});
 const held=(S,s)=>S.pos[s]?.q||0,shortVal=S=>-Object.entries(S.pos).reduce((a,[s,p])=>a+(p.q<0?p.q*px(S,s):0),0),longVal=S=>Object.entries(S.pos).reduce((a,[s,p])=>a+(p.q>0?p.q*px(S,s):0),0);
 const putHold=S=>S.opts.reduce((a,o)=>a+(o.type=="put"&&o.q<0?-o.q*100*o.K:0),0),lockd=(S,s)=>S.opts.reduce((a,o)=>a+(o.sym==s&&o.type=="call"&&o.q<0?-o.q*100:0),0);
 const avail=S=>S.cash-1.5*shortVal(S)-putHold(S);
@@ -226,7 +226,27 @@ const KEY="paper-trading-lab",blank=()=>({tab:"trade",sym:"GROCR",mode:"buy",kin
 let S,U,armed=false,mt,hold=false;
 const FIX={GROCR:"WMT",BRDGE:"UPS",TOTAL:"VTI",BONDS:"BND",LOOPC:"NFLX",MOONR:"F"},tr=t=>S.mk?t.replace("Moonrise Motors is","Ford Motor is").replace("Total Market Index Fund","Total Stock Market Fund"):t;
 const fitSym=()=>{if(!BY[U.sym]||!!BY[U.sym].real!=!!S.mk){U.sym=S.mk?"WMT":"GROCR";U.K=null;U.at=""}};
-const save=()=>{if(!hold)try{localStorage.setItem(KEY,JSON.stringify({S,U}))}catch{}};
+/* Mentoring accounts. Only where <html data-account> names the save address (Black Lotus Academy).
+   Signed in: finished lessons go to the mentee's account, and the lab keeps a separate pretend account per person.
+   Not signed in: finished lessons join the browser's own course list, as every Academy lesson does.
+   The two storage names and the course and lesson ids match academy/lib/progress. */
+const ACC=document.documentElement.dataset.account,BK="bla:course-progress:v1",AK="bla:account-progress:v1",CID="paper-trading";
+let who=null,have=[],tried=new Set(),sending=Promise.resolve();
+const jget=k=>{try{return JSON.parse(localStorage.getItem(k))}catch{return null}},jset=(k,v)=>{try{v==null?localStorage.removeItem(k):localStorage.setItem(k,JSON.stringify(v))}catch{}};
+const skey=()=>KEY+(who?":"+who:""),LID=l=>(LES.indexOf(l)<5?"basics":"advanced")+"::"+l[0],list=v=>Array.isArray(v)?v.filter(x=>typeof x=="string"):[];
+async function findWho(){if(!ACC)return;const a=jget(AK);if(typeof a?.id!="string")return;
+  try{const r=await fetch(ACC,{cache:"no-store",signal:AbortSignal.timeout(6000)});if(r.status==401)return jset(AK,null);
+    if(r.ok){const j=await r.json();who=j.id;have=list(j.map?.[CID]);return jset(AK,{id:j.id,map:j.map||{}})}}catch{}
+  who=a.id;have=list(a.map?.[CID])}
+function sync(){if(!ACC||hold)return;const ids=LES.filter(passed).map(LID);
+  if(!who){const add=ids.filter(i=>!S.noted[i]);if(!add.length)return;const m=jget(BK)||{};m[CID]=[...new Set([...list(m[CID]),...add])];jset(BK,m);add.forEach(i=>S.noted[i]=1);return}
+  if(!ids.some(i=>!have.includes(i)&&!tried.has(i)))return;ids.forEach(i=>tried.add(i));
+  sending=sending.then(async()=>{const go=ids.filter(i=>!have.includes(i));if(!go.length)return;let st=0;
+    try{st=(await fetch(ACC,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({id:who,lessons:go.map(i=>[CID,i]),done:true})})).status}catch{}
+    if(st==200){have=[...have,...go];const a=jget(AK);if(a?.id==who)jset(AK,{id:who,map:{...a.map,[CID]:have}});return msg(go.length>1?"Lessons saved to your mentoring account.":"Lesson saved to your mentoring account.")}
+    if(st==401){if(jget(AK)?.id==who)jset(AK,null);return msg("You are signed out of mentoring, so this lesson did not reach your account. Sign in again, then reopen the lab.")}
+    msg("This lesson did not reach your mentoring account yet. The lab will try again.")})}
+const save=()=>{if(!hold)try{localStorage.setItem(skey(),JSON.stringify({S,U}))}catch{}};
 function load(o){ // accept only a well-formed account
   const a=o?.S,n=v=>typeof v=="number"&&isFinite(v);
   if(!a||!Number.isInteger(a.code)||a.code<0||!Number.isInteger(a.day)||a.day<0||(a.mk&&!REAL)||a.day>(a.mk?RN:N)||!n(a.cash)||!n(a.start)||a.start<=0||!Array.isArray(a.hist)||a.hist.length!=a.day+1||!a.hist.every(n))return false;
@@ -236,7 +256,7 @@ function load(o){ // accept only a well-formed account
   b.opts=(a.opts||[]).filter(o=>BY[o.sym]&&["call","put"].includes(o.type)&&[o.id,o.K,o.exp,o.q,o.c].every(n));
   b.orders=(a.orders||[]).filter(o=>BY[o.s]&&["buy","sell","short","cover"].includes(o.side)&&["limit","stop"].includes(o.kind)&&[o.id,o.q,o.at].every(n));
   if(a.auto&&BY[a.auto.s]&&n(a.auto.amt)&&n(a.auto.from))b.auto=a.auto;
-  b.log=(a.log||[]).filter(l=>n(l.d)&&(l.pl==null||n(l.pl)));b.feed=(a.feed||[]).filter(l=>n(l.d));b.done=a.done||{};b.quiz=a.quiz||{};if(["a","b"].includes(a.adv))b.adv=a.adv;S=b;return true}
+  b.log=(a.log||[]).filter(l=>n(l.d)&&(l.pl==null||n(l.pl)));b.feed=(a.feed||[]).filter(l=>n(l.d));b.done=a.done||{};b.quiz=a.quiz||{};b.noted=a.noted&&typeof a.noted=="object"?a.noted:{};if(["a","b"].includes(a.adv))b.adv=a.adv;S=b;return true}
 function msg(t){$("msg").textContent=t;$("msg").hidden=false;clearTimeout(mt);mt=setTimeout(()=>$("msg").hidden=true,Math.max(4000,t.length*70))}
 
 function chart(id,ser,o={}){const el=$(id);if(!el)return;const W=el.clientWidth||320,Hh=o.h||250,all=ser.flatMap(s=>s.v),lo0=Math.min(...all),hi0=Math.max(...all),pad=(hi0-lo0||hi0*.05||1)*.1,lo=lo0-pad,hi=hi0+pad,L=ser[0].v.length,x=i=>58+(W-70)*(L>1?i/(L-1):0),y=v=>10+(Hh-38)*(1-(v-lo)/(hi-lo)),f=v=>"$"+(hi>=1000?Math.round(v).toLocaleString("en-US"):v.toFixed(hi<60?2:0));
@@ -297,14 +317,14 @@ function vPort(){const P=Object.entries(S.pos),v=value(S),td=(l,c,k="")=>`<td da
   <section><h2>Where your money is</h2><dl class="facts" style="max-width:520px;margin-top:12px">${[["Cash",S.cash],["Free to use",Math.max(0,avail(S))],["Stocks and funds",longVal(S)],["Owed on shorts",-shortVal(S)],["Options",optVal(S)],["Total",v]].map(r=>`<div><dt>${r[0]}</dt><dd class="n">${m2(r[1]||0)}</dd></div>`).join("")}</dl></section>
   <section><h2>Trade journal</h2>${S.log.length?`<ul class="news">${S.log.slice(0,60).map(l=>`<li><b class="n">Day ${l.d}</b>${esc(l.t)}${l.pl!=null?` <b class="n ${cl(l.pl)}">${sg(l.pl)}</b>`:""}${l.note?`<br><span class="soft">Reason: ${esc(l.note)}</span>`:""}</li>`).join("")}</ul>`:`<p style="margin-top:8px">Every trade and your reason for it will show here.</p>`}</section>`}
 
-const passed=l=>S.done[l[0]]&&S.quiz[l[0]]===l[8],BASIC=LES.slice(0,5),MORE=LES.slice(5),cnt=L=>L.filter(passed).length;
+const passed=l=>have.includes(LID(l))||!!S.done[l[0]]&&S.quiz[l[0]]===l[8],BASIC=LES.slice(0,5),MORE=LES.slice(5),cnt=L=>L.filter(passed).length;
 // SITE sets what a class code with no letter does on each site: "after" = opens after the basics, "open" = open from the start
 const FIXED=document.documentElement.dataset.site||"";
 const SITE={beoc:"after",lotus:"open"},access=()=>S.adv=="a"?"open":S.adv=="b"?"off":SITE[U.brand]||"after";
 const adv=()=>access()=="open"||cnt(BASIC)==5&&access()!="off"||S.opts.length>0||Object.values(S.pos).some(p=>p.q<0)||MORE.some(l=>S.done[l[0]]);
 const LS=()=>adv()?LES:BASIC,nDone=()=>cnt(LS()),codeText=()=>S.mk+S.code+S.adv.toUpperCase();
 function vLearn(){const nx=LS().find(l=>!passed(l)),op=U.open||nx?.[0],T=LS().length,left=BASIC.filter(l=>!passed(l)),card=l=>{const a=S.quiz[l[0]];return`<details class="les" data-l="${l[0]}"${op==l[0]?" open":""}><summary>${l[1]}<span class="${passed(l)?"up":"soft"}">${passed(l)?"Finished":S.done[l[0]]?"Trade done":a===l[8]?"Question done":"To do"}</span></summary><div class="in"><div><dl style="margin:0"><dt>How it works</dt><dd>${l[2]}</dd><dt>What can go wrong</dt><dd>${l[3]}</dd><dt>Try it</dt><dd>${tr(l[4])}</dd></dl><button class="go" data-a="try" data-v="${l[0]}">${S.done[l[0]]?"Try it again":"Set up this trade"}</button></div><div class="q panel"><b>${l[6]}</b>${l[7].map((o,i)=>`<button data-a="ans" data-v="${l[0]}:${i}" class="${a===i?(i==l[8]?"ok":"no"):""}">${o}</button>`).join("")}<p style="margin:10px 0 0" role="status">${a==null?"":a===l[8]?"Correct. "+l[9]:"Not yet. Read the lesson again and pick another answer."}</p></div></div></details>`};
-  return`<section><h2>The basics</h2><p style="margin-top:8px">Each lesson has a trade to try and one question. You finish it when both are done.</p><div class="meter" role="img" aria-label="${nDone()} of ${T} lessons finished"><i style="width:${nDone()/T*100}%"></i></div>${BASIC.map(card).join("")}</section>
+  return`<section><h2>The basics</h2><p style="margin-top:8px">Each lesson has a trade to try and one question. You finish it when both are done.</p>${!ACC?"":who?'<p class="soft">You are signed in to mentoring. Finished lessons save to your account, where your mentor can see them. Your mentor does not see your trades.</p>':'<p class="soft">Finished lessons are saved in this browser. In the mentoring program? <a href="/mentoring/login" style="color:var(--main)">Sign in first</a> so your mentor can see them.</p>'}<div class="meter" role="img" aria-label="${nDone()} of ${T} lessons finished"><i style="width:${nDone()/T*100}%"></i></div>${BASIC.map(card).join("")}</section>
   ${adv()?`<section><h2>Advanced: shorting and options</h2><p style="margin-top:8px">These trades can lose money faster than buying a stock or fund. Take them one at a time.</p>${MORE.map(card).join("")}</section>`:access()=="off"?"":`<section class="panel"><h2>Advanced: shorting and options</h2><p style="margin-top:8px"><b>Opens when you finish the basics.</b> Still to do: ${left.map(l=>l[1]).join(", ")}.</p><p style="margin:0">You will learn to ${["short a stock","buy a call","protect shares with a put","sell a covered call","sell a cash-secured put"].join(", ")}.</p></section>`}
   <section><h2>What a fund fee costs over time</h2><p style="margin-top:8px">Two funds earn the same return before fees. Only the fee is different.</p><div class="two" style="max-width:760px">${[["m","Dollars each month",1],["y","Years",1],["r","Yearly return before fees, %",.1],["a","Fund A yearly fee, %",.01],["b","Fund B yearly fee, %",.01]].map(c=>`<label>${c[1]}<input id="c_${c[0]}" type="number" min="0" step="${c[2]}" inputmode="decimal" value="${esc(U.c[c[0]])}"></label>`).join("")}</div><div class="bars n" id="bars"></div><p class="soft small">This assumes the same return every year. Real returns go up and down.</p></section>`}
 function calc(){const el=$("bars");if(!el)return;const c=U.c,yrs=Math.min(60,Math.max(0,+c.y||0)),g=f=>{const i=Math.pow(1+Math.max(-.9,((+c.r||0)-(+f||0))/100),1/12)-1;let v=0;for(let k=0;k<yrs*12;k++)v=(v+(+c.m||0))*(1+i);return v},A=g(c.a),B=g(c.b),mx=Math.max(A,B)||1,w=v=>"$"+Math.round(v).toLocaleString("en-US");
@@ -329,7 +349,7 @@ function vRes(){return`<section><h2>Your results</h2><div class="two" style="mar
   <details id="teach" style="margin:14px 0"${U.teach?" open":""}><summary style="cursor:pointer;padding:10px 0;font-weight:700">For instructors: make a class code</summary><label style="max-width:480px">Shorting and options<select id="lvl">${[["","Site default: "+(SITE[U.brand]=="open"?"open from the start":"open after the basics")],["b","Basics only, never shown"],["a","Open from the start"]].map(o=>`<option value="${o[0]}"${U.lvl==o[0]?" selected":""}>${o[1]}</option>`).join("")}</select></label>${REAL?`<label style="max-width:480px;margin-top:12px">Companies<select id="src"><option value="">Invented companies, computer-made prices</option><option value="R"${U.src?" selected":""}>Real companies, real past prices</option></select></label>`:""}<p style="margin:12px 0 6px;font-weight:600">Pick a market to make the code</p><div class="row">${(U.src&&REAL?PERIODS.map(p=>p[0]):SCN).map((s,i)=>`<button data-a="scn" data-v="${i}">${s}</button>`).join("")}</div><p class="small soft" style="margin-top:8px">Students do not see the market type. A code that starts with R uses real companies. A letter at the end of the code sets the lessons: A opens everything, B keeps it to the basics.</p>${FIXED?"":`
   <p style="margin:12px 0 6px;font-weight:600">Site version</p><div class="seg" style="max-width:380px"><button data-a="brand" data-v="beoc" aria-pressed="${U.brand=="beoc"}">BEOC Digital</button><button data-a="brand" data-v="lotus" aria-pressed="${U.brand=="lotus"}">Black Lotus</button></div>`}</details>
   <button class="${armed?"go":""}" data-a="new">${armed?"Yes, erase this account and start over":"Start new market"}</button></section>
-  <section><h2>Move to another device</h2><p style="margin-top:8px">Progress is saved in this browser only. Copy your save code and paste it on the other device.</p><div class="row"><button data-a="copysave">Copy save code</button></div><label style="margin-top:12px;max-width:760px">Paste a save code<input id="imp" autocomplete="off"></label><button style="margin-top:8px" data-a="imp">Load it</button></section>
+  <section><h2>Move to another device</h2><p style="margin-top:8px">${who?"Finished lessons are saved to your mentoring account. Your pretend money and trades are saved in this browser only.":"Progress is saved in this browser only."} Copy your save code and paste it on the other device.</p><div class="row"><button data-a="copysave">Copy save code</button></div><label style="margin-top:12px;max-width:760px">Paste a save code<input id="imp" autocomplete="off"></label><button style="margin-top:8px" data-a="imp">Load it</button></section>
   <section><h2>How this differs from real trading</h2><p style="margin-top:8px">Prices change once a day and every order fills at that day's closing price. Taxes are not included.${adv()?` Options you bought are paid out in cash at expiration instead of turning into shares, and options you sold are only assigned on the last day. Short sales hold 150% of the position's value, and a margin call comes when your cushion falls below 130%, counting three quarters of the value of what you own.`:""} Real brokers set their own rules.</p></section>`}
 
 function draw(){const c1="var(--main)";if(U.tab=="trade"){const e=H+S.day+1,a=U.range?Math.max(0,e-U.range-1):0,v=market(S).P[U.sym].slice(a,e);chart("pc",[{v,c:c1}],{fill:1,a:`${v.length-1} trading days ago`,b:"Today",mark:null});preview()}
@@ -337,7 +357,7 @@ function draw(){const c1="var(--main)";if(U.tab=="trade"){const e=H+S.day+1,a=U.
 function top(){const v=value(S),r=v/S.start-1,b=bench(S)/S.start-1,d=S.day?v-S.hist[S.day-1]:0;
   $("acct").innerHTML=`<div>Pretend account<b>${m2(v)}</b></div><div class="k">Since start<strong>${pc(r)}</strong></div><div class="k">Index fund<strong>${pc(b)}</strong></div><div class="k">Last day<strong>${sg(d)}</strong></div><div class="k">Free to use<strong>${m2(Math.max(0,avail(S)))}</strong></div>`;
   $("nav").innerHTML=[["trade","Trade"],["port","Portfolio"],["learn",`Learn ${nDone()}/${LS().length}`],["res","Results"]].map(t=>`<button data-a="tab" data-v="${t[0]}"${U.tab==t[0]?' aria-current="page"':""}>${t[1]}</button>`).join("");$("dayno").textContent="Day "+S.day;document.documentElement.dataset.brand=U.brand}
-let was=null;function render(){const o=adv();if(was===false&&o&&access()=="after")setTimeout(()=>msg("You finished the basics. Shorting and options are now open."),60);was=o;top();$("main").innerHTML=({trade:vTrade,port:vPort,learn:vLearn,res:vRes}[U.tab]||vTrade)();draw();save()}
+let was=null;function render(){const o=adv();if(was===false&&o&&access()=="after")setTimeout(()=>msg("You finished the basics. Shorting and options are now open."),60);was=o;top();$("main").innerHTML=({trade:vTrade,port:vPort,learn:vLearn,res:vRes}[U.tab]||vTrade)();if(U.offer)$("main").insertAdjacentHTML("afterbegin",`<section class="panel"><h3>Is this earlier work yours?</h3><p style="margin-top:8px">Someone used the lab in this browser before you signed in. If it was you, bring it with you.</p><div class="row"><button class="go" data-a="mine">Yes, bring it in</button><button data-a="notmine">No, not mine</button></div></section>`);sync();draw();save()}
 const go=t=>{U.tab=t;render();scrollTo(0,0)};
 async function copy(t,ok){try{await navigator.clipboard.writeText(t);msg(ok)}catch{msg("Copying was blocked. Select the text and copy it by hand.")}}
 const A={
@@ -353,6 +373,7 @@ const A={
  copysave:()=>copy(btoa(unescape(encodeURIComponent(JSON.stringify({S})))),"Save code copied."),imp:()=>{let ok=false;try{ok=load(JSON.parse(decodeURIComponent(escape(atob($("imp").value.trim())))))}catch{}if(ok){hold=false;fitSym();foot();go("port")}msg(ok?"Account loaded.":"That save code did not work. Copy the whole code and try again.")},
  scn:v=>{const R=U.src&&REAL;if(R)U.code="R"+(100+Math.floor(Math.random()*224)*4+ +v);else for(let i=0;i<80;i++){U.code=1000+Math.floor(Math.random()*2200)*4+ +v;if(fits(U.code))break}U.code+=U.lvl.toUpperCase();render();msg(`Class code ${U.code}: ${R?PERIODS[v][0]:SCN[v]}`)},
  new:()=>{const cm=/^(R?)(\d{1,5})([ab]?)$/i.exec(String(U.code).trim()),c=cm?+cm[2]:0;if(!c)return msg("Enter the class code exactly as your instructor wrote it, including any letters.");if(cm[1]&&!REAL)return msg("Real companies are not available right now. Reload the page and try again.");if(!armed){armed=true;return render()}armed=false;was=null;S=newAcct(c,+U.bal,S.name);S.adv=cm[3].toLowerCase();S.mk=cm[1].toUpperCase();hold=false;fitSym();foot();U.open="";U.mode="buy";U.q=10;U.code="";go("trade");msg("New market started. Good luck.")},
+ mine:()=>{const o=jget(KEY);U.offer=0;if(!load(o)){render();return msg("That earlier work could not be opened.")}jset(KEY,null);const m=jget(BK);if(m){delete m[CID];jset(BK,m)}fitSym();foot();render();msg("Your earlier work is here.")},notmine:()=>{U.offer=0;render()},
  real:()=>{U.code="R"+(100+Math.floor(Math.random()*896));render();msg(`Your code is ${U.code}. Press Start new market to use it.`)},dates:()=>{S.shown=S.day;render()},
  brand:v=>{U.brand=v;U.teach=1;render()}};
 document.addEventListener("click",e=>{const b=e.target.closest("[data-a]");if(!b)return;e.preventDefault();if(b.dataset.a!="new")armed=false;A[b.dataset.a]?.(b.dataset.v)});
@@ -363,11 +384,13 @@ document.addEventListener("toggle",e=>{if(e.target.id=="teach")U.teach=e.target.
 let rw=0;const ro=new ResizeObserver(()=>{if(innerWidth!=rw){rw=innerWidth;if(S)draw()}});ro.observe(document.body);
 {const r=document.documentElement.dataset;if(r.home){$("back").href=r.home;$("back").textContent="Back to "+r.homeName;$("back").hidden=false}}
 const hot=window.claude?.hot;hot?.snapshot?.(()=>hold?null:({S,U}));
-const site=()=>{const h=FIXED||location.hash.slice(1);if(SITE[h])U.brand=h};addEventListener("hashchange",()=>{site();was=null;render()});
+const site=()=>{const h=FIXED||location.hash.slice(1);if(SITE[h])U.brand=h};addEventListener("hashchange",()=>{site();deep();was=null;render()});
 const FOOT=$("foot").textContent,foot=()=>{$("foot").textContent=S.mk?`Pretend money. Real companies${REAL.source=="test"?" with random test prices":" with real past closing prices, adjusted for stock splits"}. Option prices and the 1% short borrowing fee are worked out by this lab, not taken from the market. Nothing here is investment advice.${REAL.source=="marketstack"?" Price data from Marketstack.":""}`:FOOT;$("test").hidden=!(S.mk&&REAL.source=="test")};
 // Real prices load only where the page names a file. Test prices never show on the live site.
 const getReal=async()=>{const f=document.documentElement.dataset.prices;if(!f)return;try{const r=await fetch(f);if(!r.ok)return;const j=await r.json();if(j.source=="test"&&/(^|\.)(beocdigital|theblacklotusfoundation)\.org$/.test(location.hostname))return;if(REAL_LIST.every(x=>j.symbols?.[x.sym]?.c?.length==j.dates.length))REAL=j;if(REAL&&PERIODS.some((_,i)=>R0(i)<H||R0(i)+RN>=j.dates.length))REAL=null}catch{}};
-const start=async d=>{await getReal();let o=d?.S?d:null;if(!o)try{o=JSON.parse(localStorage.getItem(KEY))}catch{}U=Object.assign(blank(),o?.U);if(!load(o)){S=newAcct();if(o?.S?.mk&&!REAL){hold=true;setTimeout(()=>msg("Real-company prices did not load, so this is a practice account. Your saved account is safe. Reload the page to get it back."),100)}}fitSym();site();foot();render()};
+// #learn or #learn-short opens a lesson; progress pages link here
+const deep=()=>{const m=/^#learn(?:-(\w+))?$/.exec(location.hash);if(!m)return;U.tab="learn";if(LES.some(l=>l[0]==m[1]))U.open=m[1];history.replaceState(null,"",location.pathname)};
+const start=async d=>{await Promise.all([getReal(),findWho()]);let o=d?.S?d:null;if(!o)o=jget(skey());const old=who&&!o?jget(KEY)?.S:null;U=Object.assign(blank(),o?.U);if(old&&(old.day>0||old.log?.length||Object.keys(old.quiz||{}).length))U.offer=1;deep();if(!load(o)){S=newAcct();if(o?.S?.mk&&!REAL){hold=true;setTimeout(()=>msg("Real-company prices did not load, so this is a practice account. Your saved account is safe. Reload the page to get it back."),100)}}fitSym();site();foot();render()};
 hot?.ready?hot.ready(start):start(hot?.data);
 }
 </script>
