@@ -23,6 +23,7 @@ export default function Footer() {
           <Link href="/#tracks" className="hover:text-brass-200"><T en="Trade tracks" es="Oficios" /></Link>
           <Link href="/#foundations" className="hover:text-brass-200"><T en="Foundations" es="Fundamentos" /></Link>
           <Link href="/typing-lab" className="hover:text-brass-200"><T en="Typing Lab" es="Mecanografía" /></Link>
+          <Link href="/paper-trading" className="hover:text-brass-200"><T en="Paper Trading Lab" es="Laboratorio de Inversión" /></Link>
           <Link href="/progress" className="hover:text-brass-200"><T en="My progress" es="Mi progreso" /></Link>
         </div>
         <div className="grid content-start gap-3 text-sm">
