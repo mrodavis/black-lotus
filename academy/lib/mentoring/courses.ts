@@ -29,5 +29,5 @@ export function demoSnapshot(today: string): Snapshot {
     mentee_id: s.mentees[person].id, course_id: courseRegistry[course].id, last_at: `${addDays(today, on)}T15:00:00Z`,
     lesson_ids: courseRegistry[course].modules.flatMap((m) => m.lessons).slice(0, count).map((l) => l.id),
   });
-  return { ...s, courses: courseStats([row(0, 0, 5, -1), row(0, 1, 2, -12), row(4, 0, 9999, -20), row(3, 1, 1, -4)]) };
+  return { ...s, courses: courseStats([row(0, 0, 5, -1), row(0, 1, 2, -12), row(0, courseRegistry.findIndex((c) => c.id === "paper-trading"), 3, -2), row(4, 0, 9999, -20), row(3, 1, 1, -4)]) };
 }

@@ -6,6 +6,7 @@ import { introDatabaseModules } from "@/lib/content/office-assistant/intro-datab
 import { programList } from "@/lib/content/programs";
 import { googleWorkspaceModules } from "@/lib/content/google-workspace/modules";
 import { allCourses } from "@/lib/content/catalog";
+import { ADVANCED, BASICS, PAPER_TRADING_LAB_URL } from "@/lib/paper-trading";
 
 /**
  * Every lesson-based course in the portal, in one place.
@@ -122,6 +123,21 @@ const programCourses = [
   ),
 ];
 
+/** Lessons here are finished inside the lab, which records them itself. */
+const paperTrading: RegistryCourse = {
+  id: "paper-trading",
+  title: "Paper Trading Lab",
+  href: "/paper-trading",
+  group: "Foundations",
+  modules: ([["basics", "The basics", BASICS], ["advanced", "Shorting and options", ADVANCED]] as const).map(([slug, title, lessons], i) => ({
+    slug,
+    number: i + 1,
+    title,
+    href: "/paper-trading",
+    lessons: lessons.map((l) => ({ id: `${slug}::${l.id}`, slug: l.id, title: l.t.en, href: `${PAPER_TRADING_LAB_URL}#learn-${l.id}` })),
+  })),
+};
+
 /**
  * Only courses that are open in the catalog count toward progress. Microsoft
  * Office and OAP stay out until their trades rewrite is finished, and trade
@@ -131,7 +147,7 @@ const openHrefs = new Set(allCourses.filter((c) => c.status === "open").map((c) 
 const isOpen = (c: RegistryCourse) =>
   openHrefs.has(c.href) || [...openHrefs].some((h) => c.href.startsWith(h + "/"));
 
-export const courseRegistry: RegistryCourse[] = [...programCourses, googleWorkspace, ...msOffice, ...oap].filter(
+export const courseRegistry: RegistryCourse[] = [...programCourses, googleWorkspace, ...msOffice, ...oap, paperTrading].filter(
   (c) => isOpen(c) && c.modules.some((m) => m.lessons.length > 0)
 );
 

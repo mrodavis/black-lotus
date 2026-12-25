@@ -1,15 +1,12 @@
 import Link from "next/link";
 import { T } from "@/lib/i18n";
-import { PAPER_TRADING_LAB_URL } from "@/lib/site";
+import { ADVANCED, BASICS, PAPER_TRADING_LAB_URL, type Item, type Text } from "@/lib/paper-trading";
 
 export const metadata = {
   title: "Paper Trading Lab",
   description:
     "Practice investing with pretend money: stocks, funds, short selling and options, in ten short lessons. Free, with no account to make.",
 };
-
-type Text = { en: string; es: string };
-type Item = { t: Text; b: Text };
 
 const STEPS: Item[] = [
   {
@@ -35,58 +32,6 @@ const STEPS: Item[] = [
   },
 ];
 
-const BASICS: Item[] = [
-  {
-    t: { en: "Buy a stock", es: "Compra una acción" },
-    b: { en: "What a share is, and the most you can lose on one.", es: "Qué es una acción y lo máximo que puedes perder con ella." },
-  },
-  {
-    t: { en: "Use limit and stop orders", es: "Usa órdenes límite y stop" },
-    b: {
-      en: "Set the price you will accept, and see why a stop is not a promise.",
-      es: "Fija el precio que aceptas y descubre por qué una orden stop no es una garantía.",
-    },
-  },
-  {
-    t: { en: "Invest in a fund", es: "Invierte en un fondo" },
-    b: { en: "Own many investments at once, and find out what fees take.", es: "Ten muchas inversiones a la vez y descubre cuánto se llevan las comisiones." },
-  },
-  {
-    t: { en: "Invest on a schedule", es: "Invierte cada mes" },
-    b: {
-      en: "Put in the same amount every month without guessing the best day.",
-      es: "Pon la misma cantidad cada mes sin adivinar cuál es el mejor día.",
-    },
-  },
-  {
-    t: { en: "Spread your risk", es: "Reparte el riesgo" },
-    b: { en: "Keep one bad company from sinking your account.", es: "Evita que una sola empresa hunda tu cuenta." },
-  },
-];
-
-const ADVANCED: Item[] = [
-  {
-    t: { en: "Short a stock", es: "Vende en corto" },
-    b: { en: "Profit when a price falls, with a loss that has no limit.", es: "Gana cuando un precio baja, con una pérdida que no tiene límite." },
-  },
-  {
-    t: { en: "Buy a call option", es: "Compra una opción call" },
-    b: { en: "Pay for the right to buy at a set price.", es: "Paga por el derecho de comprar a un precio fijo." },
-  },
-  {
-    t: { en: "Protect shares with a put", es: "Protege tus acciones con una put" },
-    b: { en: "Use an option like insurance.", es: "Usa una opción como si fuera un seguro." },
-  },
-  {
-    t: { en: "Sell a covered call", es: "Vende una call cubierta" },
-    b: { en: "Get paid now and give up some of the upside.", es: "Cobra ahora y renuncia a parte de la ganancia." },
-  },
-  {
-    t: { en: "Sell a cash-secured put", es: "Vende una put con efectivo reservado" },
-    b: { en: "Get paid to promise you will buy.", es: "Cobra por prometer que vas a comprar." },
-  },
-];
-
 const FAQ: Item[] = [
   {
     t: { en: "Is any of this real?", es: "¿Algo de esto es real?" },
@@ -107,6 +52,13 @@ const FAQ: Item[] = [
     b: {
       en: "Yes, on the same device and browser, unless its browsing data is cleared. On a library or shared computer, open Results and use Copy save code before you leave. Paste it on the next device to pick up where you stopped.",
       es: "Sí, en el mismo dispositivo y navegador, a menos que se borren sus datos de navegación. En una computadora de la biblioteca o compartida, abre Results y usa Copy save code antes de irte. Pégalo en el próximo dispositivo para seguir donde te quedaste.",
+    },
+  },
+  {
+    t: { en: "Can my mentor see how I'm doing?", es: "¿Mi mentor puede ver cómo voy?" },
+    b: {
+      en: "If you're in the mentoring program, sign in to your mentoring page before you open the lab. Your mentor will see which lessons you finish, but not your trades.",
+      es: "Si estás en el programa de mentoría, entra a tu página de mentoría antes de abrir el laboratorio. Tu mentor verá qué lecciones terminas, pero no tus operaciones.",
     },
   },
   {
