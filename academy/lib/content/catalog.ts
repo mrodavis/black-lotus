@@ -113,6 +113,17 @@ export const foundations: CatalogItem[] = [
     status: "open",
   },
   {
+    code: "PT",
+    title: "Paper Trading Lab",
+    es: "Laboratorio de Inversión",
+    description:
+      "Learn investing with pretend money: stocks, funds, short selling and options in ten short lessons, with time you can fast-forward.",
+    esDescription:
+      "Aprende a invertir con dinero ficticio: acciones, fondos, ventas en corto y opciones en diez lecciones cortas, con un tiempo que puedes adelantar.",
+    href: "/paper-trading",
+    status: "open",
+  },
+  {
     code: "WS",
     title: "Workspace Simulator",
     es: "Simulador de Oficina",
