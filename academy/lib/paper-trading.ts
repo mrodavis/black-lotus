@@ -3,7 +3,8 @@
  * shared with BEOC Digital. On its <html> tag, data-site="lotus" sets the Black
  * Lotus look and opens every lesson from the start, and data-account is where a
  * signed-in mentee's finished lessons are saved. Only finished lessons are
- * sent, never trades.
+ * sent, never trades. data-lang-key is where this site keeps the visitor's
+ * language, so the lab opens in English or Spanish to match (lib/i18n.tsx).
  */
 export const PAPER_TRADING_LAB_URL = "/paper-trading/lab.html";
 
