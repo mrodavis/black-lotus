@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { T } from "@/lib/i18n";
-import { ADVANCED, BASICS, PAPER_TRADING_LAB_URL, type Item, type Text } from "@/lib/paper-trading";
+import { PaperTradingLabLink } from "@/components/PaperTradingLabLink";
+import { ADVANCED, BASICS, type Item, type Text } from "@/lib/paper-trading";
 
 export const metadata = {
   title: "Paper Trading Lab",
@@ -20,7 +21,7 @@ const STEPS: Item[] = [
     t: { en: "Do the first lesson", es: "Haz la primera lección" },
     b: {
       en: "Go to Learn, read the lesson, set up the trade, then answer one question.",
-      es: "Entra en Learn, lee la lección, prepara la operación y contesta una pregunta.",
+      es: "Entra en Aprender, lee la lección, prepara la operación y contesta una pregunta.",
     },
   },
   {
@@ -43,15 +44,15 @@ const FAQ: Item[] = [
   {
     t: { en: "Is the lab in Spanish?", es: "¿El laboratorio está en español?" },
     b: {
-      en: "Not yet. This page is in English and Spanish, and the lab itself is in English.",
-      es: "Todavía no. Esta página está en inglés y español, pero el laboratorio está en inglés.",
+      en: "Yes. It opens in the language you picked on this site, and the EN / ES button at the top of the lab switches it. Your account stays the same.",
+      es: "Sí. Se abre en el idioma que elegiste en este sitio, y el botón EN / ES en la parte de arriba del laboratorio lo cambia. Tu cuenta sigue igual.",
     },
   },
   {
     t: { en: "Will my work be here tomorrow?", es: "¿Mi trabajo seguirá aquí mañana?" },
     b: {
       en: "Yes, on the same device and browser, unless its browsing data is cleared. On a library or shared computer, open Results and use Copy save code before you leave. Paste it on the next device to pick up where you stopped.",
-      es: "Sí, en el mismo dispositivo y navegador, a menos que se borren sus datos de navegación. En una computadora de la biblioteca o compartida, abre Results y usa Copy save code antes de irte. Pégalo en el próximo dispositivo para seguir donde te quedaste.",
+      es: "Sí, en el mismo dispositivo y navegador, a menos que se borren sus datos de navegación. En una computadora de la biblioteca o compartida, abre Resultados y usa Copiar código de guardado antes de irte. Pégalo en el próximo dispositivo para seguir donde te quedaste.",
     },
   },
   {
@@ -65,7 +66,7 @@ const FAQ: Item[] = [
     t: { en: "Someone else's work is on this computer. What do I do?", es: "En esta computadora está el trabajo de otra persona. ¿Qué hago?" },
     b: {
       en: "Open Results, find Start a new market, enter any number up to five digits and start. That erases the old account and gives you a fresh one.",
-      es: "Abre Results, busca Start a new market, escribe cualquier número de hasta cinco cifras y empieza. Eso borra la cuenta anterior y te da una nueva.",
+      es: "Abre Resultados, busca Empezar un mercado nuevo, escribe cualquier número de hasta cinco cifras y empieza. Eso borra la cuenta anterior y te da una nueva.",
     },
   },
 ];
@@ -73,7 +74,7 @@ const FAQ: Item[] = [
 const GROUP: Text[] = [
   {
     en: "In the lab, open Results, then For instructors: make a class code.",
-    es: "En el laboratorio, abre Results y luego For instructors: make a class code.",
+    es: "En el laboratorio, abre Resultados y luego Para instructores: crea un código de clase.",
   },
   {
     en: "Choose who sees shorting and options. A code ending in B stays on the basics. Any other code opens everything.",
@@ -89,7 +90,7 @@ const GROUP: Text[] = [
   },
   {
     en: "Ask each person to press Copy results and send you the summary.",
-    es: "Pide a cada persona que presione Copy results y te envíe el resumen.",
+    es: "Pide a cada persona que presione Copiar resultados y te envíe el resumen.",
   },
 ];
 
@@ -124,9 +125,7 @@ export default function PaperTradingPage() {
           />
         </p>
         {/* A plain link: the lab is a standalone page in /public, not a Next route. */}
-        <a href={PAPER_TRADING_LAB_URL} className="btn-gold mt-8 inline-block">
-          <T en="Open the lab" es="Abrir el laboratorio" />
-        </a>
+        <PaperTradingLabLink className="btn-gold mt-8 inline-block" />
       </div>
 
       <section className="pt-14" aria-labelledby="pt-start">
